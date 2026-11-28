@@ -61,18 +61,13 @@ export default function NoteEditorScreen() {
   }, [title, content, existingNote, navigation]);
 
   return (
-    <ScreenWrapper>
+    <ScreenWrapper showBackButton>
       <KeyboardAvoidingView
         behavior={Platform.OS === "ios" ? "padding" : "height"}
         style={styles.container}
       >
+        {/* Back (top left) and Home (top right) come from the shared header */}
         <View style={styles.header}>
-          <Pressable
-            onPress={() => navigation.goBack()}
-            style={styles.iconButton}
-          >
-            <Feather name="x" size={24} color={JiguuColors.textSecondary} />
-          </Pressable>
           <ThemedText style={styles.headerTitle}>
             {existingNote ? "Edit Note" : "New Note"}
           </ThemedText>
