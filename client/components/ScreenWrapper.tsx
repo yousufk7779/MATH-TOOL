@@ -13,6 +13,8 @@ interface ScreenWrapperProps {
   title?: string;
   titleColor?: string;
   homeRoute?: any;
+  /** Optional prompt before Back/Home leave the screen (see NavigationButtons). */
+  confirmLeave?: (proceed: () => void) => void;
 }
 
 export const ScreenWrapper = memo(function ScreenWrapper({
@@ -22,6 +24,7 @@ export const ScreenWrapper = memo(function ScreenWrapper({
   title,
   titleColor,
   homeRoute,
+  confirmLeave,
 }: ScreenWrapperProps) {
   return (
     <View style={styles.container}>
@@ -32,6 +35,7 @@ export const ScreenWrapper = memo(function ScreenWrapper({
           titleColor={titleColor}
           hideHomeButton={hideHomeButton}
           homeRoute={homeRoute}
+          confirmLeave={confirmLeave}
         />
       ) : null}
       <View style={styles.content}>{children}</View>

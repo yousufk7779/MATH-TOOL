@@ -348,10 +348,21 @@ export default function QuizScreen() {
 
   const homeRoute = getHomeRoute(className);
 
+  // During a quiz, Back and Home ask first (same prompt as the Quit button) so answers are not lost by accident
+  const confirmLeave =
+    viewState === "active"
+      ? (proceed: () => void) =>
+          Alert.alert("Quit Quiz", "Are you sure you want to quit? Your progress will be lost.", [
+            { text: "Cancel", style: "cancel" },
+            { text: "Quit", style: "destructive", onPress: proceed },
+          ])
+      : undefined;
+
   return (
     <ScreenWrapper
-      showBackButton={viewState !== "active"}
+      showBackButton
       homeRoute={homeRoute}
+      confirmLeave={confirmLeave}
     >
       <ScrollView
         contentContainerStyle={styles.scrollView}

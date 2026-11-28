@@ -16,6 +16,8 @@ interface NavigationButtonsProps {
   title?: string;
   titleColor?: string;
   hideHomeButton?: boolean;
+  /** Called before Back/Home leave the screen; call `proceed` to continue (e.g. after a "quit quiz?" prompt). */
+  confirmLeave?: (proceed: () => void) => void;
   /** No longer used for Home (Home always opens the class selector); kept so existing callers still compile. */
   homeRoute?: keyof RootStackParamList;
 }
@@ -24,23 +26,29 @@ export const NavigationButtons = memo(function NavigationButtons({
   title,
   titleColor,
   hideHomeButton,
+  confirmLeave,
 }: NavigationButtonsProps) {
   const navigation = useNavigation<NavigationProp>();
 
   const handleBack = useCallback(() => {
     lightImpact();
-    navigation.goBack();
-  }, [navigation]);
+    const go = () => navigation.goBack();
+    if (confirmLeave) confirmLeave(go);
+    else go();
+  }, [navigation, confirmLeave]);
 
   // Home always returns to the class selector (the app's first screen) with a fresh history,
   // so Back from there cannot reopen an old chapter or quiz.
   const handleHome = useCallback(() => {
     lightImpact();
-    navigation.reset({
-      index: 0,
-      routes: [{ name: "ClassSelector" }],
-    });
-  }, [navigation]);
+    const go = () =>
+      navigation.reset({
+        index: 0,
+        routes: [{ name: "ClassSelector" }],
+      });
+    if (confirmLeave) confirmLeave(go);
+    else go();
+  }, [navigation, confirmLeave]);
 
   return (
     <View style={styles.container}>
