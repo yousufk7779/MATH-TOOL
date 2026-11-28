@@ -28,7 +28,7 @@ import { getHomeRoute } from "@/utils/navigation-utils";
 import { recordQuiz } from "@/utils/progress-storage";
 import { SUBJECT_THEME, quizSubjectsFor } from "@/utils/quizSubjects";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
-import { generateLanguageQuiz, LanguageQuizSubject } from "@/utils/languageQuiz";
+import { generateChapterQuiz, hasChapterQuiz } from "@/utils/languageQuiz";
 import { URDU_FONT, URDU_FONT_BOLD, toUrduDigits, urduTextBox, useUrduFonts } from "@/utils/urduFont";
 
 type QuizState = "menu" | "active" | "result";
@@ -201,7 +201,8 @@ export default function QuizScreen() {
   const [bestInfo, setBestInfo] = useState<{ best: number; isNew: boolean } | null>(null);
   // English/Urdu quizzes come from chapter MCQs (with explanations); Urdu is right-to-left Nastaliq
   const isUrdu = quizSubject === "Urdu";
-  const explanationQuiz = quizSubject === "English" || quizSubject === "Urdu";
+  // quizzes built from chapter MCQs carry explanations: give the feedback line room for 3 lines
+  const explanationQuiz = questions.some((q) => !!q.explanation);
   useUrduFonts(isUrdu);
   // question/options area: scrolls only if its content is taller than the space it has
   const midScrollRef = useRef<any>(null);
@@ -228,11 +229,12 @@ export default function QuizScreen() {
 
       setLoading(true);
       try {
-        // 10 random questions: English/Urdu from every chapter's MCQs, others from the subject quiz banks
-        const newQuestions =
-          subject === "English" || subject === "Urdu"
-            ? generateLanguageQuiz(subject as LanguageQuizSubject, className || "Class 10", 10)
-            : await generateQuizAsync(10, subject, className || "Class 10");
+        // 10 random questions: from every chapter's MCQs where the class has them (English/Urdu for
+        // Class 9-10, Social Science for Class 7-8), otherwise from the subject quiz banks
+        const cls = className || "Class 10";
+        const newQuestions = hasChapterQuiz(cls, subject)
+          ? generateChapterQuiz(subject, cls, 10)
+          : await generateQuizAsync(10, subject, cls);
         if (newQuestions.length === 0) {
           Alert.alert("Error", "No questions available to generate a quiz.");
           return;

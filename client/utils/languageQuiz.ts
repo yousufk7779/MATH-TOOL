@@ -1,5 +1,6 @@
 /**
- * English and Urdu quizzes (Class 9 & 10), built offline from the MCQs already inside every chapter.
+ * Chapter quizzes, built offline from the MCQs already inside every chapter:
+ * English and Urdu (Class 9 & 10) and Social Science (Class 7 & 8).
  *
  * Each quiz takes one random MCQ from each of `count` randomly chosen chapters, so every start or replay
  * is different and, over a few plays, every chapter is covered. Options are shuffled and the correct
@@ -10,18 +11,33 @@ import { C9_ENGLISH } from "@/data/c9English";
 import { C10_ENGLISH } from "@/data/c10English";
 import { C9_URDU } from "@/data/c9Urdu";
 import { C10_URDU } from "@/data/c10Urdu";
+import { otherSubjectsData } from "@/data/chapters";
 import type { QuizQuestion } from "@/utils/quiz-engine";
 
 export type LanguageQuizSubject = "English" | "Urdu";
 
-const CHAPTER_LISTS: Record<string, Record<LanguageQuizSubject, { id: string; name: string }[]>> = {
+type ChapterRef = { id: string; name: string };
+/** History + Geography + Civics chapters of a class's Social Science, in book order */
+const sstChapters = (key: string): ChapterRef[] =>
+  Object.values(otherSubjectsData[key] || {})
+    .flat()
+    .filter((c) => /-(hist|geo|civ)-\d+$/.test(c.id))
+    .map((c) => ({ id: c.id, name: c.name }));
+
+const CHAPTER_LISTS: Record<string, Record<string, ChapterRef[]>> = {
+  "Class 7": { "Social Science": sstChapters("Class 7 Social Science") },
+  "Class 8": { "Social Science": sstChapters("Class 8 Social Science") },
   "Class 9": { English: C9_ENGLISH, Urdu: C9_URDU },
   "Class 10": { English: C10_ENGLISH, Urdu: C10_URDU },
 };
 
-/** true when this class has an English/Urdu chapter quiz */
+/** true when this class + subject quiz is built from chapter MCQs */
+export function hasChapterQuiz(className: string, subject: string): boolean {
+  return (CHAPTER_LISTS[className]?.[subject]?.length || 0) > 0;
+}
+/** English/Urdu chapter quiz available for this class */
 export function hasLanguageQuiz(className: string, subject: string): boolean {
-  return !!CHAPTER_LISTS[className]?.[subject as LanguageQuizSubject];
+  return (subject === "English" || subject === "Urdu") && hasChapterQuiz(className, subject);
 }
 
 // Chapter MCQ options are stored as "A):   text" (English) or "الف)   text" (Urdu); the quiz shows its own badge
@@ -66,6 +82,10 @@ export function generateLanguageQuiz(
   className: string,
   count: number = 10,
 ): QuizQuestion[] {
+  return generateChapterQuiz(subject, className, count);
+}
+
+export function generateChapterQuiz(subject: string, className: string, count: number = 10): QuizQuestion[] {
   const chapters = CHAPTER_LISTS[className]?.[subject];
   if (!chapters) return [];
 

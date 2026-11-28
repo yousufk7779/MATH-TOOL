@@ -27,7 +27,7 @@ export function quizSubjectsFor(className: string): { subject: string; label: st
   return QUIZ_MENU.filter((m) => {
     if (m.subject === "English" || m.subject === "Urdu") return hasLanguageQuiz(className, m.subject);
     if (m.subject === "Social Science")
-      return className === "Class 10" || className === "Class 9" || className === "Class 7";
+      return ["Class 7", "Class 8", "Class 9", "Class 10"].includes(className);
     return true;
   });
 }
