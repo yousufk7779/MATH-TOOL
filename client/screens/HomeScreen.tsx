@@ -85,6 +85,16 @@ function HomeScreen() {
 
             <View style={styles.buttonWrapper}>
               <ColorButton
+                testID="button-urdu"
+                title="URDU"
+                icon="📚"
+                colors={["#43CEA2", "#185A9D"]}
+                onPress={() => navigation.navigate("Class10Urdu")}
+              />
+            </View>
+
+            <View style={styles.buttonWrapper}>
+              <ColorButton
                 testID="button-science"
                 title="SCIENCE"
                 icon="🔬"

@@ -2,6 +2,7 @@ import { JiguuColors } from "@/constants/theme";
 import { c10EnglishTopics, C10_ENGLISH_GRADIENTS } from "./c10English";
 import { c9EnglishTopics, C9_ENGLISH_GRADIENTS } from "./c9English";
 import { c9UrduTopics, C9_URDU_GRADIENTS } from "./c9Urdu";
+import { c10UrduTopics, C10_URDU_GRADIENTS } from "./c10Urdu";
 
 export interface Chapter {
   id: string;
@@ -144,6 +145,8 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
   "Class 9 English": c9EnglishTopics(),
   // Class 9 Urdu (JKBOSE بہارستانِ اردو): Prose, Ghazals, Nazms, Grammar & Writing
   "Class 9 Urdu": c9UrduTopics(),
+  // Class 10 Urdu (JKBOSE بہارستانِ اردو): Prose, Ghazals, Qasida/Naat/Marsiya, Nazms/Rubaiyat/Qita, Grammar & Writing
+  "Class 10 Urdu": c10UrduTopics(),
   "Class 11 English": {
     Hornbill: [
       { id: "c11-eng-h1", number: 1, name: "The Portrait of a Lady", color: "#E91E63", marks: "Prose", section: "Prose" },
@@ -1306,6 +1309,8 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (C9_ENGLISH_GRADIENTS[chapterId]) return C9_ENGLISH_GRADIENTS[chapterId];
   // Class 9 Urdu: per-chapter gradients
   if (C9_URDU_GRADIENTS[chapterId]) return C9_URDU_GRADIENTS[chapterId];
+  // Class 10 Urdu: per-chapter gradients
+  if (C10_URDU_GRADIENTS[chapterId]) return C10_URDU_GRADIENTS[chapterId];
 
   // Targeted theme color replacement for Chemistry Chapter 2 and Math Chapter 7
   const cyanTargetedIds = [

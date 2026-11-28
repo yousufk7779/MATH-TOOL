@@ -4,6 +4,7 @@ import type { ChapterContent } from "./types";
 import { C10_ENGLISH } from "./c10English";
 import { C9_ENGLISH } from "./c9English";
 import { C9_URDU } from "./c9Urdu";
+import { C10_URDU } from "./c10Urdu";
 
 export const lazyChapterLoaders: Record<string, () => any> = {
   "c11-math-1": () => {
@@ -2647,6 +2648,14 @@ export const lazyChapterLoaders: Record<string, () => any> = {
       isHtmlView: true,
     };
   },
+
+  // Class 10 Urdu (JKBOSE بہارستانِ اردو، دسویں جماعت): placeholders until each chapter is written
+  ...Object.fromEntries(
+    C10_URDU.map((e) => [
+      e.id,
+      () => require("./content/c10-urdu-placeholder").buildC10UrduPlaceholder(e),
+    ]),
+  ),
 
   // Class 9 Urdu (JKBOSE بہارستانِ اردو): placeholders until each chapter is written
   ...Object.fromEntries(
