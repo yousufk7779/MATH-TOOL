@@ -464,16 +464,10 @@ export default function QuizScreen() {
           </ScrollView>
         </View>
 
-        {/* Bottom panel: fixed height, always reserved, so the feedback never pushes anything */}
-        <View style={[styles.bottomPanel, { height: isUrdu ? 160 : explanationQuiz ? 132 : 112 }]}>
-          {!showAnswer ? (
-            <View style={styles.tapHint}>
-              <ThemedText style={[styles.tapHintText, isUrdu && styles.urHint]}>
-                {isUrdu ? "👆 جو جواب صحیح لگے اُس پر ٹیپ کیجیے" : "👆 Tap the answer you think is right"}
-              </ThemedText>
-            </View>
-          ) : (
-            <>
+        {/* Bottom panel: appears only after an answer (feedback + Next). It takes room from the bottom of the
+            question area, which scrolls internally only if it no longer fits — the page itself never scrolls. */}
+        {showAnswer && (
+          <View style={styles.bottomPanel}>
               <View style={[styles.feedbackCard, lastAnswerCorrect ? styles.feedbackGood : styles.feedbackBad]}>
                 <ThemedText
                   style={[styles.feedbackText, isUrdu && styles.urFeedback]}
@@ -513,9 +507,8 @@ export default function QuizScreen() {
                   {!isLast && <Feather name={isUrdu ? "arrow-left" : "arrow-right"} size={20} color="#FFF" />}
                 </LinearGradient>
               </Pressable>
-            </>
-          )}
-        </View>
+          </View>
+        )}
       </View>
     );
   };
@@ -720,19 +713,8 @@ const styles = StyleSheet.create({
     minHeight: 0,
   },
   bottomPanel: {
-    height: 112,
-    justifyContent: "flex-end",
     gap: 8,
     paddingTop: Spacing.sm,
-  },
-  tapHint: {
-    flex: 1,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  tapHintText: {
-    color: JiguuColors.textSecondary,
-    fontSize: 14,
   },
   quizHeader: {
     flexDirection: "row",
@@ -902,7 +884,6 @@ const styles = StyleSheet.create({
     writingDirection: "rtl",
     ...urduTextBox(15, 33),
   },
-  urHint: { fontFamily: URDU_FONT, writingDirection: "rtl", textAlign: "center", ...urduTextBox(14, 30, 2.3, 0.55) },
   urFeedback: {
     fontFamily: URDU_FONT,
     writingDirection: "rtl",
