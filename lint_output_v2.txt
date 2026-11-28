@@ -1,4 +1,0 @@
-﻿
-> my-app@1.0.0 lint
-> npx expo lint
-
