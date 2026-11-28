@@ -1,7 +1,7 @@
 import React, { memo, useState, useCallback } from "react";
 import { StyleSheet, Pressable, View } from "react-native";
 import { lightImpact } from "@/utils/haptics";
-import { URDU_FONT } from "@/utils/urduFont";
+import { URDU_FONT, urduTextBox } from "@/utils/urduFont";
 import { Feather } from "@expo/vector-icons";
 import { LinearGradient } from "expo-linear-gradient";
 
@@ -177,8 +177,8 @@ const styles = StyleSheet.create({
   nameContainerCentered: { justifyContent: "center" },
   urduName: {
     fontFamily: URDU_FONT,
-    fontSize: 15,
-    lineHeight: 34,
+    // room inside the title for the tall Nastaliq ک (e.g. "کشمیر")
+    ...urduTextBox(15, 34, 1.95, 0.45),
     textTransform: "none",
     textAlign: "right",
     writingDirection: "rtl",

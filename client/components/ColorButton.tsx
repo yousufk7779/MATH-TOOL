@@ -1,7 +1,7 @@
 import React, { memo, useCallback, useState } from "react";
 import { StyleSheet, Pressable, ViewStyle, View } from "react-native";
 import { lightImpact } from "@/utils/haptics";
-import { URDU_FONT_BOLD } from "@/utils/urduFont";
+import { URDU_FONT_BOLD, urduTextBox } from "@/utils/urduFont";
 import { LinearGradient } from "expo-linear-gradient";
 
 import { ThemedText } from "@/components/ThemedText";
@@ -161,8 +161,8 @@ const styles = StyleSheet.create({
   labelCentered: { includeFontPadding: false, textAlignVertical: "center" },
   urduLabel: {
     fontFamily: URDU_FONT_BOLD,
-    fontSize: 17,
-    lineHeight: 36,
+    // room inside the label for the tall Nastaliq ک / ل
+    ...urduTextBox(17, 36, 1.9, 0.7),
     textTransform: "none",
     writingDirection: "rtl",
     includeFontPadding: false,

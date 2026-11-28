@@ -68,3 +68,24 @@ export function useUrduFonts(enabled = true): boolean {
   }, [enabled, ready]);
   return ready;
 }
+
+/**
+ * Text-box style for a native Urdu label that keeps every letter whole.
+ * In Noto Nastaliq the ک of "کیجیے" rises ~2.2× the font size above the baseline (bold ~2.4×),
+ * well past the font's 1.9× ascent, so a label sized only by lineHeight can cut the top of ک / ل.
+ * Padding is added inside the Text box itself so the full shape fits whatever clips it
+ * (the Text view or an overflow-hidden parent).
+ *   inkUp / inkDown: tallest ink above / below the baseline, in multiples of the font size.
+ */
+export function urduTextBox(fontSize: number, lineHeight: number, inkUp = 2.45, inkDown = 0.55) {
+  const leadingHalf = (lineHeight - 2.5 * fontSize) / 2; // line box = ascent 1.904 + descent 0.596
+  const ascent = 1.904 * fontSize + leadingHalf;
+  const descent = 0.596 * fontSize + leadingHalf;
+  return {
+    fontSize,
+    lineHeight,
+    paddingTop: Math.max(0, Math.ceil(inkUp * fontSize - ascent)) + 1,
+    paddingBottom: Math.max(0, Math.ceil(inkDown * fontSize - descent)) + 1,
+    includeFontPadding: false,
+  };
+}

@@ -21,6 +21,7 @@ import {
   getUrduFontUris,
   isUrduChapter,
   toUrduDigits,
+  urduTextBox,
   useUrduFonts,
 } from "@/utils/urduFont";
 import { LinearGradient } from "expo-linear-gradient";
@@ -229,10 +230,12 @@ interface TabButtonProps {
   onPress: () => void;
   gradient: string[];
   textStyle?: any;
+  /** Urdu (Nastaliq): fixed size, no auto-shrink (auto-fit shrinks tall Nastaliq labels to a few pixels). */
+  urdu?: boolean;
 }
 
 const TabButton = memo(
-  ({ title, isActive, onPress, gradient, textStyle }: TabButtonProps) => {
+  ({ title, isActive, onPress, gradient, textStyle, urdu }: TabButtonProps) => {
     const isGlossy =
       gradient[0] === "#FFA726" ||
       gradient[0] === "#7CFF00" ||
@@ -255,9 +258,9 @@ const TabButton = memo(
               <ThemedText
                 style={[styles.tabText, styles.tabTextActive, textStyle]}
                 numberOfLines={1}
-                adjustsFontSizeToFit
+                adjustsFontSizeToFit={!urdu}
                 minimumFontScale={0.75}
-                maxFontSizeMultiplier={1.12}
+                maxFontSizeMultiplier={urdu ? 1 : 1.12}
               >
                 {title}
               </ThemedText>
@@ -268,9 +271,9 @@ const TabButton = memo(
           <ThemedText
             style={[styles.tabText, textStyle]}
             numberOfLines={1}
-            adjustsFontSizeToFit
+            adjustsFontSizeToFit={!urdu}
             minimumFontScale={0.75}
-            maxFontSizeMultiplier={1.12}
+            maxFontSizeMultiplier={urdu ? 1 : 1.12}
           >
             {title}
           </ThemedText>
@@ -482,12 +485,15 @@ function SolutionScreen() {
     textAlign: "right" as const,
     lineHeight: 32,
   };
+  // Urdu main tabs (حوالہ / سوال و جواب / معروضی سوالات): as large as the narrowest label ("معروضی سوالات", ~6.1× the
+  // font size wide) allows in a third of the tab bar — about 14px on 360px-wide phones, 16–17px on wider ones.
+  const mainTabFont = Math.max(13, Math.min(17, Math.floor(((screenWidth - 24 - 16) / 3 - 16) / 6.1)));
   // English and Urdu chapters: strip Android font padding so tab labels sit exactly in the vertical centre
   const hwTitleStyle = {
     fontFamily: isUrdu ? URDU_FONT : "NotoSans_400Regular",
     color: "#fff",
     ...(isEnglishChapter || isUrdu ? { includeFontPadding: false, textAlignVertical: "center" as const } : {}),
-    ...(isUrdu ? { fontSize: 12, lineHeight: 26 } : {}),
+    ...(isUrdu ? urduTextBox(mainTabFont, Math.round(mainTabFont * 2), 1.2, 0.45) : {}),
   };
 
   const scaledBody = {
@@ -1276,13 +1282,14 @@ function SolutionScreen() {
       homeRoute={homeRoute}
     >
       <View style={styles.staticContainer}>
-        <View style={styles.tabContainer}>
+        <View style={[styles.tabContainer, isUrdu && { height: 48 }]}>
           <TabButton
             title={tab1Title}
             isActive={activeSection === "overview"}
             onPress={() => handleSectionChange("overview")}
             gradient={chapterGradient}
             textStyle={hwTitleStyle}
+            urdu={isUrdu}
           />
           {(hasExercises || chapterId.startsWith("c12-math-") || chapterId.startsWith("c11-math-")) && (
             <TabButton
@@ -1291,6 +1298,7 @@ function SolutionScreen() {
               onPress={() => handleSectionChange("exercises")}
               gradient={chapterGradient}
               textStyle={hwTitleStyle}
+            urdu={isUrdu}
             />
           )}
           {((chapterData?.mcqs && chapterData.mcqs.length > 0) || !isSeniorClass || chapterId.startsWith("c12-math-") || chapterId.startsWith("c11-math-")) && (
@@ -1300,12 +1308,13 @@ function SolutionScreen() {
               onPress={() => handleSectionChange("mcq")}
               gradient={chapterGradient}
               textStyle={hwTitleStyle}
+            urdu={isUrdu}
             />
           )}
         </View>
 
         {activeSection === "exercises" && exerciseParts.length > 1 && (
-          <View style={{ height: 42, marginBottom: Spacing.sm }}>
+          <View style={{ height: isUrdu ? 48 : 42, marginBottom: Spacing.sm }}>
             <View style={[styles.subTabRow, isUrdu && styles.rtlRow]}>
               {exerciseParts.map((part) => (
                 <SubTabButton
@@ -1379,7 +1388,7 @@ function SolutionScreen() {
                 );
               });
           return (
-            <View style={{ height: 42, marginBottom: Spacing.sm }}>
+            <View style={{ height: isUrdu ? 48 : 42, marginBottom: Spacing.sm }}>
               {useRow ? (
                 <View style={[styles.subTabRow, isUrdu && styles.rtlRow]}>{tabs}</View>
               ) : (
@@ -1540,15 +1549,13 @@ function SolutionScreen() {
                     retake: "Retake Quiz",
                     close: "Close & Review",
                   };
-              // Nastaliq needs a tall line; keeps each label vertically centred
+              // Nastaliq needs a tall line, plus room inside each label for the tall ک / ل of "کیجیے" / "لیجیے"
               const ur = (size: number, bold = false) =>
                 isUrdu
                   ? {
                       fontFamily: bold ? URDU_FONT_BOLD : URDU_FONT,
-                      fontSize: size,
-                      lineHeight: Math.round(size * 2.2),
+                      ...urduTextBox(size, Math.round(size * 2.2)),
                       writingDirection: "rtl" as const,
-                      includeFontPadding: false,
                       letterSpacing: 0,
                     }
                   : {};
@@ -1764,7 +1771,6 @@ function SolutionScreen() {
                         alignItems: "center",
                         justifyContent: "center",
                         gap: 8,
-                        ...(isUrdu ? { paddingTop: 8 } : {}),
                       }}
                     >
                       <Feather name="rotate-ccw" size={16} color="#FFFFFF" />
@@ -1774,7 +1780,6 @@ function SolutionScreen() {
                           fontFamily: "NotoSans_700Bold",
                           fontSize: 15,
                           ...ur(15, true),
-                          ...(isUrdu ? { lineHeight: 32 } : {}),
                         }}
                       >
                         {labels.retake}
@@ -1787,7 +1792,7 @@ function SolutionScreen() {
                     activeOpacity={0.7}
                     style={{
                       backgroundColor: "rgba(255, 255, 255, 0.08)",
-                      paddingVertical: 10,
+                      paddingVertical: isUrdu ? 3 : 10,
                       borderRadius: BorderRadius.md,
                       width: "100%",
                       alignItems: "center",
@@ -2340,8 +2345,8 @@ const styles = StyleSheet.create({
   // Urdu sub-tabs: fixed height with room for tall Nastaliq letters (گ، ک), label never shrinks
   // The ک of کیجیے rises ~2.2× the font size above the baseline: 42px + 4px top padding keeps its tip inside
   // the pill (overflow hidden) at normal and enlarged system font sizes.
-  urduSubTab: { height: 42, paddingTop: 4, paddingBottom: 0, paddingHorizontal: 16, justifyContent: "center" },
-  urduSubTabText: { fontSize: 13, lineHeight: 30, includeFontPadding: false, textAlignVertical: "center" },
+  urduSubTab: { minHeight: 44, paddingVertical: 0, paddingHorizontal: 16, justifyContent: "center" },
+  urduSubTabText: { ...urduTextBox(13, 30, 2.2, 0.6), textAlignVertical: "center" },
   subTabButton: {
     paddingVertical: 6,
     paddingHorizontal: 16,
