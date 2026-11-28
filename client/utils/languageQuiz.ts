@@ -1,0 +1,98 @@
+/**
+ * English and Urdu quizzes (Class 9 & 10), built offline from the MCQs already inside every chapter.
+ *
+ * Each quiz takes one random MCQ from each of `count` randomly chosen chapters, so every start or replay
+ * is different and, over a few plays, every chapter is covered. Options are shuffled and the correct
+ * answer letter is remapped to the new position. Everything is required from the app bundle — no network.
+ */
+import { lazyChapterLoaders } from "@/data/lazyChapterLoaders";
+import { C9_ENGLISH } from "@/data/c9English";
+import { C10_ENGLISH } from "@/data/c10English";
+import { C9_URDU } from "@/data/c9Urdu";
+import { C10_URDU } from "@/data/c10Urdu";
+import type { QuizQuestion } from "@/utils/quiz-engine";
+
+export type LanguageQuizSubject = "English" | "Urdu";
+
+const CHAPTER_LISTS: Record<string, Record<LanguageQuizSubject, { id: string; name: string }[]>> = {
+  "Class 9": { English: C9_ENGLISH, Urdu: C9_URDU },
+  "Class 10": { English: C10_ENGLISH, Urdu: C10_URDU },
+};
+
+/** true when this class has an English/Urdu chapter quiz */
+export function hasLanguageQuiz(className: string, subject: string): boolean {
+  return !!CHAPTER_LISTS[className]?.[subject as LanguageQuizSubject];
+}
+
+// Chapter MCQ options are stored as "A):   text" (English) or "الف)   text" (Urdu); the quiz shows its own badge
+const OPTION_LABEL = /^\s*(?:[A-Da-d]|الف|ب|ج|د)\)\s*:?\s*/;
+
+const shuffle = <T,>(arr: T[]): T[] => {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
+
+interface ChapterMcq {
+  id?: string;
+  question: string;
+  options: string[];
+  correctAnswer: string;
+  explanation?: string;
+}
+
+/** One chapter MCQ -> quiz question with shuffled options and the answer letter remapped */
+function toQuizQuestion(m: ChapterMcq, chapterId: string, chapterTitle: string, subject: string): QuizQuestion | null {
+  const correctOld = String(m.correctAnswer || "").trim().toUpperCase().charCodeAt(0) - 65;
+  if (!Array.isArray(m.options) || correctOld < 0 || correctOld >= m.options.length) return null;
+  const order = shuffle(m.options.map((_, i) => i));
+  return {
+    id: m.id || `${chapterId}-mcq`,
+    question: m.question,
+    options: order.map((i) => m.options[i].replace(OPTION_LABEL, "")),
+    correctAnswer: String.fromCharCode(65 + order.indexOf(correctOld)),
+    chapterId,
+    chapterTitle,
+    subject,
+    explanation: m.explanation,
+  };
+}
+
+export function generateLanguageQuiz(
+  subject: LanguageQuizSubject,
+  className: string,
+  count: number = 10,
+): QuizQuestion[] {
+  const chapters = CHAPTER_LISTS[className]?.[subject];
+  if (!chapters) return [];
+
+  // load each chapter's MCQs once (bundled content, synchronous require)
+  const pools = shuffle(chapters)
+    .map((ch) => {
+      try {
+        const loader = lazyChapterLoaders[ch.id];
+        const content = loader ? loader() : null;
+        const mcqs: ChapterMcq[] = Array.isArray(content?.mcqs) ? content.mcqs : [];
+        return { ch, mcqs: shuffle(mcqs) };
+      } catch {
+        return { ch, mcqs: [] as ChapterMcq[] };
+      }
+    })
+    .filter((p) => p.mcqs.length > 0);
+
+  // round-robin over the shuffled chapters: one question per chapter, then a second round if needed
+  const picked: QuizQuestion[] = [];
+  for (let round = 0; picked.length < count && pools.some((p) => p.mcqs.length > round); round++) {
+    for (const p of pools) {
+      if (picked.length >= count) break;
+      const m = p.mcqs[round];
+      if (!m) continue;
+      const q = toQuizQuestion(m, p.ch.id, p.ch.name, subject.toLowerCase());
+      if (q) picked.push(q);
+    }
+  }
+  return shuffle(picked);
+}

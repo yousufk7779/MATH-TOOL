@@ -19,6 +19,8 @@ export interface QuizQuestion {
   chapterId: string;
   chapterTitle: string;
   subject?: string;
+  /** short note shown after answering (English/Urdu chapter MCQs have one) */
+  explanation?: string;
 }
 
 const shuffleArray = <T>(array: T[]): T[] => {

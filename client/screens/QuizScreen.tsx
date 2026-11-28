@@ -24,6 +24,8 @@ import { generateQuizAsync, QuizQuestion } from "@/utils/quiz-engine";
 import { getHomeRoute } from "@/utils/navigation-utils";
 import { saveQuizResult } from "@/utils/quiz-storage";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
+import { generateLanguageQuiz, hasLanguageQuiz, LanguageQuizSubject } from "@/utils/languageQuiz";
+import { URDU_FONT, URDU_FONT_BOLD, toUrduDigits, urduTextBox, useUrduFonts } from "@/utils/urduFont";
 
 type QuizState = "menu" | "active" | "result";
 
@@ -36,7 +38,20 @@ const SUBJECT_THEME: Record<string, { colors: string[]; emoji: string }> = {
   Mathematics: { colors: JiguuColors.gradients.pink as string[], emoji: "🧮" },
   Science: { colors: JiguuColors.gradients.blue as string[], emoji: "🔬" },
   "Social Science": { colors: JiguuColors.gradients.purple as string[], emoji: "🌍" },
+  English: { colors: JiguuColors.gradients.green as string[], emoji: "📖" },
+  Urdu: { colors: JiguuColors.gradients.teal as string[], emoji: "✒️" },
 };
+// Urdu quiz: option letters, praise and result-card words (same tiers as RESULT_TIERS below)
+const URDU_LETTERS = ["الف", "ب", "ج", "د"];
+const URDU_PRAISE = ["شاباش!", "بہت خوب!", "زبردست!", "عمدہ!", "کمال کر دیا!"];
+const URDU_TIER_TEXT = [
+  { title: "شاندار کارکردگی!", message: "بہت خوب! آپ نے یہ مضمون پوری مہارت سے سیکھ لیا ہے۔ ✨" },
+  { title: "بہت عمدہ!", message: "آپ کی سمجھ مضبوط ہے۔ تھوڑی سی مشق اور، تو پورے نمبر آپ کے ہوں گے۔" },
+  { title: "اچھی کوشش!", message: "آپ صحیح راستے پر ہیں۔ مشکل سوالوں کو دُہرا کر پھر کوشش کیجیے۔" },
+  { title: "مشق جاری رکھیے!", message: "ہر کوشش آپ کو مضبوط بناتی ہے۔ سبق دوبارہ پڑھیے اور پھر کھیلیے۔" },
+];
+// Nastaliq ک / گ at the start of right-aligned text reaches past the box edge: no-break spaces give it room
+const edgeSafe = (t: string) => (/^[کگ]/.test(t) ? "\u00A0\u00A0\u00A0\u00A0" + t : t);
 const PRAISE = ["Great work!", "Well done!", "Excellent!", "Super!", "Brilliant!", "Nicely done!"];
 // Result card: first tier whose `min` the percentage reaches
 const RESULT_TIERS = [
@@ -101,6 +116,10 @@ export default function QuizScreen() {
   const [quizSubject, setQuizSubject] = useState("Mathematics");
   const [answers, setAnswers] = useState<boolean[]>([]);
   const [praise, setPraise] = useState(PRAISE[0]);
+  // English/Urdu quizzes come from chapter MCQs (with explanations); Urdu is right-to-left Nastaliq
+  const isUrdu = quizSubject === "Urdu";
+  const explanationQuiz = quizSubject === "English" || quizSubject === "Urdu";
+  useUrduFonts(isUrdu);
   // question/options area: scrolls only if its content is taller than the space it has
   const midScrollRef = useRef<any>(null);
   const [midBoxH, setMidBoxH] = useState(0);
@@ -126,11 +145,11 @@ export default function QuizScreen() {
 
       setLoading(true);
       try {
-        const newQuestions = await generateQuizAsync(
-          10,
-          subject,
-          className || "Class 10",
-        ); // Generate 10 random questions
+        // 10 random questions: English/Urdu from every chapter's MCQs, others from the subject quiz banks
+        const newQuestions =
+          subject === "English" || subject === "Urdu"
+            ? generateLanguageQuiz(subject as LanguageQuizSubject, className || "Class 10", 10)
+            : await generateQuizAsync(10, subject, className || "Class 10");
         if (newQuestions.length === 0) {
           Alert.alert("Error", "No questions available to generate a quiz.");
           return;
@@ -169,7 +188,8 @@ export default function QuizScreen() {
     setAnswers((a) => [...a, isCorrect]);
     if (isCorrect) {
       setScore((s) => s + 1);
-      setPraise(PRAISE[Math.floor(Math.random() * PRAISE.length)]);
+      const list = isUrdu ? URDU_PRAISE : PRAISE;
+      setPraise(list[Math.floor(Math.random() * list.length)]);
     }
   };
 
@@ -256,6 +276,32 @@ export default function QuizScreen() {
             </LinearGradient>
           </Pressable>
         )}
+
+        {/* Class 9 & 10: English and Urdu quizzes from all chapters */}
+        {hasLanguageQuiz(className || "Class 10", "English") && (
+          <Pressable style={styles.subjectButton} onPress={() => startQuiz("English")}>
+            <LinearGradient
+              colors={JiguuColors.gradients.green as any}
+              start={{ x: 0, y: 0 }}
+              end={{ x: 1, y: 0 }}
+              style={styles.startButton}
+            >
+              <ThemedText style={styles.startButtonText}>English Quiz</ThemedText>
+            </LinearGradient>
+          </Pressable>
+        )}
+        {hasLanguageQuiz(className || "Class 10", "Urdu") && (
+          <Pressable style={styles.subjectButton} onPress={() => startQuiz("Urdu")}>
+            <LinearGradient
+              colors={JiguuColors.gradients.teal as any}
+              start={{ x: 0, y: 0 }}
+              end={{ x: 1, y: 0 }}
+              style={styles.startButton}
+            >
+              <ThemedText style={styles.startButtonText}>Urdu Quiz</ThemedText>
+            </LinearGradient>
+          </Pressable>
+        )}
       </View>
     </View>
   );
@@ -268,27 +314,49 @@ export default function QuizScreen() {
     const correctIdx = correctLetter.charCodeAt(0) - 65;
     const lastAnswerCorrect = showAnswer && selectedIndex === correctIdx;
     const isLast = currentQuestionIndex === questions.length - 1;
-    const explanation = (question as QuizQuestion & { explanation?: string }).explanation?.trim();
+    const explanation = question.explanation ? plainText(question.explanation) : "";
+    const letterOf = (i: number) => (isUrdu ? URDU_LETTERS[i] || "" : String.fromCharCode(65 + i));
     const correctText =
       correctIdx >= 0 && correctIdx < question.options.length
-        ? `${String.fromCharCode(65 + correctIdx)}. ${plainText(stripOptionLabel(question.options[correctIdx]))}`
+        ? `${letterOf(correctIdx)}${isUrdu ? ")" : "."} ${plainText(stripOptionLabel(question.options[correctIdx]))}`
         : "";
     const middleScrolls = midContentH > midBoxH + 1;
+    const num = (n: number) => (isUrdu ? toUrduDigits(n) : String(n));
+
+    // feedback line: verdict + the chapter's explanation (or the correct answer when there is none)
+    const verdict = lastAnswerCorrect
+      ? isUrdu
+        ? `✅ درست! ${praise} `
+        : `✅ Correct! ${praise} `
+      : isUrdu
+        ? "❌ غلط! "
+        : "❌ Not quite! ";
+    const detail = explanation
+      ? lastAnswerCorrect
+        ? explanation
+        : `${isUrdu ? "صحیح جواب" : "Answer"}: ${correctText}${isUrdu ? "۔ " : ". "}${explanation}`
+      : lastAnswerCorrect
+        ? isUrdu
+          ? "یوں ہی آگے بڑھیے! 🚀"
+          : "Keep going! 🚀"
+        : `${isUrdu ? "صحیح جواب" : "Answer"}: ${correctText}`;
 
     return (
       // Fixed, non-scrolling screen: top bar + progress stay put, the bottom panel's height is reserved,
       // and only the question/options area can scroll — and only if a question is too long to fit.
       <View style={styles.quizScreen} key={currentQuestionIndex}>
         {/* Top bar: question count, stars earned, quit */}
-        <View style={styles.quizHeader}>
+        <View style={[styles.quizHeader, isUrdu && styles.rowReverse]}>
           <View style={[styles.chip, { borderColor: theme.colors[0] }]}>
-            <ThemedText style={styles.chipText}>
-              {theme.emoji} Question {currentQuestionIndex + 1} of {questions.length}
+            <ThemedText style={[styles.chipText, isUrdu && styles.urChip]}>
+              {isUrdu
+                ? `${theme.emoji} سوال ${num(currentQuestionIndex + 1)} / ${num(questions.length)}`
+                : `${theme.emoji} Question ${currentQuestionIndex + 1} of ${questions.length}`}
             </ThemedText>
           </View>
-          <View style={styles.headerRight}>
+          <View style={[styles.headerRight, isUrdu && styles.rowReverse]}>
             <View style={[styles.chip, styles.starChip]}>
-              <ThemedText style={styles.chipText}>⭐ {score}</ThemedText>
+              <ThemedText style={styles.chipText}>⭐ {num(score)}</ThemedText>
             </View>
             <Pressable onPress={handleQuitQuiz} style={styles.quitButton} hitSlop={8}>
               <Feather name="x-circle" size={24} color={JiguuColors.textSecondary} />
@@ -297,7 +365,7 @@ export default function QuizScreen() {
         </View>
 
         {/* Progress: one segment per question — green right, red wrong, subject colour now */}
-        <View style={styles.progressRow}>
+        <View style={[styles.progressRow, isUrdu && styles.rowReverse]}>
           {questions.map((_, i) => {
             const done = i < answers.length;
             const bg = done
@@ -328,14 +396,17 @@ export default function QuizScreen() {
               style={styles.questionFrame}
             >
               <View style={styles.questionCard}>
-                <ParsedText style={styles.questionText}>{question.question}</ParsedText>
+                {isUrdu ? (
+                  <ThemedText style={styles.urQuestion}>{edgeSafe(plainText(question.question))}</ThemedText>
+                ) : (
+                  <ParsedText style={styles.questionText}>{question.question}</ParsedText>
+                )}
               </View>
             </LinearGradient>
 
             {/* Options: letter badge + text; after answering, green = correct, red = the wrong pick */}
             <View style={styles.optionsContainer}>
               {question.options.map((option, index) => {
-                const letter = String.fromCharCode(65 + index);
                 const isSelected = selectedIndex === index;
                 const isCorrect = index === correctIdx;
                 const state = !showAnswer
@@ -353,6 +424,7 @@ export default function QuizScreen() {
                     key={index}
                     style={({ pressed }) => [
                       styles.optionButton,
+                      isUrdu && styles.rowReverse,
                       state === "correct" && styles.optionCorrect,
                       state === "wrong" && styles.optionWrong,
                       state === "dim" && styles.optionDim,
@@ -361,25 +433,29 @@ export default function QuizScreen() {
                     onPress={() => handleOptionSelect(index)}
                     disabled={showAnswer}
                   >
-                    <View style={[styles.letterBadge, { backgroundColor: badgeColor }]}>
+                    <View style={[styles.letterBadge, isUrdu && styles.letterBadgeRtl, { backgroundColor: badgeColor }]}>
                       {state === "correct" ? (
                         <Feather name="check" size={15} color="#FFF" />
                       ) : state === "wrong" ? (
                         <Feather name="x" size={15} color="#FFF" />
                       ) : (
-                        <ThemedText style={styles.letterText}>{letter}</ThemedText>
+                        <ThemedText style={[styles.letterText, isUrdu && styles.urLetter]}>{letterOf(index)}</ThemedText>
                       )}
                     </View>
                     <View style={styles.optionTextWrap}>
-                      <ParsedText
-                        style={styles.optionText}
-                        tagsStyles={{
-                          div: { margin: 0, padding: 0, color: JiguuColors.textPrimary },
-                          span: { margin: 0, padding: 0, color: JiguuColors.textPrimary },
-                        }}
-                      >
-                        {stripOptionLabel(option)}
-                      </ParsedText>
+                      {isUrdu ? (
+                        <ThemedText style={styles.urOption}>{edgeSafe(plainText(stripOptionLabel(option)))}</ThemedText>
+                      ) : (
+                        <ParsedText
+                          style={styles.optionText}
+                          tagsStyles={{
+                            div: { margin: 0, padding: 0, color: JiguuColors.textPrimary },
+                            span: { margin: 0, padding: 0, color: JiguuColors.textPrimary },
+                          }}
+                        >
+                          {stripOptionLabel(option)}
+                        </ParsedText>
+                      )}
                     </View>
                   </Pressable>
                 );
@@ -389,23 +465,30 @@ export default function QuizScreen() {
         </View>
 
         {/* Bottom panel: fixed height, always reserved, so the feedback never pushes anything */}
-        <View style={styles.bottomPanel}>
+        <View style={[styles.bottomPanel, { height: isUrdu ? 160 : explanationQuiz ? 132 : 112 }]}>
           {!showAnswer ? (
             <View style={styles.tapHint}>
-              <ThemedText style={styles.tapHintText}>👆 Tap the answer you think is right</ThemedText>
+              <ThemedText style={[styles.tapHintText, isUrdu && styles.urHint]}>
+                {isUrdu ? "👆 جو جواب صحیح لگے اُس پر ٹیپ کیجیے" : "👆 Tap the answer you think is right"}
+              </ThemedText>
             </View>
           ) : (
             <>
               <View style={[styles.feedbackCard, lastAnswerCorrect ? styles.feedbackGood : styles.feedbackBad]}>
-                <ThemedText style={styles.feedbackText} numberOfLines={2}>
-                  <ThemedText style={[styles.feedbackTitle, { color: lastAnswerCorrect ? QUIZ_GREEN : QUIZ_RED }]}>
-                    {lastAnswerCorrect ? `✅ Correct! ${praise} ` : "❌ Not quite! "}
+                <ThemedText
+                  style={[styles.feedbackText, isUrdu && styles.urFeedback]}
+                  numberOfLines={isUrdu ? 2 : explanationQuiz ? 3 : 2}
+                >
+                  <ThemedText
+                    style={[
+                      styles.feedbackTitle,
+                      isUrdu && styles.urFeedbackTitle,
+                      { color: lastAnswerCorrect ? QUIZ_GREEN : QUIZ_RED },
+                    ]}
+                  >
+                    {verdict}
                   </ThemedText>
-                  {explanation
-                    ? plainText(explanation)
-                    : lastAnswerCorrect
-                      ? "Keep going! 🚀"
-                      : `Answer: ${correctText}`}
+                  {detail}
                 </ThemedText>
               </View>
               <Pressable
@@ -416,10 +499,18 @@ export default function QuizScreen() {
                   colors={theme.colors as any}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 0 }}
-                  style={styles.nextButton}
+                  style={[styles.nextButton, isUrdu && styles.nextButtonUr]}
                 >
-                  <ThemedText style={styles.nextText}>{isLast ? "See Result 🏁" : "Next Question"}</ThemedText>
-                  {!isLast && <Feather name="arrow-right" size={20} color="#FFF" />}
+                  <ThemedText style={[styles.nextText, isUrdu && styles.urNext]} numberOfLines={1}>
+                    {isLast
+                      ? isUrdu
+                        ? "نتیجہ دیکھیں 🏁"
+                        : "See Result 🏁"
+                      : isUrdu
+                        ? "اگلا سوال"
+                        : "Next Question"}
+                  </ThemedText>
+                  {!isLast && <Feather name={isUrdu ? "arrow-left" : "arrow-right"} size={20} color="#FFF" />}
                 </LinearGradient>
               </Pressable>
             </>
@@ -444,7 +535,11 @@ export default function QuizScreen() {
     const percentage = Math.round((score / total) * 100);
     const wrong = questions.length - score;
     const theme = SUBJECT_THEME[quizSubject] || SUBJECT_THEME.Mathematics;
-    const tier = RESULT_TIERS.find((t) => percentage >= t.min) || RESULT_TIERS[RESULT_TIERS.length - 1];
+    const tierIdx = Math.max(0, RESULT_TIERS.findIndex((t) => percentage >= t.min));
+    const tier = RESULT_TIERS[tierIdx];
+    const words = isUrdu ? URDU_TIER_TEXT[tierIdx] : tier;
+    const num = (n: number) => (isUrdu ? toUrduDigits(n) : String(n));
+    const pct = isUrdu ? `${toUrduDigits(percentage)}٪` : `${percentage}%`;
 
     return (
       <Modal transparent visible={viewState === "result"} animationType="fade" onRequestClose={resetQuiz}>
@@ -460,32 +555,40 @@ export default function QuizScreen() {
               <View style={[styles.resultEmojiBadge, { borderColor: tier.color, backgroundColor: tier.color + "26" }]}>
                 <ThemedText style={styles.resultEmoji}>{tier.emoji}</ThemedText>
               </View>
-              <ThemedText style={[styles.resultTitle, { color: tier.color }]}>{tier.title}</ThemedText>
-              <ThemedText style={styles.resultMessage}>{tier.message}</ThemedText>
+              <ThemedText style={[styles.resultTitle, isUrdu && styles.urResultTitle, { color: tier.color }]}>
+                {words.title}
+              </ThemedText>
+              <ThemedText style={[styles.resultMessage, isUrdu && styles.urResultMessage]}>{words.message}</ThemedText>
 
               {/* Score ring */}
               <View style={[styles.scoreRing, { borderColor: tier.color }]}>
-                <ThemedText style={styles.scoreRingPct}>{percentage}%</ThemedText>
+                <ThemedText style={styles.scoreRingPct}>{pct}</ThemedText>
                 <ThemedText style={styles.scoreRingSub}>
-                  {score} / {questions.length}
+                  {num(score)} / {num(questions.length)}
                 </ThemedText>
               </View>
 
-              {/* Stats */}
-              <View style={styles.statsRow}>
+              {/* Stats (right to left for Urdu) */}
+              <View style={[styles.statsRow, isUrdu && styles.rowReverse]}>
                 <View style={styles.statBox}>
-                  <ThemedText style={[styles.statValue, { color: QUIZ_GREEN }]}>✓ {score}</ThemedText>
-                  <ThemedText style={styles.statLabel}>Correct</ThemedText>
+                  <ThemedText style={[styles.statValue, { color: QUIZ_GREEN }]}>✓ {num(score)}</ThemedText>
+                  <ThemedText style={[styles.statLabel, isUrdu && styles.urStatLabel]}>
+                    {isUrdu ? "درست" : "Correct"}
+                  </ThemedText>
                 </View>
                 <View style={styles.statDivider} />
                 <View style={styles.statBox}>
-                  <ThemedText style={[styles.statValue, { color: QUIZ_RED }]}>✗ {wrong}</ThemedText>
-                  <ThemedText style={styles.statLabel}>Wrong</ThemedText>
+                  <ThemedText style={[styles.statValue, { color: QUIZ_RED }]}>✗ {num(wrong)}</ThemedText>
+                  <ThemedText style={[styles.statLabel, isUrdu && styles.urStatLabel]}>
+                    {isUrdu ? "غلط" : "Wrong"}
+                  </ThemedText>
                 </View>
                 <View style={styles.statDivider} />
                 <View style={styles.statBox}>
-                  <ThemedText style={[styles.statValue, { color: tier.color }]}>{percentage}%</ThemedText>
-                  <ThemedText style={styles.statLabel}>Accuracy</ThemedText>
+                  <ThemedText style={[styles.statValue, { color: tier.color }]}>{pct}</ThemedText>
+                  <ThemedText style={[styles.statLabel, isUrdu && styles.urStatLabel]}>
+                    {isUrdu ? "درستی" : "Accuracy"}
+                  </ThemedText>
                 </View>
               </View>
 
@@ -497,17 +600,21 @@ export default function QuizScreen() {
                   colors={theme.colors as any}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 0 }}
-                  style={styles.resultPrimary}
+                  style={[styles.resultPrimary, isUrdu && styles.resultPrimaryUr]}
                 >
                   <Feather name="refresh-cw" size={18} color="#FFF" />
-                  <ThemedText style={styles.resultPrimaryText}>Play Again</ThemedText>
+                  <ThemedText style={[styles.resultPrimaryText, isUrdu && styles.urButtonText]} numberOfLines={1}>
+                    {isUrdu ? "دوبارہ کھیلیں" : "Play Again"}
+                  </ThemedText>
                 </LinearGradient>
               </Pressable>
               <Pressable
                 style={({ pressed }) => [styles.resultSecondary, pressed && { opacity: 0.8 }]}
                 onPress={resetQuiz}
               >
-                <ThemedText style={styles.resultSecondaryText}>Choose Another Subject</ThemedText>
+                <ThemedText style={[styles.resultSecondaryText, isUrdu && styles.urButtonText]} numberOfLines={1}>
+                  {isUrdu ? "دوسرا مضمون منتخب کیجیے" : "Choose Another Subject"}
+                </ThemedText>
               </Pressable>
             </View>
           </LinearGradient>
@@ -776,6 +883,40 @@ const styles = StyleSheet.create({
     fontSize: 17,
     fontFamily: "NotoSans_700Bold",
   },
+  // Urdu quiz (right to left, Nastaliq): each label keeps room for tall strokes (ک / ل)
+  rowReverse: { flexDirection: "row-reverse" },
+  letterBadgeRtl: { marginRight: 0, marginLeft: 12 },
+  urChip: { fontFamily: URDU_FONT, writingDirection: "rtl", ...urduTextBox(13, 26, 1.3, 0.5) },
+  urLetter: { fontFamily: URDU_FONT_BOLD, fontSize: 12, lineHeight: 28, includeFontPadding: false, textAlign: "center" },
+  urQuestion: {
+    fontFamily: URDU_FONT_BOLD,
+    color: "#FFFFFF",
+    textAlign: "right",
+    writingDirection: "rtl",
+    ...urduTextBox(17, 38),
+  },
+  urOption: {
+    fontFamily: URDU_FONT,
+    color: JiguuColors.textPrimary,
+    textAlign: "right",
+    writingDirection: "rtl",
+    ...urduTextBox(15, 33),
+  },
+  urHint: { fontFamily: URDU_FONT, writingDirection: "rtl", textAlign: "center", ...urduTextBox(14, 30, 2.3, 0.55) },
+  urFeedback: {
+    fontFamily: URDU_FONT,
+    writingDirection: "rtl",
+    textAlign: "right",
+    ...urduTextBox(14, 30, 2.3, 0.55),
+  },
+  urFeedbackTitle: { fontFamily: URDU_FONT_BOLD },
+  nextButtonUr: { height: 52, flexDirection: "row-reverse" },
+  urNext: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(16, 32, 2.3, 0.55) },
+  urResultTitle: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(20, 42) },
+  urResultMessage: { fontFamily: URDU_FONT, writingDirection: "rtl", ...urduTextBox(14, 30, 2.3, 0.55) },
+  urStatLabel: { fontFamily: URDU_FONT, writingDirection: "rtl", ...urduTextBox(13, 28, 1.5, 0.5) },
+  resultPrimaryUr: { paddingVertical: 0, height: 54, flexDirection: "row-reverse" },
+  urButtonText: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(15, 32) },
   // Result card
   modalOverlay: {
     flex: 1,
