@@ -1745,7 +1745,8 @@ function SolutionScreen() {
                     activeOpacity={0.8}
                     style={{
                       width: "100%",
-                      height: 46,
+                      // Urdu: taller button so the tall ک of "کیجیے" is not cut by overflow hidden
+                      height: isUrdu ? 54 : 46,
                       borderRadius: BorderRadius.md,
                       overflow: "hidden",
                       marginBottom: Spacing.sm,
@@ -1763,6 +1764,7 @@ function SolutionScreen() {
                         alignItems: "center",
                         justifyContent: "center",
                         gap: 8,
+                        ...(isUrdu ? { paddingTop: 8 } : {}),
                       }}
                     >
                       <Feather name="rotate-ccw" size={16} color="#FFFFFF" />
@@ -1846,6 +1848,8 @@ const MathWebView = memo(
           body[lang="ur"] .rev { text-align: justify !important; text-align-last: right !important; line-height: 2.5 !important; }
           body[lang="ur"] .pt { line-height: 2.5 !important; }
           body[lang="ur"] .dt th, body[lang="ur"] .dt td { font-size: 14px !important; line-height: 2.35 !important; padding: 7px 9px !important; }
+          /* the table wrapper scrolls (clips); a little top room keeps the tall ک / گ of header cells whole */
+          body[lang="ur"] .tbl-wrap { padding-top: 6px !important; }
           body[lang="ur"] .box-t { text-align: center !important; }
           body[lang="ur"] .q-card { border-color: rgba(var(--ac-rgb, 255, 255, 255), 0.35) !important; padding: 14px 16px !important; }
           body[lang="ur"] .q-title { font-size: 16.5px !important; line-height: 2.3 !important; color: var(--ac, #FFFFFF) !important; }
@@ -2334,7 +2338,9 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   // Urdu sub-tabs: fixed height with room for tall Nastaliq letters (گ، ک), label never shrinks
-  urduSubTab: { height: 38, paddingVertical: 0, paddingHorizontal: 16, justifyContent: "center" },
+  // The ک of کیجیے rises ~2.2× the font size above the baseline: 42px + 4px top padding keeps its tip inside
+  // the pill (overflow hidden) at normal and enlarged system font sizes.
+  urduSubTab: { height: 42, paddingTop: 4, paddingBottom: 0, paddingHorizontal: 16, justifyContent: "center" },
   urduSubTabText: { fontSize: 13, lineHeight: 30, includeFontPadding: false, textAlignVertical: "center" },
   subTabButton: {
     paddingVertical: 6,
