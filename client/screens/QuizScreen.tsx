@@ -6,6 +6,9 @@ import {
   Pressable,
   Alert,
   Modal,
+  Animated,
+  Easing,
+  useWindowDimensions,
 } from "react-native";
 import { useNavigation, useRoute, RouteProp } from "@react-navigation/native";
 import { Feather } from "@expo/vector-icons";
@@ -41,10 +44,19 @@ const SUBJECT_THEME: Record<string, { colors: string[]; emoji: string }> = {
   English: { colors: JiguuColors.gradients.green as string[], emoji: "📖" },
   Urdu: { colors: JiguuColors.gradients.teal as string[], emoji: "✒️" },
 };
+// Quiz menu, top to bottom (filtered per class in the screen)
+const QUIZ_MENU: { subject: string; label: string }[] = [
+  { subject: "English", label: "English Quiz" },
+  { subject: "Mathematics", label: "Maths Quiz" },
+  { subject: "Urdu", label: "Urdu Quiz" },
+  { subject: "Science", label: "Science Quiz" },
+  { subject: "Social Science", label: "Social Science Quiz" },
+];
 // Urdu quiz: option letters, praise and result-card words (same tiers as RESULT_TIERS below)
 const URDU_LETTERS = ["الف", "ب", "ج", "د"];
 const URDU_PRAISE = ["شاباش!", "بہت خوب!", "زبردست!", "عمدہ!", "کمال کر دیا!"];
 const URDU_TIER_TEXT = [
+  { title: "سو فیصد! کمال!", message: "ہر جواب درست — بے مثال! آپ سچے چیمپئن ہیں! 🏆" },
   { title: "شاندار کارکردگی!", message: "بہت خوب! آپ نے یہ مضمون پوری مہارت سے سیکھ لیا ہے۔ ✨" },
   { title: "بہت عمدہ!", message: "آپ کی سمجھ مضبوط ہے۔ تھوڑی سی مشق اور، تو پورے نمبر آپ کے ہوں گے۔" },
   { title: "اچھی کوشش!", message: "آپ صحیح راستے پر ہیں۔ مشکل سوالوں کو دُہرا کر پھر کوشش کیجیے۔" },
@@ -55,6 +67,14 @@ const edgeSafe = (t: string) => (/^[کگ]/.test(t) ? "\u00A0\u00A0\u00A0\u00A0" 
 const PRAISE = ["Great work!", "Well done!", "Excellent!", "Super!", "Brilliant!", "Nicely done!"];
 // Result card: first tier whose `min` the percentage reaches
 const RESULT_TIERS = [
+  {
+    min: 100,
+    emoji: "🥳",
+    title: "Perfect Score!",
+    message: "Every answer right — flawless! You're a true champion! 🏆",
+    color: "#FFD700",
+    confetti: "🎉 🎊 🥳 🎊 🎉",
+  },
   {
     min: 90,
     emoji: "🏆",
@@ -100,6 +120,66 @@ const plainText = (s: string) =>
     .trim();
 // The bank stores options as "(A) Oxygen"; the letter is shown in its own badge, so drop it from the text
 const stripOptionLabel = (s: string) => s.replace(/^\s*\(?[A-Da-d]\)\s*/, "");
+
+// 100% celebration: party-popper emoji falling over the result card once (~3–4 s). React Native Animated
+// + the phone's emoji font only — fully offline, nothing loaded from anywhere.
+const CONFETTI_PIECES = ["🎉", "🎊", "✨", "⭐", "🎈", "🥳"];
+const ConfettiRain = memo(function ConfettiRain() {
+  const { width, height } = useWindowDimensions();
+  const pieces = useRef(
+    Array.from({ length: 28 }, (_, i) => ({
+      emoji: CONFETTI_PIECES[i % CONFETTI_PIECES.length],
+      x: Math.random() * Math.max(width - 30, 1),
+      size: 18 + Math.random() * 14,
+      delay: Math.random() * 900,
+      duration: 2400 + Math.random() * 1400,
+      turns: (Math.random() < 0.5 ? -1 : 1) * (0.5 + Math.random()),
+      fall: new Animated.Value(0),
+    })),
+  ).current;
+
+  useEffect(() => {
+    const anims = pieces.map((p) =>
+      Animated.timing(p.fall, {
+        toValue: 1,
+        duration: p.duration,
+        delay: p.delay,
+        easing: Easing.in(Easing.quad),
+        useNativeDriver: true,
+      }),
+    );
+    Animated.parallel(anims).start();
+    return () => anims.forEach((a) => a.stop());
+  }, [pieces]);
+
+  return (
+    <View pointerEvents="none" style={StyleSheet.absoluteFill}>
+      {pieces.map((p, i) => (
+        <Animated.Text
+          key={i}
+          style={{
+            position: "absolute",
+            left: p.x,
+            top: -40,
+            fontSize: p.size,
+            opacity: p.fall.interpolate({ inputRange: [0, 0.85, 1], outputRange: [1, 1, 0] }),
+            transform: [
+              { translateY: p.fall.interpolate({ inputRange: [0, 1], outputRange: [0, height + 60] }) },
+              {
+                rotate: p.fall.interpolate({
+                  inputRange: [0, 1],
+                  outputRange: ["0deg", `${Math.round(p.turns * 360)}deg`],
+                }),
+              },
+            ],
+          }}
+        >
+          {p.emoji}
+        </Animated.Text>
+      ))}
+    </View>
+  );
+});
 
 export default function QuizScreen() {
   const navigation = useNavigation();
@@ -223,85 +303,33 @@ export default function QuizScreen() {
     );
   };
 
+  // Subjects top to bottom: English, Mathematics, Urdu, Science, Social Science — each only where the class has it
+  const menuSubjects = QUIZ_MENU.filter((m) => {
+    const cls = className || "Class 10";
+    if (m.subject === "English" || m.subject === "Urdu") return hasLanguageQuiz(cls, m.subject);
+    if (m.subject === "Social Science") return cls === "Class 10" || cls === "Class 9" || cls === "Class 7";
+    return true;
+  });
+
   const renderMenu = () => (
     <View style={styles.menuContainer}>
       <View style={styles.menuHeader}>
         <ThemedText style={styles.subtitle}>Practice Quiz</ThemedText>
-        <ThemedText style={styles.subtitle}></ThemedText>
       </View>
 
       <View style={styles.subjectButtonsContainer}>
-        <Pressable
-          style={styles.subjectButton}
-          onPress={() => startQuiz("Mathematics")}
-        >
-          <LinearGradient
-            colors={JiguuColors.gradients.pink as any}
-            start={{ x: 0, y: 0 }}
-            end={{ x: 1, y: 0 }}
-            style={styles.startButton}
-          >
-            <ThemedText style={styles.startButtonText}>Maths Quiz</ThemedText>
-          </LinearGradient>
-        </Pressable>
-
-        <Pressable
-          style={styles.subjectButton}
-          onPress={() => startQuiz("Science")}
-        >
-          <LinearGradient
-            colors={JiguuColors.gradients.blue as any}
-            start={{ x: 0, y: 0 }}
-            end={{ x: 1, y: 0 }}
-            style={styles.startButton}
-          >
-            <ThemedText style={styles.startButtonText}>Science Quiz</ThemedText>
-          </LinearGradient>
-        </Pressable>
-
-        {(!className || className === "Class 10" || className === "Class 9" || className === "Class 7") && (
-          <Pressable
-            style={styles.subjectButton}
-            onPress={() => startQuiz("Social Science")}
-          >
+        {menuSubjects.map((m) => (
+          <Pressable key={m.subject} style={styles.subjectButton} onPress={() => startQuiz(m.subject)}>
             <LinearGradient
-              colors={JiguuColors.gradients.purple as any}
+              colors={SUBJECT_THEME[m.subject].colors as any}
               start={{ x: 0, y: 0 }}
               end={{ x: 1, y: 0 }}
               style={styles.startButton}
             >
-              <ThemedText style={styles.startButtonText}>
-                Social Science Quiz
-              </ThemedText>
+              <ThemedText style={styles.startButtonText}>{m.label}</ThemedText>
             </LinearGradient>
           </Pressable>
-        )}
-
-        {/* Class 9 & 10: English and Urdu quizzes from all chapters */}
-        {hasLanguageQuiz(className || "Class 10", "English") && (
-          <Pressable style={styles.subjectButton} onPress={() => startQuiz("English")}>
-            <LinearGradient
-              colors={JiguuColors.gradients.green as any}
-              start={{ x: 0, y: 0 }}
-              end={{ x: 1, y: 0 }}
-              style={styles.startButton}
-            >
-              <ThemedText style={styles.startButtonText}>English Quiz</ThemedText>
-            </LinearGradient>
-          </Pressable>
-        )}
-        {hasLanguageQuiz(className || "Class 10", "Urdu") && (
-          <Pressable style={styles.subjectButton} onPress={() => startQuiz("Urdu")}>
-            <LinearGradient
-              colors={JiguuColors.gradients.teal as any}
-              start={{ x: 0, y: 0 }}
-              end={{ x: 1, y: 0 }}
-              style={styles.startButton}
-            >
-              <ThemedText style={styles.startButtonText}>Urdu Quiz</ThemedText>
-            </LinearGradient>
-          </Pressable>
-        )}
+        ))}
       </View>
     </View>
   );
@@ -529,6 +557,7 @@ export default function QuizScreen() {
     const wrong = questions.length - score;
     const theme = SUBJECT_THEME[quizSubject] || SUBJECT_THEME.Mathematics;
     const tierIdx = Math.max(0, RESULT_TIERS.findIndex((t) => percentage >= t.min));
+    const perfect = percentage === 100 && questions.length > 0;
     const tier = RESULT_TIERS[tierIdx];
     const words = isUrdu ? URDU_TIER_TEXT[tierIdx] : tier;
     const num = (n: number) => (isUrdu ? toUrduDigits(n) : String(n));
@@ -544,6 +573,13 @@ export default function QuizScreen() {
             style={styles.resultFrame}
           >
             <View style={styles.resultPopup}>
+              {perfect && (
+                <View style={styles.perfectBanner}>
+                  <ThemedText style={[styles.perfectBannerText, isUrdu && styles.urPerfectBanner]}>
+                    {isUrdu ? "🎊 مبارک ہو! 🎊" : "🎊 Congratulations! 🎊"}
+                  </ThemedText>
+                </View>
+              )}
               <ThemedText style={styles.resultConfetti}>{tier.confetti}</ThemedText>
               <View style={[styles.resultEmojiBadge, { borderColor: tier.color, backgroundColor: tier.color + "26" }]}>
                 <ThemedText style={styles.resultEmoji}>{tier.emoji}</ThemedText>
@@ -611,6 +647,7 @@ export default function QuizScreen() {
               </Pressable>
             </View>
           </LinearGradient>
+          {perfect && <ConfettiRain />}
         </View>
       </Modal>
     );
@@ -652,11 +689,13 @@ export default function QuizScreen() {
 const styles = StyleSheet.create({
   scrollView: {
     paddingHorizontal: Spacing.xl,
-    paddingBottom: 120, // Increased to clear footer
+    paddingVertical: Spacing.md,
     flexGrow: 1,
   },
+  // subject buttons centred vertically in the space between header and footer
   menuContainer: {
-    paddingTop: Spacing.md,
+    flex: 1,
+    justifyContent: "center",
   },
   menuHeader: {
     marginBottom: Spacing.xl,
@@ -675,8 +714,7 @@ const styles = StyleSheet.create({
     fontFamily: "NotoSans_400Regular",
   },
   subjectButtonsContainer: {
-    gap: Spacing.xl,
-    marginBottom: Spacing["3xl"],
+    gap: Spacing.lg,
     width: "100%",
   },
   subjectButton: {
@@ -898,6 +936,23 @@ const styles = StyleSheet.create({
   urStatLabel: { fontFamily: URDU_FONT, writingDirection: "rtl", ...urduTextBox(13, 28, 1.5, 0.5) },
   resultPrimaryUr: { paddingVertical: 0, height: 54, flexDirection: "row-reverse" },
   urButtonText: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(15, 32) },
+  // 100% celebration banner
+  perfectBanner: {
+    backgroundColor: "rgba(255, 215, 0, 0.16)",
+    borderColor: "#FFD700",
+    borderWidth: 1.5,
+    borderRadius: BorderRadius.full,
+    paddingHorizontal: 16,
+    paddingVertical: 4,
+    marginBottom: 6,
+  },
+  perfectBannerText: {
+    color: "#FFD700",
+    fontSize: 15,
+    fontFamily: "NotoSans_700Bold",
+    textAlign: "center",
+  },
+  urPerfectBanner: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(15, 32, 2.0, 0.55) },
   // Result card
   modalOverlay: {
     flex: 1,
