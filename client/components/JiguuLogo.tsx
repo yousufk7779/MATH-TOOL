@@ -50,8 +50,7 @@ export const JiguuLogo = memo(function JiguuLogo({
       (params.chapterId.startsWith("c11-") || params.chapterId.includes("-c11-")));
 
   const isClass9 =
-    route.name === "Class9" ||
-    route.name === "Class9SocialScience" ||
+    route.name.startsWith("Class9") || // Class9, Class9English, Class9SocialScience, Class9Urdu
     params?.className === "Class 9" ||
     (typeof params?.subject === "string" &&
       params.subject.includes("Class 9")) ||

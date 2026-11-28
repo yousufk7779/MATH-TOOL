@@ -1505,6 +1505,55 @@ function SolutionScreen() {
                 tierBorder = "#FF512F";
               }
 
+              // Urdu chapters: the same card in Urdu (Nastaliq, right-to-left, Urdu digits)
+              if (isUrdu) {
+                if (percentage >= 90) {
+                  tierTitle = "شاندار کارکردگی!";
+                  tierMessage = "بہت خوب! آپ نے یہ سبق پوری مہارت سے سیکھ لیا ہے۔ 🚀✨";
+                } else if (percentage >= 75) {
+                  tierTitle = "بہت عمدہ!";
+                  tierMessage = "آپ کی سمجھ مضبوط ہے۔ چند باتیں دُہرا لیجیے تو پورے نمبر آپ کے ہوں گے۔ 👏⚡";
+                } else if (percentage >= 50) {
+                  tierTitle = "اچھی کوشش!";
+                  tierMessage = "سبق اور جوابات ایک بار پھر غور سے پڑھیے، اگلی بار نمبر اور بڑھیں گے۔ 💡📈";
+                } else {
+                  tierTitle = "مشق جاری رکھیے!";
+                  tierMessage = "فکر نہ کیجیے! سبق اور حوالہ توجہ سے دوبارہ پڑھیے اور پھر کوشش کیجیے۔ 🌟💪";
+                }
+              }
+              const num = (n: number) => (isUrdu ? toUrduDigits(n) : String(n));
+              const pct = isUrdu ? `${toUrduDigits(percentage)}٪` : `${percentage}%`;
+              const labels = isUrdu
+                ? {
+                    score: `(${num(totalCount)} میں سے ${num(correctCount)} درست)`,
+                    correct: "درست",
+                    wrong: "غلط",
+                    accuracy: "درستی",
+                    retake: "دوبارہ حل کیجیے",
+                    close: "بند کیجیے اور جائزہ لیجیے",
+                  }
+                : {
+                    score: `(${correctCount}/${totalCount} Correct)`,
+                    correct: "Correct",
+                    wrong: "Wrong",
+                    accuracy: "Accuracy",
+                    retake: "Retake Quiz",
+                    close: "Close & Review",
+                  };
+              // Nastaliq needs a tall line; keeps each label vertically centred
+              const ur = (size: number, bold = false) =>
+                isUrdu
+                  ? {
+                      fontFamily: bold ? URDU_FONT_BOLD : URDU_FONT,
+                      fontSize: size,
+                      lineHeight: Math.round(size * 2.2),
+                      writingDirection: "rtl" as const,
+                      includeFontPadding: false,
+                      letterSpacing: 0,
+                    }
+                  : {};
+              const rowDir = isUrdu ? ("row-reverse" as const) : ("row" as const);
+
               return (
                 <View
                   style={{
@@ -1549,6 +1598,7 @@ function SolutionScreen() {
                       letterSpacing: 0.5,
                       textAlign: "center",
                       marginBottom: Spacing.xs,
+                      ...ur(18, true),
                     }}
                   >
                     {tierTitle}
@@ -1557,7 +1607,7 @@ function SolutionScreen() {
                   {/* Score Pill */}
                   <View
                     style={{
-                      flexDirection: "row",
+                      flexDirection: rowDir,
                       alignItems: "center",
                       backgroundColor: "rgba(255, 255, 255, 0.08)",
                       paddingHorizontal: 16,
@@ -1573,24 +1623,25 @@ function SolutionScreen() {
                         fontSize: 22,
                       }}
                     >
-                      {percentage}%
+                      {pct}
                     </ThemedText>
                     <ThemedText
                       style={{
                         color: JiguuColors.textSecondary,
                         fontFamily: "NotoSans_400Regular",
                         fontSize: 14,
-                        marginLeft: 8,
+                        ...(isUrdu ? { marginRight: 8 } : { marginLeft: 8 }),
+                        ...ur(14),
                       }}
                     >
-                      ({correctCount}/{totalCount} Correct)
+                      {labels.score}
                     </ThemedText>
                   </View>
 
                   {/* Stats 3-Column Row */}
                   <View
                     style={{
-                      flexDirection: "row",
+                      flexDirection: rowDir,
                       width: "100%",
                       backgroundColor: "rgba(0, 0, 0, 0.3)",
                       borderRadius: BorderRadius.md,
@@ -1607,15 +1658,16 @@ function SolutionScreen() {
                           fontSize: 16,
                         }}
                       >
-                        ✓ {correctCount}
+                        ✓ {num(correctCount)}
                       </ThemedText>
                       <ThemedText
                         style={{
                           color: JiguuColors.textSecondary,
                           fontSize: 12,
+                          ...ur(13),
                         }}
                       >
-                        Correct
+                        {labels.correct}
                       </ThemedText>
                     </View>
                     <View
@@ -1632,15 +1684,16 @@ function SolutionScreen() {
                           fontSize: 16,
                         }}
                       >
-                        ✗ {wrongCount}
+                        ✗ {num(wrongCount)}
                       </ThemedText>
                       <ThemedText
                         style={{
                           color: JiguuColors.textSecondary,
                           fontSize: 12,
+                          ...ur(13),
                         }}
                       >
-                        Wrong
+                        {labels.wrong}
                       </ThemedText>
                     </View>
                     <View
@@ -1657,15 +1710,16 @@ function SolutionScreen() {
                           fontSize: 16,
                         }}
                       >
-                        {percentage}%
+                        {pct}
                       </ThemedText>
                       <ThemedText
                         style={{
                           color: JiguuColors.textSecondary,
                           fontSize: 12,
+                          ...ur(13),
                         }}
                       >
-                        Accuracy
+                        {labels.accuracy}
                       </ThemedText>
                     </View>
                   </View>
@@ -1679,6 +1733,7 @@ function SolutionScreen() {
                       lineHeight: 20,
                       textAlign: "center",
                       marginBottom: Spacing.lg,
+                      ...ur(14),
                     }}
                   >
                     {tierMessage}
@@ -1704,7 +1759,7 @@ function SolutionScreen() {
                       style={{
                         width: "100%",
                         height: "100%",
-                        flexDirection: "row",
+                        flexDirection: rowDir,
                         alignItems: "center",
                         justifyContent: "center",
                         gap: 8,
@@ -1716,9 +1771,11 @@ function SolutionScreen() {
                           color: "#FFFFFF",
                           fontFamily: "NotoSans_700Bold",
                           fontSize: 15,
+                          ...ur(15, true),
+                          ...(isUrdu ? { lineHeight: 32 } : {}),
                         }}
                       >
-                        Retake Quiz
+                        {labels.retake}
                       </ThemedText>
                     </LinearGradient>
                   </TouchableOpacity>
@@ -1740,9 +1797,10 @@ function SolutionScreen() {
                         color: JiguuColors.textSecondary,
                         fontFamily: "NotoSans_700Bold",
                         fontSize: 14,
+                        ...ur(14, true),
                       }}
                     >
-                      Close &amp; Review
+                      {labels.close}
                     </ThemedText>
                   </TouchableOpacity>
                 </View>
