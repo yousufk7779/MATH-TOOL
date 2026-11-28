@@ -42,6 +42,10 @@ export const ChapterCard = memo(function ChapterCard({
 }: ChapterCardProps) {
   const [isPressed, setIsPressed] = useState(false);
   const hasHonorific = urdu && name.includes(HONORIFIC);
+  // A title that starts with Nastaliq ک / گ (e.g. "کشمیر"): the letter's stroke reaches ~0.4× the font size past
+  // the right (start) edge of the right-aligned text box, where Android cuts it off. Four no-break spaces at the
+  // start move the word just inside the box; all other titles are untouched.
+  const shownName = urdu && /^[کگ]/.test(name) ? "\u00A0\u00A0\u00A0\u00A0" + name : name;
 
   const handlePressIn = useCallback(() => {
     setIsPressed(true);
@@ -102,13 +106,13 @@ export const ChapterCard = memo(function ChapterCard({
                 maxFontSizeMultiplier={1.18}
               >
                 {urdu && hasHonorific
-                  ? name.split(HONORIFIC).map((part, i) => (
+                  ? shownName.split(HONORIFIC).map((part, i) => (
                       <React.Fragment key={i}>
                         {i > 0 && <ThemedText style={styles.urduHonorific}>{HONORIFIC}</ThemedText>}
                         {part}
                       </React.Fragment>
                     ))
-                  : name}
+                  : shownName}
               </ThemedText>
             </View>
             {!isAvailable && (
