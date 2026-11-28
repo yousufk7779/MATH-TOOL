@@ -25,9 +25,10 @@ import {
 import { ParsedText } from "@/components/ParsedText";
 import { generateQuizAsync, QuizQuestion } from "@/utils/quiz-engine";
 import { getHomeRoute } from "@/utils/navigation-utils";
-import { saveQuizResult } from "@/utils/quiz-storage";
+import { recordQuiz } from "@/utils/progress-storage";
+import { SUBJECT_THEME, quizSubjectsFor } from "@/utils/quizSubjects";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
-import { generateLanguageQuiz, hasLanguageQuiz, LanguageQuizSubject } from "@/utils/languageQuiz";
+import { generateLanguageQuiz, LanguageQuizSubject } from "@/utils/languageQuiz";
 import { URDU_FONT, URDU_FONT_BOLD, toUrduDigits, urduTextBox, useUrduFonts } from "@/utils/urduFont";
 
 type QuizState = "menu" | "active" | "result";
@@ -37,21 +38,21 @@ const QUIZ_GREEN = "#22C55E";
 const QUIZ_RED = "#EF4444";
 // A / B / C / D badge colours
 const LETTER_COLORS = ["#F59E0B", "#14B8A6", "#8B5CF6", "#EC4899"];
-const SUBJECT_THEME: Record<string, { colors: string[]; emoji: string }> = {
-  Mathematics: { colors: JiguuColors.gradients.pink as string[], emoji: "🧮" },
-  Science: { colors: JiguuColors.gradients.blue as string[], emoji: "🔬" },
-  "Social Science": { colors: JiguuColors.gradients.purple as string[], emoji: "🌍" },
-  English: { colors: JiguuColors.gradients.green as string[], emoji: "📖" },
-  Urdu: { colors: JiguuColors.gradients.teal as string[], emoji: "✒️" },
+// Progress "weak spot" for a wrong answer: its chapter, or the area when the bank only has a generic title
+const AREA_LABEL: Record<string, string> = {
+  physics: "Physics",
+  chemistry: "Chemistry",
+  life: "Biology",
+  history: "History",
+  geography: "Geography",
+  civics: "Civics",
+  economics: "Economics",
 };
-// Quiz menu, top to bottom (filtered per class in the screen)
-const QUIZ_MENU: { subject: string; label: string }[] = [
-  { subject: "English", label: "English Quiz" },
-  { subject: "Mathematics", label: "Maths Quiz" },
-  { subject: "Urdu", label: "Urdu Quiz" },
-  { subject: "Science", label: "Science Quiz" },
-  { subject: "Social Science", label: "Social Science Quiz" },
-];
+const weakLabel = (q: QuizQuestion) => {
+  const t = (q.chapterTitle || "").trim();
+  if (t && !/basics$/i.test(t)) return t;
+  return AREA_LABEL[(q.subject || "").toLowerCase()] || "";
+};
 // Urdu quiz: option letters, praise and result-card words (same tiers as RESULT_TIERS below)
 const URDU_LETTERS = ["الف", "ب", "ج", "د"];
 const URDU_PRAISE = ["شاباش!", "بہت خوب!", "زبردست!", "عمدہ!", "کمال کر دیا!"];
@@ -196,6 +197,8 @@ export default function QuizScreen() {
   const [quizSubject, setQuizSubject] = useState("Mathematics");
   const [answers, setAnswers] = useState<boolean[]>([]);
   const [praise, setPraise] = useState(PRAISE[0]);
+  // result card line: best score so far in this subject (from My Progress)
+  const [bestInfo, setBestInfo] = useState<{ best: number; isNew: boolean } | null>(null);
   // English/Urdu quizzes come from chapter MCQs (with explanations); Urdu is right-to-left Nastaliq
   const isUrdu = quizSubject === "Urdu";
   const explanationQuiz = quizSubject === "English" || quizSubject === "Urdu";
@@ -236,6 +239,7 @@ export default function QuizScreen() {
         }
         setQuizSubject(subject);
         setAnswers([]);
+        setBestInfo(null);
         setViewState("menu");
         setQuestions(newQuestions);
         setCurrentQuestionIndex(0);
@@ -284,7 +288,18 @@ export default function QuizScreen() {
   };
 
   const finishQuiz = async () => {
-    await saveQuizResult(score, questions.length);
+    const wrong = questions.filter((_, i) => answers[i] === false).map(weakLabel).filter(Boolean);
+    const { previousBest } = await recordQuiz({
+      s: quizSubject,
+      c: className || "Class 10",
+      sc: score,
+      t: questions.length,
+      w: wrong,
+    });
+    setBestInfo({
+      best: Math.max(score, previousBest ?? 0),
+      isNew: previousBest !== null && score > previousBest,
+    });
     setViewState("result");
   };
 
@@ -304,12 +319,7 @@ export default function QuizScreen() {
   };
 
   // Subjects top to bottom: English, Mathematics, Urdu, Science, Social Science — each only where the class has it
-  const menuSubjects = QUIZ_MENU.filter((m) => {
-    const cls = className || "Class 10";
-    if (m.subject === "English" || m.subject === "Urdu") return hasLanguageQuiz(cls, m.subject);
-    if (m.subject === "Social Science") return cls === "Class 10" || cls === "Class 9" || cls === "Class 7";
-    return true;
-  });
+  const menuSubjects = quizSubjectsFor(className || "Class 10");
 
   const renderMenu = () => (
     <View style={styles.menuContainer}>
@@ -318,6 +328,13 @@ export default function QuizScreen() {
       </View>
 
       <View style={styles.subjectButtonsContainer}>
+        <Pressable
+          style={({ pressed }) => [styles.progressButton, pressed && { opacity: 0.85 }]}
+          onPress={() => (navigation as any).navigate("Progress", { className: className || "Class 10" })}
+        >
+          <Feather name="bar-chart-2" size={18} color="#FFD54F" />
+          <ThemedText style={styles.progressButtonText}>📊 My Progress</ThemedText>
+        </Pressable>
         {menuSubjects.map((m) => (
           <Pressable key={m.subject} style={styles.subjectButton} onPress={() => startQuiz(m.subject)}>
             <LinearGradient
@@ -588,6 +605,17 @@ export default function QuizScreen() {
                 {words.title}
               </ThemedText>
               <ThemedText style={[styles.resultMessage, isUrdu && styles.urResultMessage]}>{words.message}</ThemedText>
+              {bestInfo && (
+                <ThemedText style={[styles.bestLine, isUrdu && styles.urBestLine]}>
+                  {bestInfo.isNew
+                    ? isUrdu
+                      ? "🆕 نیا ریکارڈ!"
+                      : "🆕 New personal best!"
+                    : isUrdu
+                      ? `🏅 آپ کا بہترین: ${num(bestInfo.best)} / ${num(questions.length)}`
+                      : `🏅 Your best in ${quizSubject}: ${bestInfo.best}/${questions.length}`}
+                </ThemedText>
+              )}
 
               {/* Score ring */}
               <View style={[styles.scoreRing, { borderColor: tier.color }]}>
@@ -936,6 +964,31 @@ const styles = StyleSheet.create({
   urStatLabel: { fontFamily: URDU_FONT, writingDirection: "rtl", ...urduTextBox(13, 28, 1.5, 0.5) },
   resultPrimaryUr: { paddingVertical: 0, height: 54, flexDirection: "row-reverse" },
   urButtonText: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(15, 32) },
+  progressButton: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 8,
+    paddingVertical: 12,
+    borderRadius: BorderRadius.lg,
+    borderWidth: 1.5,
+    borderColor: "#FFD54F",
+    backgroundColor: "rgba(255, 213, 79, 0.10)",
+  },
+  progressButtonText: {
+    color: "#FFD54F",
+    fontSize: 16,
+    fontFamily: "NotoSans_700Bold",
+  },
+  bestLine: {
+    color: "#FFD54F",
+    fontSize: 14,
+    fontFamily: "NotoSans_700Bold",
+    textAlign: "center",
+    marginTop: -Spacing.sm,
+    marginBottom: Spacing.md,
+  },
+  urBestLine: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(14, 30, 1.5, 0.55) },
   // 100% celebration banner
   perfectBanner: {
     backgroundColor: "rgba(255, 215, 0, 0.16)",

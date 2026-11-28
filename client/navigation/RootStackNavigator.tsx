@@ -14,6 +14,7 @@ import ScienceTopicsScreen from "@/screens/ScienceTopicsScreen";
 import { Note } from "@/utils/storage";
 import NoteEditorScreen from "@/screens/NoteEditorScreen";
 import QuizScreen from "@/screens/QuizScreen";
+import ProgressScreen from "@/screens/ProgressScreen";
 
 import ClassSelectorScreen from "@/screens/ClassSelectorScreen";
 import Class12Screen from "@/screens/Class12Screen";
@@ -72,6 +73,7 @@ export type RootStackParamList = {
   QuickNotes: { className?: string } | undefined;
   NoteEditor: { note?: Note; className?: string } | undefined;
   Quiz: { className?: string } | undefined;
+  Progress: { className?: string } | undefined;
   NewsEvents: { className?: string } | undefined;
   AboutEducator: { className?: string } | undefined;
   GlobalPYQ: { className?: string } | undefined;
@@ -126,6 +128,7 @@ export default function RootStackNavigator() {
       <Stack.Screen name="ChapterList" component={ChapterListScreen} />
       <Stack.Screen name="Solution" component={SolutionScreen} />
       <Stack.Screen name="Quiz" component={QuizScreen} />
+      <Stack.Screen name="Progress" component={ProgressScreen} />
       <Stack.Screen name="QuickNotes" component={QuickNotesScreen} />
       <Stack.Screen
         name="NoteEditor"
