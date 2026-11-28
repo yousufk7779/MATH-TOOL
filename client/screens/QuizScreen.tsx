@@ -1,4 +1,4 @@
-import React, { memo, useState, useCallback, useEffect } from "react";
+import React, { memo, useState, useCallback, useEffect, useRef } from "react";
 import {
   StyleSheet,
   View,
@@ -27,6 +27,55 @@ import { RootStackParamList } from "@/navigation/RootStackNavigator";
 
 type QuizState = "menu" | "active" | "result";
 
+// Quiz look & feel — all local: colours, Feather icons (bundled font) and emoji (the phone's own font). No network.
+const QUIZ_GREEN = "#22C55E";
+const QUIZ_RED = "#EF4444";
+// A / B / C / D badge colours
+const LETTER_COLORS = ["#F59E0B", "#14B8A6", "#8B5CF6", "#EC4899"];
+const SUBJECT_THEME: Record<string, { colors: string[]; emoji: string }> = {
+  Mathematics: { colors: JiguuColors.gradients.pink as string[], emoji: "🧮" },
+  Science: { colors: JiguuColors.gradients.blue as string[], emoji: "🔬" },
+  "Social Science": { colors: JiguuColors.gradients.purple as string[], emoji: "🌍" },
+};
+const PRAISE = ["Great work!", "Well done!", "Excellent!", "Super!", "Brilliant!", "Nicely done!"];
+// Result card: first tier whose `min` the percentage reaches
+const RESULT_TIERS = [
+  {
+    min: 90,
+    emoji: "🏆",
+    title: "Quiz Champion!",
+    message: "Outstanding! You really know this subject — keep shining!",
+    color: "#FFD700",
+    confetti: "🎉 🎊 ✨ 🎉",
+  },
+  {
+    min: 70,
+    emoji: "🌟",
+    title: "Great Job!",
+    message: "Strong work! A little more practice and you'll hit 100%.",
+    color: "#00E5FF",
+    confetti: "✨ 👏 ✨",
+  },
+  {
+    min: 50,
+    emoji: "👍",
+    title: "Good Effort!",
+    message: "You're on the right track. Revise the tricky ones and try again!",
+    color: "#FFA726",
+    confetti: "💪 📈",
+  },
+  {
+    min: 0,
+    emoji: "📚",
+    title: "Keep Practising!",
+    message: "Every try makes you stronger. Read the chapter again and have another go!",
+    color: "#FF6B6B",
+    confetti: "🌱 💡",
+  },
+];
+// The bank stores options as "(A) Oxygen"; the letter is shown in its own badge, so drop it from the text
+const stripOptionLabel = (s: string) => s.replace(/^\s*\(?[A-Da-d]\)\s*/, "");
+
 export default function QuizScreen() {
   const navigation = useNavigation();
   const route = useRoute<RouteProp<RootStackParamList, "Quiz">>();
@@ -39,6 +88,10 @@ export default function QuizScreen() {
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   const [showAnswer, setShowAnswer] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [quizSubject, setQuizSubject] = useState("Mathematics");
+  const [answers, setAnswers] = useState<boolean[]>([]);
+  const [praise, setPraise] = useState(PRAISE[0]);
+  const scrollRef = useRef<any>(null);
 
   const startQuiz = useCallback(
     async (subject: string = "Mathematics") => {
@@ -69,6 +122,9 @@ export default function QuizScreen() {
           Alert.alert("Error", "No questions available to generate a quiz.");
           return;
         }
+        setQuizSubject(subject);
+        setAnswers([]);
+        setViewState("menu");
         setQuestions(newQuestions);
         setCurrentQuestionIndex(0);
         setScore(0);
@@ -85,39 +141,40 @@ export default function QuizScreen() {
     [className],
   );
 
+  // One question per screen: tapping an option only reveals the feedback; the learner moves on with "Next Question"
   const handleOptionSelect = (optionIndex: number) => {
     if (showAnswer) return;
 
     const currentQ = questions[currentQuestionIndex];
     const selectedLetter = String.fromCharCode(65 + optionIndex); // 'A', 'B', 'C', 'D'
-
-    setSelectedIndex(optionIndex);
-    setShowAnswer(true);
-
     const isCorrect =
       selectedLetter.toUpperCase() ===
       (currentQ.correctAnswer || "").trim().toUpperCase();
-    const newScore = isCorrect ? score + 1 : score;
 
+    setSelectedIndex(optionIndex);
+    setShowAnswer(true);
+    setAnswers((a) => [...a, isCorrect]);
     if (isCorrect) {
       setScore((s) => s + 1);
+      setPraise(PRAISE[Math.floor(Math.random() * PRAISE.length)]);
     }
-
-    // Auto move to next after delay
-    setTimeout(() => {
-      if (currentQuestionIndex < questions.length - 1) {
-        setCurrentQuestionIndex((i) => i + 1);
-        setSelectedIndex(null);
-        setShowAnswer(false);
-      } else {
-        finishQuiz(newScore);
-      }
-    }, 500);
+    // bring the feedback and the "Next Question" button into view on small screens
+    setTimeout(() => scrollRef.current?.scrollToEnd({ animated: true }), 80);
   };
 
-  const finishQuiz = async (finalScoreValue?: number) => {
-    const finalScore = finalScoreValue !== undefined ? finalScoreValue : score;
-    await saveQuizResult(finalScore, questions.length);
+  const handleNext = () => {
+    if (currentQuestionIndex < questions.length - 1) {
+      setCurrentQuestionIndex((i) => i + 1);
+      setSelectedIndex(null);
+      setShowAnswer(false);
+      scrollRef.current?.scrollTo({ y: 0, animated: false });
+    } else {
+      finishQuiz();
+    }
+  };
+
+  const finishQuiz = async () => {
+    await saveQuizResult(score, questions.length);
     setViewState("result");
   };
 
@@ -196,71 +253,162 @@ export default function QuizScreen() {
   const renderActiveQuiz = () => {
     const question = questions[currentQuestionIndex];
     if (!question) return null;
+    const theme = SUBJECT_THEME[quizSubject] || SUBJECT_THEME.Mathematics;
+    const correctLetter = (question.correctAnswer || "").trim().toUpperCase();
+    const correctIdx = correctLetter.charCodeAt(0) - 65;
+    const lastAnswerCorrect = showAnswer && selectedIndex === correctIdx;
+    const isLast = currentQuestionIndex === questions.length - 1;
+    const explanation = (question as QuizQuestion & { explanation?: string }).explanation?.trim();
 
     return (
       <View style={styles.quizContainer} key={currentQuestionIndex}>
+        {/* Top bar: question count, stars earned, quit */}
         <View style={styles.quizHeader}>
-          <ThemedText style={styles.progressText}>
-            Question {currentQuestionIndex + 1}/{questions.length}
-          </ThemedText>
-          <Pressable onPress={handleQuitQuiz} style={styles.quitButton}>
-            <Feather name="x-circle" size={24} color={JiguuColors.triangles} />
-          </Pressable>
+          <View style={[styles.chip, { borderColor: theme.colors[0] }]}>
+            <ThemedText style={styles.chipText}>
+              {theme.emoji} Question {currentQuestionIndex + 1} of {questions.length}
+            </ThemedText>
+          </View>
+          <View style={styles.headerRight}>
+            <View style={[styles.chip, styles.starChip]}>
+              <ThemedText style={styles.chipText}>⭐ {score}</ThemedText>
+            </View>
+            <Pressable onPress={handleQuitQuiz} style={styles.quitButton} hitSlop={8}>
+              <Feather name="x-circle" size={24} color={JiguuColors.textSecondary} />
+            </Pressable>
+          </View>
         </View>
 
-        <View style={styles.questionCard}>
-          <ParsedText style={styles.questionText}>
-            {question.question}
-          </ParsedText>
+        {/* Progress: one segment per question — green right, red wrong, subject colour now */}
+        <View style={styles.progressRow}>
+          {questions.map((_, i) => {
+            const done = i < answers.length;
+            const bg = done
+              ? answers[i]
+                ? QUIZ_GREEN
+                : QUIZ_RED
+              : i === currentQuestionIndex
+                ? theme.colors[0]
+                : "rgba(255,255,255,0.12)";
+            return <View key={i} style={[styles.progressSeg, { backgroundColor: bg }]} />;
+          })}
         </View>
 
+        {/* Question card with a subject-coloured gradient frame */}
+        <LinearGradient
+          colors={theme.colors as any}
+          start={{ x: 0, y: 0 }}
+          end={{ x: 1, y: 1 }}
+          style={styles.questionFrame}
+        >
+          <View style={styles.questionCard}>
+            <ThemedText style={[styles.subjectTag, { color: theme.colors[0] }]}>
+              {quizSubject.toUpperCase()}
+            </ThemedText>
+            <ParsedText style={styles.questionText}>{question.question}</ParsedText>
+          </View>
+        </LinearGradient>
+
+        {/* Options: letter badge + text; after answering, green = correct, red = the wrong pick */}
         <View style={styles.optionsContainer}>
           {question.options.map((option, index) => {
-            const currentLetter = String.fromCharCode(65 + index);
+            const letter = String.fromCharCode(65 + index);
             const isSelected = selectedIndex === index;
-            const isCorrect =
-              (question.correctAnswer || "").trim().toUpperCase() ===
-              currentLetter.toUpperCase();
+            const isCorrect = index === correctIdx;
+            const state = !showAnswer
+              ? "idle"
+              : isCorrect
+                ? "correct"
+                : isSelected
+                  ? "wrong"
+                  : "dim";
+            const badgeColor =
+              state === "correct" ? QUIZ_GREEN : state === "wrong" ? QUIZ_RED : LETTER_COLORS[index % 4];
 
             return (
               <Pressable
                 key={index}
-                style={[
+                style={({ pressed }) => [
                   styles.optionButton,
-                  isSelected && styles.optionSelected,
-                  showAnswer && isCorrect && styles.optionCorrect,
-                  showAnswer && isSelected && !isCorrect && styles.optionWrong,
+                  state === "correct" && styles.optionCorrect,
+                  state === "wrong" && styles.optionWrong,
+                  state === "dim" && styles.optionDim,
+                  pressed && !showAnswer && styles.optionPressed,
                 ]}
                 onPress={() => handleOptionSelect(index)}
                 disabled={showAnswer}
               >
-                <ParsedText
-                  style={styles.optionText}
-                  tagsStyles={{
-                    div: {
-                      margin: 0,
-                      padding: 0,
-                      color: JiguuColors.textPrimary,
-                    },
-                    span: {
-                      margin: 0,
-                      padding: 0,
-                      color: JiguuColors.textPrimary,
-                    },
-                  }}
-                >
-                  {option}
-                </ParsedText>
-                {showAnswer && isCorrect && (
-                  <Feather name="check-circle" size={20} color="#FFF" />
-                )}
-                {showAnswer && isSelected && !isCorrect && (
-                  <Feather name="x-circle" size={20} color="#FFF" />
-                )}
+                <View style={[styles.letterBadge, { backgroundColor: badgeColor }]}>
+                  {state === "correct" ? (
+                    <Feather name="check" size={16} color="#FFF" />
+                  ) : state === "wrong" ? (
+                    <Feather name="x" size={16} color="#FFF" />
+                  ) : (
+                    <ThemedText style={styles.letterText}>{letter}</ThemedText>
+                  )}
+                </View>
+                <View style={styles.optionTextWrap}>
+                  <ParsedText
+                    style={styles.optionText}
+                    tagsStyles={{
+                      div: { margin: 0, padding: 0, color: JiguuColors.textPrimary },
+                      span: { margin: 0, padding: 0, color: JiguuColors.textPrimary },
+                    }}
+                  >
+                    {stripOptionLabel(option)}
+                  </ParsedText>
+                </View>
               </Pressable>
             );
           })}
         </View>
+
+        {/* Feedback after a tap: praise, or the correct answer with an explanation/hint */}
+        {showAnswer && (
+          <View
+            style={[
+              styles.feedbackCard,
+              lastAnswerCorrect ? styles.feedbackGood : styles.feedbackBad,
+            ]}
+          >
+            <ThemedText style={[styles.feedbackTitle, { color: lastAnswerCorrect ? QUIZ_GREEN : QUIZ_RED }]}>
+              {lastAnswerCorrect ? `✅ Correct! ${praise}` : "❌ Not quite!"}
+            </ThemedText>
+            {!lastAnswerCorrect && correctIdx >= 0 && correctIdx < question.options.length && (
+              <ParsedText style={styles.feedbackText}>
+                {`The correct answer is <b>${String.fromCharCode(65 + correctIdx)}. ${stripOptionLabel(
+                  question.options[correctIdx],
+                )}</b>`}
+              </ParsedText>
+            )}
+            {explanation ? (
+              <ParsedText style={styles.feedbackText}>{explanation}</ParsedText>
+            ) : (
+              <ThemedText style={styles.feedbackHint}>
+                {lastAnswerCorrect
+                  ? "Well done — keep going! 🚀"
+                  : "Remember this one — you'll get it next time! 💡"}
+              </ThemedText>
+            )}
+          </View>
+        )}
+
+        {/* Learner moves on when ready */}
+        {showAnswer && (
+          <Pressable style={({ pressed }) => [styles.nextWrap, pressed && { opacity: 0.85 }]} onPress={handleNext}>
+            <LinearGradient
+              colors={theme.colors as any}
+              start={{ x: 0, y: 0 }}
+              end={{ x: 1, y: 0 }}
+              style={styles.nextButton}
+            >
+              <ThemedText style={styles.nextText}>
+                {isLast ? "See Result 🏁" : "Next Question"}
+              </ThemedText>
+              {!isLast && <Feather name="arrow-right" size={20} color="#FFF" />}
+            </LinearGradient>
+          </Pressable>
+        )}
       </View>
     );
   };
@@ -270,77 +418,83 @@ export default function QuizScreen() {
     setScore(0);
     setCurrentQuestionIndex(0);
     setQuestions([]);
+    setAnswers([]);
     setSelectedIndex(null);
     setShowAnswer(false);
   };
 
   const renderResult = () => {
-    const percentage = Math.round((score / questions.length) * 100);
-    let feedback = "Keep Practicing!";
-    if (percentage >= 90) feedback = "Outstanding!";
-    else if (percentage >= 70) feedback = "Great Job!";
-    else if (percentage >= 50) feedback = "Good Effort!";
+    const total = questions.length || 1;
+    const percentage = Math.round((score / total) * 100);
+    const wrong = questions.length - score;
+    const theme = SUBJECT_THEME[quizSubject] || SUBJECT_THEME.Mathematics;
+    const tier = RESULT_TIERS.find((t) => percentage >= t.min) || RESULT_TIERS[RESULT_TIERS.length - 1];
 
     return (
-      <Modal
-        transparent={true}
-        visible={viewState === "result"}
-        animationType="fade"
-      >
+      <Modal transparent visible={viewState === "result"} animationType="fade" onRequestClose={resetQuiz}>
         <View style={styles.modalOverlay}>
-          <View style={styles.resultPopup}>
-            <Feather
-              name="award"
-              size={60}
-              color={JiguuColors.accent2}
-              style={{ marginBottom: 16 }}
-            />
-            <ThemedText style={styles.resultTitle}>Quiz Completed!</ThemedText>
+          <LinearGradient
+            colors={[tier.color, theme.colors[theme.colors.length - 1]] as any}
+            start={{ x: 0, y: 0 }}
+            end={{ x: 1, y: 1 }}
+            style={styles.resultFrame}
+          >
+            <View style={styles.resultPopup}>
+              <ThemedText style={styles.resultConfetti}>{tier.confetti}</ThemedText>
+              <View style={[styles.resultEmojiBadge, { borderColor: tier.color, backgroundColor: tier.color + "26" }]}>
+                <ThemedText style={styles.resultEmoji}>{tier.emoji}</ThemedText>
+              </View>
+              <ThemedText style={[styles.resultTitle, { color: tier.color }]}>{tier.title}</ThemedText>
+              <ThemedText style={styles.resultMessage}>{tier.message}</ThemedText>
 
-            <View style={styles.resultScoreCard}>
-              <ThemedText
-                style={[
-                  styles.resultPercentageBig,
-                  {
-                    color:
-                      percentage >= 50
-                        ? JiguuColors.arithmetic
-                        : JiguuColors.triangles,
-                  },
-                ]}
+              {/* Score ring */}
+              <View style={[styles.scoreRing, { borderColor: tier.color }]}>
+                <ThemedText style={styles.scoreRingPct}>{percentage}%</ThemedText>
+                <ThemedText style={styles.scoreRingSub}>
+                  {score} / {questions.length}
+                </ThemedText>
+              </View>
+
+              {/* Stats */}
+              <View style={styles.statsRow}>
+                <View style={styles.statBox}>
+                  <ThemedText style={[styles.statValue, { color: QUIZ_GREEN }]}>✓ {score}</ThemedText>
+                  <ThemedText style={styles.statLabel}>Correct</ThemedText>
+                </View>
+                <View style={styles.statDivider} />
+                <View style={styles.statBox}>
+                  <ThemedText style={[styles.statValue, { color: QUIZ_RED }]}>✗ {wrong}</ThemedText>
+                  <ThemedText style={styles.statLabel}>Wrong</ThemedText>
+                </View>
+                <View style={styles.statDivider} />
+                <View style={styles.statBox}>
+                  <ThemedText style={[styles.statValue, { color: tier.color }]}>{percentage}%</ThemedText>
+                  <ThemedText style={styles.statLabel}>Accuracy</ThemedText>
+                </View>
+              </View>
+
+              <Pressable
+                style={({ pressed }) => [styles.resultPrimaryWrap, pressed && { opacity: 0.85 }]}
+                onPress={() => startQuiz(quizSubject)}
               >
-                {percentage}%
-              </ThemedText>
-              <ThemedText style={styles.resultScoreLabel}>
-                TOTAL SCORE
-              </ThemedText>
-              <ThemedText style={styles.resultScoreValue}>
-                {score} / {questions.length}
-              </ThemedText>
+                <LinearGradient
+                  colors={theme.colors as any}
+                  start={{ x: 0, y: 0 }}
+                  end={{ x: 1, y: 0 }}
+                  style={styles.resultPrimary}
+                >
+                  <Feather name="refresh-cw" size={18} color="#FFF" />
+                  <ThemedText style={styles.resultPrimaryText}>Play Again</ThemedText>
+                </LinearGradient>
+              </Pressable>
+              <Pressable
+                style={({ pressed }) => [styles.resultSecondary, pressed && { opacity: 0.8 }]}
+                onPress={resetQuiz}
+              >
+                <ThemedText style={styles.resultSecondaryText}>Choose Another Subject</ThemedText>
+              </Pressable>
             </View>
-
-            <ThemedText style={styles.resultFeedback}>{feedback}</ThemedText>
-
-            <Pressable
-              style={[
-                styles.startButton,
-                {
-                  backgroundColor: JiguuColors.accent2,
-                  width: "100%",
-                  borderRadius: BorderRadius.md,
-                },
-              ]}
-              onPress={resetQuiz}
-            >
-              <Feather
-                name="refresh-cw"
-                size={20}
-                color="#FFF"
-                style={{ marginRight: 8 }}
-              />
-              <ThemedText style={styles.startButtonText}>Try Again</ThemedText>
-            </Pressable>
-          </View>
+          </LinearGradient>
         </View>
       </Modal>
     );
@@ -365,6 +519,7 @@ export default function QuizScreen() {
       confirmLeave={confirmLeave}
     >
       <ScrollView
+        ref={scrollRef}
         contentContainerStyle={styles.scrollView}
         showsVerticalScrollIndicator={false}
       >
@@ -428,182 +583,300 @@ const styles = StyleSheet.create({
     color: "#FFF",
     fontFamily: "NotoSans_400Regular",
   },
-  // Active Quiz Styles
+  // Active quiz — one question per screen, colourful but readable
   quizContainer: {
-    flex: 1,
+    paddingTop: Spacing.sm,
   },
   quizHeader: {
     flexDirection: "row",
-    justifyContent: "space-between",
     alignItems: "center",
-    marginBottom: Spacing.lg,
-    paddingTop: Spacing.xl, // Added top padding to push down
+    justifyContent: "space-between",
+    marginBottom: Spacing.md,
   },
-  progressText: {
-    ...Typography.small,
-    color: JiguuColors.textSecondary,
-    fontFamily: "NotoSans_400Regular",
+  headerRight: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: Spacing.sm,
   },
-  scoreBadge: {
-    backgroundColor: JiguuColors.surfaceLight,
-    paddingHorizontal: Spacing.md,
-    paddingVertical: Spacing.xs,
+  chip: {
+    borderWidth: 1.5,
     borderRadius: BorderRadius.full,
+    paddingHorizontal: 12,
+    paddingVertical: 5,
+    backgroundColor: "rgba(255,255,255,0.06)",
   },
-  scoreText: {
-    ...Typography.small,
-    fontFamily: "NotoSans_400Regular",
-    color: JiguuColors.accent1,
+  starChip: {
+    borderColor: "#FFD54F",
+    backgroundColor: "rgba(255, 213, 79, 0.12)",
+  },
+  chipText: {
+    color: "#FFFFFF",
+    fontSize: 13,
+    fontFamily: "NotoSans_700Bold",
+  },
+  quitButton: {
+    padding: 4,
+  },
+  progressRow: {
+    flexDirection: "row",
+    gap: 4,
+    marginBottom: Spacing.lg,
+  },
+  progressSeg: {
+    flex: 1,
+    height: 7,
+    borderRadius: 4,
+  },
+  questionFrame: {
+    borderRadius: BorderRadius.lg + 2,
+    padding: 2,
+    marginBottom: Spacing.lg,
   },
   questionCard: {
-    backgroundColor: JiguuColors.surface,
-    borderRadius: BorderRadius.md,
-    padding: Spacing.lg,
-    marginBottom: Spacing.xl,
-    borderLeftWidth: 4,
-    borderLeftColor: JiguuColors.accent2,
+    backgroundColor: "#111A2E",
+    borderRadius: BorderRadius.lg,
+    paddingVertical: Spacing.lg,
+    paddingHorizontal: Spacing.lg,
   },
-  chapterTag: {
-    ...Typography.caption,
-    color: JiguuColors.accent2,
-    marginBottom: Spacing.sm,
-    textTransform: "uppercase",
-    letterSpacing: 1,
-    fontFamily: "NotoSans_400Regular",
+  subjectTag: {
+    fontSize: 11,
+    letterSpacing: 1.2,
+    fontFamily: "NotoSans_700Bold",
+    marginBottom: 6,
   },
   questionText: {
-    ...Typography.body,
-    fontSize: 16,
-    lineHeight: 22,
-    color: JiguuColors.textPrimary,
-    fontFamily: "NotoSans_400Regular",
-    textAlign: "justify",
+    ...Typography.h4,
+    color: "#FFFFFF",
+    fontSize: 18,
+    lineHeight: 27,
+    fontFamily: "NotoSans_600SemiBold",
   },
   optionsContainer: {
-    gap: Spacing.md,
-    marginBottom: Spacing.xl,
+    gap: 10,
   },
   optionButton: {
     flexDirection: "row",
     alignItems: "center",
+    backgroundColor: "rgba(255,255,255,0.06)",
+    borderWidth: 1.5,
+    borderColor: "rgba(255,255,255,0.14)",
     borderRadius: BorderRadius.md,
-    padding: Spacing.sm,
-    borderWidth: 1,
-    borderColor: JiguuColors.border,
+    paddingVertical: 12,
+    paddingHorizontal: 12,
   },
-  optionSelected: {
-    borderColor: JiguuColors.accent2,
-    backgroundColor: JiguuColors.accent2 + "15",
+  optionPressed: {
+    transform: [{ scale: 0.98 }],
+    backgroundColor: "rgba(255,255,255,0.1)",
   },
   optionCorrect: {
-    borderColor: JiguuColors.arithmetic,
-    backgroundColor: JiguuColors.arithmetic,
+    backgroundColor: "rgba(34, 197, 94, 0.18)",
+    borderColor: "#22C55E",
   },
   optionWrong: {
-    borderColor: JiguuColors.triangles,
-    backgroundColor: JiguuColors.triangles,
+    backgroundColor: "rgba(239, 68, 68, 0.18)",
+    borderColor: "#EF4444",
+  },
+  optionDim: {
+    opacity: 0.5,
+  },
+  letterBadge: {
+    width: 32,
+    height: 32,
+    borderRadius: 16,
+    alignItems: "center",
+    justifyContent: "center",
+    marginRight: 12,
+  },
+  letterText: {
+    color: "#FFFFFF",
+    fontSize: 15,
+    fontFamily: "NotoSans_700Bold",
+  },
+  optionTextWrap: {
+    flex: 1,
   },
   optionText: {
-    ...Typography.small,
+    ...Typography.body,
+    color: JiguuColors.textPrimary,
+    fontSize: 16,
+    lineHeight: 23,
+    fontFamily: "NotoSans_400Regular",
+  },
+  feedbackCard: {
+    marginTop: Spacing.lg,
+    borderRadius: BorderRadius.md,
+    borderWidth: 1.5,
+    padding: Spacing.md,
+    gap: 4,
+  },
+  feedbackGood: {
+    backgroundColor: "rgba(34, 197, 94, 0.12)",
+    borderColor: "#22C55E",
+  },
+  feedbackBad: {
+    backgroundColor: "rgba(239, 68, 68, 0.12)",
+    borderColor: "#EF4444",
+  },
+  feedbackTitle: {
+    fontSize: 16,
+    fontFamily: "NotoSans_700Bold",
+  },
+  feedbackText: {
+    ...Typography.body,
+    color: "#FFFFFF",
+    fontSize: 15,
+    lineHeight: 22,
+  },
+  feedbackHint: {
+    color: JiguuColors.textSecondary,
     fontSize: 14,
     lineHeight: 20,
-    color: JiguuColors.textPrimary,
-    flex: 1,
-    fontFamily: "NotoSans_400Regular",
-    textAlign: "justify",
   },
-  footer: {
-    marginTop: "auto",
+  nextWrap: {
+    marginTop: Spacing.lg,
+    borderRadius: BorderRadius.md,
+    overflow: "hidden",
   },
-  actionButtonWrapper: {
-    marginBottom: Spacing["5xl"],
-  },
-  actionButton: {
-    paddingVertical: Spacing.md,
-    borderRadius: BorderRadius.lg,
+  nextButton: {
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
+    gap: 8,
+    paddingVertical: 14,
   },
-  disabledButton: {
-    opacity: 0.5,
+  nextText: {
+    color: "#FFFFFF",
+    fontSize: 17,
+    fontFamily: "NotoSans_700Bold",
   },
-  actionButtonText: {
-    ...Typography.button,
-    color: "#FFF",
-    marginRight: Spacing.sm,
-    fontFamily: "NotoSans_400Regular",
-  },
-
-  // Result Styles
-  resultContainer: {
-    alignItems: "center",
-    paddingTop: Spacing.xl,
-    flex: 1,
-    width: "100%",
-  },
-  resultTitle: {
-    ...Typography.h2,
-    marginBottom: Spacing.lg,
-    fontFamily: "NotoSans_400Regular",
-  },
-  resultScoreCard: {
-    backgroundColor: JiguuColors.surfaceLight,
-    padding: Spacing.lg,
-    borderRadius: BorderRadius.md,
-    alignItems: "center",
-    width: "100%",
-    marginBottom: Spacing.lg,
-    borderWidth: 1,
-    borderColor: JiguuColors.border,
-  },
-  resultPercentageBig: {
-    fontSize: 48,
-    fontFamily: "NotoSans_400Regular",
-    includeFontPadding: false,
-    lineHeight: 60,
-  },
-  resultScoreLabel: {
-    ...Typography.small,
-    color: JiguuColors.textSecondary,
-    textTransform: "uppercase",
-    fontFamily: "NotoSans_400Regular",
-    marginTop: Spacing.sm,
-  },
-  resultScoreValue: {
-    ...Typography.h3,
-    fontFamily: "NotoSans_400Regular",
-    color: JiguuColors.textPrimary,
-    marginTop: Spacing.xs,
-  },
-  resultFeedback: {
-    ...Typography.body,
-    color: JiguuColors.textSecondary,
-    marginBottom: Spacing.xl,
-    fontStyle: "italic",
-    fontFamily: "NotoSans_400Regular",
-    textAlign: "center",
-  },
+  // Result card
   modalOverlay: {
     flex: 1,
-    backgroundColor: "rgba(0,0,0,0.85)",
+    backgroundColor: "rgba(0,0,0,0.8)",
     justifyContent: "center",
     alignItems: "center",
-    padding: Spacing.xl,
+    padding: Spacing.lg,
+  },
+  resultFrame: {
+    width: "100%",
+    maxWidth: 380,
+    borderRadius: BorderRadius.xl + 2,
+    padding: 2.5,
   },
   resultPopup: {
-    width: "100%",
-    backgroundColor: JiguuColors.surface,
-    borderRadius: BorderRadius.lg,
-    padding: Spacing.xl,
+    backgroundColor: "#0F172A",
+    borderRadius: BorderRadius.xl,
+    paddingVertical: Spacing.xl,
+    paddingHorizontal: Spacing.lg,
     alignItems: "center",
-    elevation: 20,
-    shadowColor: "#000",
-    shadowOffset: { width: 0, height: 10 },
-    shadowOpacity: 0.5,
-    shadowRadius: 15,
   },
-  quitButton: {
-    padding: Spacing.sm,
+  resultConfetti: {
+    fontSize: 22,
+    lineHeight: 30,
+    marginBottom: 4,
+  },
+  resultEmojiBadge: {
+    width: 84,
+    height: 84,
+    borderRadius: 42,
+    borderWidth: 2.5,
+    alignItems: "center",
+    justifyContent: "center",
+    marginBottom: Spacing.sm,
+  },
+  resultEmoji: {
+    fontSize: 42,
+    lineHeight: 52,
+  },
+  resultTitle: {
+    fontSize: 22,
+    lineHeight: 30,
+    fontFamily: "NotoSans_700Bold",
+    textAlign: "center",
+    marginBottom: 4,
+  },
+  resultMessage: {
+    color: "#CBD5E1",
+    fontSize: 14.5,
+    lineHeight: 21,
+    textAlign: "center",
+    marginBottom: Spacing.lg,
+    paddingHorizontal: 4,
+  },
+  scoreRing: {
+    width: 116,
+    height: 116,
+    borderRadius: 58,
+    borderWidth: 6,
+    alignItems: "center",
+    justifyContent: "center",
+    marginBottom: Spacing.lg,
+    backgroundColor: "rgba(255,255,255,0.04)",
+  },
+  scoreRingPct: {
+    color: "#FFFFFF",
+    fontSize: 28,
+    lineHeight: 36,
+    fontFamily: "NotoSans_700Bold",
+  },
+  scoreRingSub: {
+    color: JiguuColors.textSecondary,
+    fontSize: 13,
+  },
+  statsRow: {
+    flexDirection: "row",
+    width: "100%",
+    backgroundColor: "rgba(0,0,0,0.3)",
+    borderRadius: BorderRadius.md,
+    paddingVertical: Spacing.sm,
+    marginBottom: Spacing.lg,
+    justifyContent: "space-around",
+  },
+  statBox: {
+    alignItems: "center",
+    flex: 1,
+  },
+  statDivider: {
+    width: 1,
+    backgroundColor: "rgba(255,255,255,0.1)",
+  },
+  statValue: {
+    fontSize: 20,
+    lineHeight: 28,
+    fontFamily: "NotoSans_700Bold",
+  },
+  statLabel: {
+    color: JiguuColors.textSecondary,
+    fontSize: 12,
+  },
+  resultPrimaryWrap: {
+    width: "100%",
+    borderRadius: BorderRadius.md,
+    overflow: "hidden",
+    marginBottom: Spacing.sm,
+  },
+  resultPrimary: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 8,
+    paddingVertical: 13,
+  },
+  resultPrimaryText: {
+    color: "#FFFFFF",
+    fontSize: 16,
+    fontFamily: "NotoSans_700Bold",
+  },
+  resultSecondary: {
+    width: "100%",
+    alignItems: "center",
+    paddingVertical: 11,
+    borderRadius: BorderRadius.md,
+    backgroundColor: "rgba(255,255,255,0.08)",
+  },
+  resultSecondaryText: {
+    color: JiguuColors.textSecondary,
+    fontSize: 14.5,
+    fontFamily: "NotoSans_700Bold",
   },
 });
