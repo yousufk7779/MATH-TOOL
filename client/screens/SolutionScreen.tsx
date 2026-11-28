@@ -1621,13 +1621,17 @@ function SolutionScreen() {
                       paddingVertical: 6,
                       borderRadius: BorderRadius.full,
                       marginVertical: Spacing.sm,
+                      // Urdu: same width as the stats table below, content centred with room to breathe
+                      ...(isUrdu
+                        ? { width: "100%" as const, justifyContent: "center" as const, borderRadius: BorderRadius.md, paddingVertical: 8 }
+                        : {}),
                     }}
                   >
                     <ThemedText
                       style={{
                         color: "#FFFFFF",
                         fontFamily: "NotoSans_700Bold",
-                        fontSize: 22,
+                        fontSize: isUrdu ? 26 : 22,
                       }}
                     >
                       {pct}
@@ -1662,7 +1666,7 @@ function SolutionScreen() {
                         style={{
                           color: "#4CAF50",
                           fontFamily: "NotoSans_700Bold",
-                          fontSize: 16,
+                          fontSize: isUrdu ? 22 : 16,
                         }}
                       >
                         ✓ {num(correctCount)}
@@ -1688,7 +1692,7 @@ function SolutionScreen() {
                         style={{
                           color: "#F44336",
                           fontFamily: "NotoSans_700Bold",
-                          fontSize: 16,
+                          fontSize: isUrdu ? 22 : 16,
                         }}
                       >
                         ✗ {num(wrongCount)}
@@ -1714,7 +1718,7 @@ function SolutionScreen() {
                         style={{
                           color: tierColor,
                           fontFamily: "NotoSans_700Bold",
-                          fontSize: 16,
+                          fontSize: isUrdu ? 22 : 16,
                         }}
                       >
                         {pct}
@@ -1753,7 +1757,7 @@ function SolutionScreen() {
                     style={{
                       width: "100%",
                       // Urdu: taller button so the tall ک of "کیجیے" is not cut by overflow hidden
-                      height: isUrdu ? 54 : 46,
+                      height: isUrdu ? 60 : 46,
                       borderRadius: BorderRadius.md,
                       overflow: "hidden",
                       marginBottom: Spacing.sm,
@@ -1773,13 +1777,22 @@ function SolutionScreen() {
                         gap: 8,
                       }}
                     >
-                      <Feather name="rotate-ccw" size={16} color="#FFFFFF" />
+                      <Feather
+                        name="rotate-ccw"
+                        size={16}
+                        color="#FFFFFF"
+                        // Urdu: icon pinned at the right so the label can use the full width
+                        style={isUrdu ? { position: "absolute", right: 18 } : undefined}
+                      />
                       <ThemedText
+                        // one line: Android can measure Nastaliq a little narrower than it draws and wrap the last word away
+                        numberOfLines={1}
                         style={{
                           color: "#FFFFFF",
                           fontFamily: "NotoSans_700Bold",
                           fontSize: 15,
                           ...ur(15, true),
+                          ...(isUrdu ? { width: "100%" as const, paddingHorizontal: 40, textAlign: "center" as const } : {}),
                         }}
                       >
                         {labels.retake}
@@ -1792,7 +1805,7 @@ function SolutionScreen() {
                     activeOpacity={0.7}
                     style={{
                       backgroundColor: "rgba(255, 255, 255, 0.08)",
-                      paddingVertical: isUrdu ? 3 : 10,
+                      paddingVertical: isUrdu ? 6 : 10,
                       borderRadius: BorderRadius.md,
                       width: "100%",
                       alignItems: "center",
@@ -1800,11 +1813,14 @@ function SolutionScreen() {
                     onPress={() => resetMCQs()}
                   >
                     <ThemedText
+                      // full width + one line: the whole label "بند کیجیے اور جائزہ لیجیے" always shows
+                      numberOfLines={1}
                       style={{
                         color: JiguuColors.textSecondary,
                         fontFamily: "NotoSans_700Bold",
                         fontSize: 14,
                         ...ur(14, true),
+                        ...(isUrdu ? { width: "100%" as const, textAlign: "center" as const } : {}),
                       }}
                     >
                       {labels.close}
