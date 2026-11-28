@@ -75,7 +75,11 @@ export const NavigationButtons = memo(function NavigationButtons({
               <View style={styles.arrowLine} />
               <View style={styles.arrowHead} />
             </View>
-            <ThemedText style={[styles.text, urdu && styles.urduText]} maxFontSizeMultiplier={1.15}>
+            <ThemedText
+              style={[styles.text, urdu && styles.urduText]}
+              numberOfLines={1}
+              maxFontSizeMultiplier={urdu ? 1 : 1.15}
+            >
               {urdu ? "واپس" : "Back"}
             </ThemedText>
           </View>
@@ -118,7 +122,11 @@ export const NavigationButtons = memo(function NavigationButtons({
           >
             <View style={[styles.borderInner, urdu && styles.urduInner]}>
               <Feather name="home" size={16} color={JiguuColors.textPrimary} />
-              <ThemedText style={[styles.text, urdu && styles.urduText]} maxFontSizeMultiplier={1.15}>
+              <ThemedText
+                style={[styles.text, urdu && styles.urduText]}
+                numberOfLines={1}
+                maxFontSizeMultiplier={urdu ? 1 : 1.15}
+              >
                 {urdu ? "ہوم" : "Home"}
               </ThemedText>
             </View>
@@ -210,7 +218,16 @@ const styles = StyleSheet.create({
   // Urdu captions: Nastaliq with room inside the label for its tall strokes; less button padding keeps the
   // header the same height as on other subjects
   urduInner: { paddingVertical: 0 },
-  urduText: { fontFamily: URDU_FONT, writingDirection: "rtl", ...urduTextBox(16, 32, 1.1, 0.65) },
+  // Urdu captions ("واپس" / "ہوم"): fixed, roomy width + one line, because Android measures Nastaliq a little
+  // narrower than it draws and would wrap the last letter away ("ہو"); no font scaling, so the 39px text box
+  // always fits the fixed 46px button (overflow hidden).
+  urduText: {
+    fontFamily: URDU_FONT,
+    writingDirection: "rtl",
+    textAlign: "center",
+    width: 56,
+    ...urduTextBox(16, 32, 1.1, 0.65),
+  },
   urduTitleContainer: { top: 1 },
   urduTitle: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(18, 36, 1.1, 0.45) },
   headerTitle: {
