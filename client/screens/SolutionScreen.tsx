@@ -1266,7 +1266,7 @@ function SolutionScreen() {
   // Urdu: wait (first time only, a moment) for the Nastaliq font, so text never flashes in the wrong font
   if (isUrdu && !urduReady) {
     return (
-      <ScreenWrapper showBackButton homeRoute={homeRoute}>
+      <ScreenWrapper showBackButton urdu homeRoute={homeRoute}>
         <View style={{ flex: 1, alignItems: "center", justifyContent: "center" }}>
           <ActivityIndicator size="large" color={accentColor} />
         </View>
@@ -1277,9 +1277,10 @@ function SolutionScreen() {
   return (
     <ScreenWrapper
       showBackButton
-      title={chapter ? `Chapter ${chapter.number}` : ""}
+      title={chapter ? (isUrdu ? `سبق ${toUrduDigits(chapter.number)}` : `Chapter ${chapter.number}`) : ""}
       titleColor={accentColor}
       homeRoute={homeRoute}
+      urdu={isUrdu}
     >
       <View style={styles.staticContainer}>
         <View style={[styles.tabContainer, isUrdu && { height: 48 }]}>

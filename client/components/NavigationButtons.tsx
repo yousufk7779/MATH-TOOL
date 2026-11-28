@@ -9,6 +9,7 @@ import { LinearGradient } from "expo-linear-gradient";
 import { ThemedText } from "@/components/ThemedText";
 import { Spacing, JiguuColors, BorderRadius } from "@/constants/theme";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
+import { URDU_FONT, URDU_FONT_BOLD, urduTextBox } from "@/utils/urduFont";
 
 type NavigationProp = NativeStackNavigationProp<RootStackParamList>;
 
@@ -16,6 +17,8 @@ interface NavigationButtonsProps {
   title?: string;
   titleColor?: string;
   hideHomeButton?: boolean;
+  /** Urdu subject screens: captions "واپس" / "ہوم" and the title in Nastaliq (positions unchanged). */
+  urdu?: boolean;
   /** Called before Back/Home leave the screen; call `proceed` to continue (e.g. after a "quit quiz?" prompt). */
   confirmLeave?: (proceed: () => void) => void;
   /** No longer used for Home (Home always opens the class selector); kept so existing callers still compile. */
@@ -27,6 +30,7 @@ export const NavigationButtons = memo(function NavigationButtons({
   titleColor,
   hideHomeButton,
   confirmLeave,
+  urdu,
 }: NavigationButtonsProps) {
   const navigation = useNavigation<NavigationProp>();
 
@@ -66,28 +70,29 @@ export const NavigationButtons = memo(function NavigationButtons({
           end={{ x: 1, y: 0 }}
           style={styles.gradient}
         >
-          <View style={styles.borderInner}>
+          <View style={[styles.borderInner, urdu && styles.urduInner]}>
             <View style={styles.arrowIcon}>
               <View style={styles.arrowLine} />
               <View style={styles.arrowHead} />
             </View>
-            <ThemedText style={styles.text} maxFontSizeMultiplier={1.15}>
-              Back
+            <ThemedText style={[styles.text, urdu && styles.urduText]} maxFontSizeMultiplier={1.15}>
+              {urdu ? "واپس" : "Back"}
             </ThemedText>
           </View>
         </LinearGradient>
       </Pressable>
 
       {title && (
-        <View style={styles.headerTitleContainer} pointerEvents="none">
+        <View style={[styles.headerTitleContainer, urdu && styles.urduTitleContainer]} pointerEvents="none">
           <ThemedText
             style={[
               styles.headerTitle,
+              urdu && styles.urduTitle,
               titleColor ? { color: titleColor } : null,
             ]}
             numberOfLines={1}
             ellipsizeMode="tail"
-            adjustsFontSizeToFit
+            adjustsFontSizeToFit={!urdu}
             minimumFontScale={0.78}
             maxFontSizeMultiplier={1.15}
           >
@@ -111,10 +116,10 @@ export const NavigationButtons = memo(function NavigationButtons({
             end={{ x: 1, y: 0 }}
             style={styles.gradient}
           >
-            <View style={styles.borderInner}>
+            <View style={[styles.borderInner, urdu && styles.urduInner]}>
               <Feather name="home" size={16} color={JiguuColors.textPrimary} />
-              <ThemedText style={styles.text} maxFontSizeMultiplier={1.15}>
-                Home
+              <ThemedText style={[styles.text, urdu && styles.urduText]} maxFontSizeMultiplier={1.15}>
+                {urdu ? "ہوم" : "Home"}
               </ThemedText>
             </View>
           </LinearGradient>
@@ -195,6 +200,12 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
+  // Urdu captions: Nastaliq with room inside the label for its tall strokes; less button padding keeps the
+  // header the same height as on other subjects
+  urduInner: { paddingVertical: 2 },
+  urduText: { fontFamily: URDU_FONT, writingDirection: "rtl", ...urduTextBox(16, 32, 1.1, 0.65) },
+  urduTitleContainer: { top: 1 },
+  urduTitle: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(18, 36, 1.1, 0.45) },
   headerTitle: {
     textAlign: "center",
     color: JiguuColors.textPrimary,

@@ -30,7 +30,7 @@ function Class10UrduScreen() {
   const fontsReady = useUrduFonts(true);
 
   return (
-    <ScreenWrapper showBackButton homeRoute="Home">
+    <ScreenWrapper showBackButton urdu homeRoute="Home">
       {!fontsReady ? (
         <View style={styles.loading}>
           <ActivityIndicator size="large" color="#FFFFFF" />

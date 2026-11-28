@@ -15,6 +15,8 @@ interface ScreenWrapperProps {
   homeRoute?: any;
   /** Optional prompt before Back/Home leave the screen (see NavigationButtons). */
   confirmLeave?: (proceed: () => void) => void;
+  /** Urdu subject screens: Urdu captions/title in the header. */
+  urdu?: boolean;
 }
 
 export const ScreenWrapper = memo(function ScreenWrapper({
@@ -25,6 +27,7 @@ export const ScreenWrapper = memo(function ScreenWrapper({
   titleColor,
   homeRoute,
   confirmLeave,
+  urdu,
 }: ScreenWrapperProps) {
   return (
     <View style={styles.container}>
@@ -36,6 +39,7 @@ export const ScreenWrapper = memo(function ScreenWrapper({
           hideHomeButton={hideHomeButton}
           homeRoute={homeRoute}
           confirmLeave={confirmLeave}
+          urdu={urdu}
         />
       ) : null}
       <View style={styles.content}>{children}</View>
