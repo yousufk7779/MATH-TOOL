@@ -136,7 +136,7 @@ function ChapterListScreen() {
   const centerChapters = subject.includes("English") || isUrdu;
 
   return (
-    <ScreenWrapper showBackButton hideHomeButton homeRoute={homeRoute}>
+    <ScreenWrapper showBackButton homeRoute={homeRoute}>
       {isUrdu && !urduReady ? (
         <View style={{ flex: 1, alignItems: "center", justifyContent: "center" }}>
           <ActivityIndicator size="large" color="#FFFFFF" />

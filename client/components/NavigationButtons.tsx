@@ -16,6 +16,7 @@ interface NavigationButtonsProps {
   title?: string;
   titleColor?: string;
   hideHomeButton?: boolean;
+  /** No longer used for Home (Home always opens the class selector); kept so existing callers still compile. */
   homeRoute?: keyof RootStackParamList;
 }
 
@@ -23,7 +24,6 @@ export const NavigationButtons = memo(function NavigationButtons({
   title,
   titleColor,
   hideHomeButton,
-  homeRoute = "Home",
 }: NavigationButtonsProps) {
   const navigation = useNavigation<NavigationProp>();
 
@@ -32,13 +32,15 @@ export const NavigationButtons = memo(function NavigationButtons({
     navigation.goBack();
   }, [navigation]);
 
+  // Home always returns to the class selector (the app's first screen) with a fresh history,
+  // so Back from there cannot reopen an old chapter or quiz.
   const handleHome = useCallback(() => {
     lightImpact();
     navigation.reset({
-      index: 1,
-      routes: [{ name: "ClassSelector" }, { name: homeRoute as any }],
+      index: 0,
+      routes: [{ name: "ClassSelector" }],
     });
-  }, [navigation, homeRoute]);
+  }, [navigation]);
 
   return (
     <View style={styles.container}>

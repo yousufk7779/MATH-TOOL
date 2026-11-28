@@ -20,7 +20,7 @@ function HomeScreen() {
   const navigation = useNavigation<HomeScreenNavigationProp>();
 
   return (
-    <ScreenWrapper showBackButton hideHomeButton>
+    <ScreenWrapper showBackButton>
       <ScrollView
         style={styles.scrollView}
         contentContainerStyle={styles.content}

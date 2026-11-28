@@ -86,7 +86,7 @@ function QuickNotesScreen() {
   const homeRoute = getHomeRoute(className);
 
   return (
-    <ScreenWrapper showBackButton hideHomeButton homeRoute={homeRoute}>
+    <ScreenWrapper showBackButton homeRoute={homeRoute}>
       <View style={styles.container}>
         <View style={styles.header}>
           <ThemedText style={[styles.title, { color: JiguuColors.accent1 }]}>

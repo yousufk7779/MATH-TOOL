@@ -28,7 +28,7 @@ function Class9UrduScreen() {
   const fontsReady = useUrduFonts(true);
 
   return (
-    <ScreenWrapper showBackButton hideHomeButton homeRoute="Class9">
+    <ScreenWrapper showBackButton homeRoute="Class9">
       {!fontsReady ? (
         <View style={styles.loading}>
           <ActivityIndicator size="large" color="#FFFFFF" />

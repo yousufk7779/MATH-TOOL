@@ -17,7 +17,7 @@ function Class11EnglishScreen() {
   const navigation = useNavigation<Class11EnglishScreenNavigationProp>();
 
   return (
-    <ScreenWrapper showBackButton hideHomeButton homeRoute="Class11">
+    <ScreenWrapper showBackButton homeRoute="Class11">
       <ScrollView
         style={styles.scrollView}
         contentContainerStyle={styles.content}

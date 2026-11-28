@@ -20,7 +20,7 @@ function Class12Screen() {
   const navigation = useNavigation<Class12ScreenNavigationProp>();
 
   return (
-    <ScreenWrapper showBackButton hideHomeButton homeRoute="ClassSelector">
+    <ScreenWrapper showBackButton homeRoute="ClassSelector">
       <ScrollView
         style={styles.scrollView}
         contentContainerStyle={styles.content}

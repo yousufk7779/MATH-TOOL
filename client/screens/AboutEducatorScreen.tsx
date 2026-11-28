@@ -66,7 +66,7 @@ function AboutEducatorScreen() {
   }, []);
 
   return (
-    <ScreenWrapper showBackButton hideHomeButton>
+    <ScreenWrapper showBackButton>
       <Modal
         visible={offlineVisible}
         transparent

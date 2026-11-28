@@ -17,7 +17,7 @@ function Class11BiologyScreen() {
   const navigation = useNavigation<Class11BiologyScreenNavigationProp>();
 
   return (
-    <ScreenWrapper showBackButton hideHomeButton homeRoute="Class11">
+    <ScreenWrapper showBackButton homeRoute="Class11">
       <ScrollView
         style={styles.scrollView}
         contentContainerStyle={styles.content}

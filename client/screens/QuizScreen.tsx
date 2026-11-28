@@ -351,7 +351,6 @@ export default function QuizScreen() {
   return (
     <ScreenWrapper
       showBackButton={viewState !== "active"}
-      hideHomeButton
       homeRoute={homeRoute}
     >
       <ScrollView

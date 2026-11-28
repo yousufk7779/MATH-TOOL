@@ -28,7 +28,7 @@ function ScienceTopicsScreen() {
   const homeRoute = getHomeRoute(className);
 
   return (
-    <ScreenWrapper showBackButton hideHomeButton homeRoute={homeRoute}>
+    <ScreenWrapper showBackButton homeRoute={homeRoute}>
       <ScrollView
         style={styles.scrollView}
         contentContainerStyle={styles.content}
