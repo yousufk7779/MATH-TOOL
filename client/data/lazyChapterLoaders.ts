@@ -2659,6 +2659,7 @@ export const lazyChapterLoaders: Record<string, () => any> = {
 
   // finished Class 10 Urdu chapters (override the placeholders above)
   "c10-urdu-p1": () => require("./content/c10-urdu-p1").c10UrduP1,
+  "c10-urdu-p2": () => require("./content/c10-urdu-p2").c10UrduP2,
 
   // Class 9 Urdu (JKBOSE بہارستانِ اردو): placeholders until each chapter is written
   ...Object.fromEntries(
