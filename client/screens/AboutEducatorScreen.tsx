@@ -106,11 +106,11 @@ function AboutEducatorScreen() {
             </View>
             <ThemedText style={styles.name}>Sameer Sir</ThemedText>
             <ThemedText style={styles.role}>
-              {"Founder & Lead Educator, JiGUU EdTech\nInternational Author"}
+              {"Founder & Lead Educator, JiGUU EdTech\nTechnology Educator, Author and Mentor"}
             </ThemedText>
             <ThemedText style={styles.bodyText}>
-              Sameer Sir (Sameer Khan / Sumeer Yousaf Khan) is an international
-              author, technology educator, and mentor with over a decade of
+              Sameer Sir (Sameer Khan / Sumeer Yousaf Khan) is a Technology
+              Educator, Author and Mentor with over a decade of
               dedicated teaching and curriculum mentorship in Jammu & Kashmir's
               School Education Department. Known for his teaching philosophy of{" "}
               <ThemedText style={styles.italic}>
@@ -329,6 +329,8 @@ const styles = StyleSheet.create({
     textAlign: "center",
     marginBottom: Spacing.lg,
     fontFamily: "NotoSans_400Regular",
+    // small side buffer so Android never drops the last word of the centred line ("…Author and Mentor")
+    paddingHorizontal: 4,
   },
   bodyText: {
     ...Typography.body,
