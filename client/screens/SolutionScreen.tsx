@@ -339,7 +339,9 @@ const SubTabButton = memo(
             numberOfLines={1}
             maxFontSizeMultiplier={1.1}
           >
-            {title}
+            {/* A label starting with Nastaliq ک / گ: its stroke reaches past the right (start) edge of the text box,
+                where Android cuts it. No-break spaces on both sides give it room and keep the label centred. */}
+            {/^[کگ]/.test(title) ? "\u00A0\u00A0\u00A0\u00A0" + title + "\u00A0\u00A0\u00A0\u00A0" : title}
           </ThemedText>
         </Pressable>
       );
