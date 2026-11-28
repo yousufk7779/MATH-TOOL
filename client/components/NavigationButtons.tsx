@@ -137,7 +137,11 @@ const styles = StyleSheet.create({
     marginTop: Spacing.md,
     marginBottom: Spacing.sm,
   },
+  // Back and Home share one fixed size (never shrink, so "Home" can't be cut to "Ho"); content centred
   buttonContainer: {
+    width: 116,
+    height: 46,
+    flexShrink: 0,
     borderRadius: BorderRadius.xl,
     overflow: "hidden",
     elevation: 3,
@@ -147,13 +151,16 @@ const styles = StyleSheet.create({
     shadowRadius: 4,
   },
   gradient: {
+    flex: 1,
     padding: 1.5, // Outer spacing for border feel
   },
   borderInner: {
+    flex: 1,
     flexDirection: "row",
     alignItems: "center",
-    paddingVertical: 8,
-    paddingHorizontal: Spacing.lg,
+    justifyContent: "center",
+    paddingVertical: 0,
+    paddingHorizontal: Spacing.sm,
     borderRadius: BorderRadius.xl - 1.5,
     borderWidth: 1.2,
     borderColor: "rgba(255,255,255,0.2)",
@@ -202,7 +209,7 @@ const styles = StyleSheet.create({
   },
   // Urdu captions: Nastaliq with room inside the label for its tall strokes; less button padding keeps the
   // header the same height as on other subjects
-  urduInner: { paddingVertical: 2 },
+  urduInner: { paddingVertical: 0 },
   urduText: { fontFamily: URDU_FONT, writingDirection: "rtl", ...urduTextBox(16, 32, 1.1, 0.65) },
   urduTitleContainer: { top: 1 },
   urduTitle: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(18, 36, 1.1, 0.45) },

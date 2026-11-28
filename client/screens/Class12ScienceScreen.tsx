@@ -2,11 +2,9 @@ import React, { memo } from "react";
 import { StyleSheet, View, ScrollView } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
-import { LinearGradient } from "expo-linear-gradient";
 
 import { ScreenWrapper } from "@/components/ScreenWrapper";
 import { ColorButton } from "@/components/ColorButton";
-import { ThemedText } from "@/components/ThemedText";
 import { Spacing } from "@/constants/theme";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 
@@ -26,32 +24,6 @@ function Class12ScienceScreen() {
         showsVerticalScrollIndicator={false}
       >
         <View style={styles.centerWrapper}>
-          <View style={styles.headerContainer}>
-            <View style={styles.titleRow}>
-              <ThemedText style={styles.titleWhite}>Select Your Science Subject</ThemedText>
-          </View>
-
-          <View style={styles.decorationContainer}>
-            <LinearGradient
-              colors={["#4FC3F7", "#A089CC"]}
-              start={{ x: 0, y: 0 }}
-              end={{ x: 1, y: 0 }}
-              style={styles.decLine}
-            />
-            <LinearGradient
-              colors={["#A089CC", "#C26CC1"]}
-              start={{ x: 0, y: 0 }}
-              end={{ x: 1, y: 0 }}
-              style={styles.decDot}
-            />
-            <LinearGradient
-              colors={["#C26CC1", "#FF4FA3"]}
-              start={{ x: 0, y: 0 }}
-              end={{ x: 1, y: 0 }}
-              style={styles.decLine}
-            />
-          </View>
-        </View>
 
         <View style={styles.buttonsContainer}>
           {/* 1. PHYSICS BUTTON */}
@@ -143,7 +115,6 @@ const styles = StyleSheet.create({
   centerWrapper: {
     width: "100%",
     justifyContent: "center",
-    marginTop: -20,
   },
   headerContainer: {
     alignItems: "center",
