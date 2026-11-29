@@ -1,303 +1,143 @@
 import { ChapterContent } from "../types";
 
-const themeColor = "#673AB7";
-
 export const c8Civ5: ChapterContent = {
-  id: "c8-civ-5",
-  number: 5,
-  title: "Judiciary",
-  introduction: "Examines the role and independence of the Indian Judiciary. Details the three-tier court structure (Subordinate Courts, High Courts, and Supreme Court), the appellate system (illustrated by the landmark Sudha Goel dowry death case), the distinction between Criminal Law and Civil Law, and revolutionary reforms like Public Interest Litigation (PIL) that ensure access to justice for all.",
-  isHtmlView: true,
-  htmlOverview: `
-    <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-      <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 18px; margin-bottom: 22px; box-shadow: 0 4px 16px rgba(0,0,0,0.3);">
-        <h2 style="color: ${themeColor}; margin: 0 0 10px 0; font-size: 20px; font-weight: 700; letter-spacing: 0.3px;">Chapter 5: Judiciary</h2>
-        <p style="color: #E2E8F0; margin: 0; font-size: 15px; line-height: 1.7; text-align: justify;">
-          The Indian Judiciary plays a crucial role in the functioning of India&rsquo;s democracy. An independent judiciary is vital for upholding the Constitution, protecting Fundamental Rights, resolving disputes between citizens and governments, and exercising judicial review over legislative acts.
-        </p>
-      </div>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📌 Key Concepts & Learning Highlights
-      </h3>
-      <ul style="color: #CBD5E1; padding-left: 20px; font-size: 15px; line-height: 1.85; text-align: justify;">
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Independent Judiciary:</b> Shielded from interference by the legislature or executive. Judges are appointed with minimal political interference and cannot be easily removed.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Structure of Courts:</b> Pyramidal structure with District/Subordinate courts at the base, High Courts at the state level, and the Supreme Court of India in New Delhi as the apex court.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Appellate System:</b> A person who feels that the judgement given by a lower court is not just can appeal to a higher court.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Public Interest Litigation (PIL):</b> Introduced in the 1980s by the Supreme Court to simplify procedure and allow any person or NGO to seek justice on behalf of oppressed citizens.</li>
-      </ul>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📖 Comprehensive Study Summary
-      </h3>
-      <div style="background: rgba(15, 23, 42, 0.6); border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-top: 10px;">
-        <p style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-          Below are all 8 official NCERT textbook exercise questions and answers, solved thoroughly in student-friendly, point-wise language.
-        </p>
-      </div>
-    </div>
-  `,
-  htmlExercises: {
-    "exercises": `
-      <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-        <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 16px; margin-bottom: 22px;">
-          <h2 style="color: ${themeColor}; margin: 0 0 6px 0; font-size: 19px; font-weight: 700;">NCERT Solutions & Textbook Exercises</h2>
-          <p style="color: #94A3B8; margin: 0; font-size: 14px;">Chapter 5: Judiciary</p>
-        </div>
-
-        <!-- Question 1 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">1. You read that one of the main functions of the judiciary is &lsquo;upholding the law and enforcing Fundamental Rights&rsquo;. Why do you think an independent judiciary is necessary to carry out this important function?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b> An independent judiciary is essential to carry out this function for the following reasons:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Shield from Political Pressure:</b> It protects judges from external pressure or intimidation by powerful politicians, ministers, or wealthy businesspersons.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Impartial Justice:</b> Independence ensures that court judgments are delivered strictly on the basis of facts, evidence, and constitutional law, without fear or favour.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Protection of Citizens&rsquo; Rights:</b> Any citizen can freely approach courts against any government official if their Fundamental Rights are violated.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Power of Judicial Review:</b> It gives courts the power to declare any law passed by Parliament null and void if it violates the basic structure or Fundamental Rights guaranteed by the Constitution.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 2 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">2. Re-read the list of Fundamental Rights provided in Chapter 1. How do you think the Right to Constitutional Remedies connects to the idea of judicial review?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b> The Right to Constitutional Remedies and Judicial Review are deeply interconnected:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">The Citizen&rsquo;s Shield:</b> The <b>Right to Constitutional Remedies</b> (Article 32) allows any citizen to move directly to the High Court or Supreme Court if they believe their Fundamental Rights have been violated by the State.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">The Court&rsquo;s Sword:</b> <b>Judicial Review</b> is the constitutional power of the higher judiciary to examine any law passed by the legislature or executive order. If the court finds it violates Fundamental Rights, it strikes it down as unconstitutional.</li>
-              <li style="margin-bottom: 6px;">Therefore, the Right to Constitutional Remedies provides the citizen with the legal weapon to challenge state injustice, while judicial review provides the court with the authority to invalidate unjust laws and provide relief.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 3 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">3. In the following illustration, fill in each tier with the judgments given by the various courts in the Sudha Goel case.</p>
-          <div style="overflow-x: auto; margin-top: 8px;">
-            <table style="width: 100%; border-collapse: collapse; color: #E2E8F0; font-size: 14px;">
-              <thead>
-                <tr style="background: rgba(103, 58, 183, 0.25); text-align: left;">
-                  <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); color: ${themeColor}; width: 28%;">Judicial Tier</th>
-                  <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Judgment in the Sudha Goel Case</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">1. Lower Court (Trial Court)</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">In 1980, the Trial Court convicted Sudha&rsquo;s husband Laxman Kumar, his mother Shakuntala, and his brother-in-law Subhash Chandra of murder and <b>sentenced all three to death</b>.</td>
-                </tr>
-                <tr style="background: rgba(255,255,255,0.02);">
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">2. High Court</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">In 1983, on appeal, the Delhi High Court set aside the trial court ruling, decided that Sudha had died due to an accidental kerosene stove fire, and <b>acquitted all three accused</b>.</td>
-                </tr>
-                <tr>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">3. Supreme Court</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">In 1985, on appeal by women&rsquo;s groups, the Supreme Court examined the evidence, found Laxman and his mother Shakuntala guilty of murder and <b>sentenced them to life imprisonment</b>, while acquitting Subhash Chandra for lack of sufficient evidence.</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- Question 4 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">4. Keeping the Sudha Goel case in mind, tick the sentences that are true and correct the ones that are false.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.8; padding-left: 6px;">
-            <p style="margin: 6px 0;">(a) The accused took the case to the High Court because they were unhappy with the decision of the Trial Court.<br/>
-            &rarr; <b style="color: #4CAF50;">True</b> (Under the appellate system, an unhappy party can appeal to a higher court).</p>
-            <p style="margin: 6px 0;">(b) They went to the High Court after the Supreme Court had given its decision.<br/>
-            &rarr; <b style="color: #FF5252;">False</b><br/>
-            <span style="color: #CBD5E1;"><b>Correction:</b> They went to the High Court after the <b>Trial Court</b> had given its decision. The Supreme Court was approached only after the High Court verdict.</span></p>
-            <p style="margin: 6px 0;">(c) If they do not like the Supreme Court verdict, the accused can go back again to the Trial Court.<br/>
-            &rarr; <b style="color: #FF5252;">False</b><br/>
-            <span style="color: #CBD5E1;"><b>Correction:</b> If they do not like the Supreme Court verdict, the accused <b>cannot</b> go back to the Trial Court because the Supreme Court is the apex and highest court in India, and its decisions are final and binding.</span></p>
-          </div>
-        </div>
-
-        <!-- Question 5 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">5. Why do you think the introduction of Public Interest Litigation (PIL) in the 1980s is a significant step in ensuring access to justice for all?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b> The introduction of PIL in the early 1980s by the Supreme Court was a revolutionary step for access to justice:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Overcoming Barriers for the Poor:</b> For millions of impoverished, illiterate citizens, going to court was impossible due to heavy legal expenses, complex paperwork, and fear.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Third-Party Filing:</b> PIL allowed any public-spirited individual or organization to file a case in the High Court or Supreme Court on behalf of those whose rights were violated.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Simplified Legal Process:</b> The procedure was made so simple that even a letter or telegram addressed to the Chief Justice could be treated as a writ petition.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Landmark Relief:</b> PILs successfully rescued bonded labourers from inhuman quarry conditions, freed undertrial prisoners in Bihar who had spent more time in jail than their maximum sentences, and secured mid-day meals in government schools.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 6 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">6. Re-read excerpts from the judgment on the Olga Tellis vs Bombay Municipal Corporation case. Now, write in your own words what the judges meant when they said that the Right to Livelihood was part of the Right to Life.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b> In the landmark <i>Olga Tellis vs BMC</i> case (1985), the Supreme Court connected the <b>Right to Livelihood</b> with the fundamental <b>Right to Life (Article 21)</b>:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">More Than Mere Animal Existence:</b> The judges ruled that &lsquo;life&rsquo; does not mean mere physical or animal existence; it encompasses everything that makes a human life meaningful, dignified, and worth living.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Inseparable Link with Livelihood:</b> A person cannot live without the means of earning their livelihood &ndash; that is, food, clothing, and shelter.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Application to Slum Dwellers:</b> The poor pavement and slum dwellers lived near their workplaces in Mumbai because they had no other place to stay. Evicting them from their shanties without alternative shelter would destroy their jobs and sources of food, which directly amounts to a deprivation of life.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 7 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">7. Write a story around the theme, &lsquo;Justice delayed is justice denied&rsquo;.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer / Concept Summary:</b></p>
-            <p style="margin: 0; line-height: 1.8;">
-              The legal proverb &ldquo;Justice delayed is justice denied&rdquo; highlights that if legal remedy is not delivered in a timely manner, it is effectively equivalent to having no justice at all.<br/><br/>
-              <b>Illustrative Example:</b> Ramu was an honest small farmer whose fertile farm was illegally seized by a wealthy local landlord. Ramu approached the court seeking justice. Due to endless adjournments, shifting dates, and slow court procedures, the case dragged on for 28 years. Ramu spent his life savings on legal fees, suffered extreme poverty, and died waiting for the verdict. Two years after his death, the court finally ruled in Ramu's favour and ordered the land to be returned. Although justice was technically delivered on paper, it came far too late to benefit Ramu. This illustrates how prolonged delays rob victims of real justice.
-            </p>
-          </div>
-        </div>
-
-        <!-- Question 8 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">8. Make sentences with each of the glossary words given below:</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.85; padding-left: 4px;">
-            <p style="margin: 6px 0;">1. <b style="color: #93C5FD;">Acquit:</b> The judge decided to <b>acquit</b> the innocent man after the police found no credible evidence against him.</p>
-            <p style="margin: 6px 0;">2. <b style="color: #93C5FD;">To Appeal:</b> The lawyer advised the family <b>to appeal</b> to the High Court against the trial court&rsquo;s verdict.</p>
-            <p style="margin: 6px 0;">3. <b style="color: #93C5FD;">Compensation:</b> The state government provided financial <b>compensation</b> to the accident victims and their families.</p>
-            <p style="margin: 6px 0;">4. <b style="color: #93C5FD;">Eviction:</b> Slum dwellers protested against their sudden <b>eviction</b> by the municipal authorities without rehabilitation.</p>
-            <p style="margin: 6px 0;">5. <b style="color: #93C5FD;">Violation:</b> Denying children access to elementary education is a direct <b>violation</b> of their Fundamental Rights.</p>
-          </div>
-        </div>
-
-      </div>
-    `
+  "id": "c8-civ-5",
+  "number": 5,
+  "title": "Judiciary",
+  "introduction": "Examines the role and independence of the Indian Judiciary. Details the three-tier court structure (Subordinate Courts, High Courts, and Supreme Court), the appellate system (illustrated by the landmark Sudha Goel dowry death case), the distinction between Criminal Law and Civil Law, and revolutionary reforms like Public Interest Litigation (PIL) that ensure access to justice for all.",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #C2185B; color: #F8BBD0; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #C2185B; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #C2185B; padding-right: 9px; color: #F8BBD0; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #C2185B; font-weight: 700; color: #F8BBD0; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(194, 24, 91, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #C2185B; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #C2185B !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(194, 24, 91, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #C2185B !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #F8BBD0; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #F8BBD0 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #C2185B !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(194, 24, 91, 0.15); border: 1px solid #C2185B; color: #F8BBD0; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(194, 24, 91, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(194, 24, 91, 0.2); color: #F8BBD0; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #F8BBD0; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #F8BBD0; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #C2185B; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Role of the Judiciary</div><div class=\"pr s\">The judiciary is very important for democracy. An independent judiciary:</div><div class=\"li\"><span>1.</span><span>upholds the Constitution</span></div><div class=\"li\"><span>2.</span><span>protects Fundamental Rights</span></div><div class=\"li\"><span>3.</span><span>settles disputes between citizens and governments</span></div><div class=\"li\"><span>4.</span><span>reviews laws <span class=\"nb\">(judicial review)</span></span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Independent Judiciary</div><div class=\"pr\">The legislature and the executive cannot interfere in its work. There is very little political interference in the appointment of judges, and it is difficult to remove a judge.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Structure of Courts</div><div class=\"pr s\">The courts are like a pyramid:</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">District <span class=\"nb\">(subordinate)</span> courts</span> at the base</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">High Courts</span> at the state level</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Supreme Court of India</span> in New Delhi at the top</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Appellate System</div><div class=\"pr s\">A person who feels that the judgment of a lower court is not just can appeal to a higher court.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 5. Criminal Law and Civil Law</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">Criminal law</span> deals with acts that the law defines as offences, such as theft and murder.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Civil law</span> deals with harm to the rights of individuals, such as disputes over property, rent and divorce.</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 6. Public Interest Litigation (PIL)</div><div class=\"pr s\">The Supreme Court introduced it in the 1980s. Any person or organisation can go to court on behalf of people whose rights are violated.</div></div>\n</div>",
+  "htmlExercises": {
+    "exercises": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #C2185B; color: #F8BBD0; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #C2185B; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #C2185B; padding-right: 9px; color: #F8BBD0; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #C2185B; font-weight: 700; color: #F8BBD0; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(194, 24, 91, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #C2185B; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #C2185B !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(194, 24, 91, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #C2185B !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #F8BBD0; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #F8BBD0 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #C2185B !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(194, 24, 91, 0.15); border: 1px solid #C2185B; color: #F8BBD0; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(194, 24, 91, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(194, 24, 91, 0.2); color: #F8BBD0; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #F8BBD0; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #F8BBD0; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #C2185B; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">You read that one of the main functions of the judiciary is ‘upholding the law and enforcing Fundamental Rights’. Why do you think an independent judiciary is necessary to carry out this important function?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">No political pressure:</span> Judges are protected from the pressure of politicians, ministers and rich people.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Fair justice:</span> Judgments are based only on facts, evidence and law, without fear or favour.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Protection of rights:</span> Any citizen can go to court, even against the government, if their Fundamental Rights are violated.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Judicial review:</span> The courts can strike down a law made by Parliament if it violates the Constitution.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">So that courts can give fair justice and protect rights without any pressure</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Re-read the list of Fundamental Rights provided in Chapter 1. How do you think the Right to Constitutional Remedies connects to the idea of judicial review?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Right to Constitutional Remedies:</span> It allows citizens to go to the High Court or the Supreme Court if they believe that the State has violated their Fundamental Rights.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Judicial review:</span> The court can examine a law or an order of the executive. It can strike it down if it violates Fundamental Rights.</span></div><div class=\"pr s\">So the Right to Constitutional Remedies allows a citizen to challenge an unjust law, and judicial review gives the court the power to cancel it.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Citizens can go to court for their rights, and the court can strike down the unjust law.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">In the following illustration, fill in each tier with the judgments given by the various courts in the Sudha Goel case.</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) Lower Court <span class=\"nb\">(Trial Court)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">In 1980, the Trial Court found Sudha's husband Laxman, his mother Shakuntala and his brother-in-law Subhash Chandra guilty of murder. It sentenced all three to death.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">All three were sentenced to death.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) High Court</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">In 1983, on appeal, the High Court decided that Sudha had died due to an accidental fire from the kerosene stove. It acquitted all three.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">All three were acquitted.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) Supreme Court</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr\">In 1985, on the appeal of women's groups, the Supreme Court found Laxman and his mother guilty and sentenced them to life imprisonment. It acquitted Subhash Chandra because there was not enough evidence against him.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Laxman and his mother got life imprisonment; Subhash Chandra was acquitted.</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Keeping the Sudha Goel case in mind, tick the sentences that are true and correct the ones that are false.</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) The accused took the case to the High Court because they were unhappy with the decision of the Trial Court.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Under the appellate system, a person can appeal to a higher court.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">True</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) They went to the High Court after the Supreme Court had given its decision.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\"><span class=\"lb\">Correction:</span> They went to the High Court after the <span class=\"lb\">Trial Court</span> had given its decision.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">False</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) If they do not like the Supreme Court verdict, the accused can go back again to the Trial Court.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr\"><span class=\"lb\">Correction:</span> If they do not like the Supreme Court verdict, the accused <span class=\"lb\">cannot</span> go back to the Trial Court. The Supreme Court is the highest court and its decisions are binding.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">False</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">Why do you think the introduction of Public Interest Litigation <span class=\"nb\">(PIL)</span> in the 1980s is a significant step in ensuring access to justice for all?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Help to the poor:</span> Poor and illiterate people could not go to court because of heavy expenses, paperwork and fear.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Others can file a case:</span> PIL allows any person or organisation to file a case in the High Court or the Supreme Court on behalf of those whose rights are violated.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Simple process:</span> Even a letter or telegram to the Chief Justice could be treated as a PIL.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Results:</span> PIL helped to free bonded labourers and to release prisoners in Bihar who were kept in jail even after their punishment was over. It also brought the mid-day meal in government schools.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">It is a simple process by which anyone can seek justice on behalf of the poor.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">Re-read excerpts from the judgment on the Olga Tellis vs Bombay Municipal Corporation case. Now, write in your own words what the judges meant when they said that the Right to Livelihood was part of the Right to Life.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Meaning of life:</span> Life <span class=\"nb\">(Article 21)</span> does not mean only animal existence. It includes everything that makes life worth living.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Link with livelihood:</span> A person cannot live without the means of living, that is, food, clothing and shelter.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Slum dwellers:</span> The slum and pavement dwellers of Mumbai lived near their place of work. If they were evicted, they would lose their jobs and livelihood. This would take away their life.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">No one can live without a means of livelihood, so it is a part of the Right to Life.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">Write a story around the theme, ‘Justice delayed is justice denied’.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Ramu was an honest farmer. A rich landlord took away his land illegally. Ramu went to court for justice.</div><div class=\"pr\">The hearings were put off again and again, and new dates were given. The case went on for 28 years. Ramu spent all his savings on the case and became very poor. He died waiting for the verdict.</div><div class=\"pr s\">Two years after his death, the court ruled in his favour and ordered that the land should be returned. But it was too late. The justice was of no use to Ramu.</div><div class=\"pr s\">The story shows that justice delayed is justice denied.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Justice that comes too late is of no use to the person who needs it.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 8:</div><div class=\"q-text\">Make sentences with each of the glossary words given below:</div><div class=\"sub-item first\"><div class=\"sub-q\">1. Acquit</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">The judge decided to <span class=\"lb\">acquit</span> the innocent man because there was no evidence against him.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">To declare that a person is not guilty</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">2. To Appeal</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">The lawyer advised the family <span class=\"lb\">to appeal</span> to the High Court against the verdict of the trial court.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">To ask a higher court to hear a case again</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">3. Compensation</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">The state government gave <span class=\"lb\">compensation</span> to the families of the accident victims.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Money given to make up for a loss or injury</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">4. Eviction</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">The slum dwellers protested against their sudden <span class=\"lb\">eviction</span> by the municipal authorities.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">The removal of people from the place where they live</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">5. Violation</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Not allowing children to go to school is a <span class=\"lb\">violation</span> of their Fundamental Rights.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">The act of breaking a law or a right</span></div></div></div></div>\n</div>"
   },
-  exercises: [
+  "exercises": [
     {
-      id: "exercises",
-      name: "Textbook Solutions",
-      questions: []
+      "id": "exercises",
+      "name": "Textbook Solutions",
+      "questions": []
     }
   ],
-  mcqs: [
+  "mcqs": [
     {
-      id: "c8-civ-5-mcq-1",
-      question: "Where is the apex Supreme Court of India located?",
-      options: [
+      "id": "c8-civ-5-mcq-1",
+      "question": "<div style='text-align: justify;'>Where is the apex Supreme Court of India located?</div>",
+      "options": [
         "A):   New Delhi",
         "B):   Mumbai",
         "C):   Kolkata",
-        "D):   Chennai",
+        "D):   Chennai"
       ],
-      correctAnswer: "a",
-      explanation: "The Supreme Court of India was established on 26 January 1950 and is located on Tilak Marg in New Delhi."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Supreme Court of India was established on 26 January 1950 and is located on Tilak Marg in New Delhi.</div>"
     },
     {
-      id: "c8-civ-5-mcq-2",
-      question: "Who presides over the Supreme Court of India as its judicial head?",
-      options: [
+      "id": "c8-civ-5-mcq-2",
+      "question": "<div style='text-align: justify;'>Who presides over the Supreme Court of India as its judicial head?</div>",
+      "options": [
         "A):   Attorney General",
         "B):   Chief Justice of India (CJI)",
         "C):   Union Law Minister",
-        "D):   Solicitor General",
+        "D):   Solicitor General"
       ],
-      correctAnswer: "b",
-      explanation: "The Chief Justice of India (CJI) heads the Supreme Court along with other designated judges."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Chief Justice of India (CJI) heads the Supreme Court along with other designated judges.</div>"
     },
     {
-      id: "c8-civ-5-mcq-3",
-      question: "Which landmark procedural innovation was devised by the Supreme Court in the 1980s to make justice accessible to the poorest citizens?",
-      options: [
+      "id": "c8-civ-5-mcq-3",
+      "question": "<div style='text-align: justify;'>Which landmark procedural innovation was devised by the Supreme Court in the 1980s to make justice accessible to the poorest citizens?</div>",
+      "options": [
         "A):   Martial Law",
         "B):   Summary Trial",
         "C):   Public Interest Litigation (PIL)",
-        "D):   Special Ordinance",
+        "D):   Special Ordinance"
       ],
-      correctAnswer: "c",
-      explanation: "Public Interest Litigation (PIL) allows any citizen or NGO to file a case directly in the High Court or Supreme Court on behalf of oppressed groups."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Public Interest Litigation (PIL) allows any citizen or NGO to file a case directly in the High Court or Supreme Court on behalf of oppressed groups.</div>"
     },
     {
-      id: "c8-civ-5-mcq-4",
-      question: "What is the constitutional system called where an individual dissatisfied with a lower court verdict can take the case to a higher court?",
-      options: [
+      "id": "c8-civ-5-mcq-4",
+      "question": "<div style='text-align: justify;'>What is the constitutional system called where an individual dissatisfied with a lower court verdict can take the case to a higher court?</div>",
+      "options": [
         "A):   Arbitration System",
         "B):   Feudal System",
         "C):   Inquisitorial System",
-        "D):   Appellate System",
+        "D):   Appellate System"
       ],
-      correctAnswer: "d",
-      explanation: "The appellate system allows higher courts (High Courts and Supreme Court) to review judgments passed by lower subordinate courts."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The appellate system allows higher courts (High Courts and Supreme Court) to review judgments passed by lower subordinate courts.</div>"
     },
     {
-      id: "c8-civ-5-mcq-5",
-      question: "In the famous Olga Tellis vs Bombay Municipal Corporation (1985) case, which right did the court declare as an integral part of the Right to Life under Article 21?",
-      options: [
+      "id": "c8-civ-5-mcq-5",
+      "question": "<div style='text-align: justify;'>In the famous Olga Tellis vs Bombay Municipal Corporation (1985) case, which right did the court declare as an integral part of the Right to Life under Article 21?</div>",
+      "options": [
         "A):   Right to Livelihood",
         "B):   Right to Property",
         "C):   Right to Bear Arms",
-        "D):   Right to Free Travel Abroad",
+        "D):   Right to Free Travel Abroad"
       ],
-      correctAnswer: "a",
-      explanation: "The Supreme Court ruled that no person can live without the means of living (livelihood), making it an inseparable part of Article 21."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Supreme Court ruled that no person can live without the means of living (livelihood), making it an inseparable part of Article 21.</div>"
     },
     {
-      id: "c8-civ-5-mcq-6",
-      question: "Which were the first three High Courts established in India in 1862 during British colonial rule?",
-      options: [
+      "id": "c8-civ-5-mcq-6",
+      "question": "<div style='text-align: justify;'>Which were the first three High Courts established in India in 1862 during British colonial rule?</div>",
+      "options": [
         "A):   Delhi, Allahabad, and Patna",
         "B):   Calcutta, Bombay, and Madras",
         "C):   Lahore, Nagpur, and Cuttack",
-        "D):   Lucknow, Hyderabad, and Bangalore",
+        "D):   Lucknow, Hyderabad, and Bangalore"
       ],
-      correctAnswer: "b",
-      explanation: "High Courts were first established in the three Presidency cities of Calcutta, Bombay, and Madras in 1862."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>High Courts were first established in the three Presidency cities of Calcutta, Bombay, and Madras in 1862.</div>"
     },
     {
-      id: "c8-civ-5-mcq-7",
-      question: "In Indian criminal justice procedure, what does the abbreviation 'FIR' stand for?",
-      options: [
+      "id": "c8-civ-5-mcq-7",
+      "question": "<div style='text-align: justify;'>In Indian criminal justice procedure, what does the abbreviation 'FIR' stand for?</div>",
+      "options": [
         "A):   Final Investigation Report",
         "B):   Formal Inquiry Request",
         "C):   First Information Report",
-        "D):   Federal Intelligence Record",
+        "D):   Federal Intelligence Record"
       ],
-      correctAnswer: "c",
-      explanation: "An FIR (First Information Report) is the initial written document prepared by police upon receiving information about a cognizable offence."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>An FIR (First Information Report) is the initial written document prepared by police upon receiving information about a cognizable offence.</div>"
     },
     {
-      id: "c8-civ-5-mcq-8",
-      question: "What does the vital constitutional principle 'Independence of the Judiciary' guarantee?",
-      options: [
+      "id": "c8-civ-5-mcq-8",
+      "question": "<div style='text-align: justify;'>What does the vital constitutional principle 'Independence of the Judiciary' guarantee?</div>",
+      "options": [
         "A):   Judges do not receive salaries from the government",
         "B):   Courts are not subject to the Constitution",
         "C):   Judges make their own separate criminal laws",
-        "D):   The legislature and executive cannot interfere in judicial decisions, and judges cannot be easily removed",
+        "D):   The legislature and executive cannot interfere in judicial decisions, and judges cannot be easily removed"
       ],
-      correctAnswer: "d",
-      explanation: "Judicial independence shields judges from political pressure, ensuring fair and fearless administration of justice."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Judicial independence shields judges from political pressure, ensuring fair and fearless administration of justice.</div>"
     },
     {
-      id: "c8-civ-5-mcq-9",
-      question: "Which two northern Indian states share a single common High Court located at Chandigarh?",
-      options: [
+      "id": "c8-civ-5-mcq-9",
+      "question": "<div style='text-align: justify;'>Which two northern Indian states share a single common High Court located at Chandigarh?</div>",
+      "options": [
         "A):   Punjab and Haryana",
         "B):   Rajasthan and Gujarat",
         "C):   Himachal Pradesh and Uttarakhand",
-        "D):   Bihar and Jharkhand",
+        "D):   Bihar and Jharkhand"
       ],
-      correctAnswer: "a",
-      explanation: "Punjab and Haryana share a common High Court situated in the union territory of Chandigarh."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Punjab and Haryana share a common High Court situated in the union territory of Chandigarh.</div>"
     },
     {
-      id: "c8-civ-5-mcq-10",
-      question: "Disputes relating to property deals, divorce, child custody, and non-payment of rent are dealt with under which branch of law?",
-      options: [
+      "id": "c8-civ-5-mcq-10",
+      "question": "<div style='text-align: justify;'>Disputes relating to property deals, divorce, child custody, and non-payment of rent are dealt with under which branch of law?</div>",
+      "options": [
         "A):   Criminal Law",
         "B):   Civil Law",
         "C):   Military Law",
-        "D):   Maritime Law",
+        "D):   Maritime Law"
       ],
-      correctAnswer: "b",
-      explanation: "Civil law deals with any harm or injury to the private rights of individuals, distinct from crimes like theft or murder."
-    },
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Civil law deals with any harm or injury to the private rights of individuals, distinct from crimes like theft or murder.</div>"
+    }
   ],
-  summary: []
+  "summary": []
 };
