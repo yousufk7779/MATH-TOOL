@@ -844,7 +844,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-math-4",
         number: 4,
         name: "Practical Geometry",
-        color: "#7C4DFF",
+        color: "#9D7BFF",
       },
       {
         id: "c8-math-5",
@@ -1438,7 +1438,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c8-math-1") return ["#FF8C00", "#F57C00"]; // Vibrant Orange (Rational Numbers)
   if (chapterId === "c8-math-2") return ["#00C6FF", "#0072FF"]; // Sky Cyan (Linear Equations in One Variable)
   if (chapterId === "c8-math-3") return ["#FF1744", "#D50000"]; // Bold Crimson Red (Understanding Quadrilaterals)
-  if (chapterId === "c8-math-4") return ["#7C4DFF", "#4A00E0"]; // Royal Violet (Practical Geometry)
+  if (chapterId === "c8-math-4") return ["#9D7BFF", "#4A00E0"]; // Royal Violet (Practical Geometry)
   if (chapterId === "c8-math-5") return ["#84CC16", "#4D7C0F"]; // Electric Lime (Data Handling)
   if (chapterId === "c8-math-6") return ["#FF007F", "#C2185B"]; // Hot Magenta (Squares and Square Roots)
   if (chapterId === "c8-math-7") return ["#00E676", "#00C853"]; // Mint Green (Cubes and Cube Roots)
