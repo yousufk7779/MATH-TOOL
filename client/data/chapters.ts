@@ -1094,7 +1094,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         name: "Reaching the Age of Adolescence",
         color: "#FF8A80",
       },
-      { id: "c8-sci-11", number: 11, name: "Light", color: "#E91E63" },
+      { id: "c8-sci-11", number: 11, name: "Light", color: "#FFD54F" },
       { id: "c8-sci-12", number: 12, name: "Friction", color: "#E91E63" },
       {
         id: "c8-sci-13",
@@ -1410,6 +1410,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c8-sci-8") return ["#00BCD4", "#00838F"]; // Electrolyte Cyan (Chemical Effects of Electric Current)
   if (chapterId === "c8-sci-9") return ["#5C9DFF", "#1565C0"]; // Force Blue (Force and Pressure)
   if (chapterId === "c8-sci-10") return ["#FF8A80", "#E53935"]; // Growth Coral Red (Reaching the Age of Adolescence)
+  if (chapterId === "c8-sci-11") return ["#FFD54F", "#FBC02D"]; // Ray Yellow (Light)
 
   // Class 9 Science (Physics, Chemistry, Biology - Full Blueprint & Content Theme Color Alignment)
   // Physics (6 Chapters)
