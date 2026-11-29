@@ -892,7 +892,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-math-12",
         number: 12,
         name: "Direct and Inverse Proportions",
-        color: "#00897B",
+        color: "#1DB5A3",
       },
       { id: "c8-math-13", number: 13, name: "Factorisation", color: "#AB47BC" },
       {
@@ -1446,7 +1446,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c8-math-9") return ["#8C9EFF", "#283593"]; // Indigo for Algebraic Expressions
   if (chapterId === "c8-math-10") return ["#FF5722", "#D84315"]; // Deep Orange for Mensuration
   if (chapterId === "c8-math-11") return ["#FDC830", "#F39C12"]; // Amber Gold for Exponents and Powers
-  if (chapterId === "c8-math-12") return ["#00897B", "#004D40"]; // Deep Sea Teal (Direct and Inverse Proportions)
+  if (chapterId === "c8-math-12") return ["#1DB5A3", "#004D40"]; // Deep Sea Teal (Direct and Inverse Proportions)
   if (chapterId === "c8-math-13") return ["#AB47BC", "#7B1FA2"]; // Amethyst Purple for Factorisation
   if (chapterId === "c8-math-14") return ["#2979FF", "#1565C0"]; // Cobalt Royal Blue (Introduction to Graphs)
 
