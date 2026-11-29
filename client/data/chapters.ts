@@ -1,6 +1,7 @@
 import { JiguuColors } from "@/constants/theme";
 import { c10EnglishTopics, C10_ENGLISH_GRADIENTS } from "./c10English";
 import { c9EnglishTopics, C9_ENGLISH_GRADIENTS } from "./c9English";
+import { c8EnglishTopics, C8_ENGLISH_GRADIENTS } from "./c8English";
 import { c8UrduTopics, C8_URDU_GRADIENTS } from "./c8Urdu";
 import { c9UrduTopics, C9_URDU_GRADIENTS } from "./c9Urdu";
 import { c10UrduTopics, C10_URDU_GRADIENTS } from "./c10Urdu";
@@ -144,6 +145,8 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
   "Class 10 English": c10EnglishTopics(),
   // Class 9 English (JKBOSE Tulip Series Book-IX): same structure and colours as Class 10 English
   "Class 9 English": c9EnglishTopics(),
+  // Class 8 English (JKBOSE): Prose, Poetry, Short Stories, Play
+  "Class 8 English": c8EnglishTopics(),
   // Class 8 Urdu (JKBOSE بہارستانِ اردو، اُردو کی آٹھویں کتاب): Prose, Nazms
   "Class 8 Urdu": c8UrduTopics(),
   // Class 9 Urdu (JKBOSE بہارستانِ اردو): Prose, Ghazals, Nazms, Grammar & Writing
@@ -1310,6 +1313,8 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (C10_ENGLISH_GRADIENTS[chapterId]) return C10_ENGLISH_GRADIENTS[chapterId];
   // Class 9 English: same per-button gradients as Class 10 English
   if (C9_ENGLISH_GRADIENTS[chapterId]) return C9_ENGLISH_GRADIENTS[chapterId];
+  // Class 8 English: per-chapter gradients
+  if (C8_ENGLISH_GRADIENTS[chapterId]) return C8_ENGLISH_GRADIENTS[chapterId];
   // Class 8 Urdu: per-chapter gradients
   if (C8_URDU_GRADIENTS[chapterId]) return C8_URDU_GRADIENTS[chapterId];
   // Class 9 Urdu: per-chapter gradients

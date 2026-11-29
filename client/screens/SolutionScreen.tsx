@@ -474,10 +474,12 @@ function SolutionScreen() {
     chapterId.startsWith("c10-eng-") ||
     // Class 9 English replicates Class 10 English exactly
     chapterId.startsWith("c9-eng-") ||
+    // Class 8 English: same layout
+    chapterId.startsWith("c8-eng-") ||
     // Urdu follows the same Reference / Q & A / MCQs layout (options kept in order)
     isUrduChapter(chapterId);
 
-  const isEnglishChapter = /^c(9|10|11|12)-eng-/.test(chapterId);
+  const isEnglishChapter = /^c(8|9|10|11|12)-eng-/.test(chapterId);
   // Urdu chapters: Nastaliq font (loaded on demand), right-to-left labels
   const isUrdu = isUrduChapter(chapterId);
   const urduReady = useUrduFonts(isUrdu);
