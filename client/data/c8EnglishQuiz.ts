@@ -183,7 +183,7 @@ const ROWS: Record<string, Row[]> = {
     ["What was Raman’s wife fed up with in ‘The Unthankful Man’?", "Their poverty", "Their neighbours", "The forest", "The king", "They often had nothing to eat."],
     ["What did Raman see in the well in ‘The Unthankful Man’?", "A tiger, a monkey, a snake and a man", "A lion, a fox, a horse and a bear", "Gold and silver", "A princess, her maid and two soldiers", "He saw a tiger, a monkey, a snake and a man."],
     ["Why was Raman scared of the snake in ‘The Unthankful Man’?", "He thought that it would bite him", "It had stolen his food in the forest", "It had stolen his food", "It had fought with the tiger", "He feared that it would bite him."],
-    ["What did the monkey do when Raman was hungry in ‘The Unthankful Man’?", "It brought him fruit", "It cooked rice", "It took him to a shop", "It ran away", "The monkey brought him sweet fruit."],
+    ["What did the monkey do when Raman was hungry in ‘The Unthankful Man’?", "It brought him mangoes", "It cooked rice", "It took him to a shop", "It ran away", "The monkey brought him sweet mangoes."],
     ["What did the tiger give Raman in ‘The Unthankful Man’?", "A necklace", "A crown", "A sword", "A horse", "The tiger gave him a precious necklace."],
     ["What did the goldsmith do in ‘The Unthankful Man’ when he was shown the necklace?", "He accused Raman before the king", "He bought it at once for his wife", "He gave it to his wife", "He threw it back into the old well", "He told the king that Raman had killed the prince."],
     ["How did Raman cure the queen in ‘The Unthankful Man’?", "By touching her forehead", "By giving her medicine", "By singing to her", "By giving her fruit", "He touched her forehead, as the snake had told him."],

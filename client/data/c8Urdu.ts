@@ -40,7 +40,7 @@ export const C8_URDU: C8UrduEntry[] = [
   { id: "c8-urdu-22", number: 22, name: "پولیتھین جِن", category: "Prose", genre: "ڈراما", page: 130, gradient: ["#00F260", "#0575E6"] },
   // حصۂ نظم
   { id: "c8-urdu-1", number: 1, name: "حمد", category: "Nazms", genre: "نظم", page: 7, gradient: ["#2ECC8F", "#0B6E4F"] },
-  { id: "c8-urdu-4", number: 4, name: "نعت", category: "Nazms", genre: "نظم", page: 21, gradient: ["#EC008C", "#FC6767"] },
+  { id: "c8-urdu-4", number: 4, name: "نعت", category: "Nazms", genre: "نظم", page: 21, gradient: ["#FF4DA6", "#FC6767"] },
   { id: "c8-urdu-7", number: 7, name: "سیتا جی کی آہ و زاری", category: "Nazms", genre: "نظم", page: 37, gradient: ["#E040FB", "#7B1FA2"] },
   { id: "c8-urdu-10", number: 10, name: "خاکِ وطن", category: "Nazms", genre: "نظم", page: 55, gradient: ["#56CCF2", "#2F80ED"] },
   { id: "c8-urdu-13", number: 13, name: "ایک لڑکی", category: "Nazms", genre: "نظم", page: 70, gradient: ["#F953C6", "#B91D73"] },
