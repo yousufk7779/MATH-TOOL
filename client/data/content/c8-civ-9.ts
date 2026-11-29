@@ -1,326 +1,143 @@
 import { ChapterContent } from "../types";
 
-const themeColor = "#00ACC1";
-
 export const c8Civ9: ChapterContent = {
-  id: "c8-civ-9",
-  number: 9,
-  title: "Public Facilities",
-  introduction: "Examines essential public facilities (water, electricity, healthcare, sanitation, public transport, and education) that are vital for human dignity. Emphasizes that the Right to Safe Drinking Water is recognized by the Supreme Court as an integral part of the Right to Life under Article 21. Analyzes water inequalities in urban centers like Chennai and explains why public facilities must be guaranteed by the government rather than driven by private profits.",
-  isHtmlView: true,
-  htmlOverview: `
-    <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-      <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 18px; margin-bottom: 22px; box-shadow: 0 4px 16px rgba(0,0,0,0.3);">
-        <h2 style="color: ${themeColor}; margin: 0 0 10px 0; font-size: 20px; font-weight: 700; letter-spacing: 0.3px;">Chapter 9: Public Facilities</h2>
-        <p style="color: #E2E8F0; margin: 0; font-size: 15px; line-height: 1.7; text-align: justify;">
-          Public facilities are essential goods and services provided for collective welfare. Once provided, their benefits can be shared by many people. The Constitution guarantees universal access to basic necessities as part of the Right to Life.
-        </p>
-      </div>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📌 Key Concepts & Learning Highlights
-      </h3>
-      <ul style="color: #CBD5E1; padding-left: 20px; font-size: 15px; line-height: 1.85; text-align: justify;">
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Water and the Right to Life:</b> The Supreme Court has repeatedly affirmed that safe drinking water is an essential part of the Fundamental Right to Life (Article 21).</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Shared Benefit:</b> An important characteristic of a public facility is that its benefits are collective (e.g., an electricity supply enables schools, hospitals, and farms to function).</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">The Government&rsquo;s Role:</b> Since private companies operate for profit and charge prices unaffordable for the poor, the primary responsibility of ensuring basic facilities rests with the government, financed through public taxes.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Inequality in Distribution:</b> Using Chennai as an example, the chapter demonstrates how affluent areas buy private water tankers and borewells while slum dwellers queue for hours for a few buckets of municipal water.</li>
-      </ul>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📖 Comprehensive Study Summary
-      </h3>
-      <div style="background: rgba(15, 23, 42, 0.6); border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-top: 10px;">
-        <p style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-          Below are all 9 official NCERT textbook exercise questions and answers, completely solved in student-friendly, point-wise language.
-        </p>
-      </div>
-    </div>
-  `,
-  htmlExercises: {
-    "exercises": `
-      <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-        <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 16px; margin-bottom: 22px;">
-          <h2 style="color: ${themeColor}; margin: 0 0 6px 0; font-size: 19px; font-weight: 700;">NCERT Solutions & Textbook Exercises</h2>
-          <p style="color: #94A3B8; margin: 0; font-size: 14px;">Chapter 9: Public Facilities</p>
-        </div>
-
-        <!-- Question 1 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">1. Why do you think there are so few cases of private water supply in the world?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b></p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Water is a Basic Necessity:</b> Universal access to safe drinking water is fundamental to human life and dignity. It must be made available to everyone, either free or at affordable rates.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Profit Motive Leads to Price Hikes:</b> Private companies operate solely to maximize profit. Where water supply was handed over to private firms (e.g., Bolivia), water tariffs escalated drastically, making water unaffordable for low-income citizens.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Public Protests and Riots:</b> These price hikes led to widespread mass protests, violent riots, and strikes, forcing governments to take water distribution back into public control. Hence, across the globe, water supply remains primarily a state responsibility.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 2 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">2. Do you think water in Chennai is available to and affordable by all? Discuss.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b> <b>No, water in Chennai is neither equally available nor affordable by all.</b></p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Municipal Shortage:</b> The municipal water supply in Chennai is inadequate and fails to meet 100% of the city&rsquo;s demand.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Privilege of the Wealthy:</b> Affluent families in areas like Anna Nagar can afford private water tankers, borewells, and packaged bottled water during shortages.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Burden on the Poor:</b> Slum dwellers in areas like Saidapet share a single public municipal tap among 20 to 30 families, with water flowing for only a couple of hours every few days. They cannot afford commercial water tankers.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Location Disparities:</b> Areas located near water storage reservoirs receive regular water, while outlying colonies face acute deprivation.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 3 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">3. How is the sale of water by farmers to water dealers in Chennai affecting the local people? Do you think local people can object to such exploitation of groundwater? Can the government do anything in this regard?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b></p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">1. Impact on Local People:</b> Water dealers buy groundwater from farmers in villages north of Chennai (such as Karungizhi, Palur, Mamandur) using over 13,000 tankers daily. This has caused severe depletion of the water table, creating acute drinking water shortages and depriving local farms of essential agricultural irrigation.</li>
-              <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">2. Right to Object:</b> Yes, local villagers have every right to object because groundwater is a collective public resource. Reckless commercial extraction threatens their Right to Life and traditional livelihood.</li>
-              <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">3. Role of the Government:</b> The government should strictly prohibit illegal commercial groundwater extraction in rural areas, regulate water dealers, and expand sustainable alternatives such as rainwater harvesting, desalination plants, and lake rejuvenation.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 4 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">4. Why are most of the private hospitals and private schools located in major cities and not in towns or rural areas?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b></p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Profit Motive:</b> Private hospitals and schools operate for high profit. Major cities have large concentrations of affluent families who can afford expensive fees, modern diagnostic tests, and costly treatments.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Availability of Infrastructure &amp; Staff:</b> Cities provide better infrastructure (transport, uninterrupted power) and easily attract top doctors, specialists, and qualified teachers who prefer urban living.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Low Paying Capacity in Villages:</b> People in rural areas and small towns generally have lower incomes and cannot afford commercial charges, making private enterprises financially unviable there.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 5 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">5. Do you think the distribution of public facilities in our country is adequate and fair? Give an example of your own to explain.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b> <b>No, the distribution of public facilities in our country is neither adequate nor fair.</b></p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Urban vs. Rural Disparity:</b> Metropolitan cities (like Delhi or Mumbai) receive priority access to piped water, healthcare, uninterrupted electricity, colleges, and metro rail networks.</li>
-              <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Example:</b> Just a few kilometres outside Delhi, in towns like Mathura or Aligarh, people face grave crises: frequent power cuts, acute drinking water shortages, poorly equipped primary health centres, and broken roads.</li>
-              <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Affluent vs. Poor Localities:</b> Even within a single city, wealthy colonies enjoy regular garbage disposal and 24x7 water connections, whereas nearby slums lack basic toilets, drainage, and clean water.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 6 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">6. Take some of the public facilities in your area, such as water, electricity, etc. Is there scope to improve these? What in your opinion should be done? Complete the table.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <div style="overflow-x: auto; margin-top: 10px;">
-              <table style="width: 100%; border-collapse: collapse; font-size: 14px; text-align: left;">
-                <thead>
-                  <tr style="background: rgba(0, 172, 193, 0.2); border-bottom: 2px solid ${themeColor};">
-                    <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.15); color: ${themeColor};">Public Facility</th>
-                    <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.15); color: ${themeColor};">Is it available?</th>
-                    <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.15); color: ${themeColor};">How can it be improved?</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr style="border-bottom: 1px solid rgba(255,255,255,0.08);">
-                    <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.15); font-weight: 600;">Water</td>
-                    <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.15); color: #4CAF50; font-weight: 600;">Yes</td>
-                    <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.15);">Constructing separate water storage tanks, repairing pipeline leaks, and ensuring clean 24-hour piped water.</td>
-                  </tr>
-                  <tr style="border-bottom: 1px solid rgba(255,255,255,0.08);">
-                    <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.15); font-weight: 600;">Electricity</td>
-                    <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.15); color: #4CAF50; font-weight: 600;">Yes</td>
-                    <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.15);">Ensuring 24-hour supply, preventing power theft, replacing old transformers, and adopting solar energy grids.</td>
-                  </tr>
-                  <tr style="border-bottom: 1px solid rgba(255,255,255,0.08);">
-                    <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.15); font-weight: 600;">Road</td>
-                    <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.15); color: #4CAF50; font-weight: 600;">Yes</td>
-                    <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.15);">Repairing potholes promptly, constructing covered roadside drains, building flyovers, and widening narrow stretches.</td>
-                  </tr>
-                  <tr>
-                    <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.15); font-weight: 600;">Public Transport</td>
-                    <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.15); color: #4CAF50; font-weight: 600;">Yes</td>
-                    <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.15);">Introducing new electric/CNG buses, increasing bus frequency during peak hours, and extending routes to suburbs.</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-
-        <!-- Question 7 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">7. Are the above public facilities shared equally by all the people in your area? Elaborate.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b> <b>No, the above public facilities are not shared equally by all residents in the area.</b></p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Unequal Water Access:</b> While middle-class houses have private individual tap connections and overhead storage tanks, slum dwellers must manage with a single municipal tap shared by scores of households.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Private Buffers:</b> Middle and upper-class families can afford inverters, generators, and private water tankers to compensate for municipal shortages, which the poor cannot afford.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Equally Shared Facilities:</b> In contrast, public roads, street lighting, and public buses are shared and accessible to all sections of society without restriction.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 8 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">8. Data on some of the public facilities are collected as part of the Census. Discuss with your teacher when and how the Census is conducted.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b></p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">When Conducted:</b> The Census in India is conducted once every 10 years by the Office of the Registrar General and Census Commissioner of India (under the Ministry of Home Affairs).</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">How Conducted:</b> Trained government enumerators (often school teachers and administrative personnel) visit every single household across all towns and rural areas with comprehensive questionnaires.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Information Recorded:</b> Along with population demographics (age, sex, literacy, occupation, religion), enumerators collect detailed data on housing conditions and access to public facilities such as drinking water sources, electricity, toilet facilities, and cooking fuel.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 9 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">9. Private educational institutions &ndash; schools, colleges, universities, technical and vocational training institutes are coming up in our country in a big way. On the other hand, educational institutes run by the government are becoming relatively less important. What do you think would be the impact of this? Discuss.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b> The rapid rise of private educational institutions alongside the decline of government institutions will have severe social consequences:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">1. Growing Educational Inequality:</b> Private institutions operate for profit and charge exorbitant tuition fees, making quality education a commodity accessible only to the affluent class.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">2. Deprivation of the Underprivileged:</b> Children from low-income families, Dalits, Adivasis, and rural communities are left dependent on underfunded government schools with inadequate infrastructure and high teacher vacancies.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">3. Creation of a Divided Society:</b> This creates a sharp divide between the rich (who secure elite jobs through expensive private schooling) and the poor, undermining the constitutional promise of equal opportunities for all.</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-    `
+  "id": "c8-civ-9",
+  "number": 9,
+  "title": "Public Facilities",
+  "introduction": "Examines essential public facilities (water, electricity, healthcare, sanitation, public transport, and education) that are vital for human dignity. Emphasises that the Right to Safe Drinking Water is recognised by the Supreme Court as an integral part of the Right to Life under Article 21. Analyses water inequalities in urban centres like Chennai and explains why public facilities must be guaranteed by the government rather than driven by private profits.",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #00ACC1; color: #B2EBF2; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #00ACC1; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #00ACC1; padding-right: 9px; color: #B2EBF2; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #00ACC1; font-weight: 700; color: #B2EBF2; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 172, 193, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00ACC1; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #00ACC1 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(0, 172, 193, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00ACC1 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B2EBF2; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #B2EBF2 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #00ACC1 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(0, 172, 193, 0.15); border: 1px solid #00ACC1; color: #B2EBF2; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(0, 172, 193, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(0, 172, 193, 0.2); color: #B2EBF2; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #B2EBF2; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #B2EBF2; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #00ACC1; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Public Facilities</div><div class=\"pr s\"><span class=\"lb\">Public facilities</span> are essential services that everyone needs, such as water, electricity, health care, sanitation, public transport and education.</div><div class=\"pr s\">Once a facility is provided, its benefits can be shared by many people.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Water and the Right to Life</div><div class=\"pr s\">The Supreme Court has said many times that the right to safe drinking water is a part of the Right to Life <span class=\"nb\">(Article 21).</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Shared Benefit</div><div class=\"pr s\">An electricity supply helps many people. Schools, hospitals and farms can all use it.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Role of the Government</div><div class=\"pr\">Private companies work for profit. Their prices are too high for the poor. So the government has the responsibility to provide basic facilities. It uses the money collected from taxes.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 5. Unequal Distribution</div><div class=\"pr s\">In Chennai, rich areas buy water from private tankers and have borewells. Slum dwellers stand in a queue for hours for a few buckets of water.</div></div>\n</div>",
+  "htmlExercises": {
+    "exercises": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #00ACC1; color: #B2EBF2; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #00ACC1; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #00ACC1; padding-right: 9px; color: #B2EBF2; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #00ACC1; font-weight: 700; color: #B2EBF2; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 172, 193, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00ACC1; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #00ACC1 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(0, 172, 193, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00ACC1 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B2EBF2; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #B2EBF2 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #00ACC1 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(0, 172, 193, 0.15); border: 1px solid #00ACC1; color: #B2EBF2; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(0, 172, 193, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(0, 172, 193, 0.2); color: #B2EBF2; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #B2EBF2; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #B2EBF2; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #00ACC1; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Why do you think there are so few cases of private water supply in the world?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Basic need:</span> Everyone needs safe drinking water. It must be given free or at a low price.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">High prices:</span> Private companies work for profit. Where water supply was given to private companies, such as in Bolivia, the price rose sharply and many people could not afford it.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Protests:</span> People protested, and there were riots. The government had to take back the water supply.</span></div><div class=\"pr s\">So water supply is mostly the responsibility of the government.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Because private companies raise the price of water and many people cannot afford it</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Do you think water in Chennai is available to and affordable by all? Discuss.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\"><span class=\"lb\">No</span>, water in Chennai is not available to and affordable by all.</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">Shortage:</span> The municipal supply does not meet the needs of the city.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Rich people:</span> Families in areas like Anna Nagar can buy water from tankers, use borewells and buy bottled water.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Poor people:</span> In slums of areas like Saidapet, 20 to 30 families share one tap. Water comes for a few hours only. They cannot buy water from tankers.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Location:</span> Areas near the water storage get regular water. Areas that are far away get little water.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">No, the rich can buy water, but the poor do not get enough water.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">How is the sale of water by farmers to water dealers in Chennai affecting the local people? Do you think local people can object to such exploitation of groundwater? Can the government do anything in this regard?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Effect on local people</div><div class=\"pr\">Dealers buy groundwater from farmers of villages to the north of Chennai (such as Karungizhi, Palur and Mamandur). More than 13,000 tankers carry water. The groundwater level has fallen. There is a shortage of water for drinking and for agriculture.</div><div class=\"sec\">Can local people object?</div><div class=\"pr s\"><span class=\"lb\">Yes</span>, groundwater belongs to all. Taking out too much of it harms their right to life and livelihood.</div><div class=\"sec\">What can the government do?</div><div class=\"li\"><span>1.</span><span>Stop the illegal taking of groundwater and control the dealers</span></div><div class=\"li\"><span>2.</span><span>Use other ways, such as rainwater harvesting, desalination plants and cleaning of lakes</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">The groundwater level has fallen; people can object, and the government can stop it.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Why are most of the private hospitals and private schools located in major cities and not in towns or rural areas?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Profit:</span> Private hospitals and schools work for profit. Cities have more rich people who can pay high fees.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Facilities and staff:</span> Cities have good transport and power. Doctors and teachers like to work there.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Low income in villages:</span> People in towns and villages have lower incomes and cannot pay high charges.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Because they work for profit, and people in cities can pay high fees</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">Do you think the distribution of public facilities in our country is adequate and fair? Give an example of your own to explain.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\"><span class=\"lb\">No</span>, it is neither adequate nor fair.</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">Cities and other places:</span> Big cities such as Delhi and Mumbai get water, electricity, hospitals, colleges and metro rail first.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Example:</span> In smaller towns such as Mathura or Aligarh, people face power cuts, water shortage, poor health centres and broken roads.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Rich and poor areas:</span> In the same city, rich colonies get regular water and cleaning. Slums do not have toilets, drains and clean water.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">No, big cities and rich areas get more facilities than towns, villages and slums.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">Take some of the public facilities in your area, such as water, electricity, etc. Is there scope to improve these? What in your opinion should be done? Complete the table.</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) Water: Is it available? How can it be improved?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\"><span class=\"lb\">Is it available?</span> Yes</div><div class=\"pr s\"><span class=\"lb\">How can it be improved?</span></div><div class=\"li\"><span>1.</span><span>Make separate water storage tanks</span></div><div class=\"li\"><span>2.</span><span>Repair leaking pipes</span></div><div class=\"li\"><span>3.</span><span>Give clean piped water for 24 hours</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Available; it can be improved as given above.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) Electricity: Is it available? How can it be improved?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\"><span class=\"lb\">Is it available?</span> Yes</div><div class=\"pr s\"><span class=\"lb\">How can it be improved?</span></div><div class=\"li\"><span>1.</span><span>Give 24-hour supply</span></div><div class=\"li\"><span>2.</span><span>Stop power theft and replace old transformers</span></div><div class=\"li\"><span>3.</span><span>Use solar energy</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Available; it can be improved as given above.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) Road: Is it available? How can it be improved?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\"><span class=\"lb\">Is it available?</span> Yes</div><div class=\"pr s\"><span class=\"lb\">How can it be improved?</span></div><div class=\"li\"><span>1.</span><span>Repair potholes quickly</span></div><div class=\"li\"><span>2.</span><span>Make covered drains along the roads</span></div><div class=\"li\"><span>3.</span><span>Build flyovers and widen narrow roads</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Available; it can be improved as given above.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) Public Transport: Is it available? How can it be improved?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\"><span class=\"lb\">Is it available?</span> Yes</div><div class=\"pr s\"><span class=\"lb\">How can it be improved?</span></div><div class=\"li\"><span>1.</span><span>Start new electric and CNG buses</span></div><div class=\"li\"><span>2.</span><span>Run more buses during busy hours</span></div><div class=\"li\"><span>3.</span><span>Extend the routes to suburbs</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Available; it can be improved as given above.</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">Are the above public facilities shared equally by all the people in your area? Elaborate.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\"><span class=\"lb\">No</span>, they are not shared equally by all.</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">Water:</span> Middle-class houses have their own taps and tanks. Many slum families share one municipal tap.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Other means:</span> Rich families can buy inverters, generators and tanker water. The poor cannot.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Shared equally:</span> Roads, street lights and public buses are used by all.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">No; roads and buses are shared by all, but water and electricity are not shared equally.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 8:</div><div class=\"q-text\">Data on some of the public facilities are collected as part of the Census. Discuss with your teacher when and how the Census is conducted.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">When:</span> The Census is conducted every 10 years by the Registrar General and Census Commissioner of India (Ministry of Home Affairs).</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">How:</span> Trained enumerators, often school teachers, visit every house in towns and villages and ask questions.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">What is recorded:</span> They record age, sex, literacy, occupation and religion. They also record the housing, drinking water, electricity, toilets and cooking fuel.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Every 10 years, by trained enumerators who visit every house</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 9:</div><div class=\"q-text\">Private educational institutions – schools, colleges, universities, technical and vocational training institutes are coming up in our country in a big way. On the other hand, educational institutes run by the government are becoming relatively less important. What do you think would be the impact of this? Discuss.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Inequality in education:</span> Private institutions charge high fees. Only the rich will get good education.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Effect on the poor:</span> Children of poor families, Dalits, Adivasis and villages will depend on government schools with few facilities and few teachers.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Divided society:</span> The rich will get better jobs because of costly education. This goes against the promise of equal opportunities in the Constitution.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Good education will be only for the rich, and inequality in society will increase.</span></div></div></div>\n</div>"
   },
-  exercises: [
+  "exercises": [
     {
-      id: "exercises",
-      name: "Textbook Solutions",
-      questions: []
+      "id": "exercises",
+      "name": "Textbook Solutions",
+      "questions": []
     }
   ],
-  mcqs: [
+  "mcqs": [
     {
-      id: "c8-civ-9-mcq-1",
-      question: "The Supreme Court of India recognized the Right to Safe Drinking Water as part of which Fundamental Right?",
-      options: [
+      "id": "c8-civ-9-mcq-1",
+      "question": "<div style='text-align: justify;'>The Supreme Court of India recognised the Right to Safe Drinking Water as part of which Fundamental Right?</div>",
+      "options": [
         "A):   Right to Life under Article 21",
         "B):   Right to Equality under Article 14",
         "C):   Right to Freedom of Speech under Article 19",
-        "D):   Right to Constitutional Remedies under Article 32",
+        "D):   Right to Constitutional Remedies under Article 32"
       ],
-      correctAnswer: "a",
-      explanation: "The Supreme Court has repeatedly ruled that access to clean, safe drinking water is a fundamental part of the Right to Life under Article 21."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Supreme Court has repeatedly ruled that access to clean, safe drinking water is a fundamental part of the Right to Life under Article 21.</div>"
     },
     {
-      id: "c8-civ-9-mcq-2",
-      question: "Which of the following is a major feature of a 'Public Facility'?",
-      options: [
+      "id": "c8-civ-9-mcq-2",
+      "question": "<div style='text-align: justify;'>Which of the following is a major feature of a 'Public Facility'?</div>",
+      "options": [
         "A):   It is owned and operated solely for personal family use",
         "B):   Once provided, its benefits can be shared collectively by many people",
         "C):   It can only be accessed by paying high luxury fees",
-        "D):   It is always manufactured and sold by foreign companies",
+        "D):   It is always manufactured and sold by foreign companies"
       ],
-      correctAnswer: "b",
-      explanation: "A public facility (like a school, electricity grid, park, or hospital) benefits many people at the same time once it is set up."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A public facility (like a school, electricity grid, park, or hospital) benefits many people at the same time once it is set up.</div>"
     },
     {
-      id: "c8-civ-9-mcq-3",
-      question: "Which metropolitan city's acute water crisis and municipal distribution inequality is highlighted as a case study in the NCERT chapter?",
-      options: [
+      "id": "c8-civ-9-mcq-3",
+      "question": "<div style='text-align: justify;'>Which metropolitan city's acute water crisis and municipal distribution inequality is highlighted as a case study in the NCERT chapter?</div>",
+      "options": [
         "A):   Kolkata",
         "B):   Bhopal",
         "C):   Chennai",
-        "D):   Shimla",
+        "D):   Shimla"
       ],
-      correctAnswer: "c",
-      explanation: "The chapter examines Chennai to show how water availability varies drastically between wealthy neighbourhoods like Anna Nagar and slums like Saidapet."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The chapter examines Chennai to show how water availability varies drastically between wealthy neighbourhoods like Anna Nagar and slums like Saidapet.</div>"
     },
     {
-      id: "c8-civ-9-mcq-4",
-      question: "Which non-governmental organisation has constructed thousands of hygienic, low-cost public toilet complexes (Sulabh Shauchalaya) across India?",
-      options: [
+      "id": "c8-civ-9-mcq-4",
+      "question": "<div style='text-align: justify;'>Which non-governmental organisation has constructed thousands of hygienic, low-cost public toilet complexes (Sulabh Shauchalaya) across India?</div>",
+      "options": [
         "A):   Red Cross Society",
         "B):   Amnesty International",
         "C):   Greenpeace",
-        "D):   Sulabh International",
+        "D):   Sulabh International"
       ],
-      correctAnswer: "d",
-      explanation: "Sulabh International has partnered with municipal bodies to provide clean, affordable sanitation complexes across Indian towns and cities."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Sulabh International has partnered with municipal bodies to provide clean, affordable sanitation complexes across Indian towns and cities.</div>"
     },
     {
-      id: "c8-civ-9-mcq-5",
-      question: "How does the government primarily raise funds to build schools, hospitals, and water supply networks?",
-      options: [
+      "id": "c8-civ-9-mcq-5",
+      "question": "<div style='text-align: justify;'>How does the government primarily raise funds to build schools, hospitals, and water supply networks?</div>",
+      "options": [
         "A):   By collecting taxes from citizens and businesses",
         "B):   By auctioning all national public parks",
         "C):   By relying purely on lottery tickets",
-        "D):   By printing unlimited paper money without any backing",
+        "D):   By printing unlimited paper money without any backing"
       ],
-      correctAnswer: "a",
-      explanation: "The government presents an annual budget in Parliament and uses revenue gathered from direct and indirect taxes to maintain public facilities."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The government presents an annual budget in Parliament and uses revenue gathered from direct and indirect taxes to maintain public facilities.</div>"
     },
     {
-      id: "c8-civ-9-mcq-6",
-      question: "Why has private control over water supply failed in most parts of the world (such as in Bolivia)?",
-      options: [
+      "id": "c8-civ-9-mcq-6",
+      "question": "<div style='text-align: justify;'>Why has private control over water supply failed in most parts of the world (such as in Bolivia)?</div>",
+      "options": [
         "A):   Private companies give away water for free",
         "B):   Steep price hikes by private companies made water unaffordable, leading to massive public protests",
         "C):   Private water tankers cannot drive on city roads",
-        "D):   People prefer untreated river water over tap water",
+        "D):   People prefer untreated river water over tap water"
       ],
-      correctAnswer: "b",
-      explanation: "When private companies took over water supplies, prices skyrocketed steeply, making basic drinking water unaffordable for ordinary citizens and causing riots."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>When private companies took over water supplies, prices skyrocketed steeply, making basic drinking water unaffordable for ordinary citizens and causing riots.</div>"
     },
     {
-      id: "c8-civ-9-mcq-7",
-      question: "In Chennai's Saidapet slum cluster, how do poor residents typically manage their daily water needs?",
-      options: [
+      "id": "c8-civ-9-mcq-7",
+      "question": "<div style='text-align: justify;'>In Chennai's Saidapet slum cluster, how do poor residents typically manage their daily water needs?</div>",
+      "options": [
         "A):   Every hut has its own private borewell and swimming pool",
         "B):   They buy costly imported bottled water daily",
         "C):   Around 20 to 30 families share a single municipal water tap",
-        "D):   They have government water tankers parked permanently at each doorstep",
+        "D):   They have government water tankers parked permanently at each doorstep"
       ],
-      correctAnswer: "c",
-      explanation: "In crowded slum areas like Saidapet, more than 20-30 households often depend on a single shared tap that supplies water for just a couple of hours."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>In crowded slum areas like Saidapet, more than 20-30 households often depend on a single shared tap that supplies water for just a couple of hours.</div>"
     },
     {
-      id: "c8-civ-9-mcq-8",
-      question: "Which landmark constitutional amendments empowered local Panchayats and Municipalities to look after water supply and sanitation?",
-      options: [
+      "id": "c8-civ-9-mcq-8",
+      "question": "<div style='text-align: justify;'>Which landmark constitutional amendments empowered local Panchayats and Municipalities to look after water supply and sanitation?</div>",
+      "options": [
         "A):   1st and 2nd Amendments",
         "B):   42nd and 44th Amendments",
         "C):   86th and 91st Amendments",
-        "D):   73rd and 74th Amendments",
+        "D):   73rd and 74th Amendments"
       ],
-      correctAnswer: "d",
-      explanation: "The 73rd and 74th Constitutional Amendments decentralized governance, placing local public amenities under Panchayats and Urban Municipalities."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The 73rd and 74th Constitutional Amendments decentralised governance, placing local public amenities under Panchayats and Urban Municipalities.</div>"
     },
     {
-      id: "c8-civ-9-mcq-9",
-      question: "What is the primary driving motive of private commercial businesses when supplying goods or services?",
-      options: [
+      "id": "c8-civ-9-mcq-9",
+      "question": "<div style='text-align: justify;'>What is the primary driving motive of private commercial businesses when supplying goods or services?</div>",
+      "options": [
         "A):   Earning maximum financial profit",
         "B):   Providing free public welfare to all citizens",
         "C):   Fulfilling international charity targets",
-        "D):   Abolishing all user fees and service charges",
+        "D):   Abolishing all user fees and service charges"
       ],
-      correctAnswer: "a",
-      explanation: "Private businesses operate on the profit motive; hence, they generally do not invest in services where poor people cannot pay profitable rates."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Private businesses operate on the profit motive; hence, they generally do not invest in services where poor people cannot pay profitable rates.</div>"
     },
     {
-      id: "c8-civ-9-mcq-10",
-      question: "According to standard urban water supply guidelines by the Bureau of Indian Standards, what is the daily water norm per person in Indian cities?",
-      options: [
+      "id": "c8-civ-9-mcq-10",
+      "question": "<div style='text-align: justify;'>According to standard urban water supply guidelines by the Bureau of Indian Standards, what is the daily water norm per person in Indian cities?</div>",
+      "options": [
         "A):   10 litres per person per day",
         "B):   135 litres per person per day",
         "C):   500 litres per person per day",
-        "D):   25 litres per person per day",
+        "D):   25 litres per person per day"
       ],
-      correctAnswer: "b",
-      explanation: "Urban norms recommend about 135 litres (approx. 7 buckets) per person per day for drinking, cooking, washing, and personal hygiene."
-    },
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Urban norms recommend about 135 litres (approx. 7 buckets) per person per day for drinking, cooking, washing, and personal hygiene.</div>"
+    }
   ],
-  summary: []
+  "summary": []
 };
