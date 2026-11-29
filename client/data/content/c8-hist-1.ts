@@ -1,7 +1,5 @@
 import { ChapterContent } from "../types";
 
-const themeColor = "#FF5722";
-
 export const c8Hist1: ChapterContent = {
   "id": "c8-hist-1",
   "number": 1,
@@ -102,7 +100,7 @@ export const c8Hist1: ChapterContent = {
         "D):   Lord Cornwallis"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Warren Hastings became the first Governor-General of India in 1773.</div>"
+      "explanation": "<div style='text-align: justify;'>Warren Hastings was the first Governor-General. He was appointed in 1773 under the Regulating Act.</div>"
     },
     {
       "id": "c8-hist-1-mcq-8",
