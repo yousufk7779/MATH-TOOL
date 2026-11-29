@@ -1,562 +1,188 @@
 import { ChapterContent } from "../types";
 
 export const c7Math10: ChapterContent = {
-  id: "c7-math-10",
-  number: 10,
-  title: "Algebraic Expressions",
-  isHtmlView: true,
-  introduction:
-    "Algebraic expressions are formed from variables and constants. We use operations like addition, subtraction, multiplication, and division to combine them and solve real-world problems.",
-  definitions: [
-    { term: "Variable", description: "A symbol (like x, y, z) that can take various numerical values." },
-    { term: "Constant", description: "A symbol that has a fixed numerical value (like 5, -3, 10)." },
-    { term: "Term", description: "A part of an algebraic expression separated by '+' or '-' signs." },
-    { term: "Coefficient", description: "The numerical factor attached to a variable term." },
-    { term: "Like Terms", description: "Terms having the exact same algebraic factors (e.g., 3x and 7x)." },
+  "id": "c7-math-10",
+  "number": 10,
+  "title": "Algebraic Expressions",
+  "isHtmlView": true,
+  "introduction": "Algebraic expressions are formed from variables and constants. We use operations like addition, subtraction, multiplication, and division to combine them and solve real-world problems.",
+  "definitions": [
+    {
+      "term": "Variable",
+      "description": "A symbol (like x, y, z) that can take various numerical values."
+    },
+    {
+      "term": "Constant",
+      "description": "A symbol that has a fixed numerical value (like 5, −3, 10)."
+    },
+    {
+      "term": "Term",
+      "description": "A part of an algebraic expression separated by '+' or '-' signs."
+    },
+    {
+      "term": "Coefficient",
+      "description": "The numerical factor attached to a variable term."
+    },
+    {
+      "term": "Like Terms",
+      "description": "Terms having the exact same algebraic factors (e.g., 3x and 7x)."
+    }
   ],
-  keyPoints: [
+  "keyPoints": [
     "Algebraic expressions consist of terms, and terms are products of factors.",
     "Only like terms can be added or subtracted together.",
     "Monomials have 1 term, Binomials have 2 terms, Trinomials have 3 terms.",
-    "Evaluating an expression means substituting given numerical values for variables.",
+    "Evaluating an expression means substituting given numerical values for variables."
   ],
-  formulas: [
-    { name: "Addition of Like Terms", formula: "ax + bx = (a + b)x" },
-    { name: "Subtraction of Like Terms", formula: "ax - bx = (a - b)x" },
+  "formulas": [
+    {
+      "name": "Addition of Like Terms",
+      "formula": "ax + bx = (a + b)x"
+    },
+    {
+      "name": "Subtraction of Like Terms",
+      "formula": "ax − bx = (a − b)x"
+    }
   ],
-  crux: [],
-  exercises: [
-    { id: "ex10-1", name: "Exercise 10.1", questions: [] },
-    { id: "ex10-2", name: "Exercise 10.2", questions: [] },
+  "crux": [],
+  "exercises": [
+    {
+      "id": "ex10-1",
+      "name": "Exercise 10.1",
+      "questions": []
+    },
+    {
+      "id": "ex10-2",
+      "name": "Exercise 10.2",
+      "questions": []
+    }
   ],
-  htmlOverview: `
-        <style>
-            .overview-container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .section-title { color: #FDC830; font-size: 1.4em; font-weight: bold; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; }
-            .content-text { line-height: 1.8; font-size: 1.05em; color: #E0E0E0; text-align: justify; }
-            .point-box { background: rgba(253, 200, 48, 0.05); border-left: 4px solid #FDC830; padding: 15px; margin-top: 20px; border-radius: 0 12px 12px 0; }
-            .point-item { margin-bottom: 10px; list-style: none; display: flex; align-items: flex-start; text-align: justify; }
-            .point-item::before { content: '•'; color: #FDC830; font-weight: bold; margin-right: 10px; font-size: 1.2em; }
-        </style>
-        <div class="overview-container">
-            <div class="section-title">Chapter Overview: Algebraic Expressions</div>
-            <p class="content-text">In this chapter, we learn how variables and constants combine using arithmetic operations to form expressions, identify terms, coefficients, like/unlike terms, add and subtract expressions, evaluate their values, and recognize digit patterns.</p>
-            <div class="point-box">
-                <div class="point-item">Terms & Factors: Expressions consist of terms, and terms are products of factors.</div>
-                <div class="point-item">Like Terms: Only like terms can be combined through addition or subtraction.</div>
-                <div class="point-item">Evaluation & Patterns: Substitute values to calculate expressions and analyze geometric digit patterns.</div>
-            </div>
-        </div>
-    `,
-  htmlExercises: {
-"ex10-1": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #FDC830; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #FDC830; font-weight: bold; border-bottom: 1px solid rgba(255,255,255,0.05); line-height: 1.6; text-align: justify; }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; word-break: break-word; overflow-wrap: break-word; }
-            .ans-highlight { color: #FFE082; font-weight: bold; }
-            .sol-body b, .subpart-title { color: #FDC830; }
-            .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px; line-height: 1.1; font-size: 0.9em; }
-            .frac .num { border-bottom: 1.5px solid #FFE082; padding: 0 3px; display: block; }
-            .frac .den { display: block; padding: 0 3px; }
-            .svg-container { text-align: center; margin: 15px auto; background: #1a1a2e; padding: 15px; border-radius: 10px; border: 1px solid #FDC830; overflow-x: auto; }
-            .svg-container svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
-            .table-responsive { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 15px 0; border: 1px solid rgba(253, 200, 48, 0.3); border-radius: 10px; background: #161625; padding: 10px; }
-            table { width: 100%; border-collapse: collapse; margin: 5px 0; }
-            th, td { border: 1px solid rgba(253, 200, 48, 0.3); padding: 10px 12px; text-align: left; color: #e0e0e0; }
-            th { background: rgba(253, 200, 48, 0.15); color: #FDC830; font-weight: bold; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. Get the algebraic expressions in the following cases using variables, constants and arithmetic operations:</div>
-                <div class="sol-body">
-                    <div class="sol-step">(i) Subtraction of z from y</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Subtracting z from y means y minus z.</div>
-                    <div class="sol-step"><span class="ans-highlight">Expression = y - z</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(ii) One-half of the sum of numbers x and y</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Sum of x and y = (x + y)</div>
-                    <div class="sol-step">Taking half of this sum = <div class="frac"><span class="num">x + y</span><span class="den">2</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Expression = <div class="frac"><span class="num">x + y</span><span class="den">2</span></div> (or <div class="frac"><span class="num">1</span><span class="den">2</span></div>(x + y))</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iii) The number z multiplied by itself</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Multiplying z by z = z &times; z</div>
-                    <div class="sol-step"><span class="ans-highlight">Expression = z²</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iv) One-fourth of the product of numbers p and q</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Product of p and q = p &times; q = pq</div>
-                    <div class="sol-step">Taking one-fourth of the product = <div class="frac"><span class="num">pq</span><span class="den">4</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Expression = <div class="frac"><span class="num">pq</span><span class="den">4</span></div> (or <div class="frac"><span class="num">1</span><span class="den">4</span></div>pq)</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(v) Numbers x and y both squared and added</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Square of x = x², Square of y = y²</div>
-                    <div class="sol-step"><span class="ans-highlight">Expression = x² + y²</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(vi) Number 5 added to three times the product of numbers m and n</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Product of m and n = mn</div>
-                    <div class="sol-step">3 times product = 3mn</div>
-                    <div class="sol-step"><span class="ans-highlight">Expression = 3mn + 5</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(vii) Product of numbers y and z subtracted from 10</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Product of y and z = yz</div>
-                    <div class="sol-step">Subtracting yz from 10 = 10 - yz</div>
-                    <div class="sol-step"><span class="ans-highlight">Expression = 10 - yz</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(viii) Sum of numbers a and b subtracted from their product</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Product of a and b = ab</div>
-                    <div class="sol-step">Sum of a and b = (a + b)</div>
-                    <div class="sol-step"><span class="ans-highlight">Expression = ab - (a + b)</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 (i) -->
-            <div class="sol-card">
-                <div class="question-header">2. (i) Identify the terms and their factors in the following expressions using tree diagrams:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(a) x - 3</b></div>
-                    <div class="svg-container">
-                        <svg width="200" height="90" viewBox="0 0 200 90">
-                            <text x="100" y="25" fill="#FDC830" font-size="14" font-weight="bold" text-anchor="middle">x - 3</text>
-                            <line x1="100" y1="30" x2="60" y2="60" stroke="#FDC830" stroke-width="2"/>
-                            <line x1="100" y1="30" x2="140" y2="60" stroke="#FDC830" stroke-width="2"/>
-                            <text x="60" y="80" fill="#FFE082" font-size="14" font-weight="bold" text-anchor="middle">x</text>
-                            <text x="140" y="80" fill="#FFE082" font-size="14" font-weight="bold" text-anchor="middle">-3</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Terms: x, -3</div>
-                    <div class="sol-step"><span class="ans-highlight">Factors: x; -3</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(b) 1 + x + x²</b></div>
-                    <div class="svg-container">
-                        <svg width="260" height="110" viewBox="0 0 260 110">
-                            <text x="130" y="25" fill="#FDC830" font-size="14" font-weight="bold" text-anchor="middle">1 + x + x²</text>
-                            <line x1="130" y1="30" x2="50" y2="60" stroke="#FDC830" stroke-width="2"/>
-                            <line x1="130" y1="30" x2="130" y2="60" stroke="#FDC830" stroke-width="2"/>
-                            <line x1="130" y1="30" x2="210" y2="60" stroke="#FDC830" stroke-width="2"/>
-                            <text x="50" y="80" fill="#FFE082" font-size="14" font-weight="bold" text-anchor="middle">1</text>
-                            <text x="130" y="80" fill="#FFE082" font-size="14" font-weight="bold" text-anchor="middle">x</text>
-                            <text x="210" y="80" fill="#FFE082" font-size="14" font-weight="bold" text-anchor="middle">x²</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Terms: 1, x, x²</div>
-                    <div class="sol-step"><span class="ans-highlight">Factors: 1; x; x, x</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(c) y - y³</b></div>
-                    <div class="sol-step">Terms: y, -y³</div>
-                    <div class="sol-step"><span class="ans-highlight">Factors: y; -1, y, y, y</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(d) 5xy² + 7x²y</b></div>
-                    <div class="sol-step">Terms: 5xy², 7x²y</div>
-                    <div class="sol-step"><span class="ans-highlight">Factors: 5, x, y, y; 7, x, x, y</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(e) -ab + 2b² - 3a²</b></div>
-                    <div class="sol-step">Terms: -ab, 2b², -3a²</div>
-                    <div class="sol-step"><span class="ans-highlight">Factors: -1, a, b; 2, b, b; -3, a, a</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 (ii) -->
-            <div class="sol-card">
-                <div class="question-header">2. (ii) Identify terms and factors in the expressions given below:</div>
-                <div class="sol-body">
-                    <div class="table-responsive">
-                        <table>
-                            <tr><th>S.No.</th><th>Expression</th><th>Terms</th><th>Factors</th></tr>
-                            <tr><td>(a)</td><td>-4x + 5</td><td>-4x, 5</td><td>-4, x; 5</td></tr>
-                            <tr><td>(b)</td><td>-4x + 5y</td><td>-4x, 5y</td><td>-4, x; 5, y</td></tr>
-                            <tr><td>(c)</td><td>5y + 3y²</td><td>5y, 3y²</td><td>5, y; 3, y, y</td></tr>
-                            <tr><td>(d)</td><td>xy + 2x²y²</td><td>xy, 2x²y²</td><td>x, y; 2, x, x, y, y</td></tr>
-                            <tr><td>(e)</td><td>pq + q</td><td>pq, q</td><td>p, q; q</td></tr>
-                            <tr><td>(f)</td><td>1.2ab - 2.4b + 3.6a</td><td>1.2ab, -2.4b, 3.6a</td><td>1.2, a, b; -2.4, b; 3.6, a</td></tr>
-                            <tr><td>(g)</td><td><div class="frac"><span class="num">3</span><span class="den">4</span></div>x + <div class="frac"><span class="num">1</span><span class="den">4</span></div></td><td><div class="frac"><span class="num">3</span><span class="den">4</span></div>x, <div class="frac"><span class="num">1</span><span class="den">4</span></div></td><td><div class="frac"><span class="num">3</span><span class="den">4</span></div>, x; <div class="frac"><span class="num">1</span><span class="den">4</span></div></td></tr>
-                            <tr><td>(h)</td><td>0.1p² + 0.2q²</td><td>0.1p², 0.2q²</td><td>0.1, p, p; 0.2, q, q</td></tr>
-                        </table>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. Identify the numerical coefficients of terms (other than constants) in the following expressions:</div>
-                <div class="sol-body">
-                    <div class="table-responsive">
-                        <table>
-                            <tr><th>S.No.</th><th>Expression</th><th>Terms (with variables)</th><th>Coefficients</th></tr>
-                            <tr><td>(i)</td><td>5 - 3t²</td><td>-3t²</td><td>-3</td></tr>
-                            <tr><td>(ii)</td><td>1 + t + t² + t³</td><td>t, t², t³</td><td>1, 1, 1</td></tr>
-                            <tr><td>(iii)</td><td>x + 2xy + 3y</td><td>x, 2xy, 3y</td><td>1, 2, 3</td></tr>
-                            <tr><td>(iv)</td><td>100m + 1000n</td><td>100m, 1000n</td><td>100, 1000</td></tr>
-                            <tr><td>(v)</td><td>-p²q² + 7pq</td><td>-p²q², 7pq</td><td>-1, 7</td></tr>
-                            <tr><td>(vi)</td><td>1.2a + 0.8b</td><td>1.2a, 0.8b</td><td>1.2, 0.8</td></tr>
-                            <tr><td>(vii)</td><td>3.14r²</td><td>3.14r²</td><td>3.14</td></tr>
-                            <tr><td>(viii)</td><td>2(l + b)</td><td>2l, 2b</td><td>2, 2</td></tr>
-                            <tr><td>(ix)</td><td>0.1y + 0.01y²</td><td>0.1y, 0.01y²</td><td>0.1, 0.01</td></tr>
-                        </table>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. (a) Identify terms which contain x and give the coefficient of x:</div>
-                <div class="sol-body">
-                    <div class="table-responsive">
-                        <table>
-                            <tr><th>S.No.</th><th>Expression</th><th>Term with x</th><th>Coefficient of x</th></tr>
-                            <tr><td>(i)</td><td>y²x + y</td><td>y²x</td><td>y²</td></tr>
-                            <tr><td>(ii)</td><td>13y² - 8yx</td><td>-8yx</td><td>-8y</td></tr>
-                            <tr><td>(iii)</td><td>x + y + 2</td><td>x</td><td>1</td></tr>
-                            <tr><td>(iv)</td><td>5 + z + zx</td><td>zx</td><td>z</td></tr>
-                            <tr><td>(v)</td><td>1 + x + xy</td><td>x, xy</td><td>1, y</td></tr>
-                            <tr><td>(vi)</td><td>12xy² + 25</td><td>12xy²</td><td>12y²</td></tr>
-                            <tr><td>(vii)</td><td>7x + xy²</td><td>7x, xy²</td><td>7, y²</td></tr>
-                        </table>
-                    </div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>4. (b) Identify terms which contain y² and give the coefficient of y²:</b></div>
-                    <div class="table-responsive">
-                        <table>
-                            <tr><th>S.No.</th><th>Expression</th><th>Term with y²</th><th>Coefficient of y²</th></tr>
-                            <tr><td>(i)</td><td>8 - xy²</td><td>-xy²</td><td>-x</td></tr>
-                            <tr><td>(ii)</td><td>5y² + 7x</td><td>5y²</td><td>5</td></tr>
-                            <tr><td>(iii)</td><td>2x²y - 15xy² + 7y²</td><td>-15xy², 7y²</td><td>-15x, 7</td></tr>
-                        </table>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Question 5 -->
-            <div class="sol-card">
-                <div class="question-header">5. Classify into monomials, binomials and trinomials:</div>
-                <div class="sol-body">
-                    <div class="sol-step">(i) 4y - 7z &rArr; <span class="ans-highlight">Binomial</span></div>
-                    <div class="sol-step">(ii) y² &rArr; <span class="ans-highlight">Monomial</span></div>
-                    <div class="sol-step">(iii) x + y - xy &rArr; <span class="ans-highlight">Trinomial</span></div>
-                    <div class="sol-step">(iv) 100 &rArr; <span class="ans-highlight">Monomial</span></div>
-                    <div class="sol-step">(v) ab - a - b &rArr; <span class="ans-highlight">Trinomial</span></div>
-                    <div class="sol-step">(vi) 5 - 3t &rArr; <span class="ans-highlight">Binomial</span></div>
-                    <div class="sol-step">(vii) 4p²q - 4pq² &rArr; <span class="ans-highlight">Binomial</span></div>
-                    <div class="sol-step">(viii) 7mn &rArr; <span class="ans-highlight">Monomial</span></div>
-                    <div class="sol-step">(ix) z² - 3z + 8 &rArr; <span class="ans-highlight">Trinomial</span></div>
-                    <div class="sol-step">(x) a² + b² &rArr; <span class="ans-highlight">Binomial</span></div>
-                    <div class="sol-step">(xi) z² + z &rArr; <span class="ans-highlight">Binomial</span></div>
-                    <div class="sol-step">(xii) 1 + x + x² &rArr; <span class="ans-highlight">Trinomial</span></div>
-                    <div class="sol-step">(xiii) 3 - 4x + 7xy² &rArr; <span class="ans-highlight">Trinomial</span></div>
-                    <div class="sol-step">(xiv) <div class="frac"><span class="num">5</span><span class="den">7</span></div> &rArr; <span class="ans-highlight">Monomial</span></div>
-                    <div class="sol-step">(xv) -50x⁷ &rArr; <span class="ans-highlight">Monomial</span></div>
-                </div>
-            </div>
-
-            <!-- Question 6 -->
-            <div class="sol-card">
-                <div class="question-header">6. State whether a given pair of terms is of like or unlike terms:</div>
-                <div class="sol-body">
-                    <div class="sol-step">(i) 1, 100 &rArr; <span class="ans-highlight">Like terms</span></div>
-                    <div class="sol-step">(ii) -7x, <div class="frac"><span class="num">5</span><span class="den">2</span></div>x &rArr; <span class="ans-highlight">Like terms</span></div>
-                    <div class="sol-step">(iii) -29x, -29y &rArr; <span class="ans-highlight">Unlike terms</span></div>
-                    <div class="sol-step">(iv) 14xy, 42yx &rArr; <span class="ans-highlight">Like terms</span></div>
-                    <div class="sol-step">(v) 4m²p, 4mp² &rArr; <span class="ans-highlight">Unlike terms</span></div>
-                    <div class="sol-step">(vi) 12xz, 12x²z² &rArr; <span class="ans-highlight">Unlike terms</span></div>
-                    <div class="sol-step">(vii) 5xy, -4xy &rArr; <span class="ans-highlight">Like terms</span></div>
-                    <div class="sol-step">(viii) <div class="frac"><span class="num">3</span><span class="den">7</span></div>xy², <div class="frac"><span class="num">7</span><span class="den">3</span></div>x²y &rArr; <span class="ans-highlight">Unlike terms</span></div>
-                    <div class="sol-step">(ix) 3x, 7y &rArr; <span class="ans-highlight">Unlike terms</span></div>
-                    <div class="sol-step">(x) -4x, -19x &rArr; <span class="ans-highlight">Like terms</span></div>
-                </div>
-            </div>
-
-            <!-- Question 7 -->
-            <div class="sol-card">
-                <div class="question-header">7. Identify like terms in the following:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(a) Grouping like terms:</b></div>
-                    <div class="sol-step">• Group 1: <span class="ans-highlight">-xy², 2xy²</span></div>
-                    <div class="sol-step">• Group 2: <span class="ans-highlight">-4yx², 20x²y</span></div>
-                    <div class="sol-step">• Group 3: <span class="ans-highlight">8x², -11x², -6x²</span></div>
-                    <div class="sol-step">• Group 4: <span class="ans-highlight">7y, y</span></div>
-                    <div class="sol-step">• Group 5: <span class="ans-highlight">-100x, 3x</span></div>
-                    <div class="sol-step">• Group 6: <span class="ans-highlight">-11yx, 2xy</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(b) Grouping like terms:</b></div>
-                    <div class="sol-step">• Group 1: <span class="ans-highlight">10pq, -7qp, 78qp</span></div>
-                    <div class="sol-step">• Group 2: <span class="ans-highlight">7p, 2405p</span></div>
-                    <div class="sol-step">• Group 3: <span class="ans-highlight">8q, -100q</span></div>
-                    <div class="sol-step">• Group 4: <span class="ans-highlight">-p²q², 12q²p²</span></div>
-                    <div class="sol-step">• Group 5: <span class="ans-highlight">-23, 41</span></div>
-                    <div class="sol-step">• Group 6: <span class="ans-highlight">-5p², 701p²</span></div>
-                    <div class="sol-step">• Group 7: <span class="ans-highlight">13p²q, qp²</span></div>
-                </div>
-            </div>
-        </div>
-        `,
-"ex10-2": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #FDC830; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #FDC830; font-weight: bold; border-bottom: 1px solid rgba(255,255,255,0.05); line-height: 1.6; text-align: justify; }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; word-break: break-word; overflow-wrap: break-word; }
-            .ans-highlight { color: #FFE082; font-weight: bold; }
-            .sol-body b, .subpart-title { color: #FDC830; }
-            .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px; line-height: 1.1; font-size: 0.9em; }
-            .frac .num { border-bottom: 1.5px solid #FFE082; padding: 0 3px; display: block; }
-            .frac .den { display: block; padding: 0 3px; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. If m = 2, find the value of:</div>
-                <div class="sol-body">
-                    <div class="sol-step">(i) m - 2</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Substituting m = 2:</div>
-                    <div class="sol-step">= 2 - 2 = <span class="ans-highlight">0</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(ii) 3m - 5</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Substituting m = 2:</div>
-                    <div class="sol-step">= 3(2) - 5 = 6 - 5 = <span class="ans-highlight">1</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iii) 9 - 5m</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Substituting m = 2:</div>
-                    <div class="sol-step">= 9 - 5(2) = 9 - 10 = <span class="ans-highlight">-1</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iv) 3m² - 2m - 7</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Substituting m = 2:</div>
-                    <div class="sol-step">= 3(2)² - 2(2) - 7 = 3(4) - 4 - 7 = 12 - 11 = <span class="ans-highlight">1</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(v) <div class="frac"><span class="num">5m</span><span class="den">2</span></div> - 4</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Substituting m = 2:</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">5 &times; 2</span><span class="den">2</span></div> - 4 = 5 - 4 = <span class="ans-highlight">1</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="sol-card">
-                <div class="question-header">2. If p = -2, find the value of:</div>
-                <div class="sol-body">
-                    <div class="sol-step">(i) 4p + 7</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Substituting p = -2:</div>
-                    <div class="sol-step">= 4(-2) + 7 = -8 + 7 = <span class="ans-highlight">-1</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(ii) -3p² + 4p + 7</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Substituting p = -2:</div>
-                    <div class="sol-step">= -3(-2)² + 4(-2) + 7 = -3(4) - 8 + 7 = -12 - 8 + 7 = <span class="ans-highlight">-13</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iii) -2p³ - 3p² + 4p + 7</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Substituting p = -2:</div>
-                    <div class="sol-step">= -2(-2)³ - 3(-2)² + 4(-2) + 7 = -2(-8) - 3(4) - 8 + 7 = 16 - 12 - 8 + 7 = <span class="ans-highlight">3</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iv) 3p³ + 2p² - 15p - 2</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Substituting p = -2:</div>
-                    <div class="sol-step">= 3(-2)³ + 2(-2)² - 15(-2) - 2 = 3(-8) + 2(4) + 30 - 2 = -24 + 8 + 30 - 2 = <span class="ans-highlight">12</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(v) -2p³ + 3p² + 13p - 2</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Substituting p = -2:</div>
-                    <div class="sol-step">= -2(-8) + 3(4) + 13(-2) - 2 = 16 + 12 - 26 - 2 = <span class="ans-highlight">0</span></div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. Find the value of the following expressions, when x = -1:</div>
-                <div class="sol-body">
-                    <div class="sol-step">(i) 2x - 7</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 2(-1) - 7 = -2 - 7 = <span class="ans-highlight">-9</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(ii) -x + 2</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= -(-1) + 2 = 1 + 2 = <span class="ans-highlight">3</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iii) x² + 2x + 1</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (-1)² + 2(-1) + 1 = 1 - 2 + 1 = <span class="ans-highlight">0</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iv) 2x² - x - 2</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 2(-1)² - (-1) - 2 = 2(1) + 1 - 2 = <span class="ans-highlight">1</span></div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. If a = 2, b = -2, find the value of:</div>
-                <div class="sol-body">
-                    <div class="sol-step">(i) a² + b²</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (2)² + (-2)² = 4 + 4 = <span class="ans-highlight">8</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(ii) a² + ab + b²</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (2)² + (2)(-2) + (-2)² = 4 - 4 + 4 = <span class="ans-highlight">4</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iii) a² - b²</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (2)² - (-2)² = 4 - 4 = <span class="ans-highlight">0</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iv) a³ - b³</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (2)³ - (-2)³ = 8 - (-8) = 8 + 8 = <span class="ans-highlight">16</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(v) a² - ab + b²</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (2)² - (2)(-2) + (-2)² = 4 + 4 + 4 = <span class="ans-highlight">12</span></div>
-                </div>
-            </div>
-
-            <!-- Question 5 -->
-            <div class="sol-card">
-                <div class="question-header">5. When a = 0, b = -1, find the value of given expressions:</div>
-                <div class="sol-body">
-                    <div class="sol-step">(i) 2a + 2b</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 2(0) + 2(-1) = 0 - 2 = <span class="ans-highlight">-2</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(ii) 2a² + b² + 1</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 2(0)² + (-1)² + 1 = 0 + 1 + 1 = <span class="ans-highlight">2</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iii) 2a²b + 2ab² + ab</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 2(0)²(-1) + 2(0)(-1)² + (0)(-1) = 0 + 0 + 0 = <span class="ans-highlight">0</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iv) a² + ab + 2</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (0)² + (0)(-1) + 2 = <span class="ans-highlight">2</span></div>
-                </div>
-            </div>
-
-            <!-- Question 6 -->
-            <div class="sol-card">
-                <div class="question-header">6. Simplify the expressions and find the value if x is equal to 2:</div>
-                <div class="sol-body">
-                    <div class="sol-step">(i) x + 7 + 4(x - 5)</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= x + 7 + 4x - 20 = 5x - 13</div>
-                    <div class="sol-step">Substitute x = 2: = 5(2) - 13 = 10 - 13 = <span class="ans-highlight">-3</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(ii) 3(x + 2) + 5x - 7</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 3x + 6 + 5x - 7 = 8x - 1</div>
-                    <div class="sol-step">Substitute x = 2: = 8(2) - 1 = 16 - 1 = <span class="ans-highlight">15</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iii) 6x + 5(x - 2)</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 6x + 5x - 10 = 11x - 10</div>
-                    <div class="sol-step">Substitute x = 2: = 11(2) - 10 = 22 - 10 = <span class="ans-highlight">12</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iv) 4(2x - 1) + 3x + 11</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 8x - 4 + 3x + 11 = 11x + 7</div>
-                    <div class="sol-step">Substitute x = 2: = 11(2) + 7 = 22 + 7 = <span class="ans-highlight">29</span></div>
-                </div>
-            </div>
-
-            <!-- Question 7 -->
-            <div class="sol-card">
-                <div class="question-header">7. Simplify these expressions and find their values if x = 3, a = -1, b = -2:</div>
-                <div class="sol-body">
-                    <div class="sol-step">(i) 3x - 5 - x + 9</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 2x + 4 &rArr; 2(3) + 4 = 6 + 4 = <span class="ans-highlight">10</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(ii) 2 - 8x + 4x + 4</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 6 - 4x &rArr; 6 - 4(3) = 6 - 12 = <span class="ans-highlight">-6</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iii) 3a + 5 - 8a + 1</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= -5a + 6 &rArr; -5(-1) + 6 = 5 + 6 = <span class="ans-highlight">11</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(iv) 10 - 3b - 4 - 5b</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 6 - 8b &rArr; 6 - 8(-2) = 6 + 16 = <span class="ans-highlight">22</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">(v) 2a - 2b - 4 - 5 + a</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 3a - 2b - 9 &rArr; 3(-1) - 2(-2) - 9 = -3 + 4 - 9 = <span class="ans-highlight">-8</span></div>
-                </div>
-            </div>
-
-            <!-- Question 8 -->
-            <div class="sol-card">
-                <div class="question-header">8. Evaluation problems:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(i) If z = 10, find the value of z³ - 3(z - 10)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (10)³ - 3(10 - 10) = 1000 - 3(0)</div>
-                    <div class="sol-step"><span class="ans-highlight">= 1000</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(ii) If p = -10, find the value of p² - 2p - 100</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (-10)² - 2(-10) - 100 = 100 + 20 - 100</div>
-                    <div class="sol-step"><span class="ans-highlight">= 20</span></div>
-                </div>
-            </div>
-
-            <!-- Question 9 -->
-            <div class="sol-card">
-                <div class="question-header">9. What should be the value of a if the value of 2x² + x - a equals to 5, when x = 0?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Given expression: 2x² + x - a = 5</div>
-                    <div class="sol-step">Substitute x = 0:</div>
-                    <div class="sol-step">2(0)² + 0 - a = 5</div>
-                    <div class="sol-step">0 + 0 - a = 5</div>
-                    <div class="sol-step">-a = 5 &rArr; a = -5</div>
-                    <div class="sol-step"><span class="ans-highlight">Answer: a = -5</span></div>
-                </div>
-            </div>
-
-            <!-- Question 10 -->
-            <div class="sol-card">
-                <div class="question-header">10. Simplify the expression and find its value when a = 5 and b = -3: 2(a² + ab) + 3 - ab</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">First, simplify the expression:</div>
-                    <div class="sol-step">= 2(a² + ab) + 3 - ab</div>
-                    <div class="sol-step">= 2a² + 2ab + 3 - ab</div>
-                    <div class="sol-step">= 2a² + ab + 3</div>
-                    <div class="sol-step" style="margin-top: 10px;">Now substitute a = 5 and b = -3:</div>
-                    <div class="sol-step">= 2(5)² + (5)(-3) + 3</div>
-                    <div class="sol-step">= 2(25) - 15 + 3</div>
-                    <div class="sol-step">= 50 - 15 + 3 = 38</div>
-                    <div class="sol-step"><span class="ans-highlight">Answer: Simplified = 2a² + ab + 3, Value = 38</span></div>
-                </div>
-            </div>
-        </div>
-        `,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FFD600; color: #FFF3A8; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FFD600; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FFD600; padding-right: 9px; color: #FFF3A8; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FFD600; font-weight: 700; color: #FFF3A8; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 214, 0, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FFD600; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FFD600 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 214, 0, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FFD600 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFF3A8; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFF3A8 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FFD600 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 214, 0, 0.15); border: 1px solid #FFD600; color: #FFF3A8; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 214, 0, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 214, 0, 0.2); color: #FFF3A8; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFF3A8; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFF3A8; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FFD600; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Algebraic Expressions</div><div class=\"th\">A <span class=\"lb\">variable</span> is a symbol such as x, y or z that can take various numerical values.</div><div class=\"th\">A <span class=\"lb\">constant</span> has a fixed numerical value, such as 5, −3 or 10.</div><div class=\"th\">Variables and constants combined using arithmetic operations form an <span class=\"lb\">algebraic expression</span>.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Terms, Factors and Coefficients</div><div class=\"th\"><span class=\"lb\">Terms</span> are the parts which are added to form an expression.</div><div class=\"th m\">4x + 5 has the terms 4x and 5.</div><div class=\"th\">Each term is a product of <span class=\"lb\">factors</span>.</div><div class=\"th m\">4x = 4 × x</div><div class=\"th\">The numerical factor of a term is its <span class=\"lb\">numerical coefficient</span>.</div><div class=\"th m\">The coefficient of 4x is 4.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Like and Unlike Terms</div><div class=\"th\">Terms with the same algebraic factors are <span class=\"lb\">like terms</span>. Others are <span class=\"lb\">unlike terms</span>.</div><div class=\"th m\">3x and 7x are like terms.</div><div class=\"th\">Only like terms can be combined by addition or subtraction.</div><div><span class=\"prop-chip\">ax + bx = <span class=\"nb\">(a + b)</span>x</span></div><div><span class=\"prop-chip\">ax − bx = <span class=\"nb\">(a − b)</span>x</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Types of Expressions</div><div class=\"li\"><span>•</span><span><span class=\"lb\">Monomial:</span> 1 term</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Binomial:</span> 2 unlike terms</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Trinomial:</span> 3 unlike terms</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 5. Value of an Expression</div><div class=\"th\">To find the value of an expression, put the given values in place of the variables and simplify.</div></div>\n</div>",
+  "htmlExercises": {
+    "ex10-1": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FFD600; color: #FFF3A8; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FFD600; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FFD600; padding-right: 9px; color: #FFF3A8; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FFD600; font-weight: 700; color: #FFF3A8; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 214, 0, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FFD600; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FFD600 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 214, 0, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FFD600 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFF3A8; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFF3A8 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FFD600 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 214, 0, 0.15); border: 1px solid #FFD600; color: #FFF3A8; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 214, 0, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 214, 0, 0.2); color: #FFF3A8; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFF3A8; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFF3A8; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FFD600; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Get the algebraic expressions in the following cases using variables, constants and arithmetic operations:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Subtraction of z from y</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Subtracting z from y means y minus z.</div><div>Expression = y − z</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">y − z</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) One-half of the sum of numbers x and y</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Sum of x and y = x + y</div><div class=\"why\">Taking one-half of this sum:</div><div>Expression = <span class=\"frac\"><span class=\"num\">x + y</span><span class=\"den\">2</span></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"frac\"><span class=\"num\">x + y</span><span class=\"den\">2</span></span> or <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>(x + y)</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) The number z multiplied by itself</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">z is multiplied by z.</div><div>Expression = z × z</div><div>= z<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">z<sup>2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) One-fourth of the product of numbers p and q</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Product of p and q = p × q</div><div>= pq</div><div class=\"why\">Taking one-fourth of this product:</div><div>Expression = <span class=\"frac\"><span class=\"num\">pq</span><span class=\"den\">4</span></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"frac\"><span class=\"num\">pq</span><span class=\"den\">4</span></span> or <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>pq</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) Numbers x and y both squared and added</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Square of x = x<sup>2</sup></div><div>Square of y = y<sup>2</sup></div><div class=\"why\">Adding the two squares:</div><div>Expression = x<sup>2</sup> + y<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">x<sup>2</sup> + y<sup>2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vi) Number 5 added to three times the product of numbers m and n</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Product of m and n = mn</div><div>Three times the product = 3mn</div><div class=\"why\">Adding 5:</div><div>Expression = 3mn + 5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3mn + 5</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vii) Product of numbers y and z subtracted from 10</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Product of y and z = yz</div><div class=\"why\">Subtracting yz from 10:</div><div>Expression = 10 − yz</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">10 − yz</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(viii) Sum of numbers a and b subtracted from their product</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Product of a and b = ab</div><div>Sum of a and b = a + b</div><div class=\"why\">Subtracting the sum from the product:</div><div>Expression = ab − <span class=\"nb\">(a + b)</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">ab − <span class=\"nb\">(a + b)</span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2 (i):</div><div class=\"q-text\">Identify the terms and their factors in the following expressions using tree diagrams:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) x − 3</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"diagram-card\"><svg viewBox=\"0 0 250 96\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"125\" y=\"23.3\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#FFD600\">x − 3</text><line x1=\"125\" y1=\"30\" x2=\"78.3\" y2=\"64\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"78.3\" y=\"83.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">x</text><line x1=\"125\" y1=\"30\" x2=\"167.7\" y2=\"64\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"167.7\" y=\"83.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">−3</text></svg><div class=\"diagram-caption\">Expression and terms</div></div><div class=\"sec\">Terms</div><div>x, −3</div><div class=\"sec\">Factors</div><div>Factors of x: x</div><div>Factors of −3: −3</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Terms: x, −3</span> <br><span class=\"nb\">Factors: x; −3</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) 1 + x + x<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"diagram-card\"><svg viewBox=\"0 0 250 158\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"125\" y=\"23.3\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#FFD600\">1 + x + x²</text><line x1=\"125\" y1=\"30\" x2=\"52.5\" y2=\"64\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.5\" y=\"83.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">1</text><line x1=\"125\" y1=\"30\" x2=\"112\" y2=\"64\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"112\" y=\"83.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">x</text><line x1=\"125\" y1=\"30\" x2=\"184.5\" y2=\"64\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"184.5\" y=\"83.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">x²</text><line x1=\"184.5\" y1=\"89\" x2=\"172.5\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"172.5\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">x</text><line x1=\"184.5\" y1=\"89\" x2=\"196.5\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"196.5\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">x</text></svg><div class=\"diagram-caption\">Expression, terms and factors</div></div><div class=\"sec\">Terms</div><div>1, x, x<sup>2</sup></div><div class=\"sec\">Factors</div><div>Factors of 1: 1</div><div>Factors of x: x</div><div>Factors of x<sup>2</sup>: x, x</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Terms: 1, x, x<sup>2</sup></span> <br><span class=\"nb\">Factors: 1; x; x, x</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) y − y<sup>3</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"diagram-card\"><svg viewBox=\"0 0 250 158\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"125\" y=\"23.3\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#FFD600\">y − y³</text><line x1=\"125\" y1=\"30\" x2=\"56.3\" y2=\"64\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.3\" y=\"83.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">y</text><line x1=\"125\" y1=\"30\" x2=\"156.7\" y2=\"64\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"156.7\" y=\"83.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">−y³</text><line x1=\"156.7\" y1=\"89\" x2=\"120.7\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"120.7\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">−1</text><line x1=\"156.7\" y1=\"89\" x2=\"144.7\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"144.7\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">y</text><line x1=\"156.7\" y1=\"89\" x2=\"168.7\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"168.7\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">y</text><line x1=\"156.7\" y1=\"89\" x2=\"192.7\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"192.7\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">y</text></svg><div class=\"diagram-caption\">Expression, terms and factors</div></div><div class=\"sec\">Terms</div><div>y, −y<sup>3</sup></div><div class=\"sec\">Factors</div><div>Factors of y: y</div><div>Factors of −y<sup>3</sup>: −1, y, y, y</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Terms: y, −y<sup>3</sup></span> <br><span class=\"nb\">Factors: y; −1, y, y, y</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) 5xy<sup>2</sup> + 7x<sup>2</sup>y</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"diagram-card\"><svg viewBox=\"0 0 250 158\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"125\" y=\"23.3\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#FFD600\">5xy² + 7x²y</text><line x1=\"125\" y1=\"30\" x2=\"68.7\" y2=\"64\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"68.7\" y=\"83.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">5xy²</text><line x1=\"68.7\" y1=\"89\" x2=\"32.7\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"32.7\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">5</text><line x1=\"68.7\" y1=\"89\" x2=\"56.7\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.7\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">x</text><line x1=\"68.7\" y1=\"89\" x2=\"80.7\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"80.7\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">y</text><line x1=\"68.7\" y1=\"89\" x2=\"104.7\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"104.7\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">y</text><line x1=\"125\" y1=\"30\" x2=\"181.3\" y2=\"64\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"181.3\" y=\"83.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">7x²y</text><line x1=\"181.3\" y1=\"89\" x2=\"145.3\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"145.3\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">7</text><line x1=\"181.3\" y1=\"89\" x2=\"169.3\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"169.3\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">x</text><line x1=\"181.3\" y1=\"89\" x2=\"193.3\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"193.3\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">x</text><line x1=\"181.3\" y1=\"89\" x2=\"217.3\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"217.3\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">y</text></svg><div class=\"diagram-caption\">Expression, terms and factors</div></div><div class=\"sec\">Terms</div><div>5xy<sup>2</sup>, 7x<sup>2</sup>y</div><div class=\"sec\">Factors</div><div>Factors of 5xy<sup>2</sup>: 5, x, y, y</div><div>Factors of 7x<sup>2</sup>y: 7, x, x, y</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Terms: 5xy<sup>2</sup>, 7x<sup>2</sup>y</span> <br><span class=\"nb\">Factors: 5, x, y, y; 7, x, x, y</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(e) −ab + 2b<sup>2</sup> − 3a<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"diagram-card\"><svg viewBox=\"0 0 280 158\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"140\" y=\"23.3\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#FFD600\">−ab + 2b² − 3a²</text><line x1=\"140\" y1=\"30\" x2=\"54\" y2=\"64\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"54\" y=\"83.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">−ab</text><line x1=\"54\" y1=\"89\" x2=\"30\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"30\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">−1</text><line x1=\"54\" y1=\"89\" x2=\"54\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"54\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">a</text><line x1=\"54\" y1=\"89\" x2=\"78\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"78\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">b</text><line x1=\"140\" y1=\"30\" x2=\"140\" y2=\"64\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"140\" y=\"83.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">2b²</text><line x1=\"140\" y1=\"89\" x2=\"116\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"116\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">2</text><line x1=\"140\" y1=\"89\" x2=\"140\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"140\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">b</text><line x1=\"140\" y1=\"89\" x2=\"164\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"164\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">b</text><line x1=\"140\" y1=\"30\" x2=\"226\" y2=\"64\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"226\" y=\"83.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">−3a²</text><line x1=\"226\" y1=\"89\" x2=\"202\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"202\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">−3</text><line x1=\"226\" y1=\"89\" x2=\"226\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"226\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">a</text><line x1=\"226\" y1=\"89\" x2=\"250\" y2=\"124\" stroke=\"#FFF3A8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"250\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">a</text></svg><div class=\"diagram-caption\">Expression, terms and factors</div></div><div class=\"sec\">Terms</div><div>−ab, 2b<sup>2</sup>, −3a<sup>2</sup></div><div class=\"sec\">Factors</div><div>Factors of −ab: −1, a, b</div><div>Factors of 2b<sup>2</sup>: 2, b, b</div><div>Factors of −3a<sup>2</sup>: −3, a, a</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Terms: −ab, 2b<sup>2</sup>, −3a<sup>2</sup></span> <br><span class=\"nb\">Factors: −1, a, b; 2, b, b; −3, a, a</span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2 (ii):</div><div class=\"q-text\">Identify terms and factors in the expressions given below:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) −4x + 5</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Terms</div><div>−4x, 5</div><div class=\"sec\">Factors</div><div>Factors of −4x: −4, x</div><div>Factors of 5: 5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Terms: −4x, 5</span> <br><span class=\"nb\">Factors: −4, x; 5</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) −4x + 5y</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Terms</div><div>−4x, 5y</div><div class=\"sec\">Factors</div><div>Factors of −4x: −4, x</div><div>Factors of 5y: 5, y</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Terms: −4x, 5y</span> <br><span class=\"nb\">Factors: −4, x; 5, y</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) 5y + 3y<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Terms</div><div>5y, 3y<sup>2</sup></div><div class=\"sec\">Factors</div><div>Factors of 5y: 5, y</div><div>Factors of 3y<sup>2</sup>: 3, y, y</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Terms: 5y, 3y<sup>2</sup></span> <br><span class=\"nb\">Factors: 5, y; 3, y, y</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) xy + 2x<sup>2</sup>y<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Terms</div><div>xy, 2x<sup>2</sup>y<sup>2</sup></div><div class=\"sec\">Factors</div><div>Factors of xy: x, y</div><div>Factors of 2x<sup>2</sup>y<sup>2</sup>: 2, x, x, y, y</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Terms: xy, 2x<sup>2</sup>y<sup>2</sup></span> <br><span class=\"nb\">Factors: x, y; 2, x, x, y, y</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(e) pq + q</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Terms</div><div>pq, q</div><div class=\"sec\">Factors</div><div>Factors of pq: p, q</div><div>Factors of q: q</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Terms: pq, q</span> <br><span class=\"nb\">Factors: p, q; q</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(f) 1.2ab − 2.4b + 3.6a</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Terms</div><div>1.2ab, −2.4b, 3.6a</div><div class=\"sec\">Factors</div><div>Factors of 1.2ab: 1.2, a, b</div><div>Factors of −2.4b: −2.4, b</div><div>Factors of 3.6a: 3.6, a</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Terms: 1.2ab, −2.4b, 3.6a</span> <br><span class=\"nb\">Factors: 1.2, a, b; −2.4, b; 3.6, a</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(g) <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>x + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Terms</div><div><span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>x, <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span></div><div class=\"sec\">Factors</div><div>Factors of <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>x: <span class=\"nb\"><span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>,</span> x</div><div>Factors of <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>: <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Terms: <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>x, <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span></span> <br><span class=\"nb\">Factors: <span class=\"nb\"><span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>,</span> x; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(h) 0.1p<sup>2</sup> + 0.2q<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Terms</div><div>0.1p<sup>2</sup>, 0.2q<sup>2</sup></div><div class=\"sec\">Factors</div><div>Factors of 0.1p<sup>2</sup>: 0.1, p, p</div><div>Factors of 0.2q<sup>2</sup>: 0.2, q, q</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Terms: 0.1p<sup>2</sup>, 0.2q<sup>2</sup></span> <br><span class=\"nb\">Factors: 0.1, p, p; 0.2, q, q</span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Identify the numerical coefficients of terms (other than constants) in the following expressions:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 5 − 3t<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Coefficient of −3t<sup>2</sup> = −3</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−3</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 1 + t + t<sup>2</sup> + t<sup>3</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Coefficient of t = 1</div><div>Coefficient of t<sup>2</sup> = 1</div><div>Coefficient of t<sup>3</sup> = 1</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1, 1, 1</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) x + 2xy + 3y</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Coefficient of x = 1</div><div>Coefficient of 2xy = 2</div><div>Coefficient of 3y = 3</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1, 2, 3</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 100m + 1000n</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Coefficient of 100m = 100</div><div>Coefficient of 1000n = 1000</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">100, 1000</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) −p<sup>2</sup>q<sup>2</sup> + 7pq</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Coefficient of −p<sup>2</sup>q<sup>2</sup> = −1</div><div>Coefficient of 7pq = 7</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−1, 7</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vi) 1.2a + 0.8b</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Coefficient of 1.2a = 1.2</div><div>Coefficient of 0.8b = 0.8</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1.2, 0.8</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vii) 3.14r<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Coefficient of 3.14r<sup>2</sup> = 3.14</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3.14</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(viii) <span class=\"nb\">2(ℓ + b)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Removing the bracket:</div><div><span class=\"nb\">2(ℓ + b)</span> = 2ℓ + 2b</div><div>Coefficient of 2ℓ = 2</div><div>Coefficient of 2b = 2</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2, 2</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ix) 0.1y + 0.01y<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Coefficient of 0.1y = 0.1</div><div>Coefficient of 0.01y<sup>2</sup> = 0.01</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0.1, 0.01</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4 (a):</div><div class=\"q-text\">Identify terms which contain x and give the coefficient of x:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) y<sup>2</sup>x + y</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Term containing x: y<sup>2</sup>x</div><div>In y<sup>2</sup>x, the coefficient of x = y<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Term: y<sup>2</sup>x; coefficient: y<sup>2</sup></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 13y<sup>2</sup> − 8yx</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Term containing x: −8yx</div><div>In −8yx, the coefficient of x = −8y</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Term: −8yx; coefficient: −8y</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) x + y + 2</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Term containing x: x</div><div>In x, the coefficient of x = 1</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Term: x; coefficient: 1</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 5 + z + zx</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Term containing x: zx</div><div>In zx, the coefficient of x = z</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Term: zx; coefficient: z</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) 1 + x + xy</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Terms containing x: x, xy</div><div>In x, the coefficient of x = 1</div><div>In xy, the coefficient of x = y</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Term: x; coefficient: 1</span> <br><span class=\"nb\">Term: xy; coefficient: y</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vi) 12xy<sup>2</sup> + 25</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Term containing x: 12xy<sup>2</sup></div><div>In 12xy<sup>2</sup>, the coefficient of x = 12y<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Term: 12xy<sup>2</sup>; coefficient: 12y<sup>2</sup></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vii) 7x + xy<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Terms containing x: 7x, xy<sup>2</sup></div><div>In 7x, the coefficient of x = 7</div><div>In xy<sup>2</sup>, the coefficient of x = y<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Term: 7x; coefficient: 7</span> <br><span class=\"nb\">Term: xy<sup>2</sup>; coefficient: y<sup>2</sup></span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4 (b):</div><div class=\"q-text\">Identify terms which contain y<sup>2</sup> and give the coefficient of y<sup>2</sup>:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 8 − xy<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Term containing y<sup>2</sup>: −xy<sup>2</sup></div><div>In −xy<sup>2</sup>, the coefficient of y<sup>2</sup> = −x</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Term: −xy<sup>2</sup>; coefficient: −x</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 5y<sup>2</sup> + 7x</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Term containing y<sup>2</sup>: 5y<sup>2</sup></div><div>In 5y<sup>2</sup>, the coefficient of y<sup>2</sup> = 5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Term: 5y<sup>2</sup>; coefficient: 5</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 2x<sup>2</sup>y − 15xy<sup>2</sup> + 7y<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Terms containing y<sup>2</sup>: −15xy<sup>2</sup>, 7y<sup>2</sup></div><div>In −15xy<sup>2</sup>, the coefficient of y<sup>2</sup> = −15x</div><div>In 7y<sup>2</sup>, the coefficient of y<sup>2</sup> = 7</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Term: −15xy<sup>2</sup>; coefficient: −15x</span> <br><span class=\"nb\">Term: 7y<sup>2</sup>; coefficient: 7</span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">Classify into monomials, binomials and trinomials:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 4y − 7z</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has two terms: 4y and −7z</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Binomial</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) y<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has only one term: y<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Monomial</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) x + y − xy</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has three terms: x, y and −xy</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Trinomial</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 100</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has only one term: 100</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Monomial</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) ab − a − b</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has three terms: ab, −a and −b</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Trinomial</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vi) 5 − 3t</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has two terms: 5 and −3t</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Binomial</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vii) 4p<sup>2</sup>q − 4pq<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has two terms: 4p<sup>2</sup>q and −4pq<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Binomial</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(viii) 7mn</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has only one term: 7mn</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Monomial</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ix) z<sup>2</sup> − 3z + 8</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has three terms: z<sup>2</sup>, −3z and 8</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Trinomial</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(x) a<sup>2</sup> + b<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has two terms: a<sup>2</sup> and b<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Binomial</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(xi) z<sup>2</sup> + z</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has two terms: z<sup>2</sup> and z</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Binomial</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(xii) 1 + x + x<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has three terms: 1, x and x<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Trinomial</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(xiii) 3 − 4x + 7xy<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has three terms: 3, −4x and 7xy<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Trinomial</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(xiv) <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">7</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has only one term: <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">7</span></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Monomial</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(xv) −50x<sup>7</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">It has only one term: −50x<sup>7</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Monomial</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">State whether a given pair of terms is of like or unlike terms:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 1, 100</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Both terms are constants.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Like terms</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) −7x, <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">2</span></span>x</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Both terms have the same algebraic factor x.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Like terms</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) −29x, −29y</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The algebraic factors x and y are different.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Unlike terms</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 14xy, 42yx</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">xy and yx are the same.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Like terms</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) 4m<sup>2</sup>p, 4mp<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The algebraic factors m<sup>2</sup>p and mp<sup>2</sup> are different.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Unlike terms</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vi) 12xz, 12x<sup>2</sup>z<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The algebraic factors xz and x<sup>2</sup>z<sup>2</sup> are different.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Unlike terms</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vii) 5xy, −4xy</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Both terms have the same algebraic factors x and y.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Like terms</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(viii) <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">7</span></span>xy<sup>2</sup>, <span class=\"frac\"><span class=\"num\">7</span><span class=\"den\">3</span></span>x<sup>2</sup>y</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The algebraic factors xy<sup>2</sup> and x<sup>2</sup>y are different.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Unlike terms</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ix) 3x, 7y</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The algebraic factors x and y are different.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Unlike terms</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(x) −4x, −19x</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Both terms have the same algebraic factor x.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Like terms</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">Identify like terms in the following:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) −xy<sup>2</sup>, −4yx<sup>2</sup>, 8x<sup>2</sup>, 2xy<sup>2</sup>, 7y, −11x<sup>2</sup>, −100x, −11yx, 20x<sup>2</sup>y, −6x<sup>2</sup>, y, 2xy, 3x</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Grouping the terms with the same algebraic factors:</div><div>Group 1: −xy<sup>2</sup>, 2xy<sup>2</sup></div><div>Group 2: −4yx<sup>2</sup>, 20x<sup>2</sup>y</div><div>Group 3: 8x<sup>2</sup>, −11x<sup>2</sup>, −6x<sup>2</sup></div><div>Group 4: 7y, y</div><div>Group 5: −100x, 3x</div><div>Group 6: −11yx, 2xy</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">−xy<sup>2</sup>, 2xy<sup>2</sup></span>; <span class=\"nb\">−4yx<sup>2</sup>, 20x<sup>2</sup>y</span>; <span class=\"nb\">8x<sup>2</sup>, −11x<sup>2</sup>, −6x<sup>2</sup></span>; <span class=\"nb\">7y, y</span>; <span class=\"nb\">−100x, 3x</span>; <span class=\"nb\">−11yx, 2xy</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) 10pq, 7p, 8q, −p<sup>2</sup>q<sup>2</sup>, −7qp, −100q, −23, 12q<sup>2</sup>p<sup>2</sup>, −5p<sup>2</sup>, 41, 2405p, 78qp, 13p<sup>2</sup>q, qp<sup>2</sup>, 701p<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Grouping the terms with the same algebraic factors:</div><div>Group 1: 10pq, −7qp, 78qp</div><div>Group 2: 7p, 2405p</div><div>Group 3: 8q, −100q</div><div>Group 4: −p<sup>2</sup>q<sup>2</sup>, 12q<sup>2</sup>p<sup>2</sup></div><div>Group 5: −23, 41</div><div>Group 6: −5p<sup>2</sup>, 701p<sup>2</sup></div><div>Group 7: 13p<sup>2</sup>q, qp<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">10pq, −7qp, 78qp</span>; <span class=\"nb\">7p, 2405p</span>; <span class=\"nb\">8q, −100q</span>; <span class=\"nb\">−p<sup>2</sup>q<sup>2</sup>, 12q<sup>2</sup>p<sup>2</sup></span>; <span class=\"nb\">−23, 41</span>; <span class=\"nb\">−5p<sup>2</sup>, 701p<sup>2</sup></span>; <span class=\"nb\">13p<sup>2</sup>q, qp<sup>2</sup></span></span></div></div></div></div>\n</div>",
+    "ex10-2": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FFD600; color: #FFF3A8; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FFD600; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FFD600; padding-right: 9px; color: #FFF3A8; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FFD600; font-weight: 700; color: #FFF3A8; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 214, 0, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FFD600; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FFD600 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 214, 0, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FFD600 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFF3A8; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFF3A8 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FFD600 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 214, 0, 0.15); border: 1px solid #FFD600; color: #FFF3A8; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 214, 0, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 214, 0, 0.2); color: #FFF3A8; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFF3A8; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFF3A8; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FFD600; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">If m = 2, find the value of:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) m − 2</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>m − 2</div><div class=\"why\">Putting m = 2:</div><div>= 2 − 2</div><div>= 0</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 3m − 5</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>3m − 5</div><div class=\"why\">Putting m = 2:</div><div>= 3(2) − 5</div><div>= 6 − 5</div><div>= 1</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 9 − 5m</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>9 − 5m</div><div class=\"why\">Putting m = 2:</div><div>= 9 − 5(2)</div><div>= 9 − 10</div><div>= −1</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−1</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 3m<sup>2</sup> − 2m − 7</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>3m<sup>2</sup> − 2m − 7</div><div class=\"why\">Putting m = 2:</div><div>= 3(2)<sup>2</sup> − 2(2) − 7</div><div>= 3(4) − 4 − 7</div><div>= 12 − 11</div><div>= 1</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) <span class=\"frac\"><span class=\"num\">5m</span><span class=\"den\">2</span></span> − 4</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"frac\"><span class=\"num\">5m</span><span class=\"den\">2</span></span> − 4</div><div class=\"why\">Putting m = 2:</div><div>= <span class=\"frac\"><span class=\"num\">5 × 2</span><span class=\"den\">2</span></span> − 4</div><div>= <span class=\"frac\"><span class=\"num\">10</span><span class=\"den\">2</span></span> − 4</div><div>= 5 − 4</div><div>= 1</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">If p = −2, find the value of:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 4p + 7</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>4p + 7</div><div class=\"why\">Putting p = −2:</div><div>= <span class=\"nb\">4(−2)</span> + 7</div><div>= −8 + 7</div><div>= −1</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−1</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) −3p<sup>2</sup> + 4p + 7</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>−3p<sup>2</sup> + 4p + 7</div><div class=\"why\">Putting p = −2:</div><div>= −<span class=\"nb\">3(−2)</span><sup>2</sup> + <span class=\"nb\">4(−2)</span> + 7</div><div>= −3(4) − 8 + 7</div><div>= −12 − 8 + 7</div><div>= −13</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−13</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) −2p<sup>3</sup> − 3p<sup>2</sup> + 4p + 7</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>−2p<sup>3</sup> − 3p<sup>2</sup> + 4p + 7</div><div class=\"why\">Putting p = −2:</div><div>= −<span class=\"nb\">2(−2)</span><sup>3</sup> − <span class=\"nb\">3(−2)</span><sup>2</sup> + <span class=\"nb\">4(−2)</span> + 7</div><div>= −<span class=\"nb\">2(−8)</span> − 3(4) − 8 + 7</div><div>= 16 − 12 − 8 + 7</div><div>= 3</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 3p<sup>3</sup> + 2p<sup>2</sup> − 15p − 2</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>3p<sup>3</sup> + 2p<sup>2</sup> − 15p − 2</div><div class=\"why\">Putting p = −2:</div><div>= <span class=\"nb\">3(−2)</span><sup>3</sup> + <span class=\"nb\">2(−2)</span><sup>2</sup> − <span class=\"nb\">15(−2)</span> − 2</div><div>= <span class=\"nb\">3(−8)</span> + 2(4) + 30 − 2</div><div>= −24 + 8 + 30 − 2</div><div>= 12</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">12</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) −2p<sup>3</sup> + 3p<sup>2</sup> + 13p − 2</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>−2p<sup>3</sup> + 3p<sup>2</sup> + 13p − 2</div><div class=\"why\">Putting p = −2:</div><div>= −<span class=\"nb\">2(−2)</span><sup>3</sup> + <span class=\"nb\">3(−2)</span><sup>2</sup> + <span class=\"nb\">13(−2)</span> − 2</div><div>= −<span class=\"nb\">2(−8)</span> + 3(4) − 26 − 2</div><div>= 16 + 12 − 26 − 2</div><div>= 0</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Find the value of the following expressions, when x = −1:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 2x − 7</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2x − 7</div><div class=\"why\">Putting x = −1:</div><div>= <span class=\"nb\">2(−1)</span> − 7</div><div>= −2 − 7</div><div>= −9</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−9</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) −x + 2</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>−x + 2</div><div class=\"why\">Putting x = −1:</div><div>= −<span class=\"nb\">(−1)</span> + 2</div><div>= 1 + 2</div><div>= 3</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) x<sup>2</sup> + 2x + 1</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>x<sup>2</sup> + 2x + 1</div><div class=\"why\">Putting x = −1:</div><div>= <span class=\"nb\">(−1)</span><sup>2</sup> + <span class=\"nb\">2(−1)</span> + 1</div><div>= 1 − 2 + 1</div><div>= 0</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 2x<sup>2</sup> − x − 2</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2x<sup>2</sup> − x − 2</div><div class=\"why\">Putting x = −1:</div><div>= <span class=\"nb\">2(−1)</span><sup>2</sup> − <span class=\"nb\">(−1)</span> − 2</div><div>= 2(1) + 1 − 2</div><div>= 2 + 1 − 2</div><div>= 1</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">If a = 2, b = −2, find the value of:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) a<sup>2</sup> + b<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>a<sup>2</sup> + b<sup>2</sup></div><div class=\"why\">Putting a = 2 and b = −2:</div><div>= (2)<sup>2</sup> + <span class=\"nb\">(−2)</span><sup>2</sup></div><div>= 4 + 4</div><div>= 8</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">8</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) a<sup>2</sup> + ab + b<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>a<sup>2</sup> + ab + b<sup>2</sup></div><div class=\"why\">Putting a = 2 and b = −2:</div><div>= (2)<sup>2</sup> + (2)<span class=\"nb\">(−2)</span> + <span class=\"nb\">(−2)</span><sup>2</sup></div><div>= 4 − 4 + 4</div><div>= 4</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">4</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) a<sup>2</sup> − b<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>a<sup>2</sup> − b<sup>2</sup></div><div class=\"why\">Putting a = 2 and b = −2:</div><div>= (2)<sup>2</sup> − <span class=\"nb\">(−2)</span><sup>2</sup></div><div>= 4 − 4</div><div>= 0</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) a<sup>3</sup> − b<sup>3</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>a<sup>3</sup> − b<sup>3</sup></div><div class=\"why\">Putting a = 2 and b = −2:</div><div>= (2)<sup>3</sup> − <span class=\"nb\">(−2)</span><sup>3</sup></div><div>= 8 − <span class=\"nb\">(−8)</span></div><div>= 8 + 8</div><div>= 16</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">16</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) a<sup>2</sup> − ab + b<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>a<sup>2</sup> − ab + b<sup>2</sup></div><div class=\"why\">Putting a = 2 and b = −2:</div><div>= (2)<sup>2</sup> − (2)<span class=\"nb\">(−2)</span> + <span class=\"nb\">(−2)</span><sup>2</sup></div><div>= 4 + 4 + 4</div><div>= 12</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">12</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">When a = 0, b = −1, find the value of given expressions:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 2a + 2b</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2a + 2b</div><div class=\"why\">Putting a = 0 and b = −1:</div><div>= 2(0) + <span class=\"nb\">2(−1)</span></div><div>= 0 − 2</div><div>= −2</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−2</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 2a<sup>2</sup> + b<sup>2</sup> + 1</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2a<sup>2</sup> + b<sup>2</sup> + 1</div><div class=\"why\">Putting a = 0 and b = −1:</div><div>= 2(0)<sup>2</sup> + <span class=\"nb\">(−1)</span><sup>2</sup> + 1</div><div>= 0 + 1 + 1</div><div>= 2</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 2a<sup>2</sup>b + 2ab<sup>2</sup> + ab</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2a<sup>2</sup>b + 2ab<sup>2</sup> + ab</div><div class=\"why\">Putting a = 0 and b = −1:</div><div>= 2(0)<sup>2</sup>(−1) + 2(0)<span class=\"nb\">(−1)</span><sup>2</sup> + (0)<span class=\"nb\">(−1)</span></div><div>= 0 + 0 + 0</div><div>= 0</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) a<sup>2</sup> + ab + 2</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>a<sup>2</sup> + ab + 2</div><div class=\"why\">Putting a = 0 and b = −1:</div><div>= (0)<sup>2</sup> + (0)<span class=\"nb\">(−1)</span> + 2</div><div>= 0 + 0 + 2</div><div>= 2</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">Simplify the expressions and find the value if x is equal to 2:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) x + 7 + <span class=\"nb\">4(x − 5)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>x + 7 + <span class=\"nb\">4(x − 5)</span></div><div>= x + 7 + 4x − 20</div><div>= 5x − 13</div><div class=\"why\">Putting x = 2:</div><div>5x − 13</div><div>= 5(2) − 13</div><div>= 10 − 13</div><div>= −3</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">5x − 13; value = −3</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) <span class=\"nb\">3(x + 2)</span> + 5x − 7</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">3(x + 2)</span> + 5x − 7</div><div>= 3x + 6 + 5x − 7</div><div>= 8x − 1</div><div class=\"why\">Putting x = 2:</div><div>8x − 1</div><div>= 8(2) − 1</div><div>= 16 − 1</div><div>= 15</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">8x − 1; value = 15</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 6x + <span class=\"nb\">5(x − 2)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>6x + <span class=\"nb\">5(x − 2)</span></div><div>= 6x + 5x − 10</div><div>= 11x − 10</div><div class=\"why\">Putting x = 2:</div><div>11x − 10</div><div>= 11(2) − 10</div><div>= 22 − 10</div><div>= 12</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">11x − 10; value = 12</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) <span class=\"nb\">4(2x − 1)</span> + 3x + 11</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">4(2x − 1)</span> + 3x + 11</div><div>= 8x − 4 + 3x + 11</div><div>= 11x + 7</div><div class=\"why\">Putting x = 2:</div><div>11x + 7</div><div>= 11(2) + 7</div><div>= 22 + 7</div><div>= 29</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">11x + 7; value = 29</span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">Simplify these expressions and find their values if x = 3, a = −1, b = −2:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 3x − 5 − x + 9</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>3x − 5 − x + 9</div><div>= 3x − x − 5 + 9</div><div>= 2x + 4</div><div class=\"why\">Putting x = 3:</div><div>2x + 4</div><div>= 2(3) + 4</div><div>= 6 + 4</div><div>= 10</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">2x + 4; value = 10</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 2 − 8x + 4x + 4</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2 − 8x + 4x + 4</div><div>= 2 + 4 − 8x + 4x</div><div>= 6 − 4x</div><div class=\"why\">Putting x = 3:</div><div>6 − 4x</div><div>= 6 − 4(3)</div><div>= 6 − 12</div><div>= −6</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">6 − 4x; value = −6</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 3a + 5 − 8a + 1</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>3a + 5 − 8a + 1</div><div>= 3a − 8a + 5 + 1</div><div>= −5a + 6</div><div class=\"why\">Putting a = −1:</div><div>−5a + 6</div><div>= −<span class=\"nb\">5(−1)</span> + 6</div><div>= 5 + 6</div><div>= 11</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">−5a + 6; value = 11</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 10 − 3b − 4 − 5b</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>10 − 3b − 4 − 5b</div><div>= 10 − 4 − 3b − 5b</div><div>= 6 − 8b</div><div class=\"why\">Putting b = −2:</div><div>6 − 8b</div><div>= 6 − <span class=\"nb\">8(−2)</span></div><div>= 6 + 16</div><div>= 22</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">6 − 8b; value = 22</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) 2a − 2b − 4 − 5 + a</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2a − 2b − 4 − 5 + a</div><div>= 2a + a − 2b − 4 − 5</div><div>= 3a − 2b − 9</div><div class=\"why\">Putting a = −1 and b = −2:</div><div>3a − 2b − 9</div><div>= <span class=\"nb\">3(−1)</span> − <span class=\"nb\">2(−2)</span> − 9</div><div>= −3 + 4 − 9</div><div>= −8</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">3a − 2b − 9; value = −8</span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 8:</div><div class=\"q-text\">Answer the following:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) If z = 10, find the value of <span class=\"nb\">z<sup>3</sup> − <span class=\"nb\">3(z − 10)</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>z<sup>3</sup> − <span class=\"nb\">3(z − 10)</span></div><div class=\"why\">Putting z = 10:</div><div>= <span class=\"nb\">(10)</span><sup>3</sup> − <span class=\"nb\">3(10 − 10)</span></div><div>= 1000 − 3(0)</div><div>= 1000 − 0</div><div>= 1000</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1000</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) If p = −10, find the value of <span class=\"nb\">p<sup>2</sup> − 2p − 100</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>p<sup>2</sup> − 2p − 100</div><div class=\"why\">Putting p = −10:</div><div>= <span class=\"nb\">(−10)</span><sup>2</sup> − <span class=\"nb\">2(−10)</span> − 100</div><div>= 100 + 20 − 100</div><div>= 20</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">20</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 9:</div><div class=\"q-text\">What should be the value of a if the value of 2x<sup>2</sup> + x − a equals to 5, when x = 0?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>2x<sup>2</sup> + x − a = 5</div><div class=\"why\">Putting x = 0:</div><div>2(0)<sup>2</sup> + 0 − a = 5</div><div>0 + 0 − a = 5</div><div>−a = 5</div><div class=\"why\">Multiplying both sides by −1:</div><div>a = −5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">a = −5</span></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 10:</div><div class=\"q-text\">Simplify the expression and find its value when a = 5 and b = −3: 2(a<sup>2</sup> + ab) + 3 − ab</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2(a<sup>2</sup> + ab) + 3 − ab</div><div class=\"why\">Removing the bracket:</div><div>= 2a<sup>2</sup> + 2ab + 3 − ab</div><div class=\"why\">Combining the like terms:</div><div>= 2a<sup>2</sup> + 2ab − ab + 3</div><div>= 2a<sup>2</sup> + ab + 3</div><div class=\"why\">Putting a = 5 and b = −3:</div><div>= 2(5)<sup>2</sup> + (5)<span class=\"nb\">(−3)</span> + 3</div><div>= <span class=\"nb\">2(25)</span> − 15 + 3</div><div>= 50 − 15 + 3</div><div>= 38</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Simplified expression = 2a<sup>2</sup> + ab + 3, <span class=\"nb\">Value = 38</span></span></div></div></div>\n</div>"
   },
-  examples: [],
-  mcqs: [
-    { id: "c7m10-mcq-1", question: "Which of the following is a monomial?", options: ["x + y", "5x²", "a + b + c", "2x - 3"], correctAnswer: "b", explanation: "A monomial consists of exactly one single term (5x²)." },
-    { id: "c7m10-mcq-2", question: "What is the numerical coefficient of term -7xy?", options: ["7", "-7", "x", "y"], correctAnswer: "b", explanation: "The numerical factor attached to the variable product xy is -7." },
-    { id: "c7m10-mcq-3", question: "Which pair represents like terms?", options: ["3x and 3y", "5x and 7x", "2x and 2x²", "4xy and 4x"], correctAnswer: "b", explanation: "Like terms have the exact same algebraic variable factors (5x and 7x)." },
-    { id: "c7m10-mcq-4", question: "Find the value of expression 2x + 3 when x = 4:", options: ["9", "11", "14", "8"], correctAnswer: "b", explanation: "Substitute x = 4: 2(4) + 3 = 8 + 3 = 11." },
-    { id: "c7m10-mcq-5", question: "Sum of 3x and 5x is equal to:", options: ["8x²", "8x", "15x", "2x"], correctAnswer: "b", explanation: "Adding coefficients of like terms: (3 + 5)x = 8x." },
-    { id: "c7m10-mcq-6", question: "Subtract 3a from 8a:", options: ["11a", "5a", "-5a", "24a"], correctAnswer: "b", explanation: "8a - 3a = (8 - 3)a = 5a." },
-    { id: "c7m10-mcq-7", question: "An expression containing two terms is called a:", options: ["Monomial", "Binomial", "Trinomial", "Polynomial"], correctAnswer: "b", explanation: "An algebraic expression with 2 terms is called a binomial." },
-    { id: "c7m10-mcq-8", question: "If a = 2 and b = 3, what is the value of a² + b²?", options: ["5", "10", "13", "25"], correctAnswer: "c", explanation: "2² + 3² = 4 + 9 = 13." },
-    { id: "c7m10-mcq-9", question: "Degree of constant term like 5 is:", options: ["0", "1", "2", "Undefined"], correctAnswer: "a", explanation: "A non-zero constant term has a degree of 0 because 5 = 5x⁰." },
-    { id: "c7m10-mcq-10", question: "What is the algebraic expression for '5 added to y'?", options: ["5y", "y - 5", "y + 5", "5/y"], correctAnswer: "c", explanation: "'5 added to y' is written as y + 5." }
+  "examples": [],
+  "mcqs": [
+    {
+      "id": "c7m10-mcq-1",
+      "question": "Which of the following is a monomial?",
+      "options": [
+        "A):   x + y",
+        "B):   5x²",
+        "C):   a + b + c",
+        "D):   2x − 3"
+      ],
+      "correctAnswer": "B",
+      "explanation": "A monomial consists of exactly one single term (5x²)."
+    },
+    {
+      "id": "c7m10-mcq-2",
+      "question": "What is the numerical coefficient of term −7xy?",
+      "options": [
+        "A):   7",
+        "B):   x",
+        "C):   y",
+        "D):   −7"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The numerical factor attached to the variable product xy is −7."
+    },
+    {
+      "id": "c7m10-mcq-3",
+      "question": "Which pair represents like terms?",
+      "options": [
+        "A):   5x and 7x",
+        "B):   3x and 3y",
+        "C):   2x and 2x²",
+        "D):   4xy and 4x"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Like terms have the exact same algebraic variable factors (5x and 7x)."
+    },
+    {
+      "id": "c7m10-mcq-4",
+      "question": "Find the value of expression 2x + 3 when x = 4:",
+      "options": [
+        "A):   9",
+        "B):   11",
+        "C):   14",
+        "D):   8"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Substitute x = 4: 2(4) + 3 = 8 + 3 = 11."
+    },
+    {
+      "id": "c7m10-mcq-5",
+      "question": "Sum of 3x and 5x is equal to:",
+      "options": [
+        "A):   8x²",
+        "B):   15x",
+        "C):   8x",
+        "D):   2x"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Adding coefficients of like terms: (3 + 5)x = 8x."
+    },
+    {
+      "id": "c7m10-mcq-6",
+      "question": "Subtract 3a from 8a:",
+      "options": [
+        "A):   5a",
+        "B):   11a",
+        "C):   −5a",
+        "D):   24a"
+      ],
+      "correctAnswer": "A",
+      "explanation": "8a − 3a = (8 − 3)a = 5a."
+    },
+    {
+      "id": "c7m10-mcq-7",
+      "question": "An expression containing two terms is called a:",
+      "options": [
+        "A):   Monomial",
+        "B):   Binomial",
+        "C):   Trinomial",
+        "D):   Polynomial"
+      ],
+      "correctAnswer": "B",
+      "explanation": "An algebraic expression with 2 terms is called a binomial."
+    },
+    {
+      "id": "c7m10-mcq-8",
+      "question": "If a = 2 and b = 3, what is the value of a² + b²?",
+      "options": [
+        "A):   5",
+        "B):   10",
+        "C):   13",
+        "D):   25"
+      ],
+      "correctAnswer": "C",
+      "explanation": "2² + 3² = 4 + 9 = 13."
+    },
+    {
+      "id": "c7m10-mcq-9",
+      "question": "Degree of constant term like 5 is:",
+      "options": [
+        "A):   0",
+        "B):   1",
+        "C):   2",
+        "D):   Undefined"
+      ],
+      "correctAnswer": "A",
+      "explanation": "A non-zero constant term has a degree of 0 because 5 = 5x⁰."
+    },
+    {
+      "id": "c7m10-mcq-10",
+      "question": "What is the algebraic expression for '5 added to y'?",
+      "options": [
+        "A):   5y",
+        "B):   y − 5",
+        "C):   y + 5",
+        "D):   5/y"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'5 added to y' is written as y + 5."
+    }
   ]
 };

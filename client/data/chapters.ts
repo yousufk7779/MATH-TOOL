@@ -1317,6 +1317,7 @@ const C7_MATH_GRADIENTS: Record<string, string[]> = {
   "c7-math-7": ["#FFA726", "#EF6C00"], // Soft Orange (Comparing Quantities)
   "c7-math-8": ["#FF6D00", "#E65100"], // Deep Orange (Rational Numbers)
   "c7-math-9": ["#FF5C8D", "#D81B60"], // Rose Pink (Perimeter and Area)
+  "c7-math-10": ["#FFD600", "#F9A825"], // Bright Yellow (Algebraic Expressions)
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
