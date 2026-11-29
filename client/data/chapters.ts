@@ -1086,7 +1086,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-sci-9",
         number: 9,
         name: "Force and Pressure",
-        color: "#E91E63",
+        color: "#5C9DFF",
       },
       {
         id: "c8-sci-10",
@@ -1408,6 +1408,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c8-sci-6") return ["#9CCC65", "#558B2F"]; // Harvest Lime (Food Production and Management)
   if (chapterId === "c8-sci-7") return ["#FF7043", "#D84315"]; // Flame Coral (Combustion and Flame)
   if (chapterId === "c8-sci-8") return ["#00BCD4", "#00838F"]; // Electrolyte Cyan (Chemical Effects of Electric Current)
+  if (chapterId === "c8-sci-9") return ["#5C9DFF", "#1565C0"]; // Force Blue (Force and Pressure)
 
   // Class 9 Science (Physics, Chemistry, Biology - Full Blueprint & Content Theme Color Alignment)
   // Physics (6 Chapters)
