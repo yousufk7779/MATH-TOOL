@@ -1043,7 +1043,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-sci-1",
         number: 1,
         name: "Micro-Organisms: Friend and Foe",
-        color: "#E91E63",
+        color: "#66BB6A",
       },
       {
         id: "c8-sci-2",
@@ -1398,6 +1398,9 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "sci-bio-3") return ["#FF4081", "#D81B60"]; // Floral Rose Pink (How do Organisms Reproduce?)
   if (chapterId === "sci-bio-4") return ["#42A5F5", "#1976D2"]; // Genetics Azure Blue (Heredity)
   if (chapterId === "sci-bio-5") return ["#8BC34A", "#558B2F"]; // Ecology Lime Green (Our Environment)
+
+  // Class 8 Science (13 chapters)
+  if (chapterId === "c8-sci-1") return ["#66BB6A", "#2E7D32"]; // Microbe Green (Micro-Organisms: Friend and Foe)
 
   // Class 9 Science (Physics, Chemistry, Biology - Full Blueprint & Content Theme Color Alignment)
   // Physics (6 Chapters)
