@@ -1074,7 +1074,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-sci-7",
         number: 7,
         name: "Combustion and Flame",
-        color: "#E91E63",
+        color: "#FF7043",
       },
       {
         id: "c8-sci-8",
@@ -1406,6 +1406,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c8-sci-4") return ["#FF6F9C", "#D81B60"]; // Life Rose (Reproduction in Animals)
   if (chapterId === "c8-sci-5") return ["#BA68C8", "#8E24AA"]; // Acoustic Amethyst (Sound)
   if (chapterId === "c8-sci-6") return ["#9CCC65", "#558B2F"]; // Harvest Lime (Food Production and Management)
+  if (chapterId === "c8-sci-7") return ["#FF7043", "#D84315"]; // Flame Coral (Combustion and Flame)
 
   // Class 9 Science (Physics, Chemistry, Biology - Full Blueprint & Content Theme Color Alignment)
   // Physics (6 Chapters)
