@@ -1,322 +1,143 @@
 import { ChapterContent } from "../types";
 
-const themeColor = "#11998E";
-
 export const c8Hist3: ChapterContent = {
-  id: "c8-hist-3",
-  number: 3,
-  title: "Ruling the Countryside",
-  introduction: "Examines how the Company became the chief financial administrator of rural India after acquiring Diwani. Details the three colonial land revenue systems (Permanent Settlement, Mahalwari, and Ryotwari), the forced commercial cultivation of cash crops for European markets (especially Indigo), and the historic 'Blue Rebellion' of 1859.",
-  isHtmlView: true,
-  htmlOverview: `
-    <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-      <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 18px; margin-bottom: 22px; box-shadow: 0 4px 16px rgba(0,0,0,0.3);">
-        <h2 style="color: ${themeColor}; margin: 0 0 10px 0; font-size: 20px; font-weight: 700; letter-spacing: 0.3px;">Chapter 3: Ruling the Countryside</h2>
-        <p style="color: #E2E8F0; margin: 0; font-size: 15px; line-height: 1.7; text-align: justify;">
-          After gaining the Diwani of Bengal in 1765, the East India Company set out to colonise the countryside, organize revenue resources, redefine property rights, and force Indian peasants to produce commercial cash crops like indigo, opium, and jute demanded in European factories.
-        </p>
-      </div>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📌 Key Concepts & Learning Highlights
-      </h3>
-      <ul style="color: #CBD5E1; padding-left: 20px; font-size: 15px; line-height: 1.85; text-align: justify;">
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Permanent Settlement (1793):</b> Introduced by Lord Cornwallis in Bengal. Revenue payable by zamindars was fixed permanently, creating severe hardships for peasants.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Mahalwari System (1822):</b> Devised by Holt Mackenzie in North-Western Provinces. The village ('Mahal') was the unit, and the village headman collected periodically revised revenue.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Ryotwari (Munro) System:</b> Developed by Thomas Munro in South India, settling revenue assessments directly with individual cultivators ('ryots').</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Demand for Indigo:</b> Indian indigo produced a rich, vibrant blue dye favoured by European textile mills over pale European woad.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Nij vs Ryoti Cultivation:</b> Nij meant cultivation on planter-owned land; Ryoti meant forcing peasants to grow indigo through advances and contracts.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">The Blue Rebellion (1859):</b> Bengal ryots rose in armed revolt against oppressive British planters, culminating in the Indigo Commission's report banning forced cultivation.</li>
-      </ul>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📖 Comprehensive Study Summary
-      </h3>
-      <div style="background: rgba(15, 23, 42, 0.6); border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-top: 10px;">
-        <p style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-          From land revenue models to peasant struggles and the historic Blue Rebellion, all 7 NCERT textbook questions are fully solved below in student-friendly, easy-to-learn points.
-        </p>
-      </div>
-    </div>
-  `,
-  htmlExercises: {
-    "exercises": `
-      <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-        <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 16px; margin-bottom: 22px;">
-          <h2 style="color: ${themeColor}; margin: 0 0 6px 0; font-size: 19px; font-weight: 700;">NCERT Solutions & Textbook Exercises</h2>
-          <p style="color: #94A3B8; margin: 0; font-size: 14px;">Chapter 3: Ruling the Countryside</p>
-        </div>
-
-        <!-- Question 1: Match the following -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">1. Match the following:</p>
-          <div style="overflow-x: auto;">
-            <table style="width: 100%; border-collapse: collapse; color: #E2E8F0; font-size: 14px; margin-top: 8px;">
-              <thead>
-                <tr style="background: rgba(17, 153, 142, 0.2); text-align: left;">
-                  <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); color: ${themeColor};">Column A</th>
-                  <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); color: #4CAF50;">Matched Answer (Column B)</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Ryot</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Peasant</b></td>
-                </tr>
-                <tr style="background: rgba(255,255,255,0.02);">
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Mahal</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Village</b></td>
-                </tr>
-                <tr>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Nij</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Cultivation on planter&rsquo;s own land</b></td>
-                </tr>
-                <tr style="background: rgba(255,255,255,0.02);">
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Ryoti</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Cultivation on ryot&rsquo;s land</b></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- Question 2: Fill in the blanks -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">2. Fill in the blanks:</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.8; padding-left: 6px;">
-            <p style="margin: 6px 0;">(a) Growers of woad in Europe saw <b style="color: #4CAF50; text-decoration: underline;">indigo</b> as a crop which would provide competition to their earnings.</p>
-            <p style="margin: 6px 0;">(b) The demand for indigo increased in late eighteenth-century Britain because of the <b style="color: #4CAF50; text-decoration: underline;">expansion of cotton production</b> (industrialisation).</p>
-            <p style="margin: 6px 0;">(c) The international demand for indigo was affected by the discovery of <b style="color: #4CAF50; text-decoration: underline;">synthetic dyes</b>.</p>
-            <p style="margin: 6px 0;">(d) The Champaran movement was against <b style="color: #4CAF50; text-decoration: underline;">indigo planters</b>.</p>
-          </div>
-        </div>
-
-        <!-- Question 3: Main features of Permanent Settlement -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">3. Describe the main features of the Permanent Settlement.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> The Permanent Settlement was introduced in 1793 by Lord Cornwallis in Bengal. Its primary features were:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Recognition of Zamindars:</b> Rajas and taluqdars were recognized as zamindars. They were given the task of collecting rent from peasants and paying revenue to the Company.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Permanently Fixed Revenue:</b> The amount to be paid by zamindars was fixed permanently. It was never to be increased in future, ensuring a regular inflow of revenue for the Company.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Strict Penalty on Non-Payment:</b> Zamindars who failed to pay the fixed revenue on time lost their zamindari rights, and their lands were auctioned off by the British.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Incentive for Investment (Expected):</b> The British assumed that since revenue was permanently fixed, zamindars would invest money in improving agriculture, although in reality they rarely did.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 4: Mahalwari vs Permanent Settlement -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">4. How was the Mahalwari System different from the Permanent Settlement?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> The differences between the Mahalwari System and the Permanent Settlement are highlighted below:</p>
-            <div style="overflow-x: auto; margin-top: 10px;">
-              <table style="width: 100%; border-collapse: collapse; color: #E2E8F0; font-size: 14px;">
-                <thead>
-                  <tr style="background: rgba(17, 153, 142, 0.2); text-align: left;">
-                    <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); color: ${themeColor};">Feature</th>
-                    <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Mahalwari System</th>
-                    <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Permanent Settlement</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Devised By &amp; Year</td>
-                    <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">Devised by <b>Holt Mackenzie</b>; came into effect in <b>1822</b>.</td>
-                    <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">Introduced by <b>Lord Cornwallis</b> in <b>1793</b>.</td>
-                  </tr>
-                  <tr style="background: rgba(255,255,255,0.02);">
-                    <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Unit of Assessment</td>
-                    <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">The village or revenue estate called <b>'Mahal'</b> was the central unit.</td>
-                    <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">Individual estate of the <b>zamindar</b> was the unit.</td>
-                  </tr>
-                  <tr>
-                    <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Revenue Fixation</td>
-                    <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">Revenue was <b>revised periodically</b> based on surveys of every plot.</td>
-                    <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">Revenue was <b>fixed permanently</b> and could never be revised.</td>
-                  </tr>
-                  <tr style="background: rgba(255,255,255,0.02);">
-                    <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Collection Duty</td>
-                    <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">The charge to collect revenue was given to the <b>village headman</b>.</td>
-                    <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">The collection duty was given to the <b>zamindar</b> (rajas/taluqdars).</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-
-        <!-- Question 5: Two problems with Munro system -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">5. Give two problems which arose with the new Munro system of fixing revenue.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> The new Munro (Ryotwari) system of fixing revenue created two major problems:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Excessively High Revenue Demand:</b> Driven by the desire to maximize state income, revenue officials fixed the revenue demand unrealistically high, which the peasants could not afford to pay.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Desertion of Countryside:</b> Unable to pay the oppressive taxes, ryots fled their lands, leading to widespread depopulation and villages becoming deserted in many regions.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 6: Why ryots reluctant to grow indigo -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">6. Why were ryots reluctant to grow indigo?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> Ryots were extremely reluctant to grow indigo for the following reasons:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Unfair Low Prices:</b> The prices paid to the peasants for indigo by European planters were extremely low, leaving them with zero profits.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Vicious Cycle of Debt:</b> Ryots received initial cash advances (loans) from planters, but once harvest came, the debt renewed endlessly, trapping them forever.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Forced Use of Fertile Soil:</b> Planters insisted that indigo be cultivated on the best, most fertile lands where peasants traditionally preferred to plant rice.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Severe Soil Exhaustion:</b> Indigo had deep roots that quickly drained the soil of all nutrients; after an indigo harvest, the land could not be sown with rice.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 7: Collapse of indigo production in Bengal -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">7. What were the circumstances which led to the eventual collapse of indigo production in Bengal?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> Indigo production collapsed in Bengal due to the following chain of circumstances:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">The Blue Rebellion (1859):</b> In March 1859, thousands of ryots in Bengal unitedly refused to grow indigo, stopped paying rent to planters, and attacked indigo factories with weapons.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Support from Local Zamindars:</b> Local zamindars and village headmen joined and supported the peasants because they resented the growing arrogance and power of British planters.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Appointment of Indigo Commission:</b> Alarmed by the widespread rebellion (especially right after the 1857 revolt), the British government set up the <b>Indigo Commission</b> to investigate the abuses.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Commission's Verdict:</b> The Commission found the planters guilty of intense coercion, ruled that indigo cultivation was not profitable for ryots, and stated that ryots could not be forced to grow it. Consequently, planters shut down their factories in Bengal and moved their operations to Bihar.</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-    `
+  "id": "c8-hist-3",
+  "number": 3,
+  "title": "Ruling the Countryside",
+  "introduction": "Examines how the Company became the chief financial administrator of rural India after acquiring Diwani. Details the three colonial land revenue systems (Permanent Settlement, Mahalwari, and Ryotwari), the forced commercial cultivation of cash crops for European markets (especially Indigo), and the historic 'Blue Rebellion' of 1859.",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #11998E; color: #A7F3E4; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #11998E; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #11998E; padding-right: 9px; color: #A7F3E4; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #11998E; font-weight: 700; color: #A7F3E4; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(17, 153, 142, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #11998E; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #11998E !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(17, 153, 142, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #11998E !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #A7F3E4; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #A7F3E4 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #11998E !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(17, 153, 142, 0.15); border: 1px solid #11998E; color: #A7F3E4; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(17, 153, 142, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(17, 153, 142, 0.2); color: #A7F3E4; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #A7F3E4; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb { color: #A7F3E4; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #11998E; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. The Company Becomes the Diwan</div><div class=\"pr s\">In 1765, the East India Company became the Diwan of Bengal. It became the chief financial administrator of the territory under its control.</div><div class=\"pr s\">It organised the revenue, redefined property rights and made peasants produce crops needed in Europe, such as indigo, opium and jute.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Permanent Settlement (1793)</div><div class=\"pr s\">It was introduced by Lord Cornwallis in Bengal. The revenue to be paid by the zamindars was fixed permanently. It caused great hardship to the peasants.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Mahalwari System (1822)</div><div class=\"pr\">It was devised by Holt Mackenzie in the North-Western Provinces. The village <span class=\"nb\">(<span class=\"lb\">mahal</span>)</span> was the unit. The village headman collected the revenue, which was revised from time to time.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Ryotwari (Munro) System</div><div class=\"pr s\">It was developed by Thomas Munro in South India. The revenue was settled directly with the cultivators <span class=\"nb\">(<span class=\"lb\">ryots</span>).</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 5. Demand for Indigo</div><div class=\"pr s\">Indian indigo gave a rich blue colour. Cloth dyers in Europe preferred it to woad, which gave a pale and dull blue.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 6. Nij and Ryoti Cultivation</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">Nij:</span> The planter produced indigo on land that he directly controlled.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Ryoti:</span> The planter made the ryots grow indigo on their own land through advances and contracts.</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 7. The Blue Rebellion (1859)</div><div class=\"pr s\">The ryots of Bengal rose against the oppressive indigo planters. The Indigo Commission declared that ryots could not be forced to grow indigo.</div></div>\n</div>",
+  "htmlExercises": {
+    "exercises": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #11998E; color: #A7F3E4; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #11998E; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #11998E; padding-right: 9px; color: #A7F3E4; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #11998E; font-weight: 700; color: #A7F3E4; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(17, 153, 142, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #11998E; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #11998E !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(17, 153, 142, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #11998E !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #A7F3E4; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #A7F3E4 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #11998E !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(17, 153, 142, 0.15); border: 1px solid #11998E; color: #A7F3E4; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(17, 153, 142, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(17, 153, 142, 0.2); color: #A7F3E4; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #A7F3E4; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb { color: #A7F3E4; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #11998E; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Match the following:</div><div class=\"tw\"><table class=\"dt l eq\" style=\"font-size:13.5px\"><tr><th>Column A</th><th>Column B</th></tr><tr><td>Ryot</td><td>Village</td></tr><tr><td>Mahal</td><td>Peasant</td></tr><tr><td>Nij</td><td>Cultivation on ryot's land</td></tr><tr><td>Ryoti</td><td>Cultivation on planter's own land</td></tr></table></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"tw\"><table class=\"dt l eq\" style=\"font-size:13.5px\"><tr><th>Column A</th><th>Answer</th></tr><tr><td>Ryot</td><td>Peasant</td></tr><tr><td>Mahal</td><td>Village</td></tr><tr><td>Nij</td><td>Cultivation on planter's own land</td></tr><tr><td>Ryoti</td><td>Cultivation on ryot's land</td></tr></table></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">The correct matching is given above.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Fill in the blanks:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) Growers of woad in Europe saw ________ as a crop which would provide competition to their earnings.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Indigo gave a better blue colour than woad.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">indigo</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) The demand for indigo increased in late eighteenth-century Britain because of the ________.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Cotton production expanded with industrialisation. More dye was needed to colour the cloth.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">expansion of cotton production</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) The international demand for indigo was affected by the discovery of ________.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Synthetic dyes could be made in factories.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">synthetic dyes</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) The Champaran movement was against ________.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">It supported the peasants who were forced to grow indigo.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">indigo planters</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Describe the main features of the Permanent Settlement.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">The Permanent Settlement was introduced in 1793 by Lord Cornwallis in Bengal. Its main features were:</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">Zamindars recognised:</span> Rajas and taluqdars were recognised as zamindars. They had to collect rent from the peasants and pay revenue to the Company.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Revenue fixed permanently:</span> The amount to be paid by the zamindars was fixed permanently. It was never to be increased in future. This gave the Company a regular income.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Penalty for not paying:</span> Zamindars who failed to pay the revenue lost their zamindari. Their lands were auctioned by the British.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Expected investment:</span> The British thought that zamindars would invest in improving the land, because the revenue was fixed. In reality, they rarely did so.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Zamindars collected the rent, the revenue was fixed permanently and defaulters lost their lands.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">How was the Mahalwari System different from the Permanent Settlement?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"tw\"><table class=\"dt l eq\" style=\"font-size:13.5px\"><tr><th>Mahalwari System</th><th>Permanent Settlement</th></tr><tr><td>It was devised by Holt Mackenzie and came into effect in 1822.</td><td>It was introduced by Lord Cornwallis in 1793.</td></tr><tr><td>The unit was the village or revenue estate, called <span class=\"lb\">mahal</span>.</td><td>The unit was the estate of the zamindar.</td></tr><tr><td>The revenue was revised from time to time, on the basis of surveys of the plots.</td><td>The revenue was fixed permanently and was never to be revised.</td></tr><tr><td>The village headman collected the revenue.</td><td>The zamindar collected the revenue.</td></tr></table></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">They differed in the unit of assessment, the revision of revenue and the person who collected it.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">Give two problems which arose with the new Munro system of fixing revenue.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Very high revenue demand:</span> The officials wanted to increase the income from land. They fixed a very high revenue demand, which the peasants could not pay.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Deserted villages:</span> The ryots could not pay the revenue and fled the countryside. Villages became deserted in many regions.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Very high revenue demand, and ryots fleeing the countryside</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">Why were ryots reluctant to grow indigo?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Low prices:</span> The planters paid very low prices for indigo. The ryots got hardly any profit.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Cycle of debt:</span> The ryots took loans <span class=\"nb\">(advances)</span> from the planters. After each harvest they were given a new loan, so the debt never ended.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Best land used:</span> The planters wanted indigo to be grown on the best soil. The ryots preferred to grow rice on this land.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Soil exhausted:</span> Indigo has deep roots and it exhausted the soil quickly. After an indigo harvest, the land could not be sown with rice.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Low prices, unending debt, use of the best land and exhaustion of the soil</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">What were the circumstances which led to the eventual collapse of indigo production in Bengal?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">The Blue Rebellion <span class=\"nb\">(1859):</span></span> In March 1859, thousands of ryots in Bengal refused to grow indigo. They stopped paying rent to the planters and attacked indigo factories.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Support of zamindars:</span> Local zamindars and village headmen supported the peasants. They disliked the growing power of the planters.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Indigo Commission:</span> The government was worried by the rebellion, which came soon after the revolt of 1857. It set up the <span class=\"lb\">Indigo Commission</span> to enquire into the system.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Findings of the Commission:</span> The Commission held the planters guilty of using force. It declared that indigo was not profitable for the ryots and that they could not be forced to grow it.</span></div><div class=\"pr s\">After this, indigo production collapsed in Bengal. The planters shifted their work to Bihar.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">The Blue Rebellion, support of the zamindars and the report of the Indigo Commission</span></div></div></div>\n</div>"
   },
-  exercises: [
+  "exercises": [
     {
-      id: "exercises",
-      name: "Textbook Solutions",
-      questions: []
+      "id": "exercises",
+      "name": "Textbook Solutions",
+      "questions": []
     }
   ],
-  mcqs: [
+  "mcqs": [
     {
-      id: "c8-hist-3-mcq-1",
-      question: "Who introduced the Permanent Settlement in Bengal in 1793?",
-      options: [
+      "id": "c8-hist-3-mcq-1",
+      "question": "<div style='text-align: justify;'>Who introduced the Permanent Settlement in Bengal in 1793?</div>",
+      "options": [
         "A):   Lord Cornwallis",
         "B):   Warren Hastings",
         "C):   Thomas Munro",
-        "D):   Holt Mackenzie",
+        "D):   Holt Mackenzie"
       ],
-      correctAnswer: "a",
-      explanation: "Lord Cornwallis introduced the Permanent Settlement in Bengal in 1793, fixing the land revenue permanently."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Lord Cornwallis introduced the Permanent Settlement in Bengal in 1793, fixing the land revenue permanently.</div>"
     },
     {
-      id: "c8-hist-3-mcq-2",
-      question: "Which plant was extensively cultivated in India to produce a rich, brilliant blue dye demanded by European textile makers?",
-      options: [
+      "id": "c8-hist-3-mcq-2",
+      "question": "<div style='text-align: justify;'>Which plant was extensively cultivated in India to produce a rich, brilliant blue dye demanded by European textile makers?</div>",
+      "options": [
         "A):   Cotton",
         "B):   Indigo",
         "C):   Jute",
-        "D):   Tea",
+        "D):   Tea"
       ],
-      correctAnswer: "b",
-      explanation: "Indian indigo produced a rich, vibrant blue colour highly prized by European textile manufacturers."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Indian indigo produced a rich, vibrant blue colour highly prized by European textile manufacturers.</div>"
     },
     {
-      id: "c8-hist-3-mcq-3",
-      question: "In the Mahalwari system, what does the official term 'Mahal' signify?",
-      options: [
+      "id": "c8-hist-3-mcq-3",
+      "question": "<div style='text-align: justify;'>In the Mahalwari system, what does the official term 'Mahal' signify?</div>",
+      "options": [
         "A):   A single farmer",
         "B):   A royal palace",
         "C):   A revenue estate or village",
-        "D):   A textile factory",
+        "D):   A textile factory"
       ],
-      correctAnswer: "c",
-      explanation: "In British revenue terminology, a 'Mahal' refers to a revenue unit comprising a single village or group of villages."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>In British revenue terminology, a 'Mahal' refers to a revenue unit comprising a single village or group of villages.</div>"
     },
     {
-      id: "c8-hist-3-mcq-4",
-      question: "Who devised the Mahalwari revenue system in the North Western Provinces of Bengal presidency in 1822?",
-      options: [
+      "id": "c8-hist-3-mcq-4",
+      "question": "<div style='text-align: justify;'>Who devised the Mahalwari revenue system in the North Western Provinces of Bengal presidency in 1822?</div>",
+      "options": [
         "A):   Lord Dalhousie",
         "B):   Robert Clive",
         "C):   Thomas Munro",
-        "D):   Holt Mackenzie",
+        "D):   Holt Mackenzie"
       ],
-      correctAnswer: "d",
-      explanation: "Holt Mackenzie devised the Mahalwari system, giving the village headman the responsibility of collecting revenue."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Holt Mackenzie devised the Mahalwari system, giving the village headman the responsibility of collecting revenue.</div>"
     },
     {
-      id: "c8-hist-3-mcq-5",
-      question: "Who developed the Ryotwari settlement in South India, dealing directly with cultivators?",
-      options: [
+      "id": "c8-hist-3-mcq-5",
+      "question": "<div style='text-align: justify;'>Who developed the Ryotwari settlement in South India, dealing directly with cultivators?</div>",
+      "options": [
         "A):   Thomas Munro",
         "B):   Lord Wellesley",
         "C):   Lord Cornwallis",
-        "D):   Warren Hastings",
+        "D):   Warren Hastings"
       ],
-      correctAnswer: "a",
-      explanation: "Captain Alexander Read and Thomas Munro developed the Ryotwari system, making settlements directly with the ryots (cultivators)."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Captain Alexander Read and Thomas Munro developed the Ryotwari system, making settlements directly with the ryots (cultivators).</div>"
     },
     {
-      id: "c8-hist-3-mcq-6",
-      question: "Under the Ryoti system of indigo cultivation, planters forced peasants to sign a contract known as a:",
-      options: [
+      "id": "c8-hist-3-mcq-6",
+      "question": "<div style='text-align: justify;'>Under the Ryoti system of indigo cultivation, planters forced peasants to sign a contract known as a:</div>",
+      "options": [
         "A):   Farman",
         "B):   Satta",
         "C):   Sanad",
-        "D):   Pattah",
+        "D):   Pattah"
       ],
-      correctAnswer: "b",
-      explanation: "Under the ryoti system, planters coerced the ryots to sign a contract or agreement called 'satta' to receive cash advances."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Under the ryoti system, planters coerced the ryots to sign a contract or agreement called 'satta' to receive cash advances.</div>"
     },
     {
-      id: "c8-hist-3-mcq-7",
-      question: "In which year did the famous 'Blue Rebellion' against European indigo planters break out in Bengal?",
-      options: [
+      "id": "c8-hist-3-mcq-7",
+      "question": "<div style='text-align: justify;'>In which year did the famous 'Blue Rebellion' against European indigo planters break out in Bengal?</div>",
+      "options": [
         "A):   1793",
         "B):   1857",
         "C):   1859",
-        "D):   1905",
+        "D):   1905"
       ],
-      correctAnswer: "c",
-      explanation: "In March 1859, thousands of ryots in Bengal refused to grow indigo and launched the historic Blue Rebellion."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>In March 1859, thousands of ryots in Bengal refused to grow indigo and launched the historic Blue Rebellion.</div>"
     },
     {
-      id: "c8-hist-3-mcq-8",
-      question: "Which European temperate plant was used by cloth dyers as a duller alternative before Indian indigo took over the market?",
-      options: [
+      "id": "c8-hist-3-mcq-8",
+      "question": "<div style='text-align: justify;'>Which European temperate plant was used by cloth dyers as a duller alternative before Indian indigo took over the market?</div>",
+      "options": [
         "A):   Madder",
         "B):   Opium",
         "C):   Sugarcane",
-        "D):   Woad",
+        "D):   Woad"
       ],
-      correctAnswer: "d",
-      explanation: "Woad produced a pale, dull violet-blue dye, and European woad producers strongly lobbied against the import of Indian indigo."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Woad produced a pale and dull blue dye. European woad producers were worried by the import of Indian indigo.</div>"
     },
     {
-      id: "c8-hist-3-mcq-9",
-      question: "Under the 'Nij' cultivation system, how was indigo produced?",
-      options: [
+      "id": "c8-hist-3-mcq-9",
+      "question": "<div style='text-align: justify;'>Under the 'Nij' cultivation system, how was indigo produced?</div>",
+      "options": [
         "A):   Planters produced indigo on land they directly controlled or rented",
         "B):   Village panchayats distributed crop yields to poor peasants",
         "C):   The Mughal emperor hired foreign labourers",
-        "D):   Ryots cultivated it freely on their own ancestral lands",
+        "D):   Ryots cultivated it freely on their own ancestral lands"
       ],
-      correctAnswer: "a",
-      explanation: "In Nij cultivation, the planter directly managed production using his own hired ploughs, bullocks, and labourers."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>In Nij cultivation, the planter directly managed production using his own hired ploughs, bullocks, and labourers.</div>"
     },
     {
-      id: "c8-hist-3-mcq-10",
-      question: "Mahatma Gandhi's historic Champaran movement in Bihar in 1917 was launched in support of peasants suffering under:",
-      options: [
+      "id": "c8-hist-3-mcq-10",
+      "question": "<div style='text-align: justify;'>Mahatma Gandhi's historic Champaran movement in Bihar in 1917 was launched in support of peasants suffering under:</div>",
+      "options": [
         "A):   Tea garden managers",
         "B):   Oppressive indigo planters",
         "C):   Cotton mill owners",
-        "D):   Coal mining corporations",
+        "D):   Coal mining corporations"
       ],
-      correctAnswer: "b",
-      explanation: "Mahatma Gandhi visited Champaran in 1917 to inspect the plight of indigo cultivators, marking the beginning of the Champaran movement."
-    },
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Mahatma Gandhi visited Champaran in 1917 to inspect the plight of indigo cultivators, marking the beginning of the Champaran movement.</div>"
+    }
   ],
-  summary: []
+  "summary": []
 };
