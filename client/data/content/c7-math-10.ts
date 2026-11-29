@@ -17,7 +17,7 @@ export const c7Math10: ChapterContent = {
     },
     {
       "term": "Term",
-      "description": "A part of an algebraic expression separated by '+' or '-' signs."
+      "description": "A part of an algebraic expression separated by '+' or '−' signs."
     },
     {
       "term": "Coefficient",
