@@ -1061,7 +1061,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-sci-4",
         number: 4,
         name: "Reproduction in Animals",
-        color: "#E91E63",
+        color: "#FF6F9C",
       },
       { id: "c8-sci-5", number: 5, name: "Sound", color: "#E91E63" },
       {
@@ -1403,6 +1403,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c8-sci-1") return ["#66BB6A", "#2E7D32"]; // Microbe Green (Micro-Organisms: Friend and Foe)
   if (chapterId === "c8-sci-2") return ["#FFB300", "#FF8F00"]; // Fossil Amber (Coal and Petroleum)
   if (chapterId === "c8-sci-3") return ["#26C6A2", "#00897B"]; // Forest Teal (Conservation of Plants and Animals)
+  if (chapterId === "c8-sci-4") return ["#FF6F9C", "#D81B60"]; // Life Rose (Reproduction in Animals)
 
   // Class 9 Science (Physics, Chemistry, Biology - Full Blueprint & Content Theme Color Alignment)
   // Physics (6 Chapters)
