@@ -37,7 +37,7 @@ export const C8_URDU: C8UrduEntry[] = [
   { id: "c8-urdu-18", number: 18, name: "کمپیوٹر کا ارتقائی سفر", category: "Prose", genre: "نثر", page: 100, gradient: ["#1FA2FF", "#12D8FA"] },
   { id: "c8-urdu-20", number: 20, name: "اُف! یہ ماحولیاتی آلودگی!", category: "Prose", genre: "نثر", page: 115, gradient: ["#43CEA2", "#185A9D"] },
   { id: "c8-urdu-21", number: 21, name: "راجا جامبھولوچن", category: "Prose", genre: "نثر", page: 125, gradient: ["#FF7A85", "#FFC371"] },
-  { id: "c8-urdu-22", number: 22, name: "پولیتھین جن", category: "Prose", genre: "ڈراما", page: 130, gradient: ["#00F260", "#0575E6"] },
+  { id: "c8-urdu-22", number: 22, name: "پولیتھین جِن", category: "Prose", genre: "ڈراما", page: 130, gradient: ["#00F260", "#0575E6"] },
   // حصۂ نظم
   { id: "c8-urdu-1", number: 1, name: "حمد", category: "Nazms", genre: "نظم", page: 7, gradient: ["#2ECC8F", "#0B6E4F"] },
   { id: "c8-urdu-4", number: 4, name: "نعت", category: "Nazms", genre: "نظم", page: 21, gradient: ["#EC008C", "#FC6767"] },
