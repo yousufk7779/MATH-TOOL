@@ -41,7 +41,7 @@ export const c8Math5: ChapterContent = {
   keyPoints: [
     "Tally marks are recorded in clusters of five (four vertical strokes and a diagonal fifth slash) to accurately tally frequencies.",
     "The class mark (mid-point) is calculated as: Class Mark = (Upper Limit + Lower Limit) / 2.",
-    "Class width or size is the difference between upper limit and lower limit: Class Size = Upper Limit - Lower Limit.",
+    "Class width or size is the difference between upper limit and lower limit: Class Size = Upper Limit − Lower Limit.",
     "A jagged line (kink) on an axis indicates that the scale begins at a non-zero number, omitting numbers between 0 and that starting value.",
     "In a pie chart, the central angle of a sector is given by: Central Angle = (Component Value / Total Value) × 360°.",
     "Probability of an event E: P(E) = (Number of outcomes favourable to E) / (Total number of equally likely outcomes).",
@@ -54,7 +54,7 @@ export const c8Math5: ChapterContent = {
     },
     {
       name: "Class Size / Width",
-      formula: "Class Size = Upper Class Limit - Lower Class Limit",
+      formula: "Class Size = Upper Class Limit − Lower Class Limit",
     },
     {
       name: "Central Angle of Sector (Pie Chart)",
@@ -66,7 +66,7 @@ export const c8Math5: ChapterContent = {
     },
     {
       name: "Complementary Probability",
-      formula: "P(not E) = 1 - P(E)",
+      formula: "P(not E) = 1 − P(E)",
     },
   ],
   crux: [],
