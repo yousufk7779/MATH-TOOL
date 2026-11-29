@@ -34,6 +34,7 @@ import Class9SocialScienceScreen from "@/screens/Class9SocialScienceScreen";
 import Class10SocialScienceScreen from "@/screens/Class10SocialScienceScreen";
 import Class10EnglishScreen from "@/screens/Class10EnglishScreen";
 import Class9EnglishScreen from "@/screens/Class9EnglishScreen";
+import Class8UrduScreen from "@/screens/Class8UrduScreen";
 import Class9UrduScreen from "@/screens/Class9UrduScreen";
 import Class10UrduScreen from "@/screens/Class10UrduScreen";
 
@@ -57,6 +58,7 @@ export type RootStackParamList = {
   Class10SocialScience: { className?: string } | undefined;
   Class10English: undefined;
   Class9English: undefined;
+  Class8Urdu: undefined;
   Class9Urdu: undefined;
   Class10Urdu: undefined;
   ScienceTopics: { className?: string } | undefined;
@@ -121,6 +123,7 @@ export default function RootStackNavigator() {
       />
       <Stack.Screen name="Class10English" component={Class10EnglishScreen} />
       <Stack.Screen name="Class9English" component={Class9EnglishScreen} />
+      <Stack.Screen name="Class8Urdu" component={Class8UrduScreen} />
       <Stack.Screen name="Class9Urdu" component={Class9UrduScreen} />
       <Stack.Screen name="Class10Urdu" component={Class10UrduScreen} />
       <Stack.Screen name="ScienceTopics" component={ScienceTopicsScreen} />

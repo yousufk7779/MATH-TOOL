@@ -3,6 +3,7 @@
 import type { ChapterContent } from "./types";
 import { C10_ENGLISH } from "./c10English";
 import { C9_ENGLISH } from "./c9English";
+import { C8_URDU } from "./c8Urdu";
 import { C9_URDU } from "./c9Urdu";
 import { C10_URDU } from "./c10Urdu";
 
@@ -2686,6 +2687,17 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c10-urdu-qt1": () => require("./content/c10-urdu-qt1").c10UrduQt1,
   "c10-urdu-g1": () => require("./content/c10-urdu-g1").c10UrduG1,
   "c10-urdu-g2": () => require("./content/c10-urdu-g2").c10UrduG2,
+
+  // Class 8 Urdu (JKBOSE بہارستانِ اردو، اُردو کی آٹھویں کتاب): placeholders until each chapter is written
+  ...Object.fromEntries(
+    C8_URDU.map((e) => [
+      e.id,
+      () => require("./content/c8-urdu-placeholder").buildC8UrduPlaceholder(e),
+    ]),
+  ),
+
+  // finished Class 8 Urdu chapters (override the placeholders above)
+  "c8-urdu-1": () => require("./content/c8-urdu-1").c8Urdu1,
 
   // Class 9 Urdu (JKBOSE بہارستانِ اردو): placeholders until each chapter is written
   ...Object.fromEntries(
