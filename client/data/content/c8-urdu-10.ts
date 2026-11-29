@@ -56,7 +56,7 @@ export const c8Urdu10: ChapterContent = {
     },
     {
       "id": "c8-urdu-10-mcq-2",
-      "question": "<div style='text-align: right;'>یہ نظم کہاں سے لی گئی ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"خاکِ وطن\" کہاں سے لی گئی ہے؟</div>",
       "options": [
         "الف)   گیتانجلی",
         "ب)   بانگِ درا",
@@ -92,7 +92,7 @@ export const c8Urdu10: ChapterContent = {
     },
     {
       "id": "c8-urdu-10-mcq-5",
-      "question": "<div style='text-align: right;'>شاعر کو کس درخت کی گھنی چھاؤں سے پیار ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"خاکِ وطن\": شاعر کو کس درخت کی گھنی چھاؤں سے پیار ہے؟</div>",
       "options": [
         "الف)   برگد",
         "ب)   نیم",
@@ -104,7 +104,7 @@ export const c8Urdu10: ChapterContent = {
     },
     {
       "id": "c8-urdu-10-mcq-6",
-      "question": "<div style='text-align: right;'>شاعر کس کی نگاہیں اونچی رہنے کی دُعا کرتا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"خاکِ وطن\": شاعر کس کی نگاہیں اونچی رہنے کی دُعا کرتا ہے؟</div>",
       "options": [
         "الف)   ہمالہ کی",
         "ب)   تاج کی",
@@ -116,7 +116,7 @@ export const c8Urdu10: ChapterContent = {
     },
     {
       "id": "c8-urdu-10-mcq-7",
-      "question": "<div style='text-align: right;'>وادیوں میں کس کی آگ کا ذکر ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"خاکِ وطن\": وادیوں میں کس کی آگ کا ذکر ہے؟</div>",
       "options": [
         "الف)   دیوں کی",
         "ب)   سورج کی",
@@ -128,7 +128,7 @@ export const c8Urdu10: ChapterContent = {
     },
     {
       "id": "c8-urdu-10-mcq-8",
-      "question": "<div style='text-align: right;'>نظم میں کس شہر کی صبح کا ذکر ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"خاکِ وطن\" میں کس شہر کی صبح کا ذکر ہے؟</div>",
       "options": [
         "الف)   بنارس",
         "ب)   دہلی",
@@ -140,7 +140,7 @@ export const c8Urdu10: ChapterContent = {
     },
     {
       "id": "c8-urdu-10-mcq-9",
-      "question": "<div style='text-align: right;'>نظم میں کہاں کی شام کا ذکر ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"خاکِ وطن\" میں کہاں کی شام کا ذکر ہے؟</div>",
       "options": [
         "الف)   بنارس",
         "ب)   کشمیر",
@@ -152,7 +152,7 @@ export const c8Urdu10: ChapterContent = {
     },
     {
       "id": "c8-urdu-10-mcq-10",
-      "question": "<div style='text-align: right;'>نینی کی جھیلوں میں کیا کھلتے ہیں؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"خاکِ وطن\": نینی کی جھیلوں میں کیا کھلتے ہیں؟</div>",
       "options": [
         "الف)   گلاب",
         "ب)   نرگس",
@@ -164,7 +164,7 @@ export const c8Urdu10: ChapterContent = {
     },
     {
       "id": "c8-urdu-10-mcq-11",
-      "question": "<div style='text-align: right;'>شاعر کس کے محلوں کے سُرخرو رہنے کی دُعا کرتا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"خاکِ وطن\": شاعر کس کے محلوں کے سُرخرو رہنے کی دُعا کرتا ہے؟</div>",
       "options": [
         "الف)   بنارس کے",
         "ب)   سیکری کے",
@@ -176,7 +176,7 @@ export const c8Urdu10: ChapterContent = {
     },
     {
       "id": "c8-urdu-10-mcq-12",
-      "question": "<div style='text-align: right;'>نرم کرنوں میں کس کے نہانے کا ذکر ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"خاکِ وطن\": نرم کرنوں میں کس کے نہانے کا ذکر ہے؟</div>",
       "options": [
         "الف)   ہمالہ",
         "ب)   اجنتا",
@@ -188,7 +188,7 @@ export const c8Urdu10: ChapterContent = {
     },
     {
       "id": "c8-urdu-10-mcq-13",
-      "question": "<div style='text-align: right;'>کہاں کے بُت رقص کرتے رہنے کی بات کی گئی ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"خاکِ وطن\": کہاں کے بُت رقص کرتے رہنے کی بات کی گئی ہے؟</div>",
       "options": [
         "الف)   سیکری کے",
         "ب)   بنارس کے",
@@ -200,7 +200,7 @@ export const c8Urdu10: ChapterContent = {
     },
     {
       "id": "c8-urdu-10-mcq-14",
-      "question": "<div style='text-align: right;'>شاعر نے کن تہواروں کا ذکر کیا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"خاکِ وطن\": شاعر نے کن تہواروں کا ذکر کیا ہے؟</div>",
       "options": [
         "الف)   ہولی اور بیساکھی",
         "ب)   عید اور ہولی",
@@ -212,7 +212,7 @@ export const c8Urdu10: ChapterContent = {
     },
     {
       "id": "c8-urdu-10-mcq-15",
-      "question": "<div style='text-align: right;'>نظم میں منڈیروں پر کس کی قطار کا ذکر ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"خاکِ وطن\" میں منڈیروں پر کس کی قطار کا ذکر ہے؟</div>",
       "options": [
         "الف)   پھولوں کی",
         "ب)   جلتے دیوں کی",
@@ -224,7 +224,7 @@ export const c8Urdu10: ChapterContent = {
     },
     {
       "id": "c8-urdu-10-mcq-16",
-      "question": "<div style='text-align: right;'>نظم میں ٹیگور کے ساتھ کس شاعر کا نام آیا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"خاکِ وطن\" میں ٹیگور کے ساتھ کس شاعر کا نام آیا ہے؟</div>",
       "options": [
         "الف)   میر",
         "ب)   اقبال",
@@ -236,7 +236,7 @@ export const c8Urdu10: ChapterContent = {
     },
     {
       "id": "c8-urdu-10-mcq-17",
-      "question": "<div style='text-align: right;'>نظم کے آخر میں کس کے دیوان کا ذکر ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"خاکِ وطن\" کے آخر میں کس کے دیوان کا ذکر ہے؟</div>",
       "options": [
         "الف)   میر",
         "ب)   اقبال",

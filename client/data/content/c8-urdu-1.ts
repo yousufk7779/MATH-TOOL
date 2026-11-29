@@ -134,7 +134,7 @@ export const c8Urdu1: ChapterContent = {
     },
     {
       "id": "c8-urdu-1-mcq-9",
-      "question": "<div style='text-align: right;'>خدا کے در پر کون گرتے ہیں؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"حمد\": خدا کے در پر کون گرتے ہیں؟</div>",
       "options": [
         "الف)   صرف غریب",
         "ب)   صرف گمراہ",
@@ -146,7 +146,7 @@ export const c8Urdu1: ChapterContent = {
     },
     {
       "id": "c8-urdu-1-mcq-10",
-      "question": "<div style='text-align: right;'>شاعر نے خدا کو کس چیز کا مالک کہا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"حمد\": شاعر نے خدا کو کس چیز کا مالک کہا ہے؟</div>",
       "options": [
         "الف)   ایک شہر کا",
         "ب)   یومِ جزا کا",
@@ -170,7 +170,7 @@ export const c8Urdu1: ChapterContent = {
     },
     {
       "id": "c8-urdu-1-mcq-12",
-      "question": "<div style='text-align: right;'>شاعر خدا سے کون سا راستہ مانگتا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"حمد\": شاعر خدا سے کون سا راستہ مانگتا ہے؟</div>",
       "options": [
         "الف)   آسان راستہ",
         "ب)   لمبا راستہ",
@@ -182,7 +182,7 @@ export const c8Urdu1: ChapterContent = {
     },
     {
       "id": "c8-urdu-1-mcq-13",
-      "question": "<div style='text-align: right;'>شاعر کن لوگوں کے راستے پر چلنا چاہتا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"حمد\": شاعر کن لوگوں کے راستے پر چلنا چاہتا ہے؟</div>",
       "options": [
         "الف)   دولت مندوں کے",
         "ب)   بادشاہوں کے",
@@ -194,7 +194,7 @@ export const c8Urdu1: ChapterContent = {
     },
     {
       "id": "c8-urdu-1-mcq-14",
-      "question": "<div style='text-align: right;'>پرہیزگار لوگوں کا نام اب تک کیا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"حمد\": پرہیزگار لوگوں کا نام اب تک کیا ہے؟</div>",
       "options": [
         "الف)   یادگارِ عالم",
         "ب)   خالقِ یگانہ",
@@ -206,7 +206,7 @@ export const c8Urdu1: ChapterContent = {
     },
     {
       "id": "c8-urdu-1-mcq-15",
-      "question": "<div style='text-align: right;'>شاعر کن لوگوں کی راہ پر نہیں چلنا چاہتا؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"حمد\": شاعر کن لوگوں کی راہ پر نہیں چلنا چاہتا؟</div>",
       "options": [
         "الف)   معتوب اور گمراہ لوگوں کی",
         "ب)   پرہیزگار لوگوں کی",
@@ -230,7 +230,7 @@ export const c8Urdu1: ChapterContent = {
     },
     {
       "id": "c8-urdu-1-mcq-17",
-      "question": "<div style='text-align: right;'>نظم کا آخری مصرع کون سا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"حمد\" کا آخری مصرع کون سا ہے؟</div>",
       "options": [
         "الف)   رستہ دکھا دے سیدھا او آسمان والے",
         "ب)   بے شک رحیم ہے تو رحمت نشان والے",
@@ -254,7 +254,7 @@ export const c8Urdu1: ChapterContent = {
     },
     {
       "id": "c8-urdu-1-mcq-19",
-      "question": "<div style='text-align: right;'>ہر بند میں کتنے مصرعے ہیں؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"حمد\": ہر بند میں کتنے مصرعے ہیں؟</div>",
       "options": [
         "الف)   چار",
         "ب)   پانچ",
@@ -266,7 +266,7 @@ export const c8Urdu1: ChapterContent = {
     },
     {
       "id": "c8-urdu-1-mcq-20",
-      "question": "<div style='text-align: right;'>\"غور کیجیے\" کے مطابق بزرگ اور خدا پرست لوگ اپنی زندگیاں کس کے لیے وقف کرتے ہیں؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"حمد\": \"غور کیجیے\" کے مطابق بزرگ اور خدا پرست لوگ اپنی زندگیاں کس کے لیے وقف کرتے ہیں؟</div>",
       "options": [
         "الف)   اپنے لیے",
         "ب)   دوسروں کے لیے",

@@ -74,7 +74,7 @@ export const c8Urdu21: ChapterContent = {
     },
     {
       "id": "c8-urdu-21-mcq-4",
-      "question": "<div style='text-align: right;'>دور دور سے لوگ کس غرض سے آتے تھے؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"راجا جامبھولوچن\": دور دور سے لوگ کس غرض سے آتے تھے؟</div>",
       "options": [
         "الف)   سیاحت",
         "ب)   جنگ",
@@ -86,7 +86,7 @@ export const c8Urdu21: ChapterContent = {
     },
     {
       "id": "c8-urdu-21-mcq-5",
-      "question": "<div style='text-align: right;'>راجا کے دربار میں کسے جانے کی اجازت تھی؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"راجا جامبھولوچن\": راجا کے دربار میں کسے جانے کی اجازت تھی؟</div>",
       "options": [
         "الف)   صرف امیروں کو",
         "ب)   ہر شخص کو",
@@ -98,7 +98,7 @@ export const c8Urdu21: ChapterContent = {
     },
     {
       "id": "c8-urdu-21-mcq-6",
-      "question": "<div style='text-align: right;'>راجا نے اہلکاروں کے لیے کیا اعلان کر رکھا تھا؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"راجا جامبھولوچن\": راجا نے اہلکاروں کے لیے کیا اعلان کر رکھا تھا؟</div>",
       "options": [
         "الف)   کسی سے سختی سے پیش نہ آئیں",
         "ب)   سب سے ٹیکس لیں",
@@ -110,7 +110,7 @@ export const c8Urdu21: ChapterContent = {
     },
     {
       "id": "c8-urdu-21-mcq-7",
-      "question": "<div style='text-align: right;'>راجا کو کس چیز سے بڑا شغف تھا؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"راجا جامبھولوچن\": راجا کو کس چیز سے بڑا شغف تھا؟</div>",
       "options": [
         "الف)   تجارت",
         "ب)   ادب",
@@ -122,7 +122,7 @@ export const c8Urdu21: ChapterContent = {
     },
     {
       "id": "c8-urdu-21-mcq-8",
-      "question": "<div style='text-align: right;'>راجا ادیبوں اور شاعروں کو کس سے نوازتا تھا؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"راجا جامبھولوچن\": راجا ادیبوں اور شاعروں کو کس سے نوازتا تھا؟</div>",
       "options": [
         "الف)   سزا سے",
         "ب)   زمین سے",
@@ -134,7 +134,7 @@ export const c8Urdu21: ChapterContent = {
     },
     {
       "id": "c8-urdu-21-mcq-9",
-      "question": "<div style='text-align: right;'>راجا کے مشہور قصے کا تعلق کس سے ہے؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"راجا جامبھولوچن\": راجا کے مشہور قصے کا تعلق کس سے ہے؟</div>",
       "options": [
         "الف)   جنگ سے",
         "ب)   شادی سے",
@@ -146,7 +146,7 @@ export const c8Urdu21: ChapterContent = {
     },
     {
       "id": "c8-urdu-21-mcq-10",
-      "question": "<div style='text-align: right;'>مایوس ہو کر راجا کہاں جا بیٹھا؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"راجا جامبھولوچن\": مایوس ہو کر راجا کہاں جا بیٹھا؟</div>",
       "options": [
         "الف)   ایک درخت پر",
         "ب)   ایک ٹیلے پر",
@@ -158,7 +158,7 @@ export const c8Urdu21: ChapterContent = {
     },
     {
       "id": "c8-urdu-21-mcq-11",
-      "question": "<div style='text-align: right;'>راجا نے تالاب پر کیا دیکھا؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"راجا جامبھولوچن\": راجا نے تالاب پر کیا دیکھا؟</div>",
       "options": [
         "الف)   دو شیروں کو لڑتے",
         "ب)   بکری کو تیرتے",
@@ -170,7 +170,7 @@ export const c8Urdu21: ChapterContent = {
     },
     {
       "id": "c8-urdu-21-mcq-12",
-      "question": "<div style='text-align: right;'>یہ منظر دیکھ کر راجا نے کیا عہد کیا؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"راجا جامبھولوچن\": یہ منظر دیکھ کر راجا نے کیا عہد کیا؟</div>",
       "options": [
         "الف)   جنگ نہیں کرے گا",
         "ب)   سفر نہیں کرے گا",
@@ -182,7 +182,7 @@ export const c8Urdu21: ChapterContent = {
     },
     {
       "id": "c8-urdu-21-mcq-13",
-      "question": "<div style='text-align: right;'>راجا نے اُس مقام پر کیا بنایا؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"راجا جامبھولوچن\": راجا نے اُس مقام پر کیا بنایا؟</div>",
       "options": [
         "الف)   ایک قلعہ",
         "ب)   ایک باغ",

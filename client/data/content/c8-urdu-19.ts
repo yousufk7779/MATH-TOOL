@@ -92,7 +92,7 @@ export const c8Urdu19: ChapterContent = {
     },
     {
       "id": "c8-urdu-19-mcq-3",
-      "question": "<div style='text-align: right;'>ان میں سے کس پرندے کا ذکر نظم میں ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"میرا وطن\": ان میں سے کس پرندے کا ذکر ہے؟</div>",
       "options": [
         "الف)   عقاب",
         "ب)   مور",
@@ -104,7 +104,7 @@ export const c8Urdu19: ChapterContent = {
     },
     {
       "id": "c8-urdu-19-mcq-4",
-      "question": "<div style='text-align: right;'>نظم میں کس کے گرنے کا ذکر ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"میرا وطن\" میں کس کے گرنے کا ذکر ہے؟</div>",
       "options": [
         "الف)   پتوں کے",
         "ب)   برف کے",
@@ -116,7 +116,7 @@ export const c8Urdu19: ChapterContent = {
     },
     {
       "id": "c8-urdu-19-mcq-5",
-      "question": "<div style='text-align: right;'>نظم میں کس کا زور بیان ہوا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"میرا وطن\" میں کس کا زور بیان ہوا ہے؟</div>",
       "options": [
         "الف)   ہوا کا",
         "ب)   بارش کا",
@@ -128,7 +128,7 @@ export const c8Urdu19: ChapterContent = {
     },
     {
       "id": "c8-urdu-19-mcq-6",
-      "question": "<div style='text-align: right;'>وطن کے پہاڑ اور بَن کیسے ہیں؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"میرا وطن\": وطن کے پہاڑ اور بَن کیسے ہیں؟</div>",
       "options": [
         "الف)   خشک",
         "ب)   ویران",
@@ -140,7 +140,7 @@ export const c8Urdu19: ChapterContent = {
     },
     {
       "id": "c8-urdu-19-mcq-7",
-      "question": "<div style='text-align: right;'>نظم میں کیاریوں کو کیا کہا گیا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"میرا وطن\" میں کیاریوں کو کیا کہا گیا ہے؟</div>",
       "options": [
         "الف)   خشک اور بے رنگ",
         "ب)   چھوٹی اور تنگ",
@@ -152,7 +152,7 @@ export const c8Urdu19: ChapterContent = {
     },
     {
       "id": "c8-urdu-19-mcq-8",
-      "question": "<div style='text-align: right;'>وطن کی زمینیں کیسی ہیں؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"میرا وطن\": وطن کی زمینیں کیسی ہیں؟</div>",
       "options": [
         "الف)   بنجر",
         "ب)   پتھریلی",
@@ -164,7 +164,7 @@ export const c8Urdu19: ChapterContent = {
     },
     {
       "id": "c8-urdu-19-mcq-9",
-      "question": "<div style='text-align: right;'>پہاڑوں اور بنوں میں کیا رواں ہیں؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"میرا وطن\": پہاڑوں اور بنوں میں کیا رواں ہیں؟</div>",
       "options": [
         "الف)   ہزاروں چشمے",
         "ب)   گاڑیاں",
@@ -176,7 +176,7 @@ export const c8Urdu19: ChapterContent = {
     },
     {
       "id": "c8-urdu-19-mcq-10",
-      "question": "<div style='text-align: right;'>شاعر کو وطن پر کس کا گمان ہوتا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"میرا وطن\": شاعر کو وطن پر کس کا گمان ہوتا ہے؟</div>",
       "options": [
         "الف)   محل کا",
         "ب)   صحرا کا",
@@ -188,7 +188,7 @@ export const c8Urdu19: ChapterContent = {
     },
     {
       "id": "c8-urdu-19-mcq-11",
-      "question": "<div style='text-align: right;'>شاعر نے وطن کو کون سے باغ کہا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"میرا وطن\": شاعر نے وطن کو کون سے باغ کہا ہے؟</div>",
       "options": [
         "الف)   باغِ بہشت اور شالیمار",
         "ب)   نشاط اور چشمہ شاہی",

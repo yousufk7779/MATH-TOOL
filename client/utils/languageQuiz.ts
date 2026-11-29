@@ -1,6 +1,6 @@
 /**
  * Chapter quizzes, built offline from the MCQs already inside every chapter:
- * English and Urdu (Class 9 & 10) and Social Science (Class 7 & 8).
+ * English (Class 9 & 10), Urdu (Class 8, 9 & 10) and Social Science (Class 7 & 8).
  *
  * Each quiz takes one random MCQ from each of `count` randomly chosen chapters, so every start or replay
  * is different and, over a few plays, every chapter is covered. Options are shuffled and the correct
@@ -9,6 +9,7 @@
 import { lazyChapterLoaders } from "@/data/lazyChapterLoaders";
 import { C9_ENGLISH } from "@/data/c9English";
 import { C10_ENGLISH } from "@/data/c10English";
+import { C8_URDU } from "@/data/c8Urdu";
 import { C9_URDU } from "@/data/c9Urdu";
 import { C10_URDU } from "@/data/c10Urdu";
 import { otherSubjectsData } from "@/data/chapters";
@@ -26,7 +27,7 @@ const sstChapters = (key: string): ChapterRef[] =>
 
 const CHAPTER_LISTS: Record<string, Record<string, ChapterRef[]>> = {
   "Class 7": { "Social Science": sstChapters("Class 7 Social Science") },
-  "Class 8": { "Social Science": sstChapters("Class 8 Social Science") },
+  "Class 8": { Urdu: C8_URDU, "Social Science": sstChapters("Class 8 Social Science") },
   "Class 9": { English: C9_ENGLISH, Urdu: C9_URDU },
   "Class 10": { English: C10_ENGLISH, Urdu: C10_URDU },
 };

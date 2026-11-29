@@ -194,7 +194,7 @@ export const c8Urdu17: ChapterContent = {
     },
     {
       "id": "c8-urdu-17-mcq-14",
-      "question": "<div style='text-align: right;'>ایک بار بلب ڈالنے کے بعد کتنے برس زیادہ محنت کی ضرورت نہیں ہوتی؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"زعفران\": ایک بار بلب ڈالنے کے بعد کتنے برس زیادہ محنت کی ضرورت نہیں ہوتی؟</div>",
       "options": [
         "الف)   قریباً چودہ",
         "ب)   قریباً دو",

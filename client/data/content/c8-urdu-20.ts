@@ -98,7 +98,7 @@ export const c8Urdu20: ChapterContent = {
     },
     {
       "id": "c8-urdu-20-mcq-4",
-      "question": "<div style='text-align: right;'>سبق میں کن دریاؤں کا ذکر ہے؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"اُف! یہ ماحولیاتی آلودگی!\" میں کن دریاؤں کا ذکر ہے؟</div>",
       "options": [
         "الف)   گنگا اور جمنا",
         "ب)   چناب اور راوی",
@@ -170,7 +170,7 @@ export const c8Urdu20: ChapterContent = {
     },
     {
       "id": "c8-urdu-20-mcq-10",
-      "question": "<div style='text-align: right;'>سبق میں کس مہلک بیماری کے پھر سر اٹھانے کا ذکر ہے؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"اُف! یہ ماحولیاتی آلودگی!\" میں کس مہلک بیماری کے پھر سر اٹھانے کا ذکر ہے؟</div>",
       "options": [
         "الف)   ملیریا",
         "ب)   تپِ دق",
@@ -218,7 +218,7 @@ export const c8Urdu20: ChapterContent = {
     },
     {
       "id": "c8-urdu-20-mcq-14",
-      "question": "<div style='text-align: right;'>سبق میں ترقی کو کس جانور کی طرح کہا گیا ہے؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"اُف! یہ ماحولیاتی آلودگی!\" میں ترقی کو کس جانور کی طرح کہا گیا ہے؟</div>",
       "options": [
         "الف)   کیکڑے کی طرح",
         "ب)   گھوڑے کی طرح",

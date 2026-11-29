@@ -38,7 +38,7 @@ export const c8Urdu12: ChapterContent = {
   "mcqs": [
     {
       "id": "c8-urdu-12-mcq-1",
-      "question": "<div style='text-align: right;'>بوڑھے آدمی نے نصیحت کس کو کی؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": بوڑھے آدمی نے نصیحت کس کو کی؟</div>",
       "options": [
         "الف)   اپنے بھائی کو",
         "ب)   اپنے دوست کو",
@@ -50,7 +50,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-2",
-      "question": "<div style='text-align: right;'>بوڑھے نے کیا نصیحت کی؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": بوڑھے نے کیا نصیحت کی؟</div>",
       "options": [
         "الف)   آزمائے بغیر کسی کو دوست نہ بنانا",
         "ب)   شہر میں نہ رہنا",
@@ -62,7 +62,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-3",
-      "question": "<div style='text-align: right;'>نوجوان نے کس کو آزمانے کا تہیہ کیا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": نوجوان نے کس کو آزمانے کا تہیہ کیا؟</div>",
       "options": [
         "الف)   باپ اور بھائی کو",
         "ب)   تھانیدار کو",
@@ -74,7 +74,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-4",
-      "question": "<div style='text-align: right;'>نوجوان کا دوست کیا کام کرتا تھا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": نوجوان کا دوست کیا کام کرتا تھا؟</div>",
       "options": [
         "الف)   کھیتی باڑی",
         "ب)   تجارت",
@@ -86,7 +86,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-5",
-      "question": "<div style='text-align: right;'>دوست نوجوان کی بیوی کو کیا کہہ کر پکارتا تھا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": دوست نوجوان کی بیوی کو کیا کہہ کر پکارتا تھا؟</div>",
       "options": [
         "الف)   بہن",
         "ب)   خالہ",
@@ -98,7 +98,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-6",
-      "question": "<div style='text-align: right;'>نوجوان شہر سے کیا خرید لایا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": نوجوان شہر سے کیا خرید لایا؟</div>",
       "options": [
         "الف)   سری پائے",
         "ب)   کپڑے",
@@ -110,7 +110,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-7",
-      "question": "<div style='text-align: right;'>نوجوان نے بیوی سے کیا کہا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": نوجوان نے بیوی سے کیا کہا؟</div>",
       "options": [
         "الف)   مجھے انعام ملا ہے",
         "ب)   میں شہر میں رہوں گا",
@@ -122,7 +122,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-8",
-      "question": "<div style='text-align: right;'>تھیلا کہاں دفن کیا گیا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": تھیلا کہاں دفن کیا گیا؟</div>",
       "options": [
         "الف)   کھیت میں",
         "ب)   باغ میں",
@@ -134,7 +134,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-9",
-      "question": "<div style='text-align: right;'>خوف کے مارے ساری رات کسے نیند نہ آئی؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": خوف کے مارے ساری رات کسے نیند نہ آئی؟</div>",
       "options": [
         "الف)   نوجوان کو",
         "ب)   بیوی کو",
@@ -146,7 +146,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-10",
-      "question": "<div style='text-align: right;'>مخبر کو راز کس نے بتایا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": مخبر کو راز کس نے بتایا؟</div>",
       "options": [
         "الف)   نوجوان کی بیوی نے",
         "ب)   پڑوسی نے",
@@ -158,7 +158,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-11",
-      "question": "<div style='text-align: right;'>مقتول کے وارثوں نے کیا اعلان کروایا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": مقتول کے وارثوں نے کیا اعلان کروایا؟</div>",
       "options": [
         "الف)   قاتل کو معافی",
         "ب)   قاتل کا سراغ لگانے والے کو نقد انعام",
@@ -170,7 +170,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-12",
-      "question": "<div style='text-align: right;'>مخبر نے پولیس کو خبر کیوں دی؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": مخبر نے پولیس کو خبر کیوں دی؟</div>",
       "options": [
         "الف)   دوست کو بچانے کے لیے",
         "ب)   فرض اور انعام کے لالچ میں",
@@ -182,7 +182,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-13",
-      "question": "<div style='text-align: right;'>پولیس کو دوست دکھا کر مخبر نے کیا کیا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": پولیس کو دوست دکھا کر مخبر نے کیا کیا؟</div>",
       "options": [
         "الف)   ایک طرف چھپ گیا",
         "ب)   دوست سے معافی مانگی",
@@ -194,7 +194,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-14",
-      "question": "<div style='text-align: right;'>تھانیدار نے غصے میں نوجوان کے ساتھ کیا کیا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": تھانیدار نے غصے میں نوجوان کے ساتھ کیا کیا؟</div>",
       "options": [
         "الف)   تھپڑ مارا",
         "ب)   انعام دیا",
@@ -206,7 +206,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-15",
-      "question": "<div style='text-align: right;'>گڑھے سے کیا برآمد ہوا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": گڑھے سے کیا برآمد ہوا؟</div>",
       "options": [
         "الف)   مقتول کا سر",
         "ب)   سونا",
@@ -218,7 +218,7 @@ export const c8Urdu12: ChapterContent = {
     },
     {
       "id": "c8-urdu-12-mcq-16",
-      "question": "<div style='text-align: right;'>نوجوان نے \"آلاتِ قتل\" کن کو کہا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"آزمائش شرط ہے\": نوجوان نے \"آلاتِ قتل\" کن کو کہا؟</div>",
       "options": [
         "الف)   چاقو اور تلوار کو",
         "ب)   بیوی اور مخبر کو",

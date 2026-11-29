@@ -80,7 +80,7 @@ export const c8Urdu16: ChapterContent = {
     },
     {
       "id": "c8-urdu-16-mcq-3",
-      "question": "<div style='text-align: right;'>پہلے بند میں کن تہواروں کا ذکر ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ہماری تاریخ\": پہلے بند میں کن تہواروں کا ذکر ہے؟</div>",
       "options": [
         "الف)   دیوالی، عید اور ہولی",
         "ب)   عید، بیساکھی اور لوہڑی",
@@ -92,7 +92,7 @@ export const c8Urdu16: ChapterContent = {
     },
     {
       "id": "c8-urdu-16-mcq-4",
-      "question": "<div style='text-align: right;'>عید سینوں میں کیا بھر دیتی تھی؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ہماری تاریخ\": عید سینوں میں کیا بھر دیتی تھی؟</div>",
       "options": [
         "الف)   رنگ",
         "ب)   دیے",
@@ -104,7 +104,7 @@ export const c8Urdu16: ChapterContent = {
     },
     {
       "id": "c8-urdu-16-mcq-5",
-      "question": "<div style='text-align: right;'>ہر دل میں کس کا رنگ بکھر جاتا تھا؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ہماری تاریخ\": ہر دل میں کس کا رنگ بکھر جاتا تھا؟</div>",
       "options": [
         "الف)   بہار کا",
         "ب)   گلاب کا",
@@ -116,7 +116,7 @@ export const c8Urdu16: ChapterContent = {
     },
     {
       "id": "c8-urdu-16-mcq-6",
-      "question": "<div style='text-align: right;'>\"اجنبی ہاتھوں\" سے کون مراد ہیں؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ہماری تاریخ\": \"اجنبی ہاتھوں\" سے کون مراد ہیں؟</div>",
       "options": [
         "الف)   ایرانی",
         "ب)   انگریز",
@@ -128,7 +128,7 @@ export const c8Urdu16: ChapterContent = {
     },
     {
       "id": "c8-urdu-16-mcq-7",
-      "question": "<div style='text-align: right;'>شاعر نے غیروں کی لکھی ہوئی تاریخ کو کیا کہا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ہماری تاریخ\": شاعر نے غیروں کی لکھی ہوئی تاریخ کو کیا کہا ہے؟</div>",
       "options": [
         "الف)   تہمت",
         "ب)   سچائی",
@@ -140,7 +140,7 @@ export const c8Urdu16: ChapterContent = {
     },
     {
       "id": "c8-urdu-16-mcq-8",
-      "question": "<div style='text-align: right;'>غیروں نے ہمارے پیار کو کس میں بدلنا چاہا؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ہماری تاریخ\": غیروں نے ہمارے پیار کو کس میں بدلنا چاہا؟</div>",
       "options": [
         "الف)   دوستی میں",
         "ب)   خاموشی میں",
@@ -152,7 +152,7 @@ export const c8Urdu16: ChapterContent = {
     },
     {
       "id": "c8-urdu-16-mcq-9",
-      "question": "<div style='text-align: right;'>شاعر وطن سے کیا وعدہ کرتا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ہماری تاریخ\": شاعر وطن سے کیا وعدہ کرتا ہے؟</div>",
       "options": [
         "الف)   تجھے چھوڑ دیں گے",
         "ب)   تیرے گیت بھول جائیں گے",
@@ -164,7 +164,7 @@ export const c8Urdu16: ChapterContent = {
     },
     {
       "id": "c8-urdu-16-mcq-10",
-      "question": "<div style='text-align: right;'>وطن کی تاریخ کن کتابوں کا ورق ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ہماری تاریخ\": وطن کی تاریخ کن کتابوں کا ورق ہے؟</div>",
       "options": [
         "الف)   گلستاں اور بوستاں کا",
         "ب)   گیتانجلی کا",
@@ -176,7 +176,7 @@ export const c8Urdu16: ChapterContent = {
     },
     {
       "id": "c8-urdu-16-mcq-11",
-      "question": "<div style='text-align: right;'>نظم میں کن بزرگوں کے نام آئے ہیں؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ہماری تاریخ\" میں کن بزرگوں کے نام آئے ہیں؟</div>",
       "options": [
         "الف)   گوتم، چشتیؒ اور نانک",
         "ب)   کبیر، رحیم اور تلسی",
@@ -188,7 +188,7 @@ export const c8Urdu16: ChapterContent = {
     },
     {
       "id": "c8-urdu-16-mcq-12",
-      "question": "<div style='text-align: right;'>آزادی کے بعد ہمارے ساتھ اور کیا آزاد ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ہماری تاریخ\": آزادی کے بعد ہمارے ساتھ اور کیا آزاد ہے؟</div>",
       "options": [
         "الف)   گھر",
         "ب)   دریا",
@@ -200,7 +200,7 @@ export const c8Urdu16: ChapterContent = {
     },
     {
       "id": "c8-urdu-16-mcq-13",
-      "question": "<div style='text-align: right;'>ہم کس کے اندھیروں سے نکل آئے ہیں؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ہماری تاریخ\": ہم کس کے اندھیروں سے نکل آئے ہیں؟</div>",
       "options": [
         "الف)   رات کے",
         "ب)   جنگل کے",
@@ -212,7 +212,7 @@ export const c8Urdu16: ChapterContent = {
     },
     {
       "id": "c8-urdu-16-mcq-14",
-      "question": "<div style='text-align: right;'>آخری بند کا پیغام کیا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ہماری تاریخ\": آخری بند کا پیغام کیا ہے؟</div>",
       "options": [
         "الف)   ہم سب ایک ہیں",
         "ب)   ہم سب الگ ہیں",

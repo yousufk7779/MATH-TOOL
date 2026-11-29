@@ -50,7 +50,7 @@ export const c8Urdu7: ChapterContent = {
     },
     {
       "id": "c8-urdu-7-mcq-2",
-      "question": "<div style='text-align: right;'>یہ نظم کس موقع کے بارے میں ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"سیتا جی کی آہ و زاری\" کس موقع کے بارے میں ہے؟</div>",
       "options": [
         "الف)   رام چندر جی کی شادی کے وقت",
         "ب)   رام چندر جی کی پیدائش کے وقت",

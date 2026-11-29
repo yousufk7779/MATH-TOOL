@@ -110,7 +110,7 @@ export const c8Urdu4: ChapterContent = {
     },
     {
       "id": "c8-urdu-4-mcq-7",
-      "question": "<div style='text-align: right;'>نظم میں حضرت محمد ﷺ کو یتیموں کا کیا کہا گیا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"نعت\" میں حضرت محمد ﷺ کو یتیموں کا کیا کہا گیا ہے؟</div>",
       "options": [
         "الف)   مَلجا",
         "ب)   ماویٰ",
@@ -122,7 +122,7 @@ export const c8Urdu4: ChapterContent = {
     },
     {
       "id": "c8-urdu-4-mcq-8",
-      "question": "<div style='text-align: right;'>نظم میں حضرت محمد ﷺ کو غلاموں کا کیا کہا گیا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"نعت\" میں حضرت محمد ﷺ کو غلاموں کا کیا کہا گیا ہے؟</div>",
       "options": [
         "الف)   والی",
         "ب)   مَولا",
@@ -242,7 +242,7 @@ export const c8Urdu4: ChapterContent = {
     },
     {
       "id": "c8-urdu-4-mcq-18",
-      "question": "<div style='text-align: right;'>عرب پر قرنوں سے کیا چھایا ہوا تھا؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"نعت\": عرب پر قرنوں سے کیا چھایا ہوا تھا؟</div>",
       "options": [
         "الف)   علم",
         "ب)   امن",
@@ -254,7 +254,7 @@ export const c8Urdu4: ChapterContent = {
     },
     {
       "id": "c8-urdu-4-mcq-19",
-      "question": "<div style='text-align: right;'>بیڑے کو کس کا ڈر نہ رہا؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"نعت\": بیڑے کو کس کا ڈر نہ رہا؟</div>",
       "options": [
         "الف)   دشمن کا",
         "ب)   اندھیرے کا",

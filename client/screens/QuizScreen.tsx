@@ -229,8 +229,8 @@ export default function QuizScreen() {
 
       setLoading(true);
       try {
-        // 10 random questions: from every chapter's MCQs where the class has them (English/Urdu for
-        // Class 9-10, Social Science for Class 7-8), otherwise from the subject quiz banks
+        // 10 random questions: from every chapter's MCQs where the class has them (English for
+        // Class 9-10, Urdu for Class 8-10, Social Science for Class 7-8), otherwise from the subject quiz banks
         const cls = className || "Class 10";
         const newQuestions = hasChapterQuiz(cls, subject)
           ? generateChapterQuiz(subject, cls, 10)

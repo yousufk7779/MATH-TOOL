@@ -56,7 +56,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-2",
-      "question": "<div style='text-align: right;'>بچوں کو دانہ کہاں ملا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": بچوں کو دانہ کہاں ملا؟</div>",
       "options": [
         "الف)   کھیت میں",
         "ب)   دریا کے کنارے",
@@ -68,7 +68,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-3",
-      "question": "<div style='text-align: right;'>بچوں نے پہلے دانے کو کیا سمجھا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": بچوں نے پہلے دانے کو کیا سمجھا؟</div>",
       "options": [
         "الف)   پتھر",
         "ب)   پھل",
@@ -80,7 +80,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-4",
-      "question": "<div style='text-align: right;'>بچوں سے دانہ کس نے خریدا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": بچوں سے دانہ کس نے خریدا؟</div>",
       "options": [
         "الف)   راجا نے",
         "ب)   کسان نے",
@@ -92,7 +92,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-5",
-      "question": "<div style='text-align: right;'>مسافر نے دانہ کس کے ہاتھ بیچا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": مسافر نے دانہ کس کے ہاتھ بیچا؟</div>",
       "options": [
         "الف)   راجا کے",
         "ب)   کسان کے",
@@ -104,7 +104,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-6",
-      "question": "<div style='text-align: right;'>دانہ کہاں رکھا گیا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": دانہ کہاں رکھا گیا؟</div>",
       "options": [
         "الف)   میز پر",
         "ب)   صندوق میں",
@@ -116,7 +116,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-7",
-      "question": "<div style='text-align: right;'>دانے میں چھید کس نے کیا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": دانے میں چھید کس نے کیا؟</div>",
       "options": [
         "الف)   کوے نے",
         "ب)   چیل نے",
@@ -128,7 +128,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-8",
-      "question": "<div style='text-align: right;'>پہلا بوڑھا کسان کتنی لاٹھیوں کے سہارے چلتا تھا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": پہلا بوڑھا کسان کتنی لاٹھیوں کے سہارے چلتا تھا؟</div>",
       "options": [
         "الف)   دو",
         "ب)   ایک",
@@ -140,7 +140,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-9",
-      "question": "<div style='text-align: right;'>کسان کا باپ کتنی لاٹھیوں کے سہارے چلتا تھا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": کسان کا باپ کتنی لاٹھیوں کے سہارے چلتا تھا؟</div>",
       "options": [
         "الف)   دو",
         "ب)   تین",
@@ -152,7 +152,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-10",
-      "question": "<div style='text-align: right;'>بغیر کسی سہارے کے کون چلتا ہوا آیا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": بغیر کسی سہارے کے کون چلتا ہوا آیا؟</div>",
       "options": [
         "الف)   باپ",
         "ب)   بیٹا",
@@ -164,7 +164,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-11",
-      "question": "<div style='text-align: right;'>سب سے زیادہ کمزور کون تھا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": سب سے زیادہ کمزور کون تھا؟</div>",
       "options": [
         "الف)   بیٹا",
         "ب)   باپ",
@@ -176,7 +176,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-12",
-      "question": "<div style='text-align: right;'>دانے کو کس نے پہچانا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": دانے کو کس نے پہچانا؟</div>",
       "options": [
         "الف)   باپ نے",
         "ب)   دادا نے",
@@ -188,7 +188,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-13",
-      "question": "<div style='text-align: right;'>دادا کے زمانے میں ایسا گیہوں کہاں ملتا تھا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": دادا کے زمانے میں ایسا گیہوں کہاں ملتا تھا؟</div>",
       "options": [
         "الف)   ہر جگہ",
         "ب)   صرف بازار میں",
@@ -200,7 +200,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-14",
-      "question": "<div style='text-align: right;'>دادا کے زمانے میں اناج بیچنے کو کیا سمجھا جاتا تھا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": دادا کے زمانے میں اناج بیچنے کو کیا سمجھا جاتا تھا؟</div>",
       "options": [
         "الف)   نیکی",
         "ب)   فرض",
@@ -212,7 +212,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-15",
-      "question": "<div style='text-align: right;'>دادا کے کھیت کتنے بڑے تھے؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": دادا کے کھیت کتنے بڑے تھے؟</div>",
       "options": [
         "الف)   جتنا ایک گاؤں",
         "ب)   جتنا ایک شہر",
@@ -224,7 +224,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-16",
-      "question": "<div style='text-align: right;'>آج کا انسان کس چیز پر مطمئن نہیں؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": آج کا انسان کس چیز پر مطمئن نہیں؟</div>",
       "options": [
         "الف)   اپنی کمائی پر",
         "ب)   اپنے گھر پر",
@@ -236,7 +236,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-17",
-      "question": "<div style='text-align: right;'>آج کا انسان للچائی ہوئی نظر سے کیا دیکھتا ہے؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": آج کا انسان للچائی ہوئی نظر سے کیا دیکھتا ہے؟</div>",
       "options": [
         "الف)   اپنے کھیت",
         "ب)   بازار",
@@ -248,7 +248,7 @@ export const c8Urdu8: ChapterContent = {
     },
     {
       "id": "c8-urdu-8-mcq-18",
-      "question": "<div style='text-align: right;'>اُس وقت ہر انسان کس پر بھروسا کرتا تھا؟</div>",
+      "question": "<div style='text-align: right;'>کہانی \"گیہوں کا دانہ\": اُس وقت ہر انسان کس پر بھروسا کرتا تھا؟</div>",
       "options": [
         "الف)   اپنی دولت پر",
         "ب)   اپنی محنت پر",

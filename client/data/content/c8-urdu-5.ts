@@ -38,7 +38,7 @@ export const c8Urdu5: ChapterContent = {
   "mcqs": [
     {
       "id": "c8-urdu-5-mcq-1",
-      "question": "<div style='text-align: right;'>سبق میں سب سے عظیم اور مقدس پیشہ کسے کہا گیا ہے؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"اُستاد کا احترام\" میں سب سے عظیم اور مقدس پیشہ کسے کہا گیا ہے؟</div>",
       "options": [
         "الف)   تجارت کو",
         "ب)   کھیتی باڑی کو",

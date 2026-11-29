@@ -74,7 +74,7 @@ export const c8Urdu13: ChapterContent = {
     },
     {
       "id": "c8-urdu-13-mcq-2",
-      "question": "<div style='text-align: right;'>اس نظم میں کتنے بند ہیں؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ایک لڑکی\" میں کتنے بند ہیں؟</div>",
       "options": [
         "الف)   چار",
         "ب)   پانچ",
@@ -86,7 +86,7 @@ export const c8Urdu13: ChapterContent = {
     },
     {
       "id": "c8-urdu-13-mcq-3",
-      "question": "<div style='text-align: right;'>ہر بند کا آخری مصرع کس چیز پر ختم ہوتا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ایک لڑکی\": ہر بند کا آخری مصرع کس چیز پر ختم ہوتا ہے؟</div>",
       "options": [
         "الف)   سبزہ ہو",
         "ب)   پانی ہو",
@@ -98,7 +98,7 @@ export const c8Urdu13: ChapterContent = {
     },
     {
       "id": "c8-urdu-13-mcq-4",
-      "question": "<div style='text-align: right;'>چڑیاں کہاں چہچہاتی ہیں؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ایک لڑکی\": چڑیاں کہاں چہچہاتی ہیں؟</div>",
       "options": [
         "الف)   گھر کی چھت پر",
         "ب)   گھنیری جھاڑیوں میں",
@@ -110,7 +110,7 @@ export const c8Urdu13: ChapterContent = {
     },
     {
       "id": "c8-urdu-13-mcq-5",
-      "question": "<div style='text-align: right;'>شاخوں پر کلیاں کیا لُٹاتی ہیں؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ایک لڑکی\": شاخوں پر کلیاں کیا لُٹاتی ہیں؟</div>",
       "options": [
         "الف)   رنگ",
         "ب)   پانی",
@@ -122,7 +122,7 @@ export const c8Urdu13: ChapterContent = {
     },
     {
       "id": "c8-urdu-13-mcq-6",
-      "question": "<div style='text-align: right;'>کُو کُو کے میٹھے گیت کون گاتی ہیں؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ایک لڑکی\": کُو کُو کے میٹھے گیت کون گاتی ہیں؟</div>",
       "options": [
         "الف)   چڑیاں",
         "ب)   کوئلیں",
@@ -134,7 +134,7 @@ export const c8Urdu13: ChapterContent = {
     },
     {
       "id": "c8-urdu-13-mcq-7",
-      "question": "<div style='text-align: right;'>سبزہ کس موسم میں لہلہاتا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ایک لڑکی\": سبزہ کس موسم میں لہلہاتا ہے؟</div>",
       "options": [
         "الف)   سردی کے",
         "ب)   برسات کے",
@@ -146,7 +146,7 @@ export const c8Urdu13: ChapterContent = {
     },
     {
       "id": "c8-urdu-13-mcq-8",
-      "question": "<div style='text-align: right;'>ایک ایک پتّہ کس کی چھیڑ سے تھرتھراتا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ایک لڑکی\": ایک ایک پتّہ کس کی چھیڑ سے تھرتھراتا ہے؟</div>",
       "options": [
         "الف)   پانی کی",
         "ب)   دھوپ کی",
@@ -158,7 +158,7 @@ export const c8Urdu13: ChapterContent = {
     },
     {
       "id": "c8-urdu-13-mcq-9",
-      "question": "<div style='text-align: right;'>نرم لے میں کون گنگناتا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ایک لڑکی\": نرم لے میں کون گنگناتا ہے؟</div>",
       "options": [
         "الف)   کوئل",
         "ب)   ہوا",
@@ -170,7 +170,7 @@ export const c8Urdu13: ChapterContent = {
     },
     {
       "id": "c8-urdu-13-mcq-10",
-      "question": "<div style='text-align: right;'>نہروں میں بہتا پانی کس کی طرح جھلکتا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ایک لڑکی\": نہروں میں بہتا پانی کس کی طرح جھلکتا ہے؟</div>",
       "options": [
         "الف)   موتی کی طرح",
         "ب)   سونے کی طرح",
@@ -182,7 +182,7 @@ export const c8Urdu13: ChapterContent = {
     },
     {
       "id": "c8-urdu-13-mcq-11",
-      "question": "<div style='text-align: right;'>گلزار میں چاروں طرف کیا لہکتا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ایک لڑکی\": گلزار میں چاروں طرف کیا لہکتا ہے؟</div>",
       "options": [
         "الف)   پانی",
         "ب)   پرندے",
@@ -194,7 +194,7 @@ export const c8Urdu13: ChapterContent = {
     },
     {
       "id": "c8-urdu-13-mcq-12",
-      "question": "<div style='text-align: right;'>بن کا بن کس سے مہکتا ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ایک لڑکی\": بن کا بن کس سے مہکتا ہے؟</div>",
       "options": [
         "الف)   بارش سے",
         "ب)   چندن سے",
@@ -206,7 +206,7 @@ export const c8Urdu13: ChapterContent = {
     },
     {
       "id": "c8-urdu-13-mcq-13",
-      "question": "<div style='text-align: right;'>لڑکی کے ساتھ اور کون ہوں، یہ خواہش ہے؟</div>",
+      "question": "<div style='text-align: right;'>نظم \"ایک لڑکی\": لڑکی کے ساتھ اور کون ہوں، یہ خواہش ہے؟</div>",
       "options": [
         "الف)   ماں باپ",
         "ب)   بھائی",

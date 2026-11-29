@@ -170,7 +170,7 @@ export const c8Urdu2: ChapterContent = {
     },
     {
       "id": "c8-urdu-2-mcq-11",
-      "question": "<div style='text-align: right;'>ہر انسان پر کیا لازم ہے؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"کاہلی\": ہر انسان پر کیا لازم ہے؟</div>",
       "options": [
         "الف)   دولت جمع کرنا",
         "ب)   موقعوں کا انتظار کرنا",
@@ -206,7 +206,7 @@ export const c8Urdu2: ChapterContent = {
     },
     {
       "id": "c8-urdu-2-mcq-14",
-      "question": "<div style='text-align: right;'>دل اور عقل کی قوتوں سے کام لینے کے موقعے کہاں بہت ہیں؟</div>",
+      "question": "<div style='text-align: right;'>سبق \"کاہلی\": دل اور عقل کی قوتوں سے کام لینے کے موقعے کہاں بہت ہیں؟</div>",
       "options": [
         "الف)   ہندوستان میں",
         "ب)   ایران میں",

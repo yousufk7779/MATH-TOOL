@@ -44,7 +44,7 @@ export const c8Urdu22: ChapterContent = {
     },
     {
       "id": "c8-urdu-22-mcq-2",
-      "question": "<div style='text-align: right;'>ان میں سے کون ڈرامے کا کردار ہے؟</div>",
+      "question": "<div style='text-align: right;'>ڈراما \"پولیتھین جِن\": ان میں سے کون ڈرامے کا کردار ہے؟</div>",
       "options": [
         "الف)   راجا",
         "ب)   تھانیدار",
@@ -56,7 +56,7 @@ export const c8Urdu22: ChapterContent = {
     },
     {
       "id": "c8-urdu-22-mcq-3",
-      "question": "<div style='text-align: right;'>پہلا منظر کہاں کا ہے؟</div>",
+      "question": "<div style='text-align: right;'>ڈراما \"پولیتھین جِن\": پہلا منظر کہاں کا ہے؟</div>",
       "options": [
         "الف)   اسکول کا",
         "ب)   بازار کا",
@@ -68,7 +68,7 @@ export const c8Urdu22: ChapterContent = {
     },
     {
       "id": "c8-urdu-22-mcq-4",
-      "question": "<div style='text-align: right;'>کسان کیوں پریشان تھے؟</div>",
+      "question": "<div style='text-align: right;'>ڈراما \"پولیتھین جِن\": کسان کیوں پریشان تھے؟</div>",
       "options": [
         "الف)   بارش زیادہ ہوئی تھی",
         "ب)   چوری ہوئی تھی",
@@ -80,7 +80,7 @@ export const c8Urdu22: ChapterContent = {
     },
     {
       "id": "c8-urdu-22-mcq-5",
-      "question": "<div style='text-align: right;'>ایک آدمی کے خیال میں کھیتوں پر کس کا سایہ تھا؟</div>",
+      "question": "<div style='text-align: right;'>ڈراما \"پولیتھین جِن\": ایک آدمی کے خیال میں کھیتوں پر کس کا سایہ تھا؟</div>",
       "options": [
         "الف)   دیو یا جِن کا",
         "ب)   درختوں کا",
@@ -92,7 +92,7 @@ export const c8Urdu22: ChapterContent = {
     },
     {
       "id": "c8-urdu-22-mcq-6",
-      "question": "<div style='text-align: right;'>سرپنچ نے پہلے کس کی مدد لینے کی بات کی؟</div>",
+      "question": "<div style='text-align: right;'>ڈراما \"پولیتھین جِن\": سرپنچ نے پہلے کس کی مدد لینے کی بات کی؟</div>",
       "options": [
         "الف)   ماہر کی",
         "ب)   پولیس کی",
@@ -104,7 +104,7 @@ export const c8Urdu22: ChapterContent = {
     },
     {
       "id": "c8-urdu-22-mcq-7",
-      "question": "<div style='text-align: right;'>کس نے کہا کہ کھیتوں کی مٹی خراب ہو گئی ہے؟</div>",
+      "question": "<div style='text-align: right;'>ڈراما \"پولیتھین جِن\": کس نے کہا کہ کھیتوں کی مٹی خراب ہو گئی ہے؟</div>",
       "options": [
         "الف)   سرپنچ نے",
         "ب)   درویش نے",
@@ -116,7 +116,7 @@ export const c8Urdu22: ChapterContent = {
     },
     {
       "id": "c8-urdu-22-mcq-8",
-      "question": "<div style='text-align: right;'>جوان لڑکے نے ماہر کی بات کہاں سنی تھی؟</div>",
+      "question": "<div style='text-align: right;'>ڈراما \"پولیتھین جِن\": جوان لڑکے نے ماہر کی بات کہاں سنی تھی؟</div>",
       "options": [
         "الف)   ریڈیو پر",
         "ب)   اخبار میں",
@@ -128,7 +128,7 @@ export const c8Urdu22: ChapterContent = {
     },
     {
       "id": "c8-urdu-22-mcq-9",
-      "question": "<div style='text-align: right;'>اعلان میں کسانوں کو کہاں جمع ہونے کو کہا گیا؟</div>",
+      "question": "<div style='text-align: right;'>ڈراما \"پولیتھین جِن\": اعلان میں کسانوں کو کہاں جمع ہونے کو کہا گیا؟</div>",
       "options": [
         "الف)   سرپنچ کے گھر",
         "ب)   بڑے کھیت میں",
@@ -140,7 +140,7 @@ export const c8Urdu22: ChapterContent = {
     },
     {
       "id": "c8-urdu-22-mcq-10",
-      "question": "<div style='text-align: right;'>ماہرین مٹی کی جانچ کس کے ذریعے کر رہے تھے؟</div>",
+      "question": "<div style='text-align: right;'>ڈراما \"پولیتھین جِن\": ماہرین مٹی کی جانچ کس کے ذریعے کر رہے تھے؟</div>",
       "options": [
         "الف)   ہاتھوں کے",
         "ب)   پانی کے",
@@ -152,7 +152,7 @@ export const c8Urdu22: ChapterContent = {
     },
     {
       "id": "c8-urdu-22-mcq-11",
-      "question": "<div style='text-align: right;'>مٹی کو بیماری کس چیز سے لگی تھی؟</div>",
+      "question": "<div style='text-align: right;'>ڈراما \"پولیتھین جِن\": مٹی کو بیماری کس چیز سے لگی تھی؟</div>",
       "options": [
         "الف)   بارش سے",
         "ب)   پولیتھین لفافوں سے",
@@ -164,7 +164,7 @@ export const c8Urdu22: ChapterContent = {
     },
     {
       "id": "c8-urdu-22-mcq-12",
-      "question": "<div style='text-align: right;'>ڈرامے میں سائنس دانوں کے مطابق پولیتھین کتنے سال تک نہیں گلتا؟</div>",
+      "question": "<div style='text-align: right;'>ڈراما \"پولیتھین جِن\": ڈرامے میں سائنس دانوں کے مطابق پولیتھین کتنے سال تک نہیں گلتا؟</div>",
       "options": [
         "الف)   تین سو سال",
         "ب)   دس سال",
@@ -200,7 +200,7 @@ export const c8Urdu22: ChapterContent = {
     },
     {
       "id": "c8-urdu-22-mcq-15",
-      "question": "<div style='text-align: right;'>ڈرامے کے ماہر کے مطابق سب سے خطرناک پولیتھین کس رنگ کا ہے؟</div>",
+      "question": "<div style='text-align: right;'>ڈراما \"پولیتھین جِن\": ڈرامے کے ماہر کے مطابق سب سے خطرناک پولیتھین کس رنگ کا ہے؟</div>",
       "options": [
         "الف)   کالے",
         "ب)   سفید",
@@ -212,7 +212,7 @@ export const c8Urdu22: ChapterContent = {
     },
     {
       "id": "c8-urdu-22-mcq-16",
-      "question": "<div style='text-align: right;'>ماہر نے لوگوں کو کیا کرنے کو کہا؟</div>",
+      "question": "<div style='text-align: right;'>ڈراما \"پولیتھین جِن\": ماہر نے لوگوں کو کیا کرنے کو کہا؟</div>",
       "options": [
         "الف)   گاؤں چھوڑنے کو",
         "ب)   متحد ہو کر پولیتھین کے خلاف آواز اٹھانے کو",
@@ -224,7 +224,7 @@ export const c8Urdu22: ChapterContent = {
     },
     {
       "id": "c8-urdu-22-mcq-17",
-      "question": "<div style='text-align: right;'>ڈرامے کے آخر میں لوگ کس صورت میں نکلتے ہیں؟</div>",
+      "question": "<div style='text-align: right;'>ڈراما \"پولیتھین جِن\": ڈرامے کے آخر میں لوگ کس صورت میں نکلتے ہیں؟</div>",
       "options": [
         "الف)   جلوس کی صورت میں",
         "ب)   قطار میں چپ چاپ",
