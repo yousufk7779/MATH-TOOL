@@ -25,7 +25,7 @@ export const C8_URDU: C8UrduEntry[] = [
   // حصۂ نثر
   { id: "c8-urdu-2", number: 2, name: "کاہلی", category: "Prose", genre: "نثر", page: 11, gradient: ["#00C6FF", "#0072FF"] },
   { id: "c8-urdu-3", number: 3, name: "لل دید", category: "Prose", genre: "نثر", page: 16, gradient: ["#F39C12", "#D35400"] },
-  { id: "c8-urdu-5", number: 5, name: "استاد کا احترام", category: "Prose", genre: "نثر", page: 25, gradient: ["#00B09B", "#96C93D"] },
+  { id: "c8-urdu-5", number: 5, name: "اُستاد کا احترام", category: "Prose", genre: "نثر", page: 25, gradient: ["#00B09B", "#96C93D"] },
   { id: "c8-urdu-6", number: 6, name: "نوبل انعام کی کہانی", category: "Prose", genre: "نثر", page: 30, gradient: ["#FF8A65", "#FF3D00"] },
   { id: "c8-urdu-8", number: 8, name: "گیہوں کا دانا", category: "Prose", genre: "نثر", page: 42, gradient: ["#FDC830", "#F37335"] },
   { id: "c8-urdu-9", number: 9, name: "جابر بن حیّان", category: "Prose", genre: "نثر", page: 48, gradient: ["#11998E", "#38EF7D"] },
