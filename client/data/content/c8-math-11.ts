@@ -31,7 +31,7 @@ export const c8Math11: ChapterContent = {
     "aᵐ ÷ bᵐ = (a/b)ᵐ (Power of a quotient).",
     "a⁰ = 1 for any non-zero number a.",
     "a⁻ᵐ = 1/aᵐ and (a/b)⁻ᵐ = (b/a)ᵐ.",
-    "(-1)ⁿ = 1 when n is even; (-1)ⁿ = -1 when n is odd.",
+    "(−1)ⁿ = 1 when n is even; (−1)ⁿ = −1 when n is odd.",
     "Small numbers (< 1) have negative powers of 10 in standard form.",
     "Large numbers (≥ 10) have positive powers of 10 in standard form."
   ],
