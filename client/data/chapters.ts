@@ -1100,7 +1100,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-sci-13",
         number: 13,
         name: "Some Natural Phenomenon",
-        color: "#E91E63",
+        color: "#00E5FF",
       },
     ],
   },
@@ -1412,6 +1412,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c8-sci-10") return ["#FF8A80", "#E53935"]; // Growth Coral Red (Reaching the Age of Adolescence)
   if (chapterId === "c8-sci-11") return ["#FFD54F", "#FBC02D"]; // Ray Yellow (Light)
   if (chapterId === "c8-sci-12") return ["#FF9800", "#E65100"]; // Friction Orange (Friction)
+  if (chapterId === "c8-sci-13") return ["#00E5FF", "#0097A7"]; // Lightning Cyan (Some Natural Phenomena)
 
   // Class 9 Science (Physics, Chemistry, Biology - Full Blueprint & Content Theme Color Alignment)
   // Physics (6 Chapters)
