@@ -1,894 +1,193 @@
 import { ChapterContent } from "../types";
 
 export const c7Math9: ChapterContent = {
-  id: "c7-math-9",
-  number: 9,
-  title: "Perimeter and Area",
-  isHtmlView: true,
-  introduction:
-    "In this chapter, we explore how to calculate the area of parallelograms and triangles, as well as the circumference and area of circles.",
-  definitions: [
+  "id": "c7-math-9",
+  "number": 9,
+  "title": "Perimeter and Area",
+  "isHtmlView": true,
+  "introduction": "In this chapter, we explore how to calculate the area of parallelograms and triangles, as well as the circumference and area of circles.",
+  "definitions": [
     {
-      term: "Area of Parallelogram",
-      description: "Calculated as Base × Height.",
+      "term": "Area of Parallelogram",
+      "description": "Calculated as Base × Height."
     },
     {
-      term: "Area of Triangle",
-      description: "Calculated as 1/2 × Base × Height.",
+      "term": "Area of Triangle",
+      "description": "Calculated as 1/2 × Base × Height."
     },
     {
-      term: "Circumference of Circle",
-      description: "The boundary length of a circle, 2πr or πd.",
+      "term": "Circumference of Circle",
+      "description": "The boundary length of a circle, 2πr or πd."
     },
     {
-      term: "Area of Circle",
-      description: "The region enclosed inside a circle, πr².",
-    },
+      "term": "Area of Circle",
+      "description": "The region enclosed inside a circle, πr²."
+    }
   ],
-  keyPoints: [
+  "keyPoints": [
     "Area of a Parallelogram = Base × Height",
     "Area of a Triangle = 1/2 × Base × Height",
     "Circumference of a Circle = 2πr",
-    "Area of a Circle = πr² (where π = 22/7 or 3.14)",
+    "Area of a Circle = πr² (where π = 22/7 or 3.14)"
   ],
-  formulas: [
-    { name: "Area of Parallelogram", formula: "Base × Height" },
-    { name: "Area of Triangle", formula: "1/2 × Base × Height" },
-    { name: "Circumference of Circle", formula: "2 × π × r" },
-    { name: "Area of Circle", formula: "π × r²" },
-  ],
-  crux: [],
-  exercises: [
-    { id: "ex9-1", name: "Exercise 9.1", questions: [] },
-    { id: "ex9-2", name: "Exercise 9.2", questions: [] },
-  ],
-  htmlOverview: `
-        <style>
-            .overview-container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .section-title { color: #D81B60; font-size: 1.4em; font-weight: bold; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; }
-            .content-text { line-height: 1.8; font-size: 1.05em; color: #E0E0E0; }
-            .point-box { background: rgba(216, 27, 96, 0.08); border-left: 5px solid #D81B60; padding: 15px; margin-top: 20px; border-radius: 0 12px 12px 0; }
-            .point-item { margin-bottom: 12px; list-style: none; display: flex; align-items: flex-start; }
-            .point-item::before { content: '•'; color: #D81B60; font-weight: bold; margin-right: 12px; font-size: 1.3em; }
-        </style>
-        <div class="overview-container">
-            <p class="content-text">Master perimeter and area calculations for parallelograms, triangles, and circles according to the latest Class 7 NCERT syllabus.</p>
-            <div class="point-box">
-                <div class="point-item">Area of a parallelogram is Base &times; Height.</div>
-                <div class="point-item">Area of a triangle is half the area of a corresponding parallelogram with the same base and height: <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; Base &times; Height.</div>
-                <div class="point-item">Circumference of a circle = 2&pi;r and Area of a circle = &pi;r&sup2; (where &pi; = <div class="frac"><span class="num">22</span><span class="den">7</span></div> or 3.14).</div>
-            </div>
-        </div>
-    `,
-  htmlExercises: {
-"ex9-1": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #D81B60; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #D81B60; font-weight: bold; line-height: 1.6; text-align: justify; border-bottom: 1px solid rgba(255,255,255,0.05); }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; }
-            .ans-highlight { color: #FF4081; font-weight: bold; }
-            .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px; line-height: 1.1; }
-            .frac .num { border-bottom: 1.5px solid #fff; padding: 0 3px; display: block; font-size: 0.9em; }
-            .frac .den { display: block; padding: 0 3px; font-size: 0.9em; }
-            .sol-body b, .subpart-title { color: #D81B60; font-weight: bold; }
-            .diagram-container { background: #1a1a2e; padding: 15px 10px; border-radius: 12px; margin: 15px 0; border: 1px solid rgba(216, 27, 96, 0.4); display: flex; justify-content: center; align-items: center; text-align: center; width: 100%; box-sizing: border-box; overflow-x: auto; }
-            .math-table { width: 100%; border-collapse: collapse; margin: 15px 0; background: #181824; border-radius: 8px; overflow: hidden; }
-            .math-table th { background: rgba(216, 27, 96, 0.2); color: #D81B60; padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-weight: bold; text-align: center; }
-            .math-table td { padding: 10px; border: 1px solid rgba(255,255,255,0.1); text-align: center; color: #E0E0E0; }
-            .missing-val { color: #FF4081; font-weight: bold; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. Find the area of each of the following parallelograms:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(a) Base = 7 cm, Height = 4 cm</b></div>
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 200 100" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <path d="M 30 75 L 160 75 L 185 25 L 55 25 Z" fill="none" stroke="#D81B60" stroke-width="2" />
-                            <line x1="55" y1="25" x2="55" y2="75" stroke="#fff" stroke-dasharray="4" stroke-width="1.5" />
-                            <rect x="55" y="65" width="10" height="10" fill="none" stroke="#fff" stroke-width="1" />
-                            <text x="95" y="92" fill="#fff" font-size="12" text-anchor="middle">7 cm</text>
-                            <text x="40" y="53" fill="#FF4081" font-size="12" text-anchor="middle">4 cm</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area of parallelogram = Base &times; Height</div>
-                    <div class="sol-step">Area = 7 &times; 4</div>
-                    <div class="sol-step"><span class="ans-highlight">Area = 28 cm²</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(b) Base = 5 cm, Height = 3 cm</b></div>
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 200 100" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <path d="M 40 75 L 140 75 L 165 25 L 65 25 Z" fill="none" stroke="#D81B60" stroke-width="2" />
-                            <line x1="65" y1="25" x2="65" y2="75" stroke="#fff" stroke-dasharray="4" stroke-width="1.5" />
-                            <rect x="65" y="65" width="10" height="10" fill="none" stroke="#fff" stroke-width="1" />
-                            <text x="90" y="92" fill="#fff" font-size="12" text-anchor="middle">5 cm</text>
-                            <text x="50" y="53" fill="#FF4081" font-size="12" text-anchor="middle">3 cm</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area = Base &times; Height</div>
-                    <div class="sol-step">Area = 5 &times; 3</div>
-                    <div class="sol-step"><span class="ans-highlight">Area = 15 cm²</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(c) Base = 2.5 cm, Height = 3.5 cm</b></div>
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 200 100" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <path d="M 50 75 L 130 75 L 155 25 L 75 25 Z" fill="none" stroke="#D81B60" stroke-width="2" />
-                            <line x1="75" y1="25" x2="75" y2="75" stroke="#fff" stroke-dasharray="4" stroke-width="1.5" />
-                            <rect x="75" y="65" width="10" height="10" fill="none" stroke="#fff" stroke-width="1" />
-                            <text x="90" y="92" fill="#fff" font-size="12" text-anchor="middle">2.5 cm</text>
-                            <text x="55" y="53" fill="#FF4081" font-size="12" text-anchor="middle">3.5 cm</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area = Base &times; Height</div>
-                    <div class="sol-step">Area = 2.5 &times; 3.5</div>
-                    <div class="sol-step"><span class="ans-highlight">Area = 8.75 cm²</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(d) Base = 5 cm, Height = 4.8 cm</b></div>
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 220 120" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <path d="M 30 25 L 160 25 L 195 100 L 65 100 Z" fill="none" stroke="#D81B60" stroke-width="2" />
-                            <line x1="65" y1="100" x2="178" y2="60" stroke="#fff" stroke-dasharray="4" stroke-width="1.5" />
-                            <text x="188" y="55" fill="#fff" font-size="12">5 cm</text>
-                            <text x="115" y="75" fill="#FF4081" font-size="12">4.8 cm</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area = Base &times; Height</div>
-                    <div class="sol-step">Area = 5 &times; 4.8</div>
-                    <div class="sol-step"><span class="ans-highlight">Area = 24 cm²</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(e) Base = 2 cm, Height = 4.4 cm</b></div>
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 220 120" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <path d="M 30 25 L 160 25 L 195 100 L 65 100 Z" fill="none" stroke="#D81B60" stroke-width="2" />
-                            <line x1="65" y1="100" x2="178" y2="60" stroke="#fff" stroke-dasharray="4" stroke-width="1.5" />
-                            <text x="188" y="55" fill="#fff" font-size="12">2 cm</text>
-                            <text x="115" y="75" fill="#FF4081" font-size="12">4.4 cm</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area = Base &times; Height</div>
-                    <div class="sol-step">Area = 2 &times; 4.4</div>
-                    <div class="sol-step"><span class="ans-highlight">Area = 8.8 cm²</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="sol-card">
-                <div class="question-header">2. Find the area of each of the following triangles:</div>
-                <div class="sol-body">
-                    <!-- Subpart (a) -->
-                    <div class="sol-step"><b>(a) Base = 4 cm, Height = 3 cm</b></div>
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 200 120" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <polygon points="30,100 160,100 80,20" fill="none" stroke="#D81B60" stroke-width="2" />
-                            <line x1="80" y1="20" x2="80" y2="100" stroke="#fff" stroke-dasharray="4" stroke-width="1.5" />
-                            <rect x="80" y="90" width="10" height="10" fill="none" stroke="#fff" stroke-width="1" />
-                            <text x="95" y="115" fill="#fff" font-size="12" text-anchor="middle">4 cm</text>
-                            <text x="70" y="60" fill="#FF4081" font-size="12" text-anchor="end">3 cm</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area of triangle = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; Base &times; Height</div>
-                    <div class="sol-step">Area = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; 4 &times; 3</div>
-                    <div class="sol-step">Area = 2 &times; 3</div>
-                    <div class="sol-step"><span class="ans-highlight">Area = 6 cm²</span></div>
-
-                    <!-- Subpart (b) -->
-                    <div class="sol-step" style="margin-top: 25px;"><b>(b) Base = 5 cm, Height = 3.2 cm</b></div>
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 200 130" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <polygon points="30,100 170,100 120,20" fill="none" stroke="#D81B60" stroke-width="2" />
-                            <line x1="30" y1="100" x2="148" y2="43" stroke="#fff" stroke-dasharray="4" stroke-width="1.5" />
-                            <path d="M 143 51 L 151 55 L 155 47" fill="none" stroke="#fff" stroke-width="1" />
-                            <text x="155" y="32" fill="#fff" font-size="12">5 cm</text>
-                            <text x="75" y="65" fill="#FF4081" font-size="12">3.2 cm</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area of triangle = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; Base &times; Height</div>
-                    <div class="sol-step">Area = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; 5 &times; 3.2</div>
-                    <div class="sol-step">Area = 5 &times; 1.6</div>
-                    <div class="sol-step"><span class="ans-highlight">Area = 8 cm²</span></div>
-
-                    <!-- Subpart (c) -->
-                    <div class="sol-step" style="margin-top: 25px;"><b>(c) Right-angled triangle (Base = 3 cm, Height = 4 cm)</b></div>
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 180 120" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <polygon points="40,95 150,95 40,20" fill="none" stroke="#D81B60" stroke-width="2" />
-                            <rect x="40" y="85" width="10" height="10" fill="none" stroke="#fff" stroke-width="1" />
-                            <text x="95" y="112" fill="#fff" font-size="12" text-anchor="middle">3 cm</text>
-                            <text x="25" y="60" fill="#FF4081" font-size="12">4 cm</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area of triangle = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; Base &times; Height</div>
-                    <div class="sol-step">Area = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; 3 &times; 4</div>
-                    <div class="sol-step">Area = 3 &times; 2</div>
-                    <div class="sol-step"><span class="ans-highlight">Area = 6 cm²</span></div>
-
-                    <!-- Subpart (d) -->
-                    <div class="sol-step" style="margin-top: 25px;"><b>(d) Obtuse-angled triangle (Base = 3 cm, Height = 2 cm)</b></div>
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 220 120" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <polygon points="70,95 170,95 30,30" fill="none" stroke="#D81B60" stroke-width="2" />
-                            <line x1="30" y1="30" x2="30" y2="95" stroke="#fff" stroke-dasharray="4" stroke-width="1.5" />
-                            <line x1="30" y1="95" x2="70" y2="95" stroke="#888" stroke-dasharray="3" stroke-width="1" />
-                            <rect x="30" y="85" width="10" height="10" fill="none" stroke="#fff" stroke-width="1" />
-                            <text x="120" y="112" fill="#fff" font-size="12" text-anchor="middle">3 cm</text>
-                            <text x="15" y="65" fill="#FF4081" font-size="12">2 cm</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area of triangle = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; Base &times; Height</div>
-                    <div class="sol-step">Area = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; 3 &times; 2</div>
-                    <div class="sol-step">Area = 3 &times; 1</div>
-                    <div class="sol-step"><span class="ans-highlight">Area = 3 cm²</span></div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. Find the missing values:</div>
-                <div class="sol-body">
-                    <table class="math-table">
-                        <thead>
-                            <tr>
-                                <th>S.No.</th>
-                                <th>Base</th>
-                                <th>Height</th>
-                                <th>Area of Parallelogram</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>a.</td>
-                                <td>20 cm</td>
-                                <td><span class="missing-val">12.3 cm</span></td>
-                                <td>246 cm²</td>
-                            </tr>
-                            <tr>
-                                <td>b.</td>
-                                <td><span class="missing-val">10.3 cm</span></td>
-                                <td>15 cm</td>
-                                <td>154.5 cm²</td>
-                            </tr>
-                            <tr>
-                                <td>c.</td>
-                                <td><span class="missing-val">5.8 cm</span></td>
-                                <td>8.4 cm</td>
-                                <td>48.72 cm²</td>
-                            </tr>
-                            <tr>
-                                <td>d.</td>
-                                <td>15.6 cm</td>
-                                <td><span class="missing-val">1.05 cm</span></td>
-                                <td>16.38 cm²</td>
-                            </tr>
-                        </tbody>
-                    </table>
-
-                    <div class="sol-step"><b>Step-by-Step Solutions:</b></div>
-
-                    <div class="sol-step" style="margin-top: 10px;"><b>(a) Given Base = 20 cm, Area = 246 cm²:</b></div>
-                    <div class="sol-step">Area of Parallelogram = Base &times; Height</div>
-                    <div class="sol-step">246 = 20 &times; Height</div>
-                    <div class="sol-step">Height = <div class="frac"><span class="num">246</span><span class="den">20</span></div> = <span class="ans-highlight">12.3 cm</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(b) Given Height = 15 cm, Area = 154.5 cm²:</b></div>
-                    <div class="sol-step">Area = Base &times; Height</div>
-                    <div class="sol-step">154.5 = Base &times; 15</div>
-                    <div class="sol-step">Base = <div class="frac"><span class="num">154.5</span><span class="den">15</span></div> = <span class="ans-highlight">10.3 cm</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(c) Given Height = 8.4 cm, Area = 48.72 cm²:</b></div>
-                    <div class="sol-step">Area = Base &times; Height</div>
-                    <div class="sol-step">48.72 = Base &times; 8.4</div>
-                    <div class="sol-step">Base = <div class="frac"><span class="num">48.72</span><span class="den">8.4</span></div> = <span class="ans-highlight">5.8 cm</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(d) Given Base = 15.6 cm, Area = 16.38 cm²:</b></div>
-                    <div class="sol-step">Area = Base &times; Height</div>
-                    <div class="sol-step">16.38 = 15.6 &times; Height</div>
-                    <div class="sol-step">Height = <div class="frac"><span class="num">16.38</span><span class="den">15.6</span></div> = <span class="ans-highlight">1.05 cm</span></div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. Find the missing value:</div>
-                <div class="sol-body">
-                    <table class="math-table">
-                        <thead>
-                            <tr>
-                                <th>Base</th>
-                                <th>Height</th>
-                                <th>Area of Triangle</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>15 cm</td>
-                                <td><span class="missing-val">11.6 cm</span></td>
-                                <td>87 cm²</td>
-                            </tr>
-                            <tr>
-                                <td><span class="missing-val">80 mm</span></td>
-                                <td>31.4 mm</td>
-                                <td>1256 mm²</td>
-                            </tr>
-                            <tr>
-                                <td>22 cm</td>
-                                <td><span class="missing-val">15.5 cm</span></td>
-                                <td>170.5 cm²</td>
-                            </tr>
-                        </tbody>
-                    </table>
-
-                    <div class="sol-step"><b>Step-by-Step Solutions:</b></div>
-
-                    <div class="sol-step" style="margin-top: 10px;"><b>(Row 1) Base = 15 cm, Area = 87 cm²:</b></div>
-                    <div class="sol-step">Area of Triangle = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; Base &times; Height</div>
-                    <div class="sol-step">87 = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; 15 &times; Height</div>
-                    <div class="sol-step">Height = <div class="frac"><span class="num">87 &times; 2</span><span class="den">15</span></div> = <div class="frac"><span class="num">174</span><span class="den">15</span></div> = <span class="ans-highlight">11.6 cm</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(Row 2) Height = 31.4 mm, Area = 1256 mm²:</b></div>
-                    <div class="sol-step">Area = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; Base &times; Height</div>
-                    <div class="sol-step">1256 = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; Base &times; 31.4</div>
-                    <div class="sol-step">Base = <div class="frac"><span class="num">1256 &times; 2</span><span class="den">31.4</span></div> = <div class="frac"><span class="num">2512</span><span class="den">31.4</span></div> = <span class="ans-highlight">80 mm</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(Row 3) Base = 22 cm, Area = 170.5 cm²:</b></div>
-                    <div class="sol-step">Area = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; Base &times; Height</div>
-                    <div class="sol-step">170.5 = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; 22 &times; Height</div>
-                    <div class="sol-step">170.5 = 11 &times; Height</div>
-                    <div class="sol-step">Height = <div class="frac"><span class="num">170.5</span><span class="den">11</span></div> = <span class="ans-highlight">15.5 cm</span></div>
-                </div>
-            </div>
-
-            <!-- Question 5 -->
-            <div class="sol-card">
-                <div class="question-header">5. PQRS is a parallelogram (Fig 9.14). QM is the height from Q to SR and QN is the height from Q to PS. If SR = 12 cm and QM = 7.6 cm. Find:<br/>(a) the area of the parallelogram PQRS<br/>(b) QN, if PS = 8 cm</div>
-                <div class="sol-body">
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 260 140" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <!-- Parallelogram PQRS -->
-                            <path d="M 30 30 L 180 30 L 235 110 L 85 110 Z" fill="none" stroke="#D81B60" stroke-width="2.5" />
-                            <!-- Altitude QM perp to SR -->
-                            <line x1="180" y1="30" x2="180" y2="110" stroke="#fff" stroke-dasharray="4" stroke-width="2" />
-                            <!-- Altitude QN perp to PS -->
-                            <line x1="180" y1="30" x2="48" y2="56" stroke="#fff" stroke-dasharray="4" stroke-width="2" />
-                            <!-- Right angle markers -->
-                            <rect x="166" y="96" width="14" height="14" fill="none" stroke="#fff" stroke-width="1.5" />
-                            <path d="M 41 60 L 47 70 L 57 64" fill="none" stroke="#fff" stroke-width="1.5" />
-                            <!-- Labels -->
-                            <text x="20" y="25" fill="#fff" font-size="14" font-weight="bold">P</text>
-                            <text x="185" y="25" fill="#fff" font-size="14" font-weight="bold">Q</text>
-                            <text x="242" y="122" fill="#fff" font-size="14" font-weight="bold">R</text>
-                            <text x="70" y="122" fill="#fff" font-size="14" font-weight="bold">S</text>
-                            <text x="182" y="124" fill="#fff" font-size="13" font-weight="bold">M</text>
-                            <text x="32" y="55" fill="#fff" font-size="13" font-weight="bold">N</text>
-                            <text x="190" y="75" fill="#FF4081" font-size="13" font-weight="bold">7.6 cm</text>
-                        </svg>
-                    </div>
-
-                    <div class="sol-step"><b>(a) Find area of parallelogram PQRS:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Base (SR) = 12 cm, Height (QM) = 7.6 cm</div>
-                    <div class="sol-step">Area = Base &times; Height = SR &times; QM</div>
-                    <div class="sol-step">Area = 12 &times; 7.6</div>
-                    <div class="sol-step"><span class="ans-highlight">Area of PQRS = 91.2 cm²</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(b) Find QN, if PS = 8 cm:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area of parallelogram = Base (PS) &times; Height (QN)</div>
-                    <div class="sol-step">91.2 = 8 &times; QN</div>
-                    <div class="sol-step">QN = <div class="frac"><span class="num">91.2</span><span class="den">8</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">QN = 11.4 cm</span></div>
-                </div>
-            </div>
-
-            <!-- Question 6 -->
-            <div class="sol-card">
-                <div class="question-header">6. DL and BM are the heights on sides AB and AD respectively of parallelogram ABCD (Fig 9.15). If the area of the parallelogram is 1470 cm², AB = 35 cm and AD = 49 cm, find the length of BM and DL.</div>
-                <div class="sol-body">
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 260 140" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <!-- Parallelogram ABCD -->
-                            <path d="M 75 25 L 225 25 L 170 115 L 20 115 Z" fill="none" stroke="#D81B60" stroke-width="2.5" />
-                            <!-- Altitude DL perp to AB -->
-                            <line x1="75" y1="25" x2="75" y2="115" stroke="#fff" stroke-dasharray="4" stroke-width="2" />
-                            <!-- Altitude BM perp to AD -->
-                            <line x1="170" y1="115" x2="43" y2="76" stroke="#fff" stroke-dasharray="4" stroke-width="2" />
-                            <!-- Right angle markers -->
-                            <rect x="75" y="101" width="14" height="14" fill="none" stroke="#fff" stroke-width="1.5" />
-                            <path d="M 37 68 L 47 60 L 54 70" fill="none" stroke="#fff" stroke-width="1.5" />
-                            <!-- Labels -->
-                            <text x="8" y="127" fill="#fff" font-size="14" font-weight="bold">A</text>
-                            <text x="178" y="127" fill="#fff" font-size="14" font-weight="bold">B</text>
-                            <text x="233" y="25" fill="#fff" font-size="14" font-weight="bold">C</text>
-                            <text x="65" y="20" fill="#fff" font-size="14" font-weight="bold">D</text>
-                            <text x="72" y="131" fill="#fff" font-size="13" font-weight="bold">L</text>
-                            <text x="28" y="81" fill="#fff" font-size="13" font-weight="bold">M</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area of parallelogram ABCD = 1470 cm²</div>
-                    <div class="sol-step">Base (AB) = 35 cm, Base (AD) = 49 cm</div>
-                    <div class="sol-step">Area = AB &times; DL</div>
-                    <div class="sol-step">1470 = 35 &times; DL</div>
-                    <div class="sol-step">DL = <div class="frac"><span class="num">1470</span><span class="den">35</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">DL = 42 cm</span></div>
-                    <div class="sol-step" style="margin-top: 10px;">Area = AD &times; BM</div>
-                    <div class="sol-step">1470 = 49 &times; BM</div>
-                    <div class="sol-step">BM = <div class="frac"><span class="num">1470</span><span class="den">49</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">BM = 30 cm</span></div>
-                </div>
-            </div>
-
-            <!-- Question 7 -->
-            <div class="sol-card">
-                <div class="question-header">7. Δ ABC is right angled at A (Fig 9.16). AD is perpendicular to BC. If AB = 5 cm, BC = 13 cm and AC = 12 cm, Find the area of ABC. Also find the length of AD.</div>
-                <div class="sol-body">
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 220 130" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <polygon points="40,100 180,100 40,30" fill="none" stroke="#D81B60" stroke-width="2.5" />
-                            <rect x="40" y="90" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.5" />
-                            <line x1="40" y1="100" x2="105" y2="60" stroke="#fff" stroke-dasharray="4" stroke-width="1.5" />
-                            <path d="M 98 64 L 102 70 L 108 66" fill="none" stroke="#fff" stroke-width="1" />
-                            <text x="25" y="112" fill="#fff" font-size="13" font-weight="bold">B</text>
-                            <text x="185" y="112" fill="#fff" font-size="13" font-weight="bold">C</text>
-                            <text x="30" y="25" fill="#fff" font-size="13" font-weight="bold">A</text>
-                            <text x="112" y="55" fill="#fff" font-size="13" font-weight="bold">D</text>
-                            <text x="15" y="68" fill="#FF4081" font-size="12">5 cm</text>
-                            <text x="115" y="90" fill="#FF4081" font-size="12">12 cm</text>
-                            <text x="115" y="118" fill="#fff" font-size="12">13 cm</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">In right angled triangle ABC (at A):</div>
-                    <div class="sol-step">Base (AB) = 5 cm, Height (AC) = 12 cm</div>
-                    <div class="sol-step">Area of triangle ABC = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; AB &times; AC</div>
-                    <div class="sol-step">Area = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; 5 &times; 12 = 5 &times; 6</div>
-                    <div class="sol-step"><span class="ans-highlight">Area of Δ ABC = 30 cm²</span></div>
-                    <div class="sol-step" style="margin-top: 15px;">Now taking BC as base (BC = 13 cm) and AD as height:</div>
-                    <div class="sol-step">Area = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; BC &times; AD</div>
-                    <div class="sol-step">30 = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; 13 &times; AD</div>
-                    <div class="sol-step">AD = <div class="frac"><span class="num">30 &times; 2</span><span class="den">13</span></div> = <div class="frac"><span class="num">60</span><span class="den">13</span></div> cm</div>
-                    <div class="sol-step"><span class="ans-highlight">Length of AD = <div class="frac"><span class="num">60</span><span class="den">13</span></div> cm (or 4<div class="frac"><span class="num">8</span><span class="den">13</span></div> cm)</span></div>
-                </div>
-            </div>
-
-            <!-- Question 8 -->
-            <div class="sol-card">
-                <div class="question-header">8. Δ ABC is isosceles with AB = AC = 7.5 cm and BC = 9 cm (Fig 9.17). The height AD from A to BC, is 6 cm. Find the area of Δ ABC. What will be the height from C to AB i.e., CE?</div>
-                <div class="sol-body">
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 220 140" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <polygon points="40,110 180,110 110,20" fill="none" stroke="#D81B60" stroke-width="2.5" />
-                            <line x1="110" y1="20" x2="110" y2="110" stroke="#fff" stroke-dasharray="4" stroke-width="1.5" />
-                            <line x1="180" y1="110" x2="72" y2="61" stroke="#fff" stroke-dasharray="4" stroke-width="1.5" />
-                            <rect x="110" y="100" width="10" height="10" fill="none" stroke="#fff" stroke-width="1" />
-                            <path d="M 77 65 L 83 71 L 89 65" fill="none" stroke="#fff" stroke-width="1" />
-                            <text x="105" y="15" fill="#fff" font-size="13" font-weight="bold">A</text>
-                            <text x="25" y="122" fill="#fff" font-size="13" font-weight="bold">B</text>
-                            <text x="185" y="122" fill="#fff" font-size="13" font-weight="bold">C</text>
-                            <text x="112" y="124" fill="#fff" font-size="13" font-weight="bold">D</text>
-                            <text x="58" y="60" fill="#fff" font-size="13" font-weight="bold">E</text>
-                            <text x="120" y="65" fill="#FF4081" font-size="12">6 cm</text>
-                            <text x="110" y="132" fill="#fff" font-size="12">9 cm</text>
-                            <text x="55" y="45" fill="#FF4081" font-size="12">7.5 cm</text>
-                            <text x="150" y="45" fill="#FF4081" font-size="12">7.5 cm</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Base (BC) = 9 cm, Height (AD) = 6 cm</div>
-                    <div class="sol-step">Area of triangle ABC = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; BC &times; AD</div>
-                    <div class="sol-step">Area = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; 9 &times; 6 = 9 &times; 3</div>
-                    <div class="sol-step"><span class="ans-highlight">Area of Δ ABC = 27 cm²</span></div>
-                    <div class="sol-step" style="margin-top: 15px;">Now taking AB as base (AB = 7.5 cm) and CE as height:</div>
-                    <div class="sol-step">Area = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; AB &times; CE</div>
-                    <div class="sol-step">27 = <div class="frac"><span class="num">1</span><span class="den">2</span></div> &times; 7.5 &times; CE</div>
-                    <div class="sol-step">CE = <div class="frac"><span class="num">27 &times; 2</span><span class="den">7.5</span></div> = <div class="frac"><span class="num">54</span><span class="den">7.5</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Height CE = 7.2 cm</span></div>
-                </div>
-            </div>
-        </div>
-        `,
-"ex9-2": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #D81B60; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #D81B60; font-weight: bold; line-height: 1.6; text-align: justify; border-bottom: 1px solid rgba(255,255,255,0.05); }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; }
-            .ans-highlight { color: #FF4081; font-weight: bold; }
-            .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px; line-height: 1.1; }
-            .frac .num { border-bottom: 1.5px solid #fff; padding: 0 3px; display: block; font-size: 0.9em; }
-            .frac .den { display: block; padding: 0 3px; font-size: 0.9em; }
-            .sol-body b, .subpart-title { color: #D81B60; font-weight: bold; }
-            .diagram-container { background: #1a1a2e; padding: 15px 10px; border-radius: 12px; margin: 15px 0; border: 1px solid rgba(216, 27, 96, 0.4); display: flex; justify-content: center; align-items: center; text-align: center; width: 100%; box-sizing: border-box; overflow-x: auto; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. Find the circumference of the circles with the following radius: (Take &pi; = <div class="frac"><span class="num">22</span><span class="den">7</span></div>)</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(a) r = 14 cm</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Circumference = 2 &times; &pi; &times; r</div>
-                    <div class="sol-step">= 2 &times; <div class="frac"><span class="num">22</span><span class="den">7</span></div> &times; 14</div>
-                    <div class="sol-step">= 2 &times; 22 &times; 2</div>
-                    <div class="sol-step"><span class="ans-highlight">Circumference = 88 cm</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(b) r = 28 mm</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Circumference = 2 &times; &pi; &times; r</div>
-                    <div class="sol-step">= 2 &times; <div class="frac"><span class="num">22</span><span class="den">7</span></div> &times; 28</div>
-                    <div class="sol-step">= 2 &times; 22 &times; 4</div>
-                    <div class="sol-step"><span class="ans-highlight">Circumference = 176 mm</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(c) r = 21 cm</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Circumference = 2 &times; &pi; &times; r</div>
-                    <div class="sol-step">= 2 &times; <div class="frac"><span class="num">22</span><span class="den">7</span></div> &times; 21</div>
-                    <div class="sol-step">= 2 &times; 22 &times; 3</div>
-                    <div class="sol-step"><span class="ans-highlight">Circumference = 132 cm</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="sol-card">
-                <div class="question-header">2. Find the area of the following circles; given that:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(a) radius = 14 mm (Take &pi; = <div class="frac"><span class="num">22</span><span class="den">7</span></div>)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area = &pi; &times; r²</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">22</span><span class="den">7</span></div> &times; 14 &times; 14</div>
-                    <div class="sol-step">= 22 &times; 2 &times; 14</div>
-                    <div class="sol-step"><span class="ans-highlight">Area = 616 mm²</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(b) diameter = 49 m</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Radius (r) = <div class="frac"><span class="num">49</span><span class="den">2</span></div> m</div>
-                    <div class="sol-step">Area = &pi; &times; r²</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">22</span><span class="den">7</span></div> &times; <div class="frac"><span class="num">49</span><span class="den">2</span></div> &times; <div class="frac"><span class="num">49</span><span class="den">2</span></div></div>
-                    <div class="sol-step">= <div class="frac"><span class="num">11 &times; 7 &times; 49</span><span class="den">2</span></div> = <div class="frac"><span class="num">3773</span><span class="den">2</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Area = 1886.5 m²</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(c) radius = 5 cm</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area = &pi; &times; r²</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">22</span><span class="den">7</span></div> &times; 5 &times; 5</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">550</span><span class="den">7</span></div> cm²</div>
-                    <div class="sol-step"><span class="ans-highlight">Area = 78<div class="frac"><span class="num">4</span><span class="den">7</span></div> cm² (or 78.57 cm²)</span></div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. If the circumference of a circular sheet is 154 m, find its radius. Also find the area of the sheet. (Take &pi; = <div class="frac"><span class="num">22</span><span class="den">7</span></div>)</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Circumference = 154 m</div>
-                    <div class="sol-step">2 &times; &pi; &times; r = 154</div>
-                    <div class="sol-step">2 &times; <div class="frac"><span class="num">22</span><span class="den">7</span></div> &times; r = 154</div>
-                    <div class="sol-step">r = <div class="frac"><span class="num">154 &times; 7</span><span class="den">44</span></div> = <div class="frac"><span class="num">49</span><span class="den">2</span></div> = 24.5 m</div>
-                    <div class="sol-step"><span class="ans-highlight">Radius = 24.5 m</span></div>
-                    <div class="sol-step" style="margin-top: 15px;">Now, Area of sheet = &pi; &times; r²</div>
-                    <div class="sol-step">Area = <div class="frac"><span class="num">22</span><span class="den">7</span></div> &times; <div class="frac"><span class="num">49</span><span class="den">2</span></div> &times; <div class="frac"><span class="num">49</span><span class="den">2</span></div></div>
-                    <div class="sol-step">= <div class="frac"><span class="num">3773</span><span class="den">2</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Area = 1886.5 m²</span></div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. A gardener wants to fence a circular garden of diameter 21 m. Find the length of the rope he needs to purchase, if he makes 2 rounds of fence. Also find the costs of the rope, if it cost Rs 4 per meter. (Take &pi; = <div class="frac"><span class="num">22</span><span class="den">7</span></div>)</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Diameter (d) = 21 m &rArr; Radius (r) = <div class="frac"><span class="num">21</span><span class="den">2</span></div> m</div>
-                    <div class="sol-step">Length of rope for 1 round = Circumference = 2 &times; &pi; &times; r</div>
-                    <div class="sol-step">= 2 &times; <div class="frac"><span class="num">22</span><span class="den">7</span></div> &times; <div class="frac"><span class="num">21</span><span class="den">2</span></div> = 22 &times; 3 = 66 m</div>
-                    <div class="sol-step">Length of rope for 2 rounds = 2 &times; 66 m = <span class="ans-highlight">132 m</span></div>
-                    <div class="sol-step">Cost of 1 m rope = ₹ 4</div>
-                    <div class="sol-step">Total cost of rope = 132 &times; 4</div>
-                    <div class="sol-step"><span class="ans-highlight">Total Cost = ₹ 528</span></div>
-                </div>
-            </div>
-
-            <!-- Question 5 -->
-            <div class="sol-card">
-                <div class="question-header">5. From a circular sheet of radius 4 cm, a circle of radius 3 cm is removed. Find the area of the remaining sheet. (Take &pi; = 3.14)</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Outer radius (R) = 4 cm, Inner radius (r) = 3 cm</div>
-                    <div class="sol-step">Area of outer sheet = &pi; &times; R² = 3.14 &times; 4² = 3.14 &times; 16 = 50.24 cm²</div>
-                    <div class="sol-step">Area of removed circle = &pi; &times; r² = 3.14 &times; 3² = 3.14 &times; 9 = 28.26 cm²</div>
-                    <div class="sol-step">Area of remaining sheet = 50.24 - 28.26</div>
-                    <div class="sol-step"><span class="ans-highlight">Remaining Area = 21.98 cm²</span></div>
-                </div>
-            </div>
-
-            <!-- Question 6 -->
-            <div class="sol-card">
-                <div class="question-header">6. Sara wants to put a lace on the edge of a circular table cover of diameter 1.5 m. Find the length of the lace required and also find its cost if one meter of the lace costs Rs 15. (Take &pi; = 3.14)</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Diameter of table cover = 1.5 m</div>
-                    <div class="sol-step">Length of lace = Circumference = &pi; &times; d</div>
-                    <div class="sol-step">= 3.14 &times; 1.5 = <span class="ans-highlight">4.71 m</span></div>
-                    <div class="sol-step">Cost of 1 m lace = ₹ 15</div>
-                    <div class="sol-step">Total cost of lace = 4.71 &times; 15</div>
-                    <div class="sol-step"><span class="ans-highlight">Total Cost = ₹ 70.65</span></div>
-                </div>
-            </div>
-
-            <!-- Question 7 -->
-            <div class="sol-card">
-                <div class="question-header">7. Find the perimeter of the adjoining figure, which is a semicircle including its diameter.</div>
-                <div class="sol-body">
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 200 120" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <path d="M 30 80 A 70 70 0 0 1 170 80 Z" fill="none" stroke="#D81B60" stroke-width="2.5" />
-                            <line x1="30" y1="80" x2="170" y2="80" stroke="#fff" stroke-width="2" />
-                            <text x="100" y="100" fill="#fff" font-size="13" text-anchor="middle">10 cm</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Diameter (d) = 10 cm &rArr; Radius (r) = 5 cm</div>
-                    <div class="sol-step">Length of curved boundary = &pi; &times; r = 3.14 &times; 5 = 15.7 cm</div>
-                    <div class="sol-step">Perimeter of figure = Curved boundary + Diameter</div>
-                    <div class="sol-step">= 15.7 + 10</div>
-                    <div class="sol-step"><span class="ans-highlight">Perimeter = 25.7 cm</span></div>
-                </div>
-            </div>
-
-            <!-- Question 8 -->
-            <div class="sol-card">
-                <div class="question-header">8. Find the cost of polishing a circular table-top of diameter 1.6 m, if the rate of polishing is Rs 15/m². (Take &pi; = 3.14)</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Diameter = 1.6 m &rArr; Radius (r) = 0.8 m</div>
-                    <div class="sol-step">Area of table-top = &pi; &times; r²</div>
-                    <div class="sol-step">= 3.14 &times; 0.8 &times; 0.8 = 2.0096 m²</div>
-                    <div class="sol-step">Rate of polishing = ₹ 15 / m²</div>
-                    <div class="sol-step">Total Cost = 2.0096 &times; 15</div>
-                    <div class="sol-step"><span class="ans-highlight">Total Cost = ₹ 30.14 (approx ₹ 30.144)</span></div>
-                </div>
-            </div>
-
-            <!-- Question 9 -->
-            <div class="sol-card">
-                <div class="question-header">9. Atul took a wire of length 44 cm and bent it into the shape of a circle. Find the radius of that circle. Also find its area. If the same wire is bent into the shape of a square, what will be the length of each of its sides? Which figure encloses more area, the circle or the square? (Take &pi; = <div class="frac"><span class="num">22</span><span class="den">7</span></div>)</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><b>For Circle:</b></div>
-                    <div class="sol-step">Circumference = Length of wire = 44 cm</div>
-                    <div class="sol-step">2 &times; <div class="frac"><span class="num">22</span><span class="den">7</span></div> &times; r = 44 &rArr; r = 7 cm</div>
-                    <div class="sol-step">Area of circle = &pi; &times; r² = <div class="frac"><span class="num">22</span><span class="den">7</span></div> &times; 7 &times; 7 = <span class="ans-highlight">154 cm²</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>For Square:</b></div>
-                    <div class="sol-step">Perimeter of square = 44 cm</div>
-                    <div class="sol-step">4 &times; Side = 44 &rArr; Side = <span class="ans-highlight">11 cm</span></div>
-                    <div class="sol-step">Area of square = Side &times; Side = 11 &times; 11 = <span class="ans-highlight">121 cm²</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;">Since 154 cm² &gt; 121 cm², the <span class="ans-highlight">circle encloses more area</span>.</div>
-                </div>
-            </div>
-
-            <!-- Question 10 -->
-            <div class="sol-card">
-                <div class="question-header">10. From a circular card sheet of radius 14 cm, two circles of radius 3.5 cm and a rectangle of length 3 cm and breadth 1cm are removed (as shown in the adjoining figure). Find the area of the remaining sheet. (Take &pi; = <div class="frac"><span class="num">22</span><span class="den">7</span></div>)</div>
-                <div class="sol-body">
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 160 160" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <circle cx="80" cy="80" r="70" fill="none" stroke="#D81B60" stroke-width="2.5" />
-                            <circle cx="55" cy="60" r="14" fill="none" stroke="#fff" stroke-width="1.5" />
-                            <circle cx="105" cy="60" r="14" fill="none" stroke="#fff" stroke-width="1.5" />
-                            <rect x="65" y="100" width="30" height="12" fill="none" stroke="#fff" stroke-width="1.5" />
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area of total sheet = &pi; &times; R² = <div class="frac"><span class="num">22</span><span class="den">7</span></div> &times; 14 &times; 14 = 616 cm²</div>
-                    <div class="sol-step">Area of 2 small circles = 2 &times; (<div class="frac"><span class="num">22</span><span class="den">7</span></div> &times; 3.5 &times; 3.5) = 2 &times; 38.5 = 77 cm²</div>
-                    <div class="sol-step">Area of rectangle = 3 &times; 1 = 3 cm²</div>
-                    <div class="sol-step">Total area removed = 77 + 3 = 80 cm²</div>
-                    <div class="sol-step">Area of remaining sheet = 616 - 80</div>
-                    <div class="sol-step"><span class="ans-highlight">Remaining Area = 536 cm²</span></div>
-                </div>
-            </div>
-
-            <!-- Question 11 -->
-            <div class="sol-card">
-                <div class="question-header">11. A circle of radius 2 cm is cut out from a square piece of an aluminium sheet of side 6cm. What is the area of the left over aluminium sheet? (Take &pi; = 3.14)</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area of square aluminium sheet = Side² = 6 &times; 6 = 36 cm²</div>
-                    <div class="sol-step">Area of circle cut out = &pi; &times; r² = 3.14 &times; 2 &times; 2 = 12.56 cm²</div>
-                    <div class="sol-step">Area of left over sheet = 36 - 12.56</div>
-                    <div class="sol-step"><span class="ans-highlight">Left over Area = 23.44 cm²</span></div>
-                </div>
-            </div>
-
-            <!-- Question 12 -->
-            <div class="sol-card">
-                <div class="question-header">12. The circumference of a circle is 31.4 cm. Find the radius and the area of the circle? (Take &pi; = 3.14)</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Circumference = 31.4 cm</div>
-                    <div class="sol-step">2 &times; 3.14 &times; r = 31.4</div>
-                    <div class="sol-step">6.28 &times; r = 31.4 &rArr; r = <div class="frac"><span class="num">31.4</span><span class="den">6.28</span></div> = 5 cm</div>
-                    <div class="sol-step"><span class="ans-highlight">Radius = 5 cm</span></div>
-                    <div class="sol-step" style="margin-top: 15px;">Area of circle = &pi; &times; r² = 3.14 &times; 5 &times; 5</div>
-                    <div class="sol-step"><span class="ans-highlight">Area = 78.5 cm²</span></div>
-                </div>
-            </div>
-
-            <!-- Question 13 -->
-            <div class="sol-card">
-                <div class="question-header">13. A circular flower bed is surrounded by a path 4 m wide. The diameter of the flower bed is 66 m. What is the area of this path? (Take &pi; = 3.14)</div>
-                <div class="sol-body">
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 180 180" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <circle cx="90" cy="90" r="75" fill="none" stroke="#D81B60" stroke-width="2" />
-                            <circle cx="90" cy="90" r="55" fill="none" stroke="#fff" stroke-width="2" />
-                            <line x1="35" y1="90" x2="145" y2="90" stroke="#fff" stroke-dasharray="3" stroke-width="1.5" />
-                            <text x="90" y="85" fill="#fff" font-size="12" text-anchor="middle">66 m</text>
-                            <text x="160" y="95" fill="#FF4081" font-size="11">4 m</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Inner diameter = 66 m &rArr; Inner radius (r) = 33 m</div>
-                    <div class="sol-step">Outer radius (R) = 33 + 4 = 37 m</div>
-                    <div class="sol-step">Area of path = Outer Area - Inner Area</div>
-                    <div class="sol-step">= &pi; &times; (R² - r²) = 3.14 &times; (37² - 33²)</div>
-                    <div class="sol-step">= 3.14 &times; (1369 - 1089) = 3.14 &times; 280</div>
-                    <div class="sol-step"><span class="ans-highlight">Area of Path = 879.2 m²</span></div>
-                </div>
-            </div>
-
-            <!-- Question 14 -->
-            <div class="sol-card">
-                <div class="question-header">14. A circular flower garden has an area of 314 m². A sprinkler at the centre of the garden can cover an area that has a radius of 12 m. Will the sprinkler water the entire garden? (Take &pi; = 3.14)</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Area of garden = 314 m²</div>
-                    <div class="sol-step">Radius covered by sprinkler = 12 m</div>
-                    <div class="sol-step">Area covered by sprinkler = &pi; &times; r² = 3.14 &times; 12 &times; 12</div>
-                    <div class="sol-step">= 3.14 &times; 144 = <span class="ans-highlight">452.16 m²</span></div>
-                    <div class="sol-step">Since 452.16 m² &gt; 314 m², the sprinkler covers more area than the garden.</div>
-                    <div class="sol-step"><span class="ans-highlight">Answer: Yes, the sprinkler will water the entire garden.</span></div>
-                </div>
-            </div>
-
-            <!-- Question 15 -->
-            <div class="sol-card">
-                <div class="question-header">15. Find the circumference of the inner and the outer circles, shown in the adjoining figure? (Take &pi; = 3.14)</div>
-                <div class="sol-body">
-                    <div class="diagram-container">
-                        <svg viewBox="0 0 180 180" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-                            <circle cx="90" cy="90" r="75" fill="none" stroke="#D81B60" stroke-width="2" />
-                            <circle cx="90" cy="90" r="40" fill="none" stroke="#fff" stroke-width="2" />
-                            <line x1="90" y1="90" x2="165" y2="90" stroke="#fff" stroke-width="1.5" />
-                            <text x="125" y="85" fill="#fff" font-size="11">19 m</text>
-                            <text x="145" y="105" fill="#FF4081" font-size="11">10 m</text>
-                        </svg>
-                    </div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Outer radius (R) = 19 m</div>
-                    <div class="sol-step">Inner radius (r) = 19 - 10 = 9 m</div>
-                    <div class="sol-step"><b>Outer Circumference:</b></div>
-                    <div class="sol-step">= 2 &times; &pi; &times; R = 2 &times; 3.14 &times; 19 = <span class="ans-highlight">119.32 m</span></div>
-                    <div class="sol-step" style="margin-top: 15px;"><b>Inner Circumference:</b></div>
-                    <div class="sol-step">= 2 &times; &pi; &times; r = 2 &times; 3.14 &times; 9 = <span class="ans-highlight">56.52 m</span></div>
-                </div>
-            </div>
-
-            <!-- Question 16 -->
-            <div class="sol-card">
-                <div class="question-header">16. How many times a wheel of radius 28 cm must rotate to go 352 m? (Take &pi; = <div class="frac"><span class="num">22</span><span class="den">7</span></div>)</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Radius of wheel (r) = 28 cm</div>
-                    <div class="sol-step">Total distance = 352 m = 352 &times; 100 = 35200 cm</div>
-                    <div class="sol-step">Distance covered in 1 rotation = Circumference = 2 &times; &pi; &times; r</div>
-                    <div class="sol-step">= 2 &times; <div class="frac"><span class="num">22</span><span class="den">7</span></div> &times; 28 = 2 &times; 22 &times; 4 = 176 cm</div>
-                    <div class="sol-step">Number of rotations = <div class="frac"><span class="num">Total Distance</span><span class="den">Circumference</span></div></div>
-                    <div class="sol-step">= <div class="frac"><span class="num">35200</span><span class="den">176</span></div> = <span class="ans-highlight">200 rotations</span></div>
-                </div>
-            </div>
-
-            <!-- Question 17 -->
-            <div class="sol-card">
-                <div class="question-header">17. The minute hand of a circular clock is 15 cm long. How far does the tip of the minute hand move in 1 hour. (Take &pi; = 3.14)</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Length of minute hand (r) = 15 cm</div>
-                    <div class="sol-step">In 1 hour, tip of minute hand completes 1 full circle</div>
-                    <div class="sol-step">Distance moved = Circumference = 2 &times; &pi; &times; r</div>
-                    <div class="sol-step">= 2 &times; 3.14 &times; 15 = 30 &times; 3.14</div>
-                    <div class="sol-step"><span class="ans-highlight">Distance = 94.2 cm</span></div>
-                </div>
-            </div>
-        </div>
-        `
-  },
-  examples: [],
-  mcqs: [
+  "formulas": [
     {
-      id: "c7g9-mcq-1",
-      question: "What is the formula for the area of a parallelogram?",
-      options: ["Base × Height", "1/2 × Base × Height", "Side × Side", "2 × (Base + Height)"],
-      correctAnswer: "a",
-      explanation: "Area of a parallelogram is calculated by multiplying its base by its perpendicular height."
+      "name": "Area of Parallelogram",
+      "formula": "Base × Height"
     },
     {
-      id: "c7g9-mcq-2",
-      question: "What is the formula for the area of a triangle?",
-      options: ["Base × Height", "1/2 × Base × Height", "2 × Base × Height", "Base + Height"],
-      correctAnswer: "b",
-      explanation: "Area of a triangle is half of the product of its base and perpendicular height."
+      "name": "Area of Triangle",
+      "formula": "1/2 × Base × Height"
     },
     {
-      id: "c7g9-mcq-3",
-      question: "The circumference of a circle with radius r is given by:",
-      options: ["πr²", "2πr", "πd/2", "2πr²"],
-      correctAnswer: "b",
-      explanation: "Circumference of a circle equals 2 × π × r (or π × d)."
+      "name": "Circumference of Circle",
+      "formula": "2 × π × r"
     },
     {
-      id: "c7g9-mcq-4",
-      question: "What is the area of a circle with radius 7 cm? (Take π = 22/7)",
-      options: ["44 cm²", "154 cm²", "77 cm²", "88 cm²"],
-      correctAnswer: "b",
-      explanation: "Area = πr² = (22/7) × 7 × 7 = 154 cm²."
-    },
-    {
-      id: "c7g9-mcq-5",
-      question: "What is the area of a parallelogram with base 7 cm and height 4 cm?",
-      options: ["28 cm²", "14 cm²", "11 cm²", "56 cm²"],
-      correctAnswer: "a",
-      explanation: "Area = Base × Height = 7 × 4 = 28 cm²."
-    },
-    {
-      id: "c7g9-mcq-6",
-      question: "What is the area of a triangle with base 4 cm and height 3 cm?",
-      options: ["12 cm²", "6 cm²", "7 cm²", "24 cm²"],
-      correctAnswer: "b",
-      explanation: "Area = 1/2 × Base × Height = 1/2 × 4 × 3 = 6 cm²."
-    },
-    {
-      id: "c7g9-mcq-7",
-      question: "If the circumference of a circle is 154 m, what is its radius? (Take π = 22/7)",
-      options: ["14 m", "24.5 m", "49 m", "35 m"],
-      correctAnswer: "b",
-      explanation: "2πr = 154 ⇒ r = (154 × 7) / (2 × 22) = 24.5 m."
-    },
-    {
-      id: "c7g9-mcq-8",
-      question: "What is the area of a right-angled triangle with sides 5 cm, 12 cm, and hypotenuse 13 cm?",
-      options: ["30 cm²", "60 cm²", "65 cm²", "15.5 cm²"],
-      correctAnswer: "a",
-      explanation: "Area = 1/2 × base × height = 1/2 × 5 × 12 = 30 cm²."
-    },
-    {
-      id: "c7g9-mcq-9",
-      question: "If radius of a circle is 5 cm, what is its area? (Take π = 3.14)",
-      options: ["31.4 cm²", "78.5 cm²", "15.7 cm²", "100 cm²"],
-      correctAnswer: "b",
-      explanation: "Area = πr² = 3.14 × 5 × 5 = 78.5 cm²."
-    },
-    {
-      id: "c7g9-mcq-10",
-      question: "The distance around a circular region is known as its:",
-      options: ["Area", "Diameter", "Circumference", "Radius"],
-      correctAnswer: "c",
-      explanation: "The perimeter or boundary length of a circle is called its circumference."
+      "name": "Area of Circle",
+      "formula": "π × r²"
     }
   ],
-  summary: [],
+  "crux": [],
+  "exercises": [
+    {
+      "id": "ex9-1",
+      "name": "Exercise 9.1",
+      "questions": []
+    },
+    {
+      "id": "ex9-2",
+      "name": "Exercise 9.2",
+      "questions": []
+    }
+  ],
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FF5C8D; color: #FFC2D4; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FF5C8D; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FF5C8D; padding-right: 9px; color: #FFC2D4; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FF5C8D; font-weight: 700; color: #FFC2D4; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 92, 141, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF5C8D; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FF5C8D !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 92, 141, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF5C8D !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC2D4; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFC2D4 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FF5C8D !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 92, 141, 0.15); border: 1px solid #FF5C8D; color: #FFC2D4; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 92, 141, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 92, 141, 0.2); color: #FFC2D4; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFC2D4; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFC2D4; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FF5C8D; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Area of a Parallelogram</div><div class=\"th\">Any side can be taken as the base. The height is the perpendicular distance to that base from the opposite side.</div><div><span class=\"prop-chip\">Area = Base × Height</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Area of a Triangle</div><div class=\"th\">The area of a triangle is half the area of a parallelogram with the same base and height.</div><div><span class=\"prop-chip\">Area = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × Base × Height</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Circle</div><div class=\"th\">The distance around a circle is called its <span class=\"lb\">circumference</span>. Here r is the radius and d is the diameter.</div><div class=\"th m\">d = 2r</div><div><span class=\"prop-chip\">Circumference = 2πr = πd</span></div><div><span class=\"prop-chip\">Area = πr<sup>2</sup></span></div><div class=\"th\">The value of π is taken as <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> or 3.14.</div></div>\n</div>",
+  "htmlExercises": {
+    "ex9-1": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FF5C8D; color: #FFC2D4; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FF5C8D; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FF5C8D; padding-right: 9px; color: #FFC2D4; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FF5C8D; font-weight: 700; color: #FFC2D4; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 92, 141, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF5C8D; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FF5C8D !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 92, 141, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF5C8D !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC2D4; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFC2D4 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FF5C8D !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 92, 141, 0.15); border: 1px solid #FF5C8D; color: #FFC2D4; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 92, 141, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 92, 141, 0.2); color: #FFC2D4; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFC2D4; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFC2D4; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FF5C8D; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Find the area of each of the following parallelograms:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) Base = 7 cm, Height = 4 cm</div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 158\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"30,128 226,128 270,16 74,16\" fill=\"rgba(255, 92, 141, 0.14)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"74\" y1=\"16\" x2=\"74\" y2=\"128\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M84 128 L84 118 L74 118\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"108\" y=\"76.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFC2D4\">4 cm</text><text x=\"128\" y=\"149.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">7 cm</text></svg><div class=\"diagram-caption\">Parallelogram</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Base = 7 cm</div><div>Height = 4 cm</div><div class=\"why\">Area of parallelogram = Base × Height</div><div>Area = 7 × 4</div><div>= 28 cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">28 cm<sup>2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) Base = 5 cm, Height = 3 cm</div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 148\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"43,118 213,118 257,16 87,16\" fill=\"rgba(255, 92, 141, 0.14)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"87\" y1=\"16\" x2=\"87\" y2=\"118\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M97 118 L97 108 L87 108\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"121\" y=\"71.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFC2D4\">3 cm</text><text x=\"128\" y=\"139.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">5 cm</text></svg><div class=\"diagram-caption\">Parallelogram</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Base = 5 cm</div><div>Height = 3 cm</div><div class=\"why\">Area of parallelogram = Base × Height</div><div>Area = 5 × 3</div><div>= 15 cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">15 cm<sup>2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) Base = 2.5 cm, Height = 3.5 cm</div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 165\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"87.5,135 172.5,135 212.5,16 127.5,16\" fill=\"rgba(255, 92, 141, 0.14)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"127.5\" y1=\"16\" x2=\"127.5\" y2=\"135\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M137.5 135 L137.5 125 L127.5 125\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"161.5\" y=\"80.2\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFC2D4\">3.5 cm</text><text x=\"130\" y=\"156.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">2.5 cm</text></svg><div class=\"diagram-caption\">Parallelogram</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Base = 2.5 cm</div><div>Height = 3.5 cm</div><div class=\"why\">Area of parallelogram = Base × Height</div><div>Area = 2.5 × 3.5</div><div>= 8.75 cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">8.75 cm<sup>2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) Base = 5 cm, Height = 4.8 cm</div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 173.94616805549748\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"102.3,153.9 261.1,153.9 197.7,18 38.9,18\" fill=\"rgba(255, 92, 141, 0.14)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"102.3\" y1=\"153.9\" x2=\"232.8\" y2=\"93.1\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M229 84.9 L220.8 88.7 L224.6 96.9\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"158.2\" y=\"108.3\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFC2D4\">4.8 cm</text><text x=\"253\" y=\"79.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">5 cm</text></svg><div class=\"diagram-caption\">Base 5 cm is the slanting side</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Base = 5 cm</div><div>Height = 4.8 cm</div><div class=\"why\">Area of parallelogram = Base × Height</div><div>Area = 5 × 4.8</div><div>= 24 cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">24 cm<sup>2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(e) Base = 2 cm, Height = 4.4 cm</div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 116.78462024097664\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"67.6,96.8 246.3,96.8 232.4,18 53.7,18\" fill=\"rgba(255, 92, 141, 0.14)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"67.6\" y1=\"96.8\" x2=\"240.9\" y2=\"66.2\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M239.4 57.4 L230.5 58.9 L232.1 67.8\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"151.6\" y=\"71.5\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFC2D4\">4.4 cm</text><text x=\"265\" y=\"57.6\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">2 cm</text></svg><div class=\"diagram-caption\">Base 2 cm is the slanting side</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Base = 2 cm</div><div>Height = 4.4 cm</div><div class=\"why\">Area of parallelogram = Base × Height</div><div>Area = 2 × 4.4</div><div>= 8.8 cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">8.8 cm<sup>2</sup></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Find the area of each of the following triangles:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) Base = 4 cm, Height = 3 cm</div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 156\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"74,130 226,130 131,16\" fill=\"rgba(255, 92, 141, 0.14)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"131\" y1=\"16\" x2=\"131\" y2=\"130\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M141 130 L141 120 L131 120\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"157\" y=\"96.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFC2D4\">3 cm</text><text x=\"150\" y=\"151.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">4 cm</text></svg><div class=\"diagram-caption\">Base 4 cm, height 3 cm</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Base = 4 cm</div><div>Height = 3 cm</div><div class=\"why\">Area of triangle = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × Base × Height</div><div>Area = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 4 × 3</div><div>= 2 × 3</div><div>= 6 cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">6 cm<sup>2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) Base = 5 cm, Height = 3.2 cm</div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 182\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"120.4,15.4 80,168 215.8,168\" fill=\"rgba(255, 92, 141, 0.14)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"80\" y1=\"168\" x2=\"177.7\" y2=\"106.9\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M172.4 98.5 L163.9 103.8 L169.2 112.2\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"149.9\" y=\"156.6\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFC2D4\">3.2 cm</text><text x=\"194.2\" y=\"82.6\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">5 cm</text></svg><div class=\"diagram-caption\">Base 5 cm, height 3.2 cm</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Base = 5 cm</div><div>Height = 3.2 cm</div><div class=\"why\">Area of triangle = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × Base × Height</div><div>Area = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 5 × 3.2</div><div>= 5 × 1.6</div><div>= 8 cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">8 cm<sup>2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) Right-angled triangle (Base = 3 cm, Height = 4 cm)</div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 180\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"96,154 204,154 96,10\" fill=\"rgba(255, 92, 141, 0.14)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M106 154 L106 144 L96 144\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"70\" y=\"86.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">4 cm</text><text x=\"150\" y=\"175.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">3 cm</text></svg><div class=\"diagram-caption\">Right-angled triangle</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Base = 3 cm</div><div>Height = 4 cm</div><div class=\"why\">Area of triangle = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × Base × Height</div><div>Area = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 3 × 4</div><div>= 3 × 2</div><div>= 6 cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">6 cm<sup>2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) Obtuse-angled triangle (Base = 3 cm, Height = 2 cm)</div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"70,20 125.2,112 263.2,112\" fill=\"rgba(255, 92, 141, 0.14)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"70\" y1=\"20\" x2=\"70\" y2=\"112\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"112\" x2=\"125.2\" y2=\"112\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M80 112 L80 102 L70 102\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"43\" y=\"70.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFC2D4\">2 cm</text><text x=\"194.2\" y=\"133.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">3 cm</text></svg><div class=\"diagram-caption\">Obtuse-angled triangle</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Base = 3 cm</div><div>Height = 2 cm</div><div class=\"why\">Area of triangle = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × Base × Height</div><div>Area = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 3 × 2</div><div>= 3 × 1</div><div>= 3 cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3 cm<sup>2</sup></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Find the missing values:</div><div class=\"tw\"><table class=\"dt \" style=\"font-size:13.5px\"><tr><th>S.No.</th><th>Base</th><th>Height</th><th>Area of Parallelogram</th></tr><tr><td>a.</td><td>20 cm</td><td>?</td><td>246 cm<sup>2</sup></td></tr><tr><td>b.</td><td>?</td><td>15 cm</td><td>154.5 cm<sup>2</sup></td></tr><tr><td>c.</td><td>?</td><td>8.4 cm</td><td>48.72 cm<sup>2</sup></td></tr><tr><td>d.</td><td>15.6 cm</td><td>?</td><td>16.38 cm<sup>2</sup></td></tr></table></div><div class=\"sub-item first\"><div class=\"sub-q\">(a) Base = 20 cm, Area = 246 cm<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Area of parallelogram = Base × Height</div><div>246 = 20 × Height</div><div>Height = <span class=\"frac\"><span class=\"num\">246</span><span class=\"den\">20</span></span></div><div>= 12.3 cm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Height = 12.3 cm</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) Height = 15 cm, Area = 154.5 cm<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Area of parallelogram = Base × Height</div><div>154.5 = Base × 15</div><div>Base = <span class=\"frac\"><span class=\"num\">154.5</span><span class=\"den\">15</span></span></div><div>= 10.3 cm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Base = 10.3 cm</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) Height = 8.4 cm, Area = 48.72 cm<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Area of parallelogram = Base × Height</div><div>48.72 = Base × 8.4</div><div>Base = <span class=\"frac\"><span class=\"num\">48.72</span><span class=\"den\">8.4</span></span></div><div>= 5.8 cm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Base = 5.8 cm</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) Base = 15.6 cm, Area = 16.38 cm<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Area of parallelogram = Base × Height</div><div>16.38 = 15.6 × Height</div><div>Height = <span class=\"frac\"><span class=\"num\">16.38</span><span class=\"den\">15.6</span></span></div><div>= 1.05 cm</div><div class=\"why\">The completed table is:</div><div class=\"tw\"><table class=\"dt \" style=\"font-size:13.5px\"><tr><th>S.No.</th><th>Base</th><th>Height</th><th>Area</th></tr><tr><td>a.</td><td>20 cm</td><td>12.3 cm</td><td>246 cm<sup>2</sup></td></tr><tr><td>b.</td><td>10.3 cm</td><td>15 cm</td><td>154.5 cm<sup>2</sup></td></tr><tr><td>c.</td><td>5.8 cm</td><td>8.4 cm</td><td>48.72 cm<sup>2</sup></td></tr><tr><td>d.</td><td>15.6 cm</td><td>1.05 cm</td><td>16.38 cm<sup>2</sup></td></tr></table></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Height = 1.05 cm</span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Find the missing value:</div><div class=\"tw\"><table class=\"dt \" style=\"font-size:13.5px\"><tr><th>Base</th><th>Height</th><th>Area of Triangle</th></tr><tr><td>15 cm</td><td>?</td><td>87 cm<sup>2</sup></td></tr><tr><td>?</td><td>31.4 mm</td><td>1256 mm<sup>2</sup></td></tr><tr><td>22 cm</td><td>?</td><td>170.5 cm<sup>2</sup></td></tr></table></div><div class=\"sub-item first\"><div class=\"sub-q\">(Row 1) Base = 15 cm, Area = 87 cm<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Area of triangle = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × Base × Height</div><div>87 = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 15 × Height</div><div>Height = <span class=\"frac\"><span class=\"num\">87 × 2</span><span class=\"den\">15</span></span></div><div>= <span class=\"frac\"><span class=\"num\">174</span><span class=\"den\">15</span></span></div><div>= 11.6 cm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Height = 11.6 cm</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(Row 2) Height = 31.4 mm, <span class=\"nb\">Area = 1256 mm<sup>2</sup></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Area of triangle = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × Base × Height</div><div>1256 = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × Base × 31.4</div><div>Base = <span class=\"frac\"><span class=\"num\">1256 × 2</span><span class=\"den\">31.4</span></span></div><div>= <span class=\"frac\"><span class=\"num\">2512</span><span class=\"den\">31.4</span></span></div><div>= 80 mm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Base = 80 mm</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(Row 3) Base = 22 cm, Area = 170.5 cm<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Area of triangle = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × Base × Height</div><div>170.5 = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 22 × Height</div><div>170.5 = 11 × Height</div><div>Height = <span class=\"frac\"><span class=\"num\">170.5</span><span class=\"den\">11</span></span></div><div>= 15.5 cm</div><div class=\"why\">The completed table is:</div><div class=\"tw\"><table class=\"dt \" style=\"font-size:13.5px\"><tr><th>Base</th><th>Height</th><th>Area of Triangle</th></tr><tr><td>15 cm</td><td>11.6 cm</td><td>87 cm<sup>2</sup></td></tr><tr><td>80 mm</td><td>31.4 mm</td><td>1256 mm<sup>2</sup></td></tr><tr><td>22 cm</td><td>15.5 cm</td><td>170.5 cm<sup>2</sup></td></tr></table></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Height = 15.5 cm</span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">PQRS is a parallelogram <span class=\"nb\">(Fig 9.14).</span> QM is the height from Q to SR and QN is the height from Q to PS. If SR = 12 cm and <span class=\"nb\">QM = 7.6 cm.</span> Find:</div><div class=\"diagram-card\"><svg viewBox=\"0 0 310 176\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"24.8,22.6 222.8,22.6 264,148 66,148\" fill=\"rgba(255, 92, 141, 0.14)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"222.8\" y1=\"22.6\" x2=\"222.8\" y2=\"148\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"222.8\" y1=\"22.6\" x2=\"44.1\" y2=\"81.3\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M222.8 138 L212.8 138 L212.8 148\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M47.2 90.8 L56.7 87.7 L53.6 78.2\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"13.8\" y=\"21.7\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">P</text><text x=\"233.8\" y=\"21.7\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">Q</text><text x=\"275\" y=\"161.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">R</text><text x=\"55\" y=\"161.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">S</text><text x=\"222.8\" y=\"168.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">M</text><text x=\"31.1\" y=\"86.4\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">N</text><text x=\"190.8\" y=\"102.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFC2D4\">7.6 cm</text></svg><div class=\"diagram-caption\">Fig 9.14</div></div><div class=\"sub-item first\"><div class=\"sub-q\">(a) the area of the parallelogram PQRS</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Base <span class=\"nb\">(SR)</span> = 12 cm</div><div>Height <span class=\"nb\">(QM)</span> = 7.6 cm</div><div class=\"why\">Area of parallelogram = Base × Height</div><div>Area = SR × QM</div><div>= 12 × 7.6</div><div>= 91.2 cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">91.2 cm<sup>2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) QN, if PS = 8 cm</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Taking PS as the base and QN as the height:</div><div>Area = PS × QN</div><div>91.2 = 8 × QN</div><div>QN = <span class=\"frac\"><span class=\"num\">91.2</span><span class=\"den\">8</span></span></div><div>= 11.4 cm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">QN = 11.4 cm</span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">DL and BM are the heights on sides AB and AD respectively of parallelogram ABCD <span class=\"nb\">(Fig 9.15).</span> If the area of the parallelogram is 1470 cm<sup>2</sup>, AB = 35 cm and AD = 49 cm, find the length of BM and DL.</div><div class=\"diagram-card\"><svg viewBox=\"0 0 310 178\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"56,152 168,152 248.8,17.6 136.8,17.6\" fill=\"rgba(255, 92, 141, 0.14)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"136.8\" y1=\"17.6\" x2=\"136.8\" y2=\"152\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"168\" y1=\"152\" x2=\"85.7\" y2=\"102.6\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M146.8 152 L146.8 142 L136.8 142\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M94.3 107.7 L99.4 99.1 L90.9 94\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"46\" y=\"166.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">A</text><text x=\"179\" y=\"166.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">B</text><text x=\"260.8\" y=\"20.7\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">C</text><text x=\"126.8\" y=\"16.7\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">D</text><text x=\"136.8\" y=\"172.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">L</text><text x=\"71.7\" y=\"105.6\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">M</text></svg><div class=\"diagram-caption\">Fig 9.15</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Area of parallelogram ABCD = 1470 cm<sup>2</sup></div><div>AB = 35 cm</div><div>AD = 49 cm</div><div class=\"sec\">Length of DL</div><div class=\"why\">Taking AB as the base and DL as the height:</div><div>Area = AB × DL</div><div>1470 = 35 × DL</div><div>DL = <span class=\"frac\"><span class=\"num\">1470</span><span class=\"den\">35</span></span></div><div>= 42 cm</div><div class=\"sec\">Length of BM</div><div class=\"why\">Taking AD as the base and BM as the height:</div><div>Area = AD × BM</div><div>1470 = 49 × BM</div><div>BM = <span class=\"frac\"><span class=\"num\">1470</span><span class=\"den\">49</span></span></div><div>= 30 cm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">BM = 30 cm,</span> <span class=\"nb\">DL = 42 cm</span></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">Δ ABC is right angled at A <span class=\"nb\">(Fig 9.16).</span> AD is perpendicular to BC. If <span class=\"nb\">AB = 5 cm,</span> <span class=\"nb\">BC = 13 cm</span> and <span class=\"nb\">AC = 12 cm,</span> Find the area of ABC. Also find the length of AD.</div><div class=\"diagram-card\"><svg viewBox=\"0 0 310 132\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"72.6,22.9 38,106 272,106\" fill=\"rgba(255, 92, 141, 0.14)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"72.6\" y1=\"22.9\" x2=\"72.6\" y2=\"106\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M82.6 106 L82.6 96 L72.6 96\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M68.8 32.2 L78 36 L81.8 26.8\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"72.6\" y=\"17\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">A</text><text x=\"27\" y=\"117.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">B</text><text x=\"284\" y=\"117.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">C</text><text x=\"72.6\" y=\"126.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">D</text><text x=\"36\" y=\"66.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">5 cm</text><text x=\"178.1\" y=\"55.3\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">12 cm</text><text x=\"165\" y=\"125.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">13 cm</text></svg><div class=\"diagram-caption\">Fig 9.16</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>AB = 5 cm</div><div>AC = 12 cm</div><div>BC = 13 cm</div><div class=\"sec\">Area of Δ ABC</div><div class=\"why\">Δ ABC is right angled at A, so AB is the base and AC is the height.</div><div>Area = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × AB × AC</div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 5 × 12</div><div>= 5 × 6</div><div>= 30 cm<sup>2</sup></div><div class=\"sec\">Length of AD</div><div class=\"why\">Taking BC as the base and AD as the height:</div><div>Area = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × BC × AD</div><div>30 = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 13 × AD</div><div>AD = <span class=\"frac\"><span class=\"num\">30 × 2</span><span class=\"den\">13</span></span></div><div>= <span class=\"frac\"><span class=\"num\">60</span><span class=\"den\">13</span></span> cm</div><div>= <span class=\"nb\">4<span class=\"frac\"><span class=\"num\">8</span><span class=\"den\">13</span></span></span> cm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Area = 30 cm<sup>2</sup>, <span class=\"nb\">AD = <span class=\"frac\"><span class=\"num\">60</span><span class=\"den\">13</span></span> cm</span> <span class=\"nb\">(or <span class=\"nb\">4<span class=\"frac\"><span class=\"num\">8</span><span class=\"den\">13</span></span></span> cm)</span></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 8:</div><div class=\"q-text\">Δ ABC is isosceles with AB = AC = 7.5 cm and BC = 9 cm <span class=\"nb\">(Fig 9.17).</span> The height AD from A to BC, is 6 cm. Find the area of Δ ABC. What will be the height from C to AB i.e., CE?</div><div class=\"diagram-card\"><svg viewBox=\"0 0 310 180\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"155,20 56,152 254,152\" fill=\"rgba(255, 92, 141, 0.14)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"155\" y1=\"20\" x2=\"155\" y2=\"152\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"254\" y1=\"152\" x2=\"127.3\" y2=\"57\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M165 152 L165 142 L155 142\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M121.9 64.2 L129.1 69.6 L134.5 62.4\" fill=\"none\" stroke=\"#FFC2D4\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"155\" y=\"14.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">A</text><text x=\"45\" y=\"163.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">B</text><text x=\"266\" y=\"163.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">C</text><text x=\"155\" y=\"173.1\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">D</text><text x=\"115.3\" y=\"58\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#FFFFFF\">E</text><text x=\"180\" y=\"122.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFC2D4\">6 cm</text><text x=\"64\" y=\"104.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">7.5 cm</text><text x=\"246\" y=\"92.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">7.5 cm</text><text x=\"212\" y=\"172.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">9 cm</text></svg><div class=\"diagram-caption\">Fig 9.17</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>AB = AC = 7.5 cm</div><div>BC = 9 cm</div><div>AD = 6 cm</div><div class=\"sec\">Area of Δ ABC</div><div class=\"why\">Taking BC as the base and AD as the height:</div><div>Area = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × BC × AD</div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 9 × 6</div><div>= 9 × 3</div><div>= 27 cm<sup>2</sup></div><div class=\"sec\">Height CE</div><div class=\"why\">Taking AB as the base and CE as the height:</div><div>Area = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × AB × CE</div><div>27 = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 7.5 × CE</div><div>CE = <span class=\"frac\"><span class=\"num\">27 × 2</span><span class=\"den\">7.5</span></span></div><div>= <span class=\"frac\"><span class=\"num\">54</span><span class=\"den\">7.5</span></span></div><div>= 7.2 cm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Area = 27 cm<sup>2</sup>,</span> <span class=\"nb\">CE = 7.2 cm</span></span></div></div></div>\n</div>",
+    "ex9-2": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FF5C8D; color: #FFC2D4; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FF5C8D; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FF5C8D; padding-right: 9px; color: #FFC2D4; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FF5C8D; font-weight: 700; color: #FFC2D4; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 92, 141, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF5C8D; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FF5C8D !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 92, 141, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF5C8D !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC2D4; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFC2D4 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FF5C8D !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 92, 141, 0.15); border: 1px solid #FF5C8D; color: #FFC2D4; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 92, 141, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 92, 141, 0.2); color: #FFC2D4; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFC2D4; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFC2D4; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FF5C8D; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Find the circumference of the circles with the following radius: <span class=\"nb\">(Take π = <span class=\"nb\"><span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span>)</span></span></div><div class=\"sub-item first\"><div class=\"sub-q\">(a) r = 14 cm</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Radius (r) = 14 cm</div><div class=\"why\">Circumference = 2πr</div><div>Circumference = 2 × <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> × 14</div><div>= 2 × 22 × 2</div><div>= 88 cm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">88 cm</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) r = 28 mm</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Radius (r) = 28 mm</div><div class=\"why\">Circumference = 2πr</div><div>Circumference = 2 × <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> × 28</div><div>= 2 × 22 × 4</div><div>= 176 mm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">176 mm</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) r = 21 cm</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Radius (r) = 21 cm</div><div class=\"why\">Circumference = 2πr</div><div>Circumference = 2 × <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> × 21</div><div>= 2 × 22 × 3</div><div>= 132 cm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">132 cm</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Find the area of the following circles; given that:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) radius = 14 mm <span class=\"nb\">(Take π = <span class=\"nb\"><span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span>)</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Radius (r) = 14 mm</div><div class=\"why\">Area = πr<sup>2</sup></div><div>Area = <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> × 14 × 14</div><div>= 22 × 2 × 14</div><div>= 616 mm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">616 mm<sup>2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) diameter = 49 m</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Diameter = 49 m</div><div>Radius (r) = <span class=\"frac\"><span class=\"num\">49</span><span class=\"den\">2</span></span> m</div><div class=\"why\">Area = πr<sup>2</sup>. Taking π = <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span>:</div><div>Area = <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> × <span class=\"frac\"><span class=\"num\">49</span><span class=\"den\">2</span></span> × <span class=\"frac\"><span class=\"num\">49</span><span class=\"den\">2</span></span></div><div>= <span class=\"frac\"><span class=\"num\">11 × 7 × 49</span><span class=\"den\">2</span></span></div><div>= <span class=\"frac\"><span class=\"num\">3773</span><span class=\"den\">2</span></span></div><div>= 1886.5 m<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1886.5 m<sup>2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) radius = 5 cm</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Radius (r) = 5 cm</div><div class=\"why\">Area = πr<sup>2</sup>. Taking π = <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span>:</div><div>Area = <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> × 5 × 5</div><div>= <span class=\"frac\"><span class=\"num\">550</span><span class=\"den\">7</span></span></div><div>= <span class=\"nb\">78<span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">7</span></span></span> cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">78<span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">7</span></span></span> cm<sup>2</sup> <span class=\"nb\">(or 78.57 cm<sup>2</sup>)</span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">If the circumference of a circular sheet is 154 m, find its radius. Also find the area of the sheet. <span class=\"nb\">(Take π = <span class=\"nb\"><span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span>)</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Circumference = 154 m</div><div class=\"sec\">Radius</div><div class=\"why\">Circumference = 2πr</div><div>2 × <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> × r = 154</div><div>r = <span class=\"frac\"><span class=\"num\">154 × 7</span><span class=\"den\">44</span></span></div><div>= <span class=\"frac\"><span class=\"num\">49</span><span class=\"den\">2</span></span></div><div>= 24.5 m</div><div class=\"sec\">Area</div><div class=\"why\">Area = πr<sup>2</sup></div><div>Area = <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> × <span class=\"frac\"><span class=\"num\">49</span><span class=\"den\">2</span></span> × <span class=\"frac\"><span class=\"num\">49</span><span class=\"den\">2</span></span></div><div>= <span class=\"frac\"><span class=\"num\">3773</span><span class=\"den\">2</span></span></div><div>= 1886.5 m<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Radius = 24.5 m,</span> <span class=\"nb\">Area = 1886.5 m<sup>2</sup></span></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">A gardener wants to fence a circular garden of diameter 21 m. Find the length of the rope he needs to purchase, if he makes 2 rounds of fence. Also find the cost of the rope, if it costs ₹ 4 per metre. <span class=\"nb\">(Take π = <span class=\"nb\"><span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span>)</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Diameter (d) = 21 m</div><div>Radius (r) = <span class=\"frac\"><span class=\"num\">21</span><span class=\"den\">2</span></span> m</div><div>Cost of 1 m rope = ₹ 4</div><div class=\"why\">Length of rope for 1 round = Circumference = 2πr</div><div>Length for 1 round = 2 × <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> × <span class=\"frac\"><span class=\"num\">21</span><span class=\"den\">2</span></span></div><div>= 22 × 3</div><div>= 66 m</div><div class=\"why\">Length of rope for 2 rounds:</div><div>2 × 66 = 132 m</div><div class=\"why\">Total cost = Length × Cost of 1 m</div><div>Total cost = 132 × 4</div><div>= ₹ 528</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Length of rope = 132 m,</span> <span class=\"nb\">Cost = ₹ 528</span></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">From a circular sheet of radius 4 cm, a circle of radius 3 cm is removed. Find the area of the remaining sheet. <span class=\"nb\"><span class=\"nb\">(Take π = 3.14)</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Outer radius (R) = 4 cm</div><div>Inner radius (r) = 3 cm</div><div class=\"why\">Area of the outer sheet = πR<sup>2</sup></div><div>Area = 3.14 × 4 × 4</div><div>= 3.14 × 16</div><div>= 50.24 cm<sup>2</sup></div><div class=\"why\">Area of the removed circle = πr<sup>2</sup></div><div>Area = 3.14 × 3 × 3</div><div>= 3.14 × 9</div><div>= 28.26 cm<sup>2</sup></div><div class=\"why\">Area of the remaining sheet:</div><div>50.24 − 28.26</div><div>= 21.98 cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">21.98 cm<sup>2</sup></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">Sara wants to put a lace on the edge of a circular table cover of diameter 1.5 m. Find the length of the lace required and also find its cost if one metre of the lace costs ₹ 15. <span class=\"nb\"><span class=\"nb\">(Take π = 3.14)</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Diameter (d) = 1.5 m</div><div>Cost of 1 m lace = ₹ 15</div><div class=\"why\">Length of lace = Circumference = πd</div><div>Length of lace = 3.14 × 1.5</div><div>= 4.71 m</div><div class=\"why\">Total cost = Length × Cost of 1 m</div><div>Total cost = 4.71 × 15</div><div>= ₹ 70.65</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Length of lace = 4.71 m,</span> <span class=\"nb\">Cost = ₹ 70.65</span></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">Find the perimeter of the adjoining figure, which is a semicircle including its diameter.</div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 142\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M60 112 A90 90 0 0 1 240 112 Z\" fill=\"rgba(255, 92, 141, 0.14)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"150\" y=\"134.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">10 cm</text></svg><div class=\"diagram-caption\">Semicircle with its diameter</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Diameter (d) = 10 cm</div><div>Radius (r) = 5 cm</div><div class=\"why\">Length of the curved boundary = πr. Taking π = 3.14:</div><div>Curved boundary = 3.14 × 5</div><div>= 15.7 cm</div><div class=\"why\">Perimeter = Curved boundary + Diameter</div><div>Perimeter = 15.7 + 10</div><div>= 25.7 cm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">25.7 cm</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 8:</div><div class=\"q-text\">Find the cost of polishing a circular table-top of diameter 1.6 m, if the rate of polishing is ₹ 15/m<sup>2</sup>. <span class=\"nb\"><span class=\"nb\">(Take π = 3.14)</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Diameter = 1.6 m</div><div>Radius (r) = 0.8 m</div><div>Rate of polishing = ₹ 15 per m<sup>2</sup></div><div class=\"why\">Area of the table-top = πr<sup>2</sup></div><div>Area = 3.14 × 0.8 × 0.8</div><div>= 2.0096 m<sup>2</sup></div><div class=\"why\">Total cost = Area × Rate</div><div>Total cost = 2.0096 × 15</div><div>= ₹ 30.144</div><div class=\"why\">Rounding to the nearest paisa:</div><div>Total cost = ₹ 30.14</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">₹ 30.14 <span class=\"nb\">(approx.)</span></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 9:</div><div class=\"q-text\">Atul took a wire of length 44 cm and bent it into the shape of a circle. Find the radius of that circle. Also find its area. If the same wire is bent into the shape of a square, what will be the length of each of its sides? Which figure encloses more area, the circle or the square? <span class=\"nb\">(Take π = <span class=\"nb\"><span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span>)</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Length of wire = 44 cm</div><div class=\"sec\">Circle</div><div class=\"why\">Circumference = Length of wire</div><div>2 × <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> × r = 44</div><div>r = <span class=\"frac\"><span class=\"num\">44 × 7</span><span class=\"den\">44</span></span></div><div>= 7 cm</div><div class=\"why\">Area of circle = πr<sup>2</sup></div><div>Area = <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> × 7 × 7</div><div>= 154 cm<sup>2</sup></div><div class=\"sec\">Square</div><div class=\"why\">Perimeter of square = Length of wire</div><div>4 × Side = 44</div><div>Side = <span class=\"frac\"><span class=\"num\">44</span><span class=\"den\">4</span></span></div><div>= 11 cm</div><div class=\"why\">Area of square = Side × Side</div><div>Area = 11 × 11</div><div>= 121 cm<sup>2</sup></div><div class=\"sec\">Comparing the areas</div><div>154 cm<sup>2</sup> &gt; 121 cm<sup>2</sup></div><div>So, the circle encloses more area.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Radius = 7 cm,</span> <span class=\"nb\">Area of circle = 154 cm<sup>2</sup>,</span> Side of square = 11 cm. The circle encloses more area.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 10:</div><div class=\"q-text\">From a circular card sheet of radius 14 cm, two circles of radius 3.5 cm and a rectangle of length 3 cm and breadth 1 cm are removed (as shown in the adjoining figure). Find the area of the remaining sheet. <span class=\"nb\">(Take π = <span class=\"nb\"><span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span>)</span></span></div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 196\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"150\" cy=\"98\" rx=\"86.8\" ry=\"86.8\" fill=\"rgba(255, 92, 141, 0.22)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/><ellipse cx=\"118\" cy=\"72\" rx=\"21.7\" ry=\"21.7\" fill=\"#1E1E2E\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/><ellipse cx=\"182\" cy=\"72\" rx=\"21.7\" ry=\"21.7\" fill=\"#1E1E2E\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"140.7,136 159.3,136 159.3,142.2 140.7,142.2\" fill=\"#1E1E2E\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg><div class=\"diagram-caption\">Two circles and a rectangle are removed</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Radius of sheet (R) = 14 cm</div><div>Radius of each small circle (r) = 3.5 cm</div><div>Length of rectangle = 3 cm</div><div>Breadth of rectangle = 1 cm</div><div class=\"why\">Area of the total sheet = πR<sup>2</sup></div><div>Area = <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> × 14 × 14</div><div>= 616 cm<sup>2</sup></div><div class=\"why\">Area of 2 small circles = 2 × πr<sup>2</sup></div><div>Area = 2 × <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> × 3.5 × 3.5</div><div>= 2 × 38.5</div><div>= 77 cm<sup>2</sup></div><div class=\"why\">Area of the rectangle = Length × Breadth</div><div>Area = 3 × 1</div><div>= 3 cm<sup>2</sup></div><div class=\"why\">Total area removed:</div><div>77 + 3 = 80 cm<sup>2</sup></div><div class=\"why\">Area of the remaining sheet:</div><div>616 − 80</div><div>= 536 cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">536 cm<sup>2</sup></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 11:</div><div class=\"q-text\">A circle of radius 2 cm is cut out from a square piece of an aluminium sheet of side 6 cm. What is the area of the left over aluminium sheet? <span class=\"nb\"><span class=\"nb\">(Take π = 3.14)</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Side of square = 6 cm</div><div>Radius of circle (r) = 2 cm</div><div class=\"why\">Area of the square sheet = Side × Side</div><div>Area = 6 × 6</div><div>= 36 cm<sup>2</sup></div><div class=\"why\">Area of the circle cut out = πr<sup>2</sup></div><div>Area = 3.14 × 2 × 2</div><div>= 12.56 cm<sup>2</sup></div><div class=\"why\">Area of the left over sheet:</div><div>36 − 12.56</div><div>= 23.44 cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">23.44 cm<sup>2</sup></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 12:</div><div class=\"q-text\">The circumference of a circle is 31.4 cm. Find the radius and the area of the circle? <span class=\"nb\"><span class=\"nb\">(Take π = 3.14)</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Circumference = 31.4 cm</div><div class=\"sec\">Radius</div><div class=\"why\">Circumference = 2πr</div><div>2 × 3.14 × r = 31.4</div><div>6.28 × r = 31.4</div><div>r = <span class=\"frac\"><span class=\"num\">31.4</span><span class=\"den\">6.28</span></span></div><div>= 5 cm</div><div class=\"sec\">Area</div><div class=\"why\">Area = πr<sup>2</sup></div><div>Area = 3.14 × 5 × 5</div><div>= 78.5 cm<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Radius = 5 cm,</span> <span class=\"nb\">Area = 78.5 cm<sup>2</sup></span></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 13:</div><div class=\"q-text\">A circular flower bed is surrounded by a path 4 m wide. The diameter of the flower bed is 66 m. What is the area of this path? <span class=\"nb\"><span class=\"nb\">(Take π = 3.14)</span></span></div><div class=\"diagram-card\"><svg viewBox=\"0 0 310 190\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"134\" cy=\"95\" rx=\"85.1\" ry=\"85.1\" fill=\"rgba(255, 92, 141, 0.4)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/><ellipse cx=\"134\" cy=\"95\" rx=\"75.9\" ry=\"75.9\" fill=\"#1E1E2E\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.1\" y1=\"95\" x2=\"207.9\" y2=\"95\" stroke=\"#CBD5E1\" stroke-width=\"1.3\"/><path d=\"M65.5 92.4 L60.1 95 L65.5 97.6 M202.5 97.6 L207.9 95 L202.5 92.4\" fill=\"none\" stroke=\"#CBD5E1\" stroke-width=\"1.3\"/><text x=\"134\" y=\"87.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">66 m</text><line x1=\"214.5\" y1=\"95\" x2=\"250\" y2=\"95\" stroke=\"#FFC2D4\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"270\" y=\"99.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">4 m</text></svg><div class=\"diagram-caption\">Flower bed and path</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Inner diameter = 66 m</div><div>Inner radius (r) = 33 m</div><div>Width of path = 4 m</div><div>Outer radius (R) = 33 + 4</div><div>= 37 m</div><div class=\"why\">Area of path = πR<sup>2</sup> − πr<sup>2</sup> = π(R<sup>2</sup> − r<sup>2</sup>)</div><div>Area = 3.14 × (37<sup>2</sup> − 33<sup>2</sup>)</div><div>= 3.14 × <span class=\"nb\">(1369 − 1089)</span></div><div>= 3.14 × 280</div><div>= 879.2 m<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">879.2 m<sup>2</sup></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 14:</div><div class=\"q-text\">A circular flower garden has an area of <span class=\"nb\">314 m<sup>2</sup>.</span> A sprinkler at the centre of the garden can cover an area that has a radius of 12 m. Will the sprinkler water the entire garden? <span class=\"nb\"><span class=\"nb\">(Take π = 3.14)</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Area of garden = 314 m<sup>2</sup></div><div>Radius covered by sprinkler (r) = 12 m</div><div class=\"why\">Area covered by the sprinkler = πr<sup>2</sup></div><div>Area = 3.14 × 12 × 12</div><div>= 3.14 × 144</div><div>= 452.16 m<sup>2</sup></div><div class=\"why\">Comparing the two areas:</div><div>452.16 m<sup>2</sup> &gt; 314 m<sup>2</sup></div><div>So, the sprinkler covers more area than the garden.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Yes, the sprinkler will water the entire garden.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 15:</div><div class=\"q-text\">Find the circumference of the inner and the outer circles, shown in the adjoining figure? <span class=\"nb\"><span class=\"nb\">(Take π = 3.14)</span></span></div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 190\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"150\" cy=\"95\" rx=\"83.6\" ry=\"83.6\" fill=\"rgba(255, 92, 141, 0.22)\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/><ellipse cx=\"150\" cy=\"95\" rx=\"39.6\" ry=\"39.6\" fill=\"#1E1E2E\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"95\" r=\"3.2\" fill=\"#FFC2D4\" stroke=\"#1E1E2E\" stroke-width=\"1.2\"/><line x1=\"150\" y1=\"95\" x2=\"114.7\" y2=\"19.2\" stroke=\"#FFC2D4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"144\" y=\"40.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFC2D4\">19 m</text><line x1=\"189.6\" y1=\"95\" x2=\"233.6\" y2=\"95\" stroke=\"#CBD5E1\" stroke-width=\"1.3\"/><path d=\"M195 92.4 L189.6 95 L195 97.6 M228.2 97.6 L233.6 95 L228.2 92.4\" fill=\"none\" stroke=\"#CBD5E1\" stroke-width=\"1.3\"/><text x=\"211.6\" y=\"87.7\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#FFFFFF\">10 m</text></svg><div class=\"diagram-caption\">Inner and outer circles</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Outer radius (R) = 19 m</div><div>Inner radius (r) = 19 − 10</div><div>= 9 m</div><div class=\"sec\">Outer circle</div><div class=\"why\">Circumference = 2πR</div><div>Circumference = 2 × 3.14 × 19</div><div>= 119.32 m</div><div class=\"sec\">Inner circle</div><div class=\"why\">Circumference = 2πr</div><div>Circumference = 2 × 3.14 × 9</div><div>= 56.52 m</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Inner circle = 56.52 m,</span> <span class=\"nb\">Outer circle = 119.32 m</span></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 16:</div><div class=\"q-text\">How many times a wheel of radius 28 cm must rotate to go 352 m? <span class=\"nb\">(Take π = <span class=\"nb\"><span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span>)</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Radius of wheel (r) = 28 cm</div><div>Total distance = 352 m</div><div class=\"why\">1 m = 100 cm</div><div>Total distance = 352 × 100</div><div>= 35200 cm</div><div class=\"why\">Distance covered in 1 rotation = Circumference = 2πr</div><div>Circumference = 2 × <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span> × 28</div><div>= 2 × 22 × 4</div><div>= 176 cm</div><div class=\"why\">Number of rotations = <span class=\"frac\"><span class=\"num\">Total distance</span><span class=\"den\">Circumference</span></span></div><div>Number of rotations = <span class=\"frac\"><span class=\"num\">35200</span><span class=\"den\">176</span></span></div><div>= 200</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">200 rotations</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 17:</div><div class=\"q-text\">The minute hand of a circular clock is 15 cm long. How far does the tip of the minute hand move in 1 hour. <span class=\"nb\"><span class=\"nb\">(Take π = 3.14)</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Length of minute hand (r) = 15 cm</div><div class=\"why\">In 1 hour, the tip of the minute hand completes 1 full circle. So, the distance moved is the circumference.</div><div class=\"why\">Circumference = 2πr</div><div>Distance = 2 × 3.14 × 15</div><div>= 30 × 3.14</div><div>= 94.2 cm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">94.2 cm</span></div></div></div>\n</div>"
+  },
+  "examples": [],
+  "mcqs": [
+    {
+      "id": "c7g9-mcq-1",
+      "question": "What is the formula for the area of a parallelogram?",
+      "options": [
+        "A):   Base × Height",
+        "B):   1/2 × Base × Height",
+        "C):   Side × Side",
+        "D):   2 × (Base + Height)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Area of a parallelogram is calculated by multiplying its base by its perpendicular height."
+    },
+    {
+      "id": "c7g9-mcq-2",
+      "question": "What is the formula for the area of a triangle?",
+      "options": [
+        "A):   Base × Height",
+        "B):   1/2 × Base × Height",
+        "C):   2 × Base × Height",
+        "D):   Base + Height"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Area of a triangle is half of the product of its base and perpendicular height."
+    },
+    {
+      "id": "c7g9-mcq-3",
+      "question": "The circumference of a circle with radius r is given by:",
+      "options": [
+        "A):   πr²",
+        "B):   2πr",
+        "C):   πd/2",
+        "D):   2πr²"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Circumference of a circle equals 2 × π × r (or π × d)."
+    },
+    {
+      "id": "c7g9-mcq-4",
+      "question": "What is the area of a circle with radius 7 cm? (Take π = 22/7)",
+      "options": [
+        "A):   44 cm²",
+        "B):   154 cm²",
+        "C):   77 cm²",
+        "D):   88 cm²"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Area = πr² = (22/7) × 7 × 7 = 154 cm²."
+    },
+    {
+      "id": "c7g9-mcq-5",
+      "question": "What is the area of a parallelogram with base 7 cm and height 4 cm?",
+      "options": [
+        "A):   28 cm²",
+        "B):   14 cm²",
+        "C):   11 cm²",
+        "D):   56 cm²"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Area = Base × Height = 7 × 4 = 28 cm²."
+    },
+    {
+      "id": "c7g9-mcq-6",
+      "question": "What is the area of a triangle with base 4 cm and height 3 cm?",
+      "options": [
+        "A):   12 cm²",
+        "B):   6 cm²",
+        "C):   7 cm²",
+        "D):   24 cm²"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Area = 1/2 × Base × Height = 1/2 × 4 × 3 = 6 cm²."
+    },
+    {
+      "id": "c7g9-mcq-7",
+      "question": "If the circumference of a circle is 154 m, what is its radius? (Take π = 22/7)",
+      "options": [
+        "A):   14 m",
+        "B):   24.5 m",
+        "C):   49 m",
+        "D):   35 m"
+      ],
+      "correctAnswer": "B",
+      "explanation": "2πr = 154 ⇒ r = (154 × 7) / (2 × 22) = 24.5 m."
+    },
+    {
+      "id": "c7g9-mcq-8",
+      "question": "What is the area of a right-angled triangle with sides 5 cm, 12 cm, and hypotenuse 13 cm?",
+      "options": [
+        "A):   30 cm²",
+        "B):   60 cm²",
+        "C):   65 cm²",
+        "D):   15.5 cm²"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Area = 1/2 × base × height = 1/2 × 5 × 12 = 30 cm²."
+    },
+    {
+      "id": "c7g9-mcq-9",
+      "question": "If radius of a circle is 5 cm, what is its area? (Take π = 3.14)",
+      "options": [
+        "A):   31.4 cm²",
+        "B):   78.5 cm²",
+        "C):   15.7 cm²",
+        "D):   100 cm²"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Area = πr² = 3.14 × 5 × 5 = 78.5 cm²."
+    },
+    {
+      "id": "c7g9-mcq-10",
+      "question": "The distance around a circular region is known as its:",
+      "options": [
+        "A):   Area",
+        "B):   Diameter",
+        "C):   Circumference",
+        "D):   Radius"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The perimeter or boundary length of a circle is called its circumference."
+    }
+  ],
+  "summary": []
 };
