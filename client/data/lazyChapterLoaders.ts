@@ -2700,6 +2700,7 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c8-urdu-1": () => require("./content/c8-urdu-1").c8Urdu1,
   "c8-urdu-2": () => require("./content/c8-urdu-2").c8Urdu2,
   "c8-urdu-3": () => require("./content/c8-urdu-3").c8Urdu3,
+  "c8-urdu-4": () => require("./content/c8-urdu-4").c8Urdu4,
 
   // Class 9 Urdu (JKBOSE بہارستانِ اردو): placeholders until each chapter is written
   ...Object.fromEntries(
