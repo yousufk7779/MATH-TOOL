@@ -1,364 +1,143 @@
 import { ChapterContent } from "../types";
 
-const themeColor = "#8E2DE2";
-
 export const c8Hist7: ChapterContent = {
-  id: "c8-hist-7",
-  number: 7,
-  title: "Women, Caste and Reform",
-  introduction: "Explores the heroic 19th and early 20th century reform movements that challenged deeply entrenched social evils in Indian society. Details campaigns against Sati, child marriage, and the ban on widow remarriage, the push for women's schooling, and powerful anti-caste challenges spearheaded by Raja Rammohun Roy, Ishwar Chandra Vidyasagar, Jyotirao Phule, Swami Dayanand Saraswati, Dr. B.R. Ambedkar, and E.V. Ramasamy Periyar.",
-  isHtmlView: true,
-  htmlOverview: `
-    <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-      <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 18px; margin-bottom: 22px; box-shadow: 0 4px 16px rgba(0,0,0,0.3);">
-        <h2 style="color: ${themeColor}; margin: 0 0 10px 0; font-size: 20px; font-weight: 700; letter-spacing: 0.3px;">Chapter 7: Women, Caste and Reform</h2>
-        <p style="color: #E2E8F0; margin: 0; font-size: 15px; line-height: 1.7; text-align: justify;">
-          Two hundred years ago, the lives of women and lower-caste people were severely constrained by orthodox traditions: infant marriage, female infanticide, polygamy, Sati, strict caste segregation, and untouchability. Over the 19th century, courageous reformers debated and transformed these injustices using ancient texts, print culture, and legislative action.
-        </p>
-      </div>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📌 Key Concepts & Learning Highlights
-      </h3>
-      <ul style="color: #CBD5E1; padding-left: 20px; font-size: 15px; line-height: 1.85; text-align: justify;">
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Abolition of Sati (1829):</b> Raja Rammohun Roy proved that ancient Sanskrit texts did not sanction widow burning, persuading Governor-General William Bentinck to outlaw Sati in 1829.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Widow Remarriage Act (1856):</b> Ishwar Chandra Vidyasagar championed the cause using ancient texts, leading the British to legalize widow remarriage. In the Telugu regions, Veerasalingam Pantulu formed an association for the same cause.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Girls' Education:</b> Pioneered by Vidyasagar in Calcutta and Jyotirao and Savitribai Phule in Maharashtra. Begums of Bhopal and Rokeya Sakhawat Hossain championed Muslim girls' schooling.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Jyotirao Phule &amp; Gulamgiri (1873):</b> Phule argued that upper-caste Aryans were foreign invaders who oppressed indigenous people, and dedicated his book to the American abolitionist movement.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Temple Entry Movements (1927&ndash;1935):</b> Dr. B.R. Ambedkar led Dalits to enter Hindu temples and use public water tanks to demonstrate that all humans are equal.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Periyar &amp; Self-Respect Movement:</b> E.V. Ramasamy Periyar attacked religious scriptures for legitimizing caste hierarchy and advocated rationalism and dignity for non-Brahmins.</li>
-      </ul>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📖 Comprehensive Study Summary
-      </h3>
-      <div style="background: rgba(15, 23, 42, 0.6); border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-top: 10px;">
-        <p style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-          Below are all 10 NCERT textbook questions and solutions from the official exercise, written in clear, concise, student-friendly points.
-        </p>
-      </div>
-    </div>
-  `,
-  htmlExercises: {
-    "exercises": `
-      <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-        <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 16px; margin-bottom: 22px;">
-          <h2 style="color: ${themeColor}; margin: 0 0 6px 0; font-size: 19px; font-weight: 700;">NCERT Solutions & Textbook Exercises</h2>
-          <p style="color: #94A3B8; margin: 0; font-size: 14px;">Chapter 7: Women, Caste and Reform</p>
-        </div>
-
-        <!-- Question 1: What social ideas did the following people support? -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">1. What social ideas did the following people support?</p>
-          <div style="overflow-x: auto;">
-            <table style="width: 100%; border-collapse: collapse; color: #E2E8F0; font-size: 14px; margin-top: 8px;">
-              <thead>
-                <tr style="background: rgba(142, 45, 226, 0.2); text-align: left;">
-                  <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); color: ${themeColor};">Social Reformer</th>
-                  <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); color: #4CAF50;">Social Idea Supported</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">a. Rammohun Roy</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Ban of Sati (Widow Burning)</b></td>
-                </tr>
-                <tr style="background: rgba(255,255,255,0.02);">
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">b. Dayanand Saraswati</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Widow Remarriage</b></td>
-                </tr>
-                <tr>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">c. Veerasalingam Pantulu</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Widow Remarriage (in Telugu-speaking areas)</b></td>
-                </tr>
-                <tr style="background: rgba(255,255,255,0.02);">
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">d. Jyotirao Phule</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Equality amongst castes (Anti-caste movement)</b></td>
-                </tr>
-                <tr>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">e. Pandita Ramabai</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Women&rsquo;s education and shelter for widows</b></td>
-                </tr>
-                <tr style="background: rgba(255,255,255,0.02);">
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">f. Periyar (E.V. Ramasamy)</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Equality to untouchables (Self-Respect Movement)</b></td>
-                </tr>
-                <tr>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">g. Mumtaz Ali</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Women&rsquo;s education (using Quranic verses)</b></td>
-                </tr>
-                <tr style="background: rgba(255,255,255,0.02);">
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">h. Ishwar Chandra Vidyasagar</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Widow Remarriage and girls&rsquo; schooling</b></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- Question 2: State whether true or false -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">2. State whether true or false:</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.8; padding-left: 6px;">
-            <p style="margin: 6px 0;">(a) When the British captured Bengal they framed many new laws to regulate the rules regarding marriage, adoption, the inheritance of property, etc.<br/>
-            &rarr; <b style="color: #4CAF50;">True</b></p>
-            <p style="margin: 6px 0;">(b) Social reformers had to discard the ancient texts in order to argue for reform in social practices.<br/>
-            &rarr; <b style="color: #FF5252;">False</b> (Reformers frequently cited verses from ancient sacred texts to prove that harmful practices like Sati had no early religious sanction).</p>
-            <p style="margin: 6px 0;">(c) Reformers got full support from all sections of the people of the country.<br/>
-            &rarr; <b style="color: #FF5252;">False</b> (Orthodox and conservative groups fiercely resisted and condemned reformist ideas).</p>
-            <p style="margin: 6px 0;">(d) The Child Marriage Restraint Act was passed in 1829.<br/>
-            &rarr; <b style="color: #FF5252;">False</b> (The Child Marriage Restraint Act was passed in <b>1929</b>; 1829 was when Sati was banned).</p>
-          </div>
-        </div>
-
-        <!-- Question 3 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">3. How did the knowledge of ancient texts help the reformers promote new laws?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> Reformers used their deep knowledge of ancient Sanskrit, Persian, and Arabic scriptures as an effective strategy to promote social reform:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Proving No Religious Sanction:</b> Raja Rammohun Roy was well-versed in Sanskrit and Persian. He demonstrated through scriptural verses that the practice of widow burning (Sati) had no sanction in early Vedic texts.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Strategy Adopted by Others:</b> Later reformers used this exact strategy. Whenever they challenged an oppressive practice, they quoted verses from sacred texts supporting their progressive view.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Exposing Distortions:</b> They argued that modern corrupt practices were departures from pure ancient tradition. For example, Ishwar Chandra Vidyasagar cited ancient texts to suggest that widows could remarry, which persuaded the British to pass the Widow Remarriage Act of 1856.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 4 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">4. What were the different reasons people had for not sending girls to school?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> In the nineteenth century, orthodox families strongly resisted sending girls to school due to the following fears and prejudices:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Neglect of Domestic Work:</b> Parents feared that schooling would take girls away from home and prevent them from performing their traditional household chores.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Exposure to Public Spaces:</b> Girls had to travel through public roads and markets to reach school, which was seen as improper because society believed women should remain in domestic seclusion.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Fear of 'Corrupting' Influence:</b> Many people believed that modern education would have a &lsquo;corrupting&rsquo; influence on girls&rsquo; morals and lead them to rebel against family authority.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Superstitious Beliefs:</b> Widespread superstitions existed that if a girl was educated, she would inevitably become a widow early in life.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 5 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">5. Why were Christian missionaries attacked by many people in the country? Would some people have supported them too? If so, for what reasons?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b></p>
-            <p style="margin: 4px 0 8px 0;"><b style="color: ${themeColor};">Reasons for Attacks on Missionaries:</b></p>
-            <ul style="padding-left: 20px; margin: 0 0 12px 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Fear of Religious Conversion:</b> Missionaries actively converted poor, tribal, and lower-caste Hindus to Christianity, sparking suspicion that British rulers were trying to destroy traditional Indian religions.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Upper-Caste Resentment:</b> Conservative upper-caste groups deeply resented missionaries for educating lower castes and tribals, which threatened their traditional social hierarchy.</li>
-            </ul>
-            <p style="margin: 8px 0 6px 0;"><b style="color: ${themeColor};">Support for Missionaries:</b></p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Educational Opportunities:</b> Many poor and tribal people supported missionaries because they set up schools in remote tribal belts and poor localities where government schools did not exist.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Dignity and Escape from Casteism:</b> Conversion and modern education equipped disadvantaged children with skills and dignity, helping them escape the everyday oppression and untouchability imposed by upper-caste society.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 6 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">6. In the British period, what new opportunities opened up for people who came from castes that were regarded as &ldquo;low&rdquo;?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> During colonial rule, several new economic and social avenues opened up for lower-caste groups:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Urban Migration &amp; Wage Labour:</b> The rapid growth of colonial cities (Calcutta, Bombay, Madras) created huge demand for labour &ndash; digging drains, building roads, laying railway tracks, pulling rickshaws, and working in textile mills.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Plantation Work Abroad:</b> Many people from impoverished lower castes migrated to work on plantations in Assam, Mauritius, Trinidad, and Indonesia.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Enlistment in the Army:</b> The British army offered opportunities to lower-caste communities. For example, the Mahar Regiment recruited many Mahars (the community to which Dr. B.R. Ambedkar belonged).</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Escape from Humiliation:</b> Moving away from rural villages gave lower-caste people a chance to break free from the daily humiliation and oppressive grip exercised by upper-caste village landlords.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 7 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">7. How did Jyotirao, the reformer, justify his criticism of caste inequality in society?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> Jyotirao Phule developed a powerful radical critique of upper-caste Brahmanical claims:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Aryans as Foreign Invaders:</b> Phule argued that Brahmans were descendants of Aryans who were outsiders and foreign invaders from beyond the borders of India.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Indigenous Inhabitants:</b> He claimed that the true original inhabitants of the subcontinent were the indigenous lower castes, who had been defeated and subjugated by the Aryans.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Illegitimate Upper-Caste Superiority:</b> Since Aryans were outsiders, their claims to higher status and ownership of land were completely illegitimate.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">The Golden Age of King Bali:</b> Phule looked back to a pre-Aryan golden age when warrior-peasants ruled justly under benevolent King Bali, calling on lower castes (Shudras and Ati Shudras) to unite and overthrow Brahman dominance.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 8 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">8. Why did Phule dedicate his book Gulamgiri to the American movement to free slaves?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> In 1873, Jyotirao Phule wrote his influential book titled <b>&lsquo;Gulamgiri&rsquo;</b> (meaning <i>Slavery</i>). He dedicated it to the American anti-slavery movement because:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Inspiration from American Abolitionists:</b> The American Civil War (1861&ndash;1865) had recently resulted in the abolition of Black slavery in the United States.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Universal Link of Oppression:</b> Phule established a direct parallel between the dehumanising condition of &ldquo;lower&rdquo; castes in India and Black slaves in America.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Global Struggle for Equality:</b> By dedicating his book to American freedom fighters, Phule elevated the fight against caste oppression in India to a universal, global struggle for human rights and human dignity.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 9 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">9. What did Ambedkar want to achieve through the temple entry movement?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> In 1927, Dr. B.R. Ambedkar launched the famous <b>Temple Entry Movement</b> with his Mahar caste followers:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Challenging Untouchability:</b> Brahman priests were deeply enraged when Dalits drew and drank water from the sacred temple tank, exposing the cruelty of ritual pollution practices.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Exposing Caste Prejudices:</b> Ambedkar led three such movements between 1927 and 1935. His primary goal was not merely ritual entry into temples, but to expose the deep-seated caste prejudices and hypocrisy pervasive within Hindu society.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Asserting Equal Human Rights:</b> He wanted Dalits to stand united, assert their self-respect, and claim equal access to all public places, wells, and civic spaces as free human beings.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 10 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">10. Why were Jyoti Rao Phule and Ramaswamy Naicker critical of the national movement? Did their criticism help the national struggle in any way?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b></p>
-            <p style="margin: 4px 0 8px 0;"><b style="color: ${themeColor};">Reasons for Their Criticism:</b></p>
-            <ul style="padding-left: 20px; margin: 0 0 12px 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Fear of Upper-Caste Domination:</b> Phule believed that the nationalist movement was led primarily by upper-caste elites who would reclaim their oppressive rule over lower castes once the British departed.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Naicker's Experience in Congress:</b> E.V. Ramasamy Naicker (Periyar) joined Congress but quit in disgust when he saw that seating arrangements at a feast segregated people based on caste, proving to him that the party was not genuinely committed to equality.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Priority of Social Freedom:</b> Both argued that political independence without the abolition of casteism and untouchability would be meaningless for the lower-caste majority.</li>
-            </ul>
-            <p style="margin: 8px 0 6px 0;"><b style="color: ${themeColor};">How Their Criticism Helped the National Struggle:</b></p>
-            <p style="margin: 0; line-height: 1.8;">
-              Their fearless critique forced nationalist leaders (including Mahatma Gandhi and Jawaharlal Nehru) to rethink their goals. It compelled the Congress to place the abolition of untouchability, women&rsquo;s rights, and social justice at the very core of the freedom struggle, ensuring that India&rsquo;s future Constitution incorporated fundamental rights and banned untouchability.
-            </p>
-          </div>
-        </div>
-
-      </div>
-    `
+  "id": "c8-hist-7",
+  "number": 7,
+  "title": "Women, Caste and Reform",
+  "introduction": "Explores the heroic 19th and early 20th century reform movements that challenged deeply entrenched social evils in Indian society. Details campaigns against Sati, child marriage, and the ban on widow remarriage, the push for women's schooling, and powerful anti-caste challenges spearheaded by Raja Rammohun Roy, Ishwar Chandra Vidyasagar, Jyotirao Phule, Swami Dayanand Saraswati, Dr. B.R. Ambedkar, and E.V. Ramasamy Periyar.",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #8E2DE2; color: #E1BEE7; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #8E2DE2; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #8E2DE2; padding-right: 9px; color: #E1BEE7; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #8E2DE2; font-weight: 700; color: #E1BEE7; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(142, 45, 226, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #8E2DE2; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #8E2DE2 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(142, 45, 226, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #8E2DE2 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E1BEE7; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #E1BEE7 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #8E2DE2 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(142, 45, 226, 0.15); border: 1px solid #8E2DE2; color: #E1BEE7; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(142, 45, 226, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(142, 45, 226, 0.2); color: #E1BEE7; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #E1BEE7; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #E1BEE7; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #8E2DE2; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Society Two Hundred Years Ago</div><div class=\"pr s\">The lives of women and of people of lower castes were very hard. The evils of the time were:</div><div class=\"li\"><span>•</span><span>Child marriage</span></div><div class=\"li\"><span>•</span><span>Killing of infant girls</span></div><div class=\"li\"><span>•</span><span>Polygamy</span></div><div class=\"li\"><span>•</span><span>Sati</span></div><div class=\"li\"><span>•</span><span>Caste divisions and untouchability</span></div><div class=\"pr s\">In the 19th century, reformers fought against these evils with the help of ancient texts, print and laws.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Abolition of Sati (1829)</div><div class=\"pr s\">Raja Rammohun Roy showed that widow burning had no sanction in ancient texts. Governor-General William Bentinck banned Sati in 1829.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Widow Remarriage Act (1856)</div><div class=\"pr s\">Ishwar Chandra Vidyasagar used ancient texts to support widow remarriage. A law permitting it was passed in 1856.</div><div class=\"pr s\">In the Telugu-speaking areas, Veerasalingam Pantulu formed an association for widow remarriage.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Education of Girls</div><div class=\"pr s\">Schools for girls were opened by Vidyasagar in Calcutta and by Jyotirao and Savitribai Phule in Maharashtra.</div><div class=\"pr s\">The Begums of Bhopal and Rokeya Sakhawat Hossain promoted the education of Muslim girls.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 5. Jyotirao Phule</div><div class=\"pr\">He argued that the Aryans were foreigners who defeated the original people of the country. In 1873, he wrote <span class=\"lb\">Gulamgiri</span> and dedicated it to the Americans who had fought to free slaves.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 6. Temple Entry Movement (1927–1935)</div><div class=\"pr s\">Dr. B.R. Ambedkar led Dalits to enter temples and to use water from public tanks, to show that all people are equal.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 7. Periyar and the Self-Respect Movement</div><div class=\"pr s\">E.V. Ramasamy Naicker <span class=\"nb\">(Periyar)</span> criticised the scriptures that supported the caste system. He stood for reason and for the dignity of non-Brahmans.</div></div>\n</div>",
+  "htmlExercises": {
+    "exercises": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #8E2DE2; color: #E1BEE7; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #8E2DE2; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #8E2DE2; padding-right: 9px; color: #E1BEE7; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #8E2DE2; font-weight: 700; color: #E1BEE7; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(142, 45, 226, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #8E2DE2; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #8E2DE2 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(142, 45, 226, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #8E2DE2 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E1BEE7; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #E1BEE7 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #8E2DE2 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(142, 45, 226, 0.15); border: 1px solid #8E2DE2; color: #E1BEE7; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(142, 45, 226, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(142, 45, 226, 0.2); color: #E1BEE7; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #E1BEE7; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #E1BEE7; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #8E2DE2; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">What social ideas did the following people support?</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) Rammohun Roy</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">He campaigned against the burning of widows.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Ban of Sati</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) Dayanand Saraswati</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">He founded the Arya Samaj.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Widow remarriage</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) Veerasalingam Pantulu</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">He worked in the Telugu-speaking areas.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Widow remarriage</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) Jyotirao Phule</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">He worked against the caste system.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Equality amongst castes</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(e) Pandita Ramabai</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">She set up a home for widows at Poona.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Women's education and shelter for widows</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(f) Periyar</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">He led the Self-Respect Movement.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Equality for untouchables</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(g) Mumtaz Ali</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">He used verses from the Quran to support his idea.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Women's education</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(h) Ishwar Chandra Vidyasagar</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">He used ancient texts to support his idea.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Widow remarriage and girls' education</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">State whether true or false:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) When the British captured Bengal they framed many new laws to regulate the rules regarding marriage, adoption, the inheritance of property, etc.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">The British framed many new laws on these matters.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">True</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) Social reformers had to discard the ancient texts in order to argue for reform in social practices.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Reformers quoted ancient texts to prove that practices such as Sati had no sanction in them.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">False</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) Reformers got full support from all sections of the people of the country.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Orthodox groups strongly opposed the reformers.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">False</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) The Child Marriage Restraint Act was passed in 1829.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">The Child Marriage Restraint Act was passed in 1929. Sati was banned in 1829.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">False</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">How did the knowledge of ancient texts help the reformers promote new laws?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">No sanction in old texts:</span> Raja Rammohun Roy knew Sanskrit and Persian well. He showed through his writings that widow burning had no sanction in the ancient texts.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Used by other reformers:</span> Later reformers used the same method. When they wanted to challenge a harmful practice, they found a verse in the sacred texts that supported their view.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Against old tradition:</span> They said that the harmful practices of the time were against early tradition.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">New laws:</span> Ishwar Chandra Vidyasagar used ancient texts to show that widows could remarry. The British accepted his suggestion and passed a law in 1856.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">They quoted ancient texts to prove that harmful practices had no sanction, and new laws were passed.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">What were the different reasons people had for not sending girls to school?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Domestic work:</span> People feared that schools would keep girls away from home and from their household work.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Public places:</span> Girls had to travel through public places to reach school. People felt that girls should stay away from public spaces.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">'Corrupting' influence:</span> Many people believed that education would corrupt girls and turn them against family authority.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Superstition:</span> Some people believed that an educated girl would become a widow.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Fear for domestic work, travel through public places, 'corrupting' influence and superstition</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">Why were Christian missionaries attacked by many people in the country? Would some people have supported them too? If so, for what reasons?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Why they were attacked</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">Fear of conversion:</span> The missionaries converted poor people, tribal people and people of lower castes to Christianity. People feared that their religions would be destroyed.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Anger of upper castes:</span> The upper castes did not like the education of lower castes and tribal people. They felt that it would weaken the caste order.</span></div><div class=\"sec\">Why some people supported them</div><div class=\"pr s\">Yes, some people supported the missionaries.</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">Education:</span> The missionaries set up schools for poor and tribal children, where there were no government schools.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Dignity:</span> Education gave these children skills and dignity. It helped them to escape from caste oppression and untouchability.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">They were attacked for conversion; the poor supported them for education and dignity.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">In the British period, what new opportunities opened up for people who came from castes that were regarded as “low”?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Work in cities:</span> As cities grew, there was a demand for labour: digging drains, building roads, laying railway lines, pulling rickshaws and working in mills.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Work on plantations:</span> Many people went to work on plantations in Assam, Mauritius, Trinidad and Indonesia.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Jobs in the army:</span> The army gave jobs to many people. For example, many Mahars joined the Mahar Regiment. Dr. B.R. Ambedkar belonged to this community.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Escape from oppression:</span> Leaving the village gave them a chance to get away from the oppression and humiliation by upper-caste landowners.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Work in cities, on plantations and in the army, and escape from oppression</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">How did Jyotirao, the reformer, justify his criticism of caste inequality in society?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Aryans as foreigners:</span> Phule argued that the Aryans, the ancestors of the Brahmans, came from outside the subcontinent.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Original people:</span> The lower castes were the original people of the country. They were defeated by the Aryans.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">No right to superiority:</span> As they were outsiders, the upper castes had no right to higher status, land or power.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Golden age:</span> Phule said that there was a golden age before the Aryans, when warrior-peasants ruled justly. He spoke of the good King Bali. He asked the Shudras and Ati Shudras to unite against caste discrimination.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">He said that the upper castes were outsiders and the lower castes were the original people of the land.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 8:</div><div class=\"q-text\">Why did Phule dedicate his book Gulamgiri to the American movement to free slaves?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">In 1873, Phule wrote the book <span class=\"lb\">Gulamgiri</span>, which means slavery.</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">American Civil War:</span> The American Civil War <span class=\"nb\">(1861–1865)</span> had ended a few years earlier. It led to the end of slavery in America.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Link between the two:</span> Phule saw a link between the condition of the 'lower' castes in India and that of the Black slaves in America.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Struggle for equality:</span> By this dedication, he showed that the fight against caste was a part of the struggle for human rights everywhere.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">To link the condition of the 'lower' castes in India with that of the Black slaves in America</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 9:</div><div class=\"q-text\">What did Ambedkar want to achieve through the temple entry movement?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">In 1927, Dr. B.R. Ambedkar started the <span class=\"lb\">temple entry movement</span> with his Mahar followers.</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">Against untouchability:</span> Brahman priests were angry when Dalits used water from the temple tank. This showed the cruelty of untouchability.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Showing caste prejudice:</span> Ambedkar led three such movements between 1927 and 1935. He wanted everyone to see the power of caste prejudice in society.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Equal rights:</span> He wanted Dalits to stand united, have self-respect and get equal use of all public places and wells.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">To show the power of caste prejudice and get equal rights for Dalits</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 10:</div><div class=\"q-text\">Why were Jyoti Rao Phule and Ramaswamy Naicker critical of the national movement? Did their criticism help the national struggle in any way?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Why they were critical</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">Rule of upper castes:</span> Phule believed that the movement was led by upper-caste people. They would again rule over the lower castes after the British left.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Naicker's experience:</span> Ramaswamy Naicker <span class=\"nb\">(Periyar)</span> joined the Congress. He left it in disgust when he found at a feast that lower castes were made to sit away from upper castes.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Social freedom:</span> Both felt that freedom had no meaning for the lower castes without the end of caste and untouchability.</span></div><div class=\"sec\">Did it help the national struggle?</div><div class=\"pr\">Yes. Their criticism made the national leaders, such as Mahatma Gandhi and Jawaharlal Nehru, think again. The Congress took up the removal of untouchability, women's rights and social justice. Later, the Constitution of India gave fundamental rights and banned untouchability.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">They feared upper-caste rule; yes, their criticism brought social justice into the national struggle.</span></div></div></div>\n</div>"
   },
-  exercises: [
+  "exercises": [
     {
-      id: "exercises",
-      name: "Textbook Solutions",
-      questions: []
+      "id": "exercises",
+      "name": "Textbook Solutions",
+      "questions": []
     }
   ],
-  mcqs: [
+  "mcqs": [
     {
-      id: "c8-hist-7-mcq-1",
-      question: "Which landmark social reform was legally enacted in 1829 largely due to the persistent campaigning of Raja Rammohun Roy?",
-      options: [
+      "id": "c8-hist-7-mcq-1",
+      "question": "<div style='text-align: justify;'>Which landmark social reform was legally enacted in 1829 largely due to the persistent campaigning of Raja Rammohun Roy?</div>",
+      "options": [
         "A):   Abolition of Sati",
         "B):   Child Marriage Restraint Act",
         "C):   Abolition of Untouchability",
-        "D):   Temple Entry Law",
+        "D):   Temple Entry Law"
       ],
-      correctAnswer: "a",
-      explanation: "Raja Rammohun Roy campaigned tirelessly against the cruel custom of Sati, which was declared illegal and banned by law in 1829."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Raja Rammohun Roy campaigned tirelessly against the cruel custom of Sati, which was declared illegal and banned by law in 1829.</div>"
     },
     {
-      id: "c8-hist-7-mcq-2",
-      question: "Which social reformer wrote the famous book 'Gulamgiri' in 1873 attacking caste inequality and dedicated it to the American anti-slavery movement?",
-      options: [
+      "id": "c8-hist-7-mcq-2",
+      "question": "<div style='text-align: justify;'>Which social reformer wrote the famous book 'Gulamgiri' in 1873 attacking caste inequality and dedicated it to the American anti-slavery movement?</div>",
+      "options": [
         "A):   Dr. B.R. Ambedkar",
         "B):   Jyotirao Phule",
         "C):   Periyar",
-        "D):   Swami Vivekananda",
+        "D):   Swami Vivekananda"
       ],
-      correctAnswer: "b",
-      explanation: "Jyotirao Phule wrote 'Gulamgiri' (meaning Slavery) in 1873, linking the condition of lower castes in India with Black slaves in America."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Jyotirao Phule wrote 'Gulamgiri' (meaning Slavery) in 1873, linking the condition of lower castes in India with Black slaves in America.</div>"
     },
     {
-      id: "c8-hist-7-mcq-3",
-      question: "Who founded the reform organisation known as the 'Arya Samaj' in Bombay in 1875?",
-      options: [
+      "id": "c8-hist-7-mcq-3",
+      "question": "<div style='text-align: justify;'>Who founded the reform organisation known as the 'Arya Samaj' in Bombay in 1875?</div>",
+      "options": [
         "A):   Rammohun Roy",
         "B):   Ishwar Chandra Vidyasagar",
         "C):   Swami Dayanand Saraswati",
-        "D):   Keshab Chunder Sen",
+        "D):   Keshab Chunder Sen"
       ],
-      correctAnswer: "c",
-      explanation: "Swami Dayanand Saraswati established the Arya Samaj in 1875 to reform Hinduism and encourage widow remarriage."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Swami Dayanand Saraswati established the Arya Samaj in 1875 to reform Hinduism and encourage widow remarriage.</div>"
     },
     {
-      id: "c8-hist-7-mcq-4",
-      question: "In 1927, Dr. B.R. Ambedkar launched which historic mass movement to challenge caste exclusion and untouchability?",
-      options: [
+      "id": "c8-hist-7-mcq-4",
+      "question": "<div style='text-align: justify;'>In 1927, Dr. B.R. Ambedkar launched which historic mass movement to challenge caste exclusion and untouchability?</div>",
+      "options": [
         "A):   Salt Satyagraha",
         "B):   Swadeshi Movement",
         "C):   Non-Cooperation Movement",
-        "D):   Temple Entry Movement",
+        "D):   Temple Entry Movement"
       ],
-      correctAnswer: "d",
-      explanation: "Ambedkar initiated the Temple Entry Movement in 1927, leading Dalits to enter Hindu temples and draw water from sacred tanks."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Ambedkar initiated the Temple Entry Movement in 1927, leading Dalits to enter Hindu temples and draw water from sacred tanks.</div>"
     },
     {
-      id: "c8-hist-7-mcq-5",
-      question: "Which reformer used ancient texts to convince the British government to pass the Hindu Widows' Remarriage Act in 1856?",
-      options: [
+      "id": "c8-hist-7-mcq-5",
+      "question": "<div style='text-align: justify;'>Which reformer used ancient texts to convince the British government to pass the Hindu Widows' Remarriage Act in 1856?</div>",
+      "options": [
         "A):   Ishwar Chandra Vidyasagar",
         "B):   Sayyid Ahmad Khan",
         "C):   Kandukuri Veerasalingam",
-        "D):   Ghasidas",
+        "D):   Ghasidas"
       ],
-      correctAnswer: "a",
-      explanation: "Ishwar Chandra Vidyasagar quoted ancient Sanskrit scriptures to show that widow remarriage was permissible, leading to the 1856 law."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Ishwar Chandra Vidyasagar quoted ancient Sanskrit scriptures to show that widow remarriage was permissible, leading to the 1856 law.</div>"
     },
     {
-      id: "c8-hist-7-mcq-6",
-      question: "Tarabai Shinde, educated at home in Poona, published which landmark book in 1882 criticizing the social inequality between men and women?",
-      options: [
+      "id": "c8-hist-7-mcq-6",
+      "question": "<div style='text-align: justify;'>Tarabai Shinde, educated at home in Poona, published which landmark book in 1882 criticising the social inequality between men and women?</div>",
+      "options": [
         "A):   Gulamgiri",
         "B):   Stripurushtulna",
         "C):   Anandmath",
-        "D):   Satyarth Prakash",
+        "D):   Satyarth Prakash"
       ],
-      correctAnswer: "b",
-      explanation: "Tarabai Shinde published 'Stripurushtulna' (A Comparison between Women and Men), critiquing patriarchal social prejudices."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Tarabai Shinde published 'Stripurushtulna' (A Comparison between Women and Men), critiquing patriarchal social prejudices.</div>"
     },
     {
-      id: "c8-hist-7-mcq-7",
-      question: "Who founded the Mohammedan Anglo-Oriental College (which later became Aligarh Muslim University) in 1875?",
-      options: [
+      "id": "c8-hist-7-mcq-7",
+      "question": "<div style='text-align: justify;'>Who founded the Mohammedan Anglo-Oriental College (which later became Aligarh Muslim University) in 1875?</div>",
+      "options": [
         "A):   Maulana Abul Kalam Azad",
         "B):   Muhammad Ali Jinnah",
         "C):   Sir Sayyid Ahmad Khan",
-        "D):   Nawab Salimullah",
+        "D):   Nawab Salimullah"
       ],
-      correctAnswer: "c",
-      explanation: "Sir Sayyid Ahmad Khan founded the MAO College at Aligarh in 1875 to impart modern Western scientific education to Muslims."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Sir Sayyid Ahmad Khan founded the MAO College at Aligarh in 1875 to impart modern Western scientific education to Muslims.</div>"
     },
     {
-      id: "c8-hist-7-mcq-8",
-      question: "Which revered spiritual leader from Kerala gave the inspiring motto 'One caste, one religion, one God for humankind'?",
-      options: [
+      "id": "c8-hist-7-mcq-8",
+      "question": "<div style='text-align: justify;'>Which revered spiritual leader from Kerala gave the inspiring motto 'One caste, one religion, one God for humankind'?</div>",
+      "options": [
         "A):   Jyotirao Phule",
         "B):   Swami Vivekananda",
         "C):   E.V. Ramasamy Periyar",
-        "D):   Sri Narayana Guru",
+        "D):   Sri Narayana Guru"
       ],
-      correctAnswer: "d",
-      explanation: "Sri Narayana Guru preached unity for all people and rejected caste differences with the slogan 'oru jati, oru matam, oru daivam manushyanu'."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Sri Narayana Guru preached unity for all people and rejected caste differences with the slogan 'oru jati, oru matam, oru daivam manushyanu'.</div>"
     },
     {
-      id: "c8-hist-7-mcq-9",
-      question: "Pandita Ramabai established a famous widows' home (Sharada Sadan) at Poona primarily to:",
-      options: [
+      "id": "c8-hist-7-mcq-9",
+      "question": "<div style='text-align: justify;'>Pandita Ramabai established a famous widows' home (Sharada Sadan) at Poona primarily to:</div>",
+      "options": [
         "A):   Provide shelter and vocational training to oppressed widows",
         "B):   Train women soldiers for the army",
         "C):   Teach British manners to aristocratic ladies",
-        "D):   Collect taxes for the municipal council",
+        "D):   Collect taxes for the municipal council"
       ],
-      correctAnswer: "a",
-      explanation: "Pandita Ramabai founded the home to provide shelter, education, and livelihood skills to widows ill-treated by relatives."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Pandita Ramabai founded the home to provide shelter, education, and livelihood skills to widows ill-treated by relatives.</div>"
     },
     {
-      id: "c8-hist-7-mcq-10",
-      question: "E.V. Ramasamy Periyar launched which radical social movement in South India to empower non-Brahmins and untouchables?",
-      options: [
+      "id": "c8-hist-7-mcq-10",
+      "question": "<div style='text-align: justify;'>E.V. Ramasamy Periyar launched which radical social movement in South India to empower non-Brahmins and untouchables?</div>",
+      "options": [
         "A):   Brahmo Samaj",
         "B):   Self-Respect Movement",
         "C):   Satyashodhak Samaj",
-        "D):   Prarthana Samaj",
+        "D):   Prarthana Samaj"
       ],
-      correctAnswer: "b",
-      explanation: "Periyar founded the Self-Respect Movement, arguing that untouchables had to free themselves from all religious and caste domination."
-    },
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Periyar founded the Self-Respect Movement, arguing that untouchables had to free themselves from all religious and caste domination.</div>"
+    }
   ],
-  summary: []
+  "summary": []
 };
