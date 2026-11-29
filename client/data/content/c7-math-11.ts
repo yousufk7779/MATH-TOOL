@@ -1,638 +1,195 @@
 import { ChapterContent } from "../types";
 
 export const c7Math11: ChapterContent = {
-  id: "c7-math-11",
-  number: 11,
-  title: "Exponents and Powers",
-  isHtmlView: true,
-  introduction:
-    "Exponents and powers allow us to express very large or very small numbers in a compact and readable way. They follow specific mathematical laws that simplify calculation.",
-  definitions: [
-    { term: "Base", description: "The number that is repeatedly multiplied by itself." },
-    { term: "Exponent / Power", description: "The number of times the base is multiplied by itself." },
-    { term: "Standard Form", description: "Expressing a number as m × 10ⁿ where 1.0 ≤ m < 10.0 and n is an integer." },
+  "id": "c7-math-11",
+  "number": 11,
+  "title": "Exponents and Powers",
+  "isHtmlView": true,
+  "introduction": "Exponents and powers allow us to express very large or very small numbers in a compact and readable way. They follow specific mathematical laws that simplify calculation.",
+  "definitions": [
+    {
+      "term": "Base",
+      "description": "The number that is repeatedly multiplied by itself."
+    },
+    {
+      "term": "Exponent / Power",
+      "description": "The number of times the base is multiplied by itself."
+    },
+    {
+      "term": "Standard Form",
+      "description": "Expressing a number as m × 10ⁿ where 1.0 ≤ m < 10.0 and n is an integer."
+    }
   ],
-  keyPoints: [
+  "keyPoints": [
     "aᵐ × aⁿ = aᵐ⁺ⁿ (Product law for same base).",
     "aᵐ ÷ aⁿ = aᵐ⁻ⁿ (Quotient law for same base).",
     "(aᵐ)ⁿ = aᵐⁿ (Power of a power law).",
     "aᵐ × bᵐ = (ab)ᵐ and aᵐ ÷ bᵐ = (a/b)ᵐ.",
-    "a⁰ = 1 for any non-zero base a.",
+    "a⁰ = 1 for any non-zero base a."
   ],
-  formulas: [
-    { name: "Product Law", formula: "a^m \\times a^n = a^{m+n}" },
-    { name: "Quotient Law", formula: "a^m \\div a^n = a^{m-n}" },
-    { name: "Power Law", formula: "(a^m)^n = a^{mn}" },
-    { name: "Zero Exponent", formula: "a^0 = 1" },
+  "formulas": [
+    {
+      "name": "Product Law",
+      "formula": "aᵐ × aⁿ = aᵐ⁺ⁿ"
+    },
+    {
+      "name": "Quotient Law",
+      "formula": "aᵐ ÷ aⁿ = aᵐ⁻ⁿ"
+    },
+    {
+      "name": "Power Law",
+      "formula": "(aᵐ)ⁿ = aᵐⁿ"
+    },
+    {
+      "name": "Zero Exponent",
+      "formula": "a⁰ = 1"
+    }
   ],
-  crux: [],
-  exercises: [
-    { id: "ex11-1", name: "Exercise 11.1", questions: [] },
-    { id: "ex11-2", name: "Exercise 11.2", questions: [] },
-    { id: "ex11-3", name: "Exercise 11.3", questions: [] },
+  "crux": [],
+  "exercises": [
+    {
+      "id": "ex11-1",
+      "name": "Exercise 11.1",
+      "questions": []
+    },
+    {
+      "id": "ex11-2",
+      "name": "Exercise 11.2",
+      "questions": []
+    },
+    {
+      "id": "ex11-3",
+      "name": "Exercise 11.3",
+      "questions": []
+    }
   ],
-  htmlOverview: `
-        <style>
-            .overview-container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .section-title { color: #FF4081; font-size: 1.4em; font-weight: bold; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; }
-            .content-text { line-height: 1.8; font-size: 1.05em; color: #E0E0E0; text-align: justify; }
-            .point-box { background: rgba(255, 64, 129, 0.05); border-left: 4px solid #FF4081; padding: 15px; margin-top: 20px; border-radius: 0 12px 12px 0; }
-            .point-item { margin-bottom: 10px; list-style: none; display: flex; align-items: flex-start; text-align: justify; }
-            .point-item::before { content: '•'; color: #FF4081; font-weight: bold; margin-right: 10px; font-size: 1.2em; }
-        </style>
-        <div class="overview-container">
-            <div class="section-title">Chapter Overview: Exponents and Powers</div>
-            <p class="content-text">In this chapter, we master exponential notation, laws of exponents, expanding expressions, prime factorization powers, and representing large numbers in standard scientific form.</p>
-            <div class="point-box">
-                <div class="point-item">Laws of Exponents: Simplify multiplication, division, and powers.</div>
-                <div class="point-item">Zero Power: Any non-zero base raised to power 0 equals 1.</div>
-                <div class="point-item">Standard Form: Write large numbers as m × 10ⁿ where 1 ≤ m < 10.</div>
-            </div>
-        </div>
-    `,
-  htmlExercises: {
-    "ex11-1": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #FF4081; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #FF4081; font-weight: bold; border-bottom: 1px solid rgba(255,255,255,0.05); line-height: 1.6; text-align: justify; }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; word-break: break-word; overflow-wrap: break-word; }
-            .ans-highlight { color: #FF80AB; font-weight: bold; }
-            .sol-body b, .subpart-title, .sol-step b { color: #FF4081; }
-            .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px; line-height: 1.1; font-size: 0.9em; }
-            .frac .num { border-bottom: 1.5px solid #FF80AB; padding: 0 3px; display: block; }
-            .frac .den { display: block; padding: 0 3px; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. Find the value of:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(i) 2⁶</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 2 &times; 2 &times; 2 &times; 2 &times; 2 &times; 2</div>
-                    <div class="sol-step"><span class="ans-highlight">= 64</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(ii) 9³</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 9 &times; 9 &times; 9</div>
-                    <div class="sol-step"><span class="ans-highlight">= 729</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iii) 11²</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 11 &times; 11</div>
-                    <div class="sol-step"><span class="ans-highlight">= 121</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iv) 5⁴</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 5 &times; 5 &times; 5 &times; 5</div>
-                    <div class="sol-step"><span class="ans-highlight">= 625</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="sol-card">
-                <div class="question-header">2. Express the following in exponential form:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(i) 6 &times; 6 &times; 6 &times; 6</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 6⁴</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(ii) t &times; t</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= t²</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iii) b &times; b &times; b &times; b</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= b⁴</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iv) 5 &times; 5 &times; 7 &times; 7 &times; 7</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 5² &times; 7³</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(v) 2 &times; 2 &times; a &times; a</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 2² &times; a²</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(vi) a &times; a &times; a &times; c &times; c &times; c &times; c &times; d</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= a³ &times; c⁴ &times; d</span></div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. Express each of the following numbers using exponential notation:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(i) 512</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Prime factorization of 512 = 2 &times; 2 &times; 2 &times; 2 &times; 2 &times; 2 &times; 2 &times; 2 &times; 2</div>
-                    <div class="sol-step"><span class="ans-highlight">= 2⁹</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(ii) 343</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Prime factorization of 343 = 7 &times; 7 &times; 7</div>
-                    <div class="sol-step"><span class="ans-highlight">= 7³</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iii) 729</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Prime factorization of 729 = 3 &times; 3 &times; 3 &times; 3 &times; 3 &times; 3</div>
-                    <div class="sol-step"><span class="ans-highlight">= 3⁶</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iv) 3125</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Prime factorization of 3125 = 5 &times; 5 &times; 5 &times; 5 &times; 5</div>
-                    <div class="sol-step"><span class="ans-highlight">= 5⁵</span></div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. Identify the greater number, wherever possible, in each of the following:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(i) 4³ or 3⁴</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">4³ = 4 &times; 4 &times; 4 = 64</div>
-                    <div class="sol-step">3⁴ = 3 &times; 3 &times; 3 &times; 3 = 81</div>
-                    <div class="sol-step">Since 81 > 64 &rArr; <span class="ans-highlight">3⁴ is the greater number.</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(ii) 5³ or 3⁵</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">5³ = 5 &times; 5 &times; 5 = 125</div>
-                    <div class="sol-step">3⁵ = 3 &times; 3 &times; 3 &times; 3 &times; 3 = 243</div>
-                    <div class="sol-step">Since 243 > 125 &rArr; <span class="ans-highlight">3⁵ is the greater number.</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iii) 2⁸ or 8²</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">2⁸ = 2 &times; 2 &times; 2 &times; 2 &times; 2 &times; 2 &times; 2 &times; 2 = 256</div>
-                    <div class="sol-step">8² = 8 &times; 8 = 64</div>
-                    <div class="sol-step">Since 256 > 64 &rArr; <span class="ans-highlight">2⁸ is the greater number.</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iv) 100² or 2¹⁰⁰</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">100² = 100 &times; 100 = 10,000</div>
-                    <div class="sol-step">2¹⁰ = 1024 &rArr; 2¹⁰⁰ = (1024)¹⁰ which is far greater than 10,000.</div>
-                    <div class="sol-step"><span class="ans-highlight">2¹⁰⁰ is the greater number.</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(v) 2¹⁰ or 10²</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">2¹⁰ = 1024</div>
-                    <div class="sol-step">10² = 100</div>
-                    <div class="sol-step">Since 1024 > 100 &rArr; <span class="ans-highlight">2¹⁰ is the greater number.</span></div>
-                </div>
-            </div>
-
-            <!-- Question 5 -->
-            <div class="sol-card">
-                <div class="question-header">5. Express each of the following as product of powers of their prime factors:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(i) 648</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">648 = 2 &times; 2 &times; 2 &times; 3 &times; 3 &times; 3 &times; 3</div>
-                    <div class="sol-step"><span class="ans-highlight">= 2³ &times; 3⁴</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(ii) 405</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">405 = 3 &times; 3 &times; 3 &times; 3 &times; 5</div>
-                    <div class="sol-step"><span class="ans-highlight">= 3⁴ &times; 5</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iii) 540</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">540 = 2 &times; 2 &times; 3 &times; 3 &times; 3 &times; 5</div>
-                    <div class="sol-step"><span class="ans-highlight">= 2² &times; 3³ &times; 5</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iv) 3,600</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">3600 = 2 &times; 2 &times; 2 &times; 2 &times; 3 &times; 3 &times; 5 &times; 5</div>
-                    <div class="sol-step"><span class="ans-highlight">= 2⁴ &times; 3² &times; 5²</span></div>
-                </div>
-            </div>
-
-            <!-- Question 6 -->
-            <div class="sol-card">
-                <div class="question-header">6. Simplify:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(i) 2 &times; 10³</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 2 &times; 1000 = <span class="ans-highlight">2000</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(ii) 7² &times; 2²</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 49 &times; 4 = <span class="ans-highlight">196</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iii) 2³ &times; 5</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 8 &times; 5 = <span class="ans-highlight">40</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iv) 3 &times; 4⁴</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 3 &times; 256 = <span class="ans-highlight">768</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(v) 0 &times; 10²</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 0 &times; 100 = <span class="ans-highlight">0</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(vi) 5² &times; 3³</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 25 &times; 27 = <span class="ans-highlight">675</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(vii) 2⁴ &times; 3²</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 16 &times; 9 = <span class="ans-highlight">144</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(viii) 3² &times; 10⁴</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 9 &times; 10,000 = <span class="ans-highlight">90,000</span></div>
-                </div>
-            </div>
-
-            <!-- Question 7 -->
-            <div class="sol-card">
-                <div class="question-header">7. Simplify:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(i) (-4)³</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (-4) &times; (-4) &times; (-4) = <span class="ans-highlight">-64</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(ii) (-3) &times; (-2)³</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (-3) &times; (-8) = <span class="ans-highlight">24</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iii) (-3)² &times; (-5)²</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 9 &times; 25 = <span class="ans-highlight">225</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iv) (-2)³ &times; (-10)³</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (-8) &times; (-1000) = <span class="ans-highlight">8000</span></div>
-                </div>
-            </div>
-
-            <!-- Question 8 -->
-            <div class="sol-card">
-                <div class="question-header">8. Compare the following numbers:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(i) 2.7 &times; 10¹² ; 1.5 &times; 10⁸</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Comparing the powers of 10:</div>
-                    <div class="sol-step">10¹² > 10⁸</div>
-                    <div class="sol-step"><span class="ans-highlight">2.7 &times; 10¹² > 1.5 &times; 10⁸</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(ii) 4 &times; 10¹⁴ ; 3 &times; 10¹⁷</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Comparing the powers of 10:</div>
-                    <div class="sol-step">10¹⁷ > 10¹⁴</div>
-                    <div class="sol-step"><span class="ans-highlight">3 &times; 10¹⁷ > 4 &times; 10¹⁴</span></div>
-                </div>
-            </div>
-        </div>
-        `,
-    "ex11-2": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #FF4081; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #FF4081; font-weight: bold; border-bottom: 1px solid rgba(255,255,255,0.05); line-height: 1.6; text-align: justify; }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; word-break: break-word; overflow-wrap: break-word; }
-            .ans-highlight { color: #FF80AB; font-weight: bold; }
-            .sol-body b, .subpart-title, .sol-step b { color: #FF4081; }
-            .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px; line-height: 1.1; font-size: 0.9em; }
-            .frac .num { border-bottom: 1.5px solid #FF80AB; padding: 0 3px; display: block; }
-            .frac .den { display: block; padding: 0 3px; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. Fill in the blanks:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(a) 2³ &times; 2⁴ = 2<sup>.......</sup></b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Using law a<sup>m</sup> &times; a<sup>n</sup> = a<sup>m+n</sup>: 2³⁺⁴ = 2⁷</div>
-                    <div class="sol-step"><span class="ans-highlight">Blank = 7 &rArr; 2⁷</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(b) (-4)⁵ &times; (-4)⁶ = (-4)<sup>.......</sup></b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Using law a<sup>m</sup> &times; a<sup>n</sup> = a<sup>m+n</sup>: (-4)⁵⁺⁶ = (-4)¹¹</div>
-                    <div class="sol-step"><span class="ans-highlight">Blank = 11 &rArr; (-4)¹¹</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(c) (<div class="frac"><span class="num">2</span><span class="den">3</span></b></div>)⁷ &times; (<div class="frac"><span class="num">2</span><span class="den">3</span></div>)⁴ = (<div class="frac"><span class="num">2</span><span class="den">3</span></div>)<sup>.......</sup></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">7 + 4 = 11</div>
-                    <div class="sol-step"><span class="ans-highlight">Blank = 11 &rArr; (<div class="frac"><span class="num">2</span><span class="den">3</span></div>)¹¹</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(d) (<div class="frac"><span class="num">3</span><span class="den">4</span></b></div>)⁸ &divide; (<div class="frac"><span class="num">3</span><span class="den">4</span></div>)⁵ = (<div class="frac"><span class="num">3</span><span class="den">4</span></div>)<sup>.......</sup></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Using law a<sup>m</sup> &divide; a<sup>n</sup> = a<sup>m-n</sup>: 8 - 5 = 3</div>
-                    <div class="sol-step"><span class="ans-highlight">Blank = 3 &rArr; (<div class="frac"><span class="num">3</span><span class="den">4</span></div>)³</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(e) (-4)⁹ &divide; (-4)³ = (-4)<sup>.......</sup></b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">9 - 3 = 6</div>
-                    <div class="sol-step"><span class="ans-highlight">Blank = 6 &rArr; (-4)⁶</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(f) (<div class="frac"><span class="num">-3</span><span class="den">7</span></b></div>)⁷ &divide; (<div class="frac"><span class="num">-3</span><span class="den">7</span></div>) = (<div class="frac"><span class="num">-3</span><span class="den">7</span></div>)<sup>.......</sup></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">7 - 1 = 6</div>
-                    <div class="sol-step"><span class="ans-highlight">Blank = 6 &rArr; (<div class="frac"><span class="num">-3</span><span class="den">7</span></div>)⁶</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(g) 8¹³ &divide; 8¹⁹ = <div class="frac"><span class="num">1</span><span class="den">8<sup>.......</sup></span></b></div></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Using law a<sup>m</sup> &divide; a<sup>n</sup> = <div class="frac"><span class="num">1</span><span class="den">a<sup>n-m</sup></span></div>: 19 - 13 = 6</div>
-                    <div class="sol-step"><span class="ans-highlight">Blank = 6 &rArr; <div class="frac"><span class="num">1</span><span class="den">8⁶</span></div></span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(h) (-4)¹¹ &divide; (-4)¹⁵ = <div class="frac"><span class="num">1</span><span class="den">(-4)<sup>.......</sup></span></b></div></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">15 - 11 = 4</div>
-                    <div class="sol-step"><span class="ans-highlight">Blank = 4 &rArr; <div class="frac"><span class="num">1</span><span class="den">(-4)⁴</span></div></span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="sol-card">
-                <div class="question-header">2. Simplify:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(a) (<div class="frac"><span class="num">2</span><span class="den">3</span></b></div>)² &times; (<div class="frac"><span class="num">2</span><span class="den">3</span></div>)³</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (<div class="frac"><span class="num">2</span><span class="den">3</span></div>)<sup>2+3</sup> = <span class="ans-highlight">(<div class="frac"><span class="num">2</span><span class="den">3</span></div>)⁵</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(b) (<div class="frac"><span class="num">-3</span><span class="den">4</span></b></div>)⁴ &divide; (<div class="frac"><span class="num">-3</span><span class="den">4</span></div>)²</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (<div class="frac"><span class="num">-3</span><span class="den">4</span></div>)<sup>4-2</sup> = <span class="ans-highlight">(<div class="frac"><span class="num">-3</span><span class="den">4</span></div>)²</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(c) (-4)⁶ &divide; (-4)⁸</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">1</span><span class="den">(-4)⁸⁻⁶</span></div> = <span class="ans-highlight"><div class="frac"><span class="num">1</span><span class="den">(-4)²</span></div> (or <div class="frac"><span class="num">1</span><span class="den">16</span></div>)</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(d) (<div class="frac"><span class="num">1</span><span class="den">2³</span></b></div>)²</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">1²</span><span class="den">(2³)²</span></div> = <span class="ans-highlight"><div class="frac"><span class="num">1</span><span class="den">2⁶</span></div></span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(e) <div class="frac"><span class="num">2³ &times; 3⁴ &times; 4</span><span class="den">3 &times; 32</span></b></div></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">2³ &times; 3⁴ &times; 2²</span><span class="den">3¹ &times; 2⁵</span></div> = <div class="frac"><span class="num">2⁵ &times; 3⁴</span><span class="den">2⁵ &times; 3¹</span></div> = 2⁵⁻⁵ &times; 3⁴⁻¹</div>
-                    <div class="sol-step">= 2⁰ &times; 3³ = 1 &times; 27</div>
-                    <div class="sol-step"><span class="ans-highlight">= 3³ = 27</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(f) <div class="frac"><span class="num">3⁷</span><span class="den">3⁴ &times; 3³</span></b></div></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">3⁷</span><span class="den">3⁴⁺³</span></div> = <div class="frac"><span class="num">3⁷</span><span class="den">3⁷</span></div> = 3⁷⁻⁷ = 3⁰</div>
-                    <div class="sol-step"><span class="ans-highlight">= 1</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(g) <div class="frac"><span class="num">2⁸ &times; a⁵</span><span class="den">4³ &times; a³</span></b></div></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">2⁸ &times; a⁵</span><span class="den">(2²)³ &times; a³</span></div> = <div class="frac"><span class="num">2⁸ &times; a⁵</span><span class="den">2⁶ &times; a³</span></div> = 2⁸⁻⁶ &times; a⁵⁻³</div>
-                    <div class="sol-step">= 2² &times; a² = 4a²</div>
-                    <div class="sol-step"><span class="ans-highlight">= 4a² (or (2a)²)</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(h) [(<div class="frac"><span class="num">2</span><span class="den">3</span></b></div>)⁴]²</div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Using law (a<sup>m</sup>)<sup>n</sup> = a<sup>mn</sup>:</div>
-                    <div class="sol-step"><span class="ans-highlight">= (<div class="frac"><span class="num">2</span><span class="den">3</span></div>)⁸</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(i) 2⁰ + 3⁰ + 4⁰</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 1 + 1 + 1</div>
-                    <div class="sol-step"><span class="ans-highlight">= 3</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(j) 2⁰ &times; 3⁰ &times; 4⁰</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 1 &times; 1 &times; 1</div>
-                    <div class="sol-step"><span class="ans-highlight">= 1</span></div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. Say true or false and justify your answer:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(i) 10 &times; 10¹¹ = 100¹¹</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">LHS = 10¹ &times; 10¹¹ = 10¹²</div>
-                    <div class="sol-step">RHS = 100¹¹ = (10²)¹¹ = 10²²</div>
-                    <div class="sol-step">LHS &ne; RHS &rArr; <span class="ans-highlight">False</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(ii) 2³ > 5²</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">LHS = 2³ = 8, RHS = 5² = 25</div>
-                    <div class="sol-step">8 is not greater than 25 &rArr; <span class="ans-highlight">False</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iii) 2³ &times; 3² = 6⁵</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">LHS = 8 &times; 9 = 72, RHS = 6⁵ = 7776</div>
-                    <div class="sol-step">LHS &ne; RHS &rArr; <span class="ans-highlight">False</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iv) 3⁰ = (1000)⁰</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">LHS = 1, RHS = 1</div>
-                    <div class="sol-step">LHS = RHS &rArr; <span class="ans-highlight">True</span></div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. Express each of the following as a product of prime factors only in exponential form:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(i) 108 &times; 192</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">108 = 2² &times; 3³, 192 = 2⁶ &times; 3¹</div>
-                    <div class="sol-step">= (2² &times; 3³) &times; (2⁶ &times; 3¹) = 2²⁺⁶ &times; 3³⁺¹</div>
-                    <div class="sol-step"><span class="ans-highlight">= 2⁸ &times; 3⁴</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(ii) 270</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">270 = 2 &times; 3 &times; 3 &times; 3 &times; 5</div>
-                    <div class="sol-step"><span class="ans-highlight">= 2 &times; 3³ &times; 5</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iii) 729 &times; 64</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">729 = 3⁶, 64 = 2⁶</div>
-                    <div class="sol-step"><span class="ans-highlight">= 2⁶ &times; 3⁶</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iv) 768</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">768 = 2 &times; 2 &times; 2 &times; 2 &times; 2 &times; 2 &times; 2 &times; 2 &times; 3</div>
-                    <div class="sol-step"><span class="ans-highlight">= 2⁸ &times; 3</span></div>
-                </div>
-            </div>
-
-            <!-- Question 5 -->
-            <div class="sol-card">
-                <div class="question-header">5. Simplify:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(i) <div class="frac"><span class="num">(2⁵)² &times; 7³</span><span class="den">8³ &times; 7</span></b></div></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">2¹⁰ &times; 7³</span><span class="den">(2³)³ &times; 7¹</span></div> = <div class="frac"><span class="num">2¹⁰ &times; 7³</span><span class="den">2⁹ &times; 7¹</span></div></div>
-                    <div class="sol-step">= 2¹⁰⁻⁹ &times; 7³⁻¹ = 2¹ &times; 7² = 2 &times; 49</div>
-                    <div class="sol-step"><span class="ans-highlight">= 98</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(ii) <div class="frac"><span class="num">25 &times; 5² &times; t⁸</span><span class="den">10³ &times; t⁴</span></b></div></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">5² &times; 5² &times; t⁸</span><span class="den">(2 &times; 5)³ &times; t⁴</span></div> = <div class="frac"><span class="num">5⁴ &times; t⁸</span><span class="den">2³ &times; 5³ &times; t⁴</span></div></div>
-                    <div class="sol-step">= <div class="frac"><span class="num">5⁴⁻³ &times; t⁸⁻⁴</span><span class="den">8</span></div> = <div class="frac"><span class="num">5¹ &times; t⁴</span><span class="den">8</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">= <div class="frac"><span class="num">5t⁴</span><span class="den">8</span></div></span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iii) <div class="frac"><span class="num">3⁵ &times; 10⁵ &times; 25</span><span class="den">5⁷ &times; 6⁵</span></b></div></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">3⁵ &times; (2 &times; 5)⁵ &times; 5²</span><span class="den">5⁷ &times; (2 &times; 3)⁵</span></div> = <div class="frac"><span class="num">3⁵ &times; 2⁵ &times; 5⁵ &times; 5²</span><span class="den">5⁷ &times; 2⁵ &times; 3⁵</span></div></div>
-                    <div class="sol-step">= <div class="frac"><span class="num">3⁵ &times; 2⁵ &times; 5⁷</span><span class="den">3⁵ &times; 2⁵ &times; 5⁷</span></div> = 3⁰ &times; 2⁰ &times; 5⁰</div>
-                    <div class="sol-step"><span class="ans-highlight">= 1</span></div>
-                </div>
-            </div>
-        </div>
-        `,
-    "ex11-3": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #FF4081; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #FF4081; font-weight: bold; border-bottom: 1px solid rgba(255,255,255,0.05); line-height: 1.6; text-align: justify; }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; word-break: break-word; overflow-wrap: break-word; }
-            .ans-highlight { color: #FF80AB; font-weight: bold; }
-            .sol-body b, .subpart-title, .sol-step b { color: #FF4081; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. Write the following numbers in the expanded forms:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>279404</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 2 &times; 10⁵ + 7 &times; 10⁴ + 9 &times; 10³ + 4 &times; 10² + 0 &times; 10¹ + 4 &times; 10⁰</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>3006194</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 3 &times; 10⁶ + 0 &times; 10⁵ + 0 &times; 10⁴ + 6 &times; 10³ + 1 &times; 10² + 9 &times; 10¹ + 4 &times; 10⁰</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>2806196</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 2 &times; 10⁶ + 8 &times; 10⁵ + 0 &times; 10⁴ + 6 &times; 10³ + 1 &times; 10² + 9 &times; 10¹ + 6 &times; 10⁰</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>120719</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 1 &times; 10⁵ + 2 &times; 10⁴ + 0 &times; 10³ + 7 &times; 10² + 1 &times; 10¹ + 9 &times; 10⁰</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>20068</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 2 &times; 10⁴ + 0 &times; 10³ + 0 &times; 10² + 6 &times; 10¹ + 8 &times; 10⁰</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="sol-card">
-                <div class="question-header">2. Find the number from each of the following expanded forms:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(a) 8 &times; 10⁴ + 6 &times; 10³ + 0 &times; 10² + 4 &times; 10¹ + 5 &times; 10⁰</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 80000 + 6000 + 0 + 40 + 5</div>
-                    <div class="sol-step"><span class="ans-highlight">= 86045</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(b) 4 &times; 10⁵ + 5 &times; 10³ + 3 &times; 10² + 2 &times; 10⁰</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 400000 + 5000 + 300 + 2</div>
-                    <div class="sol-step"><span class="ans-highlight">= 405302</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(c) 3 &times; 10⁴ + 7 &times; 10² + 5 &times; 10⁰</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 30000 + 700 + 5</div>
-                    <div class="sol-step"><span class="ans-highlight">= 30705</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(d) 9 &times; 10⁵ + 2 &times; 10² + 3 &times; 10¹</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 900000 + 200 + 30</div>
-                    <div class="sol-step"><span class="ans-highlight">= 900230</span></div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. Express the following numbers in standard form:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(i) 5,00,00,000</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 5 &times; 10⁷</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(ii) 70,00,000</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 7 &times; 10⁶</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iii) 3,18,65,00,000</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 3.1865 &times; 10⁹</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(iv) 3,90,878</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 3.90878 &times; 10⁵</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(v) 39087.8</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 3.90878 &times; 10⁴</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(vi) 3908.78</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 3.90878 &times; 10³</span></div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. Express the number appearing in the following statements in standard form:</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b style="color:#FF4081;">(a) Distance between Earth and Moon is 384,000,000 m.</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 3.84 &times; 10⁸ m</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(b) Speed of light in vacuum is 300,000,000 m/s.</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 3 &times; 10⁸ m/s</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(c) Diameter of the Earth is 1,27,56,000 m.</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 1.2756 &times; 10⁷ m</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(d) Diameter of Sun is 1,400,000,000 m.</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 1.4 &times; 10⁹ m</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(e) In a galaxy there are on an average 100,000,000,000 stars.</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 1 &times; 10¹¹ stars</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(f) The universe is estimated to be about 12,000,000,000 years old.</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 1.2 &times; 10¹⁰ years</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(g) The distance of the Sun from the centre of the Milky Way Galaxy is estimated to be 300,000,000,000,000,000,000 m.</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 3 &times; 10²⁰ m</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(h) 60,230,000,000,000,000,000,000 molecules are contained in a drop of water weighing 1.8 gm.</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 6.023 &times; 10²² molecules</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(i) The Earth has 1,353,000,000 cubic km of sea water.</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 1.353 &times; 10⁹ km³</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF4081;">(j) The population of India was about 1,027,000,000 in March, 2001.</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">= 1.027 &times; 10⁹</span></div>
-                </div>
-            </div>
-        </div>
-        `
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FF4081; color: #FFBFD3; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FF4081; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FF4081; padding-right: 9px; color: #FFBFD3; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FF4081; font-weight: 700; color: #FFBFD3; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 64, 129, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF4081; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FF4081 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 64, 129, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF4081 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFBFD3; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFBFD3 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FF4081 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 64, 129, 0.15); border: 1px solid #FF4081; color: #FFBFD3; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 64, 129, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 64, 129, 0.2); color: #FFBFD3; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFBFD3; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFBFD3; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FF4081; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Exponents</div><div class=\"th\">Exponents are a short way of writing repeated multiplication.</div><div class=\"th m\">2 × 2 × 2 = 2<sup>3</sup></div><div class=\"th\">Here 2 is the <span class=\"lb\">base</span> and 3 is the <span class=\"lb\">exponent</span> or <span class=\"lb\">power</span>. We read 2<sup>3</sup> as 2 raised to the power 3.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Laws of Exponents</div><div class=\"th\">For non-zero integers a and b, and whole numbers m and n:</div><div><span class=\"prop-chip\">a<sup>m</sup> × a<sup>n</sup> = a<sup>m + n</sup></span></div><div><span class=\"prop-chip\">a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m − n</sup>, m &gt; n</span></div><div><span class=\"prop-chip\">a<sup>m</sup> ÷ a<sup>n</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">a<sup>n − m</sup></span></span>, n &gt; m</span></div><div><span class=\"prop-chip\">(a<sup>m</sup>)<sup>n</sup> = a<sup>mn</sup></span></div><div><span class=\"prop-chip\">a<sup>m</sup> × b<sup>m</sup> = <span class=\"nb\">(ab)</span><sup>m</sup></span></div><div><span class=\"prop-chip\">a<sup>m</sup> ÷ b<sup>m</sup> = <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">a</span><span class=\"den\">b</span></span>)</span><sup style=\"position:relative;top:-0.6em\">m</sup></span></div><div><span class=\"prop-chip\">a<sup>0</sup> = 1</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Negative Bases</div><div><span class=\"prop-chip\"><span class=\"nb\">(−1)</span><sup>even number</sup> = 1</span></div><div><span class=\"prop-chip\"><span class=\"nb\">(−1)</span><sup>odd number</sup> = −1</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Standard Form</div><div class=\"th\">A large number is written in standard form as:</div><div><span class=\"prop-chip\">m × 10<sup>n</sup></span></div><div class=\"th\">where m is a decimal number from 1.0 up to, but not including, 10.0, and n is a whole number.</div><div class=\"th m\">59,000 = 5.9 × 10<sup>4</sup></div></div>\n</div>",
+  "htmlExercises": {
+    "ex11-1": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FF4081; color: #FFBFD3; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FF4081; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FF4081; padding-right: 9px; color: #FFBFD3; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FF4081; font-weight: 700; color: #FFBFD3; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 64, 129, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF4081; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FF4081 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 64, 129, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF4081 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFBFD3; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFBFD3 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FF4081 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 64, 129, 0.15); border: 1px solid #FF4081; color: #FFBFD3; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 64, 129, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 64, 129, 0.2); color: #FFBFD3; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFBFD3; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFBFD3; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FF4081; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Find the value of:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 2<sup>6</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2<sup>6</sup> = 2 × 2 × 2 × 2 × 2 × 2</div><div>= 64</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">64</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 9<sup>3</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>9<sup>3</sup> = 9 × 9 × 9</div><div>= 729</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">729</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 11<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>11<sup>2</sup> = 11 × 11</div><div>= 121</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">121</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 5<sup>4</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>5<sup>4</sup> = 5 × 5 × 5 × 5</div><div>= 625</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">625</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Express the following in exponential form:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 6 × 6 × 6 × 6</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Counting how many times each number or letter is multiplied:</div><div>6 × 6 × 6 × 6</div><div>= 6<sup>4</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">6<sup>4</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) t × t</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Counting how many times each number or letter is multiplied:</div><div>t × t</div><div>= t<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">t<sup>2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) b × b × b × b</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Counting how many times each number or letter is multiplied:</div><div>b × b × b × b</div><div>= b<sup>4</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">b<sup>4</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 5 × 5 × 7 × 7 × 7</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Counting how many times each number or letter is multiplied:</div><div>5 × 5 × 7 × 7 × 7</div><div>= 5<sup>2</sup> × 7<sup>3</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">5<sup>2</sup> × 7<sup>3</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) 2 × 2 × a × a</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Counting how many times each number or letter is multiplied:</div><div>2 × 2 × a × a</div><div>= 2<sup>2</sup> × a<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2<sup>2</sup> × a<sup>2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vi) a × a × a × c × c × c × c × d</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Counting how many times each number or letter is multiplied:</div><div>a × a × a × c × c × c × c × d</div><div>= a<sup>3</sup> × c<sup>4</sup> × d</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">a<sup>3</sup> × c<sup>4</sup> × d</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Express each of the following numbers using exponential notation:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 512</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Writing the prime factors:</div><div>512 = 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2</div><div>= 2<sup>9</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2<sup>9</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 343</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Writing the prime factors:</div><div>343 = 7 × 7 × 7</div><div>= 7<sup>3</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">7<sup>3</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 729</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Writing the prime factors:</div><div>729 = 3 × 3 × 3 × 3 × 3 × 3</div><div>= 3<sup>6</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3<sup>6</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 3125</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Writing the prime factors:</div><div>3125 = 5 × 5 × 5 × 5 × 5</div><div>= 5<sup>5</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">5<sup>5</sup></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Identify the greater number, wherever possible, in each of the following:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 4<sup>3</sup> or 3<sup>4</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>4<sup>3</sup> = 4 × 4 × 4</div><div>= 64</div><div>3<sup>4</sup> = 3 × 3 × 3 × 3</div><div>= 81</div><div class=\"why\">Comparing the two values:</div><div>81 &gt; 64</div><div>So, 3<sup>4</sup> is the greater number.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3<sup>4</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 5<sup>3</sup> or 3<sup>5</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>5<sup>3</sup> = 5 × 5 × 5</div><div>= 125</div><div>3<sup>5</sup> = 3 × 3 × 3 × 3 × 3</div><div>= 243</div><div class=\"why\">Comparing the two values:</div><div>243 &gt; 125</div><div>So, 3<sup>5</sup> is the greater number.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3<sup>5</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 2<sup>8</sup> or 8<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2<sup>8</sup> = 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2</div><div>= 256</div><div>8<sup>2</sup> = 8 × 8</div><div>= 64</div><div class=\"why\">Comparing the two values:</div><div>256 &gt; 64</div><div>So, 2<sup>8</sup> is the greater number.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2<sup>8</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 100<sup>2</sup> or 2<sup>100</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>100<sup>2</sup> = 100 × 100</div><div>= 10,000</div><div>2<sup>10</sup> = 1024</div><div>2<sup>100</sup> = (2<sup>10</sup>)<sup>10</sup></div><div>= <span class=\"nb\">(1024)</span><sup>10</sup></div><div class=\"why\"><span class=\"nb\">(1024)</span><sup>10</sup> is far greater than 10,000.</div><div>So, 2<sup>100</sup> is the greater number.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2<sup>100</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) 2<sup>10</sup> or 10<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2<sup>10</sup> = 1024</div><div>10<sup>2</sup> = 10 × 10</div><div>= 100</div><div class=\"why\">Comparing the two values:</div><div>1024 &gt; 100</div><div>So, 2<sup>10</sup> is the greater number.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2<sup>10</sup></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">Express each of the following as product of powers of their prime factors:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 648</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Writing the prime factors:</div><div>648 = 2 × 2 × 2 × 3 × 3 × 3 × 3</div><div>= 2<sup>3</sup> × 3<sup>4</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2<sup>3</sup> × 3<sup>4</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 405</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Writing the prime factors:</div><div>405 = 3 × 3 × 3 × 3 × 5</div><div>= 3<sup>4</sup> × 5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3<sup>4</sup> × 5</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 540</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Writing the prime factors:</div><div>540 = 2 × 2 × 3 × 3 × 3 × 5</div><div>= 2<sup>2</sup> × 3<sup>3</sup> × 5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2<sup>2</sup> × 3<sup>3</sup> × 5</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 3,600</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Writing the prime factors:</div><div>3600 = 2 × 2 × 2 × 2 × 3 × 3 × 5 × 5</div><div>= 2<sup>4</sup> × 3<sup>2</sup> × 5<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2<sup>4</sup> × 3<sup>2</sup> × 5<sup>2</sup></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">Simplify:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 2 × 10<sup>3</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2 × 10<sup>3</sup></div><div>= 2 × 1000</div><div>= 2000</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2000</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 7<sup>2</sup> × 2<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>7<sup>2</sup> × 2<sup>2</sup></div><div>= 49 × 4</div><div>= 196</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">196</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 2<sup>3</sup> × 5</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2<sup>3</sup> × 5</div><div>= 8 × 5</div><div>= 40</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">40</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 3 × 4<sup>4</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>3 × 4<sup>4</sup></div><div>= 3 × 256</div><div>= 768</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">768</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) 0 × 10<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>0 × 10<sup>2</sup></div><div>= 0 × 100</div><div>= 0</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vi) 5<sup>2</sup> × 3<sup>3</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>5<sup>2</sup> × 3<sup>3</sup></div><div>= 25 × 27</div><div>= 675</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">675</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vii) 2<sup>4</sup> × 3<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2<sup>4</sup> × 3<sup>2</sup></div><div>= 16 × 9</div><div>= 144</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">144</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(viii) 3<sup>2</sup> × 10<sup>4</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>3<sup>2</sup> × 10<sup>4</sup></div><div>= 9 × 10000</div><div>= 90,000</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">90,000</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">Simplify:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) <span class=\"nb\">(−4)</span><sup>3</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">(−4)</span><sup>3</sup></div><div>= <span class=\"nb\">(−4)</span> × <span class=\"nb\">(−4)</span> × <span class=\"nb\">(−4)</span></div><div>= 16 × <span class=\"nb\">(−4)</span></div><div>= −64</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−64</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) <span class=\"nb\">(−3)</span> × <span class=\"nb\">(−2)</span><sup>3</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">(−3)</span> × <span class=\"nb\">(−2)</span><sup>3</sup></div><div>= <span class=\"nb\">(−3)</span> × <span class=\"nb\">(−8)</span></div><div>= 24</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">24</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) <span class=\"nb\">(−3)</span><sup>2</sup> × <span class=\"nb\">(−5)</span><sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">(−3)</span><sup>2</sup> × <span class=\"nb\">(−5)</span><sup>2</sup></div><div>= 9 × 25</div><div>= 225</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">225</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) <span class=\"nb\">(−2)</span><sup>3</sup> × <span class=\"nb\">(−10)</span><sup>3</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">(−2)</span><sup>3</sup> × <span class=\"nb\">(−10)</span><sup>3</sup></div><div>= <span class=\"nb\">(−8)</span> × <span class=\"nb\">(−1000)</span></div><div>= 8000</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">8000</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 8:</div><div class=\"q-text\">Compare the following numbers:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 2.7 × 10<sup>12</sup> ; 1.5 × 10<sup>8</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Comparing the powers of 10:</div><div>10<sup>12</sup> &gt; 10<sup>8</sup></div><div>So, 2.7 × 10<sup>12</sup> &gt; 1.5 × 10<sup>8</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">2.7 × 10<sup>12</sup></span> &gt; <span class=\"nb\">1.5 × 10<sup>8</sup></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 4 × 10<sup>14</sup> ; 3 × 10<sup>17</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Comparing the powers of 10:</div><div>10<sup>17</sup> &gt; 10<sup>14</sup></div><div>So, 3 × 10<sup>17</sup> &gt; 4 × 10<sup>14</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3 × 10<sup>17</sup> &gt; 4 × 10<sup>14</sup></span></div></div></div></div>\n</div>",
+    "ex11-2": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FF4081; color: #FFBFD3; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FF4081; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FF4081; padding-right: 9px; color: #FFBFD3; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FF4081; font-weight: 700; color: #FFBFD3; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 64, 129, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF4081; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FF4081 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 64, 129, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF4081 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFBFD3; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFBFD3 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FF4081 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 64, 129, 0.15); border: 1px solid #FF4081; color: #FFBFD3; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 64, 129, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 64, 129, 0.2); color: #FFBFD3; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFBFD3; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFBFD3; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FF4081; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Fill in the blanks:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) 2<sup>3</sup> × 2<sup>4</sup> = 2<span style=\"display:inline-block;width:13px;height:13px;border:1.5px solid #FF4081;border-radius:2px;position:relative;top:-8px;margin-left:2px\"></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Using a<sup>m</sup> × a<sup>n</sup> = a<sup>m + n</sup>:</div><div>2<sup>3</sup> × 2<sup>4</sup></div><div>= 2<sup>3 + 4</sup></div><div>= 2<sup>7</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Blank = 7,</span> <span class=\"nb\">2<sup>7</sup></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) <span class=\"nb\">(−4)</span><sup>5</sup> × <span class=\"nb\">(−4)</span><sup>6</sup> = <span class=\"nb\">(−4)</span><span style=\"display:inline-block;width:13px;height:13px;border:1.5px solid #FF4081;border-radius:2px;position:relative;top:-8px;margin-left:2px\"></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Using a<sup>m</sup> × a<sup>n</sup> = a<sup>m + n</sup>:</div><div><span class=\"nb\">(−4)</span><sup>5</sup> × <span class=\"nb\">(−4)</span><sup>6</sup></div><div>= <span class=\"nb\">(−4)</span><sup>5 + 6</sup></div><div>= <span class=\"nb\">(−4)</span><sup>11</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Blank = 11,</span> <span class=\"nb\"><span class=\"nb\">(−4)</span><sup>11</sup></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">7</sup> × <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">4</sup> = <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><span style=\"display:inline-block;width:13px;height:13px;border:1.5px solid #FF4081;border-radius:2px;position:relative;top:-8px;margin-left:2px\"></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Using a<sup>m</sup> × a<sup>n</sup> = a<sup>m + n</sup>:</div><div><span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">7</sup> × <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">4</sup></div><div>= <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">7 + 4</sup></div><div>= <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">11</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Blank = 11,</span> <span class=\"nb\"><span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">11</sup></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>)</span><sup style=\"position:relative;top:-0.6em\">8</sup> ÷ <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>)</span><sup style=\"position:relative;top:-0.6em\">5</sup> = <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>)</span><span style=\"display:inline-block;width:13px;height:13px;border:1.5px solid #FF4081;border-radius:2px;position:relative;top:-8px;margin-left:2px\"></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Using a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m − n</sup>:</div><div><span class=\"nb\">(<span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>)</span><sup style=\"position:relative;top:-0.6em\">8</sup> ÷ <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>)</span><sup style=\"position:relative;top:-0.6em\">5</sup></div><div>= <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>)</span><sup style=\"position:relative;top:-0.6em\">8 − 5</sup></div><div>= <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>)</span><sup style=\"position:relative;top:-0.6em\">3</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Blank = 3,</span> <span class=\"nb\"><span class=\"nb\">(<span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>)</span><sup style=\"position:relative;top:-0.6em\">3</sup></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(e) <span class=\"nb\">(−4)</span><sup>9</sup> ÷ <span class=\"nb\">(−4)</span><sup>3</sup> = <span class=\"nb\">(−4)</span><span style=\"display:inline-block;width:13px;height:13px;border:1.5px solid #FF4081;border-radius:2px;position:relative;top:-8px;margin-left:2px\"></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Using a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m − n</sup>:</div><div><span class=\"nb\">(−4)</span><sup>9</sup> ÷ <span class=\"nb\">(−4)</span><sup>3</sup></div><div>= <span class=\"nb\">(−4)</span><sup>9 − 3</sup></div><div>= <span class=\"nb\">(−4)</span><sup>6</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Blank = 6,</span> <span class=\"nb\"><span class=\"nb\">(−4)</span><sup>6</sup></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(f) <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">7</span></span>)</span><sup style=\"position:relative;top:-0.6em\">7</sup> ÷ <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">7</span></span>)</span> = <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">7</span></span>)</span><span style=\"display:inline-block;width:13px;height:13px;border:1.5px solid #FF4081;border-radius:2px;position:relative;top:-8px;margin-left:2px\"></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Using a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m − n</sup>:</div><div><span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">7</span></span>)</span><sup style=\"position:relative;top:-0.6em\">7</sup> ÷ <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">7</span></span>)</span></div><div>= <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">7</span></span>)</span><sup style=\"position:relative;top:-0.6em\">7 − 1</sup></div><div>= <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">7</span></span>)</span><sup style=\"position:relative;top:-0.6em\">6</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Blank = 6,</span> <span class=\"nb\"><span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">7</span></span>)</span><sup style=\"position:relative;top:-0.6em\">6</sup></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(g) 8<sup>13</sup> ÷ 8<sup>19</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\" style=\"padding-top:5px\">8<span style=\"display:inline-block;width:9px;height:9px;border:1.5px solid #FF4081;border-radius:2px;position:relative;top:-3px;margin-left:2px\"></span></span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Using a<sup>m</sup> ÷ a<sup>n</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">a<sup>n − m</sup></span></span>:</div><div>8<sup>13</sup> ÷ 8<sup>19</sup></div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">8<sup>19 − 13</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">8<sup>6</sup></span></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Blank = 6,</span> <span class=\"nb\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">8<sup>6</sup></span></span></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(h) <span class=\"nb\">(−4)</span><sup>11</sup> ÷ <span class=\"nb\">(−4)</span><sup>15</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\" style=\"padding-top:5px\">(−4)<span style=\"display:inline-block;width:9px;height:9px;border:1.5px solid #FF4081;border-radius:2px;position:relative;top:-3px;margin-left:2px\"></span></span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Using a<sup>m</sup> ÷ a<sup>n</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">a<sup>n − m</sup></span></span>:</div><div><span class=\"nb\">(−4)</span><sup>11</sup> ÷ <span class=\"nb\">(−4)</span><sup>15</sup></div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">(−4)<sup>15 − 11</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">(−4)<sup>4</sup></span></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Blank = 4,</span> <span class=\"nb\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">(−4)<sup>4</sup></span></span></span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Simplify:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">2</sup> × <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">3</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Using a<sup>m</sup> × a<sup>n</sup> = a<sup>m + n</sup>:</div><div><span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">2</sup> × <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">3</sup></div><div>= <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">2 + 3</sup></div><div>= <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">5</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">5</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">4</span></span>)</span><sup style=\"position:relative;top:-0.6em\">4</sup> ÷ <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">4</span></span>)</span><sup style=\"position:relative;top:-0.6em\">2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Using a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m − n</sup>:</div><div><span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">4</span></span>)</span><sup style=\"position:relative;top:-0.6em\">4</sup> ÷ <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">4</span></span>)</span><sup style=\"position:relative;top:-0.6em\">2</sup></div><div>= <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">4</span></span>)</span><sup style=\"position:relative;top:-0.6em\">4 − 2</sup></div><div>= <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">4</span></span>)</span><sup style=\"position:relative;top:-0.6em\">2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">(<span class=\"frac\"><span class=\"num\">−3</span><span class=\"den\">4</span></span>)</span><sup style=\"position:relative;top:-0.6em\">2</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) <span class=\"nb\">(−4)</span><sup>6</sup> ÷ <span class=\"nb\">(−4)</span><sup>8</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Using a<sup>m</sup> ÷ a<sup>n</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">a<sup>n − m</sup></span></span>:</div><div><span class=\"nb\">(−4)</span><sup>6</sup> ÷ <span class=\"nb\">(−4)</span><sup>8</sup></div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">(−4)<sup>8 − 6</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">(−4)<sup>2</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">16</span></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">(−4)<sup>2</sup></span></span> (or <span class=\"nb\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">16</span></span>)</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) (<span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2<sup>3</sup></span></span>)<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>(<span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2<sup>3</sup></span></span>)<sup>2</sup></div><div>= <span class=\"frac\"><span class=\"num\">1<sup>2</sup></span><span class=\"den\">(2<sup>3</sup>)<sup>2</sup></span></span></div><div class=\"why\">Using (a<sup>m</sup>)<sup>n</sup> = a<sup>mn</sup>:</div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2<sup>3 × 2</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2<sup>6</sup></span></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2<sup>6</sup></span></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(e) <span class=\"frac\"><span class=\"num\">2<sup>3</sup> × 3<sup>4</sup> × 4</span><span class=\"den\">3 × 32</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"frac\"><span class=\"num\">2<sup>3</sup> × 3<sup>4</sup> × 4</span><span class=\"den\">3 × 32</span></span></div><div class=\"why\">Writing 4 = 2<sup>2</sup> and 32 = 2<sup>5</sup>:</div><div>= <span class=\"frac\"><span class=\"num\">2<sup>3</sup> × 3<sup>4</sup> × 2<sup>2</sup></span><span class=\"den\">3 × 2<sup>5</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">2<sup>3 + 2</sup> × 3<sup>4</sup></span><span class=\"den\">3 × 2<sup>5</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">2<sup>5</sup> × 3<sup>4</sup></span><span class=\"den\">2<sup>5</sup> × 3<sup>1</sup></span></span></div><div>= 2<sup>5 − 5</sup> × 3<sup>4 − 1</sup></div><div>= 2<sup>0</sup> × 3<sup>3</sup></div><div>= 1 × 27</div><div>= 27</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">3<sup>3</sup> = 27</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(f) <span class=\"frac\"><span class=\"num\">3<sup>7</sup></span><span class=\"den\">3<sup>4</sup> × 3<sup>3</sup></span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"frac\"><span class=\"num\">3<sup>7</sup></span><span class=\"den\">3<sup>4</sup> × 3<sup>3</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">3<sup>7</sup></span><span class=\"den\">3<sup>4 + 3</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">3<sup>7</sup></span><span class=\"den\">3<sup>7</sup></span></span></div><div>= 3<sup>7 − 7</sup></div><div>= 3<sup>0</sup></div><div>= 1</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(g) <span class=\"frac\"><span class=\"num\">2<sup>8</sup> × a<sup>5</sup></span><span class=\"den\">4<sup>3</sup> × a<sup>3</sup></span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"frac\"><span class=\"num\">2<sup>8</sup> × a<sup>5</sup></span><span class=\"den\">4<sup>3</sup> × a<sup>3</sup></span></span></div><div class=\"why\">Writing 4 = 2<sup>2</sup>:</div><div>= <span class=\"frac\"><span class=\"num\">2<sup>8</sup> × a<sup>5</sup></span><span class=\"den\">(2<sup>2</sup>)<sup>3</sup> × a<sup>3</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">2<sup>8</sup> × a<sup>5</sup></span><span class=\"den\">2<sup>6</sup> × a<sup>3</sup></span></span></div><div>= 2<sup>8 − 6</sup> × a<sup>5 − 3</sup></div><div>= 2<sup>2</sup> × a<sup>2</sup></div><div>= 4a<sup>2</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">4a<sup>2</sup> (or <span class=\"nb\">(2a)</span><sup>2</sup>)</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(h) [<span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">4</sup>]<sup style=\"position:relative;top:-0.6em\">2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Using (a<sup>m</sup>)<sup>n</sup> = a<sup>mn</sup>:</div><div>[<span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">4</sup>]<sup style=\"position:relative;top:-0.6em\">2</sup></div><div>= <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">4 × 2</sup></div><div>= <span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">8</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>)</span><sup style=\"position:relative;top:-0.6em\">8</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(i) 2<sup>0</sup> + 3<sup>0</sup> + 4<sup>0</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Any non-zero number raised to the power 0 is 1.</div><div>2<sup>0</sup> + 3<sup>0</sup> + 4<sup>0</sup></div><div>= 1 + 1 + 1</div><div>= 3</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(j) 2<sup>0</sup> × 3<sup>0</sup> × 4<sup>0</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Any non-zero number raised to the power 0 is 1.</div><div>2<sup>0</sup> × 3<sup>0</sup> × 4<sup>0</sup></div><div>= 1 × 1 × 1</div><div>= 1</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Say true or false and justify your answer:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 10 × 10<sup>11</sup> = 100<sup>11</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>LHS = 10 × 10<sup>11</sup></div><div>= 10<sup>1 + 11</sup></div><div>= 10<sup>12</sup></div><div>RHS = 100<sup>11</sup></div><div>= (10<sup>2</sup>)<sup>11</sup></div><div>= 10<sup>22</sup></div><div>LHS ≠ RHS</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">False</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 2<sup>3</sup> &gt; 5<sup>2</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>LHS = 2<sup>3</sup></div><div>= 8</div><div>RHS = 5<sup>2</sup></div><div>= 25</div><div class=\"why\">8 is not greater than 25.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">False</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 2<sup>3</sup> × 3<sup>2</sup> = 6<sup>5</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>LHS = 2<sup>3</sup> × 3<sup>2</sup></div><div>= 8 × 9</div><div>= 72</div><div>RHS = 6<sup>5</sup></div><div>= 7776</div><div>LHS ≠ RHS</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">False</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 3<sup>0</sup> = <span class=\"nb\">(1000)</span><sup>0</sup></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>LHS = 3<sup>0</sup></div><div>= 1</div><div>RHS = <span class=\"nb\">(1000)</span><sup>0</sup></div><div>= 1</div><div>LHS = RHS</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">True</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Express each of the following as a product of prime factors only in exponential form:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 108 × 192</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Writing the prime factors:</div><div>108 = 2 × 2 × 3 × 3 × 3</div><div>= 2<sup>2</sup> × 3<sup>3</sup></div><div>192 = 2 × 2 × 2 × 2 × 2 × 2 × 3</div><div>= 2<sup>6</sup> × 3<sup>1</sup></div><div class=\"why\">Multiplying:</div><div>108 × 192 = (2<sup>2</sup> × 3<sup>3</sup>) × (2<sup>6</sup> × 3<sup>1</sup>)</div><div>= 2<sup>2 + 6</sup> × 3<sup>3 + 1</sup></div><div>= 2<sup>8</sup> × 3<sup>4</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2<sup>8</sup> × 3<sup>4</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 270</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Writing the prime factors:</div><div>270 = 2 × 3 × 3 × 3 × 5</div><div>= 2 × 3<sup>3</sup> × 5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2 × 3<sup>3</sup> × 5</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 729 × 64</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Writing the prime factors:</div><div>729 = 3 × 3 × 3 × 3 × 3 × 3</div><div>= 3<sup>6</sup></div><div>64 = 2 × 2 × 2 × 2 × 2 × 2</div><div>= 2<sup>6</sup></div><div class=\"why\">Multiplying:</div><div>729 × 64 = 3<sup>6</sup> × 2<sup>6</sup></div><div>= 2<sup>6</sup> × 3<sup>6</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2<sup>6</sup> × 3<sup>6</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 768</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Writing the prime factors:</div><div>768 = 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 3</div><div>= 2<sup>8</sup> × 3</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2<sup>8</sup> × 3</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">Simplify:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) <span class=\"frac\"><span class=\"num\">(2<sup>5</sup>)<sup>2</sup> × 7<sup>3</sup></span><span class=\"den\">8<sup>3</sup> × 7</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"frac\"><span class=\"num\">(2<sup>5</sup>)<sup>2</sup> × 7<sup>3</sup></span><span class=\"den\">8<sup>3</sup> × 7</span></span></div><div class=\"why\">Writing 8 = 2<sup>3</sup>:</div><div>= <span class=\"frac\"><span class=\"num\">2<sup>10</sup> × 7<sup>3</sup></span><span class=\"den\">(2<sup>3</sup>)<sup>3</sup> × 7</span></span></div><div>= <span class=\"frac\"><span class=\"num\">2<sup>10</sup> × 7<sup>3</sup></span><span class=\"den\">2<sup>9</sup> × 7<sup>1</sup></span></span></div><div>= 2<sup>10 − 9</sup> × 7<sup>3 − 1</sup></div><div>= 2<sup>1</sup> × 7<sup>2</sup></div><div>= 2 × 49</div><div>= 98</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">98</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) <span class=\"frac\"><span class=\"num\">25 × 5<sup>2</sup> × t<sup>8</sup></span><span class=\"den\">10<sup>3</sup> × t<sup>4</sup></span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"frac\"><span class=\"num\">25 × 5<sup>2</sup> × t<sup>8</sup></span><span class=\"den\">10<sup>3</sup> × t<sup>4</sup></span></span></div><div class=\"why\">Writing 25 = 5<sup>2</sup> and 10 = 2 × 5:</div><div>= <span class=\"frac\"><span class=\"num\">5<sup>2</sup> × 5<sup>2</sup> × t<sup>8</sup></span><span class=\"den\">(2 × 5)<sup>3</sup> × t<sup>4</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">5<sup>4</sup> × t<sup>8</sup></span><span class=\"den\">2<sup>3</sup> × 5<sup>3</sup> × t<sup>4</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">5<sup>4 − 3</sup> × t<sup>8 − 4</sup></span><span class=\"den\">2<sup>3</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">5 × t<sup>4</sup></span><span class=\"den\">8</span></span></div><div>= <span class=\"frac\"><span class=\"num\">5t<sup>4</sup></span><span class=\"den\">8</span></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"frac\"><span class=\"num\">5t<sup>4</sup></span><span class=\"den\">8</span></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) <span class=\"frac\"><span class=\"num\">3<sup>5</sup> × 10<sup>5</sup> × 25</span><span class=\"den\">5<sup>7</sup> × 6<sup>5</sup></span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"frac\"><span class=\"num\">3<sup>5</sup> × 10<sup>5</sup> × 25</span><span class=\"den\">5<sup>7</sup> × 6<sup>5</sup></span></span></div><div class=\"why\">Writing 10 = 2 × 5, 25 = 5<sup>2</sup> and <span class=\"nb\">6 = 2 × 3:</span></div><div>= <span class=\"frac\"><span class=\"num\">3<sup>5</sup> × <span class=\"nb\">(2 × 5)</span><sup>5</sup> × 5<sup>2</sup></span><span class=\"den\">5<sup>7</sup> × <span class=\"nb\">(2 × 3)</span><sup>5</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">3<sup>5</sup> × 2<sup>5</sup> × 5<sup>5</sup> × 5<sup>2</sup></span><span class=\"den\">5<sup>7</sup> × 2<sup>5</sup> × 3<sup>5</sup></span></span></div><div>= <span class=\"frac\"><span class=\"num\">3<sup>5</sup> × 2<sup>5</sup> × 5<sup>7</sup></span><span class=\"den\">3<sup>5</sup> × 2<sup>5</sup> × 5<sup>7</sup></span></span></div><div>= 3<sup>0</sup> × 2<sup>0</sup> × 5<sup>0</sup></div><div>= 1 × 1 × 1</div><div>= 1</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1</span></div></div></div></div>\n</div>",
+    "ex11-3": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FF4081; color: #FFBFD3; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FF4081; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FF4081; padding-right: 9px; color: #FFBFD3; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FF4081; font-weight: 700; color: #FFBFD3; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 64, 129, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF4081; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FF4081 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 64, 129, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF4081 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFBFD3; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFBFD3 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FF4081 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 64, 129, 0.15); border: 1px solid #FF4081; color: #FFBFD3; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 64, 129, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 64, 129, 0.2); color: #FFBFD3; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFBFD3; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFBFD3; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FF4081; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Write the following numbers in the expanded forms:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 279404</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Multiplying each digit by the power of 10 for its place:</div><div>279404 = <span class=\"nb\">2 × 10<sup>5</sup></span> + <span class=\"nb\">7 × 10<sup>4</sup></span> + <span class=\"nb\">9 × 10<sup>3</sup></span> + <span class=\"nb\">4 × 10<sup>2</sup></span> + <span class=\"nb\">0 × 10<sup>1</sup></span> + <span class=\"nb\">4 × 10<sup>0</sup></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">2 × 10<sup>5</sup></span> + <span class=\"nb\">7 × 10<sup>4</sup></span> + <span class=\"nb\">9 × 10<sup>3</sup></span> + <span class=\"nb\">4 × 10<sup>2</sup></span> + <span class=\"nb\">0 × 10<sup>1</sup></span> + <span class=\"nb\">4 × 10<sup>0</sup></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 3006194</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Multiplying each digit by the power of 10 for its place:</div><div>3006194 = <span class=\"nb\">3 × 10<sup>6</sup></span> + <span class=\"nb\">0 × 10<sup>5</sup></span> + <span class=\"nb\">0 × 10<sup>4</sup></span> + <span class=\"nb\">6 × 10<sup>3</sup></span> + <span class=\"nb\">1 × 10<sup>2</sup></span> + <span class=\"nb\">9 × 10<sup>1</sup></span> + <span class=\"nb\">4 × 10<sup>0</sup></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">3 × 10<sup>6</sup></span> + <span class=\"nb\">0 × 10<sup>5</sup></span> + <span class=\"nb\">0 × 10<sup>4</sup></span> + <span class=\"nb\">6 × 10<sup>3</sup></span> + <span class=\"nb\">1 × 10<sup>2</sup></span> + <span class=\"nb\">9 × 10<sup>1</sup></span> + <span class=\"nb\">4 × 10<sup>0</sup></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 2806196</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Multiplying each digit by the power of 10 for its place:</div><div>2806196 = <span class=\"nb\">2 × 10<sup>6</sup></span> + <span class=\"nb\">8 × 10<sup>5</sup></span> + <span class=\"nb\">0 × 10<sup>4</sup></span> + <span class=\"nb\">6 × 10<sup>3</sup></span> + <span class=\"nb\">1 × 10<sup>2</sup></span> + <span class=\"nb\">9 × 10<sup>1</sup></span> + <span class=\"nb\">6 × 10<sup>0</sup></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">2 × 10<sup>6</sup></span> + <span class=\"nb\">8 × 10<sup>5</sup></span> + <span class=\"nb\">0 × 10<sup>4</sup></span> + <span class=\"nb\">6 × 10<sup>3</sup></span> + <span class=\"nb\">1 × 10<sup>2</sup></span> + <span class=\"nb\">9 × 10<sup>1</sup></span> + <span class=\"nb\">6 × 10<sup>0</sup></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 120719</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Multiplying each digit by the power of 10 for its place:</div><div>120719 = <span class=\"nb\">1 × 10<sup>5</sup></span> + <span class=\"nb\">2 × 10<sup>4</sup></span> + <span class=\"nb\">0 × 10<sup>3</sup></span> + <span class=\"nb\">7 × 10<sup>2</sup></span> + <span class=\"nb\">1 × 10<sup>1</sup></span> + <span class=\"nb\">9 × 10<sup>0</sup></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">1 × 10<sup>5</sup></span> + <span class=\"nb\">2 × 10<sup>4</sup></span> + <span class=\"nb\">0 × 10<sup>3</sup></span> + <span class=\"nb\">7 × 10<sup>2</sup></span> + <span class=\"nb\">1 × 10<sup>1</sup></span> + <span class=\"nb\">9 × 10<sup>0</sup></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) 20068</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Multiplying each digit by the power of 10 for its place:</div><div>20068 = <span class=\"nb\">2 × 10<sup>4</sup></span> + <span class=\"nb\">0 × 10<sup>3</sup></span> + <span class=\"nb\">0 × 10<sup>2</sup></span> + <span class=\"nb\">6 × 10<sup>1</sup></span> + <span class=\"nb\">8 × 10<sup>0</sup></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">2 × 10<sup>4</sup></span> + <span class=\"nb\">0 × 10<sup>3</sup></span> + <span class=\"nb\">0 × 10<sup>2</sup></span> + <span class=\"nb\">6 × 10<sup>1</sup></span> + <span class=\"nb\">8 × 10<sup>0</sup></span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Find the number from each of the following expanded forms:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) <span class=\"nb\">8 × 10<sup>4</sup></span> + <span class=\"nb\">6 × 10<sup>3</sup></span> + <span class=\"nb\">0 × 10<sup>2</sup></span> + <span class=\"nb\">4 × 10<sup>1</sup></span> + <span class=\"nb\">5 × 10<sup>0</sup></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">8 × 10<sup>4</sup></span> + <span class=\"nb\">6 × 10<sup>3</sup></span> + <span class=\"nb\">0 × 10<sup>2</sup></span> + <span class=\"nb\">4 × 10<sup>1</sup></span> + <span class=\"nb\">5 × 10<sup>0</sup></span></div><div>= 80000 + 6000 + 0 + 40 + 5</div><div>= 86045</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">86045</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) <span class=\"nb\">4 × 10<sup>5</sup></span> + <span class=\"nb\">5 × 10<sup>3</sup></span> + <span class=\"nb\">3 × 10<sup>2</sup></span> + <span class=\"nb\">2 × 10<sup>0</sup></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">4 × 10<sup>5</sup></span> + <span class=\"nb\">5 × 10<sup>3</sup></span> + <span class=\"nb\">3 × 10<sup>2</sup></span> + <span class=\"nb\">2 × 10<sup>0</sup></span></div><div>= 400000 + 5000 + 300 + 2</div><div>= 405302</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">405302</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) <span class=\"nb\">3 × 10<sup>4</sup></span> + <span class=\"nb\">7 × 10<sup>2</sup></span> + <span class=\"nb\">5 × 10<sup>0</sup></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">3 × 10<sup>4</sup></span> + <span class=\"nb\">7 × 10<sup>2</sup></span> + <span class=\"nb\">5 × 10<sup>0</sup></span></div><div>= 30000 + 700 + 5</div><div>= 30705</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">30705</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) <span class=\"nb\">9 × 10<sup>5</sup></span> + <span class=\"nb\">2 × 10<sup>2</sup></span> + <span class=\"nb\">3 × 10<sup>1</sup></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">9 × 10<sup>5</sup></span> + <span class=\"nb\">2 × 10<sup>2</sup></span> + <span class=\"nb\">3 × 10<sup>1</sup></span></div><div>= 900000 + 200 + 30</div><div>= 900230</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">900230</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Express the following numbers in standard form:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) 5,00,00,000</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 7 places to the left:</div><div>5,00,00,000</div><div>= 5 × 10<sup>7</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">5 × 10<sup>7</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) 70,00,000</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 6 places to the left:</div><div>70,00,000</div><div>= 7 × 10<sup>6</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">7 × 10<sup>6</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 3,18,65,00,000</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 9 places to the left:</div><div>3,18,65,00,000</div><div>= 3.1865 × 10<sup>9</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3.1865 × 10<sup>9</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) 3,90,878</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 5 places to the left:</div><div>3,90,878</div><div>= 3.90878 × 10<sup>5</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3.90878 × 10<sup>5</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) 39087.8</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 4 places to the left:</div><div>39087.8</div><div>= 3.90878 × 10<sup>4</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3.90878 × 10<sup>4</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vi) 3908.78</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 3 places to the left:</div><div>3908.78</div><div>= 3.90878 × 10<sup>3</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3.90878 × 10<sup>3</sup></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Express the number appearing in the following statements in standard form:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) Distance between Earth and Moon is 384,000,000 m.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 8 places to the left:</div><div>384,000,000</div><div>= 3.84 × 10<sup>8</sup> m</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3.84 × 10<sup>8</sup> m</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) Speed of light in vacuum is 300,000,000 m/s.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 8 places to the left:</div><div>300,000,000</div><div>= 3 × 10<sup>8</sup> m/s</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3 × 10<sup>8</sup> m/s</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) Diameter of the Earth is 1,27,56,000 m.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 7 places to the left:</div><div>1,27,56,000</div><div>= 1.2756 × 10<sup>7</sup> m</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1.2756 × 10<sup>7</sup> m</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) Diameter of Sun is 1,400,000,000 m.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 9 places to the left:</div><div>1,400,000,000</div><div>= 1.4 × 10<sup>9</sup> m</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1.4 × 10<sup>9</sup> m</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(e) In a galaxy there are on an average 100,000,000,000 stars.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 11 places to the left:</div><div>100,000,000,000</div><div>= 1 × 10<sup>11</sup> stars</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1 × 10<sup>11</sup> stars</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(f) The universe is estimated to be about 12,000,000,000 years old.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 10 places to the left:</div><div>12,000,000,000</div><div>= 1.2 × 10<sup>10</sup> years</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1.2 × 10<sup>10</sup> years</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(g) The distance of the Sun from the centre of the Milky Way Galaxy is estimated to be 300,000,000,000,000,000,000 m.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 20 places to the left:</div><div>300,000,000,000,000,000,000</div><div>= 3 × 10<sup>20</sup> m</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">3 × 10<sup>20</sup> m</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(h) 60,230,000,000,000,000,000,000 molecules are contained in a drop of water weighing 1.8 gm.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 22 places to the left:</div><div>60,230,000,000,000,000,000,000</div><div>= 6.023 × 10<sup>22</sup> molecules</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">6.023 × 10<sup>22</sup> molecules</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(i) The Earth has 1,353,000,000 cubic km of sea water.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 9 places to the left:</div><div>1,353,000,000</div><div>= 1.353 × 10<sup>9</sup> km<sup>3</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1.353 × 10<sup>9</sup> km<sup>3</sup></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(j) The population of India was about 1,027,000,000 in March, 2001.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Moving the decimal point 9 places to the left:</div><div>1,027,000,000</div><div>= 1.027 × 10<sup>9</sup></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1.027 × 10<sup>9</sup></span></div></div></div></div>\n</div>"
   },
-  examples: [],
-  mcqs: [
-    { id: "c7m11-mcq-1", question: "What is the value of 2³?", options: ["6", "8", "9", "5"], correctAnswer: "b", explanation: "2³ = 2 × 2 × 2 = 8." },
-    { id: "c7m11-mcq-2", question: "What is the value of any non-zero number raised to power 0 (a⁰)?", options: ["0", "a", "1", "10"], correctAnswer: "c", explanation: "By law of exponents, any non-zero number raised to power 0 equals 1." },
-    { id: "c7m11-mcq-3", question: "Simplify: 5³ × 5⁴", options: ["5¹²", "5⁷", "25⁷", "5¹"], correctAnswer: "b", explanation: "Using product law aᵐ × aⁿ = aᵐ⁺ⁿ: 5³⁺⁴ = 5⁷." },
-    { id: "c7m11-mcq-4", question: "Simplify: 7⁸ ÷ 7⁵", options: ["7³", "7¹³", "7⁴⁰", "1³"], correctAnswer: "a", explanation: "Using quotient law aᵐ ÷ aⁿ = aᵐ⁻ⁿ: 7⁸⁻⁵ = 7³." },
-    { id: "c7m11-mcq-5", question: "Express 10000 in exponential base 10 form:", options: ["10²", "10³", "10⁴", "10⁵"], correctAnswer: "c", explanation: "10000 has 4 zeros, so it is 10⁴." },
-    { id: "c7m11-mcq-6", question: "What is (-1)⁴ equal to?", options: ["-1", "1", "-4", "4"], correctAnswer: "b", explanation: "A negative number raised to an even power yields positive 1." },
-    { id: "c7m11-mcq-7", question: "What is (-1)⁵ equal to?", options: ["-1", "1", "-5", "5"], correctAnswer: "a", explanation: "A negative number raised to an odd power yields -1." },
-    { id: "c7m11-mcq-8", question: "Simplify: (2³)²", options: ["2⁵", "2⁶", "2⁹", "4⁶"], correctAnswer: "b", explanation: "Using power law (aᵐ)ⁿ = aᵐⁿ: 2³ˣ² = 2⁶." },
-    { id: "c7m11-mcq-9", question: "Write 59000 in standard form:", options: ["59 × 10³", "5.9 × 10⁴", "0.59 × 10⁵", "5.9 × 10³"], correctAnswer: "b", explanation: "In standard scientific form, 59000 = 5.9 × 10⁴." },
-    { id: "c7m11-mcq-10", question: "Which of the following is greater: 2³ or 3²?", options: ["2³", "3²", "Both are equal", "Cannot be determined"], correctAnswer: "b", explanation: "2³ = 8 and 3² = 9, so 3² is greater." }
+  "examples": [],
+  "mcqs": [
+    {
+      "id": "c7m11-mcq-1",
+      "question": "What is the value of 2³?",
+      "options": [
+        "A):   6",
+        "B):   8",
+        "C):   9",
+        "D):   5"
+      ],
+      "correctAnswer": "B",
+      "explanation": "2³ = 2 × 2 × 2 = 8."
+    },
+    {
+      "id": "c7m11-mcq-2",
+      "question": "What is the value of any non-zero number raised to power 0 (a⁰)?",
+      "options": [
+        "A):   0",
+        "B):   a",
+        "C):   1",
+        "D):   10"
+      ],
+      "correctAnswer": "C",
+      "explanation": "By law of exponents, any non-zero number raised to power 0 equals 1."
+    },
+    {
+      "id": "c7m11-mcq-3",
+      "question": "Simplify: 5³ × 5⁴",
+      "options": [
+        "A):   5¹²",
+        "B):   5⁷",
+        "C):   25⁷",
+        "D):   5¹"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Using product law aᵐ × aⁿ = aᵐ⁺ⁿ: 5³⁺⁴ = 5⁷."
+    },
+    {
+      "id": "c7m11-mcq-4",
+      "question": "Simplify: 7⁸ ÷ 7⁵",
+      "options": [
+        "A):   7³",
+        "B):   7¹³",
+        "C):   7⁴⁰",
+        "D):   1³"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Using quotient law aᵐ ÷ aⁿ = aᵐ⁻ⁿ: 7⁸⁻⁵ = 7³."
+    },
+    {
+      "id": "c7m11-mcq-5",
+      "question": "Express 10000 in exponential base 10 form:",
+      "options": [
+        "A):   10²",
+        "B):   10³",
+        "C):   10⁴",
+        "D):   10⁵"
+      ],
+      "correctAnswer": "C",
+      "explanation": "10000 has 4 zeros, so it is 10⁴."
+    },
+    {
+      "id": "c7m11-mcq-6",
+      "question": "What is (−1)⁴ equal to?",
+      "options": [
+        "A):   −1",
+        "B):   1",
+        "C):   −4",
+        "D):   4"
+      ],
+      "correctAnswer": "B",
+      "explanation": "A negative number raised to an even power yields positive 1."
+    },
+    {
+      "id": "c7m11-mcq-7",
+      "question": "What is (−1)⁵ equal to?",
+      "options": [
+        "A):   −1",
+        "B):   1",
+        "C):   −5",
+        "D):   5"
+      ],
+      "correctAnswer": "A",
+      "explanation": "A negative number raised to an odd power yields −1."
+    },
+    {
+      "id": "c7m11-mcq-8",
+      "question": "Simplify: (2³)²",
+      "options": [
+        "A):   2⁵",
+        "B):   2⁶",
+        "C):   2⁹",
+        "D):   4⁶"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Using power law (aᵐ)ⁿ = aᵐⁿ: 2³ˣ² = 2⁶."
+    },
+    {
+      "id": "c7m11-mcq-9",
+      "question": "Write 59000 in standard form:",
+      "options": [
+        "A):   59 × 10³",
+        "B):   5.9 × 10⁴",
+        "C):   0.59 × 10⁵",
+        "D):   5.9 × 10³"
+      ],
+      "correctAnswer": "B",
+      "explanation": "In standard scientific form, 59000 = 5.9 × 10⁴."
+    },
+    {
+      "id": "c7m11-mcq-10",
+      "question": "Which of the following is greater: 2³ or 3²?",
+      "options": [
+        "A):   2³",
+        "B):   3²",
+        "C):   Both are equal",
+        "D):   Cannot be determined"
+      ],
+      "correctAnswer": "B",
+      "explanation": "2³ = 8 and 3² = 9, so 3² is greater."
+    }
   ]
 };
