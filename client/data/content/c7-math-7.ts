@@ -1,735 +1,193 @@
 import { ChapterContent } from "../types";
 
 export const c7Math7: ChapterContent = {
-  id: "c7-math-7",
-  number: 7,
-  title: "Comparing Quantities",
-  isHtmlView: true,
-  introduction:
-    "Comparing quantities is part of our daily life. Whether it is price, height, or scores, we use percentages, profit and loss, and simple interest to understand relative values.",
-  definitions: [
+  "id": "c7-math-7",
+  "number": 7,
+  "title": "Comparing Quantities",
+  "isHtmlView": true,
+  "introduction": "Comparing quantities is part of our daily life. Whether it is price, height, or scores, we use percentages, profit and loss, and simple interest to understand relative values.",
+  "definitions": [
     {
-      term: "Percentage",
-      description: "A fraction with denominator 100, represented by the % symbol.",
+      "term": "Percentage",
+      "description": "A fraction with denominator 100, represented by the % symbol."
     },
     {
-      term: "Profit",
-      description: "When Selling Price (SP) is greater than Cost Price (CP): Profit = SP - CP.",
+      "term": "Profit",
+      "description": "When Selling Price (SP) is greater than Cost Price (CP): Profit = SP − CP."
     },
     {
-      term: "Loss",
-      description: "When Cost Price (CP) is greater than Selling Price (SP): Loss = CP - SP.",
+      "term": "Loss",
+      "description": "When Cost Price (CP) is greater than Selling Price (SP): Loss = CP − SP."
     },
     {
-      term: "Simple Interest",
-      description: "Interest calculated on the principal amount over time: SI = (P × R × T) / 100.",
-    },
+      "term": "Simple Interest",
+      "description": "Interest calculated on the principal amount over time: SI = (P × R × T) / 100."
+    }
   ],
-  keyPoints: [
+  "keyPoints": [
     "Percentage = (Value / Total) × 100",
     "Profit% = (Profit / CP) × 100; Loss% = (Loss / CP) × 100",
     "Simple Interest (SI) = (P × R × T) / 100",
-    "Amount = Principal + Simple Interest",
+    "Amount = Principal + Simple Interest"
   ],
-  formulas: [
-    { name: "Profit Percentage", formula: "(Profit / CP) × 100" },
-    { name: "Loss Percentage", formula: "(Loss / CP) × 100" },
-    { name: "Simple Interest", formula: "(P × R × T) / 100" },
-    { name: "Total Amount", formula: "Principal + Interest" },
-  ],
-  crux: [],
-  exercises: [
-    { id: "ex7-1", name: "Exercise 7.1", questions: [] },
-    { id: "ex7-2", name: "Exercise 7.2", questions: [] },
-  ],
-  htmlOverview: `
-        <style>
-            .overview-container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .section-title { color: #FFA726; font-size: 1.4em; font-weight: bold; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; }
-            .content-text { line-height: 1.8; font-size: 1.05em; color: #E0E0E0; text-align: justify; }
-            .point-box { background: rgba(255, 167, 38, 0.05); border-left: 4px solid #FFA726; padding: 15px; margin-top: 20px; border-radius: 0 12px 12px 0; }
-            .point-item { margin-bottom: 10px; list-style: none; display: flex; align-items: flex-start; text-align: justify; }
-            .point-item::before { content: '•'; color: #FFA726; font-weight: bold; margin-right: 10px; font-size: 1.2em; }
-            .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px; line-height: 1.1; }
-            .frac .num { border-bottom: 1px solid #fff; padding: 0 2px; display: block; }
-            .frac .den { display: block; padding: 0 2px; }
-        </style>
-        <div class="overview-container">
-            <p class="content-text">Learn how to analyze percentages and manage financial calculations like profit, loss, and simple interest according to the latest Class 7 NCERT syllabus.</p>
-            <div class="point-box">
-                <div class="point-item">Percentage means 'per hundred'.</div>
-                <div class="point-item">Profit or Loss is always calculated on the Cost Price (CP).</div>
-                <div class="point-item">Simple Interest (SI) = <div class="frac"><span class="num">P &times; R &times; T</span><span class="den">100</span></div>.</div>
-            </div>
-        </div>
-    `,
-  htmlExercises: {
-    "ex7-1": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #FFA726; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #FFA726; font-weight: bold; border-bottom: 1px solid rgba(255,255,255,0.05); line-height: 1.6; text-align: justify; }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; }
-            .ans-highlight { color: #FFB74D; font-weight: bold; }
-            .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px; line-height: 1.1; }
-            .frac .num { border-bottom: 1px solid #fff; padding: 0 2px; display: block; }
-            .frac .den { display: block; padding: 0 2px; }
-            .diagram-container { background: #1a1a2e; padding: 20px; border-radius: 15px; margin: 15px 0; border: 1px solid rgba(255, 167, 38, 0.3); text-align: center; }
-            .step-label { color: #FFB74D; font-weight: bold; margin-right: 5px; }
-            .sol-body b, .subpart-title { color: #FFA726; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. Convert the given fractional numbers to per cent:<br/>(a) <div class="frac"><span class="num">1</span><span class="den">8</span></div> &nbsp; (b) <div class="frac"><span class="num">5</span><span class="den">4</span></div> &nbsp; (c) <div class="frac"><span class="num">3</span><span class="den">40</span></div> &nbsp; (d) <div class="frac"><span class="num">2</span><span class="den">7</span></div></div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(a) Convert <div class="frac"><span class="num">1</span><span class="den">8</span></div> into percentage:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">To convert fraction to percentage, multiply by 100%</div>
-                    <div class="sol-step">Percentage = <div class="frac"><span class="num">1</span><span class="den">8</span></div> &times; 100%</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">100</span><span class="den">8</span></div>%</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">25</span><span class="den">2</span></div>%</div>
-                    <div class="sol-step"><span class="ans-highlight">Percentage = 12.5%</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(b) Convert <div class="frac"><span class="num">5</span><span class="den">4</span></div> into percentage:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Percentage = <div class="frac"><span class="num">5</span><span class="den">4</span></div> &times; 100%</div>
-                    <div class="sol-step">= 5 &times; 25%</div>
-                    <div class="sol-step"><span class="ans-highlight">Percentage = 125%</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(c) Convert <div class="frac"><span class="num">3</span><span class="den">40</span></div> into percentage:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Percentage = <div class="frac"><span class="num">3</span><span class="den">40</span></div> &times; 100%</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">300</span><span class="den">40</span></div>%</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">15</span><span class="den">2</span></div>%</div>
-                    <div class="sol-step"><span class="ans-highlight">Percentage = 7.5%</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(d) Convert <div class="frac"><span class="num">2</span><span class="den">7</span></div> into percentage:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Percentage = <div class="frac"><span class="num">2</span><span class="den">7</span></div> &times; 100%</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">200</span><span class="den">7</span></div>%</div>
-                    <div class="sol-step"><span class="ans-highlight">Percentage = 28<div class="frac"><span class="num">4</span><span class="den">7</span></div>%</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="sol-card">
-                <div class="question-header">2. Convert the given decimal fractions to percent:<br/>(a) 0.65 &nbsp; (b) 2.1 &nbsp; (c) 0.02 &nbsp; (d) 12.35</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(a) Convert 0.65 to percent:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">0.65 = <div class="frac"><span class="num">65</span><span class="den">100</span></div></div>
-                    <div class="sol-step">Percentage = <div class="frac"><span class="num">65</span><span class="den">100</span></div> &times; 100%</div>
-                    <div class="sol-step"><span class="ans-highlight">Percentage = 65%</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(b) Convert 2.1 to percent:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">2.1 = <div class="frac"><span class="num">21</span><span class="den">10</span></div></div>
-                    <div class="sol-step">Percentage = <div class="frac"><span class="num">21</span><span class="den">10</span></div> &times; 100%</div>
-                    <div class="sol-step">= 21 &times; 10%</div>
-                    <div class="sol-step"><span class="ans-highlight">Percentage = 210%</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(c) Convert 0.02 to percent:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">0.02 = <div class="frac"><span class="num">2</span><span class="den">100</span></div></div>
-                    <div class="sol-step">Percentage = <div class="frac"><span class="num">2</span><span class="den">100</span></div> &times; 100%</div>
-                    <div class="sol-step"><span class="ans-highlight">Percentage = 2%</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(d) Convert 12.35 to percent:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">12.35 = <div class="frac"><span class="num">1235</span><span class="den">100</span></div></div>
-                    <div class="sol-step">Percentage = <div class="frac"><span class="num">1235</span><span class="den">100</span></div> &times; 100%</div>
-                    <div class="sol-step"><span class="ans-highlight">Percentage = 1235%</span></div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. Estimate what part of the figures is coloured and hence find the per cent which is coloured.</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(i) Circle divided into 4 parts:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total parts = 4</div>
-                    <div class="sol-step">Coloured parts = 1</div>
-                    <div class="diagram-container">
-                        <svg width="100" height="100" viewBox="0 0 100 100" style="display: block; margin: auto;">
-                            <circle cx="50" cy="50" r="40" stroke="#fff" stroke-width="2" fill="none" />
-                            <path d="M 50 50 L 90 50 A 40 40 0 0 0 50 10 Z" fill="#FFA726" opacity="0.8" />
-                            <line x1="10" y1="50" x2="90" y2="50" stroke="#fff" stroke-width="1.5" />
-                            <line x1="50" y1="10" x2="50" y2="90" stroke="#fff" stroke-width="1.5" />
-                        </svg>
-                    </div>
-                    <div class="sol-step">Fraction = <div class="frac"><span class="num">1</span><span class="den">4</span></div></div>
-                    <div class="sol-step">Percentage = <div class="frac"><span class="num">1</span><span class="den">4</span></div> &times; 100%</div>
-                    <div class="sol-step"><span class="ans-highlight">Fraction = <div class="frac"><span class="num">1</span><span class="den">4</span></div>, Percentage = 25%</span></div>
-
-                    <div class="sol-step" style="margin-top: 25px;"><b>(ii) Circle divided into 5 parts:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total parts = 5</div>
-                    <div class="sol-step">Coloured parts = 3</div>
-                    <div class="diagram-container">
-                        <svg width="100" height="100" viewBox="0 0 100 100" style="display: block; margin: auto;">
-                            <circle cx="50" cy="50" r="40" stroke="#fff" stroke-width="2" fill="none" />
-                            <path d="M 50 50 L 90 50 A 40 40 0 0 1 62.36 88.04 L 50 50 L 17.64 73.51 A 40 40 0 0 1 62.36 11.96 Z" fill="#FFA726" opacity="0.8" />
-                            <line x1="50" y1="50" x2="90" y2="50" stroke="#fff" stroke-width="1.5" />
-                            <line x1="50" y1="50" x2="62.36" y2="88.04" stroke="#fff" stroke-width="1.5" />
-                            <line x1="50" y1="50" x2="17.64" y2="73.51" stroke="#fff" stroke-width="1.5" />
-                            <line x1="50" y1="50" x2="17.64" y2="26.49" stroke="#fff" stroke-width="1.5" />
-                            <line x1="50" y1="50" x2="62.36" y2="11.96" stroke="#fff" stroke-width="1.5" />
-                        </svg>
-                    </div>
-                    <div class="sol-step">Fraction = <div class="frac"><span class="num">3</span><span class="den">5</span></div></div>
-                    <div class="sol-step">Percentage = <div class="frac"><span class="num">3</span><span class="den">5</span></div> &times; 100%</div>
-                    <div class="sol-step">= 3 &times; 20%</div>
-                    <div class="sol-step"><span class="ans-highlight">Fraction = <div class="frac"><span class="num">3</span><span class="den">5</span></div>, Percentage = 60%</span></div>
-
-                    <div class="sol-step" style="margin-top: 25px;"><b>(iii) Circle divided into 8 parts:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total parts = 8</div>
-                    <div class="sol-step">Coloured parts = 3</div>
-                    <div class="diagram-container">
-                        <svg width="100" height="100" viewBox="0 0 100 100" style="display: block; margin: auto;">
-                            <circle cx="50" cy="50" r="40" stroke="#fff" stroke-width="2" fill="none" />
-                            <path d="M 50 50 L 90 50 A 40 40 0 0 1 21.72 78.28 Z" fill="#FFA726" opacity="0.8" />
-                            <line x1="10" y1="50" x2="90" y2="50" stroke="#fff" stroke-width="1.5" />
-                            <line x1="50" y1="10" x2="50" y2="90" stroke="#fff" stroke-width="1.5" />
-                            <line x1="21.72" y1="21.72" x2="78.28" y2="78.28" stroke="#fff" stroke-width="1.5" />
-                            <line x1="21.72" y1="78.28" x2="78.28" y2="21.72" stroke="#fff" stroke-width="1.5" />
-                        </svg>
-                    </div>
-                    <div class="sol-step">Fraction = <div class="frac"><span class="num">3</span><span class="den">8</span></div></div>
-                    <div class="sol-step">Percentage = <div class="frac"><span class="num">3</span><span class="den">8</span></div> &times; 100%</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">300</span><span class="den">8</span></div>%</div>
-                    <div class="sol-step"><span class="ans-highlight">Fraction = <div class="frac"><span class="num">3</span><span class="den">8</span></div>, Percentage = 37.5%</span></div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. Find:<br/>(a) 15% of 250<br/>(b) 1% of 1 hour<br/>(c) 20% of ₹ 2500<br/>(d) 75% of 1 kg</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(a) Find 15% of 250:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">15</span><span class="den">100</span></div> &times; 250</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">15 &times; 25</span><span class="den">10</span></div></div>
-                    <div class="sol-step">= <div class="frac"><span class="num">375</span><span class="den">10</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Value = 37.5</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(b) Find 1% of 1 hour:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">1 hour = 60 minutes</div>
-                    <div class="sol-step">60 minutes = 60 &times; 60 = 3600 seconds</div>
-                    <div class="sol-step">1% of 3600 seconds = <div class="frac"><span class="num">1</span><span class="den">100</span></div> &times; 3600</div>
-                    <div class="sol-step"><span class="ans-highlight">Value = 36 seconds</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(c) Find 20% of ₹ 2500:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">20</span><span class="den">100</span></div> &times; 2500</div>
-                    <div class="sol-step">= 20 &times; 25</div>
-                    <div class="sol-step"><span class="ans-highlight">Value = ₹ 500</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(d) Find 75% of 1 kg:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">1 kg = 1000 grams</div>
-                    <div class="sol-step">75% of 1000 g = <div class="frac"><span class="num">75</span><span class="den">100</span></div> &times; 1000</div>
-                    <div class="sol-step">= 75 &times; 10</div>
-                    <div class="sol-step"><span class="ans-highlight">Value = 750 g</span></div>
-                </div>
-            </div>
-
-            <!-- Question 5 -->
-            <div class="sol-card">
-                <div class="question-header">5. Find the whole quantity if:<br/>(a) 5% of it is 600<br/>(b) 12% of it is ₹ 1080<br/>(c) 40% of it is 500 km<br/>(d) 70% of it is 14 minutes<br/>(e) 8% of it is 40 liters</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(a) 5% of it is 600:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let the total quantity be x</div>
-                    <div class="sol-step">5% of x = 600</div>
-                    <div class="sol-step"><div class="frac"><span class="num">5</span><span class="den">100</span></div> &times; x = 600</div>
-                    <div class="sol-step">x = <div class="frac"><span class="num">600 &times; 100</span><span class="den">5</span></div></div>
-                    <div class="sol-step">x = 120 &times; 100</div>
-                    <div class="sol-step"><span class="ans-highlight">Total quantity = 12,000</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(b) 12% of it is ₹ 1080:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let the total quantity be x</div>
-                    <div class="sol-step">12% of x = 1080</div>
-                    <div class="sol-step"><div class="frac"><span class="num">12</span><span class="den">100</span></div> &times; x = 1080</div>
-                    <div class="sol-step">x = <div class="frac"><span class="num">1080 &times; 100</span><span class="den">12</span></div></div>
-                    <div class="sol-step">x = 90 &times; 100</div>
-                    <div class="sol-step"><span class="ans-highlight">Total quantity = ₹ 9,000</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(c) 40% of it is 500 km:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let the total quantity be x</div>
-                    <div class="sol-step">40% of x = 500</div>
-                    <div class="sol-step"><div class="frac"><span class="num">40</span><span class="den">100</span></div> &times; x = 500</div>
-                    <div class="sol-step">x = <div class="frac"><span class="num">500 &times; 100</span><span class="den">40</span></div></div>
-                    <div class="sol-step">x = 125 &times; 10</div>
-                    <div class="sol-step"><span class="ans-highlight">Total quantity = 1250 km</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(d) 70% of it is 14 minutes:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let the total quantity be x</div>
-                    <div class="sol-step">70% of x = 14</div>
-                    <div class="sol-step"><div class="frac"><span class="num">70</span><span class="den">100</span></div> &times; x = 14</div>
-                    <div class="sol-step">x = <div class="frac"><span class="num">14 &times; 100</span><span class="den">70</span></div></div>
-                    <div class="sol-step">x = 2 &times; 10</div>
-                    <div class="sol-step"><span class="ans-highlight">Total quantity = 20 minutes</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(e) 8% of it is 40 liters:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let the total quantity be x</div>
-                    <div class="sol-step">8% of x = 40</div>
-                    <div class="sol-step"><div class="frac"><span class="num">8</span><span class="den">100</span></div> &times; x = 40</div>
-                    <div class="sol-step">x = <div class="frac"><span class="num">40 &times; 100</span><span class="den">8</span></div></div>
-                    <div class="sol-step">x = 5 &times; 100</div>
-                    <div class="sol-step"><span class="ans-highlight">Total quantity = 500 liters</span></div>
-                </div>
-            </div>
-
-            <!-- Question 6 -->
-            <div class="sol-card">
-                <div class="question-header">6. Convert given percents to decimal fractions and also to fractions in simplest forms:<br/>(a) 25% &nbsp; (b) 150% &nbsp; (c) 20% &nbsp; (d) 5%</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(a) 25%:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">In Decimal = <div class="frac"><span class="num">25</span><span class="den">100</span></div> = 0.25</div>
-                    <div class="sol-step">In Simplest Fraction = <div class="frac"><span class="num">25</span><span class="den">100</span></div> = <div class="frac"><span class="num">1</span><span class="den">4</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Decimal = 0.25, Fraction = <div class="frac"><span class="num">1</span><span class="den">4</span></div></span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(b) 150%:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">In Decimal = <div class="frac"><span class="num">150</span><span class="den">100</span></div> = 1.5</div>
-                    <div class="sol-step">In Simplest Fraction = <div class="frac"><span class="num">150</span><span class="den">100</span></div> = <div class="frac"><span class="num">3</span><span class="den">2</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Decimal = 1.5, Fraction = <div class="frac"><span class="num">3</span><span class="den">2</span></div></span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(c) 20%:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">In Decimal = <div class="frac"><span class="num">20</span><span class="den">100</span></div> = 0.2</div>
-                    <div class="sol-step">In Simplest Fraction = <div class="frac"><span class="num">20</span><span class="den">100</span></div> = <div class="frac"><span class="num">1</span><span class="den">5</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Decimal = 0.2, Fraction = <div class="frac"><span class="num">1</span><span class="den">5</span></div></span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(d) 5%:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">In Decimal = <div class="frac"><span class="num">5</span><span class="den">100</span></div> = 0.05</div>
-                    <div class="sol-step">In Simplest Fraction = <div class="frac"><span class="num">5</span><span class="den">100</span></div> = <div class="frac"><span class="num">1</span><span class="den">20</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Decimal = 0.05, Fraction = <div class="frac"><span class="num">1</span><span class="den">20</span></div></span></div>
-                </div>
-            </div>
-
-            <!-- Question 7 -->
-            <div class="sol-card">
-                <div class="question-header">7. In a city, 30% are females, 40% are males and remaining are children. What per cent are children?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total percentage = 100%</div>
-                    <div class="sol-step">Percentage of females = 30%</div>
-                    <div class="sol-step">Percentage of males = 40%</div>
-                    <div class="sol-step">Total percentage of adults = 30% + 40% = 70%</div>
-                    <div class="sol-step">Percentage of children = 100% - 70%</div>
-                    <div class="sol-step"><span class="ans-highlight">Percentage of children = 30%</span></div>
-                </div>
-            </div>
-
-            <!-- Question 8 -->
-            <div class="sol-card">
-                <div class="question-header">8. Out of 15,000 voters in a constituency, 60% voted. Find the percentage of voters who did not vote. Can you now find how many actually did not vote?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total number of voters = 15,000</div>
-                    <div class="sol-step">Percentage of voters who voted = 60%</div>
-                    <div class="sol-step">Percentage of voters who did not vote = 100% - 60% = 40%</div>
-                    <div class="sol-step">Number of voters who did not vote = 40% of 15,000</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">40</span><span class="den">100</span></div> &times; 15000</div>
-                    <div class="sol-step">= 40 &times; 150</div>
-                    <div class="sol-step"><span class="ans-highlight">Did not vote = 40% (6,000 voters)</span></div>
-                </div>
-            </div>
-
-            <!-- Question 9 -->
-            <div class="sol-card">
-                <div class="question-header">9. Sarita saves Rs 400 from her salary. If this is 10% of her salary. What is her salary?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let Sarita's total salary be ₹ x</div>
-                    <div class="sol-step">Given, 10% of x = ₹ 400</div>
-                    <div class="sol-step"><div class="frac"><span class="num">10</span><span class="den">100</span></div> &times; x = 400</div>
-                    <div class="sol-step">x = <div class="frac"><span class="num">400 &times; 100</span><span class="den">10</span></div></div>
-                    <div class="sol-step">x = 400 &times; 10</div>
-                    <div class="sol-step"><span class="ans-highlight">Sarita's salary = ₹ 4,000</span></div>
-                </div>
-            </div>
-
-
-            <!-- Question 10 -->
-            <div class="sol-card">
-                <div class="question-header">10. A local cricket team played 20 matches in one season. It won 25% of them. How many matches did they win?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total matches played = 20</div>
-                    <div class="sol-step">Winning percentage = 25%</div>
-                    <div class="sol-step">Number of matches won = 25% of 20</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">25</span><span class="den">100</span></div> &times; 20</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">1</span><span class="den">4</span></div> &times; 20</div>
-                    <div class="sol-step"><span class="ans-highlight">Matches won = 5</span></div>
-                </div>
-            </div>
-        </div>
-    `,
-    "ex7-2": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #FFA726; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #FFA726; font-weight: bold; border-bottom: 1px solid rgba(255,255,255,0.05); line-height: 1.6; text-align: justify; }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; }
-            .ans-highlight { color: #FFB74D; font-weight: bold; }
-            .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px; line-height: 1.1; }
-            .frac .num { border-bottom: 1px solid #fff; padding: 0 2px; display: block; }
-            .frac .den { display: block; padding: 0 2px; }
-            .step-label { color: #FFB74D; font-weight: bold; margin-right: 5px; }
-            .sol-body b, .subpart-title { color: #FFA726; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. Tell what is the profit or loss in the following transactions. Also find profit per cent or loss per cent in each case.<br/>
-                (a) Gardening shears bought for ₹ 250 and sold for ₹ 325.<br/>
-                (b) A refrigerator bought for ₹ 12,000 and sold at ₹ 13,500.<br/>
-                (c) A cupboard bought for ₹ 2,500 and sold at ₹ 3,000.<br/>
-                (d) A skirt bought for ₹ 250 and sold at ₹ 150.</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(a) Gardening shears:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Cost Price (CP) = ₹ 250</div>
-                    <div class="sol-step">Selling Price (SP) = ₹ 325</div>
-                    <div class="sol-step">Since SP &gt; CP, it is a profit</div>
-                    <div class="sol-step">Profit = SP - CP = 325 - 250 = ₹ 75</div>
-                    <div class="sol-step">Profit% = (<div class="frac"><span class="num">Profit</span><span class="den">CP</span></div> &times; 100)%</div>
-                    <div class="sol-step">= (<div class="frac"><span class="num">75</span><span class="den">250</span></div> &times; 100)%</div>
-                    <div class="sol-step">= 3 &times; 10%</div>
-                    <div class="sol-step"><span class="ans-highlight">Profit = ₹ 75, Profit Percentage = 30%</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(b) Refrigerator:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Cost Price (CP) = ₹ 12,000</div>
-                    <div class="sol-step">Selling Price (SP) = ₹ 13,500</div>
-                    <div class="sol-step">Since SP &gt; CP, it is a profit</div>
-                    <div class="sol-step">Profit = SP - CP = 13500 - 12000 = ₹ 1,500</div>
-                    <div class="sol-step">Profit% = (<div class="frac"><span class="num">1500</span><span class="den">12000</span></div> &times; 100)%</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">150</span><span class="den">12</span></div>%</div>
-                    <div class="sol-step"><span class="ans-highlight">Profit = ₹ 1,500, Profit Percentage = 12.5%</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(c) Cupboard:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Cost Price (CP) = ₹ 2,500</div>
-                    <div class="sol-step">Selling Price (SP) = ₹ 3,000</div>
-                    <div class="sol-step">Since SP &gt; CP, it is a profit</div>
-                    <div class="sol-step">Profit = SP - CP = 3000 - 2500 = ₹ 500</div>
-                    <div class="sol-step">Profit% = (<div class="frac"><span class="num">500</span><span class="den">2500</span></div> &times; 100)%</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">100</span><span class="den">5</span></div>%</div>
-                    <div class="sol-step"><span class="ans-highlight">Profit = ₹ 500, Profit Percentage = 20%</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(d) Skirt:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Cost Price (CP) = ₹ 250</div>
-                    <div class="sol-step">Selling Price (SP) = ₹ 150</div>
-                    <div class="sol-step">Since CP &gt; SP, it is a loss</div>
-                    <div class="sol-step">Loss = CP - SP = 250 - 150 = ₹ 100</div>
-                    <div class="sol-step">Loss% = (<div class="frac"><span class="num">Loss</span><span class="den">CP</span></div> &times; 100)%</div>
-                    <div class="sol-step">= (<div class="frac"><span class="num">100</span><span class="den">250</span></div> &times; 100)%</div>
-                    <div class="sol-step">= 4 &times; 10%</div>
-                    <div class="sol-step"><span class="ans-highlight">Loss = ₹ 100, Loss Percentage = 40%</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="sol-card">
-                <div class="question-header">2. Convert each part of the ratio to percentage:<br/>
-                (a) 3 : 1 &nbsp; (b) 2 : 3 : 5 &nbsp; (c) 1 : 4 &nbsp; (d) 1 : 2 : 5</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(a) 3 : 1:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total parts = 3 + 1 = 4</div>
-                    <div class="sol-step">First Part% = <div class="frac"><span class="num">3</span><span class="den">4</span></div> &times; 100% = 75%</div>
-                    <div class="sol-step">Second Part% = <div class="frac"><span class="num">1</span><span class="den">4</span></div> &times; 100% = 25%</div>
-                    <div class="sol-step"><span class="ans-highlight">First Part = 75%, Second Part = 25%</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(b) 2 : 3 : 5:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total parts = 2 + 3 + 5 = 10</div>
-                    <div class="sol-step">First Part% = <div class="frac"><span class="num">2</span><span class="den">10</span></div> &times; 100% = 20%</div>
-                    <div class="sol-step">Second Part% = <div class="frac"><span class="num">3</span><span class="den">10</span></div> &times; 100% = 30%</div>
-                    <div class="sol-step">Third Part% = <div class="frac"><span class="num">5</span><span class="den">10</span></div> &times; 100% = 50%</div>
-                    <div class="sol-step"><span class="ans-highlight">Part 1 = 20%, Part 2 = 30%, Part 3 = 50%</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(c) 1 : 4:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total parts = 1 + 4 = 5</div>
-                    <div class="sol-step">First Part% = <div class="frac"><span class="num">1</span><span class="den">5</span></div> &times; 100% = 20%</div>
-                    <div class="sol-step">Second Part% = <div class="frac"><span class="num">4</span><span class="den">5</span></div> &times; 100% = 80%</div>
-                    <div class="sol-step"><span class="ans-highlight">First Part = 20%, Second Part = 80%</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(d) 1 : 2 : 5:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total parts = 1 + 2 + 5 = 8</div>
-                    <div class="sol-step">First Part% = <div class="frac"><span class="num">1</span><span class="den">8</span></div> &times; 100% = 12.5%</div>
-                    <div class="sol-step">Second Part% = <div class="frac"><span class="num">2</span><span class="den">8</span></div> &times; 100% = 25%</div>
-                    <div class="sol-step">Third Part% = <div class="frac"><span class="num">5</span><span class="den">8</span></div> &times; 100% = 62.5%</div>
-                    <div class="sol-step"><span class="ans-highlight">Part 1 = 12.5%, Part 2 = 25%, Part 3 = 62.5%</span></div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. The population of a city decreased from 25,000 to 24,500. Find the percentage decrease.</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Initial population = 25,000</div>
-                    <div class="sol-step">Final population = 24,500</div>
-                    <div class="sol-step">Decrease in population = 25,000 - 24,500 = 500</div>
-                    <div class="sol-step">Percentage decrease = (<div class="frac"><span class="num">Decrease</span><span class="den">Initial</span></div> &times; 100)%</div>
-                    <div class="sol-step">= (<div class="frac"><span class="num">500</span><span class="den">25000</span></div> &times; 100)%</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">50</span><span class="den">25</span></div>%</div>
-                    <div class="sol-step"><span class="ans-highlight">Percentage decrease = 2%</span></div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. Arun bought a car for ₹ 3,50,000. The next year, the price went upto ₹ 3,70,000. What was the percentage of price increase?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Original price = ₹ 3,50,000</div>
-                    <div class="sol-step">New price = ₹ 3,70,000</div>
-                    <div class="sol-step">Increase in price = 3,70,000 - 3,50,000 = ₹ 20,000</div>
-                    <div class="sol-step">Percentage increase = (<div class="frac"><span class="num">Increase</span><span class="den">Original Price</span></div> &times; 100)%</div>
-                    <div class="sol-step">= (<div class="frac"><span class="num">20000</span><span class="den">350000</span></div> &times; 100)%</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">200</span><span class="den">35</span></div>%</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">40</span><span class="den">7</span></div>%</div>
-                    <div class="sol-step"><span class="ans-highlight">Price increase percentage = 5<div class="frac"><span class="num">5</span><span class="den">7</span></div>%</span></div>
-                </div>
-            </div>
-
-            <!-- Question 5 -->
-            <div class="sol-card">
-                <div class="question-header">5. I buy a T.V. for ₹ 10,000 and sell it at a profit of 20%. How much money do I get for it?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Cost Price (CP) = ₹ 10,000</div>
-                    <div class="sol-step">Profit percentage = 20%</div>
-                    <div class="sol-step">Profit amount = 20% of 10,000</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">20</span><span class="den">100</span></div> &times; 10000</div>
-                    <div class="sol-step">= ₹ 2,000</div>
-                    <div class="sol-step">Selling Price (SP) = CP + Profit</div>
-                    <div class="sol-step">= 10,000 + 2,000</div>
-                    <div class="sol-step"><span class="ans-highlight">Selling Price = ₹ 12,000</span></div>
-                </div>
-            </div>
-
-            <!-- Question 6 -->
-            <div class="sol-card">
-                <div class="question-header">6. Juhi sells a washing machine for ₹ 13,500. She loses 20% in the bargain. What was the price at which she bought it?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Selling Price (SP) = ₹ 13,500</div>
-                    <div class="sol-step">Loss percentage = 20%</div>
-                    <div class="sol-step">Let Cost Price (CP) be x</div>
-                    <div class="sol-step">SP = CP &times; (100% - Loss%)</div>
-                    <div class="sol-step">13,500 = x &times; (100% - 20%)</div>
-                    <div class="sol-step">13,500 = x &times; 80%</div>
-                    <div class="sol-step">13,500 = x &times; <div class="frac"><span class="num">80</span><span class="den">100</span></div></div>
-                    <div class="sol-step">x = <div class="frac"><span class="num">13500 &times; 100</span><span class="den">80</span></div></div>
-                    <div class="sol-step">x = <div class="frac"><span class="num">135000</span><span class="den">8</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Cost Price = ₹ 16,875</span></div>
-                </div>
-            </div>
-
-            <!-- Question 7 -->
-            <div class="sol-card">
-                <div class="question-header">7. (i) Chalk contains calcium, carbon and oxygen in the ratio 10:3:12. Find the percentage of carbon in chalk.<br/>
-                (ii) If in a stick of chalk, carbon is 3g, what is the weight of the chalk stick?</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(i) Find the percentage of carbon in chalk:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Ratio of Calcium : Carbon : Oxygen = 10 : 3 : 12</div>
-                    <div class="sol-step">Total parts = 10 + 3 + 12 = 25</div>
-                    <div class="sol-step">Carbon part = <div class="frac"><span class="num">3</span><span class="den">25</span></div></div>
-                    <div class="sol-step">Carbon Percentage = <div class="frac"><span class="num">3</span><span class="den">25</span></div> &times; 100%</div>
-                    <div class="sol-step">= 3 &times; 4%</div>
-                    <div class="sol-step"><span class="ans-highlight">Carbon Percentage = 12%</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(ii) Find the weight of the chalk stick:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let the weight of chalk stick be x grams</div>
-                    <div class="sol-step">Weight of carbon = 12% of x = 3 grams</div>
-                    <div class="sol-step"><div class="frac"><span class="num">12</span><span class="den">100</span></div> &times; x = 3</div>
-                    <div class="sol-step">x = <div class="frac"><span class="num">3 &times; 100</span><span class="den">12</span></div></div>
-                    <div class="sol-step">x = <div class="frac"><span class="num">100</span><span class="den">4</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Weight of chalk stick = 25 grams</span></div>
-                </div>
-            </div>
-
-            <!-- Question 8 -->
-            <div class="sol-card">
-                <div class="question-header">8. Anju buys a book for ₹ 275 and sells it at a loss of 15%. How much does she sell it for?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Cost Price (CP) = ₹ 275</div>
-                    <div class="sol-step">Loss percentage = 15%</div>
-                    <div class="sol-step">Loss amount = 15% of 275</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">15</span><span class="den">100</span></div> &times; 275</div>
-                    <div class="sol-step">= <div class="frac"><span class="num">4125</span><span class="den">100</span></div></div>
-                    <div class="sol-step">= ₹ 41.25</div>
-                    <div class="sol-step">Selling Price (SP) = CP - Loss</div>
-                    <div class="sol-step">= 275 - 41.25</div>
-                    <div class="sol-step"><span class="ans-highlight">Selling Price = ₹ 233.75</span></div>
-                </div>
-            </div>
-
-            <!-- Question 9 -->
-            <div class="sol-card">
-                <div class="question-header">9. Find the amount to be paid at the end of 3 years in each case:<br/>
-                (a) Principal = ₹ 1,200 at 12% p.a.<br/>
-                (b) Principal = ₹ 7,500 at 5% p.a.</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(a) Principal = ₹ 1,200 at 12% p.a. for 3 years:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Principal (P) = ₹ 1,200</div>
-                    <div class="sol-step">Rate (R) = 12% p.a.</div>
-                    <div class="sol-step">Time (T) = 3 years</div>
-                    <div class="sol-step">Simple Interest (SI) = <div class="frac"><span class="num">P &times; R &times; T</span><span class="den">100</span></div></div>
-                    <div class="sol-step">= <div class="frac"><span class="num">1200 &times; 12 &times; 3</span><span class="den">100</span></div></div>
-                    <div class="sol-step">= 12 &times; 36 = ₹ 432</div>
-                    <div class="sol-step">Total Amount = Principal + Simple Interest</div>
-                    <div class="sol-step">= 1200 + 432</div>
-                    <div class="sol-step"><span class="ans-highlight">Amount = ₹ 1,632</span></div>
-
-                    <div class="sol-step" style="margin-top: 20px;"><b>(b) Principal = ₹ 7,500 at 5% p.a. for 3 years:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Principal (P) = ₹ 7,500</div>
-                    <div class="sol-step">Rate (R) = 5% p.a.</div>
-                    <div class="sol-step">Time (T) = 3 years</div>
-                    <div class="sol-step">Simple Interest (SI) = <div class="frac"><span class="num">P &times; R &times; T</span><span class="den">100</span></div></div>
-                    <div class="sol-step">= <div class="frac"><span class="num">7500 &times; 5 &times; 3</span><span class="den">100</span></div></div>
-                    <div class="sol-step">= 75 &times; 15 = ₹ 1,125</div>
-                    <div class="sol-step">Total Amount = Principal + Simple Interest</div>
-                    <div class="sol-step">= 7500 + 1125</div>
-                    <div class="sol-step"><span class="ans-highlight">Amount = ₹ 8,625</span></div>
-                </div>
-            </div>
-
-            <!-- Question 10 -->
-            <div class="sol-card">
-                <div class="question-header">10. What rate gives ₹ 280 as interest on a sum of ₹ 56,000 in 2 years?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Principal (P) = ₹ 56,000</div>
-                    <div class="sol-step">Simple Interest (SI) = ₹ 280</div>
-                    <div class="sol-step">Time (T) = 2 years</div>
-                    <div class="sol-step">Simple Interest (SI) = <div class="frac"><span class="num">P &times; R &times; T</span><span class="den">100</span></div></div>
-                    <div class="sol-step">280 = <div class="frac"><span class="num">56000 &times; R &times; 2</span><span class="den">100</span></div></div>
-                    <div class="sol-step">280 = 1120 &times; R</div>
-                    <div class="sol-step">R = <div class="frac"><span class="num">280</span><span class="den">1120</span></div></div>
-                    <div class="sol-step">R = <div class="frac"><span class="num">1</span><span class="den">4</span></div>%</div>
-                    <div class="sol-step"><span class="ans-highlight">Rate of Interest = 0.25% p.a.</span></div>
-                </div>
-            </div>
-
-            <!-- Question 11 -->
-            <div class="sol-card">
-                <div class="question-header">11. Meena gives an interest of ₹ 45 for one year at 9% rate p.a. What is the sum she has borrowed?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Simple Interest (SI) = ₹ 45</div>
-                    <div class="sol-step">Rate (R) = 9% p.a.</div>
-                    <div class="sol-step">Time (T) = 1 year</div>
-                    <div class="sol-step">Let borrowed sum (Principal) be P</div>
-                    <div class="sol-step">Simple Interest (SI) = <div class="frac"><span class="num">P &times; R &times; T</span><span class="den">100</span></div></div>
-                    <div class="sol-step">45 = <div class="frac"><span class="num">P &times; 9 &times; 1</span><span class="den">100</span></div></div>
-                    <div class="sol-step">45 &times; 100 = 9 &times; P</div>
-                    <div class="sol-step">4500 = 9 &times; P</div>
-                    <div class="sol-step">P = <div class="frac"><span class="num">4500</span><span class="den">9</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Borrowed sum = ₹ 500</span></div>
-                </div>
-            </div>
-        </div>
-    `
-  },
-  examples: [],
-  mcqs: [
+  "formulas": [
     {
-      id: "c7g7-mcq-1",
-      question: "What is 0.75 expressed as a percentage?",
-      options: ["7.5%", "75%", "0.75%", "750%"],
-      correctAnswer: "b",
-      explanation: "To convert a decimal to a percentage, multiply by 100: 0.75 × 100 = 75%."
+      "name": "Profit Percentage",
+      "formula": "(Profit / CP) × 100"
     },
     {
-      id: "c7g7-mcq-2",
-      question: "If Cost Price (CP) = ₹100 and Selling Price (SP) = ₹120, what is the profit percentage?",
-      options: ["20%", "10%", "25%", "15%"],
-      correctAnswer: "a",
-      explanation: "Profit = 120 - 100 = 20. Profit% = (20 / 100) × 100 = 20%."
+      "name": "Loss Percentage",
+      "formula": "(Loss / CP) × 100"
     },
     {
-      id: "c7g7-mcq-3",
-      question: "What is the Simple Interest on ₹1,000 at 10% per annum for 1 year?",
-      options: ["₹100", "₹10", "₹1", "₹1000"],
-      correctAnswer: "a",
-      explanation: "SI = (P × R × T) / 100 = (1000 × 10 × 1) / 100 = ₹100."
+      "name": "Simple Interest",
+      "formula": "(P × R × T) / 100"
     },
     {
-      id: "c7g7-mcq-4",
-      question: "What is 20% of 50?",
-      options: ["10", "20", "5", "1"],
-      correctAnswer: "a",
-      explanation: "20% of 50 = (20 / 100) × 50 = 10."
-    },
-    {
-      id: "c7g7-mcq-5",
-      question: "If 10% of a number x is 20, what is x?",
-      options: ["200", "100", "20", "2000"],
-      correctAnswer: "a",
-      explanation: "(10 / 100) × x = 20 ⇒ x = 20 × 10 = 200."
-    },
-    {
-      id: "c7g7-mcq-6",
-      question: "Convert the ratio 3 : 1 into percentages for each part:",
-      options: ["75%, 25%", "25%, 75%", "30%, 10%", "3%, 1%"],
-      correctAnswer: "a",
-      explanation: "Total parts = 3 + 1 = 4. First part = (3/4)×100 = 75%; Second part = (1/4)×100 = 25%."
-    },
-    {
-      id: "c7g7-mcq-7",
-      question: "For Principal = ₹500, Rate = 5% p.a., Time = 2 years, what is the Simple Interest?",
-      options: ["₹50", "₹25", "₹100", "₹10"],
-      correctAnswer: "a",
-      explanation: "SI = (500 × 5 × 2) / 100 = ₹50."
-    },
-    {
-      id: "c7g7-mcq-8",
-      question: "A transaction results in a profit when:",
-      options: ["Selling Price > Cost Price", "Cost Price > Selling Price", "Selling Price = Cost Price", "None of these"],
-      correctAnswer: "a",
-      explanation: "Profit occurs when Selling Price exceeds Cost Price (SP > CP)."
-    },
-    {
-      id: "c7g7-mcq-9",
-      question: "What is 0.02 as a percentage?",
-      options: ["2%", "20%", "0.2%", "200%"],
-      correctAnswer: "a",
-      explanation: "0.02 × 100 = 2%."
-    },
-    {
-      id: "c7g7-mcq-10",
-      question: "If Meeta saves ₹4000 which is 10% of her salary, what is her total salary?",
-      options: ["₹40,000", "₹4,000", "₹4,00,000", "₹44,000"],
-      correctAnswer: "a",
-      explanation: "10% of Salary = 4000 ⇒ Salary = 4000 × 10 = ₹40,000."
+      "name": "Total Amount",
+      "formula": "Principal + Interest"
     }
   ],
-  summary: [],
+  "crux": [],
+  "exercises": [
+    {
+      "id": "ex7-1",
+      "name": "Exercise 7.1",
+      "questions": []
+    },
+    {
+      "id": "ex7-2",
+      "name": "Exercise 7.2",
+      "questions": []
+    }
+  ],
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FFA726; color: #FFE0B2; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FFA726; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FFA726; padding-right: 9px; color: #FFE0B2; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FFA726; font-weight: 700; color: #FFE0B2; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 167, 38, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FFA726; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FFA726 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 167, 38, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FFA726 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFE0B2; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFE0B2 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FFA726 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 167, 38, 0.15); border: 1px solid #FFA726; color: #FFE0B2; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 167, 38, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 167, 38, 0.2); color: #FFE0B2; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFE0B2; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFE0B2; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FFA726; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Percentage</div><div class=\"th\"><span class=\"lb\">Per cent</span> means 'per hundred'. A percentage is a fraction with denominator 100. Its symbol is %.</div><div class=\"th m\">25% = <span class=\"frac\"><span class=\"num\">25</span><span class=\"den\">100</span></span></div><div class=\"sec\">Fraction or decimal to per cent</div><div class=\"th\">Multiply by 100%.</div><div class=\"th m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span> × 100% = 25%</div><div class=\"sec\">Percentage of a quantity</div><div class=\"th m\">15% of 250 = <span class=\"frac\"><span class=\"num\">15</span><span class=\"den\">100</span></span> × 250</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Profit and Loss</div><div class=\"th\"><span class=\"lb\">Cost Price <span class=\"nb\">(CP)</span></span> is the price at which a thing is bought. <span class=\"lb\">Selling Price <span class=\"nb\">(SP)</span></span> is the price at which it is sold.</div><div class=\"sec\">Profit (SP is more than CP)</div><div><span class=\"prop-chip\">Profit = SP − CP</span></div><div class=\"sec\">Loss (CP is more than SP)</div><div><span class=\"prop-chip\">Loss = CP − SP</span></div><div class=\"th\">Profit % and loss % are always found on the cost price.</div><div><span class=\"prop-chip\">Profit % = <span class=\"frac\"><span class=\"num\">Profit</span><span class=\"den\">CP</span></span> × 100</span></div><div><span class=\"prop-chip\">Loss % = <span class=\"frac\"><span class=\"num\">Loss</span><span class=\"den\">CP</span></span> × 100</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Increase or Decrease</div><div><span class=\"prop-chip\">Change % = <span class=\"frac\"><span class=\"num\">Change</span><span class=\"den\">Original amount</span></span> × 100</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Simple Interest</div><div class=\"th\"><span class=\"lb\">Principal (P)</span> is the sum borrowed. <span class=\"lb\">Interest</span> is the extra money paid for using it. <span class=\"lb\">R</span> is the rate per cent per annum <span class=\"nb\">(p.a.)</span> and <span class=\"lb\">T</span> is the time in years.</div><div><span class=\"prop-chip\">SI = <span class=\"frac\"><span class=\"num\">P × R × T</span><span class=\"den\">100</span></span></span></div><div><span class=\"prop-chip\">Amount = Principal + Interest</span></div></div>\n</div>",
+  "htmlExercises": {
+    "ex7-1": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FFA726; color: #FFE0B2; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FFA726; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FFA726; padding-right: 9px; color: #FFE0B2; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FFA726; font-weight: 700; color: #FFE0B2; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 167, 38, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FFA726; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FFA726 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 167, 38, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FFA726 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFE0B2; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFE0B2 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FFA726 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 167, 38, 0.15); border: 1px solid #FFA726; color: #FFE0B2; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 167, 38, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 167, 38, 0.2); color: #FFE0B2; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFE0B2; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFE0B2; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FFA726; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Convert the given fractional numbers to per cent:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">8</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">To convert a fraction into per cent, multiply by 100%.</div><div><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">8</span></span> × 100%</div><div>= <span class=\"frac\"><span class=\"num\">100</span><span class=\"den\">8</span></span>%</div><div>= <span class=\"frac\"><span class=\"num\">25</span><span class=\"den\">2</span></span>%</div><div>= 12.5%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">12.5%</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">4</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">To convert a fraction into per cent, multiply by 100%.</div><div><span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">4</span></span> × 100%</div><div>= <span class=\"frac\"><span class=\"num\">500</span><span class=\"den\">4</span></span>%</div><div>= 125%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">125%</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">40</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">To convert a fraction into per cent, multiply by 100%.</div><div><span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">40</span></span> × 100%</div><div>= <span class=\"frac\"><span class=\"num\">300</span><span class=\"den\">40</span></span>%</div><div>= <span class=\"frac\"><span class=\"num\">15</span><span class=\"den\">2</span></span>%</div><div>= 7.5%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">7.5%</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">7</span></span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">To convert a fraction into per cent, multiply by 100%.</div><div><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">7</span></span> × 100%</div><div>= <span class=\"frac\"><span class=\"num\">200</span><span class=\"den\">7</span></span>%</div><div>= <span class=\"nb\">28<span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">7</span></span></span>%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">28<span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">7</span></span></span>%</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Convert the given decimal fractions to percent:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) 0.65</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>0.65 = <span class=\"frac\"><span class=\"num\">65</span><span class=\"den\">100</span></span></div><div class=\"why\">Multiplying by 100%:</div><div><span class=\"frac\"><span class=\"num\">65</span><span class=\"den\">100</span></span> × 100%</div><div>= 65%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">65%</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) 2.1</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>2.1 = <span class=\"frac\"><span class=\"num\">21</span><span class=\"den\">10</span></span></div><div class=\"why\">Multiplying by 100%:</div><div><span class=\"frac\"><span class=\"num\">21</span><span class=\"den\">10</span></span> × 100%</div><div>= 210%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">210%</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) 0.02</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>0.02 = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">100</span></span></div><div class=\"why\">Multiplying by 100%:</div><div><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">100</span></span> × 100%</div><div>= 2%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2%</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) 12.35</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>12.35 = <span class=\"frac\"><span class=\"num\">1235</span><span class=\"den\">100</span></span></div><div class=\"why\">Multiplying by 100%:</div><div><span class=\"frac\"><span class=\"num\">1235</span><span class=\"den\">100</span></span> × 100%</div><div>= 1235%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1235%</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Estimate what part of the figures is coloured and hence find the per cent which is coloured.</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Circle divided into 4 parts:</div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 132\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M150 66 L150 12 A54 54 0 0 1 204 66 Z\" fill=\"rgba(255, 167, 38, 0.65)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 66 L204 66 A54 54 0 0 1 150 120 Z\" fill=\"rgba(255, 167, 38, 0.05)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 66 L150 120 A54 54 0 0 1 96 66 Z\" fill=\"rgba(255, 167, 38, 0.05)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 66 L96 66 A54 54 0 0 1 150 12 Z\" fill=\"rgba(255, 167, 38, 0.05)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg><div class=\"diagram-caption\">1 of 4 equal parts coloured</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Total parts = 4</div><div>Coloured parts = 1</div><div>Fraction coloured = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span></div><div>Percentage = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span> × 100%</div><div>= <span class=\"frac\"><span class=\"num\">100</span><span class=\"den\">4</span></span>%</div><div>= 25%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>; 25%</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) Circle divided into 5 parts:</div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 132\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M150 66 L150 12 A54 54 0 0 1 201.4 49.3 Z\" fill=\"rgba(255, 167, 38, 0.05)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 66 L201.4 49.3 A54 54 0 0 1 181.7 109.7 Z\" fill=\"rgba(255, 167, 38, 0.65)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 66 L181.7 109.7 A54 54 0 0 1 118.3 109.7 Z\" fill=\"rgba(255, 167, 38, 0.05)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 66 L118.3 109.7 A54 54 0 0 1 98.6 49.3 Z\" fill=\"rgba(255, 167, 38, 0.65)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 66 L98.6 49.3 A54 54 0 0 1 150 12 Z\" fill=\"rgba(255, 167, 38, 0.65)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg><div class=\"diagram-caption\">3 of 5 equal parts coloured</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Total parts = 5</div><div>Coloured parts = 3</div><div>Fraction coloured = <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">5</span></span></div><div>Percentage = <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">5</span></span> × 100%</div><div>= <span class=\"frac\"><span class=\"num\">300</span><span class=\"den\">5</span></span>%</div><div>= 60%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">5</span></span>; 60%</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) Circle divided into 8 parts:</div><div class=\"diagram-card\"><svg viewBox=\"0 0 300 132\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M150 66 L150 12 A54 54 0 0 1 188.2 27.8 Z\" fill=\"rgba(255, 167, 38, 0.05)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 66 L188.2 27.8 A54 54 0 0 1 204 66 Z\" fill=\"rgba(255, 167, 38, 0.05)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 66 L204 66 A54 54 0 0 1 188.2 104.2 Z\" fill=\"rgba(255, 167, 38, 0.65)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 66 L188.2 104.2 A54 54 0 0 1 150 120 Z\" fill=\"rgba(255, 167, 38, 0.65)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 66 L150 120 A54 54 0 0 1 111.8 104.2 Z\" fill=\"rgba(255, 167, 38, 0.65)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 66 L111.8 104.2 A54 54 0 0 1 96 66 Z\" fill=\"rgba(255, 167, 38, 0.05)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 66 L96 66 A54 54 0 0 1 111.8 27.8 Z\" fill=\"rgba(255, 167, 38, 0.05)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 66 L111.8 27.8 A54 54 0 0 1 150 12 Z\" fill=\"rgba(255, 167, 38, 0.05)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg><div class=\"diagram-caption\">3 of 8 equal parts coloured</div></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Total parts = 8</div><div>Coloured parts = 3</div><div>Fraction coloured = <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">8</span></span></div><div>Percentage = <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">8</span></span> × 100%</div><div>= <span class=\"frac\"><span class=\"num\">300</span><span class=\"den\">8</span></span>%</div><div>= 37.5%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">8</span></span>; 37.5%</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Find:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) 15% of 250</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>15% of 250 = <span class=\"frac\"><span class=\"num\">15</span><span class=\"den\">100</span></span> × 250</div><div>= <span class=\"frac\"><span class=\"num\">3750</span><span class=\"den\">100</span></span></div><div>= 37.5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">37.5</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) 1% of 1 hour</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">1 hour = 60 minutes = 60 × 60 seconds</div><div>1 hour = 3600 seconds</div><div>1% of 3600 = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">100</span></span> × 3600</div><div>= 36 seconds</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">36 seconds</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) 20% of ₹ 2500</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>20% of 2500 = <span class=\"frac\"><span class=\"num\">20</span><span class=\"den\">100</span></span> × 2500</div><div>= 20 × 25</div><div>= ₹ 500</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">₹ 500</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) 75% of 1 kg</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">1 kg = 1000 g</div><div>75% of 1000 = <span class=\"frac\"><span class=\"num\">75</span><span class=\"den\">100</span></span> × 1000</div><div>= 75 × 10</div><div>= 750 g</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">750 g</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">Find the whole quantity if:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) 5% of it is 600</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the whole quantity be x.</div><div>5% of x = 600</div><div><span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">100</span></span> × x = 600</div><div>x = <span class=\"frac\"><span class=\"num\">600 × 100</span><span class=\"den\">5</span></span></div><div>x = 12000</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">12,000</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) 12% of it is ₹ 1080</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the whole quantity be x.</div><div>12% of x = 1080</div><div><span class=\"frac\"><span class=\"num\">12</span><span class=\"den\">100</span></span> × x = 1080</div><div>x = <span class=\"frac\"><span class=\"num\">1080 × 100</span><span class=\"den\">12</span></span></div><div>x = 9000</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">₹ 9,000</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) 40% of it is 500 km</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the whole quantity be x.</div><div>40% of x = 500</div><div><span class=\"frac\"><span class=\"num\">40</span><span class=\"den\">100</span></span> × x = 500</div><div>x = <span class=\"frac\"><span class=\"num\">500 × 100</span><span class=\"den\">40</span></span></div><div>x = 1250</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1,250 km</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) 70% of it is 14 minutes</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the whole quantity be x.</div><div>70% of x = 14</div><div><span class=\"frac\"><span class=\"num\">70</span><span class=\"den\">100</span></span> × x = 14</div><div>x = <span class=\"frac\"><span class=\"num\">14 × 100</span><span class=\"den\">70</span></span></div><div>x = 20</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">20 minutes</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(e) 8% of it is 40 litres</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the whole quantity be x.</div><div>8% of x = 40</div><div><span class=\"frac\"><span class=\"num\">8</span><span class=\"den\">100</span></span> × x = 40</div><div>x = <span class=\"frac\"><span class=\"num\">40 × 100</span><span class=\"den\">8</span></span></div><div>x = 500</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">500 litres</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">Convert given percents to decimal fractions and also to fractions in simplest forms:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) 25%</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Decimal</div><div>25% = <span class=\"frac\"><span class=\"num\">25</span><span class=\"den\">100</span></span></div><div>= 0.25</div><div class=\"sec\">Fraction</div><div>25% = <span class=\"frac\"><span class=\"num\">25</span><span class=\"den\">100</span></span></div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0.25; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) 150%</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Decimal</div><div>150% = <span class=\"frac\"><span class=\"num\">150</span><span class=\"den\">100</span></span></div><div>= 1.5</div><div class=\"sec\">Fraction</div><div>150% = <span class=\"frac\"><span class=\"num\">150</span><span class=\"den\">100</span></span></div><div>= <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">2</span></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1.5; <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">2</span></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) 20%</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Decimal</div><div>20% = <span class=\"frac\"><span class=\"num\">20</span><span class=\"den\">100</span></span></div><div>= 0.2</div><div class=\"sec\">Fraction</div><div>20% = <span class=\"frac\"><span class=\"num\">20</span><span class=\"den\">100</span></span></div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">5</span></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0.2; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">5</span></span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) 5%</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Decimal</div><div>5% = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">100</span></span></div><div>= 0.05</div><div class=\"sec\">Fraction</div><div>5% = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">100</span></span></div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">20</span></span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0.05; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">20</span></span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">In a city, 30% are females, 40% are males and remaining are children. What per cent are children?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Total = 100%</div><div>Females and males = 30% + 40%</div><div>= 70%</div><div>Children = 100% − 70%</div><div>= 30%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">30%</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 8:</div><div class=\"q-text\">Out of 15,000 voters in a constituency, 60% voted. Find the percentage of voters who did not vote. Can you now find how many actually did not vote?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Total voters = 15,000</div><div>Voters who voted = 60%</div><div>Voters who did not vote = 100% − 60%</div><div>= 40%</div><div class=\"why\">Number of voters who did not vote:</div><div>40% of 15,000 = <span class=\"frac\"><span class=\"num\">40</span><span class=\"den\">100</span></span> × 15000</div><div>= 40 × 150</div><div>= 6,000</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">40%; 6,000 voters</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 9:</div><div class=\"q-text\">Sarita saves Rs 400 from her salary. If this is 10% of her salary. What is her salary?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the salary be x.</div><div>10% of x = 400</div><div><span class=\"frac\"><span class=\"num\">10</span><span class=\"den\">100</span></span> × x = 400</div><div>x = <span class=\"frac\"><span class=\"num\">400 × 100</span><span class=\"den\">10</span></span></div><div>x = 4000</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">₹ 4,000</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 10:</div><div class=\"q-text\">A local cricket team played 20 matches in one season. It won 25% of them. How many matches did they win?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Matches played = 20</div><div>Matches won = 25% of 20</div><div>= <span class=\"frac\"><span class=\"num\">25</span><span class=\"den\">100</span></span> × 20</div><div>= <span class=\"frac\"><span class=\"num\">500</span><span class=\"den\">100</span></span></div><div>= 5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">5 matches</span></div></div></div>\n</div>",
+    "ex7-2": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FFA726; color: #FFE0B2; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FFA726; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FFA726; padding-right: 9px; color: #FFE0B2; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FFA726; font-weight: 700; color: #FFE0B2; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 167, 38, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FFA726; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FFA726 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 167, 38, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FFA726 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFE0B2; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFE0B2 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FFA726 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 167, 38, 0.15); border: 1px solid #FFA726; color: #FFE0B2; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 167, 38, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 167, 38, 0.2); color: #FFE0B2; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFE0B2; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFE0B2; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FFA726; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Tell what is the profit or loss in the following transactions. Also find profit per cent or loss per cent in each case.</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) Gardening shears bought for ₹ 250 and sold for ₹ 325.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Cost Price <span class=\"nb\">(CP)</span> = ₹ 250</div><div>Selling Price <span class=\"nb\">(SP)</span> = ₹ 325</div><div class=\"why\">SP is more than CP, so there is a profit.</div><div>Profit = SP − CP</div><div>= 325 − 250</div><div>= ₹ 75</div><div class=\"why\">Profit % = <span class=\"frac\"><span class=\"num\">Profit</span><span class=\"den\">CP</span></span> × 100</div><div>Profit % = <span class=\"frac\"><span class=\"num\">75</span><span class=\"den\">250</span></span> × 100</div><div>= <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">10</span></span> × 100</div><div>= 30%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Profit = ₹ 75; Profit % = 30%</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) A refrigerator bought for ₹ 12,000 and sold at ₹ 13,500.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Cost Price <span class=\"nb\">(CP)</span> = ₹ 12,000</div><div>Selling Price <span class=\"nb\">(SP)</span> = ₹ 13,500</div><div class=\"why\">SP is more than CP, so there is a profit.</div><div>Profit = SP − CP</div><div>= 13500 − 12000</div><div>= ₹ 1,500</div><div class=\"why\">Profit % = <span class=\"frac\"><span class=\"num\">Profit</span><span class=\"den\">CP</span></span> × 100</div><div>Profit % = <span class=\"frac\"><span class=\"num\">1500</span><span class=\"den\">12000</span></span> × 100</div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">8</span></span> × 100</div><div>= 12.5%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Profit = ₹ 1,500; Profit % = 12.5%</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) A cupboard bought for ₹ 2,500 and sold at ₹ 3,000.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Cost Price <span class=\"nb\">(CP)</span> = ₹ 2,500</div><div>Selling Price <span class=\"nb\">(SP)</span> = ₹ 3,000</div><div class=\"why\">SP is more than CP, so there is a profit.</div><div>Profit = SP − CP</div><div>= 3000 − 2500</div><div>= ₹ 500</div><div class=\"why\">Profit % = <span class=\"frac\"><span class=\"num\">Profit</span><span class=\"den\">CP</span></span> × 100</div><div>Profit % = <span class=\"frac\"><span class=\"num\">500</span><span class=\"den\">2500</span></span> × 100</div><div>= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">5</span></span> × 100</div><div>= 20%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Profit = ₹ 500; Profit % = 20%</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) A skirt bought for ₹ 250 and sold at ₹ 150.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Cost Price <span class=\"nb\">(CP)</span> = ₹ 250</div><div>Selling Price <span class=\"nb\">(SP)</span> = ₹ 150</div><div class=\"why\">CP is more than SP, so there is a loss.</div><div>Loss = CP − SP</div><div>= 250 − 150</div><div>= ₹ 100</div><div class=\"why\">Loss % = <span class=\"frac\"><span class=\"num\">Loss</span><span class=\"den\">CP</span></span> × 100</div><div>Loss % = <span class=\"frac\"><span class=\"num\">100</span><span class=\"den\">250</span></span> × 100</div><div>= <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span> × 100</div><div>= 40%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Loss = ₹ 100; Loss % = 40%</span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Convert each part of the ratio to percentage:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) 3 : 1</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Total parts = 3 + 1</div><div>= 4</div><div>First part = <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span> × 100%</div><div>= 75%</div><div>Second part = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span> × 100%</div><div>= 25%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">75%, 25%</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) 2 : 3 : 5</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Total parts = 2 + 3 + 5</div><div>= 10</div><div>First part = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">10</span></span> × 100%</div><div>= 20%</div><div>Second part = <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">10</span></span> × 100%</div><div>= 30%</div><div>Third part = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">10</span></span> × 100%</div><div>= 50%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">20%, 30%, 50%</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) 1 : 4</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Total parts = 1 + 4</div><div>= 5</div><div>First part = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">5</span></span> × 100%</div><div>= 20%</div><div>Second part = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">5</span></span> × 100%</div><div>= 80%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">20%, 80%</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) 1 : 2 : 5</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Total parts = 1 + 2 + 5</div><div>= 8</div><div>First part = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">8</span></span> × 100%</div><div>= 12.5%</div><div>Second part = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">8</span></span> × 100%</div><div>= 25%</div><div>Third part = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">8</span></span> × 100%</div><div>= 62.5%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">12.5%, 25%, 62.5%</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">The population of a city decreased from 25,000 to 24,500. Find the percentage decrease.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Original population = 25,000</div><div>New population = 24,500</div><div>Decrease = 25000 − 24500</div><div>= 500</div><div class=\"why\">Percentage decrease = <span class=\"frac\"><span class=\"num\">Decrease</span><span class=\"den\">Original population</span></span> × 100</div><div>Percentage decrease = <span class=\"frac\"><span class=\"num\">500</span><span class=\"den\">25000</span></span> × 100</div><div>= <span class=\"frac\"><span class=\"num\">50000</span><span class=\"den\">25000</span></span></div><div>= 2%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2%</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Arun bought a car for ₹ 3,50,000. The next year, the price went upto ₹ 3,70,000. What was the percentage of price increase?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Original price = ₹ 3,50,000</div><div>New price = ₹ 3,70,000</div><div>Increase = 370000 − 350000</div><div>= ₹ 20,000</div><div class=\"why\">Percentage increase = <span class=\"frac\"><span class=\"num\">Increase</span><span class=\"den\">Original price</span></span> × 100</div><div>Percentage increase = <span class=\"frac\"><span class=\"num\">20000</span><span class=\"den\">350000</span></span> × 100</div><div>= <span class=\"frac\"><span class=\"num\">200</span><span class=\"den\">35</span></span></div><div>= <span class=\"frac\"><span class=\"num\">40</span><span class=\"den\">7</span></span></div><div>= <span class=\"nb\">5<span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">7</span></span></span>%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">5<span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">7</span></span></span>%</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">I buy a T.V. for ₹ 10,000 and sell it at a profit of 20%. How much money do I get for it?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>CP = ₹ 10,000</div><div>Profit % = 20%</div><div>Profit = 20% of 10,000</div><div>= <span class=\"frac\"><span class=\"num\">20</span><span class=\"den\">100</span></span> × 10000</div><div>= ₹ 2,000</div><div class=\"why\">SP = CP + Profit</div><div>SP = 10000 + 2000</div><div>= ₹ 12,000</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">₹ 12,000</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">Juhi sells a washing machine for ₹ 13,500. She loses 20% in the bargain. What was the price at which she bought it?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>SP = ₹ 13,500</div><div>Loss % = 20%</div><div class=\"why\">Let the CP be x. Then SP = <span class=\"nb\">(100% − 20%)</span> of x.</div><div>80% of x = 13500</div><div><span class=\"frac\"><span class=\"num\">80</span><span class=\"den\">100</span></span> × x = 13500</div><div>x = <span class=\"frac\"><span class=\"num\">13500 × 100</span><span class=\"den\">80</span></span></div><div>x = <span class=\"frac\"><span class=\"num\">1350000</span><span class=\"den\">80</span></span></div><div>x = 16875</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">₹ 16,875</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">Answer the following:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Chalk contains calcium, carbon and oxygen in the ratio 10:3:12. Find the percentage of carbon in chalk.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Total parts = 10 + 3 + 12</div><div>= 25</div><div>Carbon = <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">25</span></span> × 100%</div><div>= <span class=\"frac\"><span class=\"num\">300</span><span class=\"den\">25</span></span>%</div><div>= 12%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">12%</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) If in a stick of chalk, carbon is 3g, what is the weight of the chalk stick?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the weight of the chalk stick be x g.</div><div>12% of x = 3</div><div><span class=\"frac\"><span class=\"num\">12</span><span class=\"den\">100</span></span> × x = 3</div><div>x = <span class=\"frac\"><span class=\"num\">3 × 100</span><span class=\"den\">12</span></span></div><div>x = <span class=\"frac\"><span class=\"num\">300</span><span class=\"den\">12</span></span></div><div>x = 25</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">25 g</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 8:</div><div class=\"q-text\">Anju buys a book for ₹ 275 and sells it at a loss of 15%. How much does she sell it for?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>CP = ₹ 275</div><div>Loss % = 15%</div><div>Loss = 15% of 275</div><div>= <span class=\"frac\"><span class=\"num\">15</span><span class=\"den\">100</span></span> × 275</div><div>= <span class=\"frac\"><span class=\"num\">4125</span><span class=\"den\">100</span></span></div><div>= ₹ 41.25</div><div class=\"why\">SP = CP − Loss</div><div>SP = 275 − 41.25</div><div>= ₹ 233.75</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">₹ 233.75</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 9:</div><div class=\"q-text\">Find the amount to be paid at the end of 3 years in each case:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) Principal = ₹ 1,200 at 12% p.a.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Principal (P) = ₹ 1,200</div><div>Rate (R) = 12% p.a.</div><div>Time (T) = 3 years</div><div class=\"why\">SI = <span class=\"frac\"><span class=\"num\">P × R × T</span><span class=\"den\">100</span></span></div><div>SI = <span class=\"frac\"><span class=\"num\">1200 × 12 × 3</span><span class=\"den\">100</span></span></div><div>= ₹ 432</div><div class=\"why\">Amount = Principal + Interest</div><div>Amount = 1200 + 432</div><div>= ₹ 1,632</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">₹ 1,632</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) Principal = ₹ 7,500 at 5% p.a.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Principal (P) = ₹ 7,500</div><div>Rate (R) = 5% p.a.</div><div>Time (T) = 3 years</div><div class=\"why\">SI = <span class=\"frac\"><span class=\"num\">P × R × T</span><span class=\"den\">100</span></span></div><div>SI = <span class=\"frac\"><span class=\"num\">7500 × 5 × 3</span><span class=\"den\">100</span></span></div><div>= ₹ 1,125</div><div class=\"why\">Amount = Principal + Interest</div><div>Amount = 7500 + 1125</div><div>= ₹ 8,625</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">₹ 8,625</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 10:</div><div class=\"q-text\">What rate gives ₹ 280 as interest on a sum of ₹ 56,000 in 2 years?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Principal (P) = ₹ 56,000</div><div>Simple Interest <span class=\"nb\">(SI)</span> = ₹ 280</div><div>Time (T) = 2 years</div><div class=\"why\">SI = <span class=\"frac\"><span class=\"num\">P × R × T</span><span class=\"den\">100</span></span></div><div>280 = <span class=\"frac\"><span class=\"num\">56000 × R × 2</span><span class=\"den\">100</span></span></div><div>280 = 1120 × R</div><div>R = <span class=\"frac\"><span class=\"num\">280</span><span class=\"den\">1120</span></span></div><div>R = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span></div><div>R = 0.25%</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0.25% p.a.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 11:</div><div class=\"q-text\">Meena gives an interest of ₹ 45 for one year at 9% rate p.a. What is the sum she has borrowed?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Simple Interest <span class=\"nb\">(SI)</span> = ₹ 45</div><div>Rate (R) = 9% p.a.</div><div>Time (T) = 1 year</div><div class=\"why\">Let the sum borrowed be P.</div><div class=\"why\">SI = <span class=\"frac\"><span class=\"num\">P × R × T</span><span class=\"den\">100</span></span></div><div>45 = <span class=\"frac\"><span class=\"num\">P × 9 × 1</span><span class=\"den\">100</span></span></div><div>45 × 100 = 9 × P</div><div>4500 = 9 × P</div><div>P = <span class=\"frac\"><span class=\"num\">4500</span><span class=\"den\">9</span></span></div><div>P = 500</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">₹ 500</span></div></div></div>\n</div>"
+  },
+  "examples": [],
+  "mcqs": [
+    {
+      "id": "c7g7-mcq-1",
+      "question": "What is 0.75 expressed as a percentage?",
+      "options": [
+        "A):   7.5%",
+        "B):   75%",
+        "C):   0.75%",
+        "D):   750%"
+      ],
+      "correctAnswer": "B",
+      "explanation": "To convert a decimal to a percentage, multiply by 100: 0.75 × 100 = 75%."
+    },
+    {
+      "id": "c7g7-mcq-2",
+      "question": "If Cost Price (CP) = ₹100 and Selling Price (SP) = ₹120, what is the profit percentage?",
+      "options": [
+        "A):   20%",
+        "B):   10%",
+        "C):   25%",
+        "D):   15%"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Profit = 120 − 100 = 20. Profit% = (20 / 100) × 100 = 20%."
+    },
+    {
+      "id": "c7g7-mcq-3",
+      "question": "What is the Simple Interest on ₹1,000 at 10% per annum for 1 year?",
+      "options": [
+        "A):   ₹10",
+        "B):   ₹1",
+        "C):   ₹100",
+        "D):   ₹1000"
+      ],
+      "correctAnswer": "C",
+      "explanation": "SI = (P × R × T) / 100 = (1000 × 10 × 1) / 100 = ₹100."
+    },
+    {
+      "id": "c7g7-mcq-4",
+      "question": "What is 20% of 50?",
+      "options": [
+        "A):   20",
+        "B):   5",
+        "C):   1",
+        "D):   10"
+      ],
+      "correctAnswer": "D",
+      "explanation": "20% of 50 = (20 / 100) × 50 = 10."
+    },
+    {
+      "id": "c7g7-mcq-5",
+      "question": "If 10% of a number x is 20, what is x?",
+      "options": [
+        "A):   100",
+        "B):   200",
+        "C):   20",
+        "D):   2000"
+      ],
+      "correctAnswer": "B",
+      "explanation": "(10 / 100) × x = 20 ⇒ x = 20 × 10 = 200."
+    },
+    {
+      "id": "c7g7-mcq-6",
+      "question": "Convert the ratio 3 : 1 into percentages for each part:",
+      "options": [
+        "A):   75%, 25%",
+        "B):   25%, 75%",
+        "C):   30%, 10%",
+        "D):   3%, 1%"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Total parts = 3 + 1 = 4. First part = (3/4)×100 = 75%; Second part = (1/4)×100 = 25%."
+    },
+    {
+      "id": "c7g7-mcq-7",
+      "question": "For Principal = ₹500, Rate = 5% p.a., Time = 2 years, what is the Simple Interest?",
+      "options": [
+        "A):   ₹25",
+        "B):   ₹100",
+        "C):   ₹50",
+        "D):   ₹10"
+      ],
+      "correctAnswer": "C",
+      "explanation": "SI = (500 × 5 × 2) / 100 = ₹50."
+    },
+    {
+      "id": "c7g7-mcq-8",
+      "question": "A transaction results in a profit when:",
+      "options": [
+        "A):   Cost Price > Selling Price",
+        "B):   Selling Price = Cost Price",
+        "C):   None of these",
+        "D):   Selling Price > Cost Price"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Profit occurs when Selling Price exceeds Cost Price (SP > CP)."
+    },
+    {
+      "id": "c7g7-mcq-9",
+      "question": "What is 0.02 as a percentage?",
+      "options": [
+        "A):   20%",
+        "B):   2%",
+        "C):   0.2%",
+        "D):   200%"
+      ],
+      "correctAnswer": "B",
+      "explanation": "0.02 × 100 = 2%."
+    },
+    {
+      "id": "c7g7-mcq-10",
+      "question": "If Meeta saves ₹4000 which is 10% of her salary, what is her total salary?",
+      "options": [
+        "A):   ₹4,000",
+        "B):   ₹4,00,000",
+        "C):   ₹40,000",
+        "D):   ₹44,000"
+      ],
+      "correctAnswer": "C",
+      "explanation": "10% of Salary = 4000 ⇒ Salary = 4000 × 10 = ₹40,000."
+    }
+  ],
+  "summary": []
 };

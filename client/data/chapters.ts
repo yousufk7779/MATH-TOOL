@@ -1314,6 +1314,7 @@ const C7_MATH_GRADIENTS: Record<string, string[]> = {
   "c7-math-4": ["#2196F3", "#1565C0"], // Azure Blue (Simple Equations)
   "c7-math-5": ["#43A047", "#1B5E20"], // Leaf Green (Lines and Angles)
   "c7-math-6": ["#F06292", "#C2185B"], // Rose Pink (The Triangle and its Properties)
+  "c7-math-7": ["#FFA726", "#EF6C00"], // Soft Orange (Comparing Quantities)
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
