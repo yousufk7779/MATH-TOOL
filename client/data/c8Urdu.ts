@@ -28,7 +28,7 @@ export const C8_URDU: C8UrduEntry[] = [
   { id: "c8-urdu-5", number: 5, name: "اُستاد کا احترام", category: "Prose", genre: "نثر", page: 25, gradient: ["#00B09B", "#96C93D"] },
   { id: "c8-urdu-6", number: 6, name: "نوبل انعام کی کہانی", category: "Prose", genre: "نثر", page: 30, gradient: ["#FF8A65", "#FF3D00"] },
   { id: "c8-urdu-8", number: 8, name: "گیہوں کا دانہ", category: "Prose", genre: "نثر", page: 42, gradient: ["#FDC830", "#F37335"] },
-  { id: "c8-urdu-9", number: 9, name: "جابر بن حیّان", category: "Prose", genre: "نثر", page: 48, gradient: ["#11998E", "#38EF7D"] },
+  { id: "c8-urdu-9", number: 9, name: "جابر بن حیّان", category: "Prose", genre: "نثر", page: 48, gradient: ["#1DE9B6", "#11998E"] },
   { id: "c8-urdu-11", number: 11, name: "سگریٹ نوشی کی تباہ کاریاں", category: "Prose", genre: "نثر", page: 59, gradient: ["#FF416C", "#FF4B2B"] },
   { id: "c8-urdu-12", number: 12, name: "آزمائش شرط ہے", category: "Prose", genre: "نثر", page: 65, gradient: ["#4FACFE", "#00F2FE"] },
   { id: "c8-urdu-14", number: 14, name: "چند خلا باز خواتین", category: "Prose", genre: "نثر", page: 75, gradient: ["#DA22FF", "#9733EE"] },
