@@ -1,329 +1,143 @@
 import { ChapterContent } from "../types";
 
-const themeColor = "#E040FB";
-
 export const c8Civ10: ChapterContent = {
-  id: "c8-civ-10",
-  number: 10,
-  title: "Law and Social Justice",
-  introduction: "Examines how the State uses laws to ensure social justice and protect vulnerable groups (workers, consumers, children, and the environment) from market exploitation. Focuses on the Minimum Wages Act, the catastrophic 1984 Bhopal Gas Tragedy at the Union Carbide factory, workplace safety violations, and how Indian courts have expanded Article 21 to include the Right to a Healthy, Pollution-Free Environment.",
-  isHtmlView: true,
-  htmlOverview: `
-    <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-      <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 18px; margin-bottom: 22px; box-shadow: 0 4px 16px rgba(0,0,0,0.3);">
-        <h2 style="color: ${themeColor}; margin: 0 0 10px 0; font-size: 20px; font-weight: 700; letter-spacing: 0.3px;">Chapter 10: Law and Social Justice</h2>
-        <p style="color: #E2E8F0; margin: 0; font-size: 15px; line-height: 1.7; text-align: justify;">
-          In a market economy, private companies and employers often try to maximize profits by paying low wages, compromising on safety, and polluting natural resources. Laws and strict enforcement by the government are essential to protect the rights of workers, consumers, and the environment.
-        </p>
-      </div>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📌 Key Concepts & Learning Highlights
-      </h3>
-      <ul style="color: #CBD5E1; padding-left: 20px; font-size: 15px; line-height: 1.85; text-align: justify;">
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Minimum Wages Act:</b> Guarantees that workers are not exploited and employers cannot pay less than a legally fixed statutory wage, which is revised periodically.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">The 1984 Bhopal Gas Tragedy:</b> The world&rsquo;s worst industrial disaster, caused by a massive leak of lethal Methyl Isocyanate (MIC) gas from the Union Carbide pesticide factory due to gross corporate neglect and cost-cutting on safety.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Importance of Law Enforcement:</b> Passing laws alone is not enough; the executive must strictly enforce safety and labour regulations so that powerful corporations cannot endanger human lives.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Right to a Healthy Environment:</b> The Supreme Court has held that the Right to Life under Article 21 includes the right to the enjoyment of pollution-free water and air.</li>
-      </ul>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📖 Comprehensive Study Summary
-      </h3>
-      <div style="background: rgba(15, 23, 42, 0.6); border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-top: 10px;">
-        <p style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-          Below are all 9 official NCERT textbook exercise questions and answers, completely solved in student-friendly, point-wise language.
-        </p>
-      </div>
-    </div>
-  `,
-  htmlExercises: {
-    "exercises": `
-      <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-        <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 16px; margin-bottom: 22px;">
-          <h2 style="color: ${themeColor}; margin: 0 0 6px 0; font-size: 19px; font-weight: 700;">NCERT Solutions & Textbook Exercises</h2>
-          <p style="color: #94A3B8; margin: 0; font-size: 14px;">Chapter 10: Law and Social Justice</p>
-        </div>
-
-        <!-- Question 1 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">1. Talk to two workers (For example, construction workers, farm workers, factory workers, workers at any shop) to find out if they are receiving the minimum wages laid down by law.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b> <i>(Practical Field Survey Finding):</i></p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Worker 1 (Construction Labourer):</b> Works 9 to 10 hours daily on building sites and earns only &#8377;350 per day, which is below the statutory minimum wage rate prescribed by the government. He has no job security or medical insurance.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Worker 2 (Shop Assistant in a local market):</b> Works 11 to 12 hours a day for a fixed monthly salary of &#8377;8,000 without any overtime pay or paid weekly leave.</li>
-              <li style="margin-bottom: 6px;"><b>Conclusion:</b> Due to widespread poverty, high competition for jobs, and weak inspection mechanisms, informal sector workers are often compelled to accept wages well below the legal minimum wage.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 2 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">2. What are the advantages to foreign companies in setting up production in India?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b> Foreign companies find setting up manufacturing and production units in India highly profitable due to the following reasons:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">1. Cheap Labour:</b> Wages paid to industrial workers in India are vastly lower than the wages companies must pay in developed Western countries (e.g., USA, Europe).</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">2. Long Working Hours:</b> Companies can extract longer daily shifts from workers with little or no overtime compensation.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">3. Minimum Additional Expenses:</b> Companies spend minimal amounts on workers&rsquo; welfare, housing, healthcare, or social security, substantially reducing production costs.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">4. Lower Cost on Safety Standards:</b> Lax enforcement of safety norms and weaker environmental regulations allow companies to compromise on expensive safety equipment, increasing corporate profit margins.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 3 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">3. Do you think the victims of the Bhopal gas tragedy got justice? Discuss.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b> <b>No, the victims of the Bhopal gas tragedy did not get genuine justice.</b></p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Gross Neglect of Safety:</b> The disaster occurred due to deliberate corporate cost-cutting, substandard safety equipment, and the shutdown of safety cooling systems by Union Carbide Corporation (UCC).</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Inadequate Compensation:</b> The Indian government demanded $3 billion in compensation, but settled in 1989 for a meager $470 million. Most survivors received tiny, delayed payouts (around &#8377;25,000 to &#8377;50,000) that were grossly insufficient for lifelong medical needs.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Absence of Criminal Accountability:</b> Key corporate executives, including UCC Chairman Warren Anderson, never faced prosecution or imprisonment.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Ongoing Toxic Contamination:</b> Decades later, tons of hazardous toxic waste remain abandoned on the factory site, polluting the local groundwater and causing chronic diseases and birth defects in subsequent generations.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 4 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">4. What do we mean when we speak of law enforcement? Who is responsible for enforcement? Why is enforcement so important?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b></p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">1. Meaning of Law Enforcement:</b> Law enforcement means the active, rigorous implementation and monitoring of statutory laws to guarantee that rules are strictly adhered to by citizens, businesses, and government bodies.</li>
-              <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">2. Who is Responsible:</b> The <b>Executive branch of the government</b> &ndash; including the police, labour commissioners, factory safety inspectors, and pollution control boards.</li>
-              <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">3. Why Enforcement is Crucial:</b>
-                <ul style="padding-left: 20px; margin-top: 4px;">
-                  <li>Without enforcement, laws remain meaningless words on paper.</li>
-                  <li>It protects vulnerable and impoverished citizens (labourers, children, consumers) against the immense economic power of wealthy employers and corporations.</li>
-                  <li>When workers fear losing their jobs, employers easily force them to accept starvation wages or hazardous working conditions unless labour laws are strictly enforced.</li>
-                </ul>
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 5 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">5. How can laws ensure that markets work in a manner that is fair? Give two examples to support your answer.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b> Laws ensure markets work fairly by protecting consumers, workers, and honest producers from unfair, deceptive, or exploitative trade practices:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Example 1 &ndash; Child Labour (Prohibition and Regulation) Act:</b> This law makes it illegal to employ any child below the age of 14 years in factories, mines, workshops, restaurants, or domestic work. It protects children from commercial exploitation and upholds their fundamental Right to Education.</li>
-              <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Example 2 &ndash; Essential Commodities Act &amp; Price Controls:</b> The government sets maximum retail prices (MRP) on vital commodities such as food grains, sugar, kerosene, and essential life-saving medicines. This prevents hoarding, black-marketing, and price gouging by traders, ensuring that lower-income families can afford basic necessities.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 6 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">6. Imagine yourself to be a worker working in a chemical factory, which has received orders from the government to move to a different site 100 kms away from the present location. Write about how your life would change? Read out your responses in the classroom.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b> <i>(Perspective of a Chemical Factory Worker):</i></p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Family Disruption:</b> Moving 100 km away would uproot my family, forcing me to either live away from them in a shared rental room or disrupt my children&rsquo;s schooling and my spouse&rsquo;s local employment.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Increased Financial Strain:</b> Daily commuting over 100 km is practically impossible and unaffordable on a factory wage. Finding affordable accommodation, clean water, and schools near the new industrial zone would impose severe financial hardship.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Risk of Unemployment:</b> If the factory management refuses to provide relocation allowances, transport facilities, or housing, I might be forced to resign and look for precarious, low-paying daily-wage labour locally.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 7 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">7. Write a paragraph on the various roles of the government that you have read about in this unit.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b> The government plays a vital, multifaceted role in ensuring social justice and protecting citizens:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">1. Providing Public Facilities:</b> Ensuring universal access to healthcare, sanitation, safe drinking water, electricity, and schools so that essential services are not left solely to private commercial enterprises.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">2. Enforcing Labour Protections:</b> Implementing and periodically updating the Minimum Wages Act and eradicating child labour from all hazardous and informal workplaces.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">3. Ensuring Workplace Safety:</b> Conducting regular factory safety inspections and enforcing stringent safety protocols to prevent industrial disasters like Bhopal.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">4. Environmental Regulation:</b> Enforcing laws against toxic industrial waste, cleaning up rivers, promoting clean fuels (CNG), and penalizing polluters under the &lsquo;Polluter Pays&rsquo; principle.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">5. Consumer Protection:</b> Regulating fair market practices, preventing deceptive advertising, and checking price gouging on essential life-saving commodities.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 8 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">8. What are the sources of environmental pollution in your area? Discuss with respect to (a) air; (b) water and (c) soil. What are the steps being taken to reduce pollution? Can you suggest some other measures?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b></p>
-            <p style="margin: 0 0 4px 0;"><b style="color: ${themeColor};">Sources of Environmental Pollution:</b></p>
-            <ul style="padding-left: 20px; margin: 0 0 10px 0; line-height: 1.85;">
-              <li style="margin-bottom: 4px;"><b>(a) Air:</b> Exhaust smoke from diesel/petrol vehicles, emissions from brick kilns and factories, and open burning of garbage and crop stubble.</li>
-              <li style="margin-bottom: 4px;"><b>(b) Water:</b> Discharge of untreated industrial chemical effluents into rivers/drains, dumping of municipal sewage, and chemical fertilizers/pesticides washing off from fields.</li>
-              <li style="margin-bottom: 4px;"><b>(c) Soil:</b> Indiscriminate dumping of non-biodegradable plastics, chemical waste from industries, and excessive use of chemical pesticides in agriculture.</li>
-            </ul>
-            <p style="margin: 0 0 4px 0;"><b style="color: ${themeColor};">Steps Being Taken:</b></p>
-            <ul style="padding-left: 20px; margin: 0 0 10px 0; line-height: 1.85;">
-              <li>Mandatory transition to CNG and BS-VI compliant vehicles.</li>
-              <li>Installation of sewage and industrial effluent treatment plants (ETPs).</li>
-              <li>Government bans on single-use plastics and afforestation drives.</li>
-            </ul>
-            <p style="margin: 0 0 4px 0;"><b style="color: ${themeColor};">Suggested Additional Measures:</b></p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li>Promoting 100% electric public transit (EV buses and metros).</li>
-              <li>Imposing heavy financial penalties and factory closures on polluting industries.</li>
-              <li>Encouraging rooftop solar power, rainwater harvesting, and organic farming.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 9 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">9. How was environment treated earlier? What has been the change in perception? Discuss.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 6px 0;"><b style="color: ${themeColor};">Answer:</b></p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 8px;">
-                <b style="color: ${themeColor};">Earlier Treatment:</b>
-                In earlier decades, the environment was treated as a &lsquo;free&rsquo; entity that any factory or individual could exploit and pollute without restriction. There were very few environmental laws, and governments prioritized rapid industrial growth and commercial profits while turning a blind eye to environmental degradation.
-              </li>
-              <li style="margin-bottom: 8px;">
-                <b style="color: ${themeColor};">Change in Perception:</b>
-                The Bhopal Gas Tragedy and widespread pollution made citizens and courts realize that a degraded environment poses a direct threat to human survival. The Supreme Court established that the <b>Right to Life (Article 21) includes the Right to a Healthy, Pollution-Free Environment</b>.
-              </li>
-              <li style="margin-bottom: 8px;">
-                <b style="color: ${themeColor};">Modern Legal Framework:</b>
-                Today, strict environmental laws (such as the Environment Protection Act and National Green Tribunal) hold polluters legally accountable under the &lsquo;Polluter Pays&rsquo; principle, and environmental clearance is mandatory before starting large industrial projects.
-              </li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-    `
+  "id": "c8-civ-10",
+  "number": 10,
+  "title": "Law and Social Justice",
+  "introduction": "Examines how the State uses laws to ensure social justice and protect vulnerable groups (workers, consumers, children, and the environment) from market exploitation. Focuses on the Minimum Wages Act, the catastrophic 1984 Bhopal Gas Tragedy at the Union Carbide factory, workplace safety violations, and how Indian courts have expanded Article 21 to include the Right to a Healthy, Pollution-Free Environment.",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #E040FB; color: #F3C6FF; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #E040FB; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #E040FB; padding-right: 9px; color: #F3C6FF; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #E040FB; font-weight: 700; color: #F3C6FF; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(224, 64, 251, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #E040FB; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #E040FB !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(224, 64, 251, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #E040FB !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #F3C6FF; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #F3C6FF !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #E040FB !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(224, 64, 251, 0.15); border: 1px solid #E040FB; color: #F3C6FF; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(224, 64, 251, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(224, 64, 251, 0.2); color: #F3C6FF; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #F3C6FF; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #F3C6FF; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #E040FB; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Why Laws Are Needed</div><div class=\"pr s\">Private companies and employers often try to earn more profit by paying low wages, spending less on safety and polluting the environment.</div><div class=\"pr s\">Laws and their strict enforcement protect workers, consumers, children and the environment.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Minimum Wages Act</div><div class=\"pr s\">Employers cannot pay less than the minimum wage fixed by law. The minimum wage is revised from time to time.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Bhopal Gas Tragedy (1984)</div><div class=\"pr\">It was the world's worst industrial disaster. A poisonous gas, <span class=\"lb\">Methyl Isocyanate <span class=\"nb\">(MIC)</span></span>, leaked from the Union Carbide pesticide factory. The company had neglected safety to cut costs.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Enforcement of Laws</div><div class=\"pr s\">Making laws is not enough. The government must enforce them strictly, so that powerful companies do not harm people.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 5. Right to a Healthy Environment</div><div class=\"pr s\">The Supreme Court has said that the Right to Life <span class=\"nb\">(Article 21)</span> includes the right to pollution-free water and air.</div></div>\n</div>",
+  "htmlExercises": {
+    "exercises": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #E040FB; color: #F3C6FF; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #E040FB; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #E040FB; padding-right: 9px; color: #F3C6FF; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #E040FB; font-weight: 700; color: #F3C6FF; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(224, 64, 251, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #E040FB; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #E040FB !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(224, 64, 251, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #E040FB !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #F3C6FF; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #F3C6FF !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #E040FB !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(224, 64, 251, 0.15); border: 1px solid #E040FB; color: #F3C6FF; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(224, 64, 251, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(224, 64, 251, 0.2); color: #F3C6FF; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #F3C6FF; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #F3C6FF; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #E040FB; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Talk to two workers (For example, construction workers, farm workers, factory workers, workers at any shop) to find out if they are receiving the minimum wages laid down by law.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">This is a sample answer.</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">Construction worker:</span> He works 9 to 10 hours a day and gets only ₹350 a day. It is below the minimum wage. He has no job security or medical insurance.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Shop worker:</span> He works 11 to 12 hours a day for ₹8,000 a month. He gets no overtime pay and no paid weekly leave.</span></div><div class=\"pr s\">Workers accept low wages because they are poor, there are few jobs and the laws are not enforced well.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Both workers do not get the minimum wages laid down by law.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">What are the advantages to foreign companies in setting up production in India?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Cheap labour:</span> Wages in India are much lower than in countries such as the USA and in Europe.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Long working hours:</span> Workers work for longer hours with little or no overtime pay.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Less extra expense:</span> Companies spend less on housing, health care and other facilities for workers.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Lower cost on safety:</span> Safety and environment rules are not strictly enforced. So companies spend less on safety equipment and earn more profit.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Cheap labour, long working hours, less expense and lower cost on safety</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Do you think the victims of the Bhopal gas tragedy got justice? Discuss.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\"><span class=\"lb\">No</span>, the victims did not get justice.</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">Neglect of safety:</span> Union Carbide <span class=\"nb\">(UC)</span> used poor safety equipment and shut down safety systems to cut costs.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Low compensation:</span> The government asked for $3 billion, but it settled for $470 million in 1989. Most survivors got about ₹25,000 to ₹50,000, and it came late. It was not enough for their treatment.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">No trial of the main officer:</span> Warren Anderson, the Chairman of Union Carbide, never faced trial in India.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Poisonous waste:</span> Tons of toxic waste were left at the factory site. It polluted the groundwater and caused diseases and birth defects.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">No, compensation was low and late, and the guilty were not properly punished.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">What do we mean when we speak of law enforcement? Who is responsible for enforcement? Why is enforcement so important?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Meaning</div><div class=\"pr s\">Law enforcement means making sure that laws are actually followed by everyone.</div><div class=\"sec\">Who is responsible?</div><div class=\"pr s\">The <span class=\"lb\">government <span class=\"nb\">(executive)</span></span> is responsible. This includes the police, labour officers, factory inspectors and pollution control boards.</div><div class=\"sec\">Why is it important?</div><div class=\"li\"><span>1.</span><span>Without enforcement, laws have no meaning.</span></div><div class=\"li\"><span>2.</span><span>It protects the weak, such as workers, children and consumers, from powerful employers and companies.</span></div><div class=\"li\"><span>3.</span><span>Workers who fear losing their jobs may accept very low wages or dangerous conditions. Enforcement of labour laws protects them.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Making sure that laws are followed; the government is responsible; it protects the weak from the powerful.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">How can laws ensure that markets work in a manner that is fair? Give two examples to support your answer.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Laws make markets fair by protecting workers, consumers and honest producers from unfair practices.</div><div class=\"li\"><span>1.</span><span><span class=\"lb\">Child Labour (Prohibition and Regulation) Act:</span> It is illegal to employ a child below 14 years in factories, mines, restaurants or homes. It protects children from exploitation.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Essential Commodities Act and price control:</span> The government controls the prices of essential goods such as food grains, sugar, kerosene and life-saving medicines. It prevents hoarding and black-marketing.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">By protecting people from unfair practices, such as through the Child Labour Act and the Essential Commodities Act</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">Imagine yourself to be a worker working in a chemical factory, which has received orders from the government to move to a different site 100 kms away from the present location. Write about how your life would change? Read out your responses in the classroom.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Family:</span> I would have to live away from my family, or move with them. My children's school and my spouse's job would be disturbed.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Money:</span> I cannot travel 100 km every day on my wage. A new house, water and school near the new place would cost more.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Loss of job:</span> If the factory does not give transport or housing, I may have to leave the job. Then I would have to find low-paid daily work.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">My family life would be disturbed, my expenses would rise and I might lose my job.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">Write a paragraph on the various roles of the government that you have read about in this unit.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Public facilities:</span> The government provides health care, sanitation, safe water, electricity and schools.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Labour laws:</span> It enforces and updates the Minimum Wages Act and stops child labour.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Safety at work:</span> It inspects factories and enforces safety rules to prevent disasters like Bhopal.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Environment:</span> It enforces laws against pollution, cleans rivers, promotes clean fuels such as CNG and makes polluters pay.</span></div><div class=\"li\"><span>5.</span><span><span class=\"lb\">Consumers:</span> It checks unfair practices in the market, false advertisements and high prices of essential goods.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">It provides facilities, enforces labour and safety laws, and protects the environment and consumers.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 8:</div><div class=\"q-text\">What are the sources of environmental pollution in your area? Discuss with respect to (a) air; (b) water and (c) soil. What are the steps being taken to reduce pollution? Can you suggest some other measures?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Sources of pollution</div><div class=\"li\"><span>(a)</span><span><span class=\"lb\">Air:</span> smoke from vehicles, brick kilns and factories, and burning of garbage and crop stubble</span></div><div class=\"li\"><span>(b)</span><span><span class=\"lb\">Water:</span> waste from factories, sewage, and chemical fertilisers and pesticides from fields</span></div><div class=\"li\"><span>(c)</span><span><span class=\"lb\">Soil:</span> plastic, chemical waste of factories and too much use of pesticides</span></div><div class=\"sec\">Steps being taken</div><div class=\"li\"><span>1.</span><span>Use of CNG and BS-VI vehicles</span></div><div class=\"li\"><span>2.</span><span>Treatment plants for sewage and factory waste</span></div><div class=\"li\"><span>3.</span><span>Ban on single-use plastic and planting of trees</span></div><div class=\"sec\">Other measures</div><div class=\"li\"><span>1.</span><span>Use more electric buses and metro trains</span></div><div class=\"li\"><span>2.</span><span>Impose heavy fines on polluting industries and close them</span></div><div class=\"li\"><span>3.</span><span>Use rooftop solar power, rainwater harvesting and organic farming</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Vehicles, factories, sewage, plastic and chemicals cause pollution; clean fuels, treatment plants and fines can reduce it.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 9:</div><div class=\"q-text\">How was environment treated earlier? What has been the change in perception? Discuss.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Earlier</div><div class=\"pr s\">The environment was treated as 'free'. Any industry could pollute air and water without restriction. There were very few laws to protect it.</div><div class=\"sec\">Change in perception</div><div class=\"pr\">The Bhopal gas tragedy made people and courts understand the danger of pollution. The Supreme Court said that the <span class=\"lb\">Right to Life <span class=\"nb\">(Article 21)</span></span> includes the right to pollution-free air and water.</div><div class=\"sec\">Now</div><div class=\"pr\">There are strict laws, such as the Environment Protection Act, and the National Green Tribunal. The <span class=\"lb\">polluter has to pay</span>. Large projects need environmental clearance before they start.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Earlier it was treated as free; now a healthy environment is a part of the Right to Life.</span></div></div></div>\n</div>"
   },
-  exercises: [
+  "exercises": [
     {
-      id: "exercises",
-      name: "Textbook Solutions",
-      questions: []
+      "id": "exercises",
+      "name": "Textbook Solutions",
+      "questions": []
     }
   ],
-  mcqs: [
+  "mcqs": [
     {
-      id: "c8-civ-10-mcq-1",
-      question: "In which year did the catastrophic Bhopal Gas Tragedy take place at the Union Carbide pesticide factory?",
-      options: [
+      "id": "c8-civ-10-mcq-1",
+      "question": "<div style='text-align: justify;'>In which year did the catastrophic Bhopal Gas Tragedy take place at the Union Carbide pesticide factory?</div>",
+      "options": [
         "A):   1984",
         "B):   1971",
         "C):   1995",
-        "D):   2002",
+        "D):   2002"
       ],
-      correctAnswer: "a",
-      explanation: "The Bhopal Gas Tragedy occurred on the night of 2 December 1984, killing thousands of innocent citizens."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Bhopal Gas Tragedy occurred on the night of 2 December 1984, killing thousands of innocent citizens.</div>"
     },
     {
-      id: "c8-civ-10-mcq-2",
-      question: "Which intensely poisonous, lethal gas leaked from the Union Carbide chemical plant in Bhopal?",
-      options: [
+      "id": "c8-civ-10-mcq-2",
+      "question": "<div style='text-align: justify;'>Which intensely poisonous, lethal gas leaked from the Union Carbide chemical plant in Bhopal?</div>",
+      "options": [
         "A):   Carbon Dioxide",
         "B):   Methyl Isocyanate (MIC)",
         "C):   Nitrous Oxide",
-        "D):   Argon",
+        "D):   Argon"
       ],
-      correctAnswer: "b",
-      explanation: "Methyl Isocyanate (MIC), an extremely dangerous and toxic gas used in pesticide production, leaked from storage tanks."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Methyl Isocyanate (MIC), an extremely dangerous and toxic gas used in pesticide production, leaked from storage tanks.</div>"
     },
     {
-      id: "c8-civ-10-mcq-3",
-      question: "Which essential statutory act ensures that private contractors and factory owners cannot pay wages below an established legal limit?",
-      options: [
+      "id": "c8-civ-10-mcq-3",
+      "question": "<div style='text-align: justify;'>Which essential statutory act ensures that private contractors and factory owners cannot pay wages below an established legal limit?</div>",
+      "options": [
         "A):   Companies Act",
         "B):   Trade Union Act",
         "C):   Minimum Wages Act",
-        "D):   Consumer Protection Act",
+        "D):   Consumer Protection Act"
       ],
-      correctAnswer: "c",
-      explanation: "The Minimum Wages Act sets a legal baseline wage to protect vulnerable workers from unfair exploitation by employers."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Minimum Wages Act sets a legal baseline wage to protect vulnerable workers from unfair exploitation by employers.</div>"
     },
     {
-      id: "c8-civ-10-mcq-4",
-      question: "Under the environmental law doctrine of 'Polluter Pays', who is held legally responsible for cleanup and compensation?",
-      options: [
+      "id": "c8-civ-10-mcq-4",
+      "question": "<div style='text-align: justify;'>Under the environmental law doctrine of 'Polluter Pays', who is held legally responsible for cleanup and compensation?</div>",
+      "options": [
         "A):   General taxpayers of the town",
         "B):   Nearby agricultural farmers",
         "C):   School students and teachers",
-        "D):   The polluting factory or corporation that caused the damage",
+        "D):   The polluting factory or corporation that caused the damage"
       ],
-      correctAnswer: "d",
-      explanation: "The 'Polluter Pays' principle dictates that whoever pollutes the air, land, or water must bear the full cost of remedying the damage."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The 'Polluter Pays' principle dictates that whoever pollutes the air, land, or water must bear the full cost of remedying the damage.</div>"
     },
     {
-      id: "c8-civ-10-mcq-5",
-      question: "Why do multinational corporations often relocate hazardous manufacturing units to developing nations like India?",
-      options: [
+      "id": "c8-civ-10-mcq-5",
+      "question": "<div style='text-align: justify;'>Why do multinational corporations often relocate hazardous manufacturing units to developing nations like India?</div>",
+      "options": [
         "A):   Availability of cheap labour, lower factory operating expenses, and weaker safety standards",
         "B):   To donate all their corporate revenues to local charities",
         "C):   Extreme freezing winter temperatures ideal for chemical cooling",
-        "D):   Zero transport roads and absence of electricity grids",
+        "D):   Zero transport roads and absence of electricity grids"
       ],
-      correctAnswer: "a",
-      explanation: "Foreign companies take advantage of lower worker wages, minimal safety equipment spending, and lax environmental enforcement to maximize profits."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Foreign companies take advantage of lower worker wages, minimal safety equipment spending, and lax environmental enforcement to maximise profits.</div>"
     },
     {
-      id: "c8-civ-10-mcq-6",
-      question: "In which landmark environmental judgment did the Supreme Court rule that the Right to Life under Article 21 includes the right to pollution-free water and air?",
-      options: [
+      "id": "c8-civ-10-mcq-6",
+      "question": "<div style='text-align: justify;'>In which landmark environmental judgment did the Supreme Court rule that the Right to Life under Article 21 includes the right to pollution-free water and air?</div>",
+      "options": [
         "A):   Golaknath Case (1967)",
         "B):   Subhash Kumar vs. State of Bihar (1991)",
         "C):   Minerva Mills Case (1980)",
-        "D):   Berubari Union Case (1960)",
+        "D):   Berubari Union Case (1960)"
       ],
-      correctAnswer: "b",
-      explanation: "In Subhash Kumar vs. State of Bihar (1991), the Supreme Court affirmed that enjoyment of pollution-free water and air is part of Article 21."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>In Subhash Kumar vs. State of Bihar (1991), the Supreme Court affirmed that enjoyment of pollution-free water and air is part of Article 21.</div>"
     },
     {
-      id: "c8-civ-10-mcq-7",
-      question: "Under the Child Labour (Prohibition and Regulation) Amendment Act of 2016, employment of children below 14 years is:",
-      options: [
+      "id": "c8-civ-10-mcq-7",
+      "question": "<div style='text-align: justify;'>Under the Child Labour (Prohibition and Regulation) Amendment Act of 2016, employment of children below 14 years is:</div>",
+      "options": [
         "A):   Permitted up to 10 hours a day in factories",
         "B):   Allowed only in mining quarries",
         "C):   Completely banned in all occupations and processes",
-        "D):   Mandatory during summer vacations",
+        "D):   Mandatory during summer vacations"
       ],
-      correctAnswer: "c",
-      explanation: "The 2016 amendment completely banned the employment of children below 14 years of age in all types of commercial occupations and work."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The 2016 amendment completely banned the employment of children below 14 years of age in all types of commercial occupations and work.</div>"
     },
     {
-      id: "c8-civ-10-mcq-8",
-      question: "Which specialized environmental judicial body was established in India in 2010 to expedite cases involving forests and natural resources?",
-      options: [
+      "id": "c8-civ-10-mcq-8",
+      "question": "<div style='text-align: justify;'>Which specialised environmental judicial body was established in India in 2010 to expedite cases involving forests and natural resources?</div>",
+      "options": [
         "A):   Central Vigilance Commission (CVC)",
         "B):   National Human Rights Commission (NHRC)",
         "C):   Election Commission of India (ECI)",
-        "D):   National Green Tribunal (NGT)",
+        "D):   National Green Tribunal (NGT)"
       ],
-      correctAnswer: "d",
-      explanation: "The National Green Tribunal (NGT) was created under the NGT Act 2010 for effective and speedy disposal of environmental disputes."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The National Green Tribunal (NGT) was created under the NGT Act 2010 for effective and speedy disposal of environmental disputes.</div>"
     },
     {
-      id: "c8-civ-10-mcq-9",
-      question: "Who bears the constitutional responsibility for strictly monitoring and enforcing safety and labour laws in industrial factories?",
-      options: [
+      "id": "c8-civ-10-mcq-9",
+      "question": "<div style='text-align: justify;'>Who bears the constitutional responsibility for strictly monitoring and enforcing safety and labour laws in industrial factories?</div>",
+      "options": [
         "A):   The Government and its designated enforcement inspectors",
         "B):   Foreign consumers buying the goods",
         "C):   Private security guards hired by factory owners",
-        "D):   Tourists visiting the industrial zone",
+        "D):   Tourists visiting the industrial zone"
       ],
-      correctAnswer: "a",
-      explanation: "Passing laws is not enough; the government executive branch must enforce safety laws through regular factory inspections and strict penalties."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Passing laws is not enough; the government executive branch must enforce safety laws through regular factory inspections and strict penalties.</div>"
     },
     {
-      id: "c8-civ-10-mcq-10",
-      question: "Union Carbide Corporation (UCC), which owned the ill-fated Bhopal pesticide factory, was headquartered in which country?",
-      options: [
+      "id": "c8-civ-10-mcq-10",
+      "question": "<div style='text-align: justify;'>Union Carbide Corporation (UCC), which owned the ill-fated Bhopal pesticide factory, was headquartered in which country?</div>",
+      "options": [
         "A):   Japan",
         "B):   United States of America (USA)",
         "C):   Germany",
-        "D):   Australia",
+        "D):   Australia"
       ],
-      correctAnswer: "b",
-      explanation: "Union Carbide was an American multinational chemical conglomerate headquartered in the United States."
-    },
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Union Carbide was an American multinational chemical conglomerate headquartered in the United States.</div>"
+    }
   ],
-  summary: []
+  "summary": []
 };
