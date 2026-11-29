@@ -874,7 +874,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-math-9",
         number: 9,
         name: "Algebraic Expressions and Identities",
-        color: "#3F51B5",
+        color: "#8C9EFF",
       },
       {
         id: "c8-math-10",
@@ -1443,7 +1443,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c8-math-6") return ["#FF007F", "#C2185B"]; // Hot Magenta (Squares and Square Roots)
   if (chapterId === "c8-math-7") return ["#00E676", "#00C853"]; // Mint Green (Cubes and Cube Roots)
   if (chapterId === "c8-math-8") return ["#FF5C8D", "#C2185B"]; // Rose Pink for Comparing Quantities
-  if (chapterId === "c8-math-9") return ["#3F51B5", "#283593"]; // Indigo for Algebraic Expressions
+  if (chapterId === "c8-math-9") return ["#8C9EFF", "#283593"]; // Indigo for Algebraic Expressions
   if (chapterId === "c8-math-10") return ["#FF5722", "#D84315"]; // Deep Orange for Mensuration
   if (chapterId === "c8-math-11") return ["#FDC830", "#F39C12"]; // Amber Gold for Exponents and Powers
   if (chapterId === "c8-math-12") return ["#00897B", "#004D40"]; // Deep Sea Teal (Direct and Inverse Proportions)
