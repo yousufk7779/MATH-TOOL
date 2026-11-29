@@ -1,850 +1,192 @@
 import { ChapterContent } from "../types";
 
 export const c7Math3: ChapterContent = {
-  id: "c7-math-3",
-  number: 3,
-  title: "Data Handling",
-  isHtmlView: true,
-  introduction:
-    "In this chapter, we will learn how to collect, organize and represent data using various methods like Mean, Median, Mode and Bar Graphs. Data handling helps us make sense of large amounts of information.",
-  definitions: [
+  "id": "c7-math-3",
+  "number": 3,
+  "title": "Data Handling",
+  "isHtmlView": true,
+  "introduction": "In this chapter, we will learn how to collect, organize and represent data using various methods like Mean, Median, Mode and Bar Graphs. Data handling helps us make sense of large amounts of information.",
+  "definitions": [
     {
-      term: "Arithmetic Mean",
-      description: "The average value obtained by dividing the sum of all observations by the total number of observations.",
+      "term": "Arithmetic Mean",
+      "description": "The average value obtained by dividing the sum of all observations by the total number of observations."
     },
     {
-      term: "Range",
-      description: "The difference between the highest and lowest values in a given set of data.",
+      "term": "Range",
+      "description": "The difference between the highest and lowest values in a given set of data."
     },
     {
-      term: "Mode",
-      description: "The observation that occurs most frequently in a set of data.",
+      "term": "Mode",
+      "description": "The observation that occurs most frequently in a set of data."
     },
     {
-      term: "Median",
-      description: "The middle observation when the data is arranged in ascending or descending order.",
-    },
+      "term": "Median",
+      "description": "The middle observation when the data is arranged in ascending or descending order."
+    }
   ],
-  keyPoints: [
+  "keyPoints": [
     "Arithmetic Mean is the average of all observations.",
     "Range is the difference between the highest and lowest values.",
     "Mode is the value that appears most often in a dataset.",
     "Median is the middle value when data is sorted.",
-    "Bar graphs provide a visual comparison of different categories.",
+    "Bar graphs provide a visual comparison of different categories."
   ],
-  formulas: [
+  "formulas": [
     {
-      name: "Arithmetic Mean",
-      formula: "Sum of all observations / Total number of observations",
-    },
-    { name: "Range", formula: "Highest Observation - Lowest Observation" },
-  ],
-  crux: [],
-  exercises: [
-    { id: "ex3-1", name: "Exercise 3.1", questions: [] },
-    { id: "ex3-2", name: "Exercise 3.2", questions: [] },
-    { id: "ex3-3", name: "Exercise 3.3", questions: [] },
-  ],
-  htmlOverview: `
-        <style>
-            .overview-container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .section-title { color: #AB47BC; font-size: 1.4em; font-weight: bold; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; }
-            .content-text { line-height: 1.8; font-size: 1.05em; color: #E0E0E0; text-align: justify; }
-            .point-box { background: rgba(171, 71, 188, 0.05); border-left: 4px solid #AB47BC; padding: 15px; margin-top: 20px; border-radius: 0 12px 12px 0; }
-            .point-item { margin-bottom: 10px; list-style: none; display: flex; align-items: flex-start; text-align: justify; }
-            .point-item::before { content: '•'; color: #AB47BC; font-weight: bold; margin-right: 10px; font-size: 1.2em; }
-        </style>
-        <div class="overview-container">
-            <p class="content-text">This chapter introduces the concept of data organization and central tendencies to interpret information effectively.</p>
-            <div class="point-box">
-                <div class="point-item">Mean: The sum of observations divided by their count.</div>
-                <div class="point-item">Range: Measures the spread of data (Highest - Lowest).</div>
-                <div class="point-item">Median & Mode: Represent the center and peak of data distribution.</div>
-                <div class="point-item">Visual Tools: Bar graphs and Double bar graphs for comparison.</div>
-            </div>
-        </div>
-    `,
-  htmlExercises: {
-    "ex3-1": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #AB47BC; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #AB47BC; font-weight: bold; border-bottom: 1px solid rgba(255,255,255,0.05); line-height: 1.6; text-align: justify; }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; word-break: break-word; overflow-wrap: break-word; }
-            .ans-highlight { color: #CE93D8; font-weight: bold; }
-            .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px; line-height: 1.1; }
-            .frac .num { border-bottom: 1px solid #fff; padding: 0 2px; display: block; }
-            .frac .den { display: block; padding: 0 2px; }
-            .step-label { color: #CE93D8; font-weight: bold; margin-right: 5px; }
-            .sol-body b, .subpart-title { color: #AB47BC; }
-            .table-responsive { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 15px 0; border-radius: 8px; }
-            .data-table { width: 100%; min-width: 280px; border-collapse: collapse; background: #1a1a2e; border: 1px solid #AB47BC; font-size: 0.95em; }
-            .data-table th, .data-table td { border: 1px solid rgba(171, 71, 188, 0.3); padding: 8px; text-align: center; }
-            .data-table th { background: rgba(171, 71, 188, 0.2); color: #AB47BC; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. Find the range of heights of any ten students of your class.</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let the heights (in cm) of 10 students be:</div>
-                    <div class="sol-step">130, 132, 135, 137, 138, 140, 142, 145, 148, 150</div>
-                    <div class="sol-step">Highest height = 150 cm</div>
-                    <div class="sol-step">Lowest height = 130 cm</div>
-                    <div class="sol-step">Range = Highest value - Lowest value</div>
-                    <div class="sol-step">Range = 150 - 130</div>
-                    <div class="sol-step"><span class="ans-highlight">Range = 20 cm</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="sol-card">
-                <div class="question-header">2. Organise the following marks in a class assessment, in a tabular form.<br/>4, 6, 7, 5, 3, 5, 4, 5, 2, 6, 2, 5, 1, 9, 6, 5, 8, 4, 6, 7<br/>(i) Which number is the highest?<br/>(ii) Which number is the lowest?<br/>(iii) What is the range of the data?<br/>(iv) Find the arithmetic mean.</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><b>Frequency Distribution Table:</b></div>
-                    <div class="table-responsive">
-                        <table class="data-table">
-                            <tr><th>Marks</th><th>Tally Marks</th><th>Frequency</th></tr>
-                            <tr><td>1</td><td>|</td><td>1</td></tr>
-                            <tr><td>2</td><td>||</td><td>2</td></tr>
-                            <tr><td>3</td><td>|</td><td>1</td></tr>
-                            <tr><td>4</td><td>|||</td><td>3</td></tr>
-                            <tr><td>5</td><td>|||| |</td><td>5</td></tr>
-                            <tr><td>6</td><td>||||</td><td>4</td></tr>
-                            <tr><td>7</td><td>||</td><td>2</td></tr>
-                            <tr><td>8</td><td>|</td><td>1</td></tr>
-                            <tr><td>9</td><td>|</td><td>1</td></tr>
-                        </table>
-                    </div>
-                    
-                    <div class="sol-step" style="margin-top: 15px;"><b>(i) Highest number:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">From the table, the highest mark is <span class="ans-highlight">9</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(ii) Lowest number:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">From the table, the lowest mark is <span class="ans-highlight">1</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iii) Range of the data:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Range = Highest mark - Lowest mark</div>
-                    <div class="sol-step">Range = 9 - 1</div>
-                    <div class="sol-step"><span class="ans-highlight">Range = 8</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iv) Arithmetic mean:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Mean = <div class="frac"><span class="num">Sum of all marks</span><span class="den">Total number of students</span></div></div>
-                    <div class="sol-step">Sum = 4 + 6 + 7 + 5 + 3 + 5 + 4 + 5 + 2 + 6 + 2 + 5 + 1 + 9 + 6 + 5 + 8 + 4 + 6 + 7 = 100</div>
-                    <div class="sol-step">Total number of students = 20</div>
-                    <div class="sol-step">Mean = <div class="frac"><span class="num">100</span><span class="den">20</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Mean = 5</span></div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. Find the mean of the first five whole numbers.</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">First five whole numbers are: 0, 1, 2, 3, 4</div>
-                    <div class="sol-step">Sum of numbers = 0 + 1 + 2 + 3 + 4 = 10</div>
-                    <div class="sol-step">Total count of numbers = 5</div>
-                    <div class="sol-step">Mean = <div class="frac"><span class="num">Sum of numbers</span><span class="den">Total count</span></div></div>
-                    <div class="sol-step">Mean = <div class="frac"><span class="num">10</span><span class="den">5</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Mean = 2</span></div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. A cricketer scores the following runs in eight innings:<br/>58, 76, 40, 35, 46, 45, 0, 100.<br/>Find the mean score.</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total runs = 58 + 76 + 40 + 35 + 46 + 45 + 0 + 100 = 400</div>
-                    <div class="sol-step">Number of innings = 8</div>
-                    <div class="sol-step">Mean score = <div class="frac"><span class="num">Total Runs</span><span class="den">Number of Innings</span></div></div>
-                    <div class="sol-step">Mean score = <div class="frac"><span class="num">400</span><span class="den">8</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Mean score = 50</span></div>
-                </div>
-            </div>
-
-            <!-- Question 5 -->
-            <div class="sol-card">
-                <div class="question-header">5. Following table shows the points of each player scored in four games:</div>
-                <div class="sol-body">
-                    <div class="table-responsive">
-                        <table class="data-table">
-                            <tr><th>Player</th><th>Game 1</th><th>Game 2</th><th>Game 3</th><th>Game 4</th></tr>
-                            <tr><td>A</td><td>14</td><td>16</td><td>10</td><td>10</td></tr>
-                            <tr><td>B</td><td>0</td><td>8</td><td>6</td><td>4</td></tr>
-                            <tr><td>C</td><td>8</td><td>11</td><td>Did not Play</td><td>13</td></tr>
-                        </table>
-                    </div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(i) Find the mean to determine A's average number of points scored per game.</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total points scored by A = 14 + 16 + 10 + 10 = 50</div>
-                    <div class="sol-step">Number of games played by A = 4</div>
-                    <div class="sol-step">Mean of A = <div class="frac"><span class="num">50</span><span class="den">4</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Mean of A = 12.5 points</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(ii) To find the mean number of points per game for C, would you divide the total points by 3 or by 4? Why?</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">We will divide the total points by <span class="ans-highlight">3</span></div>
-                    <div class="sol-step">Reason: Player C played only 3 games (Game 3 was not played).</div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iii) B played in all the four games. How would you find the mean?</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total points scored by B = 0 + 8 + 6 + 4 = 18</div>
-                    <div class="sol-step">Number of games played = 4</div>
-                    <div class="sol-step">Mean of B = <div class="frac"><span class="num">18</span><span class="den">4</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Mean of B = 4.5 points</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iv) Who is the best performer?</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Mean of A = 12.5</div>
-                    <div class="sol-step">Mean of B = 4.5</div>
-                    <div class="sol-step">Mean of C = <div class="frac"><span class="num">8 + 11 + 13</span><span class="den">3</span></div> = <div class="frac"><span class="num">32</span><span class="den">3</span></div> = 10.67</div>
-                    <div class="sol-step">Comparing the mean scores: 12.5 > 10.67 > 4.5</div>
-                    <div class="sol-step"><span class="ans-highlight">Player A is the best performer</span></div>
-                </div>
-            </div>
-
-            <!-- Question 6 -->
-            <div class="sol-card">
-                <div class="question-header">6. The marks (out of 100) obtained by a group of students in a science test are 85, 76, 90, 85, 39, 48, 56, 95, 81 and 75. Find the:<br/>(i) Highest and the lowest marks obtained by the students.<br/>(ii) Range of the marks obtained.<br/>(iii) Mean marks obtained by the group.</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Arranging marks in ascending order:</div>
-                    <div class="sol-step">39, 48, 56, 75, 76, 81, 85, 85, 90, 95</div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(i) Highest and lowest marks:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Highest marks = <span class="ans-highlight">95</span></div>
-                    <div class="sol-step">Lowest marks = <span class="ans-highlight">39</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(ii) Range of the marks obtained:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Range = Highest marks - Lowest marks</div>
-                    <div class="sol-step">Range = 95 - 39</div>
-                    <div class="sol-step"><span class="ans-highlight">Range = 56</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iii) Mean marks obtained by the group:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Sum of marks = 39 + 48 + 56 + 75 + 76 + 81 + 85 + 85 + 90 + 95 = 730</div>
-                    <div class="sol-step">Total number of students = 10</div>
-                    <div class="sol-step">Mean marks = <div class="frac"><span class="num">730</span><span class="den">10</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Mean marks = 73</span></div>
-                </div>
-            </div>
-
-            <!-- Question 7 -->
-            <div class="sol-card">
-                <div class="question-header">7. The enrolment in a school during six consecutive years was as follows:<br/>1555, 1670, 1750, 2013, 2540, 2820<br/>Find the mean enrolment of the school for this period.</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total enrolment = 1555 + 1670 + 1750 + 2013 + 2540 + 2820 = 12348</div>
-                    <div class="sol-step">Number of years = 6</div>
-                    <div class="sol-step">Mean enrolment = <div class="frac"><span class="num">12348</span><span class="den">6</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Mean enrolment = 2058</span></div>
-                </div>
-            </div>
-
-            <!-- Question 8 -->
-            <div class="sol-card">
-                <div class="question-header">8. The rainfall (in mm) in a city on 7 days of a certain week was recorded as follows:</div>
-                <div class="sol-body">
-                    <div class="table-responsive">
-                        <table class="data-table">
-                            <tr><th>Day</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thurs</th><th>Fri</th><th>Sat</th><th>Sun</th></tr>
-                            <tr><td>Rainfall</td><td>0.0</td><td>12.2</td><td>2.1</td><td>0.0</td><td>20.5</td><td>5.5</td><td>1.0</td></tr>
-                        </table>
-                    </div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(i) Find the range of the rainfall:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Highest rainfall = 20.5 mm</div>
-                    <div class="sol-step">Lowest rainfall = 0.0 mm</div>
-                    <div class="sol-step">Range = 20.5 - 0.0</div>
-                    <div class="sol-step"><span class="ans-highlight">Range = 20.5 mm</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(ii) Find the mean rainfall for the week:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total rainfall = 0.0 + 12.2 + 2.1 + 0.0 + 20.5 + 5.5 + 1.0 = 41.3 mm</div>
-                    <div class="sol-step">Number of days = 7</div>
-                    <div class="sol-step">Mean rainfall = <div class="frac"><span class="num">41.3</span><span class="den">7</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Mean rainfall = 5.9 mm</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iii) On how many days was the rainfall less than the mean rainfall?</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Mean rainfall = 5.9 mm</div>
-                    <div class="sol-step">Days with rainfall < 5.9 mm: Mon (0.0), Wed (2.1), Thurs (0.0), Sat (5.5), Sun (1.0)</div>
-                    <div class="sol-step"><span class="ans-highlight">5 days</span></div>
-                </div>
-            </div>
-
-            <!-- Question 9 -->
-            <div class="sol-card">
-                <div class="question-header">9. The heights of 10 girls were measured in cm and the results are as follows:<br/>135, 150, 139, 128, 151, 132, 146, 149, 143, 141.<br/>(i) What is the height of the tallest girl?<br/>(ii) What is the height of the shortest girl?<br/>(iii) What is the range of the data?<br/>(iv) What is the mean height of the girls?<br/>(v) How many girls have heights more than the mean height.</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Arranging heights in ascending order:</div>
-                    <div class="sol-step">128, 132, 135, 139, 141, 143, 146, 149, 150, 151</div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(i) Height of the tallest girl:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">151 cm</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(ii) Height of the shortest girl:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">128 cm</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iii) Range of the data:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Range = 151 - 128</div>
-                    <div class="sol-step"><span class="ans-highlight">Range = 23 cm</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iv) Mean height of the girls:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Sum of heights = 135 + 150 + 139 + 128 + 151 + 132 + 146 + 149 + 143 + 141 = 1414</div>
-                    <div class="sol-step">Total girls = 10</div>
-                    <div class="sol-step">Mean height = <div class="frac"><span class="num">1414</span><span class="den">10</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Mean height = 141.4 cm</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(v) Girls having heights more than the mean height:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Mean height = 141.4 cm</div>
-                    <div class="sol-step">Girls taller than 141.4 cm: 143, 146, 149, 150, 151</div>
-                    <div class="sol-step"><span class="ans-highlight">5 girls</span></div>
-                </div>
-            </div>
-        </div>
-    `,
-    "ex3-2": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #AB47BC; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #AB47BC; font-weight: bold; border-bottom: 1px solid rgba(255,255,255,0.05); line-height: 1.6; text-align: justify; }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; word-break: break-word; overflow-wrap: break-word; }
-            .ans-highlight { color: #CE93D8; font-weight: bold; }
-            .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px; line-height: 1.1; }
-            .frac .num { border-bottom: 1px solid #fff; padding: 0 2px; display: block; }
-            .frac .den { display: block; padding: 0 2px; }
-            .step-label { color: #CE93D8; font-weight: bold; margin-right: 5px; }
-            .sol-body b, .subpart-title { color: #AB47BC; }
-            .table-responsive { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 15px 0; border-radius: 8px; }
-            .data-table { width: 100%; min-width: 280px; border-collapse: collapse; background: #1a1a2e; border: 1px solid #AB47BC; font-size: 0.95em; }
-            .data-table th, .data-table td { border: 1px solid rgba(171, 71, 188, 0.3); padding: 8px; text-align: center; }
-            .data-table th { background: rgba(171, 71, 188, 0.2); color: #AB47BC; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. The scores in a mathematics test (out of 25) of 15 students are as follows:<br/>19, 25, 23, 20, 9, 20, 15, 10, 5, 16, 25, 20, 24, 12, 20<br/>Find the mode and median of this data. Are they the same?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Arranging scores in ascending order:</div>
-                    <div class="sol-step">5, 9, 10, 12, 15, 16, 19, 20, 20, 20, 20, 23, 24, 25, 25</div>
-                    
-                    <div class="sol-step" style="margin-top: 15px;"><b>Mode:</b></div>
-                    <div class="sol-step">Mode is the observation occurring most frequently.</div>
-                    <div class="sol-step">20 occurs 4 times.</div>
-                    <div class="sol-step"><span class="ans-highlight">Mode = 20</span></div>
-                    
-                    <div class="sol-step" style="margin-top: 15px;"><b>Median:</b></div>
-                    <div class="sol-step">Total number of observations n = 15 (odd)</div>
-                    <div class="sol-step">Median = <div class="frac"><span class="num">15 + 1</span><span class="den">2</span></div> th observation = 8th observation</div>
-                    <div class="sol-step">From the sorted list, 8th observation is 20.</div>
-                    <div class="sol-step"><span class="ans-highlight">Median = 20</span></div>
-                    
-                    <div class="sol-step" style="margin-top: 15px;"><b>Are they the same?</b></div>
-                    <div class="sol-step"><span class="ans-highlight">Yes, Mode and Median are the same (both equal to 20).</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="sol-card">
-                <div class="question-header">2. The runs scored in a cricket match by 11 players are as follows:<br/>6, 15, 120, 50, 100, 80, 10, 15, 8, 10, 15<br/>Find the mean, mode and median of this data. Are the three same?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Arranging runs in ascending order:</div>
-                    <div class="sol-step">6, 8, 10, 10, 15, 15, 15, 50, 80, 100, 120</div>
-                    
-                    <div class="sol-step" style="margin-top: 15px;"><b>Mean:</b></div>
-                    <div class="sol-step">Sum of runs = 6 + 8 + 10 + 10 + 15 + 15 + 15 + 50 + 80 + 100 + 120 = 429</div>
-                    <div class="sol-step">Mean = <div class="frac"><span class="num">429</span><span class="den">11</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Mean = 39</span></div>
-                    
-                    <div class="sol-step" style="margin-top: 15px;"><b>Mode:</b></div>
-                    <div class="sol-step">15 occurs 3 times (most frequent).</div>
-                    <div class="sol-step"><span class="ans-highlight">Mode = 15</span></div>
-                    
-                    <div class="sol-step" style="margin-top: 15px;"><b>Median:</b></div>
-                    <div class="sol-step">n = 11 (odd)</div>
-                    <div class="sol-step">Median = <div class="frac"><span class="num">11 + 1</span><span class="den">2</span></div> th observation = 6th observation</div>
-                    <div class="sol-step">From sorted list, 6th observation is 15.</div>
-                    <div class="sol-step"><span class="ans-highlight">Median = 15</span></div>
-                    
-                    <div class="sol-step" style="margin-top: 15px;"><b>Are the three same?</b></div>
-                    <div class="sol-step"><span class="ans-highlight">No, the three are not same (Mean is 39, while Mode and Median are 15).</span></div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. The weights (in kg.) of 15 students of a class are:<br/>38, 42, 35, 37, 45, 50, 32, 43, 43, 40, 36, 38, 43, 38, 47<br/>(i) Find the mode and median of this data.<br/>(ii) Is there more than one mode?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Arranging weights in ascending order:</div>
-                    <div class="sol-step">32, 35, 36, 37, 38, 38, 38, 40, 42, 43, 43, 43, 45, 47, 50</div>
-                    
-                    <div class="sol-step" style="margin-top: 15px;"><b>(i) Mode and Median:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">38 occurs 3 times and 43 occurs 3 times.</div>
-                    <div class="sol-step"><span class="ans-highlight">Mode = 38 and 43</span></div>
-                    <div class="sol-step">n = 15 (odd)</div>
-                    <div class="sol-step">Median = <div class="frac"><span class="num">15 + 1</span><span class="den">2</span></div> th observation = 8th observation</div>
-                    <div class="sol-step">8th observation is 40.</div>
-                    <div class="sol-step"><span class="ans-highlight">Median = 40 kg</span></div>
-                    
-                    <div class="sol-step" style="margin-top: 15px;"><b>(ii) Is there more than one mode?</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">Yes, there are two modes (38 and 43).</span></div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. Find the mode and median of the data: 13, 16, 12, 14, 19, 12, 14, 13, 14</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Arranging data in ascending order:</div>
-                    <div class="sol-step">12, 12, 13, 13, 14, 14, 14, 16, 19</div>
-                    <div class="sol-step">Mode = Observation occurring most frequently (14 occurs 3 times).</div>
-                    <div class="sol-step"><span class="ans-highlight">Mode = 14</span></div>
-                    <div class="sol-step">n = 9 (odd)</div>
-                    <div class="sol-step">Median = <div class="frac"><span class="num">9 + 1</span><span class="den">2</span></div> th observation = 5th observation</div>
-                    <div class="sol-step">5th observation is 14.</div>
-                    <div class="sol-step"><span class="ans-highlight">Median = 14</span></div>
-                </div>
-            </div>
-
-            <!-- Question 5 -->
-            <div class="sol-card">
-                <div class="question-header">5. Tell whether the statement is true or false:<br/>(i) The mode is always one of the numbers in a data.<br/>(ii) The mean is one of the numbers in a data.<br/>(iii) The median is always one of the numbers in a data.<br/>(iv) The data 6, 4, 3, 8, 9, 12, 13, 9 has mean 9.</div>
-                <div class="sol-body">
-                    <div class="sol-step"><b>(i) The mode is always one of the numbers in a data:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">True</span> (Mode comes from the given data set).</div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(ii) The mean is one of the numbers in a data:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">False</span> (Mean can be a fraction or number not present in the data).</div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iii) The median is always one of the numbers in a data:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">True</span> (For odd number of observations).</div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iv) The data 6, 4, 3, 8, 9, 12, 13, 9 has mean 9:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Sum = 6 + 4 + 3 + 8 + 9 + 12 + 13 + 9 = 64</div>
-                    <div class="sol-step">Mean = <div class="frac"><span class="num">64</span><span class="den">8</span></div> = 8</div>
-                    <div class="sol-step">Given mean is 9, which is incorrect.</div>
-                    <div class="sol-step"><span class="ans-highlight">False</span></div>
-                </div>
-            </div>
-        </div>
-    `,
-    "ex3-3": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #AB47BC; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #AB47BC; font-weight: bold; border-bottom: 1px solid rgba(255,255,255,0.05); line-height: 1.6; text-align: justify; }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; word-break: break-word; overflow-wrap: break-word; }
-            .ans-highlight { color: #CE93D8; font-weight: bold; }
-            .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px; line-height: 1.1; }
-            .frac .num { border-bottom: 1px solid #fff; padding: 0 2px; display: block; }
-            .frac .den { display: block; padding: 0 2px; }
-            .step-label { color: #CE93D8; font-weight: bold; margin-right: 5px; }
-            .sol-body b, .subpart-title { color: #AB47BC; }
-            .chart-container { background: #1a1a2e; padding: 15px; border-radius: 15px; margin: 15px 0; border: 1px solid rgba(171, 71, 188, 0.3); text-align: center; overflow-x: auto; }
-            .legend { display: flex; justify-content: center; gap: 15px; margin-top: 10px; font-size: 0.9em; }
-            .legend-item { display: flex; align-items: center; gap: 5px; }
-            .legend-color { width: 12px; height: 12px; border-radius: 2px; }
-            .table-responsive { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 15px 0; border-radius: 8px; }
-            .data-table { width: 100%; min-width: 280px; border-collapse: collapse; background: #1a1a2e; border: 1px solid #AB47BC; font-size: 0.95em; }
-            .data-table th, .data-table td { border: 1px solid rgba(171, 71, 188, 0.3); padding: 8px; text-align: center; }
-            .data-table th { background: rgba(171, 71, 188, 0.2); color: #AB47BC; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. Use the bar graph (Fig 3.3) to answer the following questions:<br/>(a) Which is the most popular pet?<br/>(b) How many students have dog as a pet?</div>
-                <div class="sol-body">
-                    <div class="chart-container">
-                        <div style="color: #AB47BC; font-weight: bold; margin-bottom: 10px;">Pets owned by students of class seven</div>
-                        <svg width="300" height="200" viewBox="0 0 300 200" style="max-width: 100%; height: auto;">
-                            <line x1="40" y1="20" x2="40" y2="160" stroke="#fff" stroke-width="1" />
-                            <line x1="40" y1="160" x2="280" y2="160" stroke="#fff" stroke-width="1" />
-                            <text x="10" y="165" fill="#aaa" font-size="10">0</text>
-                            <text x="10" y="140" fill="#aaa" font-size="10">2</text>
-                            <text x="10" y="115" fill="#aaa" font-size="10">4</text>
-                            <text x="10" y="90" fill="#aaa" font-size="10">6</text>
-                            <text x="10" y="65" fill="#aaa" font-size="10">8</text>
-                            <text x="5" y="40" fill="#aaa" font-size="10">10</text>
-                            <text x="5" y="15" fill="#aaa" font-size="10">12</text>
-                            <rect x="55" y="60" width="30" height="100" fill="#FF5252" rx="3" /> <text x="55" y="175" fill="#fff" font-size="10">Dogs</text>
-                            <rect x="100" y="35" width="30" height="125" fill="#AB47BC" rx="3" /> <text x="100" y="175" fill="#fff" font-size="10">Cats</text>
-                            <rect x="145" y="135" width="30" height="25" fill="#448AFF" rx="3" /> <text x="145" y="175" fill="#fff" font-size="10">Rabbits</text>
-                            <rect x="190" y="97.5" width="30" height="62.5" fill="#00C853" rx="3" /> <text x="190" y="175" fill="#fff" font-size="10">Hamst.</text>
-                            <rect x="235" y="122.5" width="30" height="37.5" fill="#FFD600" rx="3" /> <text x="235" y="175" fill="#fff" font-size="10">Others</text>
-                        </svg>
-                    </div>
-
-                    <div class="sol-step"><b>(a) Most popular pet:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Look at the heights of the bars in the graph.</div>
-                    <div class="sol-step">The bar for Cats is the highest (reaching up to 10).</div>
-                    <div class="sol-step"><span class="ans-highlight">Cat is the most popular pet</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(b) Students having dog as a pet:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Locate the 'Dogs' bar on the horizontal axis.</div>
-                    <div class="sol-step">Follow the top of the bar to the vertical axis, which points to 8.</div>
-                    <div class="sol-step"><span class="ans-highlight">8 students</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="sol-card">
-                <div class="question-header">2. Read the bar graph (Fig 3.4) which shows the number of books sold by a bookstore during five consecutive years and answer the following questions:<br/>(i) About how many books were sold in 1989? 1990? 1992?<br/>(ii) In which year were about 475 books sold? About 225 books sold?<br/>(iii) In which years were fewer than 250 books sold?<br/>(iv) Can you explain how you would estimate the number of books sold in 1989?</div>
-                <div class="sol-body">
-                    <div class="chart-container">
-                        <div style="font-size: 0.8em; text-align: right; color: #aaa; margin-bottom: 5px;">Scale: 1 cm = 100 books</div>
-                        <svg width="320" height="220" viewBox="0 0 320 220" style="max-width: 100%; height: auto;">
-                            <line x1="40" y1="20" x2="40" y2="180" stroke="#fff" stroke-width="1" />
-                            <line x1="40" y1="180" x2="300" y2="180" stroke="#fff" stroke-width="1" />
-                            <text x="10" y="185" fill="#aaa" font-size="9">0</text>
-                            <text x="10" y="155" fill="#aaa" font-size="9">100</text>
-                            <text x="10" y="125" fill="#aaa" font-size="9">200</text>
-                            <text x="10" y="95" fill="#aaa" font-size="9">300</text>
-                            <text x="10" y="65" fill="#aaa" font-size="9">400</text>
-                            <text x="10" y="35" fill="#aaa" font-size="9">500</text>
-                            <text x="10" y="10" fill="#aaa" font-size="9">600</text>
-                            <rect x="55" y="126" width="30" height="54" fill="#FF8A65" rx="2" /> <text x="55" y="195" fill="#fff" font-size="9">1989</text>
-                            <rect x="105" y="37.5" width="30" height="142.5" fill="#7E57C2" rx="2" /> <text x="105" y="195" fill="#fff" font-size="9">1990</text>
-                            <rect x="155" y="90" width="30" height="90" fill="#26A69A" rx="2" /> <text x="155" y="195" fill="#fff" font-size="9">1991</text>
-                            <rect x="205" y="112.5" width="30" height="67.5" fill="#D4E157" rx="2" /> <text x="205" y="195" fill="#fff" font-size="9">1992</text>
-                            <rect x="255" y="5" width="30" height="175" fill="#FFCA28" rx="2" /> <text x="255" y="195" fill="#fff" font-size="9">1993</text>
-                        </svg>
-                    </div>
-
-                    <div class="sol-step"><b>(i) Books sold in 1989, 1990, 1992:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">In 1989, the bar height is just below 200 $approx$ <span class="ans-highlight">180 books</span></div>
-                    <div class="sol-step">In 1990, the bar height is just below 500 $approx$ <span class="ans-highlight">475 books</span></div>
-                    <div class="sol-step">In 1992, the bar height is slightly above 200 $approx$ <span class="ans-highlight">225 books</span></div>
-                    
-                    <div class="sol-step" style="margin-top: 15px;"><b>(ii) Years for 475 and 225 books:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">About 475 books were sold in <span class="ans-highlight">1990</span></div>
-                    <div class="sol-step">About 225 books were sold in <span class="ans-highlight">1992</span></div>
-                    
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iii) Fewer than 250 books sold:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Years with fewer than 250 books sold: <span class="ans-highlight">1989 and 1992</span></div>
-                    
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iv) Explanation of estimate for 1989:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">The scale is 1 cm = 100 books.</div>
-                    <div class="sol-step">The bar for 1989 is about 1.8 cm high.</div>
-                    <div class="sol-step">1.8 &times; 100 = 180 books.</div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. Number of children in six different classes are given below. Represent the data on a bar graph.<br/>Class: Fifth (135), Sixth (120), Seventh (95), Eighth (100), Ninth (90), Tenth (80).<br/>(a) How would you choose a scale?<br/>(b) Answer the following questions:<br/>(i) Which class has the maximum number of children? And the minimum?<br/>(ii) Find the ratio of students of class sixth to the students of class eight.</div>
-                <div class="sol-body">
-                    <div class="chart-container">
-                        <svg width="320" height="200" viewBox="0 0 320 200" style="max-width: 100%; height: auto;">
-                            <line x1="40" y1="20" x2="40" y2="160" stroke="#fff" stroke-width="1" />
-                            <line x1="40" y1="160" x2="310" y2="160" stroke="#fff" stroke-width="1" />
-                            <text x="15" y="165" fill="#aaa" font-size="9">0</text>
-                            <text x="15" y="145" fill="#aaa" font-size="9">20</text>
-                            <text x="15" y="125" fill="#aaa" font-size="9">40</text>
-                            <text x="15" y="105" fill="#aaa" font-size="9">60</text>
-                            <text x="15" y="85" fill="#aaa" font-size="9">80</text>
-                            <text x="10" y="65" fill="#aaa" font-size="9">100</text>
-                            <text x="10" y="45" fill="#aaa" font-size="9">120</text>
-                            <text x="10" y="25" fill="#aaa" font-size="9">140</text>
-                            <rect x="50" y="30" width="30" height="130" fill="#FF1744" rx="2" /> <text x="50" y="175" fill="#fff" font-size="9">5th</text>
-                            <rect x="90" y="45" width="30" height="115" fill="#D500F9" rx="2" /> <text x="90" y="175" fill="#fff" font-size="9">6th</text>
-                            <rect x="130" y="70" width="30" height="90" fill="#00E5FF" rx="2" /> <text x="130" y="175" fill="#fff" font-size="9">7th</text>
-                            <rect x="170" y="65" width="30" height="95" fill="#FFEA00" rx="2" /> <text x="170" y="175" fill="#fff" font-size="9">8th</text>
-                            <rect x="210" y="75" width="30" height="85" fill="#00E676" rx="2" /> <text x="210" y="175" fill="#fff" font-size="9">9th</text>
-                            <rect x="250" y="85" width="30" height="75" fill="#FF9100" rx="2" /> <text x="250" y="175" fill="#fff" font-size="9">10th</text>
-                        </svg>
-                    </div>
-
-                    <div class="sol-step"><b>(a) Choosing a scale:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step"><span class="ans-highlight">Scale: 1 unit = 20 children</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(b) (i) Maximum and Minimum children:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Maximum children = <span class="ans-highlight">Fifth class (135 children)</span></div>
-                    <div class="sol-step">Minimum children = <span class="ans-highlight">Tenth class (80 children)</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(b) (ii) Ratio of Class 6th to Class 8th:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Class 6th students = 120</div>
-                    <div class="sol-step">Class 8th students = 100</div>
-                    <div class="sol-step">Ratio = <div class="frac"><span class="num">120</span><span class="den">100</span></div> = <div class="frac"><span class="num">6</span><span class="den">5</span></div></div>
-                    <div class="sol-step"><span class="ans-highlight">Ratio = 6 : 5</span></div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. The performance of a student in 1st Term and 2nd Term is given. Draw a double bar graph choosing appropriate scale and answer the following:</div>
-                <div class="sol-body">
-                    <div class="table-responsive">
-                        <table class="data-table">
-                            <tr><th>Subject</th><th>English</th><th>Hindi</th><th>Maths</th><th>Science</th><th>S. Science</th></tr>
-                            <tr><th>1st Term</th><td>67</td><td>72</td><td>88</td><td>81</td><td>73</td></tr>
-                            <tr><th>2nd Term</th><td>70</td><td>65</td><td>95</td><td>85</td><td>75</td></tr>
-                        </table>
-                    </div>
-
-                    <div class="chart-container">
-                        <div class="legend">
-                            <div class="legend-item"><div class="legend-color" style="background: #AB47BC;"></div> 1st Term</div>
-                            <div class="legend-item"><div class="legend-color" style="background: #00E676;"></div> 2nd Term</div>
-                        </div>
-                        <svg width="340" height="220" viewBox="0 0 340 220" style="max-width: 100%; height: auto;">
-                            <line x1="40" y1="20" x2="40" y2="180" stroke="#fff" stroke-width="1" />
-                            <line x1="40" y1="180" x2="330" y2="180" stroke="#fff" stroke-width="1" />
-                            <text x="15" y="185" fill="#aaa" font-size="9">0</text>
-                            <text x="10" y="145" fill="#aaa" font-size="9">25</text>
-                            <text x="10" y="105" fill="#aaa" font-size="9">50</text>
-                            <text x="10" y="65" fill="#aaa" font-size="9">75</text>
-                            <text x="5" y="25" fill="#aaa" font-size="9">100</text>
-                            <rect x="50" y="72.8" width="15" height="107.2" fill="#AB47BC" /> <rect x="65" y="68" width="15" height="112" fill="#00E676" /> <text x="52" y="195" fill="#fff" font-size="9">Eng</text>
-                            <rect x="105" y="64.8" width="15" height="115.2" fill="#AB47BC" /> <rect x="120" y="76" width="15" height="104" fill="#00E676" /> <text x="108" y="195" fill="#fff" font-size="9">Hin</text>
-                            <rect x="160" y="39.2" width="15" height="140.8" fill="#AB47BC" /> <rect x="175" y="28" width="15" height="152" fill="#00E676" /> <text x="163" y="195" fill="#fff" font-size="9">Mat</text>
-                            <rect x="215" y="50.4" width="15" height="129.6" fill="#AB47BC" /> <rect x="230" y="44" width="15" height="136" fill="#00E676" /> <text x="218" y="195" fill="#fff" font-size="9">Sci</text>
-                            <rect x="270" y="63.2" width="15" height="116.8" fill="#AB47BC" /> <rect x="285" y="60" width="15" height="120" fill="#00E676" /> <text x="275" y="195" fill="#fff" font-size="9">S.Sci</text>
-                        </svg>
-                    </div>
-
-                    <div class="sol-step"><b>(i) Subject with maximum performance improvement:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Improvement in Maths = 95 - 88 = 7</div>
-                    <div class="sol-step">Improvement in Science = 85 - 81 = 4</div>
-                    <div class="sol-step">Improvement in English = 70 - 67 = 3</div>
-                    <div class="sol-step"><span class="ans-highlight">Maths (improved by 7 marks)</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(ii) Subject with least improvement:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Improvement in S. Science = 75 - 73 = 2</div>
-                    <div class="sol-step"><span class="ans-highlight">S. Science (improved by 2 marks)</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iii) Subject in which performance has gone down:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">In Hindi: 72 (1st term) $	o$ 65 (2nd term)</div>
-                    <div class="sol-step"><span class="ans-highlight">Hindi (decreased by 7 marks)</span></div>
-                </div>
-            </div>
-
-            <!-- Question 5 -->
-            <div class="sol-card">
-                <div class="question-header">5. Consider this data collected from a survey of a colony.</div>
-                <div class="sol-body">
-                    <div class="table-responsive">
-                        <table class="data-table">
-                            <tr><th>Sport</th><th>Cricket</th><th>Basket<br/>Ball</th><th>Swim-<br/>ming</th><th>Hockey</th><th>Athle-<br/>tics</th></tr>
-                            <tr><th>Watching</th><td>1240</td><td>470</td><td>510</td><td>430</td><td>250</td></tr>
-                            <tr><th>Partici-<br/>pating</th><td>620</td><td>320</td><td>320</td><td>250</td><td>105</td></tr>
-                        </table>
-                    </div>
-
-                    <div class="chart-container">
-                        <div class="legend">
-                            <div class="legend-item"><div class="legend-color" style="background: #AB47BC;"></div> Watching</div>
-                            <div class="legend-item"><div class="legend-color" style="background: #FFD600;"></div> Participating</div>
-                        </div>
-                        <svg width="340" height="220" viewBox="0 0 340 220" style="max-width: 100%; height: auto;">
-                            <line x1="45" y1="20" x2="45" y2="180" stroke="#fff" stroke-width="1" />
-                            <line x1="45" y1="180" x2="330" y2="180" stroke="#fff" stroke-width="1" />
-                            <text x="5" y="185" fill="#aaa" font-size="8">0</text>
-                            <text x="5" y="145" fill="#aaa" font-size="8">300</text>
-                            <text x="5" y="105" fill="#aaa" font-size="8">600</text>
-                            <text x="5" y="65" fill="#aaa" font-size="8">900</text>
-                            <text x="5" y="25" fill="#aaa" font-size="8">1200</text>
-                            <rect x="60" y="20" width="15" height="160" fill="#AB47BC" /> <rect x="75" y="100" width="15" height="80" fill="#FFD600" /> <text x="60" y="195" fill="#fff" font-size="8">Cricket</text>
-                            <rect x="115" y="117" width="15" height="63" fill="#AB47BC" /> <rect x="130" y="137" width="15" height="43" fill="#FFD600" /> <text x="115" y="195" fill="#fff" font-size="8">B.Ball</text>
-                            <rect x="170" y="112" width="15" height="68" fill="#AB47BC" /> <rect x="185" y="137" width="15" height="43" fill="#FFD600" /> <text x="170" y="195" fill="#fff" font-size="8">Swim</text>
-                            <rect x="225" y="122" width="15" height="58" fill="#AB47BC" /> <rect x="240" y="146" width="15" height="34" fill="#FFD600" /> <text x="225" y="195" fill="#fff" font-size="8">Hockey</text>
-                            <rect x="280" y="146" width="15" height="34" fill="#AB47BC" /> <rect x="295" y="166" width="15" height="14" fill="#FFD600" /> <text x="285" y="195" fill="#fff" font-size="8">Ath.</text>
-                        </svg>
-                    </div>
-
-                    <div class="sol-step"><b>(i) What do you infer from the bar graph?</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">The 'Watching' bar is higher than the 'Participating' bar for all sports.</div>
-                    <div class="sol-step"><span class="ans-highlight">Inference: Most people prefer watching sports rather than participating in them.</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(ii) Which sport is most popular?</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Cricket has the highest bar for both watching and participating.</div>
-                    <div class="sol-step"><span class="ans-highlight">Cricket</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iii) Which is more preferred, watching or participating in sports?</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total watching count is much higher than total participating count.</div>
-                    <div class="sol-step"><span class="ans-highlight">Watching sports is more preferred.</span></div>
-                </div>
-            </div>
-
-            <!-- Question 6 -->
-            <div class="sol-card">
-                <div class="question-header">6. Minimum and maximum temperature of various cities:</div>
-                <div class="sol-body">
-                    <div class="table-responsive">
-                        <table class="data-table">
-                            <tr><th>City</th><th>Ahmed-<br/>abad</th><th>Amrit-<br/>sar</th><th>Banga-<br/>lore</th><th>Chen-<br/>nai</th><th>Delhi</th><th>Jai-<br/>pur</th><th>Jam-<br/>mu</th><th>Mum-<br/>bai</th></tr>
-                            <tr><th>Max</th><td>38°C</td><td>37°C</td><td>28°C</td><td>36°C</td><td>38°C</td><td>39°C</td><td>45°C</td><td>32°C</td></tr>
-                            <tr><th>Min</th><td>29°C</td><td>26°C</td><td>21°C</td><td>27°C</td><td>28°C</td><td>29°C</td><td>26°C</td><td>27°C</td></tr>
-                        </table>
-                    </div>
-
-                    <div class="chart-container">
-                        <div class="legend">
-                            <div class="legend-item"><div class="legend-color" style="background: #F44336;"></div> Max</div>
-                            <div class="legend-item"><div class="legend-color" style="background: #2196F3;"></div> Min</div>
-                        </div>
-                        <svg width="340" height="240" viewBox="0 0 340 240" style="max-width: 100%; height: auto;">
-                            <line x1="30" y1="20" x2="30" y2="180" stroke="#fff" stroke-width="1" />
-                            <line x1="30" y1="180" x2="330" y2="180" stroke="#fff" stroke-width="1" />
-                            <text x="5" y="185" fill="#aaa" font-size="8">0</text>
-                            <text x="5" y="145" fill="#aaa" font-size="8">10</text>
-                            <text x="5" y="105" fill="#aaa" font-size="8">20</text>
-                            <text x="5" y="65" fill="#aaa" font-size="8">30</text>
-                            <text x="5" y="25" fill="#aaa" font-size="8">40</text>
-                            <rect x="35" y="28" width="8" height="152" fill="#F44336" /> <rect x="43" y="64" width="8" height="116" fill="#2196F3" /> <text x="35" y="195" fill="#fff" font-size="7" transform="rotate(45, 35, 195)">Ahmedabad</text>
-                            <rect x="75" y="32" width="8" height="148" fill="#F44336" /> <rect x="83" y="76" width="8" height="104" fill="#2196F3" /> <text x="75" y="195" fill="#fff" font-size="7" transform="rotate(45, 75, 195)">Amritsar</text>
-                            <rect x="115" y="68" width="8" height="112" fill="#F44336" /> <rect x="123" y="96" width="8" height="84" fill="#2196F3" /> <text x="115" y="195" fill="#fff" font-size="7" transform="rotate(45, 115, 195)">Bangalore</text>
-                            <rect x="155" y="36" width="8" height="144" fill="#F44336" /> <rect x="163" y="72" width="8" height="108" fill="#2196F3" /> <text x="155" y="195" fill="#fff" font-size="7" transform="rotate(45, 155, 195)">Chennai</text>
-                            <rect x="195" y="28" width="8" height="152" fill="#F44336" /> <rect x="203" y="68" width="8" height="112" fill="#2196F3" /> <text x="195" y="195" fill="#fff" font-size="7" transform="rotate(45, 195, 195)">Delhi</text>
-                            <rect x="235" y="24" width="8" height="156" fill="#F44336" /> <rect x="243" y="64" width="8" height="116" fill="#2196F3" /> <text x="235" y="195" fill="#fff" font-size="7" transform="rotate(45, 235, 195)">Jaipur</text>
-                            <rect x="275" y="0" width="8" height="180" fill="#F44336" /> <rect x="283" y="76" width="8" height="104" fill="#2196F3" /> <text x="275" y="195" fill="#fff" font-size="7" transform="rotate(45, 275, 195)">Jammu</text>
-                            <rect x="315" y="52" width="8" height="128" fill="#F44336" /> <rect x="323" y="72" width="8" height="108" fill="#2196F3" /> <text x="315" y="195" fill="#fff" font-size="7" transform="rotate(45, 315, 195)">Mumbai</text>
-                        </svg>
-                    </div>
-
-                    <div class="sol-step"><b>(i) Largest difference in minimum and maximum temperature:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Jammu: 45°C - 26°C = 19°C</div>
-                    <div class="sol-step"><span class="ans-highlight">Jammu</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(ii) Hottest and Coldest city:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Hottest city (highest Max temp) = <span class="ans-highlight">Jammu (45°C)</span></div>
-                    <div class="sol-step">Coldest city (lowest Min temp) = <span class="ans-highlight">Bangalore (21°C)</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iii) Cities where Max temp of one is less than Min temp of another:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Bangalore Max (28°C) < Ahmedabad Min (29°C)</div>
-                    <div class="sol-step">Bangalore Max (28°C) < Jaipur Min (29°C)</div>
-                    <div class="sol-step"><span class="ans-highlight">Bangalore and Ahmedabad (or Bangalore and Jaipur)</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b>(iv) City with least difference between minimum and maximum temperature:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Mumbai difference = 32°C - 27°C = 5°C</div>
-                    <div class="sol-step"><span class="ans-highlight">Mumbai</span></div>
-                </div>
-            </div>
-        </div>
-    `
-  },
-  examples: [],
-  mcqs: [
-    {
-      id: "c7g3-mcq-1",
-      question: "What is the average of 4, 6, 8, and 10?",
-      options: ["6", "7", "8", "9"],
-      correctAnswer: "b",
-      explanation: "Mean = (4 + 6 + 8 + 10) / 4 = 28 / 4 = 7."
+      "name": "Arithmetic Mean",
+      "formula": "Sum of all observations / Total number of observations"
     },
     {
-      id: "c7g3-mcq-2",
-      question: "What is the range of data: 12, 10, 15, 18, 5?",
-      options: ["10", "13", "18", "5"],
-      correctAnswer: "b",
-      explanation: "Range = Highest - Lowest = 18 - 5 = 13."
-    },
-    {
-      id: "c7g3-mcq-3",
-      question: "What is the mode of 1, 2, 2, 3, 4?",
-      options: ["1", "2", "3", "4"],
-      correctAnswer: "b",
-      explanation: "Mode is the most frequent value, which is 2 (occurs twice)."
-    },
-    {
-      id: "c7g3-mcq-4",
-      question: "What is the median of 3, 1, 5?",
-      options: ["1", "3", "5", "4"],
-      correctAnswer: "b",
-      explanation: "Arranging in order: 1, 3, 5. The middle value is 3."
-    },
-    {
-      id: "c7g3-mcq-5",
-      question: "What is the probability of an impossible event?",
-      options: ["0", "1", "1/2", "Undefined"],
-      correctAnswer: "a",
-      explanation: "An impossible event can never occur, so its probability is 0."
-    },
-    {
-      id: "c7g3-mcq-6",
-      question: "What is the sum of probabilities of all possible outcomes of an experiment?",
-      options: ["0", "0.5", "1", "2"],
-      correctAnswer: "c",
-      explanation: "The total probability of all possible outcomes is always equal to 1."
-    },
-    {
-      id: "c7g3-mcq-7",
-      question: "When a fair die is thrown, what is the probability of getting a prime number (2, 3, 5)?",
-      options: ["1/2", "1/3", "1/6", "2/3"],
-      correctAnswer: "a",
-      explanation: "Prime numbers on a die are 2, 3, 5 (3 favorable outcomes). P = 3/6 = 1/2."
-    },
-    {
-      id: "c7g3-mcq-8",
-      question: "Data in ascending order: 10, 12, x, 18, 20. If median is 15, what is the value of x?",
-      options: ["14", "15", "16", "17"],
-      correctAnswer: "b",
-      explanation: "The 3rd observation is the median, so x = 15."
-    },
-    {
-      id: "c7g3-mcq-9",
-      question: "Which of the following values cannot be a probability?",
-      options: ["0", "1", "0.5", "1.5"],
-      correctAnswer: "d",
-      explanation: "Probability of any event must lie between 0 and 1 inclusive. It cannot be greater than 1."
-    },
-    {
-      id: "c7g3-mcq-10",
-      question: "What is the mean of the first 3 natural numbers (1, 2, 3)?",
-      options: ["1", "2", "3", "4"],
-      correctAnswer: "b",
-      explanation: "Mean = (1 + 2 + 3) / 3 = 6 / 3 = 2."
+      "name": "Range",
+      "formula": "Highest Observation − Lowest Observation"
     }
   ],
-  summary: [],
+  "crux": [],
+  "exercises": [
+    {
+      "id": "ex3-1",
+      "name": "Exercise 3.1",
+      "questions": []
+    },
+    {
+      "id": "ex3-2",
+      "name": "Exercise 3.2",
+      "questions": []
+    },
+    {
+      "id": "ex3-3",
+      "name": "Exercise 3.3",
+      "questions": []
+    }
+  ],
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FFAB00; color: #FFE3A3; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FFAB00; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FFAB00; padding-right: 9px; color: #FFE3A3; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FFAB00; font-weight: 700; color: #FFE3A3; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 171, 0, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FFAB00; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FFAB00 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 171, 0, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FFAB00 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFE3A3; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFE3A3 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FFAB00 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 171, 0, 0.15); border: 1px solid #FFAB00; color: #FFE3A3; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 171, 0, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 171, 0, 0.2); color: #FFE3A3; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFE3A3; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFE3A3; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FFAB00; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Arithmetic Mean</div><div class=\"th\">The <span class=\"lb\">mean</span> <span class=\"nb\">(average)</span> is found by adding all the observations and dividing by their number.</div><div class=\"th m\">Mean = <span class=\"frac\"><span class=\"num\">Sum of all observations</span><span class=\"den\">Number of observations</span></span></div><div class=\"th m\"><span class=\"lb\">Example:</span> The mean of 4, 6, 8 and 10 is <span class=\"frac\"><span class=\"num\">28</span><span class=\"den\">4</span></span> = 7.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Range</div><div class=\"th\">The <span class=\"lb\">range</span> is the difference between the highest and the lowest observation. It tells us the spread of the data.</div><div class=\"th m\">Range = Highest observation − Lowest observation</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Mode</div><div class=\"th\">The <span class=\"lb\">mode</span> is the observation that occurs most often. A data can have more than one mode.</div><div class=\"th m\"><span class=\"lb\">Example:</span> The mode of 1, 2, 2, 3, 4 is 2.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Median</div><div class=\"th\">Arrange the data in ascending or descending order. The middle observation is the <span class=\"lb\">median</span>.</div><div class=\"th m\">If n is odd, median = <span class=\"frac\"><span class=\"num\">n + 1</span><span class=\"den\">2</span></span>th observation</div><div class=\"th m\"><span class=\"lb\">Example:</span> The median of 1, 3, 5 is 3.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 5. Bar Graphs</div><div class=\"sec\">Bar graph</div><div class=\"th\">It uses bars of equal width to compare data. The height of a bar shows its value.</div><div class=\"sec\">Double bar graph</div><div class=\"th\">It uses two bars side by side to compare two sets of data at the same time.</div></div>\n</div>",
+  "htmlExercises": {
+    "ex3-1": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FFAB00; color: #FFE3A3; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FFAB00; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FFAB00; padding-right: 9px; color: #FFE3A3; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FFAB00; font-weight: 700; color: #FFE3A3; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 171, 0, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FFAB00; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FFAB00 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 171, 0, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FFAB00 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFE3A3; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFE3A3 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FFAB00 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 171, 0, 0.15); border: 1px solid #FFAB00; color: #FFE3A3; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 171, 0, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 171, 0, 0.2); color: #FFE3A3; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFE3A3; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFE3A3; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FFAB00; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Find the range of heights of any ten students of your class.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the heights <span class=\"nb\">(in cm)</span> of 10 students be:</div><div>130, 132, 135, 137, 138, 140, 142, 145, 148, 150</div><div>Highest height = 150 cm</div><div>Lowest height = 130 cm</div><div class=\"why\">Range = Highest observation − Lowest observation</div><div>Range = 150 − 130</div><div>= 20 cm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">20 cm</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Organise the following marks in a class assessment, in a tabular form.</div><div class=\"blk\">4, 6, 7, 5, 3, 5, 4, 5, 2, 6, 2, 5, 1, 9, 6, 5, 8, 4, 6, 7</div><div class=\"blk\">(i) Which number is the highest?</div><div class=\"blk\"><span class=\"nb\">(ii)</span> Which number is the lowest?</div><div class=\"blk\"><span class=\"nb\">(iii)</span> What is the range of the data?</div><div class=\"blk\"><span class=\"nb\">(iv)</span> Find the arithmetic mean.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"tw\"><table class=\"dt\" style=\"font-size:13.5px\"><tr><th>Marks</th><th>Tally marks</th><th>Frequency</th></tr><tr><td>1</td><td>|</td><td>1</td></tr><tr><td>2</td><td>||</td><td>2</td></tr><tr><td>3</td><td>|</td><td>1</td></tr><tr><td>4</td><td>|||</td><td>3</td></tr><tr><td>5</td><td><span style=\"text-decoration:line-through\">||||</span> </td><td>5</td></tr><tr><td>6</td><td>||||</td><td>4</td></tr><tr><td>7</td><td>||</td><td>2</td></tr><tr><td>8</td><td>|</td><td>1</td></tr><tr><td>9</td><td>|</td><td>1</td></tr><tr><td><b>Total</b></td><td></td><td><b>20</b></td></tr></table></div><div class=\"sec\">(i) Highest number</div><div>Highest number = 9</div><div class=\"sec\"><span class=\"nb\">(ii)</span> Lowest number</div><div>Lowest number = 1</div><div class=\"sec\"><span class=\"nb\">(iii)</span> Range</div><div>Range = 9 − 1</div><div>= 8</div><div class=\"sec\"><span class=\"nb\">(iv)</span> Arithmetic mean</div><div>Sum of all marks = 4 + 6 + 7 + 5 + 3 + 5 + 4 + 5 + 2 + 6 + 2 + 5 + 1 + 9 + 6 + 5 + 8 + 4 + 6 + 7</div><div>= 100</div><div>Number of students = 20</div><div class=\"why\">Mean = Sum of all marks ÷ Number of students</div><div>Mean = <span class=\"frac\"><span class=\"num\">100</span><span class=\"den\">20</span></span></div><div>= 5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(i) 9 <span class=\"nb\">(ii)</span> 1 <span class=\"nb\">(iii)</span> 8 <span class=\"nb\">(iv)</span> 5</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Find the mean of the first five whole numbers.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The first five whole numbers are 0, 1, 2, 3 and 4.</div><div>Sum = 0 + 1 + 2 + 3 + 4</div><div>= 10</div><div>Number of observations = 5</div><div>Mean = <span class=\"frac\"><span class=\"num\">10</span><span class=\"den\">5</span></span></div><div>= 2</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">A cricketer scores the following runs in eight innings: 58, 76, 40, 35, 46, 45, 0, 100. Find the mean score.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Total runs = 58 + 76 + 40 + 35 + 46 + 45 + 0 + 100</div><div>= 400</div><div>Number of innings = 8</div><div class=\"why\">Mean score = Total runs ÷ Number of innings</div><div>Mean score = <span class=\"frac\"><span class=\"num\">400</span><span class=\"den\">8</span></span></div><div>= 50</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">50</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">Following table shows the points of each player scored in four games:</div><div class=\"tw\"><table class=\"dt \" style=\"font-size:13.5px\"><tr><th>Player</th><th>Game 1</th><th>Game 2</th><th>Game 3</th><th>Game 4</th></tr><tr><td>A</td><td>14</td><td>16</td><td>10</td><td>10</td></tr><tr><td>B</td><td>0</td><td>8</td><td>6</td><td>4</td></tr><tr><td>C</td><td>8</td><td>11</td><td>Did not play</td><td>13</td></tr></table></div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Find the mean to determine A's average number of points scored per game.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Total points of A = 14 + 16 + 10 + 10</div><div>= 50</div><div>Number of games = 4</div><div>Mean = <span class=\"frac\"><span class=\"num\">50</span><span class=\"den\">4</span></span></div><div>= 12.5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">12.5 points</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) To find the mean number of points per game for C, would you divide the total points by 3 or by 4? Why?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>C did not play Game 3. So C played only 3 games.</div><div class=\"why\">We divide the total points by the number of games played.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">By 3, because C played only 3 games</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) B played in all the four games. How would you find the mean?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">We add the points of B and divide by 4.</div><div>Total points of B = 0 + 8 + 6 + 4</div><div>= 18</div><div>Mean = <span class=\"frac\"><span class=\"num\">18</span><span class=\"den\">4</span></span></div><div>= 4.5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">4.5 points</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) Who is the best performer?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Mean of A = 12.5</div><div>Mean of B = 4.5</div><div>Total points of C = 8 + 11 + 13</div><div>= 32</div><div>Mean of C = <span class=\"frac\"><span class=\"num\">32</span><span class=\"den\">3</span></span></div><div>= 10.67 <span class=\"nb\">(nearly)</span></div><div class=\"why\">12.5 is the greatest mean.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">A</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">The marks <span class=\"nb\">(out of 100)</span> obtained by a group of students in a science test are 85, 76, 90, 85, 39, 48, 56, 95, 81 and 75. Find the:</div><div class=\"blk\">(i) Highest and the lowest marks obtained by the students.</div><div class=\"blk\"><span class=\"nb\">(ii)</span> Range of the marks obtained.</div><div class=\"blk\"><span class=\"nb\">(iii)</span> Mean marks obtained by the group.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Arranging the marks in ascending order:</div><div>39, 48, 56, 75, 76, 81, 85, 85, 90, 95</div><div class=\"sec\">(i) Highest and lowest marks</div><div>Highest marks = 95</div><div>Lowest marks = 39</div><div class=\"sec\"><span class=\"nb\">(ii)</span> Range</div><div>Range = 95 − 39</div><div>= 56</div><div class=\"sec\"><span class=\"nb\">(iii)</span> Mean</div><div>Sum of marks = 39 + 48 + 56 + 75 + 76 + 81 + 85 + 85 + 90 + 95</div><div>= 730</div><div>Number of students = 10</div><div>Mean = <span class=\"frac\"><span class=\"num\">730</span><span class=\"den\">10</span></span></div><div>= 73</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(i) 95 and 39 <span class=\"nb\">(ii)</span> 56 <span class=\"nb\">(iii)</span> 73</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">The enrolment in a school during six consecutive years was as follows: 1555, 1670, 1750, 2013, 2540, 2820. Find the mean enrolment of the school for this period.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Total enrolment = 1555 + 1670 + 1750 + 2013 + 2540 + 2820</div><div>= 12348</div><div>Number of years = 6</div><div>Mean enrolment = <span class=\"frac\"><span class=\"num\">12348</span><span class=\"den\">6</span></span></div><div>= 2058</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">2058</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 8:</div><div class=\"q-text\">The rainfall <span class=\"nb\">(in mm)</span> in a city on 7 days of a certain week was recorded as follows:</div><div class=\"tw\"><table class=\"dt \" style=\"font-size:13.5px\"><tr><th>Day</th><th>Rainfall <span class=\"nb\">(in mm)</span></th></tr><tr><td>Mon</td><td>0.0</td></tr><tr><td>Tue</td><td>12.2</td></tr><tr><td>Wed</td><td>2.1</td></tr><tr><td>Thurs</td><td>0.0</td></tr><tr><td>Fri</td><td>20.5</td></tr><tr><td>Sat</td><td>5.5</td></tr><tr><td>Sun</td><td>1.0</td></tr></table></div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Find the range of the rainfall</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Highest rainfall = 20.5 mm</div><div>Lowest rainfall = 0.0 mm</div><div>Range = 20.5 − 0.0</div><div>= 20.5 mm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">20.5 mm</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) Find the mean rainfall for the week</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Total rainfall = 0.0 + 12.2 + 2.1 + 0.0 + 20.5 + 5.5 + 1.0</div><div>= 41.3</div><div>Number of days = 7</div><div>Mean rainfall = <span class=\"frac\"><span class=\"num\">41.3</span><span class=\"den\">7</span></span></div><div>= 5.9 mm</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">5.9 mm</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) On how many days was the rainfall less than the mean rainfall?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Mean rainfall = 5.9 mm</div><div class=\"why\">Days with rainfall less than 5.9 mm:</div><div>Mon <span class=\"nb\">(0.0),</span> Wed <span class=\"nb\">(2.1),</span> Thurs <span class=\"nb\">(0.0),</span> Sat <span class=\"nb\">(5.5)</span> and Sun <span class=\"nb\">(1.0)</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">5 days</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 9:</div><div class=\"q-text\">The heights of 10 girls were measured in cm and the results are as follows: 135, 150, 139, 128, 151, 132, 146, 149, 143, 141.</div><div class=\"blk\">(i) What is the height of the tallest girl?</div><div class=\"blk\"><span class=\"nb\">(ii)</span> What is the height of the shortest girl?</div><div class=\"blk\"><span class=\"nb\">(iii)</span> What is the range of the data?</div><div class=\"blk\"><span class=\"nb\">(iv)</span> What is the mean height of the girls?</div><div class=\"blk\">(v) How many girls have heights more than the mean height.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Arranging the heights in ascending order:</div><div>128, 132, 135, 139, 141, 143, 146, 149, 150, 151</div><div class=\"sec\">(i) Tallest girl</div><div>Height = 151 cm</div><div class=\"sec\"><span class=\"nb\">(ii)</span> Shortest girl</div><div>Height = 128 cm</div><div class=\"sec\"><span class=\"nb\">(iii)</span> Range</div><div>Range = 151 − 128</div><div>= 23 cm</div><div class=\"sec\"><span class=\"nb\">(iv)</span> Mean height</div><div>Sum of heights = 135 + 150 + 139 + 128 + 151 + 132 + 146 + 149 + 143 + 141</div><div>= 1414</div><div>Number of girls = 10</div><div>Mean height = <span class=\"frac\"><span class=\"num\">1414</span><span class=\"den\">10</span></span></div><div>= 141.4 cm</div><div class=\"sec\">(v) Girls taller than the mean height</div><div class=\"why\">Heights more than 141.4 cm:</div><div>143, 146, 149, 150 and 151</div><div>Number of girls = 5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(i) 151 cm <span class=\"nb\">(ii)</span> 128 cm <span class=\"nb\">(iii)</span> 23 cm <span class=\"nb\">(iv)</span> 141.4 cm (v) 5 girls</span></div></div></div>\n</div>",
+    "ex3-2": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FFAB00; color: #FFE3A3; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FFAB00; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FFAB00; padding-right: 9px; color: #FFE3A3; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FFAB00; font-weight: 700; color: #FFE3A3; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 171, 0, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FFAB00; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FFAB00 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 171, 0, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FFAB00 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFE3A3; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFE3A3 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FFAB00 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 171, 0, 0.15); border: 1px solid #FFAB00; color: #FFE3A3; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 171, 0, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 171, 0, 0.2); color: #FFE3A3; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFE3A3; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFE3A3; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FFAB00; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">The scores in a mathematics test <span class=\"nb\">(out of 25)</span> of 15 students are as follows: 19, 25, 23, 20, 9, 20, 15, 10, 5, 16, 25, 20, 24, 12, 20. Find the mode and median of this data. Are they the same?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Arranging the scores in ascending order:</div><div>5, 9, 10, 12, 15, 16, 19, 20, 20, 20, 20, 23, 24, 25, 25</div><div class=\"sec\">Mode</div><div class=\"why\">20 occurs most often <span class=\"nb\">(4 times).</span></div><div>Mode = 20</div><div class=\"sec\">Median</div><div>Number of observations (n) = 15</div><div class=\"why\">n is odd, so median = <span class=\"frac\"><span class=\"num\">n + 1</span><span class=\"den\">2</span></span>th observation.</div><div>Median = <span class=\"frac\"><span class=\"num\">15 + 1</span><span class=\"den\">2</span></span>th observation</div><div>= 8th observation</div><div>= 20</div><div class=\"sec\">Are they the same?</div><div>Mode = Median = 20</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Mode = 20,</span> <span class=\"nb\">Median = 20. Yes,</span> they are the same.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">The runs scored in a cricket match by 11 players are as follows: 6, 15, 120, 50, 100, 80, 10, 15, 8, 10, 15. Find the mean, mode and median of this data. Are the three same?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Arranging the runs in ascending order:</div><div>6, 8, 10, 10, 15, 15, 15, 50, 80, 100, 120</div><div class=\"sec\">Mean</div><div>Sum of runs = 6 + 8 + 10 + 10 + 15 + 15 + 15 + 50 + 80 + 100 + 120</div><div>= 429</div><div>Mean = <span class=\"frac\"><span class=\"num\">429</span><span class=\"den\">11</span></span></div><div>= 39</div><div class=\"sec\">Mode</div><div class=\"why\">15 occurs most often <span class=\"nb\">(3 times).</span></div><div>Mode = 15</div><div class=\"sec\">Median</div><div>Number of observations (n) = 11</div><div class=\"why\">n is odd, so median = <span class=\"frac\"><span class=\"num\">n + 1</span><span class=\"den\">2</span></span>th observation.</div><div>Median = <span class=\"frac\"><span class=\"num\">11 + 1</span><span class=\"den\">2</span></span>th observation</div><div>= 6th observation</div><div>= 15</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Mean = 39,</span> <span class=\"nb\">Mode = 15,</span> <span class=\"nb\">Median = 15. No,</span> the three are not the same.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">The weights <span class=\"nb\">(in kg.)</span> of 15 students of a class are: 38, 42, 35, 37, 45, 50, 32, 43, 43, 40, 36, 38, 43, 38, 47</div><div class=\"blk\">(i) Find the mode and median of this data.</div><div class=\"blk\"><span class=\"nb\">(ii)</span> Is there more than one mode?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Arranging the weights in ascending order:</div><div>32, 35, 36, 37, 38, 38, 38, 40, 42, 43, 43, 43, 45, 47, 50</div><div class=\"sec\">(i) Mode</div><div class=\"why\">38 and 43 occur most often <span class=\"nb\">(3 times each).</span></div><div>Mode = 38 kg and 43 kg</div><div class=\"sec\">Median</div><div>Number of observations (n) = 15</div><div class=\"why\">n is odd, so median = <span class=\"frac\"><span class=\"num\">n + 1</span><span class=\"den\">2</span></span>th observation.</div><div>Median = <span class=\"frac\"><span class=\"num\">15 + 1</span><span class=\"den\">2</span></span>th observation</div><div>= 8th observation</div><div>= 40 kg</div><div class=\"sec\"><span class=\"nb\">(ii)</span> Is there more than one mode?</div><div>Yes, there are two modes: 38 and 43.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">(i) Mode = 38 kg and 43 kg,</span> <span class=\"nb\">Median = 40 kg <span class=\"nb\">(ii)</span> Yes,</span> there are two modes.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Find the mode and median of the data: 13, 16, 12, 14, 19, 12, 14, 13, 14</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Arranging the data in ascending order:</div><div>12, 12, 13, 13, 14, 14, 14, 16, 19</div><div class=\"sec\">Mode</div><div class=\"why\">14 occurs most often <span class=\"nb\">(3 times).</span></div><div>Mode = 14</div><div class=\"sec\">Median</div><div>Number of observations (n) = 9</div><div class=\"why\">n is odd, so median = <span class=\"frac\"><span class=\"num\">n + 1</span><span class=\"den\">2</span></span>th observation.</div><div>Median = <span class=\"frac\"><span class=\"num\">9 + 1</span><span class=\"den\">2</span></span>th observation</div><div>= 5th observation</div><div>= 14</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Mode = 14,</span> <span class=\"nb\">Median = 14</span></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">Tell whether the statement is true or false:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) The mode is always one of the numbers in a data.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The mode is the observation that occurs most often. So it is always in the data.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">True</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) The mean is one of the numbers in a data.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The mean need not be in the data. It can also be a fraction.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">False</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) The median is always one of the numbers in a data.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">For an odd number of observations, the median is the middle observation. So it is in the data.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">True</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) The data 6, 4, 3, 8, 9, 12, 13, 9 has mean 9.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Sum = 6 + 4 + 3 + 8 + 9 + 12 + 13 + 9</div><div>= 64</div><div>Mean = <span class=\"frac\"><span class=\"num\">64</span><span class=\"den\">8</span></span></div><div>= 8</div><div class=\"why\">The mean is 8, not 9.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">False</span></div></div></div></div>\n</div>",
+    "ex3-3": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FFAB00; color: #FFE3A3; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FFAB00; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FFAB00; padding-right: 9px; color: #FFE3A3; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FFAB00; font-weight: 700; color: #FFE3A3; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 171, 0, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FFAB00; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FFAB00 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 171, 0, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FFAB00 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFE3A3; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFE3A3 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FFAB00 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 171, 0, 0.15); border: 1px solid #FFAB00; color: #FFE3A3; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 171, 0, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 171, 0, 0.2); color: #FFE3A3; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFE3A3; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFE3A3; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FFAB00; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Use the bar graph <span class=\"nb\">(Fig 3.3)</span> to answer the following questions:</div><div class=\"diagram-card\"><svg viewBox=\"0 0 336 250\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"36\" y=\"210\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">0</text><line x1=\"42\" y1=\"176.7\" x2=\"326\" y2=\"176.7\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"180.7\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">2</text><line x1=\"42\" y1=\"147.3\" x2=\"326\" y2=\"147.3\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"151.4\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">4</text><line x1=\"42\" y1=\"118\" x2=\"326\" y2=\"118\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"122\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">6</text><line x1=\"42\" y1=\"88.7\" x2=\"326\" y2=\"88.7\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"92.7\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">8</text><line x1=\"42\" y1=\"59.3\" x2=\"326\" y2=\"59.3\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"63.4\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">10</text><line x1=\"42\" y1=\"30\" x2=\"326\" y2=\"30\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"34\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">12</text><polygon points=\"59.9,206 59.9,88.7 87.7,88.7 87.7,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"73.8\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Dogs</text><polygon points=\"115.5,206 115.5,59.3 143.3,59.3 143.3,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"129.4\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Cats</text><polygon points=\"171.1,206 171.1,176.7 198.9,176.7 198.9,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"185\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Rabbits</text><polygon points=\"226.7,206 226.7,132.7 254.5,132.7 254.5,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"240.6\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Hamsters</text><polygon points=\"282.3,206 282.3,162 310.1,162 310.1,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"296.2\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Others</text><line x1=\"42\" y1=\"206\" x2=\"326\" y2=\"206\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"42\" y1=\"206\" x2=\"42\" y2=\"22\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"6\" y=\"14.2\" text-anchor=\"start\" font-size=\"12\" font-weight=\"600\" fill=\"#FFE3A3\">Number of students</text><text x=\"184\" y=\"244.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#FFE3A3\">Pets</text></svg><div class=\"diagram-caption\">Fig. 3.3: Pets owned by students of class seven</div></div><div class=\"sub-item first\"><div class=\"sub-q\">(a) Which is the most popular pet?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The bar of cats is the highest. It reaches 10.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Cat</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) How many students have dog as a pet?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The bar of dogs reaches 8.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">8 students</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Read the bar graph <span class=\"nb\">(Fig 3.4)</span> which shows the number of books sold by a bookstore during five consecutive years and answer the following questions:</div><div class=\"diagram-card\"><svg viewBox=\"0 0 336 250\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"36\" y=\"210\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">0</text><line x1=\"42\" y1=\"176.7\" x2=\"326\" y2=\"176.7\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"180.7\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">100</text><line x1=\"42\" y1=\"147.3\" x2=\"326\" y2=\"147.3\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"151.4\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">200</text><line x1=\"42\" y1=\"118\" x2=\"326\" y2=\"118\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"122\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">300</text><line x1=\"42\" y1=\"88.7\" x2=\"326\" y2=\"88.7\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"92.7\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">400</text><line x1=\"42\" y1=\"59.3\" x2=\"326\" y2=\"59.3\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"63.4\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">500</text><line x1=\"42\" y1=\"30\" x2=\"326\" y2=\"30\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"34\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">600</text><polygon points=\"59.9,206 59.9,153.2 87.7,153.2 87.7,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"73.8\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">1989</text><polygon points=\"115.5,206 115.5,66.7 143.3,66.7 143.3,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"129.4\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">1990</text><polygon points=\"171.1,206 171.1,118 198.9,118 198.9,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"185\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">1991</text><polygon points=\"226.7,206 226.7,140 254.5,140 254.5,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"240.6\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">1992</text><polygon points=\"282.3,206 282.3,30 310.1,30 310.1,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"296.2\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">1993</text><line x1=\"42\" y1=\"206\" x2=\"326\" y2=\"206\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"42\" y1=\"206\" x2=\"42\" y2=\"22\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"6\" y=\"14.2\" text-anchor=\"start\" font-size=\"12\" font-weight=\"600\" fill=\"#FFE3A3\">Number of books sold</text><text x=\"184\" y=\"244.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#FFE3A3\">Years</text></svg><div class=\"diagram-caption\">Fig. 3.4: Number of books sold (Scale: 1 cm = 100 books)</div></div><div class=\"sub-item first\"><div class=\"sub-q\">(i) About how many books were sold in 1989? 1990? 1992?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>1989: the bar is just below 200, so about 180 books</div><div>1990: the bar is just below 500, so about 475 books</div><div>1992: the bar is a little above 200, so about 225 books</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1989: about 180; 1990: about 475; 1992: about 225</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) In which year were about 475 books sold? About 225 books sold?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>About 475 books were sold in 1990.</div><div>About 225 books were sold in 1992.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1990; 1992</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) In which years were fewer than 250 books sold?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The bars of 1989 and 1992 are below 250.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1989 and 1992</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) Can you explain how you would estimate the number of books sold in 1989?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Scale: 1 cm = 100 books</div><div>Height of the bar of 1989 = about 1.8 cm</div><div>Number of books = 1.8 × 100</div><div>= 180</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">About 180 books</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Number of children in six different classes are given below. Represent the data on a bar graph.</div><div class=\"blk\">Class: Fifth <span class=\"nb\">(135),</span> Sixth <span class=\"nb\">(120),</span> Seventh <span class=\"nb\">(95),</span> Eighth <span class=\"nb\">(100),</span> Ninth <span class=\"nb\">(90),</span> Tenth <span class=\"nb\">(80).</span></div><div class=\"blk\">(a) How would you choose a scale?</div><div class=\"blk\">(b) Answer the following questions:</div><div class=\"blk\">(i) Which class has the maximum number of children? And the minimum?</div><div class=\"blk\"><span class=\"nb\">(ii)</span> Find the ratio of students of class sixth to the students of class eight.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">(a) Scale</div><div class=\"why\">The greatest number is 135 and the smallest is 80.</div><div>Scale: 1 unit = 20 children</div><div class=\"diagram-card\"><svg viewBox=\"0 0 336 250\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"36\" y=\"210\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">0</text><line x1=\"42\" y1=\"180.9\" x2=\"326\" y2=\"180.9\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"184.9\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">20</text><line x1=\"42\" y1=\"155.7\" x2=\"326\" y2=\"155.7\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"159.7\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">40</text><line x1=\"42\" y1=\"130.6\" x2=\"326\" y2=\"130.6\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"134.6\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">60</text><line x1=\"42\" y1=\"105.4\" x2=\"326\" y2=\"105.4\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"109.5\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">80</text><line x1=\"42\" y1=\"80.3\" x2=\"326\" y2=\"80.3\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"84.3\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">100</text><line x1=\"42\" y1=\"55.1\" x2=\"326\" y2=\"55.1\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"59.2\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">120</text><line x1=\"42\" y1=\"30\" x2=\"326\" y2=\"30\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"34\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">140</text><polygon points=\"57.6,206 57.6,36.3 80.8,36.3 80.8,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"69.2\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Fifth</text><polygon points=\"103.9,206 103.9,55.1 127.1,55.1 127.1,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"115.5\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Sixth</text><polygon points=\"150.3,206 150.3,86.6 173.4,86.6 173.4,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"161.8\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Seventh</text><polygon points=\"196.6,206 196.6,80.3 219.7,80.3 219.7,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"208.2\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Eighth</text><polygon points=\"242.9,206 242.9,92.9 266.1,92.9 266.1,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"254.5\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Ninth</text><polygon points=\"289.3,206 289.3,105.4 312.4,105.4 312.4,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"300.8\" y=\"222\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Tenth</text><line x1=\"42\" y1=\"206\" x2=\"326\" y2=\"206\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"42\" y1=\"206\" x2=\"42\" y2=\"22\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"6\" y=\"14.2\" text-anchor=\"start\" font-size=\"12\" font-weight=\"600\" fill=\"#FFE3A3\">Number of children</text><text x=\"184\" y=\"244.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#FFE3A3\">Classes</text></svg><div class=\"diagram-caption\">Number of children in six classes</div></div><div class=\"sec\">(b) (i) Maximum and minimum</div><div>Class fifth has the maximum number of children <span class=\"nb\">(135).</span></div><div>Class tenth has the minimum number of children <span class=\"nb\">(80).</span></div><div class=\"sec\">(b) <span class=\"nb\">(ii)</span> Ratio</div><div>Students of class sixth = 120</div><div>Students of class eight = 100</div><div>Ratio = <span class=\"frac\"><span class=\"num\">120</span><span class=\"den\">100</span></span></div><div>= <span class=\"frac\"><span class=\"num\">6</span><span class=\"den\">5</span></span></div><div>= 6 : 5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(a) 1 unit = 20 children (b) (i) Fifth; Tenth <span class=\"nb\">(ii)</span> 6 : 5</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">The performance of a student in 1st Term and 2nd Term is given. Draw a double bar graph choosing appropriate scale and answer the following:</div><div class=\"tw\"><table class=\"dt \" style=\"font-size:13.5px\"><tr><th>Subject</th><th>1st Term</th><th>2nd Term</th></tr><tr><td>English</td><td>67</td><td>70</td></tr><tr><td>Hindi</td><td>72</td><td>65</td></tr><tr><td>Maths</td><td>88</td><td>95</td></tr><tr><td>Science</td><td>81</td><td>85</td></tr><tr><td>S. Science</td><td>73</td><td>75</td></tr></table></div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Subject with maximum performance improvement</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"diagram-card\"><svg viewBox=\"0 0 336 250\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"36\" y=\"210\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">0</text><line x1=\"42\" y1=\"173.6\" x2=\"326\" y2=\"173.6\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"177.6\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">20</text><line x1=\"42\" y1=\"141.2\" x2=\"326\" y2=\"141.2\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"145.2\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">40</text><line x1=\"42\" y1=\"108.8\" x2=\"326\" y2=\"108.8\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"112.8\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">60</text><line x1=\"42\" y1=\"76.4\" x2=\"326\" y2=\"76.4\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"80.4\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">80</text><line x1=\"42\" y1=\"44\" x2=\"326\" y2=\"44\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"48\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">100</text><polygon points=\"70,25 82,25 82,37 70,37\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"88\" y=\"35.2\" text-anchor=\"start\" font-size=\"12\" font-weight=\"600\" fill=\"#FFFFFF\">1st Term</text><polygon points=\"195,25 207,25 207,37 195,37\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"213\" y=\"35.2\" text-anchor=\"start\" font-size=\"12\" font-weight=\"600\" fill=\"#FFFFFF\">2nd Term</text><polygon points=\"54.9,206 54.9,97.5 73.8,97.5 73.8,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"73.8,206 73.8,92.6 92.7,92.6 92.7,206\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"73.8\" y=\"221.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#FFFFFF\">English</text><polygon points=\"110.5,206 110.5,89.4 129.4,89.4 129.4,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"129.4,206 129.4,100.7 148.3,100.7 148.3,206\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"129.4\" y=\"221.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#FFFFFF\">Hindi</text><polygon points=\"166.1,206 166.1,63.4 185,63.4 185,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"185,206 185,52.1 203.9,52.1 203.9,206\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"185\" y=\"221.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#FFFFFF\">Maths</text><polygon points=\"221.7,206 221.7,74.8 240.6,74.8 240.6,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"240.6,206 240.6,68.3 259.5,68.3 259.5,206\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"240.6\" y=\"221.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#FFFFFF\">Science</text><polygon points=\"277.3,206 277.3,87.7 296.2,87.7 296.2,206\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"296.2,206 296.2,84.5 315.1,84.5 315.1,206\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"296.2\" y=\"221.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#FFFFFF\">S. Science</text><line x1=\"42\" y1=\"206\" x2=\"326\" y2=\"206\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"42\" y1=\"206\" x2=\"42\" y2=\"36\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"6\" y=\"14.2\" text-anchor=\"start\" font-size=\"12\" font-weight=\"600\" fill=\"#FFE3A3\">Marks</text><text x=\"184\" y=\"244.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#FFE3A3\">Subjects</text></svg><div class=\"diagram-caption\">Performance in two terms (Scale: 1 unit = 20 marks)</div></div><div>Improvement in English = 70 − 67</div><div>= 3</div><div>Improvement in Maths = 95 − 88</div><div>= 7</div><div>Improvement in Science = 85 − 81</div><div>= 4</div><div>Improvement in S. Science = 75 − 73</div><div>= 2</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Maths <span class=\"nb\">(7 marks)</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) Subject with least improvement</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Improvement in S. Science = 75 − 73</div><div>= 2</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">S. Science <span class=\"nb\">(2 marks)</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) Subject in which performance has gone down</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Hindi: 72 in the 1st term and 65 in the 2nd term</div><div>Decrease = 72 − 65</div><div>= 7</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Hindi <span class=\"nb\">(7 marks less)</span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">Consider this data collected from a survey of a colony.</div><div class=\"tw\"><table class=\"dt \" style=\"font-size:13.5px\"><tr><th>Sport</th><th>Watching</th><th>Participating</th></tr><tr><td>Cricket</td><td>1240</td><td>620</td></tr><tr><td>Basket Ball</td><td>470</td><td>320</td></tr><tr><td>Swimming</td><td>510</td><td>320</td></tr><tr><td>Hockey</td><td>430</td><td>250</td></tr><tr><td>Athletics</td><td>250</td><td>105</td></tr></table></div><div class=\"sub-item first\"><div class=\"sub-q\">(i) What do you infer from the bar graph?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"diagram-card\"><svg viewBox=\"0 0 336 250\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"36\" y=\"200\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">0</text><line x1=\"42\" y1=\"174.3\" x2=\"326\" y2=\"174.3\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"178.3\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">200</text><line x1=\"42\" y1=\"152.6\" x2=\"326\" y2=\"152.6\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"156.6\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">400</text><line x1=\"42\" y1=\"130.9\" x2=\"326\" y2=\"130.9\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"134.9\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">600</text><line x1=\"42\" y1=\"109.1\" x2=\"326\" y2=\"109.1\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"113.2\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">800</text><line x1=\"42\" y1=\"87.4\" x2=\"326\" y2=\"87.4\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"91.5\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">1000</text><line x1=\"42\" y1=\"65.7\" x2=\"326\" y2=\"65.7\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"69.7\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">1200</text><line x1=\"42\" y1=\"44\" x2=\"326\" y2=\"44\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"48\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">1400</text><polygon points=\"70,25 82,25 82,37 70,37\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"88\" y=\"35.2\" text-anchor=\"start\" font-size=\"12\" font-weight=\"600\" fill=\"#FFFFFF\">Watching</text><polygon points=\"195,25 207,25 207,37 195,37\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"213\" y=\"35.2\" text-anchor=\"start\" font-size=\"12\" font-weight=\"600\" fill=\"#FFFFFF\">Participating</text><polygon points=\"54.9,196 54.9,61.4 73.8,61.4 73.8,196\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"73.8,196 73.8,128.7 92.7,128.7 92.7,196\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"73.8\" y=\"212\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Cricket</text><polygon points=\"110.5,196 110.5,145 129.4,145 129.4,196\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"129.4,196 129.4,161.3 148.3,161.3 148.3,196\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"129.4\" y=\"227\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Basket Ball</text><polygon points=\"166.1,196 166.1,140.6 185,140.6 185,196\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"185,196 185,161.3 203.9,161.3 203.9,196\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"185\" y=\"212\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Swimming</text><polygon points=\"221.7,196 221.7,149.3 240.6,149.3 240.6,196\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"240.6,196 240.6,168.9 259.5,168.9 259.5,196\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"240.6\" y=\"227\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Hockey</text><polygon points=\"277.3,196 277.3,168.9 296.2,168.9 296.2,196\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"296.2,196 296.2,184.6 315.1,184.6 315.1,196\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"296.2\" y=\"212\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">Athletics</text><line x1=\"42\" y1=\"196\" x2=\"326\" y2=\"196\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"42\" y1=\"196\" x2=\"42\" y2=\"36\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"6\" y=\"14.2\" text-anchor=\"start\" font-size=\"12\" font-weight=\"600\" fill=\"#FFE3A3\">Number of people</text><text x=\"184\" y=\"244.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#FFE3A3\">Sports</text></svg><div class=\"diagram-caption\">Watching and participating in sports (Scale: 1 unit = 200 people)</div></div><div class=\"why\">For every sport, the bar of watching is higher than the bar of participating.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">More people watch sports than participate in them.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) Which sport is most popular?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Cricket has the highest bars for both watching and participating.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Cricket</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) Which is more preferred, watching or participating in sports?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">More people watch than participate in every sport.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Watching sports</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">Minimum and maximum temperature of various cities:</div><div class=\"tw\"><table class=\"dt \" style=\"font-size:13.5px\"><tr><th>City</th><th>Maximum</th><th>Minimum</th></tr><tr><td>Ahmedabad</td><td>38°C</td><td>29°C</td></tr><tr><td>Amritsar</td><td>37°C</td><td>26°C</td></tr><tr><td>Bangalore</td><td>28°C</td><td>21°C</td></tr><tr><td>Chennai</td><td>36°C</td><td>27°C</td></tr><tr><td>Delhi</td><td>38°C</td><td>28°C</td></tr><tr><td>Jaipur</td><td>39°C</td><td>29°C</td></tr><tr><td>Jammu</td><td>45°C</td><td>26°C</td></tr><tr><td>Mumbai</td><td>32°C</td><td>27°C</td></tr></table></div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Largest difference in minimum and maximum temperature</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"diagram-card\"><svg viewBox=\"0 0 336 250\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"36\" y=\"200\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">0</text><line x1=\"42\" y1=\"165.6\" x2=\"326\" y2=\"165.6\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"169.6\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">10</text><line x1=\"42\" y1=\"135.2\" x2=\"326\" y2=\"135.2\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"139.2\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">20</text><line x1=\"42\" y1=\"104.8\" x2=\"326\" y2=\"104.8\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"108.8\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">30</text><line x1=\"42\" y1=\"74.4\" x2=\"326\" y2=\"74.4\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"78.4\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">40</text><line x1=\"42\" y1=\"44\" x2=\"326\" y2=\"44\" stroke=\"rgba(255, 255, 255, 0.18)\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"48\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\" fill=\"#FFFFFF\">50</text><polygon points=\"70,25 82,25 82,37 70,37\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"88\" y=\"35.2\" text-anchor=\"start\" font-size=\"12\" font-weight=\"600\" fill=\"#FFFFFF\">Maximum</text><polygon points=\"195,25 207,25 207,37 195,37\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"213\" y=\"35.2\" text-anchor=\"start\" font-size=\"12\" font-weight=\"600\" fill=\"#FFFFFF\">Minimum</text><polygon points=\"51.6,196 51.6,80.5 63.4,80.5 63.4,196\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"63.4,196 63.4,107.8 75.2,107.8 75.2,196\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"63.4\" y=\"211.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#FFFFFF\">Ahmedabad</text><polygon points=\"86.3,196 86.3,83.5 98.1,83.5 98.1,196\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"98.1,196 98.1,117 109.9,117 109.9,196\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"98.1\" y=\"226.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#FFFFFF\">Amritsar</text><polygon points=\"121.1,196 121.1,110.9 132.9,110.9 132.9,196\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"132.9,196 132.9,132.2 144.7,132.2 144.7,196\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"132.9\" y=\"211.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#FFFFFF\">Bangalore</text><polygon points=\"155.8,196 155.8,86.6 167.6,86.6 167.6,196\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"167.6,196 167.6,113.9 179.4,113.9 179.4,196\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"167.6\" y=\"226.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#FFFFFF\">Chennai</text><polygon points=\"190.6,196 190.6,80.5 202.4,80.5 202.4,196\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"202.4,196 202.4,110.9 214.2,110.9 214.2,196\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"202.4\" y=\"211.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#FFFFFF\">Delhi</text><polygon points=\"225.3,196 225.3,77.4 237.1,77.4 237.1,196\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"237.1,196 237.1,107.8 248.9,107.8 248.9,196\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"237.1\" y=\"226.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#FFFFFF\">Jaipur</text><polygon points=\"260.1,196 260.1,59.2 271.9,59.2 271.9,196\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"271.9,196 271.9,117 283.7,117 283.7,196\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"271.9\" y=\"211.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#FFFFFF\">Jammu</text><polygon points=\"294.8,196 294.8,98.7 306.6,98.7 306.6,196\" fill=\"#FFAB00\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"306.6,196 306.6,113.9 318.4,113.9 318.4,196\" fill=\"#4FC3F7\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"306.6\" y=\"226.7\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#FFFFFF\">Mumbai</text><line x1=\"42\" y1=\"196\" x2=\"326\" y2=\"196\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"42\" y1=\"196\" x2=\"42\" y2=\"36\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"6\" y=\"14.2\" text-anchor=\"start\" font-size=\"12\" font-weight=\"600\" fill=\"#FFE3A3\">Temperature (°C)</text><text x=\"184\" y=\"244.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#FFE3A3\">Cities</text></svg><div class=\"diagram-caption\">Minimum and maximum temperature of cities</div></div><div class=\"why\">Jammu has the largest difference between its two bars.</div><div>Difference = 45 − 26</div><div>= 19°C</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Jammu <span class=\"nb\">(19°C)</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) Hottest and Coldest city</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Highest maximum temperature = 45°C <span class=\"nb\">(Jammu)</span></div><div class=\"why\">Lowest minimum temperature = 21°C <span class=\"nb\">(Bangalore)</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Hottest: Jammu; Coldest: Bangalore</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) Cities where Max temp of one is less than Min temp of another</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Maximum temperature of Bangalore = 28°C</div><div>Minimum temperature of Ahmedabad = 29°C</div><div>Minimum temperature of Jaipur = 29°C</div><div class=\"why\">28°C is less than 29°C.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Bangalore and Ahmedabad (or Bangalore and Jaipur)</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) City with least difference between minimum and maximum temperature</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Mumbai has the least difference.</div><div>Difference = 32 − 27</div><div>= 5°C</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Mumbai <span class=\"nb\">(5°C)</span></span></div></div></div></div>\n</div>"
+  },
+  "examples": [],
+  "mcqs": [
+    {
+      "id": "c7g3-mcq-1",
+      "question": "What is the average of 4, 6, 8, and 10?",
+      "options": [
+        "A):   6",
+        "B):   7",
+        "C):   8",
+        "D):   9"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Mean = (4 + 6 + 8 + 10) / 4 = 28 / 4 = 7."
+    },
+    {
+      "id": "c7g3-mcq-2",
+      "question": "What is the range of data: 12, 10, 15, 18, 5?",
+      "options": [
+        "A):   10",
+        "B):   13",
+        "C):   18",
+        "D):   5"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Range = Highest − Lowest = 18 − 5 = 13."
+    },
+    {
+      "id": "c7g3-mcq-3",
+      "question": "What is the mode of 1, 2, 2, 3, 4?",
+      "options": [
+        "A):   1",
+        "B):   2",
+        "C):   3",
+        "D):   4"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Mode is the most frequent value, which is 2 (occurs twice)."
+    },
+    {
+      "id": "c7g3-mcq-4",
+      "question": "What is the median of 3, 1, 5?",
+      "options": [
+        "A):   1",
+        "B):   3",
+        "C):   5",
+        "D):   4"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Arranging in order: 1, 3, 5. The middle value is 3."
+    },
+    {
+      "id": "c7g3-mcq-5",
+      "question": "What is the probability of an impossible event?",
+      "options": [
+        "A):   0",
+        "B):   1",
+        "C):   1/2",
+        "D):   Undefined"
+      ],
+      "correctAnswer": "A",
+      "explanation": "An impossible event can never occur, so its probability is 0."
+    },
+    {
+      "id": "c7g3-mcq-6",
+      "question": "What is the sum of probabilities of all possible outcomes of an experiment?",
+      "options": [
+        "A):   0",
+        "B):   0.5",
+        "C):   1",
+        "D):   2"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The total probability of all possible outcomes is always equal to 1."
+    },
+    {
+      "id": "c7g3-mcq-7",
+      "question": "When a fair die is thrown, what is the probability of getting a prime number (2, 3, 5)?",
+      "options": [
+        "A):   1/2",
+        "B):   1/3",
+        "C):   1/6",
+        "D):   2/3"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Prime numbers on a die are 2, 3, 5 (3 favourable outcomes). P = 3/6 = 1/2."
+    },
+    {
+      "id": "c7g3-mcq-8",
+      "question": "Data in ascending order: 10, 12, x, 18, 20. If median is 15, what is the value of x?",
+      "options": [
+        "A):   14",
+        "B):   15",
+        "C):   16",
+        "D):   17"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The 3rd observation is the median, so x = 15."
+    },
+    {
+      "id": "c7g3-mcq-9",
+      "question": "Which of the following values cannot be a probability?",
+      "options": [
+        "A):   0",
+        "B):   1",
+        "C):   0.5",
+        "D):   1.5"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Probability of any event must lie between 0 and 1 inclusive. It cannot be greater than 1."
+    },
+    {
+      "id": "c7g3-mcq-10",
+      "question": "What is the mean of the first 3 natural numbers (1, 2, 3)?",
+      "options": [
+        "A):   1",
+        "B):   2",
+        "C):   3",
+        "D):   4"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Mean = (1 + 2 + 3) / 3 = 6 / 3 = 2."
+    }
+  ],
+  "summary": []
 };
