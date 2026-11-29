@@ -1,290 +1,143 @@
 import { ChapterContent } from "../types";
 
-const themeColor = "#00C6FF";
-
 export const c8Hist6: ChapterContent = {
-  id: "c8-hist-6",
-  number: 6,
-  title: "Civilising the “Native”, Educating the Nation",
-  introduction: "Examines how British colonialists viewed education in India. Contrasts the Orientalist approach of William Jones and Henry Thomas Colebrooke with Anglicist critics like James Mill and Thomas Macaulay. Discusses Wood's Despatch of 1854, the traditional pathshala system reported by William Adam, Mahatma Gandhi's vision of holistic education through handicrafts, and Rabindranath Tagore's Santiniketan.",
-  isHtmlView: true,
-  htmlOverview: `
-    <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-      <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 18px; margin-bottom: 22px; box-shadow: 0 4px 16px rgba(0,0,0,0.3);">
-        <h2 style="color: ${themeColor}; margin: 0 0 10px 0; font-size: 20px; font-weight: 700; letter-spacing: 0.3px;">Chapter 6: Civilising the “Native”, Educating the Nation</h2>
-        <p style="color: #E2E8F0; margin: 0; font-size: 15px; line-height: 1.7; text-align: justify;">
-          The British in India did not only want territorial conquest and control over revenues; they felt they had a cultural &ldquo;civilising mission&rdquo; &ndash; to change the customs, values, and education of native Indians. This chapter explores how educational debates shaped modern schooling in India.
-        </p>
-      </div>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📌 Key Concepts & Learning Highlights
-      </h3>
-      <ul style="color: #CBD5E1; padding-left: 20px; font-size: 15px; line-height: 1.85; text-align: justify;">
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">The Orientalists:</b> Scholars like Sir William Jones, Henry Thomas Colebrooke, and Nathaniel Halhed respected ancient Indian heritage and translated Sanskrit and Persian texts to understand Indian law and philosophy.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Anglicist Critics:</b> James Mill and Thomas Babington Macaulay fiercely attacked Eastern knowledge, calling it unscientific and full of errors. Macaulay famously declared that a single shelf of a good European library was worth the entire native literature of India and Arabia.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">English Education Act of 1835:</b> Made English the official medium of instruction for higher education and stopped funds for oriental institutions like Calcutta Madrasa and Benaras Sanskrit College.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Wood’s Despatch (1854):</b> Sent by Charles Wood, outlining an educational policy that emphasized the practical economic benefits of European learning and paved the way for university education in India.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Mahatma Gandhi’s Educational Philosophy:</b> Believed colonial English education enslaved Indians and created inferiority complexes. He advocated education in the mother tongue and learning practical handicrafts.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Tagore’s Santiniketan (1901):</b> Rabindranath Tagore envisioned learning in an open, natural setting that combined elements of traditional Indian learning with Western science and arts.</li>
-      </ul>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📖 Comprehensive Study Summary
-      </h3>
-      <div style="background: rgba(15, 23, 42, 0.6); border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-top: 10px;">
-        <p style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-          Below are all 6 NCERT textbook solutions from the exercise, clearly formulated in concise, pointwise, student-friendly language for exam preparation.
-        </p>
-      </div>
-    </div>
-  `,
-  htmlExercises: {
-    "exercises": `
-      <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-        <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 16px; margin-bottom: 22px;">
-          <h2 style="color: ${themeColor}; margin: 0 0 6px 0; font-size: 19px; font-weight: 700;">NCERT Solutions & Textbook Exercises</h2>
-          <p style="color: #94A3B8; margin: 0; font-size: 14px;">Chapter 6: Civilising the “Native”, Educating the Nation</p>
-        </div>
-
-        <!-- Question 1: Match the following -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">1. Match the following:</p>
-          <div style="overflow-x: auto;">
-            <table style="width: 100%; border-collapse: collapse; color: #E2E8F0; font-size: 14px; margin-top: 8px;">
-              <thead>
-                <tr style="background: rgba(0, 198, 255, 0.2); text-align: left;">
-                  <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); color: ${themeColor};">Column A</th>
-                  <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); color: #4CAF50;">Matched Answer (Column B)</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">William Jones</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Respect for ancient cultures</b></td>
-                </tr>
-                <tr style="background: rgba(255,255,255,0.02);">
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Rabindranath Tagore</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Learning in a natural environment</b></td>
-                </tr>
-                <tr>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Thomas Macaulay</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Promotion of English education</b></td>
-                </tr>
-                <tr style="background: rgba(255,255,255,0.02);">
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Mahatma Gandhi</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Critical of English education</b></td>
-                </tr>
-                <tr>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Pathshalas</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Gurus</b></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- Question 2: State whether true or false -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">2. State whether true or false:</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.8; padding-left: 6px;">
-            <p style="margin: 6px 0;">(a) James Mill was a severe critic of the Orientalists.<br/>
-            &rarr; <b style="color: #4CAF50;">True</b> (He argued that British efforts should focus on teaching practical and scientific knowledge, not Eastern literature).</p>
-            <p style="margin: 6px 0;">(b) The 1854 despatch on education was in favour of English being introduced as a medium of higher education in India.<br/>
-            &rarr; <b style="color: #4CAF50;">True</b> (Wood's Despatch emphasized European learning with English as the medium for higher education).</p>
-            <p style="margin: 6px 0;">(c) Mahatma Gandhi thought that the promotion of literacy was the most important aim of education.<br/>
-            &rarr; <b style="color: #FF5252;">False</b> (Gandhiji believed literacy was neither the end nor the beginning of education; all-round development of body, mind, and spirit was paramount).</p>
-            <p style="margin: 6px 0;">(d) Rabindranath Tagore felt that children ought to be subjected to strict discipline.<br/>
-            &rarr; <b style="color: #FF5252;">False</b> (Tagore believed childhood should be a time of self-learning, natural freedom, and creativity, far away from rigid discipline).</p>
-          </div>
-        </div>
-
-        <!-- Question 3 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">3. Why did William Jones feel the need to study Indian history, philosophy and law?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> Sir William Jones felt the need to study Indian history, philosophy, and law for several important reasons:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Respect for Ancient Heritage:</b> Jones shared a deep reverence for ancient civilisations, believing that Indian civilisation had attained immense glory in the ancient past before declining.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Discovering Real Laws:</b> In order to properly understand and administer India, he believed it was essential to study ancient sacred texts that contained the true religious and legal principles of Hindus and Muslims.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Basis for Future Development:</b> Jones argued that a rediscovery and re-examination of these ancient texts would not only help the British govern better, but would also help Indians rediscover their own heritage and glorious past.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 4 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">4. Why did James Mill and Thomas Macaulay think that European education was essential in India?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> James Mill and Thomas Macaulay strongly advocated European education over Oriental learning for the following reasons:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Superiority of Western Knowledge:</b> They believed Eastern literature was inaccurate, unscientific, and full of superstitious myths, whereas European science and literature were advanced and practical.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Awareness of Modern Science:</b> Macaulay argued that knowledge of English would open doors to the finest world literature and make Indians aware of modern developments in Western philosophy and scientific technology.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Civilising Taste and Values:</b> They felt that teaching English was a way of &lsquo;civilising&rsquo; the native population &ndash; molding their tastes, moral character, and values to align with British commercial and administrative needs.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Practical Utility:</b> Mill argued that the aim of education must be to teach what is practically useful in commerce and administration, rather than Eastern poetry and religious philosophy.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 5 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">5. Why did Mahatma Gandhi want to teach children handicrafts?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> Mahatma Gandhi strongly emphasized teaching handicrafts to children because:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">All-Round Development:</b> Gandhiji believed true education should draw out the best in child and man &ndash; harmoniously developing body, mind, and spirit together.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Literacy Is Not the End:</b> He held that merely learning to read and write (literacy) is not true education. Education must connect a child with creative, productive activity from day one.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Scientific &amp; Practical Thinking:</b> By learning a handicraft (such as spinning yarn or weaving), the child learns how different materials work and understands the &ldquo;why and wherefore&rdquo; of practical processes.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Dignity of Labour &amp; Self-Reliance:</b> Working with one&rsquo;s hands instills respect for manual labour and equips children with the skills to become self-reliant and productive citizens.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Question 6 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">6. Why did Mahatma Gandhi think that English education had enslaved Indians?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 10px 0;"><b style="color: ${themeColor};">Answer:</b> Mahatma Gandhi argued that colonial English education had deeply enslaved the Indian mind due to the following reasons:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Created Sense of Inferiority:</b> Colonial education taught Indians that Western civilisation was superior, destroying their pride and faith in their own ancient culture and traditions.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Admiration for British Rule:</b> Indians educated in British institutions became fascinated by everything Western, adopting foreign habits and beginning to admire and support colonial rule.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Alienation from Own People:</b> Taught in a foreign tongue (English), educated Indians were cut off from their own social surroundings and common masses, becoming strangers in their own land.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Loss of Self-Respect:</b> Gandhi viewed English education as having cast a sinister spell that stripped Indians of their dignity and self-respect. Therefore, during the national movement, he urged students to boycott British institutions to prove they refused to remain enslaved.</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-    `
+  "id": "c8-hist-6",
+  "number": 6,
+  "title": "Civilising the “Native”, Educating the Nation",
+  "introduction": "Examines how British colonialists viewed education in India. Contrasts the Orientalist approach of William Jones and Henry Thomas Colebrooke with Anglicist critics like James Mill and Thomas Macaulay. Discusses Wood's Despatch of 1854, the traditional pathshala system reported by William Adam, Mahatma Gandhi's vision of holistic education through handicrafts, and Rabindranath Tagore's Santiniketan.",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #00C6FF; color: #B3ECFF; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #00C6FF; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #00C6FF; padding-right: 9px; color: #B3ECFF; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #00C6FF; font-weight: 700; color: #B3ECFF; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 198, 255, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00C6FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #00C6FF !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(0, 198, 255, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00C6FF !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B3ECFF; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #B3ECFF !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #00C6FF !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(0, 198, 255, 0.15); border: 1px solid #00C6FF; color: #B3ECFF; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(0, 198, 255, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(0, 198, 255, 0.2); color: #B3ECFF; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #B3ECFF; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #B3ECFF; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #00C6FF; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. The Civilising Mission</div><div class=\"pr\">The British wanted not only territory and revenue. They also felt that they had a <span class=\"lb\">civilising mission</span>: to change the customs, values and education of the Indian people.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. The Orientalists</div><div class=\"pr\">Scholars such as William Jones, Henry Thomas Colebrooke and Nathaniel Halhed respected the ancient heritage of India. They translated Sanskrit and Persian texts to understand Indian law and philosophy.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Critics of the Orientalists</div><div class=\"pr s\">James Mill and Thomas Babington Macaulay attacked Eastern knowledge. They called it unscientific and full of errors.</div><div class=\"pr s\">Macaulay said that a single shelf of a good European library was worth the whole native literature of India and Arabia.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. English Education Act (1835)</div><div class=\"pr\">English became the medium of instruction for higher education. The government stopped promoting Oriental institutions such as the Calcutta Madrasa and the Benaras Sanskrit College.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 5. Wood's Despatch (1854)</div><div class=\"pr s\">Charles Wood sent this educational despatch to India. It stressed the practical benefits of European learning and opened the way for university education in India.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 6. Pathshalas</div><div class=\"pr s\">William Adam reported on the traditional pathshalas of Bengal and Bihar in the 1830s. Their system of education was flexible.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 7. Mahatma Gandhi's View</div><div class=\"pr s\">He believed that colonial education created a sense of inferiority and enslaved Indians. He wanted education in the mother tongue and the teaching of handicrafts.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 8. Tagore's Santiniketan (1901)</div><div class=\"pr s\">Rabindranath Tagore wanted children to learn in an open and natural environment. He combined Indian learning with Western science and arts.</div></div>\n</div>",
+  "htmlExercises": {
+    "exercises": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #00C6FF; color: #B3ECFF; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #00C6FF; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #00C6FF; padding-right: 9px; color: #B3ECFF; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #00C6FF; font-weight: 700; color: #B3ECFF; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 198, 255, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00C6FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #00C6FF !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(0, 198, 255, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00C6FF !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B3ECFF; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #B3ECFF !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #00C6FF !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(0, 198, 255, 0.15); border: 1px solid #00C6FF; color: #B3ECFF; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(0, 198, 255, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(0, 198, 255, 0.2); color: #B3ECFF; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #B3ECFF; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #B3ECFF; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #00C6FF; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Match the following:</div><div class=\"tw\"><table class=\"dt l eq\" style=\"font-size:13.5px\"><tr><th>Column A</th><th>Column B</th></tr><tr><td>William Jones</td><td>Promotion of English education</td></tr><tr><td>Rabindranath Tagore</td><td>Respect for ancient cultures</td></tr><tr><td>Thomas Macaulay</td><td>Gurus</td></tr><tr><td>Mahatma Gandhi</td><td>Learning in a natural environment</td></tr><tr><td>Pathshalas</td><td>Critical of English education</td></tr></table></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"tw\"><table class=\"dt l eq\" style=\"font-size:13.5px\"><tr><th>Column A</th><th>Answer</th></tr><tr><td>William Jones</td><td>Respect for ancient cultures</td></tr><tr><td>Rabindranath Tagore</td><td>Learning in a natural environment</td></tr><tr><td>Thomas Macaulay</td><td>Promotion of English education</td></tr><tr><td>Mahatma Gandhi</td><td>Critical of English education</td></tr><tr><td>Pathshalas</td><td>Gurus</td></tr></table></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">The correct matching is given above.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">State whether true or false:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) James Mill was a severe critic of the Orientalists.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">He said that the British should teach practical and scientific knowledge, not Eastern literature.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">True</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) The 1854 despatch on education was in favour of English being introduced as a medium of higher education in India.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Wood's Despatch stressed European learning, with English as the medium of higher education.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">True</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) Mahatma Gandhi thought that the promotion of literacy was the most important aim of education.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">He believed that literacy is neither the end nor the beginning of education. The development of body, mind and spirit is the most important.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">False</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) Rabindranath Tagore felt that children ought to be subjected to strict discipline.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Tagore believed that childhood should be a time of self-learning, freedom and creativity, away from rigid discipline.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">False</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Why did William Jones feel the need to study Indian history, philosophy and law?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Respect for ancient heritage:</span> Jones had a deep respect for ancient cultures. He believed that Indian civilisation had reached its glory in the ancient past and declined later.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">To know the real laws:</span> He believed that the sacred and legal texts of the ancient past showed the real ideas and laws of Hindus and Muslims. They had to be studied to understand India.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">For future development:</span> He believed that a new study of these texts could form the basis of India's future development. It would help the British to govern better. It would also help Indians to rediscover their own heritage.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">To understand India through its ancient texts, which could form the basis of its future development</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Why did James Mill and Thomas Macaulay think that European education was essential in India?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Western knowledge:</span> They believed that Eastern literature was unscientific and full of errors. They thought that European science and literature were advanced and practical.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Modern science:</span> Macaulay said that knowledge of English would let Indians read the finest literature of the world. It would make them aware of developments in Western science and philosophy.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Tastes and values:</span> They felt that teaching English would 'civilise' Indians by changing their tastes, values and culture.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Practical use:</span> Mill felt that education should teach what is useful and practical, not the poetry and sacred literature of the East.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">They thought that European knowledge was scientific and useful and would 'civilise' Indians.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">Why did Mahatma Gandhi want to teach children handicrafts?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">All-round development:</span> Gandhiji believed that education should draw out the best in the body, mind and spirit of a child.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Literacy is not enough:</span> Only learning to read and write is not education. Education should begin by teaching a useful handicraft.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Practical understanding:</span> By learning a craft such as spinning or weaving, the child learns how different things work and understands the why and the wherefore of each process.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Respect for labour:</span> Working with their hands teaches children to respect manual labour and to become self-reliant.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">For the all-round development of the child and to make the child self-reliant</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">Why did Mahatma Gandhi think that English education had enslaved Indians?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Sense of inferiority:</span> Colonial education made Indians see Western civilisation as superior. It destroyed the pride they had in their own culture.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Admiration for British rule:</span> Indians educated in British institutions began to admire everything from the West and British rule itself.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Strangers in their own land:</span> Education in a foreign language cut them off from their own social surroundings and the common people.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Loss of self-respect:</span> He said that this education had cast an evil spell on Indians. So, during the national movement, he asked students to leave British institutions to show that they would no longer be enslaved.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">It created a sense of inferiority and cut Indians off from their own culture and people.</span></div></div></div>\n</div>"
   },
-  exercises: [
+  "exercises": [
     {
-      id: "exercises",
-      name: "Textbook Solutions",
-      questions: []
+      "id": "exercises",
+      "name": "Textbook Solutions",
+      "questions": []
     }
   ],
-  mcqs: [
+  "mcqs": [
     {
-      id: "c8-hist-6-mcq-1",
-      question: "Who arrived in Calcutta in 1783 and founded the Asiatic Society of Bengal to study ancient Indian texts?",
-      options: [
+      "id": "c8-hist-6-mcq-1",
+      "question": "<div style='text-align: justify;'>Who arrived in Calcutta in 1783 and founded the Asiatic Society of Bengal to study ancient Indian texts?</div>",
+      "options": [
         "A):   Sir William Jones",
         "B):   Warren Hastings",
         "C):   Thomas Macaulay",
-        "D):   Lord Dalhousie",
+        "D):   Lord Dalhousie"
       ],
-      correctAnswer: "a",
-      explanation: "Sir William Jones, a scholar and linguistic expert, founded the Asiatic Society of Bengal in 1784."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Sir William Jones, a scholar and linguistic expert, founded the Asiatic Society of Bengal in 1784.</div>"
     },
     {
-      id: "c8-hist-6-mcq-2",
-      question: "In which year was Wood's Despatch, the landmark educational blueprint for British India, issued?",
-      options: [
+      "id": "c8-hist-6-mcq-2",
+      "question": "<div style='text-align: justify;'>In which year was Wood's Despatch, the landmark educational blueprint for British India, issued?</div>",
+      "options": [
         "A):   1835",
         "B):   1854",
         "C):   1857",
-        "D):   1882",
+        "D):   1882"
       ],
-      correctAnswer: "b",
-      explanation: "Charles Wood, President of the Board of Control, issued the famous Educational Despatch in 1854."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Charles Wood, President of the Board of Control, issued the famous Educational Despatch in 1854.</div>"
     },
     {
-      id: "c8-hist-6-mcq-3",
-      question: "Which British official famously argued that 'a single shelf of a good European library was worth the whole native literature of India and Arabia'?",
-      options: [
+      "id": "c8-hist-6-mcq-3",
+      "question": "<div style='text-align: justify;'>Which British official famously argued that 'a single shelf of a good European library was worth the whole native literature of India and Arabia'?</div>",
+      "options": [
         "A):   William Carey",
         "B):   James Mill",
         "C):   Thomas Babington Macaulay",
-        "D):   Charles Wood",
+        "D):   Charles Wood"
       ],
-      correctAnswer: "c",
-      explanation: "Thomas Macaulay expressed this extreme Anglicist view in his Minute of 1835, urging English education."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Thomas Macaulay expressed this extreme Anglicist view in his Minute of 1835, urging English education.</div>"
     },
     {
-      id: "c8-hist-6-mcq-4",
-      question: "Where did Rabindranath Tagore establish his innovative educational institution, Santiniketan, in 1901?",
-      options: [
+      "id": "c8-hist-6-mcq-4",
+      "question": "<div style='text-align: justify;'>Where did Rabindranath Tagore establish his innovative educational institution, Santiniketan, in 1901?</div>",
+      "options": [
         "A):   In central Bombay",
         "B):   In the hills of Darjeeling",
         "C):   In the sacred ghats of Varanasi",
-        "D):   In rural Bengal (100 km from Calcutta)",
+        "D):   In rural Bengal (100 km from Calcutta)"
       ],
-      correctAnswer: "d",
-      explanation: "Tagore established Santiniketan ('abode of peace') in rural Bengal, where children could learn in harmony with nature."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Tagore established Santiniketan ('abode of peace') in rural Bengal, where children could learn in harmony with nature.</div>"
     },
     {
-      id: "c8-hist-6-mcq-5",
-      question: "In 1781, a Madrasa was established in Calcutta under Warren Hastings to promote the study of:",
-      options: [
+      "id": "c8-hist-6-mcq-5",
+      "question": "<div style='text-align: justify;'>In 1781, a Madrasa was established in Calcutta under Warren Hastings to promote the study of:</div>",
+      "options": [
         "A):   Arabic, Persian, and Islamic law",
         "B):   Western mathematics and chemistry",
         "C):   Sanskrit grammar and philosophy",
-        "D):   English literature and poetry",
+        "D):   English literature and poetry"
       ],
-      correctAnswer: "a",
-      explanation: "The Calcutta Madrasa was set up in 1781 to encourage the study of Arabic, Persian, and Muslim law."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Calcutta Madrasa was set up in 1781 to encourage the study of Arabic, Persian, and Muslim law.</div>"
     },
     {
-      id: "c8-hist-6-mcq-6",
-      question: "In 1791, the Hindu College was established in which historic city to promote ancient Sanskrit texts?",
-      options: [
+      "id": "c8-hist-6-mcq-6",
+      "question": "<div style='text-align: justify;'>In 1791, the Hindu College was established in which historic city to promote ancient Sanskrit texts?</div>",
+      "options": [
         "A):   Calcutta",
         "B):   Banaras (Varanasi)",
         "C):   Madras",
-        "D):   Poona",
+        "D):   Poona"
       ],
-      correctAnswer: "b",
-      explanation: "The Hindu College was established in Banaras in 1791 to encourage the study of ancient Sanskrit religious texts."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Hindu College was established in Banaras in 1791 to encourage the study of ancient Sanskrit religious texts.</div>"
     },
     {
-      id: "c8-hist-6-mcq-7",
-      question: "According to Scottish missionary William Adam's 1830s report on Bengal and Bihar, how were village Pathshalas run?",
-      options: [
+      "id": "c8-hist-6-mcq-7",
+      "question": "<div style='text-align: justify;'>According to Scottish missionary William Adam's 1830s report on Bengal and Bihar, how were village Pathshalas run?</div>",
+      "options": [
         "A):   With strictly printed textbooks and uniform desks",
         "B):   Under the direct supervision of British government clerks",
         "C):   With flexible timetables, oral teaching, and no annual exams",
-        "D):   By charging high uniform tuition fees all year round",
+        "D):   By charging high uniform tuition fees all year round"
       ],
-      correctAnswer: "c",
-      explanation: "Adam found over 100,000 pathshalas operating flexibly to suit agricultural harvest cycles with oral teaching."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Adam found over 100,000 pathshalas operating flexibly to suit agricultural harvest cycles with oral teaching.</div>"
     },
     {
-      id: "c8-hist-6-mcq-8",
-      question: "Why did Mahatma Gandhi strongly oppose making English the primary medium of education in India?",
-      options: [
+      "id": "c8-hist-6-mcq-8",
+      "question": "<div style='text-align: justify;'>Why did Mahatma Gandhi strongly oppose making English the primary medium of education in India?</div>",
+      "options": [
         "A):   He wanted all children to learn Latin",
         "B):   English books were too expensive to print",
         "C):   British teachers refused to teach village children",
-        "D):   It created a sense of inferiority and alienated educated Indians from their own people",
+        "D):   It created a sense of inferiority and alienated educated Indians from their own people"
       ],
-      correctAnswer: "d",
-      explanation: "Gandhiji believed colonial education in English enslaved Indian minds and created an unnatural divide between elites and masses."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Gandhiji believed colonial education in English enslaved Indian minds and created an unnatural divide between elites and masses.</div>"
     },
     {
-      id: "c8-hist-6-mcq-9",
-      question: "Which Christian missionary helped establish the Serampore Mission printing press and college near Calcutta in the early 1800s?",
-      options: [
+      "id": "c8-hist-6-mcq-9",
+      "question": "<div style='text-align: justify;'>Which Christian missionary helped establish the Serampore Mission printing press and college near Calcutta in the early 1800s?</div>",
+      "options": [
         "A):   William Carey",
         "B):   Thomas Macaulay",
         "C):   William Jones",
-        "D):   Alexander Duff",
+        "D):   Alexander Duff"
       ],
-      correctAnswer: "a",
-      explanation: "William Carey, a Baptist missionary, set up the Serampore Mission in Danish-controlled territory in 1800."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>William Carey, a Baptist missionary, set up the Serampore Mission in Danish-controlled territory in 1800.</div>"
     },
     {
-      id: "c8-hist-6-mcq-10",
-      question: "In which year was the English Education Act passed, making English the official medium of higher instruction?",
-      options: [
+      "id": "c8-hist-6-mcq-10",
+      "question": "<div style='text-align: justify;'>In which year was the English Education Act passed, making English the official medium of higher instruction?</div>",
+      "options": [
         "A):   1813",
         "B):   1835",
         "C):   1854",
-        "D):   1858",
+        "D):   1858"
       ],
-      correctAnswer: "b",
-      explanation: "Following Macaulay's Minute, the English Education Act was passed in 1835, making English the medium of higher education."
-    },
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Following Macaulay's Minute, the English Education Act was passed in 1835, making English the medium of higher education.</div>"
+    }
   ],
-  summary: []
+  "summary": []
 };
