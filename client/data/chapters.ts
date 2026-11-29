@@ -615,7 +615,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-hist-7",
         number: 7,
         name: "Women, Caste and Reform",
-        color: "#8E2DE2",
+        color: "#A66BFF",
       },
       {
         id: "c8-hist-8",
@@ -647,7 +647,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-geo-4",
         number: 4,
         name: "Industries",
-        color: "#9C27B0",
+        color: "#CE5BE0",
       },
       {
         id: "c8-geo-5",
@@ -661,7 +661,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-civ-1",
         number: 1,
         name: "The Indian Constitution",
-        color: "#3949AB",
+        color: "#7B8CFF",
       },
       {
         id: "c8-civ-2",
@@ -673,7 +673,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-civ-3",
         number: 3,
         name: "Why Do We Need a Parliament",
-        color: "#7B1FA2",
+        color: "#BA68C8",
       },
       {
         id: "c8-civ-4",
@@ -685,7 +685,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-civ-5",
         number: 5,
         name: "Judiciary",
-        color: "#C2185B",
+        color: "#FF4F93",
       },
       {
         id: "c8-civ-6",
@@ -703,7 +703,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-civ-8",
         number: 8,
         name: "Confronting Marginalisation",
-        color: "#2E7D32",
+        color: "#4CAF50",
       },
       {
         id: "c8-civ-9",
@@ -1472,25 +1472,25 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c8-hist-4") return ["#FDC830", "#F37335"]; // Golden Amber
   if (chapterId === "c8-hist-5") return ["#E53935", "#B71C1C"]; // Bold Crimson
   if (chapterId === "c8-hist-6") return ["#00C6FF", "#0072FF"]; // Electric Cyan
-  if (chapterId === "c8-hist-7") return ["#8E2DE2", "#4A00E0"]; // Violet Purple
+  if (chapterId === "c8-hist-7") return ["#A66BFF", "#4A00E0"]; // Violet Purple
   if (chapterId === "c8-hist-8") return ["#FF007F", "#C2185B"]; // Neon Rose
 
   // Class 8 Social Science - Geography (5 Chapters)
   if (chapterId === "c8-geo-1") return ["#43A047", "#1B5E20"]; // Emerald Green
   if (chapterId === "c8-geo-2") return ["#00C6FF", "#0072FF"]; // Sky Cyan
   if (chapterId === "c8-geo-3") return ["#FDC830", "#F57F17"]; // Golden Amber
-  if (chapterId === "c8-geo-4") return ["#9C27B0", "#6A1B9A"]; // Deep Royal Purple
+  if (chapterId === "c8-geo-4") return ["#CE5BE0", "#6A1B9A"]; // Deep Royal Purple
   if (chapterId === "c8-geo-5") return ["#FF5722", "#E64A19"]; // Sunset Flame
 
   // Class 8 Social Science - Civics (10 Chapters)
-  if (chapterId === "c8-civ-1") return ["#3949AB", "#1A237E"]; // Royal Navy
+  if (chapterId === "c8-civ-1") return ["#7B8CFF", "#1A237E"]; // Royal Navy
   if (chapterId === "c8-civ-2") return ["#00897B", "#004D40"]; // Deep Teal
-  if (chapterId === "c8-civ-3") return ["#7B1FA2", "#4A148C"]; // Royal Amethyst
+  if (chapterId === "c8-civ-3") return ["#BA68C8", "#4A148C"]; // Royal Amethyst
   if (chapterId === "c8-civ-4") return ["#0288D1", "#01579B"]; // Electric Azure
-  if (chapterId === "c8-civ-5") return ["#C2185B", "#880E4F"]; // Crimson Magenta
+  if (chapterId === "c8-civ-5") return ["#FF4F93", "#880E4F"]; // Crimson Magenta
   if (chapterId === "c8-civ-6") return ["#FB8C00", "#EF6C00"]; // Vibrant Tangerine
   if (chapterId === "c8-civ-7") return ["#FF5252", "#D32F2F"]; // Coral Red
-  if (chapterId === "c8-civ-8") return ["#2E7D32", "#1B5E20"]; // Emerald Pine
+  if (chapterId === "c8-civ-8") return ["#4CAF50", "#1B5E20"]; // Emerald Pine
   if (chapterId === "c8-civ-9") return ["#00ACC1", "#006064"]; // Aqua Marine
   if (chapterId === "c8-civ-10") return ["#E040FB", "#7B1FA2"]; // Neon Purple
 
