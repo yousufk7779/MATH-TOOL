@@ -73,7 +73,7 @@ export const c8Sci2: ChapterContent = {
       "options": [
         "A):   Steel",
         "B):   Copper",
-        "C):   Aluminum",
+        "C):   Aluminium",
         "D):   Gold"
       ],
       "correctAnswer": "A",
@@ -141,7 +141,7 @@ export const c8Sci2: ChapterContent = {
     },
     {
       "id": "c8-sci-2-mcq-10",
-      "question": "<div style='text-align: justify;'>Which constituent of petroleum is used as fuel for jet aircrafts?</div>",
+      "question": "<div style='text-align: justify;'>Which constituent of petroleum is used as fuel for jet aircraft?</div>",
       "options": [
         "A):   Petrol",
         "B):   Diesel",
