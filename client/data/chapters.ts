@@ -1063,7 +1063,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         name: "Reproduction in Animals",
         color: "#FF6F9C",
       },
-      { id: "c8-sci-5", number: 5, name: "Sound", color: "#E91E63" },
+      { id: "c8-sci-5", number: 5, name: "Sound", color: "#BA68C8" },
       {
         id: "c8-sci-6",
         number: 6,
@@ -1404,6 +1404,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c8-sci-2") return ["#FFB300", "#FF8F00"]; // Fossil Amber (Coal and Petroleum)
   if (chapterId === "c8-sci-3") return ["#26C6A2", "#00897B"]; // Forest Teal (Conservation of Plants and Animals)
   if (chapterId === "c8-sci-4") return ["#FF6F9C", "#D81B60"]; // Life Rose (Reproduction in Animals)
+  if (chapterId === "c8-sci-5") return ["#BA68C8", "#8E24AA"]; // Acoustic Amethyst (Sound)
 
   // Class 9 Science (Physics, Chemistry, Biology - Full Blueprint & Content Theme Color Alignment)
   // Physics (6 Chapters)
