@@ -1320,6 +1320,7 @@ const C7_MATH_GRADIENTS: Record<string, string[]> = {
   "c7-math-10": ["#FFD600", "#F9A825"], // Bright Yellow (Algebraic Expressions)
   "c7-math-11": ["#FF4081", "#C2185B"], // Hot Pink (Exponents and Powers)
   "c7-math-12": ["#00BFA5", "#00796B"], // Teal (Symmetry)
+  "c7-math-13": ["#E040FB", "#8E24AA"], // Magenta (Visualising Solid Shapes)
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
