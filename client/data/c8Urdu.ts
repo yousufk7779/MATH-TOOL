@@ -32,7 +32,7 @@ export const C8_URDU: C8UrduEntry[] = [
   { id: "c8-urdu-11", number: 11, name: "سگریٹ نوشی کی تباہ کاریاں", category: "Prose", genre: "نثر", page: 59, gradient: ["#FF416C", "#FF4B2B"] },
   { id: "c8-urdu-12", number: 12, name: "آزمائش شرط ہے", category: "Prose", genre: "نثر", page: 65, gradient: ["#4FACFE", "#00F2FE"] },
   { id: "c8-urdu-14", number: 14, name: "چند خلا باز خواتین", category: "Prose", genre: "نثر", page: 75, gradient: ["#E879F9", "#9733EE"] },
-  { id: "c8-urdu-15", number: 15, name: "گوتم بدھ", category: "Prose", genre: "نثر", page: 83, gradient: ["#F7971E", "#FFD200"] },
+  { id: "c8-urdu-15", number: 15, name: "گوتم بُدھ", category: "Prose", genre: "نثر", page: 83, gradient: ["#F7971E", "#FFD200"] },
   { id: "c8-urdu-17", number: 17, name: "زعفران", category: "Prose", genre: "نثر", page: 95, gradient: ["#A855F7", "#6D28D9"] },
   { id: "c8-urdu-18", number: 18, name: "کمپیوٹر کا ارتقائی سفر", category: "Prose", genre: "نثر", page: 100, gradient: ["#1FA2FF", "#12D8FA"] },
   { id: "c8-urdu-20", number: 20, name: "اُف! یہ ماحولیاتی آلودگی!", category: "Prose", genre: "نثر", page: 115, gradient: ["#43CEA2", "#185A9D"] },
