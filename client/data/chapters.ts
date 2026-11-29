@@ -1309,6 +1309,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
 // Class 7 Maths: per-chapter gradients
 const C7_MATH_GRADIENTS: Record<string, string[]> = {
   "c7-math-1": ["#FF9800", "#F57C00"], // Warm Orange (Integers)
+  "c7-math-2": ["#FF4081", "#D81B60"], // Bright Pink (Fractions and Decimals)
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
