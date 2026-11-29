@@ -1068,7 +1068,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c8-sci-6",
         number: 6,
         name: "Food Production and Management",
-        color: "#E91E63",
+        color: "#9CCC65",
       },
       {
         id: "c8-sci-7",
@@ -1405,6 +1405,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c8-sci-3") return ["#26C6A2", "#00897B"]; // Forest Teal (Conservation of Plants and Animals)
   if (chapterId === "c8-sci-4") return ["#FF6F9C", "#D81B60"]; // Life Rose (Reproduction in Animals)
   if (chapterId === "c8-sci-5") return ["#BA68C8", "#8E24AA"]; // Acoustic Amethyst (Sound)
+  if (chapterId === "c8-sci-6") return ["#9CCC65", "#558B2F"]; // Harvest Lime (Food Production and Management)
 
   // Class 9 Science (Physics, Chemistry, Biology - Full Blueprint & Content Theme Color Alignment)
   // Physics (6 Chapters)
