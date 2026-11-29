@@ -1,196 +1,143 @@
 import { ChapterContent } from "../types";
 
-const themeColor = "#FF8A65";
-
 export const c8Civ3: ChapterContent = {
-  id: "c8-civ-3",
-  number: 3,
-  title: "Why Do We Need a Parliament?",
-  introduction: "Explores why democratic citizens take part in decision-making through a representative Parliament. Examines the principles of Universal Adult Franchise born out of the national freedom movement, how people elect their representatives, the two Houses of Parliament (Lok Sabha and Rajya Sabha), and the role of Parliament in selecting the national government, controlling the executive, and making laws.",
-  isHtmlView: true,
-  htmlOverview: `
-    <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-      <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 18px; margin-bottom: 22px; box-shadow: 0 4px 16px rgba(0,0,0,0.3);">
-        <h2 style="color: ${themeColor}; margin: 0 0 10px 0; font-size: 20px; font-weight: 700; letter-spacing: 0.3px;">Chapter 3: Why Do We Need a Parliament?</h2>
-        <p style="color: #E2E8F0; margin: 0; font-size: 15px; line-height: 1.7; text-align: justify;">
-          The Indian Parliament is an expression of the faith that the people of India have in the principles of democracy &ndash; the participation of people in the decision-making process and governance by consent. Through elections, citizens choose their representatives to make laws and keep the government accountable.
-        </p>
-      </div>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📌 Key Concepts & Learning Highlights
-      </h3>
-      <ul style="color: #CBD5E1; padding-left: 20px; font-size: 15px; line-height: 1.85; text-align: justify;">
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Universal Adult Franchise:</b> Gives all adult citizens of India the right to vote, reflecting the dreams and aspirations of the Indian national freedom struggle.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Structure of Parliament (Sansad):</b> Comprises the <b>President of India</b> and two Houses &ndash; the <b>Rajya Sabha</b> (Council of States, 245 members) and the <b>Lok Sabha</b> (House of the People, 543 elected members).</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Role 1 &ndash; To Select the National Government:</b> A political party needs a majority of elected MPs (at least 272 out of 543) to form the central government. The Prime Minister is the leader of the ruling party in the Lok Sabha.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Role 2 &ndash; To Control, Guide, and Inform the Government:</b> The Parliament begins with <b>Question Hour</b>, allowing MPs to elicit information, question government policies, and keep the executive accountable.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Role 3 &ndash; Law-Making:</b> Parliament is the supreme law-making body of the country.</li>
-      </ul>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📖 Comprehensive Study Summary
-      </h3>
-      <div style="background: rgba(15, 23, 42, 0.6); border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-top: 10px;">
-        <p style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-          Below is the official NCERT textbook exercise question, completely solved in student-friendly, point-wise language.
-        </p>
-      </div>
-    </div>
-  `,
-  htmlExercises: {
-    "exercises": `
-      <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-        <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 16px; margin-bottom: 22px;">
-          <h2 style="color: ${themeColor}; margin: 0 0 6px 0; font-size: 19px; font-weight: 700;">NCERT Solutions & Textbook Exercises</h2>
-          <p style="color: #94A3B8; margin: 0; font-size: 14px;">Chapter 3: Why Do We Need a Parliament?</p>
-        </div>
-
-        <!-- Question 1 -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">1. Why do you think our national movement supported the idea that all adults have a right to vote?</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-            <p style="margin: 0 0 8px 0;"><b style="color: ${themeColor};">Answer:</b> The national movement supported Universal Adult Franchise for the following key reasons:</p>
-            <ul style="padding-left: 20px; margin: 0; line-height: 1.85;">
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Experience of Colonial Rule:</b> Under British rule, Indians lived in fear of arbitrary laws and had no say in governance. Nationalists wanted free citizens to participate in decision-making.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Equal Role in Freedom Struggle:</b> People from all backgrounds—farmers, workers, women, and students—participated in the freedom struggle. Therefore, everyone deserved an equal vote.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Accountable Government:</b> A democratic government must be sensitive and answerable to the people, which happens when leaders depend on citizens' votes.</li>
-              <li style="margin-bottom: 6px;"><b style="color: ${themeColor};">Principle of Equality:</b> Granting the right to vote to all adults without discrimination based on caste, religion, or gender upholds human dignity and equality.</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-    `
+  "id": "c8-civ-3",
+  "number": 3,
+  "title": "Why Do We Need a Parliament?",
+  "introduction": "Explores why democratic citizens take part in decision-making through a representative Parliament. Examines the principles of Universal Adult Franchise born out of the national freedom movement, how people elect their representatives, the two Houses of Parliament (Lok Sabha and Rajya Sabha), and the role of Parliament in selecting the national government, controlling the executive, and making laws.",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #7B1FA2; color: #E1BEE7; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #7B1FA2; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #7B1FA2; padding-right: 9px; color: #E1BEE7; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #7B1FA2; font-weight: 700; color: #E1BEE7; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(123, 31, 162, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #7B1FA2; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #7B1FA2 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(123, 31, 162, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #7B1FA2 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E1BEE7; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #E1BEE7 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #7B1FA2 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(123, 31, 162, 0.15); border: 1px solid #7B1FA2; color: #E1BEE7; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(123, 31, 162, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(123, 31, 162, 0.2); color: #E1BEE7; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #E1BEE7; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #E1BEE7; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #7B1FA2; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Parliament and Democracy</div><div class=\"pr\">The Indian Parliament expresses the faith of the people of India in democracy. Its principles are the participation of people in decision-making and government by consent.</div><div class=\"pr s\">Citizens elect their representatives. The representatives make laws and keep the government accountable.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Universal Adult Franchise</div><div class=\"pr s\">It gives all adult citizens the right to vote. This idea came from the national freedom struggle.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Structure of Parliament (Sansad)</div><div class=\"pr s\">The Parliament consists of the <span class=\"lb\">President of India</span> and two Houses:</div><div class=\"tw\"><table class=\"dt l\" style=\"font-size:13.5px\"><tr><th>House</th><th>Members</th></tr><tr><td>Rajya Sabha (Council of States)</td><td>245</td></tr><tr><td>Lok Sabha (House of the People)</td><td>543 elected members</td></tr></table></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Role 1: To Select the National Government</div><div class=\"pr s\">A political party needs a majority of elected MPs, at least 272 out of 543, to form the government.</div><div class=\"pr s\">The Prime Minister is the leader of the ruling party in the Lok Sabha.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 5. Role 2: To Control, Guide and Inform the Government</div><div class=\"pr s\">The Parliament begins with the <span class=\"lb\">Question Hour</span>. MPs ask questions about the policies of the government and keep the executive accountable.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 6. Role 3: Law-making</div><div class=\"pr s\">Making laws is an important function of Parliament. It is the supreme law-making body of the country.</div></div>\n</div>",
+  "htmlExercises": {
+    "exercises": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #7B1FA2; color: #E1BEE7; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #7B1FA2; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #7B1FA2; padding-right: 9px; color: #E1BEE7; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #7B1FA2; font-weight: 700; color: #E1BEE7; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(123, 31, 162, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #7B1FA2; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #7B1FA2 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(123, 31, 162, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #7B1FA2 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E1BEE7; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #E1BEE7 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #7B1FA2 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(123, 31, 162, 0.15); border: 1px solid #7B1FA2; color: #E1BEE7; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(123, 31, 162, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(123, 31, 162, 0.2); color: #E1BEE7; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #E1BEE7; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #E1BEE7; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #7B1FA2; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Why do you think our national movement supported the idea that all adults have a right to vote?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Experience of colonial rule:</span> Under British rule, people lived in fear of unfair laws and had no say in decisions. The nationalists wanted free citizens to take part in decision-making.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Equal role in the struggle:</span> Farmers, workers, women and students all took part in the freedom struggle. So everyone deserved an equal vote.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Accountable government:</span> A democratic government has to answer to the people. This happens when leaders depend on the votes of the people.</span></div><div class=\"li\"><span>4.</span><span><span class=\"lb\">Equality:</span> The right to vote for all adults, without any difference of caste, religion or gender, gives dignity and equality to everyone.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">So that all people could take part equally in decision-making and the government would answer to them</span></div></div></div>\n</div>"
   },
-  exercises: [
+  "exercises": [
     {
-      id: "exercises",
-      name: "Textbook Solutions",
-      questions: []
+      "id": "exercises",
+      "name": "Textbook Solutions",
+      "questions": []
     }
   ],
-  mcqs: [
+  "mcqs": [
     {
-      id: "c8-civ-3-mcq-1",
-      question: "How many total elected constituencies/members constitute the Lok Sabha (House of the People)?",
-      options: [
+      "id": "c8-civ-3-mcq-1",
+      "question": "<div style='text-align: justify;'>How many total elected constituencies/members constitute the Lok Sabha (House of the People)?</div>",
+      "options": [
         "A):   543",
         "B):   245",
         "C):   500",
-        "D):   250",
+        "D):   250"
       ],
-      correctAnswer: "a",
-      explanation: "The Lok Sabha has 543 directly elected members representing individual parliamentary constituencies across India."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Lok Sabha has 543 directly elected members representing individual parliamentary constituencies across India.</div>"
     },
     {
-      id: "c8-civ-3-mcq-2",
-      question: "What is the minimum number of elected seats required for a political party to secure an absolute majority in the Lok Sabha?",
-      options: [
+      "id": "c8-civ-3-mcq-2",
+      "question": "<div style='text-align: justify;'>What is the minimum number of elected seats required for a political party to secure an absolute majority in the Lok Sabha?</div>",
+      "options": [
         "A):   250 seats",
         "B):   272 seats",
         "C):   300 seats",
-        "D):   150 seats",
+        "D):   150 seats"
       ],
-      correctAnswer: "b",
-      explanation: "To form the government, a single party or pre-poll alliance must hold at least half the total seats plus one (272 out of 543)."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>To form the government, a single party or pre-poll alliance must hold at least half the total seats plus one (272 out of 543).</div>"
     },
     {
-      id: "c8-civ-3-mcq-3",
-      question: "Which vital daily parliamentary mechanism allows MPs to question ministers on government policies and administrative actions?",
-      options: [
+      "id": "c8-civ-3-mcq-3",
+      "question": "<div style='text-align: justify;'>Which vital daily parliamentary mechanism allows MPs to question ministers on government policies and administrative actions?</div>",
+      "options": [
         "A):   Recess break",
         "B):   Zero Hour only",
         "C):   Question Hour",
-        "D):   Swearing-in ceremony",
+        "D):   Swearing-in ceremony"
       ],
-      correctAnswer: "c",
-      explanation: "Question Hour is an essential democratic check where MPs scrutinize executive governance and elicit key facts."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Question Hour is an essential democratic check where MPs scrutinise executive governance and elicit key facts.</div>"
     },
     {
-      id: "c8-civ-3-mcq-4",
-      question: "Who acts as the constitutional ex-officio Chairman presiding over the sessions of the Rajya Sabha?",
-      options: [
+      "id": "c8-civ-3-mcq-4",
+      "question": "<div style='text-align: justify;'>Who acts as the constitutional ex-officio Chairman presiding over the sessions of the Rajya Sabha?</div>",
+      "options": [
         "A):   Chief Justice of India",
         "B):   Prime Minister",
         "C):   Speaker of Lok Sabha",
-        "D):   Vice-President of India",
+        "D):   Vice-President of India"
       ],
-      correctAnswer: "d",
-      explanation: "The Vice-President of India serves as the ex-officio Chairman of the Rajya Sabha."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Vice-President of India serves as the ex-officio Chairman of the Rajya Sabha.</div>"
     },
     {
-      id: "c8-civ-3-mcq-5",
-      question: "Who is the leader of the ruling party in the Lok Sabha and the head of the Union government?",
-      options: [
+      "id": "c8-civ-3-mcq-5",
+      "question": "<div style='text-align: justify;'>Who is the leader of the ruling party in the Lok Sabha and the head of the Union government?</div>",
+      "options": [
         "A):   Prime Minister",
         "B):   President of India",
         "C):   Home Minister",
-        "D):   Attorney General",
+        "D):   Attorney General"
       ],
-      correctAnswer: "a",
-      explanation: "The Prime Minister is selected by the majority party in the Lok Sabha and leads the executive council of ministers."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Prime Minister is selected by the majority party in the Lok Sabha and leads the executive council of ministers.</div>"
     },
     {
-      id: "c8-civ-3-mcq-6",
-      question: "How many distinguished members are nominated by the President of India to the Rajya Sabha for contributions in art, literature, and science?",
-      options: [
+      "id": "c8-civ-3-mcq-6",
+      "question": "<div style='text-align: justify;'>How many distinguished members are nominated by the President of India to the Rajya Sabha for contributions in art, literature, and science?</div>",
+      "options": [
         "A):   2 members",
         "B):   12 members",
         "C):   10 members",
-        "D):   20 members",
+        "D):   20 members"
       ],
-      correctAnswer: "b",
-      explanation: "The President of India nominates 12 experts in science, art, literature, and social service to the Rajya Sabha."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The President of India nominates 12 experts in science, art, literature, and social service to the Rajya Sabha.</div>"
     },
     {
-      id: "c8-civ-3-mcq-7",
-      question: "What is a 'Coalition Government' formed at the Centre?",
-      options: [
+      "id": "c8-civ-3-mcq-7",
+      "question": "<div style='text-align: justify;'>What is a 'Coalition Government' formed at the Centre?</div>",
+      "options": [
         "A):   Rule by the military army",
         "B):   A government headed by supreme court judges",
         "C):   An alliance of different political parties coming together when no single party wins an absolute majority",
-        "D):   A government formed by foreign delegates",
+        "D):   A government formed by foreign delegates"
       ],
-      correctAnswer: "c",
-      explanation: "When no single party gains 272 seats, multiple parties form a coalition government with a common minimum programme."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>When no single party gains 272 seats, multiple parties form a coalition government with a common minimum programme.</div>"
     },
     {
-      id: "c8-civ-3-mcq-8",
-      question: "What is the normal constitutional duration/term of the Lok Sabha before fresh general elections are held?",
-      options: [
+      "id": "c8-civ-3-mcq-8",
+      "question": "<div style='text-align: justify;'>What is the normal constitutional duration/term of the Lok Sabha before fresh general elections are held?</div>",
+      "options": [
         "A):   6 years",
         "B):   4 years",
         "C):   3 years",
-        "D):   5 years",
+        "D):   5 years"
       ],
-      correctAnswer: "d",
-      explanation: "The Lok Sabha is elected for a five-year term unless dissolved earlier by the President on the advice of the Prime Minister."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Lok Sabha is elected for a five-year term unless dissolved earlier by the President on the advice of the Prime Minister.</div>"
     },
     {
-      id: "c8-civ-3-mcq-9",
-      question: "The Parliament of India (Sansad) consists of which three constitutional components?",
-      options: [
+      "id": "c8-civ-3-mcq-9",
+      "question": "<div style='text-align: justify;'>The Parliament of India (Sansad) consists of which three constitutional components?</div>",
+      "options": [
         "A):   The President, Lok Sabha, and Rajya Sabha",
         "B):   The Supreme Court, High Courts, and Subordinate Courts",
         "C):   The Prime Minister, Chief Ministers, and Governors",
-        "D):   The Army, Navy, and Air Force",
+        "D):   The Army, Navy, and Air Force"
       ],
-      correctAnswer: "a",
-      explanation: "According to Article 79, the Parliament of India comprises the President and the two Houses (Lok Sabha and Rajya Sabha)."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>According to Article 79, the Parliament of India comprises the President and the two Houses (Lok Sabha and Rajya Sabha).</div>"
     },
     {
-      id: "c8-civ-3-mcq-10",
-      question: "In which year were Electronic Voting Machines (EVMs) used throughout India for the first time across all constituencies in general elections?",
-      options: [
+      "id": "c8-civ-3-mcq-10",
+      "question": "<div style='text-align: justify;'>In which year were Electronic Voting Machines (EVMs) used throughout India for the first time across all constituencies in general elections?</div>",
+      "options": [
         "A):   1999",
         "B):   2004",
         "C):   2014",
-        "D):   1991",
+        "D):   1991"
       ],
-      correctAnswer: "b",
-      explanation: "EVMs were deployed nationwide for the first time in the 2004 general elections, saving roughly 150,000 trees from being cut for ballot papers."
-    },
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>EVMs were deployed nationwide for the first time in the 2004 general elections, saving roughly 150,000 trees from being cut for ballot papers.</div>"
+    }
   ],
-  summary: []
+  "summary": []
 };
