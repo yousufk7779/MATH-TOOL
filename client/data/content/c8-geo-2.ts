@@ -1,352 +1,143 @@
 import { ChapterContent } from "../types";
 
-const themeColor = "#00C6FF";
-
 export const c8Geo2: ChapterContent = {
-  id: "c8-geo-2",
-  number: 2,
-  title: "Land, Soil, Water, Natural Vegetation and Wildlife Resources",
-  introduction: "Examines Earth's five vital abiotic and biotic resources: Land, Soil, Water, Natural Vegetation, and Wildlife. Covers land-use patterns, soil profile and formation factors, soil conservation techniques (terrace farming, contour ploughing, shelterbelts), global freshwater scarcity, forest types, and government conservation initiatives including CITES.",
-  isHtmlView: true,
-  htmlOverview: `
-    <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-      <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 18px; margin-bottom: 22px; box-shadow: 0 4px 16px rgba(0,0,0,0.3);">
-        <h2 style="color: ${themeColor}; margin: 0 0 10px 0; font-size: 20px; font-weight: 700; letter-spacing: 0.3px;">Chapter 2: Land, Soil, Water, Natural Vegetation and Wildlife Resources</h2>
-        <p style="color: #E2E8F0; margin: 0; font-size: 15px; line-height: 1.7; text-align: justify;">
-          Land covers only about 30% of the total area of the earth's surface. Rugged topography, steep slopes, desert areas, and waterlogged lowlands are sparsely populated, while plains and river valleys provide ideal conditions for agriculture and dense settlements.
-        </p>
-      </div>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📌 Key Concepts & Learning Highlights
-      </h3>
-      <ul style="color: #CBD5E1; padding-left: 20px; font-size: 15px; line-height: 1.85; text-align: justify;">
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Land Degradation:</b> Expanding urban areas, deforestation, overuse of chemical fertilisers, and overgrazing threaten productive agricultural land.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Soil Formation:</b> It takes hundreds of years to form just one centimetre of soil. Major factors are parent rock, climate (temperature and rainfall), relief, organic material (humus), and time.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Soil Conservation Methods:</b> Mulching, contour barriers, rock dams, terrace farming, intercropping, contour ploughing, and shelterbelts prevent soil erosion.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Freshwater Scarcity:</b> Fresh water accounts for only about 2.7% of total water, and nearly 70% of this is frozen in ice sheets and glaciers in Antarctica, Greenland, and mountain regions.</li>
-        <li style="margin-bottom: 8px;"><b style="color: ${themeColor};">Conservation of Wildlife:</b> National parks, sanctuaries, biosphere reserves, and international agreements like CITES (Convention on International Trade in Endangered Species) protect endangered flora and fauna.</li>
-      </ul>
-
-      <h3 style="color: ${themeColor}; font-size: 17px; margin: 26px 0 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 8px; font-weight: 700;">
-        📖 Comprehensive Study Summary
-      </h3>
-      <div style="background: rgba(15, 23, 42, 0.6); border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-top: 10px;">
-        <p style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-          Below are all 4 NCERT textbook exercise questions and sub-parts, structured in clean, high-scoring, student-friendly format.
-        </p>
-      </div>
-    </div>
-  `,
-  htmlExercises: {
-    "exercises": `
-      <div style="padding: 14px; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
-        <div style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1.5px solid ${themeColor}; border-radius: 12px; padding: 16px; margin-bottom: 22px;">
-          <h2 style="color: ${themeColor}; margin: 0 0 6px 0; font-size: 19px; font-weight: 700;">NCERT Solutions & Textbook Exercises</h2>
-          <p style="color: #94A3B8; margin: 0; font-size: 14px;">Chapter 2: Land, Soil, Water, Natural Vegetation and Wildlife Resources</p>
-        </div>
-
-        <!-- Question 1: Answer the following questions -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">1. Answer the following questions.</p>
-          
-          <!-- (i) -->
-          <div style="margin-bottom: 14px; padding-left: 4px;">
-            <p style="color: #93C5FD; font-weight: 600; margin: 0 0 6px 0; font-size: 15px;">(i) Which are the two main climatic factors responsible for soil formation?</p>
-            <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-              <p style="margin: 0;"><b style="color: ${themeColor};">Answer:</b> The two main climatic factors responsible for soil formation are <b>temperature</b> and <b>rainfall</b>. They directly influence the rate of weathering of parent rocks and the formation of humus.</p>
-            </div>
-          </div>
-
-          <!-- (ii) -->
-          <div style="margin-bottom: 14px; padding-left: 4px;">
-            <p style="color: #93C5FD; font-weight: 600; margin: 0 0 6px 0; font-size: 15px;">(ii) Write any two reasons for land degradation today.</p>
-            <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-              <p style="margin: 0 0 4px 0;"><b style="color: ${themeColor};">Answer:</b> Two major reasons for widespread land degradation are:</p>
-              <ul style="padding-left: 20px; margin: 0; line-height: 1.8;">
-                <li><b>Overuse of Chemical Fertilisers &amp; Pesticides:</b> Continuous, heavy use poisons the soil and reduces its natural organic fertility.</li>
-                <li><b>Deforestation:</b> Large-scale cutting down of forests for agriculture, urbanization, and timber exposes topsoil to severe rain and wind erosion.</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- (iii) -->
-          <div style="margin-bottom: 14px; padding-left: 4px;">
-            <p style="color: #93C5FD; font-weight: 600; margin: 0 0 6px 0; font-size: 15px;">(iii) Why is land considered an important resource?</p>
-            <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-              <p style="margin: 0 0 4px 0;"><b style="color: ${themeColor};">Answer:</b> Land is considered an indispensable resource because:</p>
-              <ul style="padding-left: 20px; margin: 0; line-height: 1.8;">
-                <li>It provides the physical base for all human survival and diverse land uses: <b>agriculture, forestry, mining, building houses, laying roads, and setting up industries</b>.</li>
-                <li>It supports natural vegetation, wildlife ecosystems, and all terrestrial living organisms.</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- (iv) -->
-          <div style="margin-bottom: 14px; padding-left: 4px;">
-            <p style="color: #93C5FD; font-weight: 600; margin: 0 0 6px 0; font-size: 15px;">(iv) Name any two steps that the government has taken to conserve plants and animals.</p>
-            <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-              <p style="margin: 0 0 4px 0;"><b style="color: ${themeColor};">Answer:</b> Two major steps taken by the government are:</p>
-              <ul style="padding-left: 20px; margin: 0; line-height: 1.8;">
-                <li><b>Protected Ecological Zones:</b> Establishing National Parks, Wildlife Sanctuaries, and Biosphere Reserves to protect vulnerable species and their natural habitats.</li>
-                <li><b>Awareness Programmes &amp; Legal Bans:</b> Organising community tree plantation drives like &lsquo;Vanamahotsava&rsquo; and enacting strict wildlife protection laws against the hunting and poaching of endangered birds and animals.</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- (v) -->
-          <div style="margin-bottom: 6px; padding-left: 4px;">
-            <p style="color: #93C5FD; font-weight: 600; margin: 0 0 6px 0; font-size: 15px;">(v) Suggest three ways to conserve water.</p>
-            <div style="color: #E2E8F0; font-size: 15px; line-height: 1.75; margin: 0; text-align: justify;">
-              <p style="margin: 0 0 4px 0;"><b style="color: ${themeColor};">Answer:</b> Three effective methods to conserve freshwater are:</p>
-              <ul style="padding-left: 20px; margin: 0; line-height: 1.8;">
-                <li><b>Afforestation:</b> Increasing forest cover and vegetation to slow down surface water runoff and allow water to percolate into the ground.</li>
-                <li><b>Rainwater Harvesting:</b> Collecting and storing surface rainwater during monsoon to recharge underground aquifers.</li>
-                <li><b>Efficient Irrigation:</b> Using drip and sprinkler irrigation in dry regions to minimise water loss through seepage and evaporation.</li>
-              </ul>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Question 2: Tick the correct answer -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">2. Tick the correct answer.</p>
-          
-          <!-- (i) -->
-          <div style="margin-bottom: 14px; padding-left: 4px;">
-            <p style="color: #E2E8F0; font-size: 15px; margin: 0 0 6px 0;">(i) Which one of the following is NOT a factor of soil formation?</p>
-            <div style="padding-left: 12px; color: #CBD5E1; font-size: 14px; line-height: 1.8;">
-              <p style="margin: 2px 0;">(a) Time</p>
-              <p style="margin: 2px 0;">(b) Soil texture</p>
-              <p style="margin: 2px 0;">(c) Organic matter</p>
-              <p style="margin: 6px 0; color: #4CAF50; font-weight: 700;">&rarr; Answer: (b) Soil texture</p>
-              <p style="color: #94A3B8; font-size: 13px; margin: 0;">(Reason: Time, organic matter, parent rock, and climate are factors that form soil; texture is a characteristic result of soil formation).</p>
-            </div>
-          </div>
-
-          <!-- (ii) -->
-          <div style="margin-bottom: 14px; padding-left: 4px;">
-            <p style="color: #E2E8F0; font-size: 15px; margin: 0 0 6px 0;">(ii) Which one of the following methods is most appropriate to check soil erosion on steep slopes?</p>
-            <div style="padding-left: 12px; color: #CBD5E1; font-size: 14px; line-height: 1.8;">
-              <p style="margin: 2px 0;">(a) Shelterbelts</p>
-              <p style="margin: 2px 0;">(b) Mulching</p>
-              <p style="margin: 2px 0;">(c) Terrace cultivation</p>
-              <p style="margin: 6px 0; color: #4CAF50; font-weight: 700;">&rarr; Answer: (c) Terrace cultivation</p>
-              <p style="color: #94A3B8; font-size: 13px; margin: 0;">(Reason: Broad flat steps or terraces built on steep slopes provide flat surfaces to grow crops and reduce surface water runoff).</p>
-            </div>
-          </div>
-
-          <!-- (iii) -->
-          <div style="margin-bottom: 6px; padding-left: 4px;">
-            <p style="color: #E2E8F0; font-size: 15px; margin: 0 0 6px 0;">(iii) Which one of the following is NOT in favour of the conservation of nature?</p>
-            <div style="padding-left: 12px; color: #CBD5E1; font-size: 14px; line-height: 1.8;">
-              <p style="margin: 2px 0;">(a) switch off the bulb when not in use</p>
-              <p style="margin: 2px 0;">(b) close the tap immediately after using</p>
-              <p style="margin: 2px 0;">(c) dispose poly packs after shopping</p>
-              <p style="margin: 6px 0; color: #4CAF50; font-weight: 700;">&rarr; Answer: (c) dispose poly packs after shopping</p>
-              <p style="color: #94A3B8; font-size: 13px; margin: 0;">(Reason: Plastic poly packs are non-biodegradable, choke drains, and severely pollute the soil and water bodies).</p>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Question 3: Match the following -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">3. Match the following:</p>
-          <div style="overflow-x: auto;">
-            <table style="width: 100%; border-collapse: collapse; color: #E2E8F0; font-size: 14px; margin-top: 8px;">
-              <thead>
-                <tr style="background: rgba(0, 198, 255, 0.2); text-align: left;">
-                  <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); color: ${themeColor};">Column A</th>
-                  <th style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); color: #4CAF50;">Matched Answer (Column B)</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Land use</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Productive use of land</b></td>
-                </tr>
-                <tr style="background: rgba(255,255,255,0.02);">
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Humus</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Organic matter deposited on top soil</b></td>
-                </tr>
-                <tr>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Rock Dams</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Prevent soil erosion</b></td>
-                </tr>
-                <tr style="background: rgba(255,255,255,0.02);">
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08); font-weight: 600;">Biosphere</td>
-                  <td style="padding: 9px; border: 1px solid rgba(255,255,255,0.08);">&rarr; <b>Narrow zone of contact between the lithosphere, hydrosphere and atmosphere</b></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- Question 4: State whether true or false with reasons -->
-        <div style="background: #1E293B; border-radius: 10px; border-left: 4px solid ${themeColor}; padding: 16px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);">
-          <p style="color: ${themeColor}; font-weight: 700; margin: 0 0 10px 0; font-size: 16px;">4. State whether the given statement is true or false. If true, give the reasons.</p>
-          <div style="color: #E2E8F0; font-size: 15px; line-height: 1.8; padding-left: 6px;">
-            
-            <div style="margin-bottom: 12px;">
-              <p style="margin: 0 0 4px 0;"><b>(i) Ganga–Brahmaputra plain of India is an overpopulated region.</b></p>
-              <p style="margin: 0; color: #4CAF50; font-weight: 700;">&rarr; True</p>
-              <p style="margin: 2px 0 0 0; color: #CBD5E1;"><b>Reason:</b> River valleys and flat plains offer highly fertile alluvial soil, flat terrain for building houses and transport, and abundant perennial water supply suitable for intensive agriculture. Hence, they support dense human settlements.</p>
-            </div>
-
-            <div style="margin-bottom: 12px;">
-              <p style="margin: 0 0 4px 0;"><b>(ii) Water availability per person in India is declining.</b></p>
-              <p style="margin: 0; color: #4CAF50; font-weight: 700;">&rarr; True</p>
-              <p style="margin: 2px 0 0 0; color: #CBD5E1;"><b>Reason:</b> Rapid population growth, increasing urbanization, rising living standards, drying up of natural water sources, and widespread pollution of rivers and lakes are causing severe per capita water shortages.</p>
-            </div>
-
-            <div style="margin-bottom: 12px;">
-              <p style="margin: 0 0 4px 0;"><b>(iii) Rows of trees planted in the coastal areas to check the wind movement are called intercropping.</b></p>
-              <p style="margin: 0; color: #FF5252; font-weight: 700;">&rarr; False</p>
-              <p style="margin: 2px 0 0 0; color: #CBD5E1;"><b>Correction:</b> Rows of trees planted in coastal and dry regions to check the wind movement and protect soil cover are called <b>shelterbelts</b>. (Intercropping is the practice of growing different crops in alternate rows to protect soil from rainwash).</p>
-            </div>
-
-            <div>
-              <p style="margin: 0 0 4px 0;"><b>(iv) Human interference and changes of climate can maintain the ecosystem.</b></p>
-              <p style="margin: 0; color: #FF5252; font-weight: 700;">&rarr; False</p>
-              <p style="margin: 2px 0 0 0; color: #CBD5E1;"><b>Correction:</b> Climate change and indiscriminate human interferences (like deforestation and poaching) destroy natural habitats and disrupt the delicate ecological balance of ecosystems.</p>
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-    `
+  "id": "c8-geo-2",
+  "number": 2,
+  "title": "Land, Soil, Water, Natural Vegetation and Wildlife Resources",
+  "introduction": "Examines Earth's five vital abiotic and biotic resources: Land, Soil, Water, Natural Vegetation, and Wildlife. Covers land-use patterns, soil profile and formation factors, soil conservation techniques (terrace farming, contour ploughing, shelterbelts), global freshwater scarcity, forest types, and government conservation initiatives including CITES.",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #00C6FF; color: #B3ECFF; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #00C6FF; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #00C6FF; padding-right: 9px; color: #B3ECFF; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #00C6FF; font-weight: 700; color: #B3ECFF; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 198, 255, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00C6FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #00C6FF !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(0, 198, 255, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00C6FF !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B3ECFF; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #B3ECFF !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #00C6FF !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(0, 198, 255, 0.15); border: 1px solid #00C6FF; color: #B3ECFF; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(0, 198, 255, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(0, 198, 255, 0.2); color: #B3ECFF; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #B3ECFF; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #B3ECFF; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #00C6FF; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Land</div><div class=\"pr s\">Land covers only about 30% of the total area of the earth's surface.</div><div class=\"pr s\">Rugged land, steep slopes, deserts and waterlogged areas have few people. Plains and river valleys are good for agriculture and have many people.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Land Degradation</div><div class=\"pr s\">Agricultural land is harmed by:</div><div class=\"li\"><span>•</span><span>Growth of towns and cities</span></div><div class=\"li\"><span>•</span><span>Deforestation</span></div><div class=\"li\"><span>•</span><span>Overuse of chemical fertilisers</span></div><div class=\"li\"><span>•</span><span>Overgrazing</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Soil Formation</div><div class=\"pr s\">It takes hundreds of years to make just one centimetre of soil. The main factors of soil formation are:</div><div class=\"li\"><span>1.</span><span>Parent rock</span></div><div class=\"li\"><span>2.</span><span>Climate (temperature and rainfall)</span></div><div class=\"li\"><span>3.</span><span>Relief</span></div><div class=\"li\"><span>4.</span><span>Organic matter <span class=\"nb\">(humus)</span></span></div><div class=\"li\"><span>5.</span><span>Time</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Soil Conservation</div><div class=\"pr s\">These methods prevent soil erosion:</div><div class=\"li\"><span>•</span><span>Mulching</span></div><div class=\"li\"><span>•</span><span>Contour barriers</span></div><div class=\"li\"><span>•</span><span>Rock dams</span></div><div class=\"li\"><span>•</span><span>Terrace farming</span></div><div class=\"li\"><span>•</span><span>Intercropping</span></div><div class=\"li\"><span>•</span><span>Contour ploughing</span></div><div class=\"li\"><span>•</span><span>Shelterbelts</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 5. Fresh Water</div><div class=\"pr s\">Fresh water is only about 2.7% of all the water on the earth. Nearly 70% of it is frozen as ice sheets and glaciers in Antarctica, Greenland and mountain regions.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 6. Natural Vegetation and Wildlife</div><div class=\"pr s\">National parks, wildlife sanctuaries and biosphere reserves protect plants and animals.</div><div class=\"pr s\"><span class=\"lb\">CITES</span> (the Convention on International Trade in Endangered Species) is an international agreement that protects endangered plants and animals.</div></div>\n</div>",
+  "htmlExercises": {
+    "exercises": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #00C6FF; color: #B3ECFF; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #00C6FF; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #00C6FF; padding-right: 9px; color: #B3ECFF; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #00C6FF; font-weight: 700; color: #B3ECFF; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 198, 255, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00C6FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #00C6FF !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(0, 198, 255, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00C6FF !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B3ECFF; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #B3ECFF !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #00C6FF !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(0, 198, 255, 0.15); border: 1px solid #00C6FF; color: #B3ECFF; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(0, 198, 255, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(0, 198, 255, 0.2); color: #B3ECFF; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #B3ECFF; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #B3ECFF; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #00C6FF; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Answer the following questions.</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Which are the two main climatic factors responsible for soil formation?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">The two main climatic factors are <span class=\"lb\">temperature</span> and <span class=\"lb\">rainfall</span>. They affect the weathering of rocks and the formation of humus.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Temperature and rainfall</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) Write any two reasons for land degradation today.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Overuse of chemical fertilisers and pesticides:</span> They harm the soil and reduce its fertility.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Deforestation:</span> Forests are cut for agriculture, towns and timber. The topsoil is then eroded by rain and wind.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Overuse of chemical fertilisers and pesticides, and deforestation</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) Why is land considered an important resource?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Land is used for many purposes, such as agriculture, forestry, mining, building houses and roads, and setting up industries.</span></div><div class=\"li\"><span>2.</span><span>It supports natural vegetation, wildlife and other living things on land.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Land is used for many purposes and supports living things.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) Name any two steps that the government has taken to conserve plants and animals.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Protected areas:</span> National parks, wildlife sanctuaries and biosphere reserves have been set up.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Awareness and laws:</span> Programmes such as <span class=\"lb\">Vanamahotsava</span> encourage the planting of trees. Laws have been made against the hunting and poaching of animals and birds.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Protected areas, and awareness programmes and laws</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) Suggest three ways to conserve water.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Planting trees:</span> Forests and other plants slow the surface runoff, so more water goes into the ground.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Rainwater harvesting:</span> Rainwater is collected and stored. It also refills the underground water.</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Careful irrigation:</span> Drip irrigation and sprinklers reduce the loss of water in dry regions.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Planting trees, rainwater harvesting and careful irrigation</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Tick the correct answer.</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Which one of the following is NOT a factor of soil formation?</div><div class=\"opt\">(a) Time</div><div class=\"opt\">(b) Soil texture</div><div class=\"opt\">(c) Organic matter</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Texture is a property of the soil that has been formed. Time and organic matter help to form soil.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(b) Soil texture</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) Which one of the following methods is most appropriate to check soil erosion on steep slopes?</div><div class=\"opt\">(a) Shelterbelts</div><div class=\"opt\">(b) Mulching</div><div class=\"opt\">(c) Terrace cultivation</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Broad flat steps <span class=\"nb\">(terraces)</span> are made on steep slopes. They reduce surface runoff and soil erosion.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(c) Terrace cultivation</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) Which one of the following is NOT in favour of the conservation of nature?</div><div class=\"opt\">(a) switch off the bulb when not in use</div><div class=\"opt\">(b) close the tap immediately after using</div><div class=\"opt\">(c) dispose poly packs after shopping</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Poly packs do not decay. They choke drains and pollute soil and water.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(c) dispose poly packs after shopping</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Match the following:</div><div class=\"tw\"><table class=\"dt l eq\" style=\"font-size:13.5px\"><tr><th>Column A</th><th>Column B</th></tr><tr><td>Land use</td><td>Prevent soil erosion</td></tr><tr><td>Humus</td><td>Narrow zone of contact between the lithosphere, hydrosphere and atmosphere</td></tr><tr><td>Rock Dams</td><td>Productive use of land</td></tr><tr><td>Biosphere</td><td>Organic matter deposited on top soil</td></tr></table></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"tw\"><table class=\"dt l eq\" style=\"font-size:13.5px\"><tr><th>Column A</th><th>Answer</th></tr><tr><td>Land use</td><td>Productive use of land</td></tr><tr><td>Humus</td><td>Organic matter deposited on top soil</td></tr><tr><td>Rock Dams</td><td>Prevent soil erosion</td></tr><tr><td>Biosphere</td><td>Narrow zone of contact between the lithosphere, hydrosphere and atmosphere</td></tr></table></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">The correct matching is given above.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">State whether the given statement is true or false. If true, give the reasons.</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Ganga–Brahmaputra plain of India is an overpopulated region.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\"><span class=\"lb\">Reason:</span> The plain has fertile alluvial soil, flat land for houses and transport, and plenty of water for agriculture. So a large number of people live here.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">True</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) Water availability per person in India is declining.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\"><span class=\"lb\">Reason:</span> The population and the towns are growing. Living standards are rising. Water sources are drying up, and rivers and lakes are polluted.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">True</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) Rows of trees planted in the coastal areas to check the wind movement are called intercropping.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">They are called <span class=\"lb\">shelterbelts</span>. In intercropping, different crops are grown in alternate rows to protect the soil from rain wash.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">False</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) Human interference and changes of climate can maintain the ecosystem.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Human interference (such as deforestation and poaching) and changes of climate disturb the ecosystem and destroy natural habitats.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">False</span></div></div></div></div>\n</div>"
   },
-  exercises: [
+  "exercises": [
     {
-      id: "exercises",
-      name: "Textbook Solutions",
-      questions: []
+      "id": "exercises",
+      "name": "Textbook Solutions",
+      "questions": []
     }
   ],
-  mcqs: [
+  "mcqs": [
     {
-      id: "c8-geo-2-mcq-1",
-      question: "What percentage of the Earth's total water is available as freshwater?",
-      options: [
+      "id": "c8-geo-2-mcq-1",
+      "question": "<div style='text-align: justify;'>What percentage of the Earth's total water is available as freshwater?</div>",
+      "options": [
         "A):   About 2.7%",
         "B):   About 10%",
         "C):   About 25%",
-        "D):   About 71%",
+        "D):   About 71%"
       ],
-      correctAnswer: "a",
-      explanation: "Freshwater accounts for only about 2.7% of Earth's total water, with nearly 70% of it locked in glaciers and ice sheets."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Freshwater accounts for only about 2.7% of Earth's total water, with nearly 70% of it locked in glaciers and ice sheets.</div>"
     },
     {
-      id: "c8-geo-2-mcq-2",
-      question: "Which soil conservation technique is best suited for steep mountainous slopes to reduce surface runoff?",
-      options: [
+      "id": "c8-geo-2-mcq-2",
+      "question": "<div style='text-align: justify;'>Which soil conservation technique is best suited for steep mountainous slopes to reduce surface runoff?</div>",
+      "options": [
         "A):   Shelterbelts",
         "B):   Terrace Farming",
         "C):   Mulching",
-        "D):   Rock Dams",
+        "D):   Rock Dams"
       ],
-      correctAnswer: "b",
-      explanation: "Terrace farming builds broad flat steps on steep slopes to reduce surface water runoff and prevent soil erosion."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Terrace farming builds broad flat steps on steep slopes to reduce surface water runoff and prevent soil erosion.</div>"
     },
     {
-      id: "c8-geo-2-mcq-3",
-      question: "Rows of trees planted in coastal and dry regions to check the velocity of wind are known as:",
-      options: [
+      "id": "c8-geo-2-mcq-3",
+      "question": "<div style='text-align: justify;'>Rows of trees planted in coastal and dry regions to check the velocity of wind are known as:</div>",
+      "options": [
         "A):   Contour Ploughing",
         "B):   Intercropping",
         "C):   Shelterbelts",
-        "D):   Mulching",
+        "D):   Mulching"
       ],
-      correctAnswer: "c",
-      explanation: "Shelterbelts are dense rows of trees planted along borders to slow down strong winds and protect topsoil."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Shelterbelts are dense rows of trees planted along borders to slow down strong winds and protect topsoil.</div>"
     },
     {
-      id: "c8-geo-2-mcq-4",
-      question: "Covering the bare ground between plants with a layer of organic matter like straw to retain moisture is called:",
-      options: [
+      "id": "c8-geo-2-mcq-4",
+      "question": "<div style='text-align: justify;'>Covering the bare ground between plants with a layer of organic matter like straw to retain moisture is called:</div>",
+      "options": [
         "A):   Rock Dam",
         "B):   Contour Barrier",
         "C):   Terrace Farming",
-        "D):   Mulching",
+        "D):   Mulching"
       ],
-      correctAnswer: "d",
-      explanation: "Mulching helps retain soil moisture by covering bare soil with organic material like dried grass or straw."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Mulching helps retain soil moisture by covering bare soil with organic material like dried grass or straw.</div>"
     },
     {
-      id: "c8-geo-2-mcq-5",
-      question: "What is the dark, organic substance in topsoil formed by the decomposition of dead leaves and organisms called?",
-      options: [
+      "id": "c8-geo-2-mcq-5",
+      "question": "<div style='text-align: justify;'>What is the dark, organic substance in topsoil formed by the decomposition of dead leaves and organisms called?</div>",
+      "options": [
         "A):   Humus",
         "B):   Silt",
         "C):   Clay",
-        "D):   Bedrock",
+        "D):   Bedrock"
       ],
-      correctAnswer: "a",
-      explanation: "Humus is the rich organic component of soil formed by decaying plants and animals, providing fertility."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Humus is the rich organic component of soil formed by decaying plants and animals, providing fertility.</div>"
     },
     {
-      id: "c8-geo-2-mcq-6",
-      question: "Which international treaty protects endangered wildlife by regulating international trade in wild specimens?",
-      options: [
+      "id": "c8-geo-2-mcq-6",
+      "question": "<div style='text-align: justify;'>Which international treaty protects endangered wildlife by regulating international trade in wild specimens?</div>",
+      "options": [
         "A):   UNESCO",
         "B):   CITES",
         "C):   UNICEF",
-        "D):   WTO",
+        "D):   WTO"
       ],
-      correctAnswer: "b",
-      explanation: "CITES (Convention on International Trade in Endangered Species) bans and regulates international commercial trade in endangered species."
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>CITES (Convention on International Trade in Endangered Species) bans and regulates international commercial trade in endangered species.</div>"
     },
     {
-      id: "c8-geo-2-mcq-7",
-      question: "Roughly ninety percent of the world's human population lives on what percentage of Earth's total land area?",
-      options: [
+      "id": "c8-geo-2-mcq-7",
+      "question": "<div style='text-align: justify;'>Roughly ninety percent of the world's human population lives on what percentage of Earth's total land area?</div>",
+      "options": [
         "A):   10%",
         "B):   50%",
         "C):   30%",
-        "D):   70%",
+        "D):   70%"
       ],
-      correctAnswer: "c",
-      explanation: "Ninety percent of the world's population occupies only 30% of the land area, while the remaining 70% is uninhabited or sparsely populated."
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Ninety percent of the world's population occupies only 30% of the land area, while the remaining 70% is uninhabited or sparsely populated.</div>"
     },
     {
-      id: "c8-geo-2-mcq-8",
-      question: "In dry regions with very high evaporation rates, which modern irrigation method is most effective?",
-      options: [
+      "id": "c8-geo-2-mcq-8",
+      "question": "<div style='text-align: justify;'>In dry regions with very high evaporation rates, which modern irrigation method is most effective?</div>",
+      "options": [
         "A):   Canal flooding",
         "B):   Overhead sprinklers",
         "C):   Furrow flooding",
-        "D):   Drip or trickle irrigation",
+        "D):   Drip or trickle irrigation"
       ],
-      correctAnswer: "d",
-      explanation: "Drip or trickle irrigation delivers water drop-by-drop right at the roots, minimizing evaporation loss in arid areas."
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Drip or trickle irrigation delivers water drop-by-drop right at the roots, minimising evaporation loss in arid areas.</div>"
     },
     {
-      id: "c8-geo-2-mcq-9",
-      question: "The mass movement of rock, debris, or earth down a slope under the influence of gravity is called a:",
-      options: [
+      "id": "c8-geo-2-mcq-9",
+      "question": "<div style='text-align: justify;'>The mass movement of rock, debris, or earth down a slope under the influence of gravity is called a:</div>",
+      "options": [
         "A):   Landslide",
         "B):   Tsunami",
         "C):   Cyclone",
-        "D):   Tornado",
+        "D):   Tornado"
       ],
-      correctAnswer: "a",
-      explanation: "Landslides are defined as the rapid mass movement of rock, earth, or debris down a slope, often triggered by heavy rains."
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Landslides are defined as the rapid mass movement of rock, earth, or debris down a slope, often triggered by heavy rains.</div>"
     },
     {
-      id: "c8-geo-2-mcq-10",
-      question: "Collecting and channeling rainwater from rooftops into underground tanks for storage and recharge is known as:",
-      options: [
+      "id": "c8-geo-2-mcq-10",
+      "question": "<div style='text-align: justify;'>Collecting and channelling rainwater from rooftops into underground tanks for storage and recharge is known as:</div>",
+      "options": [
         "A):   Desalination",
         "B):   Rainwater Harvesting",
         "C):   Cloud Seeding",
-        "D):   Terracing",
+        "D):   Terracing"
       ],
-      correctAnswer: "b",
-      explanation: "Rainwater harvesting is the process of collecting rainwater from rooftops to replenish depleted underground water tables."
-    },
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Rainwater harvesting is the process of collecting rainwater from rooftops to replenish depleted underground water tables.</div>"
+    }
   ],
-  summary: []
+  "summary": []
 };
