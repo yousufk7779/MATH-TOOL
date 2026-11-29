@@ -1,595 +1,190 @@
 import { ChapterContent } from "../types";
 
 export const c7Math1: ChapterContent = {
-  id: "c7-math-1",
-  number: 1,
-  title: "Integers",
-  isHtmlView: true,
-  introduction:
-    "We have already learnt about whole numbers and integers in Class VI. We know that integers form a bigger collection of numbers which contains whole numbers and negative numbers.",
-  definitions: [
+  "id": "c7-math-1",
+  "number": 1,
+  "title": "Integers",
+  "isHtmlView": true,
+  "introduction": "We have already learnt about whole numbers and integers in Class VI. We know that integers form a bigger collection of numbers which contains whole numbers and negative numbers.",
+  "definitions": [
     {
-      term: "Integers",
-      description: "A collection of positive numbers, negative numbers, and zero. Examples: ..., -3, -2, -1, 0, 1, 2, 3, ...",
+      "term": "Integers",
+      "description": "A collection of positive numbers, negative numbers, and zero. Examples: ..., −3, −2, −1, 0, 1, 2, 3, ..."
     },
     {
-      term: "Additive Inverse",
-      description: "The negative of an integer 'a' is '-a' such that a + (-a) = 0.",
-    },
+      "term": "Additive Inverse",
+      "description": "The negative of an integer 'a' is '-a' such that a + (−a) = 0."
+    }
   ],
-  keyPoints: [
+  "keyPoints": [
     "Integers include positive numbers, negative numbers, and zero.",
     "On a number line, positive integers lie to the right of zero and negative integers lie to the left.",
     "When adding a positive integer, move to the right. When adding a negative integer, move to the left.",
     "Product or quotient of two integers with the same sign is positive.",
-    "Product or quotient of two integers with different signs is negative.",
+    "Product or quotient of two integers with different signs is negative."
   ],
-  formulas: [
-    { name: "Additive Inverse", formula: "a + (-a) = 0" },
-    { name: "Distributive Property", formula: "a \\times (b + c) = (a \\times b) + (a \\times c)" },
-    { name: "Commutative Property", formula: "a + b = b + a \\text{ and } a \\times b = b \\times a" },
-    { name: "Associative Property", formula: "(a + b) + c = a + (b + c) \\text{ and } (a \\times b) \\times c = a \\times (b \\times c)" },
+  "formulas": [
+    {
+      "name": "Additive Inverse",
+      "formula": "a + (−a) = 0"
+    },
+    {
+      "name": "Distributive Property",
+      "formula": "a × (b + c) = (a × b) + (a × c)"
+    },
+    {
+      "name": "Commutative Property",
+      "formula": "a + b = b + a and a × b = b × a"
+    },
+    {
+      "name": "Associative Property",
+      "formula": "(a + b) + c = a + (b + c) and (a × b) × c = a × (b × c)"
+    }
   ],
-  crux: [],
-  exercises: [
-    { id: "ex1-1", name: "Exercise 1.1", questions: [] },
-    { id: "ex1-2", name: "Exercise 1.2", questions: [] },
-    { id: "ex1-3", name: "Exercise 1.3", questions: [] },
+  "crux": [],
+  "exercises": [
+    {
+      "id": "ex1-1",
+      "name": "Exercise 1.1",
+      "questions": []
+    },
+    {
+      "id": "ex1-2",
+      "name": "Exercise 1.2",
+      "questions": []
+    },
+    {
+      "id": "ex1-3",
+      "name": "Exercise 1.3",
+      "questions": []
+    }
   ],
-  htmlOverview: `
-        <style>
-            .overview-container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .section-title { color: #FF9800; font-size: 1.4em; font-weight: bold; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; }
-            .content-text { line-height: 1.8; font-size: 1.05em; color: #E0E0E0; text-align: justify; }
-            .point-box { background: rgba(255, 152, 0, 0.05); border-left: 4px solid #FF9800; padding: 15px; margin-top: 20px; border-radius: 0 12px 12px 0; }
-            .point-item { margin-bottom: 10px; list-style: none; display: flex; align-items: flex-start; text-align: justify; }
-            .point-item::before { content: '•'; color: #FF9800; font-weight: bold; margin-right: 10px; font-size: 1.2em; }
-        </style>
-        <div class="overview-container">
-            <div class="section-title">Chapter Overview: Integers</div>
-            <p class="content-text">In this chapter, we explore integers, their representation on a number line, basic arithmetic operations (addition, subtraction, multiplication, division), and their algebraic properties.</p>
-            <div class="point-box">
-                <div class="point-item">Integers: Positive whole numbers, negative whole numbers, and zero.</div>
-                <div class="point-item">Sign Rules for Multiplication & Division: Same signs give positive (+), opposite signs give negative (-).</div>
-                <div class="point-item">Properties: Closure, Commutative, Associative, and Distributive properties of integers.</div>
-            </div>
-        </div>
-    `,
-  htmlExercises: {
-    "ex1-1": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #FF9800; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #FF9800; font-weight: bold; border-bottom: 1px solid rgba(255,255,255,0.05); line-height: 1.6; text-align: justify; }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; word-break: break-word; overflow-wrap: break-word; }
-            .ans-highlight { color: #FFB74D; font-weight: bold; }
-            .step-label { color: #FFB74D; font-weight: bold; margin-right: 5px; }
-            .sol-body b, .subpart-title { color: #FF9800; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. Write down a pair of integers whose:</div>
-                <div class="sol-body">
-                    <div class="sol-step" style="margin-top: 5px;"><b style="color:#FF9800;">(a) sum is -7</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let us take integers -4 and -3.</div>
-                    <div class="sol-step">Sum = (-4) + (-3) = -4 - 3 = -7</div>
-                    <div class="sol-step"><span class="ans-highlight">Pair of integers: (-4, -3) or (-5, -2)</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(b) the difference is -10</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let us take integers -25 and -15.</div>
-                    <div class="sol-step">Difference = (-25) - (-15) = -25 + 15 = -10</div>
-                    <div class="sol-step"><span class="ans-highlight">Pair of integers: (-25, -15) or (-20, -10)</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(c) sum is 0</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let us take integers 4 and -4.</div>
-                    <div class="sol-step">Sum = 4 + (-4) = 4 - 4 = 0</div>
-                    <div class="sol-step"><span class="ans-highlight">Pair of integers: (4, -4) or (5, -5)</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="sol-card">
-                <div class="question-header">2. Answer the following:</div>
-                <div class="sol-body">
-                    <div class="sol-step" style="margin-top: 5px;"><b style="color:#FF9800;">(a) Write a pair of negative integers whose difference gives 8</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let us take negative integers -5 and -13.</div>
-                    <div class="sol-step">Difference = (-5) - (-13) = -5 + 13 = 8</div>
-                    <div class="sol-step"><span class="ans-highlight">Pair of negative integers: (-5, -13)</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(b) Write a negative integer and a positive integer whose sum is -5</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let us take negative integer -25 and positive integer 20.</div>
-                    <div class="sol-step">Sum = (-25) + 20 = -5</div>
-                    <div class="sol-step"><span class="ans-highlight">Negative integer = -25, Positive integer = 20</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(c) Write a negative integer and a positive integer whose difference is -3</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let us take negative integer -2 and positive integer 1.</div>
-                    <div class="sol-step">Difference = (-2) - (1) = -2 - 1 = -3</div>
-                    <div class="sol-step"><span class="ans-highlight">Negative integer = -2, Positive integer = 1</span></div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. In a Mathematics quiz, team A scored -40, 10, 0 and team B scored 10, 0, -40 in three successive rounds. Which team scored more? Can we say that we can add integers in any order?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Total score of Team A = (-40) + 10 + 0 = -30</div>
-                    <div class="sol-step">Total score of Team B = 10 + 0 + (-40) = 10 - 40 = -30</div>
-                    <div class="sol-step">Since both scores are equal (-30), <span class="ans-highlight">both teams scored equal marks.</span></div>
-                    <div class="sol-step"><span class="ans-highlight">Yes, we can say that we can add integers in any order (Commutative Property of Addition).</span></div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. Fill in the blanks to make the following statements true:</div>
-                <div class="sol-body">
-                    <div class="sol-step" style="margin-top: 5px;"><b style="color:#FF9800;">(i) (-5) + (-8) = (-8) + (.......)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">By Commutative Property of Addition: a + b = b + a</div>
-                    <div class="sol-step">Here, a = -5 and b = -8</div>
-                    <div class="sol-step"><span class="ans-highlight">Missing value = -5</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(ii) -53 + ....... = -53</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">By Additive Identity Property: a + 0 = a</div>
-                    <div class="sol-step"><span class="ans-highlight">Missing value = 0</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(iii) 17 + ....... = 0</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">By Additive Inverse Property: a + (-a) = 0</div>
-                    <div class="sol-step">17 + (-17) = 0</div>
-                    <div class="sol-step"><span class="ans-highlight">Missing value = -17</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(iv) [13 + (-12)] + (......) = 13 + [(-12) + (-7)]</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">By Associative Property of Addition: (a + b) + c = a + (b + c)</div>
-                    <div class="sol-step">Here, a = 13, b = -12, c = -7</div>
-                    <div class="sol-step"><span class="ans-highlight">Missing value = -7</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(v) (-4) + [15 + (-3)] = [-4 + 15] + .......</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">By Associative Property of Addition: a + (b + c) = (a + b) + c</div>
-                    <div class="sol-step">Here, a = -4, b = 15, c = -3</div>
-                    <div class="sol-step"><span class="ans-highlight">Missing value = -3</span></div>
-                </div>
-            </div>
-        </div>
-    `,
-    "ex1-2": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #FF9800; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #FF9800; font-weight: bold; border-bottom: 1px solid rgba(255,255,255,0.05); line-height: 1.6; text-align: justify; }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; word-break: break-word; overflow-wrap: break-word; }
-            .ans-highlight { color: #FFB74D; font-weight: bold; }
-            .step-label { color: #FFB74D; font-weight: bold; margin-right: 5px; }
-            .sol-body b, .subpart-title { color: #FF9800; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. Find each of the following products:</div>
-                <div class="sol-body">
-                    <div class="sol-step" style="margin-top: 5px;"><b style="color:#FF9800;">(a) 3 × (-1)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">3 × (-1) = -(3 × 1) = <span class="ans-highlight">-3</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(b) (-1) × 225</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">(-1) × 225 = -(1 × 225) = <span class="ans-highlight">-225</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(c) (-21) × (-30)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">(-21) × (-30) = +(21 × 30) = <span class="ans-highlight">630</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(d) (-316) × (-1)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">(-316) × (-1) = +(316 × 1) = <span class="ans-highlight">316</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(e) (-15) × 0 × (-18)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Any number multiplied by 0 gives 0.</div>
-                    <div class="sol-step"><span class="ans-highlight">Product = 0</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(f) (-12) × (-11) × (10)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= [(-12) × (-11)] × 10</div>
-                    <div class="sol-step">= 132 × 10</div>
-                    <div class="sol-step"><span class="ans-highlight">= 1320</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(g) 9 × (-3) × (-6)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 9 × [(-3) × (-6)]</div>
-                    <div class="sol-step">= 9 × 18</div>
-                    <div class="sol-step"><span class="ans-highlight">= 162</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(h) (-18) × (-5) × (-4)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= [(-18) × (-5)] × (-4)</div>
-                    <div class="sol-step">= 90 × (-4)</div>
-                    <div class="sol-step"><span class="ans-highlight">= -360</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(i) (-1) × (-2) × (-3) × 4</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= [(-1) × (-2)] × [(-3) × 4]</div>
-                    <div class="sol-step">= 2 × (-12)</div>
-                    <div class="sol-step"><span class="ans-highlight">= -24</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(j) (-3) × (-6) × (-2) × (-1)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= [(-3) × (-6)] × [(-2) × (-1)]</div>
-                    <div class="sol-step">= 18 × 2</div>
-                    <div class="sol-step"><span class="ans-highlight">= 36</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="sol-card">
-                <div class="question-header">2. Verify the following:</div>
-                <div class="sol-body">
-                    <div class="sol-step" style="margin-top: 5px;"><b style="color:#FF9800;">(a) 18 × [7 + (-3)] = [18 × 7] + [18 × (-3)]</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">LHS = 18 × [7 - 3] = 18 × 4 = 72</div>
-                    <div class="sol-step">RHS = [18 × 7] + [18 × (-3)] = 126 + (-54) = 126 - 54 = 72</div>
-                    <div class="sol-step"><span class="ans-highlight">LHS = RHS = 72. Hence verified.</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(b) (-21) × [(-4) + (-6)] = [(-21) × (-4)] + [(-21) × (-6)]</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">LHS = (-21) × [-4 - 6] = (-21) × (-10) = 210</div>
-                    <div class="sol-step">RHS = [(-21) × (-4)] + [(-21) × (-6)] = 84 + 126 = 210</div>
-                    <div class="sol-step"><span class="ans-highlight">LHS = RHS = 210. Hence verified.</span></div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. Answer the following:</div>
-                <div class="sol-body">
-                    <div class="sol-step" style="margin-top: 5px;"><b style="color:#FF9800;">(i) For any integer a, what is (-1) × a equal to?</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">(-1) × a = -a</div>
-                    <div class="sol-step"><span class="ans-highlight">When multiplied by -1, we get the additive inverse of integer a, i.e., -a.</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(ii) Determine the integer whose product with (-1) is:</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">• (a) -22: Let integer be x. x × (-1) = -22 ➔ <span class="ans-highlight">x = 22</span></div>
-                    <div class="sol-step">• (b) 37: Let integer be x. x × (-1) = 37 ➔ <span class="ans-highlight">x = -37</span></div>
-                    <div class="sol-step">• (c) 0: Let integer be x. x × (-1) = 0 ➔ <span class="ans-highlight">x = 0</span></div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. Find the integer whose product with (-1) is:</div>
-                <div class="sol-body">
-                    <div class="sol-step" style="margin-top: 5px;"><b style="color:#FF9800;">(a) -12</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let the required integer be x.</div>
-                    <div class="sol-step">x × (-1) = -12</div>
-                    <div class="sol-step">-x = -12</div>
-                    <div class="sol-step"><span class="ans-highlight">x = 12</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(b) 0</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let the required integer be x.</div>
-                    <div class="sol-step">x × (-1) = 0</div>
-                    <div class="sol-step"><span class="ans-highlight">x = 0</span> (Since 0 multiplied by any number is 0)</div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(c) 131</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Let the required integer be x.</div>
-                    <div class="sol-step">x × (-1) = 131</div>
-                    <div class="sol-step">-x = 131</div>
-                    <div class="sol-step"><span class="ans-highlight">x = -131</span></div>
-                </div>
-            </div>
-        </div>
-    `,
-    "ex1-3": `
-        <style>
-            .container { padding: 15px; color: #fff; font-family: 'Inter', sans-serif; background: #121212; }
-            .sol-card { background: #1E1E2E; border-radius: 12px; border-left: 5px solid #FF9800; margin-bottom: 25px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-            .question-header { padding: 15px; color: #FF9800; font-weight: bold; border-bottom: 1px solid rgba(255,255,255,0.05); line-height: 1.6; text-align: justify; }
-            .sol-body { padding: 18px; line-height: 1.8; text-align: justify; }
-            .sol-step { margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 6px; text-align: justify; word-break: break-word; overflow-wrap: break-word; }
-            .ans-highlight { color: #FFB74D; font-weight: bold; }
-            .step-label { color: #FFB74D; font-weight: bold; margin-right: 5px; }
-            .sol-body b, .subpart-title { color: #FF9800; }
-        </style>
-        <div class="container">
-            <!-- Question 1 -->
-            <div class="sol-card">
-                <div class="question-header">1. Evaluate each of following:</div>
-                <div class="sol-body">
-                    <div class="sol-step" style="margin-top: 5px;"><b style="color:#FF9800;">(a) (-30) ÷ 10</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">(-30) ÷ 10 = -(30 / 10) = <span class="ans-highlight">-3</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(b) 25 ÷ (-5)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">25 ÷ (-5) = -(25 / 5) = <span class="ans-highlight">-5</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(c) (-36) ÷ (-9)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">(-36) ÷ (-9) = +(36 / 9) = <span class="ans-highlight">4</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(d) (-49) ÷ (49)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">(-49) ÷ 49 = -(49 / 49) = <span class="ans-highlight">-1</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(e) 13 ÷ [(-2) + (-11)]</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= 13 ÷ [-2 - 11]</div>
-                    <div class="sol-step">= 13 ÷ [-13]</div>
-                    <div class="sol-step"><span class="ans-highlight">= -1</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(f) 0 ÷ (-13)</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Zero divided by any non-zero integer is 0.</div>
-                    <div class="sol-step"><span class="ans-highlight">= 0</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(g) (-32) ÷ [(-15) + (13)]</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">= (-32) ÷ [-15 + 13]</div>
-                    <div class="sol-step">= (-32) ÷ [-2]</div>
-                    <div class="sol-step"><span class="ans-highlight">= 16</span></div>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="sol-card">
-                <div class="question-header">2. Verify that a ÷ (b + c) ≠ (a ÷ b) + (a ÷ c) for each of the following values of a, b and c.</div>
-                <div class="sol-body">
-                    <div class="sol-step" style="margin-top: 5px;"><b style="color:#FF9800;">(a) a = 12, b = -6, c = 4</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">LHS = a ÷ (b + c) = 12 ÷ (-6 + 4) = 12 ÷ (-2) = -6</div>
-                    <div class="sol-step">RHS = (a ÷ b) + (a ÷ c) = (12 ÷ -6) + (12 ÷ 4) = -2 + 3 = 1</div>
-                    <div class="sol-step">Since -6 ≠ 1, LHS ≠ RHS.</div>
-                    <div class="sol-step"><span class="ans-highlight">Hence verified that a ÷ (b + c) ≠ (a ÷ b) + (a ÷ c).</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(b) a = (-10), b = 1, c = 1</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">LHS = a ÷ (b + c) = (-10) ÷ (1 + 1) = (-10) ÷ 2 = -5</div>
-                    <div class="sol-step">RHS = (a ÷ b) + (a ÷ c) = ((-10) ÷ 1) + ((-10) ÷ 1) = -10 + (-10) = -20</div>
-                    <div class="sol-step">Since -5 ≠ -20, LHS ≠ RHS.</div>
-                    <div class="sol-step"><span class="ans-highlight">Hence verified that a ÷ (b + c) ≠ (a ÷ b) + (a ÷ c).</span></div>
-                </div>
-            </div>
-
-            <!-- Question 3 -->
-            <div class="sol-card">
-                <div class="question-header">3. Fill in the blank:</div>
-                <div class="sol-body">
-                    <div class="sol-step" style="margin-top: 5px;"><b style="color:#FF9800;">(a) 369 ÷ ( ) = 369</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">369 / 369 = <span class="ans-highlight">1</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(b) (-65) ÷ ( ) = 13</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">(-65) / 13 = <span class="ans-highlight">-5</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(c) -91 ÷ ( ) = -7</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">(-91) / (-7) = <span class="ans-highlight">13</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(d) -84 ÷ ( ) = 1</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">(-84) / 1 = <span class="ans-highlight">-84</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(e) 64 ÷ ( ) = -16</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">64 / (-16) = <span class="ans-highlight">-4</span></div>
-                </div>
-            </div>
-
-            <!-- Question 4 -->
-            <div class="sol-card">
-                <div class="question-header">4. Write five pairs of integers (a, b) such that a ÷ b = -3. One such pair is (6, -2) because 6 ÷ -2 = -3.</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Five such pairs of integers are:</div>
-                    <div class="sol-step">• Pair 1: <span class="ans-highlight">(15, -5)</span> because 15 ÷ (-5) = -3</div>
-                    <div class="sol-step">• Pair 2: <span class="ans-highlight">(-15, 5)</span> because (-15) ÷ 5 = -3</div>
-                    <div class="sol-step">• Pair 3: <span class="ans-highlight">(18, -6)</span> because 18 ÷ (-6) = -3</div>
-                    <div class="sol-step">• Pair 4: <span class="ans-highlight">(-18, 6)</span> because (-18) ÷ 6 = -3</div>
-                    <div class="sol-step">• Pair 5: <span class="ans-highlight">(21, -7)</span> because 21 ÷ (-7) = -3</div>
-                </div>
-            </div>
-
-            <!-- Question 5 -->
-            <div class="sol-card">
-                <div class="question-header">5. The temperature at 12 noon was 10°C above zero. If it decreases at the rate of 2°C per hour until midnight, at what time would the temperature be 8°C below zero? What would be the temperature at mid-night?</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Temperature at 12 noon = +10°C</div>
-                    <div class="sol-step">Target temperature (8°C below zero) = -8°C</div>
-                    <div class="sol-step">Total temperature decrease required = 10°C - (-8°C) = 18°C</div>
-                    <div class="sol-step">Rate of temperature decrease = 2°C per hour</div>
-                    <div class="sol-step">Time taken = 18 / 2 = 9 hours</div>
-                    <div class="sol-step">Time = 12 noon + 9 hours = 9:00 PM</div>
-                    <div class="sol-step"><span class="ans-highlight">At 9 PM, the temperature will be 8°C below zero.</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">Temperature at midnight (12 AM):</b></div>
-                    <div class="sol-step">Time from 12 noon to midnight = 12 hours</div>
-                    <div class="sol-step">Total temperature decrease in 12 hours = 12 × 2°C = 24°C</div>
-                    <div class="sol-step">Temperature at midnight = 10°C - 24°C</div>
-                    <div class="sol-step"><span class="ans-highlight">Temperature at midnight = -14°C</span></div>
-                </div>
-            </div>
-
-            <!-- Question 6 -->
-            <div class="sol-card">
-                <div class="question-header">6. In a class test (+3) marks are given for every correct answer and (-2) marks given for every incorrect answer and no marks for not attempting any question.</div>
-                <div class="sol-body">
-                    <div class="sol-step" style="margin-top: 5px;"><b style="color:#FF9800;">(i) Suraiya scored 20 marks. If she has got 12 correct answers, how many questions has she attempted incorrectly?</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Marks for 12 correct answers = 12 × 3 = 36</div>
-                    <div class="sol-step">Suraiya's total score = 20</div>
-                    <div class="sol-step">Marks for incorrect answers = Total score - Correct marks</div>
-                    <div class="sol-step">= 20 - 36 = -16</div>
-                    <div class="sol-step">Marks for 1 incorrect answer = -2</div>
-                    <div class="sol-step">Number of incorrect questions = (-16) / (-2)</div>
-                    <div class="sol-step"><span class="ans-highlight">Number of incorrect questions = 8 questions</span></div>
-
-                    <div class="sol-step" style="margin-top: 15px;"><b style="color:#FF9800;">(ii) Raziya scores - 5 marks in this test, though she has got 7 correct answers. How many questions has she attempted incorrectly?</b></div>
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Marks for 7 correct answers = 7 × 3 = 21</div>
-                    <div class="sol-step">Raziya's total score = -5</div>
-                    <div class="sol-step">Marks for incorrect answers = Total score - Correct marks</div>
-                    <div class="sol-step">= -5 - 21 = -26</div>
-                    <div class="sol-step">Number of incorrect questions = (-26) / (-2)</div>
-                    <div class="sol-step"><span class="ans-highlight">Number of incorrect questions = 13 questions</span></div>
-                </div>
-            </div>
-
-            <!-- Question 7 -->
-            <div class="sol-card">
-                <div class="question-header">7. An elevator descends into a mine shaft at the rate of 6 m/min. If the descent starts from 10 m above the ground level, how long will it take to reach - 350 m.</div>
-                <div class="sol-body">
-                    <div class="sol-step">Solution:-</div>
-                    <div class="sol-step">Initial position of elevator = +10 m</div>
-                    <div class="sol-step">Final position of elevator = -350 m</div>
-                    <div class="sol-step">Total distance to descend = 10 m - (-350 m) = 10 + 350 = 360 m</div>
-                    <div class="sol-step">Speed of elevator = 6 m/min</div>
-                    <div class="sol-step">Time taken = Distance / Speed</div>
-                    <div class="sol-step">= 360 / 6</div>
-                    <div class="sol-step">= 60 minutes</div>
-                    <div class="sol-step"><span class="ans-highlight">Time taken = 1 hour (or 60 minutes)</span></div>
-                </div>
-            </div>
-        </div>
-    `,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FF9800; color: #FFDDB0; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FF9800; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FF9800; padding-right: 9px; color: #FFDDB0; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FF9800; font-weight: 700; color: #FFDDB0; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 152, 0, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF9800; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FF9800 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 152, 0, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF9800 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFDDB0; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFDDB0 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FF9800 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 152, 0, 0.15); border: 1px solid #FF9800; color: #FFDDB0; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 152, 0, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 152, 0, 0.2); color: #FFDDB0; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFDDB0; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFDDB0; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FF9800; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Integers</div><div class=\"th\">Whole numbers and negative numbers together are called <span class=\"lb\">integers</span>.</div><div class=\"th m\">..., −3, −2, −1, 0, 1, 2, 3, ...</div><div class=\"th\">Positive integers lie to the <span class=\"lb\">right</span> of 0 on a number line. Negative integers lie to the <span class=\"lb\">left</span> of 0.</div><div class=\"th\">Zero is neither positive nor negative.</div><div class=\"sec\">Moving on a number line</div><div class=\"li\"><span>•</span><span>To add a positive integer, move to the right.</span></div><div class=\"li\"><span>•</span><span>To add a negative integer, move to the left.</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Additive Inverse</div><div class=\"th\">The additive inverse of an integer a is −a.</div><div><span class=\"prop-chip\">a + <span class=\"nb\">(−a)</span> = 0</span></div><div class=\"th m\"><span class=\"lb\">Example:</span> 5 + <span class=\"nb\">(−5)</span> = 0</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Sign Rules</div><div class=\"sec\">Same signs</div><div class=\"th\">The product or quotient of two integers with the <span class=\"lb\">same sign</span> is <span class=\"lb\">positive</span>.</div><div class=\"th m\"><span class=\"nb\">(−4)</span> × <span class=\"nb\">(−3)</span> = 12</div><div class=\"th m\"><span class=\"nb\">(−12)</span> ÷ <span class=\"nb\">(−3)</span> = 4</div><div class=\"sec\">Different signs</div><div class=\"th\">The product or quotient of two integers with <span class=\"lb\">different signs</span> is <span class=\"lb\">negative</span>.</div><div class=\"th m\">4 × <span class=\"nb\">(−3)</span> = −12</div><div class=\"th m\"><span class=\"nb\">(−12)</span> ÷ 3 = −4</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Properties of Integers</div><div class=\"sec\">Closure</div><div class=\"th\">The sum, difference and product of two integers are integers.</div><div class=\"sec\">Commutative Property</div><div><span class=\"prop-chip\">a + b = b + a</span><span class=\"prop-chip\">a × b = b × a</span></div><div class=\"sec\">Associative Property</div><div><span class=\"prop-chip\"><span class=\"nb\">(a + b)</span> + c = a + <span class=\"nb\">(b + c)</span></span></div><div><span class=\"prop-chip\"><span class=\"nb\">(a × b)</span> × c = a × <span class=\"nb\">(b × c)</span></span></div><div class=\"sec\">Distributive Property</div><div><span class=\"prop-chip\">a × <span class=\"nb\">(b + c)</span> = <span class=\"nb\">(a × b)</span> + <span class=\"nb\">(a × c)</span></span></div><div class=\"sec\">Identity</div><div><span class=\"prop-chip\">a + 0 = a</span><span class=\"prop-chip\">a × 1 = a</span></div><div class=\"sec\">Product with 0</div><div><span class=\"prop-chip\">a × 0 = 0</span></div></div>\n</div>",
+  "htmlExercises": {
+    "ex1-1": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FF9800; color: #FFDDB0; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FF9800; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FF9800; padding-right: 9px; color: #FFDDB0; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FF9800; font-weight: 700; color: #FFDDB0; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 152, 0, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF9800; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FF9800 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 152, 0, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF9800 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFDDB0; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFDDB0 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FF9800 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 152, 0, 0.15); border: 1px solid #FF9800; color: #FFDDB0; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 152, 0, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 152, 0, 0.2); color: #FFDDB0; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFDDB0; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFDDB0; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FF9800; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Write down a pair of integers whose:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) sum is −7</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let us take the integers −4 and −3.</div><div>Sum = <span class=\"nb\">(−4)</span> + <span class=\"nb\">(−3)</span></div><div>= −4 − 3</div><div>= −7</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−4 and −3</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) the difference is −10</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let us take the integers −25 and −15.</div><div>Difference = <span class=\"nb\">(−25)</span> − <span class=\"nb\">(−15)</span></div><div>= −25 + 15</div><div>= −10</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−25 and −15</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) sum is 0</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let us take the integers 4 and −4.</div><div>Sum = 4 + <span class=\"nb\">(−4)</span></div><div>= 4 − 4</div><div>= 0</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">4 and −4</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Answer the following:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) Write a pair of negative integers whose difference gives 8</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let us take the negative integers −5 and −13.</div><div>Difference = <span class=\"nb\">(−5)</span> − <span class=\"nb\">(−13)</span></div><div>= −5 + 13</div><div>= 8</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−5 and −13</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) Write a negative integer and a positive integer whose sum is −5</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let us take the negative integer −25 and the positive integer 20.</div><div>Sum = <span class=\"nb\">(−25)</span> + 20</div><div>= −5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−25 and 20</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) Write a negative integer and a positive integer whose difference is −3</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let us take the negative integer −2 and the positive integer 1.</div><div>Difference = <span class=\"nb\">(−2)</span> − 1</div><div>= −2 − 1</div><div>= −3</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−2 and 1</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">In a Mathematics quiz, team A scored −40, 10, 0 and team B scored 10, 0, −40 in three successive rounds. Which team scored more? Can we say that we can add integers in any order?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Team A</div><div>Total score = <span class=\"nb\">(−40)</span> + 10 + 0</div><div>= −30</div><div class=\"sec\">Team B</div><div>Total score = 10 + 0 + <span class=\"nb\">(−40)</span></div><div>= 10 − 40</div><div>= −30</div><div class=\"why\">Both scores are equal <span class=\"nb\">(−30).</span></div><div>Yes, we can add integers in any order. This is the <span class=\"lb\">commutative property</span> of addition.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Both teams scored equally. Yes, integers can be added in any order.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Fill in the blanks to make the following statements true:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) <span class=\"nb\">(−5)</span> + <span class=\"nb\">(−8)</span> = <span class=\"nb\">(−8)</span> + <span class=\"nb\">(________)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">By the commutative property of addition, a + b = b + a.</div><div>Here, a = −5 and b = −8</div><div><span class=\"nb\">(−5)</span> + <span class=\"nb\">(−8)</span> = <span class=\"nb\">(−8)</span> + <span class=\"nb\">(−5)</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−5</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) −53 + ________ = −53</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">By the additive identity, a + 0 = a.</div><div>−53 + 0 = −53</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) 17 + ________ = 0</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">By the additive inverse, a + <span class=\"nb\">(−a)</span> = 0.</div><div>17 + <span class=\"nb\">(−17)</span> = 0</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−17</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) [13 + <span class=\"nb\">(−12)</span>] + <span class=\"nb\">(________)</span> = 13 + [<span class=\"nb\">(−12)</span> + <span class=\"nb\">(−7)</span>]</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">By the associative property of addition, <span class=\"nb\">(a + b)</span> + c = a + <span class=\"nb\">(b + c).</span></div><div>Here, a = 13, b = −12 and c = −7</div><div>[13 + <span class=\"nb\">(−12)</span>] + <span class=\"nb\">(−7)</span> = 13 + [<span class=\"nb\">(−12)</span> + <span class=\"nb\">(−7)</span>]</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−7</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) <span class=\"nb\">(−4)</span> + [15 + <span class=\"nb\">(−3)</span>] = [−4 + 15] + ________</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">By the associative property of addition, a + <span class=\"nb\">(b + c)</span> = <span class=\"nb\">(a + b)</span> + c.</div><div>Here, a = −4, b = 15 and c = −3</div><div><span class=\"nb\">(−4)</span> + [15 + <span class=\"nb\">(−3)</span>] = [−4 + 15] + <span class=\"nb\">(−3)</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−3</span></div></div></div></div>\n</div>",
+    "ex1-2": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FF9800; color: #FFDDB0; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FF9800; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FF9800; padding-right: 9px; color: #FFDDB0; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FF9800; font-weight: 700; color: #FFDDB0; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 152, 0, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF9800; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FF9800 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 152, 0, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF9800 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFDDB0; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFDDB0 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FF9800 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 152, 0, 0.15); border: 1px solid #FF9800; color: #FFDDB0; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 152, 0, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 152, 0, 0.2); color: #FFDDB0; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFDDB0; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFDDB0; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FF9800; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Find each of the following products:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) 3 × <span class=\"nb\">(−1)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The signs are different, so the product is negative.</div><div>3 × <span class=\"nb\">(−1)</span> = −<span class=\"nb\">(3 × 1)</span></div><div>= −3</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−3</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) <span class=\"nb\">(−1)</span> × 225</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The signs are different, so the product is negative.</div><div><span class=\"nb\">(−1)</span> × 225 = −<span class=\"nb\">(1 × 225)</span></div><div>= −225</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−225</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) <span class=\"nb\">(−21)</span> × <span class=\"nb\">(−30)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The signs are the same, so the product is positive.</div><div><span class=\"nb\">(−21)</span> × <span class=\"nb\">(−30)</span> = 21 × 30</div><div>= 630</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">630</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) <span class=\"nb\">(−316)</span> × <span class=\"nb\">(−1)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The signs are the same, so the product is positive.</div><div><span class=\"nb\">(−316)</span> × <span class=\"nb\">(−1)</span> = 316 × 1</div><div>= 316</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">316</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(e) <span class=\"nb\">(−15)</span> × 0 × <span class=\"nb\">(−18)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Any number multiplied by 0 gives 0.</div><div><span class=\"nb\">(−15)</span> × 0 × <span class=\"nb\">(−18)</span> = 0</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(f) <span class=\"nb\">(−12)</span> × <span class=\"nb\">(−11)</span> × <span class=\"nb\">(10)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">(−12)</span> × <span class=\"nb\">(−11)</span> × 10</div><div>= [<span class=\"nb\">(−12)</span> × <span class=\"nb\">(−11)</span>] × 10</div><div>= 132 × 10</div><div>= 1320</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1320</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(g) 9 × <span class=\"nb\">(−3)</span> × <span class=\"nb\">(−6)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>9 × <span class=\"nb\">(−3)</span> × <span class=\"nb\">(−6)</span></div><div>= 9 × [<span class=\"nb\">(−3)</span> × <span class=\"nb\">(−6)</span>]</div><div>= 9 × 18</div><div>= 162</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">162</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(h) <span class=\"nb\">(−18)</span> × <span class=\"nb\">(−5)</span> × <span class=\"nb\">(−4)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">(−18)</span> × <span class=\"nb\">(−5)</span> × <span class=\"nb\">(−4)</span></div><div>= [<span class=\"nb\">(−18)</span> × <span class=\"nb\">(−5)</span>] × <span class=\"nb\">(−4)</span></div><div>= 90 × <span class=\"nb\">(−4)</span></div><div>= −360</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−360</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(i) <span class=\"nb\">(−1)</span> × <span class=\"nb\">(−2)</span> × <span class=\"nb\">(−3)</span> × 4</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">(−1)</span> × <span class=\"nb\">(−2)</span> × <span class=\"nb\">(−3)</span> × 4</div><div>= [<span class=\"nb\">(−1)</span> × <span class=\"nb\">(−2)</span>] × [<span class=\"nb\">(−3)</span> × 4]</div><div>= 2 × <span class=\"nb\">(−12)</span></div><div>= −24</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−24</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(j) <span class=\"nb\">(−3)</span> × <span class=\"nb\">(−6)</span> × <span class=\"nb\">(−2)</span> × <span class=\"nb\">(−1)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">(−3)</span> × <span class=\"nb\">(−6)</span> × <span class=\"nb\">(−2)</span> × <span class=\"nb\">(−1)</span></div><div>= [<span class=\"nb\">(−3)</span> × <span class=\"nb\">(−6)</span>] × [<span class=\"nb\">(−2)</span> × <span class=\"nb\">(−1)</span>]</div><div>= 18 × 2</div><div>= 36</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">36</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Verify the following:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) 18 × [7 + <span class=\"nb\">(−3)</span>] = [18 × 7] + [18 × <span class=\"nb\">(−3)</span>]</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">LHS</div><div>18 × [7 + <span class=\"nb\">(−3)</span>]</div><div>= 18 × 4</div><div>= 72</div><div class=\"sec\">RHS</div><div>[18 × 7] + [18 × <span class=\"nb\">(−3)</span>]</div><div>= 126 + <span class=\"nb\">(−54)</span></div><div>= 72</div><div class=\"why\">LHS = RHS</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Verified; LHS = RHS = 72</span></span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) <span class=\"nb\">(−21)</span> × [<span class=\"nb\">(−4)</span> + <span class=\"nb\">(−6)</span>] = [<span class=\"nb\">(−21)</span> × <span class=\"nb\">(−4)</span>] + [<span class=\"nb\">(−21)</span> × <span class=\"nb\">(−6)</span>]</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">LHS</div><div><span class=\"nb\">(−21)</span> × [<span class=\"nb\">(−4)</span> + <span class=\"nb\">(−6)</span>]</div><div>= <span class=\"nb\">(−21)</span> × <span class=\"nb\">(−10)</span></div><div>= 210</div><div class=\"sec\">RHS</div><div>[<span class=\"nb\">(−21)</span> × <span class=\"nb\">(−4)</span>] + [<span class=\"nb\">(−21)</span> × <span class=\"nb\">(−6)</span>]</div><div>= 84 + 126</div><div>= 210</div><div class=\"why\">LHS = RHS</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\">Verified; LHS = RHS = 210</span></span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Answer the following:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) For any integer a, what is <span class=\"nb\">(−1)</span> × a equal to?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">(−1)</span> × a = −a</div><div class=\"why\">Multiplying an integer by −1 gives its additive inverse.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−a</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) Determine the integer whose product with <span class=\"nb\">(−1)</span> is: (a) −22 (b) 37 (c) 0</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the integer be x. Then x × <span class=\"nb\">(−1)</span> = −x.</div><div class=\"sec\">(a) −22</div><div>−x = −22</div><div>x = 22</div><div class=\"sec\">(b) 37</div><div>−x = 37</div><div>x = −37</div><div class=\"sec\">(c) 0</div><div>−x = 0</div><div>x = 0</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(a) 22 (b) −37 (c) 0</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Find the integer whose product with <span class=\"nb\">(−1)</span> is:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) −12</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the required integer be x.</div><div>x × <span class=\"nb\">(−1)</span> = −12</div><div>−x = −12</div><div>x = 12</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">12</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) 0</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the required integer be x.</div><div>x × <span class=\"nb\">(−1)</span> = 0</div><div>−x = 0</div><div>x = 0</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) 131</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the required integer be x.</div><div>x × <span class=\"nb\">(−1)</span> = 131</div><div>−x = 131</div><div>x = −131</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−131</span></div></div></div></div>\n</div>",
+    "ex1-3": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FF9800; color: #FFDDB0; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FF9800; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FF9800; padding-right: 9px; color: #FFDDB0; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FF9800; font-weight: 700; color: #FFDDB0; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 152, 0, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF9800; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FF9800 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 152, 0, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF9800 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFDDB0; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFDDB0 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FF9800 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 152, 0, 0.15); border: 1px solid #FF9800; color: #FFDDB0; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 152, 0, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 152, 0, 0.2); color: #FFDDB0; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { line-height: 1.95 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.9 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFDDB0; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .lb { color: #FFDDB0; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.9; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FF9800; font-size: 15.5px; font-weight: 600; line-height: 1.95; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th { text-align: left !important; }\n  .ans-val { line-height: 1.8; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Evaluate each of following:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) <span class=\"nb\">(−30)</span> ÷ 10</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The signs are different, so the quotient is negative.</div><div><span class=\"nb\">(−30)</span> ÷ 10 = −<span class=\"nb\">(30 ÷ 10)</span></div><div>= −3</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−3</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) 25 ÷ <span class=\"nb\">(−5)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The signs are different, so the quotient is negative.</div><div>25 ÷ <span class=\"nb\">(−5)</span> = −<span class=\"nb\">(25 ÷ 5)</span></div><div>= −5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−5</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) <span class=\"nb\">(−36)</span> ÷ <span class=\"nb\">(−9)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The signs are the same, so the quotient is positive.</div><div><span class=\"nb\">(−36)</span> ÷ <span class=\"nb\">(−9)</span> = 36 ÷ 9</div><div>= 4</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">4</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) <span class=\"nb\">(−49)</span> ÷ <span class=\"nb\">(49)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">The signs are different, so the quotient is negative.</div><div><span class=\"nb\">(−49)</span> ÷ 49 = −<span class=\"nb\">(49 ÷ 49)</span></div><div>= −1</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−1</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(e) 13 ÷ [<span class=\"nb\">(−2)</span> + <span class=\"nb\">(−11)</span>]</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>13 ÷ [<span class=\"nb\">(−2)</span> + <span class=\"nb\">(−11)</span>]</div><div>= 13 ÷ <span class=\"nb\">(−13)</span></div><div>= −1</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−1</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(f) 0 ÷ <span class=\"nb\">(−13)</span></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Zero divided by any non-zero integer is 0.</div><div>0 ÷ <span class=\"nb\">(−13)</span> = 0</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">0</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(g) <span class=\"nb\">(−32)</span> ÷ [<span class=\"nb\">(−15)</span> + <span class=\"nb\">(13)</span>]</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div><span class=\"nb\">(−32)</span> ÷ [<span class=\"nb\">(−15)</span> + 13]</div><div>= <span class=\"nb\">(−32)</span> ÷ <span class=\"nb\">(−2)</span></div><div>= 16</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">16</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Verify that a ÷ <span class=\"nb\">(b + c)</span> ≠ <span class=\"nb\">(a ÷ b)</span> + <span class=\"nb\">(a ÷ c)</span> for each of the following values of a, b and c.</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) a = 12, b = −6, c = 4</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">LHS</div><div>a ÷ <span class=\"nb\">(b + c)</span></div><div>= 12 ÷ <span class=\"nb\">(−6 + 4)</span></div><div>= 12 ÷ <span class=\"nb\">(−2)</span></div><div>= −6</div><div class=\"sec\">RHS</div><div><span class=\"nb\">(a ÷ b)</span> + <span class=\"nb\">(a ÷ c)</span></div><div>= [12 ÷ <span class=\"nb\">(−6)</span>] + <span class=\"nb\">(12 ÷ 4)</span></div><div>= −2 + 3</div><div>= 1</div><div class=\"why\">−6 ≠ 1, so LHS ≠ RHS.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Verified; −6 ≠ 1</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) a = <span class=\"nb\">(−10),</span> b = 1, c = 1</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">LHS</div><div>a ÷ <span class=\"nb\">(b + c)</span></div><div>= <span class=\"nb\">(−10)</span> ÷ <span class=\"nb\">(1 + 1)</span></div><div>= <span class=\"nb\">(−10)</span> ÷ 2</div><div>= −5</div><div class=\"sec\">RHS</div><div><span class=\"nb\">(a ÷ b)</span> + <span class=\"nb\">(a ÷ c)</span></div><div>= [<span class=\"nb\">(−10)</span> ÷ 1] + [<span class=\"nb\">(−10)</span> ÷ 1]</div><div>= −10 + <span class=\"nb\">(−10)</span></div><div>= −20</div><div class=\"why\">−5 ≠ −20, so LHS ≠ RHS.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Verified; −5 ≠ −20</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Fill in the blank:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) 369 ÷ <span class=\"nb\">(________)</span> = 369</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the missing number be x.</div><div>369 ÷ x = 369</div><div>x = 369 ÷ 369</div><div>x = 1</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) <span class=\"nb\">(−65)</span> ÷ <span class=\"nb\">(________)</span> = 13</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the missing number be x.</div><div>−65 ÷ x = 13</div><div>x = <span class=\"nb\">(−65)</span> ÷ 13</div><div>x = −5</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−5</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) −91 ÷ <span class=\"nb\">(________)</span> = −7</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the missing number be x.</div><div>−91 ÷ x = −7</div><div>x = <span class=\"nb\">(−91)</span> ÷ <span class=\"nb\">(−7)</span></div><div>x = 13</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">13</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) −84 ÷ <span class=\"nb\">(________)</span> = 1</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the missing number be x.</div><div>−84 ÷ x = 1</div><div>x = <span class=\"nb\">(−84)</span> ÷ 1</div><div>x = −84</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−84</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(e) 64 ÷ <span class=\"nb\">(________)</span> = −16</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Let the missing number be x.</div><div>64 ÷ x = −16</div><div>x = 64 ÷ <span class=\"nb\">(−16)</span></div><div>x = −4</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">−4</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Write five pairs of integers <span class=\"nb\">(a, b)</span> such that a ÷ b = −3. One such pair is <span class=\"nb\">(6, −2)</span> because 6 ÷ −2 = −3.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"tw\"><table class=\"dt \" style=\"font-size:13.5px\"><tr><th>Pair <span class=\"nb\">(a, b)</span></th><th>a ÷ b = −3</th></tr><tr><td><span class=\"nb\">(15, −5)</span></td><td>15 ÷ <span class=\"nb\">(−5)</span> = −3</td></tr><tr><td><span class=\"nb\">(−15, 5)</span></td><td><span class=\"nb\">(−15)</span> ÷ 5 = −3</td></tr><tr><td><span class=\"nb\">(18, −6)</span></td><td>18 ÷ <span class=\"nb\">(−6)</span> = −3</td></tr><tr><td><span class=\"nb\">(−18, 6)</span></td><td><span class=\"nb\">(−18)</span> ÷ 6 = −3</td></tr><tr><td><span class=\"nb\">(21, −7)</span></td><td>21 ÷ <span class=\"nb\">(−7)</span> = −3</td></tr></table></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\"><span class=\"nb\"><span class=\"nb\">(15, −5),</span></span> <span class=\"nb\"><span class=\"nb\">(−15, 5),</span></span> <span class=\"nb\"><span class=\"nb\">(18, −6),</span></span> <span class=\"nb\"><span class=\"nb\">(−18, 6)</span></span> and <span class=\"nb\"><span class=\"nb\">(21, −7)</span></span></span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">The temperature at 12 noon was 10°C above zero. If it decreases at the rate of 2°C per hour until midnight, at what time would the temperature be 8°C below zero? What would be the temperature at mid-night?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Temperature at 12 noon = 10°C</div><div>Decrease in temperature in 1 hour = 2°C</div><div class=\"sec\">Time when the temperature is 8°C below zero</div><div>Total decrease = 10 − <span class=\"nb\">(−8)</span></div><div>= 10 + 8</div><div>= 18°C</div><div>Time taken = <span class=\"frac\"><span class=\"num\">18</span><span class=\"den\">2</span></span></div><div>= 9 hours</div><div class=\"why\">9 hours after 12 noon is 9 p.m.</div><div class=\"sec\">Temperature at midnight</div><div class=\"why\">There are 12 hours from 12 noon to midnight.</div><div>Decrease in 12 hours = 12 × 2</div><div>= 24°C</div><div>Temperature at midnight = 10 − 24</div><div>= −14°C</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">9 p.m.; temperature at midnight = −14°C</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 6:</div><div class=\"q-text\">In a class test <span class=\"nb\">(+3)</span> marks are given for every correct answer and <span class=\"nb\">(−2)</span> marks given for every incorrect answer and no marks for not attempting any question.</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Suraiya scored 20 marks. If she has got 12 correct answers, how many questions has she attempted incorrectly?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Marks for 12 correct answers = 12 × 3</div><div>= 36</div><div>Total score = 20</div><div class=\"why\">Marks for incorrect answers = Total score − Marks for correct answers</div><div>= 20 − 36</div><div>= −16</div><div class=\"why\">Marks for 1 incorrect answer = −2</div><div>Number of incorrect answers = <span class=\"nb\">(−16)</span> ÷ <span class=\"nb\">(−2)</span></div><div>= 8</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">8 questions</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) Raziya scores −5 marks in this test, though she has got 7 correct answers. How many questions has she attempted incorrectly?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div>Marks for 7 correct answers = 7 × 3</div><div>= 21</div><div>Total score = −5</div><div class=\"why\">Marks for incorrect answers = Total score − Marks for correct answers</div><div>= −5 − 21</div><div>= −26</div><div class=\"why\">Marks for 1 incorrect answer = −2</div><div>Number of incorrect answers = <span class=\"nb\">(−26)</span> ÷ <span class=\"nb\">(−2)</span></div><div>= 13</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">13 questions</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">An elevator descends into a mine shaft at the rate of 6 m/min. If the descent starts from 10 m above the ground level, how long will it take to reach −350 m.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"why\">Given:</div><div>Starting position = 10 m above the ground = +10 m</div><div>Final position = −350 m</div><div>Rate of descent = 6 m/min</div><div>Distance to descend = 10 − <span class=\"nb\">(−350)</span></div><div>= 10 + 350</div><div>= 360 m</div><div class=\"why\">Time = Distance ÷ Speed</div><div>Time taken = <span class=\"frac\"><span class=\"num\">360</span><span class=\"den\">6</span></span></div><div>= 60 minutes</div><div>= 1 hour</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">1 hour <span class=\"nb\">(60 minutes)</span></span></div></div></div>\n</div>"
   },
-  mcqs: [
-  {
-    "id": "c7m1-mcq-1",
-    "question": "What is the sum of (-5) + 5?",
-    "options": [
-      "0",
-      "10",
-      "-10",
-      "5"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Adding an integer and its additive inverse always equals 0: (-5) + 5 = 0."
-  },
-  {
-    "id": "c7m1-mcq-2",
-    "question": "What is the additive inverse of -8?",
-    "options": [
-      "-8",
-      "8",
-      "0",
-      "1"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The additive inverse of a negative integer is its positive value: -(-8) = 8."
-  },
-  {
-    "id": "c7m1-mcq-3",
-    "question": "What is the product of (-4) × (-3)?",
-    "options": [
-      "-12",
-      "12",
-      "-7",
-      "7"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Multiplying two negative integers gives a positive result: (-4) × (-3) = +12."
-  },
-  {
-    "id": "c7m1-mcq-4",
-    "question": "What is (-15) ÷ 3?",
-    "options": [
-      "5",
-      "-5",
-      "3",
-      "-3"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Dividing a negative number by a positive number gives a negative result: (-15) ÷ 3 = -5."
-  },
-  {
-    "id": "c7m1-mcq-5",
-    "question": "What is the value of 0 × (-9)?",
-    "options": [
-      "-9",
-      "9",
-      "0",
-      "1"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Any integer multiplied by 0 is always equal to 0."
-  },
-  {
-    "id": "c7m1-mcq-6",
-    "question": "Which integer is neither positive nor negative?",
-    "options": [
-      "1",
-      "-1",
-      "0",
-      "10"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Zero (0) is a neutral integer. It is neither positive nor negative."
-  },
-  {
-    "id": "c7m1-mcq-7",
-    "question": "What is the result of (-1) × (-1) × (-1)?",
-    "options": [
-      "1",
-      "-1",
-      "3",
-      "-3"
-    ],
-    "correctAnswer": "b",
-    "explanation": "An odd number of negative factors gives a negative result: (-1) × (-1) × (-1) = -1."
-  },
-  {
-    "id": "c7m1-mcq-8",
-    "question": "On a number line, where do negative integers lie relative to zero?",
-    "options": [
-      "To the right of 0",
-      "To the left of 0",
-      "Above 0",
-      "Below 0"
-    ],
-    "correctAnswer": "b",
-    "explanation": "On a horizontal number line, negative numbers are always placed to the left of 0."
-  },
-  {
-    "id": "c7m1-mcq-9",
-    "question": "What is the result of (-10) + (-5)?",
-    "options": [
-      "-15",
-      "15",
-      "-5",
-      "5"
-    ],
-    "correctAnswer": "a",
-    "explanation": "When adding two negative numbers, add their values and keep the negative sign: (-10) + (-5) = -15."
-  },
-  {
-    "id": "c7m1-mcq-10",
-    "question": "Which property states that a × b = b × a?",
-    "options": [
-      "Associative Property",
-      "Commutative Property",
-      "Distributive Property",
-      "Closure Property"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The Commutative Property states that changing the order of multiplication does not change the result."
-  }
-]
+  "mcqs": [
+    {
+      "id": "c7m1-mcq-1",
+      "question": "What is the sum of (−5) + 5?",
+      "options": [
+        "A):   0",
+        "B):   10",
+        "C):   −10",
+        "D):   5"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Adding an integer and its additive inverse always equals 0: (−5) + 5 = 0."
+    },
+    {
+      "id": "c7m1-mcq-2",
+      "question": "What is the additive inverse of −8?",
+      "options": [
+        "A):   −8",
+        "B):   8",
+        "C):   0",
+        "D):   1"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The additive inverse of a negative integer is its positive value: −(−8) = 8."
+    },
+    {
+      "id": "c7m1-mcq-3",
+      "question": "What is the product of (−4) × (−3)?",
+      "options": [
+        "A):   −12",
+        "B):   12",
+        "C):   −7",
+        "D):   7"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Multiplying two negative integers gives a positive result: (−4) × (−3) = +12."
+    },
+    {
+      "id": "c7m1-mcq-4",
+      "question": "What is (−15) ÷ 3?",
+      "options": [
+        "A):   5",
+        "B):   −5",
+        "C):   3",
+        "D):   −3"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dividing a negative number by a positive number gives a negative result: (−15) ÷ 3 = −5."
+    },
+    {
+      "id": "c7m1-mcq-5",
+      "question": "What is the value of 0 × (−9)?",
+      "options": [
+        "A):   −9",
+        "B):   9",
+        "C):   0",
+        "D):   1"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Any integer multiplied by 0 is always equal to 0."
+    },
+    {
+      "id": "c7m1-mcq-6",
+      "question": "Which integer is neither positive nor negative?",
+      "options": [
+        "A):   1",
+        "B):   −1",
+        "C):   0",
+        "D):   10"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Zero (0) is a neutral integer. It is neither positive nor negative."
+    },
+    {
+      "id": "c7m1-mcq-7",
+      "question": "What is the result of (−1) × (−1) × (−1)?",
+      "options": [
+        "A):   1",
+        "B):   −1",
+        "C):   3",
+        "D):   −3"
+      ],
+      "correctAnswer": "B",
+      "explanation": "An odd number of negative factors gives a negative result: (−1) × (−1) × (−1) = −1."
+    },
+    {
+      "id": "c7m1-mcq-8",
+      "question": "On a number line, where do negative integers lie relative to zero?",
+      "options": [
+        "A):   To the right of 0",
+        "B):   To the left of 0",
+        "C):   Above 0",
+        "D):   Below 0"
+      ],
+      "correctAnswer": "B",
+      "explanation": "On a horizontal number line, negative numbers are always placed to the left of 0."
+    },
+    {
+      "id": "c7m1-mcq-9",
+      "question": "What is the result of (−10) + (−5)?",
+      "options": [
+        "A):   −15",
+        "B):   15",
+        "C):   −5",
+        "D):   5"
+      ],
+      "correctAnswer": "A",
+      "explanation": "When adding two negative numbers, add their values and keep the negative sign: (−10) + (−5) = −15."
+    },
+    {
+      "id": "c7m1-mcq-10",
+      "question": "Which property states that a × b = b × a?",
+      "options": [
+        "A):   Associative Property",
+        "B):   Commutative Property",
+        "C):   Distributive Property",
+        "D):   Closure Property"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The Commutative Property states that changing the order of multiplication does not change the result."
+    }
+  ]
 };

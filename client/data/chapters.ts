@@ -1306,9 +1306,16 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
   },
 };
 
+// Class 7 Maths: per-chapter gradients
+const C7_MATH_GRADIENTS: Record<string, string[]> = {
+  "c7-math-1": ["#FF9800", "#F57C00"], // Warm Orange (Integers)
+};
+
 export function getChapterGradient(chapter: Chapter | string): string[] {
   const chapterId = typeof chapter === "string" ? chapter : chapter.id;
 
+  // Class 7 Maths: per-chapter gradients
+  if (C7_MATH_GRADIENTS[chapterId]) return C7_MATH_GRADIENTS[chapterId];
   // Class 10 English: every chapter/module has its own bright two-stop gradient (Class Selector style)
   if (C10_ENGLISH_GRADIENTS[chapterId]) return C10_ENGLISH_GRADIENTS[chapterId];
   // Class 9 English: same per-button gradients as Class 10 English
