@@ -1099,7 +1099,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       {
         id: "c8-sci-13",
         number: 13,
-        name: "Some Natural Phenomenon",
+        name: "Some Natural Phenomena",
         color: "#00E5FF",
       },
     ],

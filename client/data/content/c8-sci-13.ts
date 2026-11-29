@@ -3,7 +3,7 @@ import { ChapterContent } from "../types";
 export const c8Sci13: ChapterContent = {
   "id": "c8-sci-13",
   "number": 13,
-  "title": "Some Natural Phenomenon",
+  "title": "Some Natural Phenomena",
   "introduction": "Nature can be beautiful but also destructive. In this chapter, we study two destructive natural phenomena: lightning and earthquakes. We learn about their causes and how we can protect ourselves from them.",
   "definitions": [
     {
