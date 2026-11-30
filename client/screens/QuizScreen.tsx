@@ -355,7 +355,7 @@ export default function QuizScreen() {
           })),
         ];
     return (
-      <View style={styles.menuContainer}>
+      <View style={styles.bookMenu}>
         <View style={styles.menuHeader}>
           <ThemedText style={styles.subtitle}>{book ? `${book.book} Quiz` : "English Quiz"}</ThemedText>
         </View>
@@ -822,6 +822,11 @@ const styles = StyleSheet.create({
     ...Typography.button,
     color: "#FFF",
     fontFamily: "NotoSans_400Regular",
+  },
+  // long chapter lists: grows with its buttons so the screen can scroll
+  bookMenu: {
+    flexGrow: 1,
+    justifyContent: "center",
   },
   bookButtonText: {
     textAlign: "center",
