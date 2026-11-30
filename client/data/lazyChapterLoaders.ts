@@ -2767,6 +2767,8 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c7-urdu-15": () => require("./content/c7-urdu-15").c7Urdu15,
   "c7-urdu-16": () => require("./content/c7-urdu-16").c7Urdu16,
   "c7-urdu-17": () => require("./content/c7-urdu-17").c7Urdu17,
+  "c7-urdu-18": () => require("./content/c7-urdu-18").c7Urdu18,
+  "c7-urdu-19": () => require("./content/c7-urdu-19").c7Urdu19,
   // end of Class 7 Urdu
 
   // Class 8 Urdu (JKBOSE بہارستانِ اردو، اُردو کی آٹھویں کتاب): placeholders until each chapter is written

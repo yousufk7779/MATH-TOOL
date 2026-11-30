@@ -33,12 +33,14 @@ export const C7_URDU: C7UrduEntry[] = [
   { id: "c7-urdu-14", number: 14, name: "بُرزہ ہامہ کی تاریخی اہمیت", category: "Prose", genre: "نثر", page: 85, gradient: ["#F7971E", "#FFD200"] },
   { id: "c7-urdu-16", number: 16, name: "سائنس اور جنگ", category: "Prose", genre: "نثر", page: 96, gradient: ["#FF7675", "#C0392B"] },
   { id: "c7-urdu-17", number: 17, name: "کشمیر کے دلکش باغات", category: "Prose", genre: "نثر", page: 101, gradient: ["#A3E635", "#3F8F29"] },
+  { id: "c7-urdu-19", number: 19, name: "اولمپک کھیل", category: "Prose", genre: "نثر", page: 116, gradient: ["#38BDF8", "#1E40AF"] },
   // حصۂ نظم
   { id: "c7-urdu-1", number: 1, name: "ترانۂ وحدت", category: "Nazms", genre: "نظم", page: 7, gradient: ["#2ECC8F", "#0B6E4F"] },
   { id: "c7-urdu-4", number: 4, name: "نعت", category: "Nazms", genre: "نظم", page: 29, gradient: ["#FF4DA6", "#FC6767"] },
   { id: "c7-urdu-7", number: 7, name: "قلم", category: "Nazms", genre: "نظم", page: 42, gradient: ["#E040FB", "#7B1FA2"] },
   { id: "c7-urdu-10", number: 10, name: "شُکر گزاری", category: "Nazms", genre: "نظم", page: 58, gradient: ["#FF6FA5", "#FF4B7D"] },
   { id: "c7-urdu-15", number: 15, name: "ہمارا وطن", category: "Nazms", genre: "نظم", page: 92, gradient: ["#56CCF2", "#2F80ED"] },
+  { id: "c7-urdu-18", number: 18, name: "آدمی نامہ", category: "Nazms", genre: "نظم", page: 112, gradient: ["#F472B6", "#9D174D"] },
 ];
 
 /** Chapter lists per category, in the shape ChapterListScreen expects (otherSubjectsData["Class 7 Urdu"]). */
