@@ -29,6 +29,7 @@ export const C7_ENGLISH: C7EnglishEntry[] = [
   { id: "c7-eng-r2", number: 2, name: "Bringing Up Kari", book: "Let's Read", gradient: ["#F39C12", "#D35400"] },
   { id: "c7-eng-r3", number: 3, name: "Golu Grows a Nose", book: "Let's Read", gradient: ["#14CDB5", "#96C93D"] },
   { id: "c7-eng-r4", number: 4, name: "Chandni", book: "Let's Read", gradient: ["#FF6FA5", "#FF4B7D"] },
+  { id: "c7-eng-r5", number: 5, name: "The Bear Story", book: "Let's Read", gradient: ["#FDC830", "#F37335"] },
 ];
 
 /** Chapter lists per book, in the shape ChapterListScreen expects (otherSubjectsData["Class 7 English"]). */
