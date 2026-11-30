@@ -3,211 +3,148 @@ import { ChapterContent } from "../types";
 const themeColor = "#42A5F5"; // Matches getChapterGradient for c7-geo-5 (Blue)
 
 export const c7Geo5: ChapterContent = {
-  id: "c7-geo-5",
-  number: 5,
-  title: "Water",
-  isHtmlView: true,
-  htmlOverview: `
-        <div style="padding: 10px; color: #fff; text-align: justify; font-family: sans-serif;">
-            <p style="line-height: 1.6; font-size: 16px;">Water is a vital resource that constantly circulates between the Earth's surface and the atmosphere. This chapter explores the distribution of water on our planet, the water cycle, and the movements of ocean water like waves, tides, and currents.</p>
-            
-            <h3 style="color: ${themeColor}; text-align: left;">The Water Cycle</h3>
-            <p>The process by which water continually changes its form and circulates between oceans, atmosphere, and land is known as the **Water Cycle**. It involves evaporation, condensation, precipitation, and runoff.</p>
-
-            <h3 style="color: ${themeColor}; text-align: left;">Distribution of Water Bodies</h3>
-            <p>About 71% of the Earth's surface is covered with water. However, most of it is saline:</p>
-            <ul style="text-align: left; line-height: 1.6;">
-                <li><b style="color: ${themeColor};">Oceans (Saline):</b> 97.3%</li>
-                <li><b style="color: ${themeColor};">Ice Caps & Glaciers (Freshwater):</b> 2.0%</li>
-                <li><b style="color: ${themeColor};">Ground Water (Freshwater):</b> 0.68%</li>
-                <li><b style="color: ${themeColor};">Rivers & Lakes (Freshwater):</b> Less than 0.02%</li>
-            </ul>
-
-            <h3 style="color: ${themeColor}; text-align: left;">Ocean Water Movements</h3>
-            <p>Ocean water is never still. Its movements are categorized into three types:</p>
-            <ul style="text-align: left; line-height: 1.6;">
-                <li><b style="color: ${themeColor};">Waves:</b> Formed when winds scrape across the ocean surface. Larger winds create larger waves. Undersea earthquakes can cause giant waves called **Tsunamis**.</li>
-                <li><b style="color: ${themeColor};">Tides:</b> The rhythmic rise and fall of ocean water twice a day, caused by the gravitational pull of the sun and moon.</li>
-                <li><b style="color: ${themeColor};">Ocean Currents:</b> Streams of water flowing constantly on the ocean surface in definite directions. They can be warm (originating near the equator) or cold (originating from polar regions).</li>
-            </ul>
-        </div>
-    `,
-  htmlExercises: {
-    "c7g5-ex-all": `
-            <div style="padding: 10px; color: #fff; text-align: justify; font-family: sans-serif;">
-                
-                <!-- Q1 -->
-                <h3 style="color: ${themeColor}; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; margin-top: 20px;">1. Answer the following questions:</h3>
-                
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(i) What is precipitation?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Precipitation is any form of water (like rain, snow, sleet, or hail) falling from the clouds to the Earth's surface.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(ii) What is water cycle?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> The continuous circulation of water between oceans, atmosphere, and land through evaporation, condensation, and precipitation is called the water cycle.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(iii) What are the factors affecting the height of the waves?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> The height of waves is affected by wind speed, wind duration, and undersea disturbances like earthquakes.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(iv) Which factors affect the movement of ocean water?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> The movements of ocean water are affected by temperature variations, winds, the gravitational pull of the sun and moon, and salinity.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(v) What are tides and how are they caused?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Tides are the rhythmic rise and fall of ocean water twice a day. They are caused by the strong gravitational pull of the sun and the moon on the Earth.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(vi) What are ocean currents?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Ocean currents are streams of water flowing constantly on the ocean surface in definite directions. They can be warm or cold.</p>
-                </div>
-
-                <!-- Q2 -->
-                <h3 style="color: ${themeColor}; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; margin-top: 30px;">2. Give reasons:</h3>
-                
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(i) Ocean water is salty:</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Ocean water is salty because rivers dump dissolved minerals and salts from the land into the oceans. As water evaporates, the salt is left behind, increasing its concentration.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(ii) The quality of water is deteriorating:</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Water quality is deteriorating due to:
-                        <ul style="margin: 5px 0 0 20px; padding: 0; text-align: left; color: #E0E0E0;">
-                            <li>Dumping of untreated domestic sewage and industrial chemical wastes.</li>
-                            <li>Runoff containing agricultural pesticides and fertilizers.</li>
-                        </ul>
-                    </p>
-                </div>
-            </div>
-        `,
+  "id": "c7-geo-5",
+  "number": 5,
+  "title": "Water",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #2DD4BF; color: #BFF5EC; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #2DD4BF; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #2DD4BF; padding-right: 9px; color: #BFF5EC; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #2DD4BF; font-weight: 700; color: #BFF5EC; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(45, 212, 191, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #2DD4BF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #2DD4BF !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(45, 212, 191, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #2DD4BF !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #BFF5EC; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #BFF5EC !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #2DD4BF !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(45, 212, 191, 0.15); border: 1px solid #2DD4BF; color: #BFF5EC; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(45, 212, 191, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(45, 212, 191, 0.2); color: #BFF5EC; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #BFF5EC; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #BFF5EC; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #2DD4BF; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Water Cycle</div><div class=\"pr s\">Water is a vital resource. It constantly circulates between the Earth's surface and the atmosphere.</div><div class=\"pr\">The process by which water continually changes its form and circulates between oceans, atmosphere and land is known as the <span class=\"lb\">water cycle</span>. It involves evaporation, condensation, precipitation and runoff.</div><div class=\"diagram-card\"><svg viewBox=\"0 0 320 240\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M120 226 L150 200 L206 186 L252 130 L278 152 L312 140 L312 232 L120 232 Z\" fill=\"#4E6B3A\" stroke=\"#AED581\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M8 196 Q22 190 36 196 T64 196 T92 196 T120 196 L154 197 L120 232 L8 232 Z\" fill=\"#1565C0\" stroke=\"#90CAF9\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><ellipse cx=\"36\" cy=\"36\" rx=\"18\" ry=\"18\" fill=\"#FFCA28\" stroke=\"#FFF59D\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M196 66 C176 66 176 42 198 42 C202 22 232 22 238 36 C262 32 268 66 246 66 Z\" fill=\"#CFD8DC\" stroke=\"#FFFFFF\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"44\" y1=\"184\" x2=\"44\" y2=\"136\" stroke=\"#FFCC80\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M48.3 143.9 L44 136 L39.7 143.9\" fill=\"none\" stroke=\"#FFCC80\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"66\" y1=\"184\" x2=\"66\" y2=\"136\" stroke=\"#FFCC80\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M70.3 143.9 L66 136 L61.7 143.9\" fill=\"none\" stroke=\"#FFCC80\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"184\" x2=\"88\" y2=\"136\" stroke=\"#FFCC80\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M92.3 143.9 L88 136 L83.7 143.9\" fill=\"none\" stroke=\"#FFCC80\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"112\" x2=\"170\" y2=\"70\" stroke=\"#FFCC80\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M165.4 77.8 L170 70 L161 70.4\" fill=\"none\" stroke=\"#FFCC80\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"206\" y1=\"74\" x2=\"202\" y2=\"100\" stroke=\"#64B5F6\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M198.9 91.5 L202 100 L207.5 92.8\" fill=\"none\" stroke=\"#64B5F6\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"74\" x2=\"224\" y2=\"100\" stroke=\"#64B5F6\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M220.9 91.5 L224 100 L229.5 92.8\" fill=\"none\" stroke=\"#64B5F6\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"250\" y1=\"74\" x2=\"246\" y2=\"100\" stroke=\"#64B5F6\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M242.9 91.5 L246 100 L251.5 92.8\" fill=\"none\" stroke=\"#64B5F6\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"248\" y1=\"150\" x2=\"212\" y2=\"194\" stroke=\"#64B5F6\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"212\" y1=\"194\" x2=\"152\" y2=\"209\" stroke=\"#64B5F6\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M158.6 202.9 L152 209 L160.7 211.3\" fill=\"none\" stroke=\"#64B5F6\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"66\" y=\"124.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#BFF5EC\">Evaporation</text><text x=\"216\" y=\"18.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#BFF5EC\">Condensation</text><text x=\"220\" y=\"120.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#BFF5EC\">Precipitation</text><text x=\"58\" y=\"220.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">Ocean</text><text x=\"250\" y=\"218.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">Runoff</text></svg><div class=\"diagram-caption\">Water cycle</div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Distribution of Water Bodies</div><div class=\"pr s\">About 71% of the Earth's surface is covered with water. However, most of it is saline.</div><div class=\"tw\"><table class=\"dt l\" style=\"font-size:13.5px\"><tr><th>Water body</th><th>Share</th></tr><tr><td>Oceans <span class=\"nb\">(saline)</span></td><td>97.3%</td></tr><tr><td>Ice caps and glaciers <span class=\"nb\">(freshwater)</span></td><td>2.0%</td></tr><tr><td>Ground water <span class=\"nb\">(freshwater)</span></td><td>0.68%</td></tr><tr><td>Rivers and lakes <span class=\"nb\">(freshwater)</span></td><td>Less than 0.02%</td></tr></table></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Ocean Water Movements</div><div class=\"pr s\">Ocean water is never still. It has three types of movements.</div><div class=\"li\"><span>•</span><span><span class=\"lb\">Waves:</span> Formed when winds scrape across the ocean surface. Stronger winds create larger waves. Undersea earthquakes can cause giant waves called <span class=\"lb\">tsunamis</span>.</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Tides:</span> The rhythmic rise and fall of ocean water twice a day. They are caused by the gravitational pull of the sun and the moon.</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Ocean currents:</span> Streams of water flowing constantly on the ocean surface in definite directions. They can be warm (originating near the equator) or cold (originating from polar regions).</span></div></div>\n</div>",
+  "htmlExercises": {
+    "c7g5-ex-all": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #2DD4BF; color: #BFF5EC; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #2DD4BF; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #2DD4BF; padding-right: 9px; color: #BFF5EC; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #2DD4BF; font-weight: 700; color: #BFF5EC; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(45, 212, 191, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #2DD4BF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #2DD4BF !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(45, 212, 191, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #2DD4BF !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #BFF5EC; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #BFF5EC !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #2DD4BF !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(45, 212, 191, 0.15); border: 1px solid #2DD4BF; color: #BFF5EC; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(45, 212, 191, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(45, 212, 191, 0.2); color: #BFF5EC; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #BFF5EC; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #BFF5EC; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #2DD4BF; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Answer the following questions:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) What is precipitation?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Precipitation is any form of water (like rain, snow, sleet or hail) falling from the clouds to the Earth's surface.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Any form of water falling from the clouds to the Earth's surface</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) What is water cycle?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>The continuous circulation of water between oceans, atmosphere and land is called the water cycle.</span></div><div class=\"li\"><span>2.</span><span>It takes place through evaporation, condensation and precipitation.</span></div><div>Evaporation → Condensation → Precipitation</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">The continuous circulation of water between oceans, atmosphere and land</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) What are the factors affecting the height of the waves?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">The height of waves is affected by:</div><div class=\"li\"><span>1.</span><span>Wind speed</span></div><div class=\"li\"><span>2.</span><span>Wind duration</span></div><div class=\"li\"><span>3.</span><span>Undersea disturbances like earthquakes</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Wind speed, wind duration and undersea disturbances</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) Which factors affect the movement of ocean water?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">The movements of ocean water are affected by:</div><div class=\"li\"><span>1.</span><span>Temperature variations</span></div><div class=\"li\"><span>2.</span><span>Winds</span></div><div class=\"li\"><span>3.</span><span>The gravitational pull of the sun and the moon</span></div><div class=\"li\"><span>4.</span><span>Salinity</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Temperature, winds, gravitational pull of the sun and the moon, and salinity</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) What are tides and how are they caused?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Tides are the rhythmic rise and fall of ocean water twice a day.</span></div><div class=\"li\"><span>2.</span><span>They are caused by the strong gravitational pull of the sun and the moon on the Earth.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">The rise and fall of ocean water twice a day, caused by the gravitational pull of the sun and the moon</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vi) What are ocean currents?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Ocean currents are streams of water flowing constantly on the ocean surface in definite directions.</span></div><div class=\"li\"><span>2.</span><span>They can be warm or cold.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Streams of water flowing constantly on the ocean surface in definite directions</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Give reasons:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Ocean water is salty:</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Rivers bring dissolved minerals and salts from the land into the oceans.</span></div><div class=\"li\"><span>2.</span><span>As water evaporates, the salt is left behind.</span></div><div class=\"li\"><span>3.</span><span>So, the concentration of salt increases.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Rivers bring salts into the oceans, and the salts are left behind when water evaporates.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) The quality of water is deteriorating:</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Water quality is deteriorating due to:</div><div class=\"li\"><span>1.</span><span>Dumping of untreated domestic sewage and industrial chemical wastes</span></div><div class=\"li\"><span>2.</span><span>Runoff containing agricultural pesticides and fertilisers</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Because of sewage, industrial wastes, pesticides and fertilisers entering the water</span></div></div></div></div>\n</div>"
   },
-  introduction:
-    "In this chapter, we explore the distribution of water, the water cycle, and ocean movements.",
-  definitions: [],
-  keyPoints: [],
-  formulas: [],
-  crux: [],
-  exercises: [{ id: "c7g5-ex-all", name: "Chapter Solutions", questions: [] }],
-  examples: [],
-  mcqs: [
+  "introduction": "In this chapter, we explore the distribution of water, the water cycle, and ocean movements.",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "exercises": [
     {
-      id: "cg5-mcq-1",
-      question:
-        "The process by which water continually changes its form and circulates is the:",
-      options: ["Tides cycle", "Water cycle", "Wind current", "Tsunami"],
-      correctAnswer: "b",
-      explanation:
-        "The water cycle moves water continuously between oceans, atmosphere, and land.",
-    },
-    {
-      id: "cg5-mcq-2",
-      question: "What percentage of the Earth's total water is fresh water?",
-      options: ["97.3%", "2.7%", "50.0%", "10.0%"],
-      correctAnswer: "b",
-      explanation:
-        "Only about 2.7% of the Earth's water is freshwater, and most of it is locked in ice caps and glaciers.",
-    },
-    {
-      id: "cg5-mcq-3",
-      question: "Where is the vast majority of the Earth's water found?",
-      options: [
-        "In rivers",
-        "In fresh lakes",
-        "In oceans and seas",
-        "Under the ground",
-      ],
-      correctAnswer: "c",
-      explanation:
-        "Oceans and seas hold 97.3% of the Earth's water, which is salty.",
-    },
-    {
-      id: "cg5-mcq-4",
-      question: "Why is ocean water salty?",
-      options: [
-        "It contains dissolved table salt",
-        "It has fish waste",
-        "It is caused by seaweed",
-        "It has hot water",
-      ],
-      correctAnswer: "a",
-      explanation:
-        "Ocean water contains dissolved salts, mainly sodium chloride (common table salt), brought by rivers.",
-    },
-    {
-      id: "cg5-mcq-5",
-      question:
-        "The rhythmic rise and fall of ocean water twice a day is called a:",
-      options: ["Wave", "Tide", "Ocean current", "Tsunami"],
-      correctAnswer: "b",
-      explanation:
-        "Tides are the regular, twice-daily rise and fall of sea levels.",
-    },
-    {
-      id: "cg5-mcq-6",
-      question: "High tides are helpful because they:",
-      options: [
-        "Help in navigation and fishing",
-        "Cause coastal erosion",
-        "Produce high winds",
-        "Trigger earthquakes",
-      ],
-      correctAnswer: "a",
-      explanation:
-        "High tides raise water levels near shores, helping ships enter ports and bringing fish closer.",
-    },
-    {
-      id: "cg5-mcq-7",
-      question:
-        "Ocean tides are caused by the strong gravitational attraction of the:",
-      options: [
-        "Sun and Moon",
-        "Earth's magnetic core",
-        "Wind systems",
-        "Undersea volcanoes",
-      ],
-      correctAnswer: "a",
-      explanation:
-        "The gravitational pull of both the sun and the moon causes tides on Earth.",
-    },
-    {
-      id: "cg5-mcq-8",
-      question:
-        "Streams of water flowing constantly on the ocean surface in definite directions are:",
-      options: ["Tides", "Waves", "Ocean currents", "T Tsunamis"],
-      correctAnswer: "c",
-      explanation:
-        "Ocean currents are like rivers flowing within oceans, influencing regional climates.",
-    },
-    {
-      id: "cg5-mcq-9",
-      question: "The Labrador Current is an example of a:",
-      options: [
-        "Warm current",
-        "Cold current",
-        "Mild current",
-        "Subsurface current",
-      ],
-      correctAnswer: "b",
-      explanation:
-        "The Labrador Current is a cold current that flows from polar regions southwards.",
-    },
-    {
-      id: "cg5-mcq-10",
-      question:
-        "Giant ocean waves caused by undersea earthquakes or landslides are:",
-      options: ["Spring tides", "Tsunamis", "Neap tides", "Drift currents"],
-      correctAnswer: "b",
-      explanation:
-        "Tsunamis are massive, destructive waves generated by sudden seabed movements.",
-    },
+      "id": "c7g5-ex-all",
+      "name": "Chapter Solutions",
+      "questions": []
+    }
   ],
-  summary: [],
+  "examples": [],
+  "mcqs": [
+    {
+      "id": "cg5-mcq-1",
+      "question": "<div style='text-align: justify;'>The process by which water continually changes its form and circulates is the:</div>",
+      "options": [
+        "A):   Tides cycle",
+        "B):   Water cycle",
+        "C):   Wind current",
+        "D):   Tsunami"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The water cycle moves water continuously between oceans, atmosphere, and land.</div>"
+    },
+    {
+      "id": "cg5-mcq-2",
+      "question": "<div style='text-align: justify;'>What percentage of the Earth's total water is fresh water?</div>",
+      "options": [
+        "A):   97.3%",
+        "B):   2.7%",
+        "C):   50.0%",
+        "D):   10.0%"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Only about 2.7% of the Earth's water is freshwater, and most of it is locked in ice caps and glaciers.</div>"
+    },
+    {
+      "id": "cg5-mcq-3",
+      "question": "<div style='text-align: justify;'>Where is the vast majority of the Earth's water found?</div>",
+      "options": [
+        "A):   In rivers",
+        "B):   In fresh lakes",
+        "C):   In oceans and seas",
+        "D):   Under the ground"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Oceans and seas hold 97.3% of the Earth's water, which is salty.</div>"
+    },
+    {
+      "id": "cg5-mcq-4",
+      "question": "<div style='text-align: justify;'>Why is ocean water salty?</div>",
+      "options": [
+        "A):   It contains dissolved table salt",
+        "B):   It has fish waste",
+        "C):   It is caused by seaweed",
+        "D):   It has hot water"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Ocean water contains dissolved salts, mainly sodium chloride (common table salt), brought by rivers.</div>"
+    },
+    {
+      "id": "cg5-mcq-5",
+      "question": "<div style='text-align: justify;'>The rhythmic rise and fall of ocean water twice a day is called a:</div>",
+      "options": [
+        "A):   Wave",
+        "B):   Tide",
+        "C):   Ocean current",
+        "D):   Tsunami"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Tides are the regular, twice-daily rise and fall of sea levels.</div>"
+    },
+    {
+      "id": "cg5-mcq-6",
+      "question": "<div style='text-align: justify;'>High tides are helpful because they:</div>",
+      "options": [
+        "A):   Help in navigation and fishing",
+        "B):   Cause coastal erosion",
+        "C):   Produce high winds",
+        "D):   Trigger earthquakes"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>High tides raise water levels near shores, helping ships enter ports and bringing fish closer.</div>"
+    },
+    {
+      "id": "cg5-mcq-7",
+      "question": "<div style='text-align: justify;'>Ocean tides are caused by the strong gravitational attraction of the:</div>",
+      "options": [
+        "A):   Sun and Moon",
+        "B):   Earth's magnetic core",
+        "C):   Wind systems",
+        "D):   Undersea volcanoes"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The gravitational pull of both the sun and the moon causes tides on Earth.</div>"
+    },
+    {
+      "id": "cg5-mcq-8",
+      "question": "<div style='text-align: justify;'>Streams of water flowing constantly on the ocean surface in definite directions are:</div>",
+      "options": [
+        "A):   Tides",
+        "B):   Waves",
+        "C):   Ocean currents",
+        "D):   Tsunamis"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Ocean currents are like rivers flowing within oceans, influencing regional climates.</div>"
+    },
+    {
+      "id": "cg5-mcq-9",
+      "question": "<div style='text-align: justify;'>The Labrador Current is an example of a:</div>",
+      "options": [
+        "A):   Warm current",
+        "B):   Cold current",
+        "C):   Mild current",
+        "D):   Subsurface current"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Labrador Current is a cold current that flows from polar regions southwards.</div>"
+    },
+    {
+      "id": "cg5-mcq-10",
+      "question": "<div style='text-align: justify;'>Giant ocean waves caused by undersea earthquakes or landslides are:</div>",
+      "options": [
+        "A):   Spring tides",
+        "B):   Tsunamis",
+        "C):   Neap tides",
+        "D):   Drift currents"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Tsunamis are massive, destructive waves generated by sudden seabed movements.</div>"
+    }
+  ],
+  "summary": []
 };
