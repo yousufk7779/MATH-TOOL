@@ -1189,7 +1189,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c7-hist-3",
         number: 3,
         name: "The Delhi Sultans",
-        color: "#FF5722",
+        color: "#26C6A2",
       },
       {
         id: "c7-hist-4",
@@ -1344,6 +1344,7 @@ const C7_SCI_GRADIENTS: Record<string, string[]> = {
 const C7_SST_GRADIENTS: Record<string, string[]> = {
   "c7-hist-1": ["#FF7043", "#D84315"], // Sunset Coral (Tracing Changes Through A Thousand Years)
   "c7-hist-2": ["#42A5F5", "#1565C0"], // Royal Blue (New Kings And Kingdoms)
+  "c7-hist-3": ["#26C6A2", "#00796B"], // Mint Emerald (The Delhi Sultans)
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
