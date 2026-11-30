@@ -2041,19 +2041,7 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   },
   "c11-eng-h1": () => require("./content/c11-eng-h1").c11EngH1,
   "c11-eng-h2": () => require("./content/c11-eng-h2").c11EngH2,
-  "c11-eng-h3": () => {
-    const mod = require("./content/c11-eng-h3");
-    return {
-      id: "c11-eng-h3",
-      number: 3,
-      title: "We're Not Afraid to Die... If We Can All Be Together",
-      htmlOverview: mod.c11EngH3HtmlOverview,
-      htmlExercises: { "ex-c11-eng": mod.c11EngH3HtmlSolutions },
-      mcqs: mod.c11EngH3Mcqs,
-      exercises: [{ id: "ex-c11-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c11-eng-h3": () => require("./content/c11-eng-h3").c11EngH3,
   "c11-eng-h4": () => {
     const mod = require("./content/c11-eng-h4");
     return {

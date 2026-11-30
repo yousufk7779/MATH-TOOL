@@ -1,880 +1,286 @@
-// Class 11 English (Hornbill) - Chapter 3: We're Not Afraid to Die... If We Can All Be Together by Gordon Cook and Alan East
-// Standardized for JKBOSE & CBSE / NCERT Curriculum
-// Gold Standard 3-Tab Architecture & Deep Prose Reference Guide
-// Theme Color: #2196F3 (Oceanic Blue / Maritime Theme)
-
-const themeColor = "#2196F3";
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 1: REFERENCE OVERVIEW                         */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH3HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- QUICK GLOSSARY & KEY LITERARY CONCEPTS CARD -->
-  <div style="background: rgba(33, 150, 243, 0.06); border: 1.5px solid #2196F3; border-radius: 12px; padding: 18px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-    <h2 class="text-center" style="color: #2196F3; font-weight: bold; margin: 0 0 6px 0; font-size: 20px;">📖 Quick Glossary &amp; Essential Maritime Snapshot</h2>
-    <p class="text-center" style="color: #90CAF9; margin: 0 0 16px 0; font-size: 14.5px;">Hornbill Prose &bull; Chapter 3: We're Not Afraid to Die... If We Can All Be Together &bull; Gordon Cook &amp; Alan East</p>
-
-    <div style="display: flex; flex-direction: column; gap: 12px;">
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #2196F3; border-radius: 6px;">
-        <b style="color: #2196F3; font-size: 16px; display: block; margin-bottom: 4px;">1. Genre &amp; Form:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">First-person Non-fiction Maritime Survival Memoir. A gripping, authentic real-life account of human endurance, familial bonding, and courageous seamanship during an oceanic circumnavigation.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #2196F3; border-radius: 6px;">
-        <b style="color: #2196F3; font-size: 16px; display: block; margin-bottom: 4px;">2. Central Conflict:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Human ingenuity, unyielding optimism, and structural engineering vs. the colossal, tempestuous forces of the Southern Indian Ocean &mdash; one of the world's roughest maritime expanses.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #2196F3; border-radius: 6px;">
-        <b style="color: #2196F3; font-size: 16px; display: block; margin-bottom: 4px;">3. The Psychological Core:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">The unshakeable conviction of six-year-old Jonathan: <i>"We aren't afraid of dying if we can all be together"</i>, coupled with seven-year-old Suzanne's heroic composure in concealing severe cranial injuries to avoid demoralizing her father.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #2196F3; border-radius: 6px;">
-        <b style="color: #2196F3; font-size: 16px; display: block; margin-bottom: 4px;">4. Key Motifs &amp; Nautical Symbols:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;"><b>Wavewalker</b> (symbol of family dream and maritime resilience), <b>The Sea Anchor &amp; Heavy Mooring Rope</b> (human defense against uncontrollable nature), <b>Mayday Calls</b> (extreme vulnerability in cosmic isolation), and <b>Île Amsterdam</b> (a tiny volcanic pinprick in the ocean embodying hope and deliverance).</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION 1.1: ABOUT THE AUTHORS & EXPEDITION CONTEXT -->
-  <h2 style="color: #2196F3; font-weight: bold; border-bottom: 2px solid #2196F3; padding-bottom: 6px; margin-top: 30px;">1.1 About the Authors &amp; The Historic Voyage Inspiration</h2>
-  <p><b>Gordon Cook</b> is an acclaimed Canadian sailor, Olympic competitor, and maritime journalist. Born in Toronto in 1968, Cook grew up with an intense passion for oceanic navigation. Collaborating with writer <b>Alan East</b>, he recorded this firsthand, deeply moving autobiographical account of his family's perilous circumnavigation across the globe.</p>
-  
-  <p>The expedition was inspired by the historic 200-year-old voyage of <b>Captain James Cook</b>, the legendary British navigator and cartographer who completed his famous round-the-world voyage between 1768 and 1771. For sixteen years, the narrator and his wife Mary spent every spare moment honing their seafaring skills in treacherous British coastal waters. They custom-built and rigorously tested their vessel, <b>Wavewalker</b> &mdash; a 23-meter, 30-ton wooden-hulled beauty &mdash; against the roughest maritime weather before embarking on their planned three-year, 105,000-kilometer expedition with their two children, Suzanne (aged 7) and Jonathan (aged 6).</p>
-
-  <!-- SECTION 1.2: CORE THEMATIC DIMENSIONS -->
-  <h2 style="color: #2196F3; font-weight: bold; border-bottom: 2px solid #2196F3; padding-bottom: 6px; margin-top: 30px;">1.2 Core Thematic Dimensions &amp; Conceptual Insights</h2>
-  <p>The narrative weaves together crucial psychological, philosophical, and nautical themes:</p>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin: 18px 0;">
-    <div style="background: rgba(33, 150, 243, 0.08); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #2196F3; font-size: 16px;">(i) Indomitable Human Spirit &amp; Relentless Optimism:</b>
-      <span style="display: block; color: #FFFFFF; margin-top: 4px;">The central message demonstrates that positive mental attitude and psychological grit enable human beings to endure the direst stress. Despair and panic guarantee defeat; pragmatic problem-solving, emotional calm, and relentless hope preserve life against overwhelming odds.</span>
-    </div>
-    <div style="background: rgba(33, 150, 243, 0.08); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #2196F3; font-size: 16px;">(ii) Heroic Fortitude and Empathy in Children:</b>
-      <span style="display: block; color: #FFFFFF; margin-top: 4px;">The children exhibit astonishing maturity surpassing that of seasoned adults. Six-year-old Jonathan reframes the fear of death into unconditional family solidarity, while seven-year-old Sue stoically hides a massive cranial hematoma and deep lacerations so as not to divert her father's concentration from saving the drowning vessel.</span>
-    </div>
-    <div style="background: rgba(33, 150, 243, 0.08); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #2196F3; font-size: 16px;">(iii) Collective Leadership, Teamwork &amp; Comradery:</b>
-      <span style="display: block; color: #FFFFFF; margin-top: 4px;">Survival is made possible through seamless collective effort. The hired crewmen &mdash; American Larry Vigil and Swiss Herb Seigler &mdash; pump churning seawater continuously for endless hours like tireless machines. Mary mans the steering wheel amidst pounding waves, and the narrator strategizes repairs with cool engineering logic.</span>
-    </div>
-    <div style="background: rgba(33, 150, 243, 0.08); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #2196F3; font-size: 16px;">(iv) Pragmatic Seamanship &amp; Resourcefulness under Crisis:</b>
-      <span style="display: block; color: #FFFFFF; margin-top: 4px;">When specialized maritime equipment fails &mdash; short-circuited electric pumps, broken main compass, lost life rafts &mdash; the crew adapts. The captain stretches waterproof canvas with screws over gaping starboard holes, calculates magnetic declination manually, and navigates with a backup magnetic compass to pinpoint an isolated speck of land.</span>
-    </div>
-  </div>
-
-  <!-- SECTION 1.3: COMPREHENSIVE VOYAGE LOG -->
-  <h2 style="color: #2196F3; font-weight: bold; border-bottom: 2px solid #2196F3; padding-bottom: 6px; margin-top: 30px;">1.3 Comprehensive Chronological Voyage Log (The Four Phases &amp; Climax)</h2>
-  <p>The expedition is divided into four distinct phases marked by escalating tension, catastrophic crisis, and heroic resolution:</p>
-
-  <h3 style="color: #2196F3; font-weight: bold; margin-top: 22px;">Phase 1: Plymouth to Cape Town &mdash; The Flawless Passage (July 1976 &ndash; Dec 1976)</h3>
-  <p>In July 1976, the narrator, his wife Mary, son Jonathan (6), and daughter Suzanne (7) set sail from Plymouth, England. The first leg of their planned three-year journey covered 105,000 kilometers down the west coast of Africa to Cape Town, completed pleasantly and without mishap. Before setting out eastward into the perilous Southern Indian Ocean, the captain recruited two experienced professional seamen: <b>Larry Vigil</b> (an American) and <b>Herb Seigler</b> (a Swiss) to help navigate the world's roughest ocean.</p>
-
-  <h3 style="color: #2196F3; font-weight: bold; margin-top: 22px;">Phase 2: Into the Roaring Forties &mdash; Festive Defiance (Dec 25 &ndash; Jan 1)</h3>
-  <p>Heading east out of Cape Town, they immediately encountered strong gales. For weeks, the winds blew continuously. The narrator was not perturbed by wind velocity, but by the alarming size of the waves &mdash; surging up to 15 meters high, matching the height of their main mast:</p>
-  <ul style="margin: 8px 0 16px 20px; color: #E0E0E0; line-height: 1.8;">
-    <li><b style="color: #2196F3;">Christmas Day:</b> Despite atrocious weather 3,500 kilometers east of Cape Town, the family celebrated Christmas with a decorated tree, carols, and festive dinner.</li>
-    <li><b style="color: #2196F3;">New Year's Day:</b> The new year dawned with no improvement in weather. The crew reasoned that conditions had to change soon; ironically, the weather did change &mdash; but drastically for the worse.</li>
-  </ul>
-
-  <h3 style="color: #2196F3; font-weight: bold; margin-top: 22px;">Phase 3: The Cataclysm of January 2 &mdash; The Colossal Wave Strike</h3>
-  <p>At dawn on January 2, the sea turned gigantic. Sailing with only a small storm jib, the vessel was still making eight knots. As each monster wave lifted the boat, the crew gazed upon endless green mountainous seas rolling toward them, accompanied by a deafening roar of wind and spray:</p>
-  <ul style="margin: 8px 0 16px 20px; color: #E0E0E0; line-height: 1.8;">
-    <li><b style="color: #2196F3;">Storm Precautions:</b> The crew dropped the storm jib, lashed a heavy mooring rope in a loop across the stern, double-lashed everything on board, went through their life-raft drill, attached lifelines, and put on oilskins and life jackets.</li>
-    <li><b style="color: #2196F3;">Ominous Silence:</b> At 6:00 PM, an ominous stillness settled over the ocean. The wind dropped abruptly, and the sky turned pitch black.</li>
-    <li><b style="color: #2196F3;">The Monster Wave:</b> A colossal, perfectly vertical wave &mdash; twice the height of any previous wave, with a terrifying breaking crest &mdash; rose directly behind the ship. The narrator initially mistook it for an approaching cloud before realizing in sheer horror that it was an insurmountable vertical wall of water.</li>
-    <li><b style="color: #2196F3;">The Explosion &amp; Catastrophe:</b> Wavewalker climbed the face of the wave. Just as its bow reached the crest, a tremendous explosion tore through the deck. A ferocious torrent of green and white water slammed over the ship. The narrator's head smashed violently into the steering wheel, and he was hurled flying overboard into the churning ocean, fully conscious of his impending death.</li>
-    <li><b style="color: #2196F3;">Miraculous Return:</b> As his head popped out of the water, he saw Wavewalker capsizing, its masts lying completely horizontal. Suddenly, another massive wave slammed the boat upright. His lifeline jerked taut; he grabbed the guard rails and tumbled through the air into the main deck. Successive waves tossed him around the deck like a rag doll, cracking his left ribs and smashing his teeth, filling his mouth with blood.</li>
-  </ul>
-
-  <h3 style="color: #2196F3; font-weight: bold; margin-top: 22px;">Phase 4: The 36-Hour Survival Battle &mdash; Pumping &amp; Emergency Repairs (Jan 3 &ndash; Jan 5)</h3>
-  <p>Despite his injuries, the captain located the wheel. Mary rushed up, shouting that the decks were smashed and they were sinking. Handing the wheel to Mary, the captain scrambled below:</p>
-  <ul style="margin: 8px 0 16px 20px; color: #E0E0E0; line-height: 1.8;">
-    <li><b style="color: #2196F3;">Larry &amp; Herb Pumping:</b> The two hired crewmen were pumping frantically like madmen. Clothes, crockery, charts, tins, and toys sloshed wildly in deep water.</li>
-    <li><b style="color: #2196F3;">Children's Bunk:</b> The captain checked on the children. Sue had a swelling above her eyes &mdash; a massive bump &mdash; but insisted she was fine.</li>
-    <li><b style="color: #2196F3;">Emergency Engineering:</b> Grabbing a hammer, screws, and waterproof canvas, the narrator struggled back to the deck. The entire starboard side had been bashed open, taking in tons of water with every cresting wave. By securing canvas across the gaping openings, he successfully deflected the rushing water over the side.</li>
-    <li><b style="color: #2196F3;">Pump Failures:</b> Debris floating in the cabins clogged the handpumps, and the electric pump short-circuited. Water rose dangerously. Fortunately, the narrator remembered a spare electric pump under the chartroom floor, connected it to an out-pipe, and it functioned.</li>
-    <li><b style="color: #2196F3;">Continuous Pumping through the Night:</b> The crew spent the freezing night of January 3 pumping water, steering, and transmitting unanswered Mayday calls &mdash; their remote position in the southern ocean rendering radio signals ineffective.</li>
-    <li><b style="color: #2196F3;">January 4 &mdash; First Respite:</b> After 36 hours of continuous pumping, water levels were under control. At 4:00 PM on January 4, they ate their first meal in almost two days &mdash; corned beef and cracker biscuits.</li>
-    <li><b style="color: #2196F3;">Return of Black Clouds:</b> By 4:00 PM, black clouds gathered again; winds accelerated to 40 knots, and waves towered once more. By morning on January 5, the situation was again desperate.</li>
-  </ul>
-
-  <h3 style="color: #2196F3; font-weight: bold; margin-top: 22px;">The Climax: Jonathan's Courage &amp; Pinpointing Île Amsterdam (Jan 5 &ndash; Jan 6)</h3>
-  <p>On the morning of January 5, the narrator went in to comfort the children. Jonathan asked directly, <i>"Daddy, are we going to die?"</i> When the father tried to reassure him, the six-year-old uttered the words that defined their struggle:</p>
-  
-  <div style="background: rgba(33, 150, 243, 0.15); border: 1.5px solid #2196F3; border-radius: 8px; padding: 14px 18px; margin: 15px 0; text-align: center;">
-    <span style="color: #FFFFFF; font-size: 17px; font-weight: bold; font-style: italic;">
-      "We aren't afraid of dying if we can all be together &mdash; you and Mummy, Sue and I."
-    </span>
-  </div>
-
-  <p>These words infused the narrator with renewed determination. That afternoon, Sue presented him with a handmade card featuring caricatures of her parents with the words: <i>"Here are some funny people. Did they make you laugh? I laughed a lot as well. Inside was a message: O, how I love you both. So this book is to say thank you and let's hope for the best."</i></p>
-
-  <p>Analyzing their coordinates, the captain calculated that their main hull was too damaged to reach Australia. Their only hope lay in reaching a tiny pinprick of land 65 kilometers wide in 150,000 square kilometers of ocean &mdash; <b>Île Amsterdam</b>, a French scientific research station:</p>
-  <ul style="margin: 8px 0 16px 20px; color: #E0E0E0; line-height: 1.8;">
-    <li><b style="color: #2196F3;">Navigational Math:</b> Checking the main compass (damaged) and calculating magnetic variation against a secondary compass, the captain instructed Larry at 2:00 PM to steer a course of <b>185 degrees</b>, predicting they might sight the island around 5:00 PM.</li>
-    <li><b style="color: #2196F3;">The Blessed Sighting:</b> Exhausted and resigned, the narrator fell asleep. He awoke at 6:00 PM, fearing they had missed the island. Suddenly, Jonathan and Sue burst into his cabin: <i>"You are the best daddy in the whole world &mdash; and the best captain!"</i> Sighting out from deck, he beheld the stark, volcanic outline of Île Amsterdam &mdash; a bleak rock with little vegetation, but to them, the most breathtakingly beautiful island on earth.</li>
-    <li><b style="color: #2196F3;">Deliverance:</b> Anchoring offshore that night, they were greeted the next morning by all <b>28 inhabitants</b> of the scientific station, who cheered and helped them ashore.</li>
-  </ul>
-
-  <!-- SECTION 1.4: DETAILED CHARACTER SKETCHES -->
-  <h2 style="color: #2196F3; font-weight: bold; border-bottom: 2px solid #2196F3; padding-bottom: 6px; margin-top: 30px;">1.4 Detailed Psychological Character Sketches</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin: 18px 0;">
-    <!-- NARRATOR -->
-    <div style="background: rgba(0,0,0,0.3); border: 1.5px solid #2196F3; border-radius: 8px; padding: 16px;">
-      <h3 style="color: #2196F3; margin-top: 0; font-size: 18px;">⚓ 1. The Narrator / Captain (Gordon Cook)</h3>
-      <p style="margin: 6px 0; color: #F8FAFC;"><b style="color: #2196F3;">Steely Leadership &amp; Composure:</b> A 39-year-old businessman and passionate sailor. Despite catastrophic bodily injury (cracked ribs, smashed teeth, loss of consciousness), he refuses panic. His mind functions like a disciplined engineering computer &mdash; triaging repairs, fashioning canvas covers, finding backup pumps, and calculating magnetic deviation.</p>
-      <p style="margin: 6px 0; color: #F8FAFC;"><b style="color: #2196F3;">Devoted Father &amp; Husband:</b> Deeply inspired by his children's love, he draws psychological strength from Jonathan's brave words and Sue's handmade card, converting despair into fierce survival instinct.</p>
-    </div>
-
-    <!-- MARY -->
-    <div style="background: rgba(0,0,0,0.3); border: 1.5px solid #2196F3; border-radius: 8px; padding: 16px;">
-      <h3 style="color: #2196F3; margin-top: 0; font-size: 18px;">👩 2. Mary (The Wife &amp; Co-Voyager)</h3>
-      <p style="margin: 6px 0; color: #F8FAFC;"><b style="color: #2196F3;">Unyielding Steadfastness:</b> Shared the sixteen-year dream of maritime circumnavigation. At the moment of critical emergency, when the deck broke open, she immediately took command of the wheel amidst roaring water, holding the vessel steady while her husband scrambled to plug the leaks.</p>
-      <p style="margin: 6px 0; color: #F8FAFC;"><b style="color: #2196F3;">Quiet Resilience:</b> Endured sleepless nights, prepared meals during brief lulls, and supported the crew without uttering a word of complaint or hysteria.</p>
-    </div>
-
-    <!-- JONATHAN -->
-    <div style="background: rgba(0,0,0,0.3); border: 1.5px solid #2196F3; border-radius: 8px; padding: 16px;">
-      <h3 style="color: #2196F3; margin-top: 0; font-size: 18px;">👦 3. Jonathan (The 6-Year-Old Son)</h3>
-      <p style="margin: 6px 0; color: #F8FAFC;"><b style="color: #2196F3;">Fearless Innocence &amp; Solidarity:</b> Only six years old, Jonathan embodies pure courage. Facing the stark reality of drowning, he shows no terror. His statement &mdash; <i>"We aren't afraid of dying if we can all be together"</i> &mdash; forms the emotional backbone and moral triumph of the entire memoir.</p>
-      <p style="margin: 6px 0; color: #F8FAFC;"><b style="color: #2196F3;">Affectionate Pride:</b> Rushes to congratulate his father upon sighting Île Amsterdam, proclaiming him the best daddy and captain in the world.</p>
-    </div>
-
-    <!-- SUZANNE -->
-    <div style="background: rgba(0,0,0,0.3); border: 1.5px solid #2196F3; border-radius: 8px; padding: 16px;">
-      <h3 style="color: #2196F3; margin-top: 0; font-size: 18px;">👧 4. Suzanne / Sue (The 7-Year-Old Daughter)</h3>
-      <p style="margin: 6px 0; color: #F8FAFC;"><b style="color: #2196F3;">Incredible Stoicism:</b> Suffered a massive bump above her eyes, two black eyes, and a deep cut on her arm when the cabin was tossed. She concealed the agony of her injuries because she did not want to worry her father while he was struggling to save the ship (she later required six minor operations to remove a blood clot between her skin and skull).</p>
-      <p style="margin: 6px 0; color: #F8FAFC;"><b style="color: #2196F3;">Creative Compassion:</b> Drew a humorous, loving card for her parents to bring cheer in their darkest hour, showing immense emotional intelligence.</p>
-    </div>
-
-    <!-- CREWMEN -->
-    <div style="background: rgba(0,0,0,0.3); border: 1.5px solid #2196F3; border-radius: 8px; padding: 16px;">
-      <h3 style="color: #2196F3; margin-top: 0; font-size: 18px;">💪 5. Larry Vigil (American) &amp; Herb Seigler (Swiss)</h3>
-      <p style="margin: 6px 0; color: #F8FAFC;"><b style="color: #2196F3;">Exemplary Professionalism:</b> Hired at Cape Town to assist in crossing the Southern Ocean. During the supreme crisis, they pumped water non-stop for 36 hours without despair, maintaining an upbeat attitude that kept the ship buoyant.</p>
-    </div>
-  </div>
-
-  <!-- SECTION 1.5: LITERARY DEVICES TABLE -->
-  <h2 style="color: #2196F3; font-weight: bold; border-bottom: 2px solid #2196F3; padding-bottom: 6px; margin-top: 30px;">1.5 Poetic &amp; Literary Devices Master Table</h2>
-  <p>Board exams frequently test figurative devices, nautical imagery, and symbolic language from this chapter:</p>
-
-  <div class="table-container" style="overflow-x: auto; margin: 18px 0;">
-    <table style="width: 100%; border-collapse: collapse; background: rgba(0,0,0,0.35); font-size: 14.5px; border: 1px solid rgba(33, 150, 243, 0.4);">
-      <thead>
-        <tr style="background: #2196F3; color: #FFFFFF;">
-          <th style="padding: 10px; border: 1px solid #1976D2; text-align: left; width: 22%;">Literary Device</th>
-          <th style="padding: 10px; border: 1px solid #1976D2; text-align: left; width: 38%;">Quote / Textual Example</th>
-          <th style="padding: 10px; border: 1px solid #1976D2; text-align: left; width: 40%;">Literary &amp; Thematic Significance</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #2196F3;">Simile</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"I was tossed around the deck like a rag doll."</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Vividly conveys the absolute helplessness of a human body tossed violently by titanic oceanic forces.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #2196F3;">Metaphor</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"...pinpricks in the vast ocean."</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Compares tiny islands (like Île Amsterdam) to microscopic pinholes on the colossal canvas of the Southern Indian Ocean.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #2196F3;">Personification</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"The roaring of the wave was deafening to the ears." / "...the waves seemed to march towards us."</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Gives living, predatory attributes to monstrous waves marching like a hostile army against a frail boat.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #2196F3;">Auditory &amp; Visual Imagery</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"A torrent of green and white water broke over the ship... thunderous crash."</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Creates intense sensory immersion, enabling the reader to see the foaming wall and hear the violent impact.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #2196F3;">Irony</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"We reasoned that it had to change soon. And it did change &mdash; for the worse."</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Situational irony that subverts the voyagers' cheerful New Year expectations with near-fatal disaster.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #2196F3;">Symbolism</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"Île Amsterdam: a bleak piece of volcanic rock... the most beautiful island."</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Symbolizes survival, rebirth, and the ultimate victory of human hope over cosmic desolation.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 1.6: NAUTICAL GLOSSARY -->
-  <h2 style="color: #2196F3; font-weight: bold; border-bottom: 2px solid #2196F3; padding-bottom: 6px; margin-top: 30px;">1.6 Essential Nautical &amp; Seafaring Glossary</h2>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin: 16px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #2196F3; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #2196F3;">Knot:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">A unit of speed equal to one nautical mile (approx. 1.852 km or 1.15 miles) per hour.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #2196F3; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #2196F3;">Storm Jib:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">A small, heavy triangular sail hoisted at the bow of a ship in gale conditions to maintain steerage.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #2196F3; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #2196F3;">Stern &amp; Bow:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;"><b>Bow:</b> The front end of a ship. <b>Stern:</b> The back or rear end of a ship.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #2196F3; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #2196F3;">Port &amp; Starboard:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;"><b>Port:</b> The left-hand side of a ship facing forward. <b>Starboard:</b> The right-hand side.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #2196F3; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #2196F3;">Hull &amp; Keel:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;"><b>Hull:</b> Main body of a ship. <b>Keel:</b> The longitudinal structural spine along the center bottom.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #2196F3; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #2196F3;">Mayday Calls:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">International radio distress signal (from French <i>'m'aider'</i> &mdash; help me) used by ships and aircraft in grave danger.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #2196F3; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #2196F3;">Sea Anchor:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">A conical drogue or heavy line dragged behind a boat to slow down drift and keep its head to the wind.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #2196F3; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #2196F3;">Sextant:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">An astronomical instrument used by navigators to measure angular distance between the horizon and a celestial body.</span>
-    </div>
-  </div>
-
-  <!-- SECTION 1.7: STORY MILESTONES FLOW -->
-  <h2 style="color: #2196F3; font-weight: bold; border-bottom: 2px solid #2196F3; padding-bottom: 6px; margin-top: 30px;">1.7 Chronological Plot Milestones Flow</h2>
-  <div style="background: rgba(33, 150, 243, 0.05); border: 1px dashed #2196F3; border-radius: 10px; padding: 16px; margin: 16px 0;">
-    <div style="display: flex; flex-direction: column; gap: 10px;">
-      <div style="color: #FFFFFF;"><b style="color: #2196F3;">Milestone 1:</b> Departure from Plymouth (July 1976) &bull; 105,000 km to Cape Town &bull; Hiring Larry Vigil and Herb Seigler.</div>
-      <div style="color: #FFFFFF;"><b style="color: #2196F3;">Milestone 2:</b> Southern Indian Ocean Gales &bull; 15-meter waves &bull; Christmas and New Year celebrations at sea amidst storm.</div>
-      <div style="color: #FFFFFF;"><b style="color: #2196F3;">Milestone 3:</b> The Catastrophe of Jan 2 &bull; Vertical monster wave &bull; Explosion on deck &bull; Narrator thrown overboard &bull; Broken ribs, flooded cabins.</div>
-      <div style="color: #FFFFFF;"><b style="color: #2196F3;">Milestone 4:</b> The 36-Hour Battle &bull; Larry &amp; Herb pumping furiously &bull; Canvas stretched over hull &bull; Backup electric pump saves ship &bull; Jonathan's immortal quote.</div>
-      <div style="color: #FFFFFF;"><b style="color: #2196F3;">Milestone 5:</b> Deliverance at Île Amsterdam &bull; Compass calculation (185 degrees) &bull; Anchoring at French scientific outpost &bull; Welcomed by 28 inhabitants.</div>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 2: BOARD EXAM SOLUTIONS                       */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH3HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- SECTION HEADER -->
-  <div style="background: rgba(33, 150, 243, 0.12); border-left: 5px solid #2196F3; padding: 12px 18px; border-radius: 4px; margin-bottom: 24px;">
-    <h2 style="color: #2196F3; font-weight: bold; margin: 0; font-size: 20px;">
-      BOARD EXAMINATION QUESTIONS &amp; ANSWERS &bull; WE'RE NOT AFRAID TO DIE...
-    </h2>
-    <span style="color: #90CAF9; font-size: 14px;">Section A: Extract Questions (1M) &bull; Section B: Short Answers (3M) &bull; Section C: Long Answers (6M) &bull; Section D: NCERT Official Solutions</span>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- SECTION A: EXTRACT-BASED QUESTIONS (1 MARK EACH)                           -->
-  <!-- ========================================================================= -->
-  <h2 style="color: #2196F3; font-weight: bold; border-bottom: 2px solid #2196F3; padding-bottom: 6px; margin-top: 25px;">
-    SECTION A: Extract-Based Objective Questions (1 Mark Each)
-  </h2>
-
-  <!-- EXTRACT 1 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(33, 150, 243, 0.35); border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <p style="font-style: italic; color: #F8FAFC; margin-top: 0; line-height: 1.6;">
-      <b>Extract 1:</b> "At dawn on January 2, the waves were gigantic. We were sailing with only a small storm jib and were still making eight knots. As the ship rose to the top of each wave we could see endless enormous seas rolling towards us, and the screaming of the wind and spray was painful to the ears."
-    </p>
-    
-    <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px;">
-      <div>
-        <b style="color: #2196F3;">Q1 (i): What nautical sail was the ship using on the morning of January 2, and what speed was it maintaining?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> The ship was sailing with only a small storm jib and was still maintaining a speed of eight knots.</span>
-      </div>
-      <div>
-        <b style="color: #2196F3;">Q1 (ii): What terrifying spectacle did the voyagers see as the ship rose to the crest of each wave?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> They saw endless, enormous mountainous green seas rolling inexorably toward their boat.</span>
-      </div>
-      <div>
-        <b style="color: #2196F3;">Q1 (iii): What sensory impact did the wind and sea spray have on the voyagers?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> The deafening screaming of the wind and the freezing, high-velocity spray were physically painful to their ears.</span>
-      </div>
-      <div>
-        <b style="color: #2196F3;">Q1 (iv): Name the ocean in which the voyagers were experiencing these giant waves.</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> The Southern Indian Ocean, known as one of the roughest and most treacherous bodies of water on the planet.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- EXTRACT 2 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(33, 150, 243, 0.35); border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <p style="font-style: italic; color: #F8FAFC; margin-top: 0; line-height: 1.6;">
-      <b>Extract 2:</b> "A tremendous explosion shook the deck. A torrent of green and white water broke over the ship, my head smashed into the wheel and I was aware of flying overboard and sinking below the waves. I accepted my approaching death, and as I was losing consciousness, I felt quite peaceful."
-    </p>
-    
-    <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px;">
-      <div>
-        <b style="color: #2196F3;">Q2 (i): What caused the 'tremendous explosion' that shook the deck of Wavewalker?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> A colossal, perfectly vertical monster wave struck the ship with immense hydraulic force, breaking violently across the deck.</span>
-      </div>
-      <div>
-        <b style="color: #2196F3;">Q2 (ii): What physical trauma did the narrator suffer during the wave's initial impact?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> His head smashed violently into the steering wheel, and he was hurled flying overboard into the churning ocean.</span>
-      </div>
-      <div>
-        <b style="color: #2196F3;">Q2 (iii): What unexpected psychological state did the narrator experience as he began drowning?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> He accepted his imminent death with quiet resignation and experienced a feeling of profound, tranquil peace as he lost consciousness.</span>
-      </div>
-      <div>
-        <b style="color: #2196F3;">Q2 (iv): What saved the narrator from permanently drowning in the ocean?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Another massive wave slammed Wavewalker upright, jerking his tethered lifeline taut and allowing him to grab the guard rails and scramble back aboard.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- EXTRACT 3 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(33, 150, 243, 0.35); border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <p style="font-style: italic; color: #F8FAFC; margin-top: 0; line-height: 1.6;">
-      <b>Extract 3:</b> "I went in to comfort the children. Jon asked, 'Daddy, are we going to die?' I tried to assure him that we could make it. 'But, Daddy,' he went on, 'we aren't afraid of dying if we can all be together &mdash; you and Mummy, Sue and I.' I could find no words to respond, but I left the children's cabin determined to fight the sea with everything I had."
-    </p>
-    
-    <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px;">
-      <div>
-        <b style="color: #2196F3;">Q3 (i): What question did six-year-old Jonathan ask his father during the peak crisis?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Jon asked directly, <i>"Daddy, are we going to die?"</i></span>
-      </div>
-      <div>
-        <b style="color: #2196F3;">Q3 (ii): How did Jonathan redefine the concept of dying in his subsequent statement?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> He stated that death holds no terror as long as the entire family remains together in solidarity.</span>
-      </div>
-      <div>
-        <b style="color: #2196F3;">Q3 (iii): What psychological transformation did Jonathan's words trigger in the narrator?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> His words banished despair and infused the narrator with fierce, renewed resolve to fight the tempest with every ounce of his strength.</span>
-      </div>
-      <div>
-        <b style="color: #2196F3;">Q3 (iv): Why is this dialogue considered the thematic cornerstone of the entire chapter?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Because it gives the chapter its title and embodies the indomitable power of familial love over physical peril.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- EXTRACT 4 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(33, 150, 243, 0.35); border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <p style="font-style: italic; color: #F8FAFC; margin-top: 0; line-height: 1.6;">
-      <b>Extract 4:</b> "When I came on deck, Sue and Jon rushed in and gave me a hug. 'You are the best daddy in the whole world &mdash; and the best captain,' my son shouted. 'Why, what's happened?' I asked. 'Because you found the island,' they cheered. It was Île Amsterdam &mdash; a bleak piece of volcanic rock, but to us, the most beautiful island in the world!"
-    </p>
-    
-    <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px;">
-      <div>
-        <b style="color: #2196F3;">Q4 (i): Why did the children praise the narrator as 'the best daddy and the best captain'?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Because through accurate navigation, he successfully guided their battered vessel to Île Amsterdam, saving their lives.</span>
-      </div>
-      <div>
-        <b style="color: #2196F3;">Q4 (ii): What kind of landmass was Île Amsterdam geographically?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> It was a bleak volcanic island with sparse vegetation, hosting a French scientific research station.</span>
-      </div>
-      <div>
-        <b style="color: #2196F3;">Q4 (iii): Explain the paradox: Why did the narrator consider a 'bleak piece of volcanic rock' as 'the most beautiful island in the world'?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Because after staring death in the face in the endless ocean, this tiny rock meant salvation, survival, and firm ground under their feet.</span>
-      </div>
-      <div>
-        <b style="color: #2196F3;">Q4 (iv): How many human inhabitants lived on Île Amsterdam to welcome them?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Exactly 28 inhabitants (French scientists and station personnel) welcomed and assisted them ashore.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- SECTION B: SHORT ANSWER QUESTIONS (3 MARKS EACH | 40-50 WORDS)             -->
-  <!-- ========================================================================= -->
-  <h2 style="color: #2196F3; font-weight: bold; border-bottom: 2px solid #2196F3; padding-bottom: 6px; margin-top: 30px;">
-    SECTION B: Short Answer Questions (3 Marks Each | 40-50 Words)
-  </h2>
-
-  <!-- Q1 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #2196F3; font-size: 16px;">Q1: How did the narrator and his wife Mary prepare for their ambitious round-the-world voyage?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> Inspired by Captain James Cook's voyage, the couple spent 16 years dedicating every leisure hour to mastering seafaring skills in British coastal waters. They custom-built <i>Wavewalker</i> &mdash; a 23-meter, 30-ton wooden-hulled vessel &mdash; and tested it across months in the roughest available weather before setting sail.</p>
-  </div>
-
-  <!-- Q2 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #2196F3; font-size: 16px;">Q2: Why did the narrator take on Larry Vigil and Herb Seigler at Cape Town?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> Before heading east into the Southern Indian Ocean, the narrator hired American Larry Vigil and Swiss Herb Seigler. He knew the Southern Ocean was notorious as one of the world's roughest seas, and two seasoned professional crewmen were vital to tackle unpredictable gales and colossal swells.</p>
-  </div>
-
-  <!-- Q3 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #2196F3; font-size: 16px;">Q3: How did the voyagers celebrate Christmas Day and New Year's Day amidst worsening weather?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> Despite ferocious gales 3,500 kilometers east of Cape Town, they celebrated Christmas with high spirits around a decorated tree. On New Year's Day, despite continuous towering waves, they maintained optimism, hoping conditions would improve, although the weather soon deteriorated into disaster.</p>
-  </div>
-
-  <!-- Q4 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #2196F3; font-size: 16px;">Q4: What immediate precautions did the crew take on January 2 to battle the impending tempest?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> To slow down the speeding boat, they dropped the storm jib and lashed a heavy mooring rope in a loop across the stern. They double-lashed all gear, carried out life-raft drills, attached lifelines, and donned waterproof oilskins and life jackets.</p>
-  </div>
-
-  <!-- Q5 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #2196F3; font-size: 16px;">Q5: Describe the appearance and impact of the colossal wave that hit Wavewalker on January 2.</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> Rising at 6:00 PM after an eerie silence, the wave was perfectly vertical, twice the height of any previous wave, with a terrifying crest. It smashed into Wavewalker with an explosive roar, flooding the decks, hurling the captain overboard, and breaking the boat's starboard frame.</p>
-  </div>
-
-  <!-- Q6 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #2196F3; font-size: 16px;">Q6: What physical injuries did the narrator suffer after being thrown back onto the ship?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> Thrown violently across the deck like a rag doll by succeeding waves, the narrator sustained cracked left ribs and several broken teeth. His mouth filled with blood, yet he fought through intense pain to grab the steering wheel and command emergency operations.</p>
-  </div>
-
-  <!-- Q7 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #2196F3; font-size: 16px;">Q7: What emergency engineering measures did the captain implement to prevent the boat from sinking?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> With the starboard side smashed wide open, each wave pushed tons of water into the hull. Armed with a hammer, screws, and canvas, the captain stretched waterproof canvas sheets across the gaping holes, successfully deflecting incoming seawater over the side.</p>
-  </div>
-
-  <!-- Q8 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #2196F3; font-size: 16px;">Q8: What double pump disaster struck Wavewalker, and how was it overcome?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> Debris floating in the cabins clogged the manual handpumps, and the main electric pump short-circuited under rising water. In desperation, the narrator found a spare electric pump stored beneath the chartroom floor, connected it to an out-pipe, and pumped water successfully.</p>
-  </div>
-
-  <!-- Q9 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #2196F3; font-size: 16px;">Q9: How did seven-year-old Suzanne demonstrate extraordinary courage and consideration?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> Sue suffered a severe head trauma, developing a massive bump above her eyes, two blackened swollen eyes, and a deep arm laceration. Yet she never cried, explaining later that she didn't want to worry her father while he was struggling to save their lives.</p>
-  </div>
-
-  <!-- Q10 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #2196F3; font-size: 16px;">Q10: What did the handmade card made by Suzanne convey to her parents?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The card contained funny caricatures of Mary and the narrator, expressing Sue's immense love and gratitude. It brought laughter amidst existential terror, revitalizing the narrator's emotional energy and determination to steer the boat to safety.</p>
-  </div>
-
-  <!-- Q11 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #2196F3; font-size: 16px;">Q11: Why were their Mayday radio distress calls unanswered throughout the ordeal?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> Their Mayday calls went unanswered because they were traversing the remote, sparsely travelled southern sector of the Indian Ocean &mdash; an isolated corner of the world far beyond the reliable range of terrestrial coastal radio stations.</p>
-  </div>
-
-  <!-- Q12 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #2196F3; font-size: 16px;">Q12: Why did the narrator calculate that reaching Australia was impossible?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The explosion had splintered the main rib frames down to the keel, and the starboard side was held together only by interior partitions. The weakened hull could not survive the thousands of nautical miles across open ocean to Australia, leaving nearby Île Amsterdam as their only refuge.</p>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- SECTION C: LONG ANSWER QUESTIONS (6 MARKS EACH | 120-150 WORDS)            -->
-  <!-- ========================================================================= -->
-  <h2 style="color: #2196F3; font-weight: bold; border-bottom: 2px solid #2196F3; padding-bottom: 6px; margin-top: 30px;">
-    SECTION C: Long Answer / Thematic Questions (6 Marks Each | 120-150 Words)
-  </h2>
-
-  <!-- LONG QUESTION 1 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(33, 150, 243, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #2196F3; margin-top: 0; font-size: 17px;">
-      Q1: Justify the title of the story "We're Not Afraid to Die... If We Can All Be Together". How does it encapsulate the central philosophy of the narrative?
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> The title <i>"We're Not Afraid to Die... If We Can All Be Together"</i> is directly taken from the poignant words spoken by six-year-old Jonathan during the catastrophic crisis on January 5. It serves as the moral and emotional compass of the entire survival memoir.</p>
-      
-      <p><b>2. Core Thematic Analysis:</b>
-      <br>&bull; <b style="color: #2196F3;">Triumph of Solidarity over Fear:</b> When giant waves crippled <i>Wavewalker</i> and freezing seawater flooded the cabins, despair threatened to overwhelm the adults. Jonathan's innocent yet profound declaration reframed mortality &mdash; proving that emotional unity and familial love transcend the physical fear of death.
-      <br>&bull; <b style="color: #2196F3;">Catalyst for Human Action:</b> The child's statement revitalized the exhausted captain. It transformed his weary resignation into a fierce, indomitable will to save his family. Every repair made, every gallon pumped, and every compass calculation performed was energized by the children's unshakeable faith.
-      <br>&bull; <b style="color: #2196F3;">Universal Human Truth:</b> The title demonstrates that in extreme adversity, psychological cohesion and mutual trust are more powerful than material resources.</p>
-      
-      <p><b>3. Concluding Takeaway:</b> Thus, the title is completely appropriate and impactful, summarizing the triumphant victory of the human spirit over elemental devastation.</p>
-    </div>
-  </div>
-
-  <!-- LONG QUESTION 2 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(33, 150, 243, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #2196F3; margin-top: 0; font-size: 17px;">
-      Q2: Examine the technical and leadership qualities demonstrated by Gordon Cook that enabled Wavewalker to survive the catastrophe.
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> Gordon Cook's survival was neither sheer luck nor chance; it was the direct outcome of disciplined seamanship, crisis leadership, and exceptional technical improvisation under mortal peril.</p>
-      
-      <p><b>2. Core Thematic Analysis:</b>
-      <br>&bull; <b style="color: #2196F3;">Pre-Emptive Seamanship:</b> Recognizing the hazards of the Southern Ocean, Cook had prepared for 16 years, custom-tested <i>Wavewalker</i>, and prudently enlisted two veteran crewmen at Cape Town. When the gale struck, he promptly ordered storm precautions &mdash; dropping the jib and double-lashing gear.
-      <br>&bull; <b style="color: #2196F3;">Unflinching Crisis Control:</b> Despite suffering cracked ribs and broken teeth, he suppressed personal agony, immediately taking command. He allocated tasks rationally &mdash; placing Mary at the wheel, keeping Larry and Herb on the pumps, and performing vital structural repairs himself.
-      <br>&bull; <b style="color: #2196F3;">Engineering &amp; Navigational Mastery:</b> When the starboard hull shattered, he water-proofed the breaches with canvas and screws. When pumps failed, he retrieved a backup electric pump. Finally, using a compromised compass and compensating for magnetic declination, he plotted the precise course of 185 degrees to Île Amsterdam.</p>
-      
-      <p><b>3. Concluding Takeaway:</b> Cook epitomizes the ideal commander whose unshakeable calm, foresight, and technical brilliance guided <i>Wavewalker</i> from certain destruction to safety.</p>
-    </div>
-  </div>
-
-  <!-- LONG QUESTION 3 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(33, 150, 243, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #2196F3; margin-top: 0; font-size: 17px;">
-      Q3: Discuss the exemplary fortitude, maturity, and selflessness shown by the two children, Suzanne and Jonathan, during the disaster.
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> In times of crisis, children are usually perceived as dependents needing comfort. However, in <i>'We're Not Afraid to Die...'</i>, seven-year-old Suzanne and six-year-old Jonathan emerge as veritable pillars of emotional courage.</p>
-      
-      <p><b>2. Core Thematic Analysis:</b>
-      <br>&bull; <b style="color: #2196F3;">Suzanne's Heroic Stoicism:</b> Sue suffered alarming trauma &mdash; a massive forehead hematoma, two black eyes, and a deep arm gash. Yet, she bore the agonizing pain silently without tears. Her explanation &mdash; that she did not wish to distract her father while he fought to keep them afloat &mdash; reveals astounding empathy and selflessness for a seven-year-old.
-      <br>&bull; <b style="color: #2196F3;">Sue's Emotional Intelligence:</b> Recognizing the profound strain on her parents, she created a caricature card conveying love and humor, providing a crucial psychological lifeline when spirits were lowest.
-      <br>&bull; <b style="color: #2196F3;">Jonathan's Philosophical Bravery:</b> Facing imminent death on January 5, Jonathan exhibited fearless tranquility, proclaiming that death holds no terror as long as the family is united.</p>
-      
-      <p><b>3. Concluding Takeaway:</b> The maturity and valor of the young children elevated the voyage into an inspirational legend, proving that courage is not governed by age.</p>
-    </div>
-  </div>
-
-  <!-- LONG QUESTION 4 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(33, 150, 243, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #2196F3; margin-top: 0; font-size: 17px;">
-      Q4: Elaborate on the indispensable role of teamwork, mutual trust, and the hired crewmen in ensuring the survival of Wavewalker.
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> Individual heroism alone cannot navigate a crippled 30-ton vessel through a tempest. Survival on <i>Wavewalker</i> was fundamentally achieved through harmonious teamwork and professional devotion.</p>
-      
-      <p><b>2. Core Thematic Analysis:</b>
-      <br>&bull; <b style="color: #2196F3;">The Unsung Heroes (Larry Vigil &amp; Herb Seigler):</b> Hired at Cape Town, American Larry and Swiss Herb faced terrifying conditions without a whisper of resentment or complaint. For 36 continuous hours, they pumped churning seawater like machines, maintaining an upbeat demeanor that prevented panic from setting in.
-      <br>&bull; <b style="color: #2196F3;">Mary's Invaluable Steadiness:</b> When the massive wave fractured the deck, Mary took the helm without hesitation, steering the ship through monstrous swells while her husband conducted sub-deck repairs.
-      <br>&bull; <b style="color: #2196F3;">Seamless Synchronization:</b> Each individual fulfilled their duty flawlessly &mdash; Mary steered, Larry and Herb pumped, Gordon executed structural repairs and plotted navigation, while the children provided emotional sustenance.</p>
-      
-      <p><b>3. Concluding Takeaway:</b> The narrative proves that when a group operates with complete mutual trust, collective discipline, and selfless dedication, even the fiercest oceanic fury can be conquered.</p>
-    </div>
-  </div>
-
-  <!-- LONG QUESTION 5 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(33, 150, 243, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #2196F3; margin-top: 0; font-size: 17px;">
-      Q5: "Optimism and mental grit help human beings to endure the direst stress." Discuss this statement in the context of Wavewalker's voyage.
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> Human history demonstrates that in existential crises, mental attitude determines survival far more than physical strength. Gordon Cook's narrative stands as an enduring testament to this psychological reality.</p>
-      
-      <p><b>2. Core Thematic Analysis:</b>
-      <br>&bull; <b style="color: #2196F3;">Rejection of Defeatism:</b> Had the narrator surrendered to despair when thrown into the freezing ocean, or when the primary pumps failed, the ship would have succumbed within minutes. His conscious decision to fight through broken ribs and shattered equipment proved decisive.
-      <br>&bull; <b style="color: #2196F3;">Laughter in the Shadow of Death:</b> Suzanne's humorous card and Jonathan's brave words provided psychological armor, replacing crippling dread with focused purpose.
-      <br>&bull; <b style="color: #2196F3;">Pragmatic Realism vs. Blind Hope:</b> Their optimism was not passive wishful thinking; it was active, pragmatic resilience &mdash; calculating wind variations, securing loose fittings, and persistently steering 185 degrees.</p>
-      
-      <p><b>3. Concluding Takeaway:</b> The voyage demonstrates that while life may confront individuals with insurmountable storms, an unyielding spirit and resolute optimism will always find a beacon of hope.</p>
-    </div>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- SECTION D: NCERT OFFICIAL TEXTBOOK EXERCISE SOLUTIONS                      -->
-  <!-- ========================================================================= -->
-  <h2 style="color: #2196F3; font-weight: bold; border-bottom: 2px solid #2196F3; padding-bottom: 6px; margin-top: 30px;">
-    SECTION D: NCERT Official Textbook Exercise Solutions
-  </h2>
-
-  <h3 style="color: #2196F3; font-weight: bold; margin-top: 20px;">Understanding the Text</h3>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin: 16px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #2196F3; font-size: 16px;">Q1: List the steps taken by the captain: (i) to protect the ship when rough weather began, (ii) to check the flooding of the water in the ship.</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b><br>
-      <b>(i) To protect the ship when rough weather began:</b> The captain dropped the storm jib to reduce speed and lashed a heavy mooring rope in a loop across the stern. The crew double-lashed all movable equipment, conducted life-raft drills, attached safety lifelines, and donned oilskins and life jackets.<br>
-      <b>(ii) To check flooding of water:</b> The captain secured waterproof canvas with screws across the smashed starboard frame to deflect rushing seawater over the side. When primary pumps clogged with debris and short-circuited, he connected a spare electric pump stored under the chartroom floor to an out-pipe, successfully draining the flooded interior.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #2196F3; font-size: 16px;">Q2: Describe the mental condition of the voyagers on 4 and 5 January.</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> On January 4, after 36 continuous hours of pumping, water was brought under control. The voyagers experienced cautious relief, eating their first meal in two days (corned beef and crackers). However, their respite was short-lived; by 4:00 PM, ominous black clouds returned, winds accelerated to 40 knots, and the sea worsened. By January 5, their psychological condition was once again desperate. It was during this grim period that Jonathan declared they were not afraid to die if they were all together, and Suzanne gifted her caricature card, reigniting the captain's determination.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #2196F3; font-size: 16px;">Q3: Describe the shifts in the narration of the events as indicated in the three sections of the text.</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The narrative shifts across three distinct psychological tones:<br>
-      <b>First Section (Smooth Sailing &amp; Cheerful Anticipation):</b> The tone is joyous, confident, and adventurous as the family departs Plymouth and sails 105,000 km to Cape Town and celebrates Christmas at sea.<br>
-      <b>Second Section (Disaster, Physical Trauma &amp; Frantic Struggle):</b> The tone turns visceral, fast-paced, and harrowing as the monster wave strikes on January 2. Vivid descriptions of cracked ribs, shattered hulls, and freezing water evoke existential terror.<br>
-      <b>Third Section (Resilience, Emotional Catharsis &amp; Deliverance):</b> The tone becomes deeply philosophical and triumphant. Focus shifts to the children's courage, meticulous navigation calculations, and the joy of sighting Île Amsterdam.</p>
-    </div>
-  </div>
-
-  <h3 style="color: #2196F3; font-weight: bold; margin-top: 24px;">Talking About the Text</h3>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin: 16px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #2196F3; font-size: 16px;">Q1: What difference did you notice between the reaction of the adults and the children when faced with danger?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> While the adults responded with proactive technical action, physical exertion (continuous pumping and steering), and intense internal anxiety, the children reacted with extraordinary philosophical calmness and emotional maturity. Rather than breaking down or weeping, seven-year-old Suzanne concealed severe cranial trauma so as not to distract her father, and six-year-old Jonathan displayed fearlessness, asserting that death holds no terror as long as the family is united. The children's serene acceptance provided the emotional strength that sustained the adults.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #2196F3; font-size: 16px;">Q2: How does the story suggest that optimism helps to endure "the direst stress"?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> Optimism acted as a psychological shield that prevented panic from paralyzing the crew. When thrown overboard and sinking, the captain's acceptance of death turned into an immediate determination to fight when washed back aboard. Larry and Herb pumped cheerful hours through freezing nights, and Sue's handmade card brought laughter amidst terror. Optimism transformed despair into constructive action &mdash; patching canvas, clearing debris, and steering toward a microscopic island.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #2196F3; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #2196F3; font-size: 16px;">Q3: What precautions should be taken before embarking on risky maritime expeditions?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> Thorough maritime expeditions require: (a) Extensive nautical training in rough coastal waters; (b) Custom construction and rigorous testing of the vessel's hull and mechanics; (c) Redundant safety equipment &mdash; backup electric pumps, duplicate compasses, marine transceivers, life rafts, and emergency rations; (d) Enlisting seasoned professional crewmen for dangerous legs; and (e) Strict adherence to storm protocols such as lifelines, storm jibs, and mooring drogues.</p>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 3: INTERACTIVE SMART QUIZ                     */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH3Mcqs = [
-  // --- TIER 1: BASIC RECALL, DATES, SHIP DETAILS & ROUTE (Q1 to Q8) ---
-  {
-    id: "c11-eng-h3-mcq-1",
-    question: "From which port in England did the narrator and his family set sail in July 1976?",
-    options: [
-      "A):   Southampton",
-      "B):   Plymouth",
-      "C):   Liverpool",
-      "D):   Portsmouth"
-    ],
-    correctAnswer: "b",
-    explanation: "In July 1976, the narrator, his wife Mary, and two children set sail from Plymouth, England, to duplicate Captain James Cook's voyage."
+import { ChapterContent } from "../types";
+
+export const c11EngH3: ChapterContent = {
+  "id": "c11-eng-h3",
+  "number": 3,
+  "title": "We're Not Afraid to Die... If We Can All Be Together",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(33, 150, 243, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #2196F3; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #2196F3; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #BBDEFB; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #BBDEFB; font-weight: 700; }\n  .hl { color: #2196F3; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #2196F3; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #2196F3; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(33, 150, 243, 0.10); border: 1.5px dashed #2196F3; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #2196F3; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(33, 150, 243, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(33, 150, 243, 0.18); border: 1px solid #2196F3; color: #BBDEFB; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(33, 150, 243, 0.2); color: #BBDEFB; }\n  .q-card .q-text, .q-card .sub-q { color: #2196F3 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(33, 150, 243, 0.35) !important; } .q-card .q-title { color: #2196F3 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #BBDEFB !important; } .q-card .sol-box { border-left-color: #2196F3 !important; } .q-card .ext { background: rgba(33, 150, 243, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Title</td><td>We’re Not Afraid to Die... If We Can All Be Together</td></tr><tr><td style=\"white-space:nowrap\">Authors</td><td>Gordon Cook and Alan East</td></tr><tr><td style=\"white-space:nowrap\">Book</td><td>Hornbill (Prose)</td></tr><tr><td style=\"white-space:nowrap\">Genre</td><td>True survival story told in the first person</td></tr><tr><td style=\"white-space:nowrap\">Boat</td><td><i>Wavewalker</i>, 23 metres long, 30 tons, wooden hull</td></tr><tr><td style=\"white-space:nowrap\">On board</td><td>The narrator, Mary, Jonathan (6), Suzanne (7), Larry Vigil, Herb Seigler</td></tr><tr><td style=\"white-space:nowrap\">Setting</td><td>Southern Indian Ocean, December to January</td></tr><tr><td style=\"white-space:nowrap\">Central idea</td><td>Hope, courage and family love can defeat the greatest danger</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Key Ideas at a Glance</div><div class=\"sol-step\"><div class=\"sec\">(a) Genre and form</div><div class=\"rev\">This is <b>non-fiction</b>: a true account of survival at sea, told by the captain of the boat. Short sentences, exact dates and times make it read like a ship’s log and an adventure story together.</div><div class=\"sec\">(b) Central conflict</div><div class=\"rev\">The conflict is <b>human beings against nature</b>. A small family boat with six people faces the huge waves of one of the roughest oceans in the world.</div><div class=\"sec\">(c) The heart of the story</div><div class=\"rev\">Six-year-old <b>Jonathan</b> says that they are not afraid of dying if they can all be together. Seven-year-old <b>Suzanne</b> hides her serious injuries so that her father will not worry. The children’s courage gives strength to the adults.</div><div class=\"sec\">(d) Key symbols</div><div class=\"rev\"><b><i>Wavewalker</i></b> stands for the family’s dream, the <b>sea anchor and the heavy mooring rope</b> for human defence against the sea, the unanswered <b>Mayday calls</b> for loneliness and danger, and <b>Île Amsterdam</b> for hope and safety.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. About the Authors and the Voyage</div><div class=\"sol-step\"><div class=\"rev\">The lesson is written by <b>Gordon Cook</b> and <b>Alan East</b>. Cook is the narrator and the captain. He was a businessman who loved sailing.</div><div class=\"rev\">The narrator and his wife <b>Mary</b> wanted to repeat the round-the-world voyage made 200 years earlier by <b>Captain James Cook</b>, the famous British navigator (1768–1771).</div><div class=\"pt\">For <b>sixteen years</b> they spent their free time improving their seafaring skills in British waters.</div><div class=\"pt\">Their boat <b><i>Wavewalker</i></b>, 23 metres long and weighing 30 tons, was professionally built and tested for months in the roughest weather.</div><div class=\"pt\">They planned a <b>three-year journey of 105,000 kilometres</b>, with their children Suzanne (7) and Jonathan (6).</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. The Meaning of the Title</div><div class=\"sol-step\"><div class=\"rev\">The title comes from <b>Jonathan’s words</b> to his father on 5 January, when the boat seems about to sink. A child of six says that death does not frighten him if the whole family is together.</div><div class=\"pt\">It shows that <b>love is stronger than fear</b>.</div><div class=\"pt\">It is the <b>turning point</b>. The father has no words to reply, but he goes out ready to fight the sea with everything he has.</div><div class=\"pt\">The word <b>“together”</b> is the key to the story, because everyone survives through unity.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Themes Explained</div><div class=\"sol-step\"><div class=\"sec\">(i) Optimism and the human spirit</div><div class=\"rev\">The voyagers never stop hoping and working. When one plan fails, they try another. The lesson shows that optimism is not just wishing. It means <b>acting calmly and bravely</b> when things are at their worst.</div><div class=\"sec\">(ii) The courage of children</div><div class=\"rev\">Jonathan accepts danger calmly. Sue bears a big swelling, two black eyes and a deep cut without a cry. Their selfless love is as great as the strength of the adults.</div><div class=\"sec\">(iii) Teamwork</div><div class=\"rev\">Each person has a task. Larry and Herb pump, Mary takes the wheel, the captain repairs and navigates, and the children keep up everyone’s spirits. <b>No one could have survived alone.</b></div><div class=\"sec\">(iv) Skill and presence of mind</div><div class=\"rev\">When equipment fails, the captain thinks of something new: canvas over the holes, a spare electric pump, a spare compass. <b>Preparation and quick thinking</b> save the boat.</div><div class=\"sec\">(v) Human beings and nature</div><div class=\"rev\">Nature is far stronger than any boat. The sea nearly destroys them, yet a bare rock in the same sea saves them. The story teaches both <b>respect for nature</b> and <b>faith in human effort</b>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Summary of the Lesson</div><div class=\"sol-step\"><div class=\"sec\">Phase 1: Plymouth to Cape Town</div><div class=\"rev\">In <b>July 1976</b> the family set sail from Plymouth, England. The first part of the voyage, down the west coast of Africa to <b>Cape Town</b>, passed pleasantly. There the captain took on two crewmen, <b>Larry Vigil</b> (an American) and <b>Herb Seigler</b> (a Swiss), to help them cross the rough southern Indian Ocean.</div><div class=\"sec\">Phase 2: Strong gales, Christmas and New Year</div><div class=\"pt\">On the second day out of Cape Town they met <b>strong gales</b>, which blew for weeks. The wind did not worry the captain, but the waves did. They rose up to <b>15 metres</b>, as high as the main mast.</div><div class=\"pt\">On <b>25 December</b> they were 3,500 kilometres east of Cape Town. In spite of the terrible weather they had a wonderful Christmas with a <b>decorated tree</b>.</div><div class=\"pt\"><b>New Year’s Day</b> brought no change. They felt that the weather had to change soon. It did, but <b>for the worse</b>.</div><div class=\"sec\">Phase 3: The giant wave of 2 January</div><div class=\"pt\">At dawn the waves were <b>gigantic</b>. With only a small storm jib the boat was still making eight knots.</div><div class=\"pt\"><b>Precautions:</b> To slow the boat, they dropped the storm jib and lashed a heavy <b>mooring rope</b> in a loop across the stern. They double-lashed everything, went through the life-raft drill, attached lifelines and put on oilskins and life jackets. Then they waited.</div><div class=\"pt\"><b>The silence:</b> At about <b>6 p.m.</b> the wind dropped and the sky grew dark. Then came a roar and what looked like a cloud behind the ship. It was <b>a vertical wave</b>, almost twice the height of the others.</div><div class=\"pt\"><b>The blow:</b> As the stern rose up the wave, a tremendous explosion shook the deck. The captain’s head smashed into the wheel and he was thrown <b>overboard</b>. He accepted his approaching death and felt quite peaceful.</div><div class=\"pt\"><b>The return:</b> His head came out of the water. The ship was nearly capsizing, her masts almost flat. Another wave threw her upright. His <b>lifeline</b> jerked tight, he grabbed the guard rails and was thrown on to the deck. Waves tossed him “like a <b>rag doll</b>”. His left ribs cracked, and his mouth filled with blood and broken teeth.</div><div class=\"sec\">Phase 4: The fight to keep afloat (2–5 January)</div><div class=\"pt\"><b>The damage:</b> Mary shouted that the decks were smashed, the boat was full of water and they were sinking. He gave her the wheel and crawled below.</div><div class=\"pt\"><b>The crew:</b> Larry and Herb were pumping <b>like madmen</b>. Broken timbers, clothes, crockery, tins and toys moved about in deep water.</div><div class=\"pt\"><b>The children:</b> Both were in their bunk. Sue said that her head hurt a bit and showed a big <b>bump above her eyes</b>. He had no time to worry about it.</div><div class=\"pt\"><b>The repair:</b> With a hammer, screws and <b>canvas</b> he covered the gaping holes. The smashed starboard side had been taking in water with every wave. Now most of the water was turned over the side.</div><div class=\"pt\"><b>The pumps:</b> Floating rubbish blocked the hand pumps and the electric pump <b>short-circuited</b>. Then he remembered <b>another electric pump</b> under the chartroom floor. He joined it to an out-pipe, and it worked.</div><div class=\"pt\"><b>The night:</b> They pumped, steered and sent <b>Mayday</b> calls all night. No one answered, because they were in a remote corner of the world.</div><div class=\"pt\"><b>4 January:</b> After <b>36 hours</b> of continuous pumping, the water was almost under control. They ate corned beef and cracker biscuits, their first meal in almost two days. But at 4 p.m. black clouds gathered, the wind rose to 40 knots, and by dawn on <b>5 January</b> the situation was again desperate.</div><div class=\"sec\">Climax: The children’s courage and Île Amsterdam</div><div class=\"pt\"><b>Jon’s words:</b> When the captain went to comfort the children, Jon asked if they were going to die. Then he said that they were not afraid of dying if they could all be together. The father left the cabin <b>determined to fight</b>.</div><div class=\"pt\"><b>Sue’s card:</b> Sue gave him a card with funny drawings of her parents. It thanked them, told them how much she loved them, and said, “let’s hope for the best”.</div><div class=\"pt\"><b>The only hope:</b> The boat was too badly damaged to reach Australia. They had to find <b>Île Amsterdam</b>, a 65-kilometre-wide island with a French scientific base, in about 150,000 square kilometres of ocean.</div><div class=\"pt\"><b>The navigation:</b> The main compass could not be used, and the spare one was not corrected for <b>magnetic variation</b>. The captain made his calculations, and at <b>2 p.m.</b> asked Larry to steer <b>185 degrees</b>. He hoped to see the island at about 5 p.m.</div><div class=\"pt\"><b>The rescue:</b> He fell asleep and woke at <b>6 p.m.</b>, sure that they had missed it. Then the children rushed in, shouting that he was the <b>best daddy</b> and the <b>best captain</b>. He had found the island! Île Amsterdam was a bleak piece of volcanic rock, but to him it was the <b>most beautiful island in the world</b>.</div><div class=\"pt\"><b>Safe at last:</b> They anchored offshore for the night. The next morning all <b>28 inhabitants</b> cheered and helped them ashore.</div><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 238\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"238\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#2196F3\" text-anchor=\"middle\" font-weight=\"700\">The voyage of Wavewalker</text><path d=\"M44 58 C30 110 46 150 84 176\" fill=\"none\" stroke=\"#4FC3F7\" stroke-width=\"2\"/><path d=\"M84 176 C130 206 170 208 214 190\" fill=\"none\" stroke=\"#4FC3F7\" stroke-width=\"2\" /><path d=\"M224 186 C254 176 276 168 292 156\" fill=\"none\" stroke=\"#94A3B8\" stroke-width=\"1.6\" stroke-dasharray=\"4 4\"/><circle cx=\"44\" cy=\"56\" r=\"5\" fill=\"#FFD54F\"/><text x=\"56\" y=\"54\" font-size=\"11\" fill=\"#FFFFFF\" text-anchor=\"start\" font-weight=\"700\">Plymouth, England</text><text x=\"56\" y=\"69\" font-size=\"11\" fill=\"#CBD5E1\" text-anchor=\"start\">July 1976</text><circle cx=\"84\" cy=\"176\" r=\"5\" fill=\"#81C784\"/><text x=\"94\" y=\"160\" font-size=\"11\" fill=\"#FFFFFF\" text-anchor=\"start\" font-weight=\"700\">Cape Town</text><path d=\"M150 188 l9 14 l9 -14 l9 14\" fill=\"none\" stroke=\"#EF5350\" stroke-width=\"2.4\"/><text x=\"150\" y=\"224\" font-size=\"11\" fill=\"#EF9A9A\" text-anchor=\"middle\" font-weight=\"700\">Giant wave, 2 January</text><circle cx=\"219\" cy=\"188\" r=\"5\" fill=\"#FFB74D\"/><text x=\"224\" y=\"170\" font-size=\"11\" fill=\"#FFCC80\" text-anchor=\"middle\" font-weight=\"700\">Île Amsterdam</text><text x=\"252\" y=\"148\" font-size=\"10.5\" fill=\"#CBD5E1\" text-anchor=\"middle\">to Australia (given up)</text></svg></div><div class=\"diagram-caption\">A simple sketch of the route (not to scale).</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. The Voyage by Dates</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Date</th><th>Event</th></tr><tr><td style=\"white-space:nowrap\">July 1976</td><td>The family leaves Plymouth</td></tr><tr><td style=\"white-space:nowrap\">25 December</td><td>Christmas at sea, 3,500 km east of Cape Town</td></tr><tr><td style=\"white-space:nowrap\">1 January</td><td>No change in the weather</td></tr><tr><td style=\"white-space:nowrap\">2 January</td><td>Giant wave at about 6 p.m.</td></tr><tr><td style=\"white-space:nowrap\">3 January</td><td>Pumping, repairs and Mayday calls</td></tr><tr><td style=\"white-space:nowrap\">4 January</td><td>36 hours of pumping end; first meal; black clouds return</td></tr><tr><td style=\"white-space:nowrap\">5 January</td><td>Situation desperate again; Jon’s brave words</td></tr><tr><td style=\"white-space:nowrap\">6 January</td><td>Course of 185 degrees; Île Amsterdam found</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Character Sketches</div><div class=\"sol-step\"><div class=\"sec\">1. The narrator, the captain</div><div class=\"pt\"><span class=\"lbl\">Cool and brave leader:</span> With cracked ribs and broken teeth he does not panic. He decides at once what must be done and gives each person a task.</div><div class=\"pt\"><span class=\"lbl\">Skilful and practical:</span> He covers the holes with canvas, finds a spare pump and works out a correct course with a doubtful compass.</div><div class=\"pt\"><span class=\"lbl\">Loving father:</span> His children’s words and card give him new strength. He fights for them more than for himself.</div><div class=\"sec\">2. Mary, his wife</div><div class=\"pt\"><span class=\"lbl\">Steady and strong:</span> She shares the dream for sixteen years. At the worst moment she takes the wheel and holds the boat on course.</div><div class=\"pt\"><span class=\"lbl\">Patient:</span> She keeps awake, finds food and supports everyone without complaint.</div><div class=\"sec\">3. Jonathan (6 years)</div><div class=\"pt\"><span class=\"lbl\">Fearless and wise:</span> He talks of death honestly and calmly. For him, being together matters more than being alive alone. His words give the lesson its title.</div><div class=\"pt\"><span class=\"lbl\">Affectionate:</span> He hugs his father and calls him the best daddy and the best captain.</div><div class=\"sec\">4. Suzanne, or Sue (7 years)</div><div class=\"pt\"><span class=\"lbl\">Brave and selfless:</span> She hides her pain because she does not want to worry her father while he is trying to save them. Later she needed <b>six minor operations</b> to remove a blood clot between her skin and skull.</div><div class=\"pt\"><span class=\"lbl\">Loving and cheerful:</span> Her funny card makes her parents smile in their darkest hour.</div><div class=\"sec\">5. Larry Vigil and Herb Seigler</div><div class=\"pt\"><span class=\"lbl\">Loyal and tireless:</span> They pump for 36 hours, stay cheerful and never lose hope or complain.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. Adults and Children Compared</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Adults</th><th>Children</th></tr><tr><td style=\"white-space:nowrap\">Danger</td><td>Know how near death is</td><td>Know it too, but stay calm</td></tr><tr><td style=\"white-space:nowrap\">Response</td><td>Pump, steer, repair</td><td>Bear pain, give love</td></tr><tr><td style=\"white-space:nowrap\">Feeling</td><td>Worry, then determination</td><td>Trust in their parents</td></tr><tr><td style=\"white-space:nowrap\">Gift</td><td>Skill and strength</td><td>Hope and courage</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Literary Devices</div><div class=\"sol-step\"><div class=\"sec\">Simile</div><div class=\"rev\"><i>“tossed around the deck like a rag doll”</i>: the comparison with “like” shows how helpless a human body is before the sea.</div><div class=\"sec\">Metaphor</div><div class=\"rev\"><i>“pinpricks in the vast ocean”</i>: the small islands are called pinpricks. It shows how tiny and hard to find they are.</div><div class=\"sec\">Personification</div><div class=\"rev\"><i>“the screaming of the wind”</i>: the wind is given a human voice, as if it were angry or in pain.</div><div class=\"sec\">Visual and auditory imagery</div><div class=\"rev\"><i>“A torrent of green and white water broke over the ship”</i> lets us see the wave, and <i>“a tremendous explosion”</i> lets us hear it.</div><div class=\"sec\">Irony</div><div class=\"rev\">They reasoned that the weather had to change soon, and it did change, <i>“for the worse”</i>. What they hoped for came in the opposite form.</div><div class=\"sec\">Symbolism and paradox</div><div class=\"rev\">Île Amsterdam is <i>“a bleak piece of volcanic rock”</i> and yet <i>“the most beautiful island in the world”</i>. It stands for life and hope.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Style and Change of Tone</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The story has three sections, and the tone changes in each.</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Section</th><th>Tone</th></tr><tr><td style=\"white-space:nowrap\">First</td><td>Cheerful and hopeful, with a growing sense of danger</td></tr><tr><td style=\"white-space:nowrap\">Second</td><td>Tense and painful: the wave, injuries and flooding</td></tr><tr><td style=\"white-space:nowrap\">Third</td><td>Emotional and finally joyful: the children’s love and the rescue</td></tr></table></div><div class=\"pt\"><b>First-person narration</b> makes us feel that we are on board.</div><div class=\"pt\"><b>Dates, times and numbers</b> make the account believable.</div><div class=\"pt\"><b>Plain words</b> in the most emotional moments make them more moving.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Key Lines Explained</div><div class=\"sol-step\"><div class=\"sec\">“I accepted my approaching death... I felt quite peaceful.”</div><div class=\"rev\">The captain is under the water and knows that he cannot save himself. When fear goes, peace comes. The line prepares us for the greater peace in Jon’s words later. But he returns to the deck, and peace changes into a will to fight for his family.</div><div class=\"sec\">“We aren’t afraid of dying if we can all be together”</div><div class=\"rev\">A small child says what grown-ups cannot. He does not deny the danger. He only says that love makes it bearable. This is the <b>central idea</b> of the lesson.</div><div class=\"sec\">“determined to fight the sea with everything I had”</div><div class=\"rev\">These words show the effect of Jon’s courage. The father’s tired mind becomes strong again. The sea is treated as an <b>enemy</b> to be fought.</div><div class=\"sec\">“You are the best daddy in the whole world”</div><div class=\"rev\">The children do not know about compasses and calculations. They only know that their father has kept his promise. For him, this praise is worth more than any honour.</div><div class=\"sec\">“the most beautiful island in the world”</div><div class=\"rev\">Beauty depends on what a thing means to us. A bare rock becomes beautiful, because it gives the family their lives back.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 12. Nautical Words and Other Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">knot</td><td>unit of speed, one nautical mile (about 1.85 km) an hour</td></tr><tr><td style=\"white-space:nowrap\">storm jib</td><td>small strong sail at the front, used in storms</td></tr><tr><td style=\"white-space:nowrap\">bow / stern</td><td>front end / back end of a ship</td></tr><tr><td style=\"white-space:nowrap\">port / starboard</td><td>left side / right side of a ship, facing forward</td></tr><tr><td style=\"white-space:nowrap\">hull / keel</td><td>main body of a ship / its long central base</td></tr><tr><td style=\"white-space:nowrap\">Mayday</td><td>radio call for help in great danger</td></tr><tr><td style=\"white-space:nowrap\">sea anchor</td><td>a drag in the water that slows the drift of a boat</td></tr><tr><td style=\"white-space:nowrap\">sextant</td><td>instrument used to find a ship’s position from the sun or stars</td></tr><tr><td style=\"white-space:nowrap\">mooring rope</td><td>thick rope used to tie a ship</td></tr><tr><td style=\"white-space:nowrap\">oilskins</td><td>waterproof clothes</td></tr><tr><td style=\"white-space:nowrap\">capsize</td><td>to turn over in the water</td></tr><tr><td style=\"white-space:nowrap\">lifeline</td><td>rope that keeps a person tied to the ship</td></tr><tr><td style=\"white-space:nowrap\">respite</td><td>a short rest from something difficult</td></tr><tr><td style=\"white-space:nowrap\">bleak</td><td>bare and cheerless</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 13. Story Milestones</div><div class=\"sol-step\"><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 356\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"356\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#2196F3\" text-anchor=\"middle\" font-weight=\"700\">We’re Not Afraid to Die...</text><text x=\"160\" y=\"38\" font-size=\"11\" fill=\"#CBD5E1\" text-anchor=\"middle\">From the dream to the rescue</text><rect x=\"14\" y=\"50\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"70\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Plymouth to Cape Town;</text><text x=\"160\" y=\"86\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Larry and Herb join the crew</text><line x1=\"160\" y1=\"98\" x2=\"160\" y2=\"105\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 111 L164 104 L156 104 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"112\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"132\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Southern Indian Ocean: gales,</text><text x=\"160\" y=\"148\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Christmas and New Year at sea</text><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"167\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 173 L164 166 L156 166 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"174\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"194\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">2 January: giant wave, captain thrown</text><text x=\"160\" y=\"210\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">overboard, boat badly damaged</text><line x1=\"160\" y1=\"222\" x2=\"160\" y2=\"229\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 235 L164 228 L156 228 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"236\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"256\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">36 hours of pumping; canvas repairs;</text><text x=\"160\" y=\"272\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Jon’s brave words and Sue’s card</text><line x1=\"160\" y1=\"284\" x2=\"160\" y2=\"291\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 297 L164 290 L156 290 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"298\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"318\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Course of 185 degrees;</text><text x=\"160\" y=\"334\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">safe at Île Amsterdam</text></svg></div><div class=\"diagram-caption\">The voyage in five steps</div></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c11-eng-h3-ext": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(33, 150, 243, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #2196F3; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #2196F3; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #BBDEFB; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #BBDEFB; font-weight: 700; }\n  .hl { color: #2196F3; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #2196F3; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #2196F3; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(33, 150, 243, 0.10); border: 1.5px dashed #2196F3; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #2196F3; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(33, 150, 243, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(33, 150, 243, 0.18); border: 1px solid #2196F3; color: #BBDEFB; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(33, 150, 243, 0.2); color: #BBDEFB; }\n  .q-card .q-text, .q-card .sub-q { color: #2196F3 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(33, 150, 243, 0.35) !important; } .q-card .q-title { color: #2196F3 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #BBDEFB !important; } .q-card .sol-box { border-left-color: #2196F3 !important; } .q-card .ext { background: rgba(33, 150, 243, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Extract-Based Questions (1 Mark Each)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 1</div>\n    <div class=\"ext\">“At dawn on January 2, the waves were gigantic. We were sailing with only a small storm jib and were still making eight knots. As the ship rose to the top of each wave we could see endless enormous seas rolling towards us, and the screaming of the wind and spray was painful to the ears.”</div>\n    <div class=\"sub-q\">Q1 (i): What nautical sail was the ship using on the morning of January 2, and what speed was it maintaining?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The ship was using only a small <b>storm jib</b> and was still making <b>eight knots</b>.</div></div></div>\n    <div class=\"sub-q\">Q1 (ii): What terrifying spectacle did the voyagers see as the ship rose to the crest of each wave?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">They saw endless, enormous seas rolling towards them.</div></div></div>\n    <div class=\"sub-q\">Q1 (iii): What sensory impact did the wind and sea spray have on the voyagers?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The screaming of the wind and the spray was painful to their ears.</div></div></div>\n    <div class=\"sub-q\">Q1 (iv): Name the ocean in which the voyagers were experiencing these giant waves.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The <b>southern Indian Ocean</b>, one of the roughest oceans in the world.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 2</div>\n    <div class=\"ext\">“A tremendous explosion shook the deck. A torrent of green and white water broke over the ship, my head smashed into the wheel and I was aware of flying overboard and sinking below the waves. I accepted my approaching death, and as I was losing consciousness, I felt quite peaceful.”</div>\n    <div class=\"sub-q\">Q2 (i): What caused the ‘tremendous explosion’ that shook the deck of Wavewalker?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">A huge vertical wave, almost twice as high as the other waves, broke over the ship.</div></div></div>\n    <div class=\"sub-q\">Q2 (ii): What physical trauma did the narrator suffer during the wave’s initial impact?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">His head smashed into the wheel, and he was thrown overboard into the sea.</div></div></div>\n    <div class=\"sub-q\">Q2 (iii): What unexpected psychological state did the narrator experience as he began drowning?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He accepted his approaching death and felt quite peaceful.</div></div></div>\n    <div class=\"sub-q\">Q2 (iv): What saved the narrator from permanently drowning in the ocean?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Another wave threw the ship upright. His lifeline jerked tight, and he grabbed the guard rails and was thrown back on to the deck.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 3</div>\n    <div class=\"ext\">“I went in to comfort the children. Jon asked, ‘Daddy, are we going to die?’ I tried to assure him that we could make it. ‘But, Daddy,’ he went on, ‘we aren’t afraid of dying if we can all be together — you and Mummy, Sue and I.’ I could find no words to respond, but I left the children’s cabin determined to fight the sea with everything I had.”</div>\n    <div class=\"sub-q\">Q3 (i): What question did six-year-old Jonathan ask his father during the peak crisis?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">Jon asked, “Daddy, are we going to die?”</div></div></div>\n    <div class=\"sub-q\">Q3 (ii): How did Jonathan redefine the concept of dying in his subsequent statement?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">He said that dying was not frightening if the whole family could be together.</div></div></div>\n    <div class=\"sub-q\">Q3 (iii): What psychological transformation did Jonathan’s words trigger in the narrator?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He became determined to fight the sea with everything he had.</div></div></div>\n    <div class=\"sub-q\">Q3 (iv): Why is this dialogue considered the thematic cornerstone of the entire chapter?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It gives the lesson its title and shows its main idea: family love is stronger than the fear of death.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 4</div>\n    <div class=\"ext\">“When I came on deck, Sue and Jon rushed in and gave me a hug. ‘You are the best daddy in the whole world — and the best captain,’ my son shouted. ‘Why, what’s happened?’ I asked. ‘Because you found the island,’ they cheered. It was Île Amsterdam — a bleak piece of volcanic rock, but to us, the most beautiful island in the world!”</div>\n    <div class=\"sub-q\">Q4 (i): Why did the children praise the narrator as ‘the best daddy and the best captain’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">He had brought the damaged boat safely to <b>Île Amsterdam</b> by his correct navigation.</div></div></div>\n    <div class=\"sub-q\">Q4 (ii): What kind of landmass was Île Amsterdam geographically?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It was a bleak piece of volcanic rock with little vegetation and a French scientific base.</div></div></div>\n    <div class=\"sub-q\">Q4 (iii): Explain the paradox: Why did the narrator consider a ‘bleak piece of volcanic rock’ as ‘the most beautiful island in the world’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">After days of facing death at sea, the bare rock meant safety and life for his family. So it looked beautiful to him.</div></div></div>\n    <div class=\"sub-q\">Q4 (iv): How many human inhabitants lived on Île Amsterdam to welcome them?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">There were <b>28 inhabitants</b>.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h3-short": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(33, 150, 243, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #2196F3; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #2196F3; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #BBDEFB; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #BBDEFB; font-weight: 700; }\n  .hl { color: #2196F3; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #2196F3; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #2196F3; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(33, 150, 243, 0.10); border: 1.5px dashed #2196F3; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #2196F3; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(33, 150, 243, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(33, 150, 243, 0.18); border: 1px solid #2196F3; color: #BBDEFB; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(33, 150, 243, 0.2); color: #BBDEFB; }\n  .q-card .q-text, .q-card .sub-q { color: #2196F3 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(33, 150, 243, 0.35) !important; } .q-card .q-title { color: #2196F3 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #BBDEFB !important; } .q-card .sol-box { border-left-color: #2196F3 !important; } .q-card .ext { background: rgba(33, 150, 243, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Short Answer Questions (3 Marks, 40–50 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">How did the narrator and his wife Mary prepare for their ambitious round-the-world voyage?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">They wanted to repeat Captain James Cook’s voyage. For <b>sixteen years</b> they spent their free time improving their sailing skills in British waters. Their boat <i>Wavewalker</i>, 23 metres long and 30 tons in weight, was professionally built and tested for months in the roughest weather.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Why did the narrator take on Larry Vigil and Herb Seigler at Cape Town?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">From Cape Town they had to sail east across the <b>southern Indian Ocean</b>, one of the roughest oceans in the world. So the narrator took on two crewmen, the American Larry Vigil and the Swiss Herb Seigler, to help them face the strong gales and high waves.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">How did the voyagers celebrate Christmas Day and New Year’s Day amidst worsening weather?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">On Christmas Day they were 3,500 kilometres east of Cape Town. In spite of the terrible weather, they celebrated happily with a <b>decorated tree</b>. On New Year’s Day the weather had not improved. They hoped it would change soon, but it changed for the worse.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">What immediate precautions did the crew take on January 2 to battle the impending tempest?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">To slow the boat, they dropped the <b>storm jib</b> and lashed a heavy <b>mooring rope</b> in a loop across the stern. They double-lashed everything, went through the life-raft drill, attached lifelines and put on oilskins and life jackets. Then they waited for the worst.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">Describe the appearance and impact of the colossal wave that hit Wavewalker on January 2.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">At about 6 p.m., after an ominous silence, a <b>vertical wave</b> rose behind the ship. It was almost twice as high as the others and had a frightful breaking crest. It exploded on the deck, threw the captain overboard, flooded the boat and smashed the starboard side.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q6.</div>\n    <div class=\"q-text\">What physical injuries did the narrator suffer after being thrown back onto the ship?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The waves tossed him around the deck like a rag doll. His <b>left ribs cracked</b>, and his mouth filled with blood and <b>broken teeth</b>. In spite of the great pain, he found the wheel, lined up the stern for the next wave and held on.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q7.</div>\n    <div class=\"q-text\">What emergency engineering measures did the captain implement to prevent the boat from sinking?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The starboard side was smashed, and every wave pushed water into the boat. The captain took a <b>hammer, screws and canvas</b> and struggled back on deck. He stretched the canvas over the gaping holes. Most of the water was then turned over the side.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q8.</div>\n    <div class=\"q-text\">What double pump disaster struck Wavewalker, and how was it overcome?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Floating rubbish blocked the <b>hand pumps</b>, and the <b>electric pump</b> short-circuited while the water was rising. Then the narrator remembered that there was another electric pump under the chartroom floor. He connected it to an out-pipe, and to his relief it worked.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q9.</div>\n    <div class=\"q-text\">How did seven-year-old Suzanne demonstrate extraordinary courage and consideration?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Sue had a big bump above her eyes, two <b>black eyes</b> and a <b>deep cut</b> on her arm. But she did not cry or complain. She later explained that she did not want to worry her father while he was trying to save them all.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q10.</div>\n    <div class=\"q-text\">What did the handmade card made by Suzanne convey to her parents?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The card had <b>funny drawings</b> of Mary and the narrator. It said how much Sue loved and thanked them, and asked them to hope for the best. It made them smile in great danger and gave the narrator fresh courage to save his family.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q11.</div>\n    <div class=\"q-text\">Why were their Mayday radio distress calls unanswered throughout the ordeal?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Their calls went unanswered because they were in a <b>remote corner of the world</b>. Very few ships passed through that part of the southern Indian Ocean, and no station was near enough to hear them. They had to depend only on themselves.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q12.</div>\n    <div class=\"q-text\">Why did the narrator calculate that reaching Australia was impossible?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The wave had broken the main rib frames <b>down to the keel</b>. The starboard side was held together only by a few inner cupboards. Such a weak boat could not survive the long journey to Australia. The nearest hope was the small island of Île Amsterdam.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h3-long": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(33, 150, 243, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #2196F3; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #2196F3; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #BBDEFB; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #BBDEFB; font-weight: 700; }\n  .hl { color: #2196F3; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #2196F3; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #2196F3; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(33, 150, 243, 0.10); border: 1.5px dashed #2196F3; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #2196F3; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(33, 150, 243, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(33, 150, 243, 0.18); border: 1px solid #2196F3; color: #BBDEFB; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(33, 150, 243, 0.2); color: #BBDEFB; }\n  .q-card .q-text, .q-card .sub-q { color: #2196F3 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(33, 150, 243, 0.35) !important; } .q-card .q-title { color: #2196F3 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #BBDEFB !important; } .q-card .sol-box { border-left-color: #2196F3 !important; } .q-card .ext { background: rgba(33, 150, 243, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Long Answer Questions (6 Marks, 120–150 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Justify the title of the story “We’re Not Afraid to Die... If We Can All Be Together”. How does it encapsulate the central philosophy of the narrative?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The title is taken from the words of six-year-old <b>Jonathan</b>. When his father comes to comfort him, he says that they are not afraid of dying if they can all be together.</div><div class=\"pt\"><b>Love over fear:</b> The boat is broken and may sink at any moment. Yet the child is calm, because his family is with him. His words show that love can conquer the fear of death.</div><div class=\"pt\"><b>Turning point:</b> The words give the tired father new strength. He leaves the cabin determined to fight the sea with everything he has.</div><div class=\"pt\"><b>Unity of all:</b> The word “together” fits the whole story. Mary, Larry, Herb, the captain and the children all do their part, and so they all survive.</div><div class=\"rev\"><b>Conclusion:</b> The title is apt and moving. It sums up the message that courage grows out of love and togetherness, even when death is very near.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Examine the technical and leadership qualities demonstrated by Gordon Cook that enabled Wavewalker to survive the catastrophe.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> <i>Wavewalker</i> survived because of the captain’s skill, courage and calm leadership.</div><div class=\"pt\"><b>Careful preparation:</b> He had trained for sixteen years, tested the boat in rough weather and taken on two crewmen. When the storm came, he slowed the boat and had everything tied down.</div><div class=\"pt\"><b>Calm leadership:</b> With cracked ribs and broken teeth he did not give up. He put Mary at the wheel, kept Larry and Herb at the pumps and did the repairs himself.</div><div class=\"pt\"><b>Presence of mind:</b> He covered the holes with canvas. When the pumps failed, he remembered a spare electric pump and connected it.</div><div class=\"pt\"><b>Navigation:</b> With a spare compass that was not corrected, he worked out the course of 185 degrees and found a tiny island.</div><div class=\"rev\"><b>Conclusion:</b> He shows what a good leader should be: prepared, brave, practical and hopeful. His skill and his love for his family brought everyone to safety.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Discuss the exemplary fortitude, maturity, and selflessness shown by the two children, Suzanne and Jonathan, during the disaster.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The two children, Suzanne (7) and Jonathan (6), show a courage that surprises even their parents.</div><div class=\"pt\"><b>Sue’s strength:</b> She had a big bump above her eyes, two black eyes and a deep cut on her arm. She did not cry, because she did not want to worry her father while he was trying to save them.</div><div class=\"pt\"><b>Sue’s love:</b> She made a card with funny drawings of her parents. It thanked them and told them to hope for the best. It cheered them in their darkest hour.</div><div class=\"pt\"><b>Jonathan’s courage:</b> He asked honestly if they were going to die. Then he said that they were not afraid of dying if they could all be together.</div><div class=\"pt\"><b>Their trust:</b> They believed in their father and called him the best captain.</div><div class=\"rev\"><b>Conclusion:</b> The children prove that courage does not depend on age. Their selfless love became the real strength of the adults.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">Elaborate on the indispensable role of teamwork, mutual trust, and the hired crewmen in ensuring the survival of Wavewalker.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> No single person saved <i>Wavewalker</i>. She was saved by teamwork and trust.</div><div class=\"pt\"><b>Larry and Herb:</b> The two crewmen pumped like madmen for 36 hours. They stayed cheerful and never complained, although they were only hired helpers.</div><div class=\"pt\"><b>Mary:</b> When the decks were smashed, she took the wheel at once and kept the boat steady. She stayed awake and found food for all.</div><div class=\"pt\"><b>The captain:</b> He repaired the holes, found the spare pump and worked out the course to the island. He trusted others to do their work.</div><div class=\"pt\"><b>The children:</b> Sue hid her pain, and Jon’s brave words gave new hope. They did not add to anyone’s worry.</div><div class=\"rev\"><b>Conclusion:</b> Everyone did his or her duty without fear or blame. The story proves that when people trust one another and work together, they can overcome even the worst danger.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">“Optimism and mental grit help human beings to endure the direst stress.” Discuss this statement in the context of Wavewalker’s voyage.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The story of <i>Wavewalker</i> proves that a hopeful and strong mind helps people to bear the worst stress.</div><div class=\"pt\"><b>They refused to give up:</b> The captain went on working with cracked ribs and broken teeth. When the pumps failed, he looked for another. When Australia was impossible, he planned for a small island.</div><div class=\"pt\"><b>They stayed cheerful:</b> They celebrated Christmas in a gale. Larry and Herb kept up their spirits while pumping. Sue’s funny card brought a smile.</div><div class=\"pt\"><b>They believed in one another:</b> Jon’s words showed that being together was more important than fear. They gave his father new courage.</div><div class=\"pt\"><b>Their hope was active:</b> They did not only pray for luck. They pumped, repaired, steered and calculated without stopping.</div><div class=\"rev\"><b>Conclusion:</b> Hope joined with hard work saved all six lives. The lesson teaches us to remain positive and keep trying in every difficulty.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h3-ncert": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(33, 150, 243, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #2196F3; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #2196F3; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #BBDEFB; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #BBDEFB; font-weight: 700; }\n  .hl { color: #2196F3; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #2196F3; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #2196F3; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(33, 150, 243, 0.10); border: 1.5px dashed #2196F3; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #2196F3; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(33, 150, 243, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(33, 150, 243, 0.18); border: 1px solid #2196F3; color: #BBDEFB; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(33, 150, 243, 0.2); color: #BBDEFB; }\n  .q-card .q-text, .q-card .sub-q { color: #2196F3 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(33, 150, 243, 0.35) !important; } .q-card .q-title { color: #2196F3 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #BBDEFB !important; } .q-card .sol-box { border-left-color: #2196F3 !important; } .q-card .ext { background: rgba(33, 150, 243, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Understanding the Text</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">List the steps taken by the captain: (i) to protect the ship when rough weather began, (ii) to check the flooding of the water in the ship.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>(i) To protect the ship when rough weather began</b></div><div class=\"pt\">He dropped the storm jib to slow the ship.</div><div class=\"pt\">He lashed a heavy mooring rope in a loop across the stern.</div><div class=\"pt\">He had everything double-lashed and went through the life-raft drill.</div><div class=\"pt\">All attached lifelines and put on oilskins and life jackets.</div><div class=\"rev\" style=\"text-align:left!important\"><b>(ii) To check the flooding of the water in the ship</b></div><div class=\"pt\">He covered the gaping holes on the starboard side with canvas, using a hammer and screws.</div><div class=\"pt\">When the hand pumps were blocked and the electric pump short-circuited, he connected another electric pump from under the chartroom floor to an out-pipe.</div><div class=\"pt\">The crew kept pumping day and night.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Describe the mental condition of the voyagers on 4 and 5 January.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>4 January:</b> After 36 hours of continuous pumping, the water was almost under control. The voyagers were tired but relieved, and ate their first meal in almost two days. But soon black clouds gathered, the wind rose to 40 knots and their fear came back.</div><div class=\"rev\"><b>5 January:</b> The situation was again desperate. Death seemed near. Then Jon said that they were not afraid of dying if they could all be together. His words filled his father with a new determination to fight.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Describe the shifts in the narration of the events as indicated in the three sections of the text.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The narration changes with each section:</div><div class=\"pt\"><b>First section:</b> Cheerful and hopeful. The family sails from Plymouth to Cape Town and celebrates Christmas at sea, though the waves grow dangerous.</div><div class=\"pt\"><b>Second section:</b> Tense and frightening. The giant wave strikes, the captain is hurt, and all struggle to keep the boat afloat.</div><div class=\"pt\"><b>Third section:</b> Emotional and then joyful. The children show courage and love, the captain finds the course, and they reach Île Amsterdam.</div></div></div>\n  </div>\n  <div class=\"q-card\"><div class=\"q-title\">✦ Talking About the Text</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">What difference did you notice between the reaction of the adults and the children when faced with danger?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The <b>adults</b> knew the danger and reacted with action. They pumped, steered and repaired the boat. Inside, they were tense and at times lost hope.</div><div class=\"rev\">The <b>children</b> stayed surprisingly calm. Sue hid her injuries so that her father would not worry. Jon said that they were not afraid of dying if they could all be together. Their calmness gave strength to the adults.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">How does the story suggest that optimism helps to endure “the direst stress”?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Optimism kept the voyagers from panic. The captain went on fighting in spite of his injuries. Larry and Herb pumped for hours with cheerful spirits. Sue’s card and Jon’s words brought hope in the darkest hour.</div><div class=\"rev\">Because they kept hoping, they kept working. They covered the holes, found another pump and searched for a tiny island. Their hope turned into action, and this saved them.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">What precautions should be taken before embarking on risky maritime expeditions?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">These precautions should be taken:</div><div class=\"pt\">Get enough training and practice in rough waters.</div><div class=\"pt\">Use a strong boat and test it well before the voyage.</div><div class=\"pt\">Carry extra pumps, compasses, a radio, life rafts, medicines and food.</div><div class=\"pt\">Take skilled crew members for the dangerous parts.</div><div class=\"pt\">Study the weather and the route, and always use lifelines and life jackets.</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    id: "c11-eng-h3-mcq-2",
-    question: "What were the exact physical dimensions and weight of the vessel Wavewalker?",
-    options: [
-      "A):   23-meter-long, 30-ton wooden-hulled beauty",
-      "B):   30-meter-long, 23-ton steel-hulled vessel",
-      "C):   15-meter-long, 20-ton fiberglass yacht",
-      "D):   25-meter-long, 35-ton composite schooner"
-    ],
-    correctAnswer: "a",
-    explanation: "Wavewalker was professionally built as a 23-meter, 30-ton wooden-hulled boat tested extensively in the roughest British waters."
-  },
-  {
-    id: "c11-eng-h3-mcq-3",
-    question: "How long had the narrator and his wife spent honing their seafaring skills before embarking on the voyage?",
-    options: [
-      "A):   16 years",
-      "B):   10 years",
-      "C):   12 years",
-      "D):   20 years"
-    ],
-    correctAnswer: "a",
-    explanation: "The narrator and his wife spent 16 years spending every leisure hour perfecting their maritime skills in British waters."
-  },
-  {
-    id: "c11-eng-h3-mcq-4",
-    question: "Which two professional crewmen did the narrator hire at Cape Town to help cross the Southern Indian Ocean?",
-    options: [
-      "A):   James Cook and Alan East",
-      "B):   Gordon Cook and John Smith",
-      "C):   Robert Falcon and David Livingstone",
-      "D):   Larry Vigil and Herb Seigler"
-    ],
-    correctAnswer: "d",
-    explanation: "They hired American Larry Vigil and Swiss Herb Seigler at Cape Town to tackle the treacherous Southern Indian Ocean."
-  },
-  {
-    id: "c11-eng-h3-mcq-5",
-    question: "How high were the waves surging that caused serious alarm to the captain as they entered the Southern Ocean?",
-    options: [
-      "A):   Up to 8 meters",
-      "B):   Up to 10 meters",
-      "C):   Up to 12 meters",
-      "D):   Up to 15 meters, matching the main mast"
-    ],
-    correctAnswer: "d",
-    explanation: "The waves towered up to 15 meters high &mdash; as high as the ship's main mast &mdash; creating an alarming spectacle."
-  },
-  {
-    id: "c11-eng-h3-mcq-6",
-    question: "What festive celebration did the family conduct 3,500 kilometers east of Cape Town despite fierce gales?",
-    options: [
-      "A):   Christmas celebration with a decorated tree",
-      "B):   Thanksgiving dinner",
-      "C):   Jonathan's sixth birthday party",
-      "D):   New Year's Eve fireworks display"
-    ],
-    correctAnswer: "a",
-    explanation: "Despite atrocious gales on December 25, they celebrated a wonderful Christmas Day complete with a decorated tree."
-  },
-  {
-    id: "c11-eng-h3-mcq-7",
-    question: "What time on the evening of January 2 did the ominous silence fall, followed by the colossal monster wave?",
-    options: [
-      "A):   6:00 PM",
-      "B):   4:00 PM",
-      "C):   8:00 PM",
-      "D):   Midnight"
-    ],
-    correctAnswer: "a",
-    explanation: "At about 6:00 PM on January 2, the wind abruptly dropped, the sky darkened, and an ominous silence preceded the giant wave."
-  },
-  {
-    id: "c11-eng-h3-mcq-8",
-    question: "What physical injuries did the narrator sustain when tossed around the deck of Wavewalker?",
-    options: [
-      "A):   Broken collarbone and fractured leg",
-      "B):   Cracked left ribs and smashed teeth",
-      "C):   Severe concussion and dislocated shoulder",
-      "D):   Fractured wrist and deep spinal bruise"
-    ],
-    correctAnswer: "b",
-    explanation: "Tossed around like a rag doll, his left ribs cracked and his teeth were smashed, filling his mouth with blood."
-  },
-
-  // --- TIER 2: TECHNICAL DETAILS, INJURIES, REPAIRS & SEQUENCE (Q9 to Q15) ---
-  {
-    id: "c11-eng-h3-mcq-9",
-    question: "How did the captain temporarily stop water from gushing through the smashed starboard side?",
-    options: [
-      "A):   He sealed the gaps with marine glue and wooden boards",
-      "B):   He tied rubber lifeboats tightly across the side",
-      "C):   He stretched waterproof canvas with screws across the gaping openings",
-      "D):   He stuffed spare blankets and sails into the fractures"
-    ],
-    correctAnswer: "c",
-    explanation: "He secured waterproof canvas with screws across the shattered starboard frame, successfully deflecting seawater over the side."
-  },
-  {
-    id: "c11-eng-h3-mcq-10",
-    question: "What caused the primary handpumps to fail, and how did the captain solve the pumping crisis?",
-    options: [
-      "A):   They were washed overboard; he manually bailed with buckets",
-      "B):   They clogged with floating cabin debris; he connected a spare electric pump from the chartroom",
-      "C):   The pump motor exploded; Larry and Herb repaired the wiring",
-      "D):   The pipes froze in Antarctic water; they thawed them with engine exhaust"
-    ],
-    correctAnswer: "b",
-    explanation: "Floating debris clogged the handpumps, but the captain found a spare electric pump under the chartroom floor and connected it."
-  },
-  {
-    id: "c11-eng-h3-mcq-11",
-    question: "What injuries did seven-year-old Suzanne suffer during the wave impact?",
-    options: [
-      "A):   Massive bump on her forehead, two black swollen eyes, and a deep arm cut",
-      "B):   Sprained ankle and fractured wrist",
-      "C):   Bleeding lip and temporary loss of vision",
-      "D):   Dislocated hip and bruised shoulder"
-    ],
-    correctAnswer: "a",
-    explanation: "Sue had a large cranial bump, blackened eyes, and an arm cut, later requiring six operations to remove a recurring blood clot."
-  },
-  {
-    id: "c11-eng-h3-mcq-12",
-    question: "What did the voyagers eat on the afternoon of January 4, their first meal in nearly two days?",
-    options: [
-      "A):   Freshly baked bread and boiled potatoes",
-      "B):   Tinned tuna and dry crackers",
-      "C):   Corned beef and cracker biscuits",
-      "D):   Canned soup and cheese slices"
-    ],
-    correctAnswer: "c",
-    explanation: "At 4:00 PM on January 4, after 36 hours of pumping, they enjoyed their first meal in two days: corned beef and cracker biscuits."
-  },
-  {
-    id: "c11-eng-h3-mcq-13",
-    question: "Why were their Mayday radio distress calls unanswered during the storm?",
-    options: [
-      "A):   The ship's radio transmitter was completely smashed by water",
-      "B):   The crew forgot to switch on the battery terminals",
-      "C):   Coastal radio operators were on a festive holiday",
-      "D):   They were in a remote, sparsely travelled corner of the world beyond radio range"
-    ],
-    correctAnswer: "d",
-    explanation: "They were in an isolated, remote sector of the Southern Indian Ocean where radio signals could not reach coastal stations."
-  },
-  {
-    id: "c11-eng-h3-mcq-14",
-    question: "What did Suzanne's handmade card gifted to her parents feature?",
-    options: [
-      "A):   A painting of Wavewalker sailing into the sunset",
-      "B):   A detailed nautical map of Île Amsterdam",
-      "C):   Funny caricatures of Mary and Gordon with a message of love and gratitude",
-      "D):   A handwritten prayer for divine rescue"
-    ],
-    correctAnswer: "c",
-    explanation: "Sue drew caricatures of her parents, making them laugh and expressing heartfelt love, bringing vital hope in a dark hour."
-  },
-  {
-    id: "c11-eng-h3-mcq-15",
-    question: "Why did the captain determine that continuing the voyage to Australia was completely impossible?",
-    options: [
-      "A):   They had entirely run out of drinking water and food provisions",
-      "B):   The starboard ribs were smashed to the keel, and the hull could not withstand open sea",
-      "C):   The main engine had caught fire and could not be restarted",
-      "D):   A cyclone warning prohibited entry into Australian waters"
-    ],
-    correctAnswer: "b",
-    explanation: "The boat's main rib frames were fractured down to the keel; the weakened hull could not hold together all the way to Australia."
-  },
-
-  // --- TIER 3: INFERENCE, ANALYTICAL, THEMATIC QUOTES & NAVIGATION (Q16 to Q20) ---
-  {
-    id: "c11-eng-h3-mcq-16",
-    question: "At what compass course angle did the captain instruct Larry to steer at 2:00 PM on January 6?",
-    options: [
-      "A):   90 degrees",
-      "B):   145 degrees",
-      "C):   225 degrees",
-      "D):   185 degrees"
-    ],
-    correctAnswer: "d",
-    explanation: "After calculating compass errors and magnetic variation, the captain instructed Larry to steer a course of 185 degrees."
-  },
-  {
-    id: "c11-eng-h3-mcq-17",
-    question: "What was the geographical identity of Île Amsterdam, their ultimate sanctuary?",
-    options: [
-      "A):   A British naval outpost with 50 soldiers",
-      "B):   An uninhabited coral atoll in the Pacific Ocean",
-      "C):   A French scientific research station on a volcanic rock with 28 inhabitants",
-      "D):   An Australian weather station on a forested island"
-    ],
-    correctAnswer: "c",
-    explanation: "Île Amsterdam was a bleak volcanic island hosting a French scientific research station with exactly 28 residents."
-  },
-  {
-    id: "c11-eng-h3-mcq-18",
-    question: "Who uttered the immortal words that gave the chapter its iconic title?",
-    options: [
-      "A):   The narrator, Gordon Cook",
-      "B):   The narrator's wife, Mary",
-      "C):   Seven-year-old daughter Suzanne",
-      "D):   Six-year-old son Jonathan"
-    ],
-    correctAnswer: "d",
-    explanation: "Six-year-old Jonathan bravely stated: 'We aren't afraid of dying if we can all be together &mdash; you and Mummy, Sue and I.'"
-  },
-  {
-    id: "c11-eng-h3-mcq-19",
-    question: "Which literary device is employed in the phrase: 'I was tossed around the deck like a rag doll'?",
-    options: [
-      "A):   Metaphor",
-      "B):   Simile",
-      "C):   Personification",
-      "D):   Hyperbole"
-    ],
-    correctAnswer: "b",
-    explanation: "The explicit comparison using 'like' ('like a rag doll') is a classic simile highlighting human physical frailty."
-  },
-  {
-    id: "c11-eng-h3-mcq-20",
-    question: "What overarching moral lesson does the survival narrative of Wavewalker impart?",
-    options: [
-      "A):   Maritime expeditions should never include young children or families",
-      "B):   High-tech electronic equipment always prevents natural catastrophes",
-      "C):   Indomitable optimism, collective teamwork, and calm courage can conquer the direst life-threatening stress",
-      "D):   Retreating to safe harbor is always superior to pursuing ambitious goals"
-    ],
-    correctAnswer: "c",
-    explanation: "The central philosophical takeaway is that persistent optimism, teamwork, and mental fortitude triumph over impossible adversity."
-  }
-];
+  "introduction": "We're Not Afraid to Die... If We Can All Be Together",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c11-eng-h3-mcq-1",
+      "question": "<div style='text-align: justify;'>From which port in England did the narrator and his family set sail in July 1976?</div>",
+      "options": [
+        "A):   Southampton",
+        "B):   Liverpool",
+        "C):   Plymouth",
+        "D):   Portsmouth"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>They set sail from Plymouth, England, in July 1976.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-2",
+      "question": "<div style='text-align: justify;'>What were the exact physical dimensions and weight of the vessel Wavewalker?</div>",
+      "options": [
+        "A):   30 metres long, 23 tons, steel hull",
+        "B):   15 metres long, 20 tons, fibreglass hull",
+        "C):   25 metres long, 35 tons, mixed hull",
+        "D):   23 metres long, 30 tons, wooden hull"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'><i>Wavewalker</i> was a 23-metre, 30-ton boat with a wooden hull.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-3",
+      "question": "<div style='text-align: justify;'>How long had the narrator and his wife spent honing their seafaring skills before embarking on the voyage?</div>",
+      "options": [
+        "A):   10 years",
+        "B):   16 years",
+        "C):   12 years",
+        "D):   20 years"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>They spent their free time for 16 years improving their seafaring skills in British waters.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-4",
+      "question": "<div style='text-align: justify;'>Which two professional crewmen did the narrator hire at Cape Town to help cross the Southern Indian Ocean?</div>",
+      "options": [
+        "A):   James Cook and Alan East",
+        "B):   Gordon Cook and John Smith",
+        "C):   Larry Vigil and Herb Seigler",
+        "D):   Robert Falcon and David Livingstone"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Larry Vigil was an American and Herb Seigler was a Swiss.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-5",
+      "question": "<div style='text-align: justify;'>How high were the waves surging that caused serious alarm to the captain as they entered the Southern Ocean?</div>",
+      "options": [
+        "A):   Up to 8 metres",
+        "B):   Up to 10 metres",
+        "C):   Up to 12 metres",
+        "D):   Up to 15 metres"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The waves rose up to 15 metres, as high as the main mast.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-6",
+      "question": "<div style='text-align: justify;'>What festive celebration did the family conduct 3,500 kilometers east of Cape Town despite fierce gales?</div>",
+      "options": [
+        "A):   A Thanksgiving dinner on deck",
+        "B):   Christmas with a decorated tree",
+        "C):   Jonathan’s sixth birthday party",
+        "D):   New Year’s Eve with fireworks"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>In spite of the weather they had a wonderful Christmas with a decorated tree.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-7",
+      "question": "<div style='text-align: justify;'>What time on the evening of January 2 did the ominous silence fall, followed by the colossal monster wave?</div>",
+      "options": [
+        "A):   4 p.m.",
+        "B):   8 p.m.",
+        "C):   Midnight",
+        "D):   6 p.m."
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>At about 6 p.m. there was an ominous silence, and then the giant wave came.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-8",
+      "question": "<div style='text-align: justify;'>What physical injuries did the narrator sustain when tossed around the deck of Wavewalker?</div>",
+      "options": [
+        "A):   A broken collarbone and a fractured leg",
+        "B):   A dislocated shoulder",
+        "C):   Cracked left ribs and broken teeth",
+        "D):   A fractured wrist and a bruised back"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>His left ribs cracked, and his mouth filled with blood and broken teeth.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-9",
+      "question": "<div style='text-align: justify;'>How did the captain temporarily stop water from gushing through the smashed starboard side?</div>",
+      "options": [
+        "A):   He sealed the gaps with marine glue and boards",
+        "B):   He tied rubber boats along the side",
+        "C):   He covered the holes with canvas",
+        "D):   He stuffed blankets into the cracks"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He used a hammer, screws and canvas, and most of the water was turned over the side.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-10",
+      "question": "<div style='text-align: justify;'>What caused the primary handpumps to fail, and how did the captain solve the pumping crisis?</div>",
+      "options": [
+        "A):   They fell overboard; he used buckets to throw water out",
+        "B):   Rubbish blocked them; he used a spare electric pump",
+        "C):   The motor burst; Larry repaired the wires",
+        "D):   The pipes froze; he thawed them with hot air"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Floating rubbish blocked the hand pumps. He found another electric pump under the chartroom floor.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-11",
+      "question": "<div style='text-align: justify;'>What injuries did seven-year-old Suzanne suffer during the wave impact?</div>",
+      "options": [
+        "A):   A bump, two black eyes and a deep arm cut",
+        "B):   A sprained ankle and a fractured wrist",
+        "C):   A bleeding lip and loss of sight for some time",
+        "D):   A dislocated hip and a bruised shoulder"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Sue also needed six minor operations later to remove a blood clot.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-12",
+      "question": "<div style='text-align: justify;'>What did the voyagers eat on the afternoon of January 4, their first meal in nearly two days?</div>",
+      "options": [
+        "A):   Fresh bread and boiled potatoes",
+        "B):   Tinned tuna and dry crackers",
+        "C):   Corned beef and cracker biscuits",
+        "D):   Canned soup and slices of cheese"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It was their first meal in almost two days.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-13",
+      "question": "<div style='text-align: justify;'>Why were their Mayday radio distress calls unanswered during the storm?</div>",
+      "options": [
+        "A):   The radio had been smashed by the water",
+        "B):   The crew had forgotten to switch it on",
+        "C):   The radio operators were on holiday",
+        "D):   They were in a remote corner of the world"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Very few ships passed that way, and no station was near enough to hear them.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-14",
+      "question": "<div style='text-align: justify;'>What did Suzanne’s handmade card gifted to her parents feature?</div>",
+      "options": [
+        "A):   Funny drawings of her parents with a loving message",
+        "B):   A painting of the boat sailing into the sunset",
+        "C):   A map of Île Amsterdam",
+        "D):   A prayer for rescue in her own handwriting"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The card made them smile and said how much she loved them.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-15",
+      "question": "<div style='text-align: justify;'>Why did the captain determine that continuing the voyage to Australia was completely impossible?</div>",
+      "options": [
+        "A):   They had no drinking water or food left",
+        "B):   The boat was too badly damaged",
+        "C):   The main engine had caught fire",
+        "D):   A cyclone warning had closed the port"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The main rib frames were broken down to the keel, so the boat could not survive a long journey.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-16",
+      "question": "<div style='text-align: justify;'>At what compass course angle did the captain instruct Larry to steer at 2:00 PM on January 6?</div>",
+      "options": [
+        "A):   90 degrees",
+        "B):   185 degrees",
+        "C):   145 degrees",
+        "D):   225 degrees"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He asked Larry to steer a course of 185 degrees at 2 p.m.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-17",
+      "question": "<div style='text-align: justify;'>What was the geographical identity of Île Amsterdam, their ultimate sanctuary?</div>",
+      "options": [
+        "A):   A volcanic island with a French scientific base",
+        "B):   A British naval post with fifty soldiers",
+        "C):   An empty coral island in the Pacific Ocean",
+        "D):   A forested island with an Australian weather station"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>It was a bleak volcanic island with a French scientific base and 28 inhabitants.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-18",
+      "question": "<div style='text-align: justify;'>Who uttered the immortal words that gave the chapter its iconic title?</div>",
+      "options": [
+        "A):   The narrator himself",
+        "B):   The narrator’s wife, Mary",
+        "C):   Seven-year-old Suzanne",
+        "D):   Six-year-old Jonathan"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Jonathan said that they were not afraid of dying if they could all be together.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-19",
+      "question": "<div style='text-align: justify;'>Which literary device is employed in the phrase: ‘I was tossed around the deck like a rag doll’?</div>",
+      "options": [
+        "A):   Simile",
+        "B):   Metaphor",
+        "C):   Personification",
+        "D):   Hyperbole"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The word ‘like’ makes the comparison, so it is a simile.</div>"
+    },
+    {
+      "id": "c11-eng-h3-mcq-20",
+      "question": "<div style='text-align: justify;'>What overarching moral lesson does the survival narrative of Wavewalker impart?</div>",
+      "options": [
+        "A):   Hope, teamwork and courage can defeat great danger",
+        "B):   Children should never be taken on sea voyages",
+        "C):   Modern machines can always prevent disasters",
+        "D):   It is better to stay at home than to follow a dream"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The voyagers survived because they stayed hopeful, worked together and kept calm.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c11-eng-h3-ext",
+      "name": "Extracts",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h3-short",
+      "name": "Short Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h3-long",
+      "name": "Long Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h3-ncert",
+      "name": "NCERT",
+      "questions": []
+    }
+  ],
+  "examples": []
+};
