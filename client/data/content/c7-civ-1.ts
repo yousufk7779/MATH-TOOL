@@ -33,7 +33,7 @@ export const c7Civ1: ChapterContent = {
   "keyPoints": [
     "Equality is the cornerstone of democracy, giving every citizen an equal voice through voting.",
     "Article 15 of the Indian Constitution prohibits discrimination based on religion, race, caste, sex, or birthplace.",
-    "The Midday Meal Scheme was first introduced in Tamil Nadu in 2001 and later expanded nationwide.",
+    "The Midday Meal Scheme was first introduced in Tamil Nadu and later expanded nationwide.",
     "The Civil Rights Act of 1964 banned racial and religious discrimination in the United States."
   ],
   "formulas": [],
