@@ -1225,8 +1225,8 @@ c11EngWriting.forEach((item) => {
 const c12EngFlamingo = [
   { id: "c12-eng-f1", number: 1, title: "The Last Lesson", author: "Alphonse Daudet", type: "Prose", color: "#FF512F" },
   { id: "c12-eng-f2", number: 2, title: "Lost Spring", author: "Anees Jung", type: "Prose", color: "#00C6FF" },
-  { id: "c12-eng-f3", number: 3, title: "Deep Water", author: "William Douglas", type: "Prose", color: "#11998E" },
-  { id: "c12-eng-f4", number: 4, title: "The Rattrap", author: "Selma Lagerlöf", type: "Prose", color: "#8E2DE2" },
+  { id: "c12-eng-f3", number: 3, title: "Deep Water", author: "William Douglas", type: "Prose", color: "#1ABFAF" },
+  { id: "c12-eng-f4", number: 4, title: "The Rattrap", author: "Selma Lagerlöf", type: "Prose", color: "#B388FF" },
   { id: "c12-eng-f5", number: 5, title: "Indigo", author: "Louis Fischer", type: "Prose", color: "#FF8A65" },
   { id: "c12-eng-f6", number: 6, title: "Poets and Pancakes", author: "Asokamitran", type: "Prose", color: "#FDC830" },
   { id: "c12-eng-f7", number: 7, title: "The Interview (Part I & II)", author: "Christopher Silvester", type: "Prose", color: "#FF007F" },

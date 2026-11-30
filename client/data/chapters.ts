@@ -225,8 +225,8 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
     Flamingo: [
       { id: "c12-eng-f1", number: 1, name: "The Last Lesson", color: "#FF512F" },
       { id: "c12-eng-f2", number: 2, name: "Lost Spring", color: "#00C6FF" },
-      { id: "c12-eng-f3", number: 3, name: "Deep Water", color: "#11998E" },
-      { id: "c12-eng-f4", number: 4, name: "The Rattrap", color: "#8E2DE2" },
+      { id: "c12-eng-f3", number: 3, name: "Deep Water", color: "#1ABFAF" },
+      { id: "c12-eng-f4", number: 4, name: "The Rattrap", color: "#B388FF" },
       { id: "c12-eng-f5", number: 5, name: "Indigo", color: "#FF8A65" },
       { id: "c12-eng-f6", number: 6, name: "Poets and Pancakes", color: "#FDC830" },
       { id: "c12-eng-f7", number: 7, name: "The Interview (Part I & II)", color: "#FF007F" },
@@ -1921,8 +1921,8 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
       // Flamingo
       "c12-eng-f1": ["#FF512F", "#DD2476"], // The Last Lesson
       "c12-eng-f2": ["#00C6FF", "#0072FF"], // Lost Spring
-      "c12-eng-f3": ["#11998E", "#38EF7D"], // Deep Water
-      "c12-eng-f4": ["#8E2DE2", "#4A00E0"], // The Rattrap
+      "c12-eng-f3": ["#1ABFAF", "#11998E"], // Deep Water
+      "c12-eng-f4": ["#B388FF", "#7C4DFF"], // The Rattrap
       "c12-eng-f5": ["#FF8A65", "#FF3D00"], // Indigo
       "c12-eng-f6": ["#FDC830", "#F37335"], // Poets and Pancakes
       "c12-eng-f7": ["#FF007F", "#7928CA"], // The Interview

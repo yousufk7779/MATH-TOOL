@@ -2064,32 +2064,8 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c12-eng-f1": () => require("./content/c12-eng-f1").c12EngF1,
   "c12-eng-f2": () => require("./content/c12-eng-f2").c12EngF2,
   "c12-eng-f3": () => require("./content/c12-eng-f3").c12EngF3,
-  "c12-eng-f4": () => {
-    const mod = require("./content/c12-eng-f4");
-    return {
-      id: "c12-eng-f4",
-      number: 4,
-      title: "The Rattrap",
-      htmlOverview: mod.c12EngF4HtmlOverview,
-      htmlExercises: { "ex-c12-eng": mod.c12EngF4HtmlSolutions },
-      mcqs: mod.c12EngF4Mcqs,
-      exercises: [{ id: "ex-c12-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
-  "c12-eng-f5": () => {
-    const mod = require("./content/c12-eng-f5");
-    return {
-      id: "c12-eng-f5",
-      number: 5,
-      title: "Indigo",
-      htmlOverview: mod.c12EngF5HtmlOverview,
-      htmlExercises: { "ex-c12-eng": mod.c12EngF5HtmlSolutions },
-      mcqs: mod.c12EngF5Mcqs,
-      exercises: [{ id: "ex-c12-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c12-eng-f4": () => require("./content/c12-eng-f4").c12EngF4,
+  "c12-eng-f5": () => require("./content/c12-eng-f5").c12EngF5,
   "c12-eng-f6": () => {
     const mod = require("./content/c12-eng-f6");
     return {
