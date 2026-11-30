@@ -1,714 +1,286 @@
-// Class 11 English (Hornbill) - Chapter 9: The Adventure by Jayant Narlikar
-// Standardized for JKBOSE & CBSE / NCERT Curriculum
-// Gold Standard 3-Tab Architecture & Deep Sci-Fi Reference Guide
-// Theme Color: #3F51B5 (Indigo / Science Fiction & Parallel Realities Theme)
-
-const themeColor = "#3F51B5";
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 1: REFERENCE OVERVIEW                         */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH9HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- QUICK GLOSSARY & SCI-FI SNAPSHOT CARD -->
-  <div style="background: rgba(63, 81, 181, 0.07); border: 1.5px solid #3F51B5; border-radius: 12px; padding: 18px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-    <h2 class="text-center" style="color: #3F51B5; font-weight: bold; margin: 0 0 6px 0; font-size: 20px;">📖 Quick Glossary &amp; Essential Conceptual Snapshot</h2>
-    <p class="text-center" style="color: #9FA8DA; margin: 0 0 16px 0; font-size: 14.5px;">Hornbill Prose &bull; Chapter 9: The Adventure &bull; Prof. Jayant Narlikar</p>
-
-    <div style="display: flex; flex-direction: column; gap: 12px;">
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #3F51B5; border-radius: 6px;">
-        <b style="color: #3F51B5; font-size: 16px; display: block; margin-bottom: 4px;">1. Form &amp; Genre:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Science Fiction &amp; Alternate History (Counterfactual Historiography). Blends theoretical physics (quantum transitions and bifurcation theory) with speculative Indian history regarding the Battle of Panipat.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #3F51B5; border-radius: 6px;">
-        <b style="color: #3F51B5; font-size: 16px; display: block; margin-bottom: 4px;">2. Central Scientific Premise:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">A fusion of <b>Catastrophe Theory</b> (small variations causing radical divergences in outcomes) and the <b>Many-Worlds Interpretation of Quantum Mechanics</b> (the multiverse coexisting in parallel reality branches).</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #3F51B5; border-radius: 6px;">
-        <b style="color: #3F51B5; font-size: 16px; display: block; margin-bottom: 4px;">3. The Historical Bifurcation Point:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;"><b>The Third Battle of Panipat (1761)</b>. In our reality, Vishwasrao died from a bullet shot, leading to Maratha collapse and British conquest. In the parallel reality, the bullet narrowly missed Vishwasrao's ear, inspiring the Marathas to crush Abdali's forces and establish self-reliant, democratic Indian supremacy.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #3F51B5; border-radius: 6px;">
-        <b style="color: #3F51B5; font-size: 16px; display: block; margin-bottom: 4px;">4. The Tangible Proof:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">The torn page of the <i>Bhausahebanchi Bakhar</i> preserved in Professor Gaitonde's pocket serves as indisputable physical evidence of his consciousness making a quantum transition into a parallel dimension.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION 2.1: ABOUT THE AUTHOR -->
-  <h2 style="color: #3F51B5; font-weight: bold; border-bottom: 2px solid #3F51B5; padding-bottom: 6px; margin-top: 30px;">2.1 About the Author &mdash; Prof. Jayant Vishnu Narlikar</h2>
-  <div style="background: rgba(255,255,255,0.03); border-radius: 8px; padding: 16px; margin: 16px 0; border: 1px solid rgba(255,255,255,0.1);">
-    <p><b>Professor Jayant Vishnu Narlikar</b> (born 1938) is an internationally celebrated Indian astrophysicist, cosmologist, mathematician, and author. A distinguished Cambridge alumnus and collaborator with Sir Fred Hoyle &mdash; with whom he formulated the renowned <i>Hoyle-Narlikar Theory of Conformal Gravity</i> &mdash; Narlikar has served as the founder-director of the Inter-University Centre for Astronomy and Astrophysics (IUCAA) in Pune and was honored with the Padma Vibhushan.</p>
-    <p style="margin-top: 10px;">Beyond his groundbreaking contributions to cosmology, Narlikar is a master of science fiction in both Marathi and English. In <i>The Adventure</i>, he demonstrates how advanced quantum physical concepts can illuminate the philosophical mystery of human history, challenging classical linear determinism with the mind-bending reality of multiple coexisting timelines.</p>
-  </div>
-
-  <!-- SECTION 2.2: DETAILED THEMATIC EXPOSITION -->
-  <h2 style="color: #3F51B5; font-weight: bold; border-bottom: 2px solid #3F51B5; padding-bottom: 6px; margin-top: 30px;">2.2 Deep Thematic Analysis &mdash; Parallel Realities &amp; The Multiverse</h2>
-
-  <h3 style="color: #3F51B5; margin-top: 20px;">(i) The Collision &amp; The Consciousness Leap</h3>
-  <p>The narrative centers around <b>Professor Gangadharpant Gaitonde</b>, a distinguished historian from Pune who has authored five monumental volumes on Indian history and is on the verge of delivering his landmark <b>1,000th presidential address</b> at a public seminar on the Battle of Panipat.</p>
-  <p style="margin-top: 10px;">While traveling on the Pune-Bombay highway, Gaitonde's car collides with a truck. At the precise instant of impact, his mind was intensely occupied with a speculative historical question: <i>What would have happened if the Marathas had won the Third Battle of Panipat instead of losing to Ahmad Shah Abdali?</i> Gaitonde falls into a 60-hour clinical coma. However, his active consciousness undergoes a <b>quantum catastrophic transition</b>, projecting him into an alternate reality where that exact counterfactual condition has materialized.</p>
-
-  <h3 style="color: #3F51B5; margin-top: 20px;">(ii) The Alternate Reality: The Jijamata Express &amp; Victorian Bombay</h3>
-  <p>Gaitonde regains awareness aboard the <i>Jijamata Express</i>, traveling from Pune to Bombay. He is astonished by unfamiliar landmarks. At <b>Sarhad</b>, the train stops for border inspection: Anglo-Indian customs officials in British uniforms board the train, checking transit permits under the fluttering Union Jack. Greater Bombay, he discovers, is a British enclave leased until the year 2001 (analogous to Hong Kong under British lease from China).</p>
-  <p style="margin-top: 10px;">Arriving at Victoria Terminus, Gaitonde finds a spotless station with staff including Anglo-Indians, Parsees, and British officers. Walking along Hornby Road, he observes British commercial icons &mdash; <i>Boots</i>, <i>Woolworth</i>, and the headquarters of the <b>East India Company</b>. The East India Company had not been dissolved in 1858 as in our world; instead, it remained a commercial corporation operating under diplomatic treaties with an independent, sovereign Indian administration.</p>
-
-  <h3 style="color: #3F51B5; margin-top: 20px;">(iii) The Town Hall Library &amp; The Alternate Panipat Record</h3>
-  <p>Seeking to resolve his profound disorientation, Gaitonde enters the <b>Town Hall Library (Asiatic Society)</b>. He pulls out his own five published volumes of <i>History of India</i>. Volumes 1 to 4 match his known historical memory exactly. However, <b>Volume 5</b> contains an astonishing, unrecorded historical narrative:</p>
-  <ul style="list-style-type: none; padding-left: 0; margin-top: 10px;">
-    <li style="margin-bottom: 10px; background: rgba(0,0,0,0.2); padding: 10px 14px; border-left: 3px solid #3F51B5; border-radius: 4px;">
-      <b style="color: #3F51B5;">&bull; The Fatal Bullet Divergence:</b> In our reality, Vishwasrao was struck and killed by a stray bullet in the head during the height of battle, causing the Maratha forces to panic and disintegrate. In the alternate reality, <i>"the bullet brushed past his ear, missing him by a hair's breadth"</i>.
-    </li>
-    <li style="margin-bottom: 10px; background: rgba(0,0,0,0.2); padding: 10px 14px; border-left: 3px solid #3F51B5; border-radius: 4px;">
-      <b style="color: #3F51B5;">&bull; The Maratha Counter-Offensive:</b> Galvanized by Vishwasrao's miraculous survival, the Marathas launched a ferocious counterattack led by Bhausaheb (Sadashivrao Bhau), routing Abdali's Afghan troops and pursuing them beyond the Indus to Kabul.
-    </li>
-    <li style="margin-bottom: 10px; background: rgba(0,0,0,0.2); padding: 10px 14px; border-left: 3px solid #3F51B5; border-radius: 4px;">
-      <b style="color: #3F51B5;">&bull; Modernization &amp; Democracy:</b> The victorious Peshwas maintained the Mughal Emperor in Delhi merely as a symbolic figurehead, while real administrative power was held by the Peshwas. Vishwasrao and his brother Madhavrao modernized the military, established industrial science centers, embraced Western technology, and gradually guided India into a sovereign, democratic federation where the Peshwas answered to a constitutional parliament.
-    </li>
-  </ul>
-  <p style="margin-top: 10px;">While reading an original Marathi chronicle, the <b>Bhausahebanchi Bakhar</b>, Gaitonde discovers the precise moment of Vishwasrao's escape. Subconsciously, he tears out the page and slips it into his pocket alongside his research notes.</p>
-
-  <h3 style="color: #3F51B5; margin-top: 20px;">(iv) The Azad Maidan Uproar: The Clash Over the Presidential Chair</h3>
-  <p>Leaving the library, Gaitonde walks to <b>Azad Maidan</b>, where a massive public meeting is in progress. A speaker is addressing the gathering, but the <b>presidential chair on the dais stands empty</b>. To Gaitonde, a veteran of 999 public speeches, an unoccupied presidential chair is an intolerable violation of parliamentary decorum.</p>
-  <p style="margin-top: 10px;">Gaitonde instinctively climbs onto the platform and sits in the chair. The audience erupts in fury. In this alternate India, public meetings had evolved beyond the archaic custom of having a formal, decorative chairperson presiding over speakers &mdash; audiences wanted to hear only the speakers directly. The crowd boos, hurls tomatoes, eggs, and footwear at Gaitonde, and eventually storms the stage to physically eject him. In the violent scuffle, Gaitonde is knocked unconscious.</p>
-
-  <h3 style="color: #3F51B5; margin-top: 20px;">(v) Return to Reality &amp; Rajendra Deshpande's Scientific Explanation</h3>
-  <p>Gaitonde awakens in a Pune hospital bed in his original, familiar world (where Marathas lost Panipat). He recounts his bizarre 60-hour journey to his friend <b>Rajendra Deshpande</b>, a mathematical physicist. Initially, Rajendra dismisses Gaitonde's account as a vivid coma-induced hallucination. However, Gaitonde produces the <b>torn page of the Bhausahebanchi Bakhar</b> from his pocket. The text on the paper clearly states that Vishwasrao escaped the bullet, whereas the Bakhar in this world states that Vishwasrao fell dead. The physical artifact cannot be explained away as a hallucination!</p>
-  <p style="margin-top: 10px;">Rajendra then provides a brilliant scientific synthesis combining two cutting-edge theories:</p>
-  <div style="background: rgba(63, 81, 181, 0.12); border-left: 4px solid #3F51B5; padding: 14px 18px; margin: 16px 0; border-radius: 6px;">
-    <h4 style="color: #3F51B5; margin: 0 0 6px 0; font-size: 16px;">1. Catastrophe Theory (René Thom)</h4>
-    <p style="margin: 0; color: #E8EAF6; font-size: 15px; line-height: 1.6;">
-      In complex non-linear dynamical systems, a microscopic variation at a critical bifurcation point can cause a colossal macroscopic divergence in outcome. In history, the Battle of Panipat was evenly balanced; the stray bullet that killed Vishwasrao broke Maratha morale. In the alternate reality, that same bullet missed by a millimeter, causing the catastrophic tipping point to swing toward total Maratha triumph.
-    </p>
-    <h4 style="color: #3F51B5; margin: 14px 0 6px 0; font-size: 16px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;">2. Quantum Multiverse &amp; The Many-Worlds Interpretation (Hugh Everett)</h4>
-    <p style="margin: 0; color: #E8EAF6; font-size: 15px; line-height: 1.6;">
-      Classical physics assumed a single deterministic universe. Quantum mechanics revealed that reality exists in superpositions of probability. An electron does not have a single predetermined orbit; it can make a quantum leap between energy levels. Similarly, the multiverse branches into multiple parallel worlds where every possible outcome of history actually happens. World 'A' (Marathas lost) and World 'B' (Marathas won) both exist simultaneously. When Gaitonde was struck by the truck, his intense contemplation of Panipat acted as a quantum trigger, causing his consciousness to transition temporarily from World 'A' to World 'B'.
-    </p>
-  </div>
-
-  <!-- SECTION 2.3: MASTER COMPARISON MATRIX -->
-  <h2 style="color: #3F51B5; font-weight: bold; border-bottom: 2px solid #3F51B5; padding-bottom: 6px; margin-top: 35px;">2.3 Master Comparison Matrix: Reality A (Actual History) vs Reality B (Alternate History)</h2>
-
-  <div style="overflow-x: auto; margin: 20px 0;" class="table-container">
-    <table style="width: 100%; border-collapse: collapse; border: 1.5px solid #3F51B5; font-size: 15px;">
-      <thead>
-        <tr style="background: rgba(63, 81, 181, 0.25); color: #3F51B5;">
-          <th style="border: 1px solid #3F51B5; padding: 12px; text-align: left; width: 20%;">Historical Dimension</th>
-          <th style="border: 1px solid #3F51B5; padding: 12px; text-align: left; width: 40%;">Reality A (Our World / Actual History)</th>
-          <th style="border: 1px solid #3F51B5; padding: 12px; text-align: left; width: 40%;">Reality B (Gaitonde's Alternate World)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;"><b style="color: #3F51B5;">Panipat Outcome (1761)</b></td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">Vishwasrao killed by a stray bullet; Marathas panicked, suffered massacre; Abdali won.</td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">Bullet missed Vishwasrao's ear; Maratha morale surged; Abdali routed and chased to Kabul.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;"><b style="color: #3F51B5;">British East India Co.</b></td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">Expanded political hegemony; colonized entire subcontinent; dissolved in 1858 under Crown rule.</td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">Confined strictly to commercial enclaves (Bombay, Calcutta, Madras) under Maratha treaty leases.</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;"><b style="color: #3F51B5;">Status of Bombay</b></td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">Financial capital of sovereign Republic of India; fully decolonized in 1947.</td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">British-administered outpost leased until 2001 (similar to Hong Kong), surrounded by customs at Sarhad.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;"><b style="color: #3F51B5;">Governance of India</b></td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">Post-colonial parliamentary democracy established in 1947 through independence movement.</td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">Self-reliant, technological federation; Peshwas evolved into constitutional prime ministers; titular Mughal Emperor.</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;"><b style="color: #3F51B5;">Public Meetings Culture</b></td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">Traditional protocol where a chairperson presides from the central chair on the dais.</td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">Evolved beyond presidential formalities; empty chair on stage; audience demands direct interaction with speakers.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 2.4: MASTER LITERARY & SCIENTIFIC DEVICES TABLE -->
-  <h2 style="color: #3F51B5; font-weight: bold; border-bottom: 2px solid #3F51B5; padding-bottom: 6px; margin-top: 35px;">2.4 Master Literary, Rhetorical &amp; Scientific Devices Table</h2>
-
-  <div style="overflow-x: auto; margin: 20px 0;" class="table-container">
-    <table style="width: 100%; border-collapse: collapse; border: 1.5px solid #3F51B5; font-size: 15px;">
-      <thead>
-        <tr style="background: rgba(63, 81, 181, 0.25); color: #3F51B5;">
-          <th style="border: 1px solid #3F51B5; padding: 12px; text-align: left; width: 22%;">Literary Device</th>
-          <th style="border: 1px solid #3F51B5; padding: 12px; text-align: left; width: 38%;">Textual Illustration</th>
-          <th style="border: 1px solid #3F51B5; padding: 12px; text-align: left; width: 40%;">Narrative Purpose &amp; Critical Effect</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;"><b style="color: #3F51B5;">Alternate History</b></td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px; font-style: italic; color: #E8EAF6;">Maratha victory at Panipat leading to technological, democratic Indian federation.</td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">Enables counterfactual speculation, allowing the author to interrogate the precarious contingency of historic triumphs and defeats.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;"><b style="color: #3F51B5;">Dramatic Irony</b></td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px; font-style: italic; color: #E8EAF6;">Gaitonde reading his own textbook (Volume 5) and encountering facts he never wrote.</td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">Creates disorienting tension as the historian becomes an alien spectator to his own academic scholarship in a foreign reality.</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;"><b style="color: #3F51B5;">Physical Motif / Token</b></td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px; font-style: italic; color: #E8EAF6;">The torn page from the <i>Bhausahebanchi Bakhar</i> in Gaitonde's coat pocket.</td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">Acts as an empirical bridge between dimensions, preventing the story from being dismissed as a mere psychological dream or hallucination.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;"><b style="color: #3F51B5;">Symbolism</b></td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px; font-style: italic; color: #E8EAF6;">The empty presidential chair at Azad Maidan.</td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">Symbolizes democratic rejection of hollow authoritarian figureheads, clashing with Gaitonde's outdated obsession with ceremonial prestige.</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;"><b style="color: #3F51B5;">Scientific Exposition</b></td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px; font-style: italic; color: #E8EAF6;">Rajendra's explanation of Catastrophe Theory and Quantum Many-Worlds Hypothesis.</td>
-          <td style="border: 1px solid #3F51B5; padding: 10px 12px;">Grounds a supernatural fantasy within rigorous theoretical physics, bridging humanistic history with hard mathematical science.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 2.5: COMPREHENSIVE VOCABULARY GLOSSARY -->
-  <h2 style="color: #3F51B5; font-weight: bold; border-bottom: 2px solid #3F51B5; padding-bottom: 6px; margin-top: 35px;">2.5 High-Frequency Board Vocabulary &amp; Terminology</h2>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 20px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #3F51B5; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #3F51B5;">1. Bakhar:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">A traditional Marathi historical narrative, chronicle, or biography recounting medieval and Maratha military campaigns.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #3F51B5; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #3F51B5;">2. Catastrophe Theory:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">Mathematical theory developed by René Thom studying systems where small, gradual continuous inputs trigger sudden, dramatic discontinuous shifts.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #3F51B5; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #3F51B5;">3. Bifurcation Point:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">A critical juncture in a dynamical system where the trajectory branches into two or more fundamentally different pathways.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #3F51B5; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #3F51B5;">4. Determinism:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">The classical philosophical doctrine that all events, including moral choices, are completely determined by previously existing causes.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #3F51B5; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #3F51B5;">5. Quantum Transition:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">An abrupt, non-continuous shift of a physical or mental state from one quantum probability state to another across parallel reality branches.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #3F51B5; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #3F51B5;">6. Enclave:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">A portion of territory surrounded by a larger territory whose inhabitants are culturally, politically, or legally distinct.</span>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 2: BOARD SOLUTIONS                           */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH9HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- SECTION A: EXTRACT-BASED QUESTIONS -->
-  <h2 style="color: #3F51B5; font-weight: bold; border-bottom: 2px solid #3F51B5; padding-bottom: 6px;">Section A: Extract-Based Comprehension Questions (16 Marks &bull; 1 Mark Each)</h2>
-  <p style="margin-bottom: 20px; color: #9FA8DA; font-size: 14.5px;">Read the following passages from Jayant Narlikar's sci-fi story and answer the questions with textual fidelity.</p>
-
-  <!-- EXTRACT 1 -->
-  <div style="background: rgba(63, 81, 181, 0.06); border: 1.5px solid #3F51B5; border-radius: 8px; padding: 16px; margin: 16px 0;">
-    <b style="color: #3F51B5; font-size: 16px;">Passage Extract 1:</b>
-    <p style="font-style: italic; color: #E8EAF6; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;The train stopped beyond the long tunnel at a small station called Sarhad. An Anglo-Indian in uniform went through the train checking permits. 'This is where the British Raj begins, you're going into British territory,' Khan Sahib whispered. Gangadharpant nodded. He had not expected to find an Anglo-Indian checking permits on a train journey from Pune to Bombay...&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #3F51B5; margin: 10px 0 4px 0; font-size: 15.5px;">Question 1.1:</h3>
-      <p><b>What station marked the entry into British territory in the alternate reality?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> The small frontier station named <b>Sarhad</b> marked the border where passengers entered British territory.</p>
-
-      <h3 style="color: #3F51B5; margin: 14px 0 4px 0; font-size: 15.5px;">Question 1.2:</h3>
-      <p><b>Who was Khan Sahib and what was his purpose on the train?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> Khan Sahib was a fellow passenger on the <i>Jijamata Express</i>, traveling to Bombay on business to expand his cloth trading enterprise.</p>
-
-      <h3 style="color: #3F51B5; margin: 14px 0 4px 0; font-size: 15.5px;">Question 1.3:</h3>
-      <p><b>Why was Gangadharpant surprised to see an Anglo-Indian officer checking permits?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> In Gaitonde's known reality, India was a unified sovereign nation where no permits or customs checkpoints existed between Pune and Bombay.</p>
-
-      <h3 style="color: #3F51B5; margin: 14px 0 4px 0; font-size: 15.5px;">Question 1.4:</h3>
-      <p><b>What was the geopolitical status of Bombay in this alternate timeline?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> Bombay was an isolated British commercial outpost leased from the Marathas until the year 2001, similar to British Hong Kong in China.</p>
-    </div>
-  </div>
-
-  <!-- EXTRACT 2 -->
-  <div style="background: rgba(63, 81, 181, 0.06); border: 1.5px solid #3F51B5; border-radius: 8px; padding: 16px; margin: 24px 0;">
-    <b style="color: #3F51B5; font-size: 16px;">Passage Extract 2:</b>
-    <p style="font-style: italic; color: #E8EAF6; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;He took out the fifth volume and started reading from the beginning. The page he came to was the crucial one. The description of the Battle of Panipat was familiar up to the point when the two armies clashed. Then came the unexpected sentence: 'And then Vishwasrao guided his horse to the melees where the elite troops were fighting, and a bullet brushed past his ear. By the grace of God, he was saved.'&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #3F51B5; margin: 10px 0 4px 0; font-size: 15.5px;">Question 2.1:</h3>
-      <p><b>Where was Gangadharpant when he read this crucial historical account?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> He was sitting in the <b>Town Hall Library (Asiatic Society)</b> in Bombay reading the fifth volume of his own historical series.</p>
-
-      <h3 style="color: #3F51B5; margin: 14px 0 4px 0; font-size: 15.5px;">Question 2.2:</h3>
-      <p><b>What was the miraculous event described regarding Vishwasrao?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> A stray bullet merely brushed past Vishwasrao's ear, sparing his life by a hair's breadth rather than killing him.</p>
-
-      <h3 style="color: #3F51B5; margin: 14px 0 4px 0; font-size: 15.5px;">Question 2.3:</h3>
-      <p><b>How did this event contradict the history known to Gaitonde in his original world?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> In actual history, the bullet killed Vishwasrao instantly, demoralizing the Maratha troops and handing decisive victory to Ahmad Shah Abdali.</p>
-
-      <h3 style="color: #3F51B5; margin: 14px 0 4px 0; font-size: 15.5px;">Question 2.4:</h3>
-      <p><b>What was the immediate psychological effect of Vishwasrao's survival on the Maratha army?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> It infused the Maratha warriors with fierce inspiration, turning the tide into a crushing rout of the Afghan forces.</p>
-    </div>
-  </div>
-
-  <!-- EXTRACT 3 -->
-  <div style="background: rgba(63, 81, 181, 0.06); border: 1.5px solid #3F51B5; border-radius: 8px; padding: 16px; margin: 24px 0;">
-    <b style="color: #3F51B5; font-size: 16px;">Passage Extract 3:</b>
-    <p style="font-style: italic; color: #E8EAF6; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;Gaitonde moved towards the presidential chair. The chair was unoccupied. He sat down on it. A loud gasp escaped the audience. The speaker stopped mid-sentence. 'Get down from that chair!' several voices shouted. 'The chair must remain unoccupied,' the speaker protested. 'A meeting in this city does not have a chairman.' Gaitonde could not accept such an anomaly...&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #3F51B5; margin: 10px 0 4px 0; font-size: 15.5px;">Question 3.1:</h3>
-      <p><b>Where did this confrontation occur, and what event was taking place?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> It occurred at <b>Azad Maidan</b> in Bombay, where a public lecture on the Panipat campaign was in progress.</p>
-
-      <h3 style="color: #3F51B5; margin: 14px 0 4px 0; font-size: 15.5px;">Question 3.2:</h3>
-      <p><b>Why did Gangadharpant insist on occupying the presidential chair?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> As a veteran of 999 presidential speeches, Gaitonde believed that a public meeting without a presiding chairperson was an intolerable parliamentary anomaly.</p>
-
-      <h3 style="color: #3F51B5; margin: 14px 0 4px 0; font-size: 15.5px;">Question 3.3:</h3>
-      <p><b>Why did the audience fiercely object to Gaitonde sitting on the chair?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> In this alternate society, public audiences had discarded the archaic custom of having a formal chairman, preferring to hear speakers directly without decorative figureheads.</p>
-
-      <h3 style="color: #3F51B5; margin: 14px 0 4px 0; font-size: 15.5px;">Question 3.4:</h3>
-      <p><b>What violent action did the crowd take against Gangadharpant?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> The crowd pelted him with tomatoes, eggs, and footwear, stormed the dais, and physically shoved him off the stage, knocking him unconscious.</p>
-    </div>
-  </div>
-
-  <!-- EXTRACT 4 -->
-  <div style="background: rgba(63, 81, 181, 0.06); border: 1.5px solid #3F51B5; border-radius: 8px; padding: 16px; margin: 24px 0;">
-    <b style="color: #3F51B5; font-size: 16px;">Passage Extract 4:</b>
-    <p style="font-style: italic; color: #E8EAF6; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;Rajendra produced two scientific concepts to explain the phenomenon. One was catastrophe theory. The other was the lack of determinism in quantum theory. 'You see, Professor Gaitonde, an electron can make a jump from one energy level to another. In fact, it does not exist in any fixed position until it is observed. Could it be that your mind made a similar jump between two alternative worlds?'&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #3F51B5; margin: 10px 0 4px 0; font-size: 15.5px;">Question 4.1:</h3>
-      <p><b>Name the two scientific theories invoked by Rajendra Deshpande.</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> Rajendra invoked <b>Catastrophe Theory</b> and the <b>lack of determinism in Quantum Theory</b> (Many-Worlds Interpretation).</p>
-
-      <h3 style="color: #3F51B5; margin: 14px 0 4px 0; font-size: 15.5px;">Question 4.2:</h3>
-      <p><b>How does Catastrophe Theory apply to the Third Battle of Panipat?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> It explains how a microscopic change at a critical tipping point &mdash; whether a bullet killed or missed Vishwasrao &mdash; triggered a colossal divergence in the geopolitical history of India.</p>
-
-      <h3 style="color: #3F51B5; margin: 14px 0 4px 0; font-size: 15.5px;">Question 4.3:</h3>
-      <p><b>What quantum behavior did Rajendra compare to Gaitonde's mental transition?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> He compared it to an electron making a quantum leap between energy orbits, suggesting Gaitonde's consciousness jumped between two parallel reality branches.</p>
-
-      <h3 style="color: #3F51B5; margin: 14px 0 4px 0; font-size: 15.5px;">Question 4.4:</h3>
-      <p><b>What physical proof prevented Rajendra from dismissing Gaitonde's story as a dream?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> The torn page from the <i>Bhausahebanchi Bakhar</i> produced from Gaitonde's coat pocket, explicitly recording Vishwasrao's survival.</p>
-    </div>
-  </div>
-
-  <!-- SECTION B: SHORT ANSWER QUESTIONS -->
-  <h2 style="color: #3F51B5; font-weight: bold; border-bottom: 2px solid #3F51B5; padding-bottom: 6px; margin-top: 35px;">Section B: Short Answer Conceptual Questions (36 Marks &bull; 3 Marks Each &bull; 40&ndash;50 Words)</h2>
-
-  <div style="margin-top: 16px;">
-    <h3 style="color: #3F51B5; font-size: 16px;">Question 1: What was Professor Gaitonde planning to do before the car accident occurred?</h3>
-    <p><b style="color: #3F51B5;">Answer:</b> Professor Gaitonde was traveling to Bombay to consult library archives regarding the Battle of Panipat and prepare his landmark 1,000th presidential address. During the drive, his mind was deeply engaged in analyzing the historical consequences if the Marathas had won Panipat.</p>
-
-    <h3 style="color: #3F51B5; font-size: 16px; margin-top: 18px;">Question 2: What unusual sights greeted Professor Gaitonde at the Victoria Terminus station?</h3>
-    <p><b style="color: #3F51B5;">Answer:</b> Victoria Terminus was spotlessly clean and staffed by a mixture of Anglo-Indians and Parsees. The carriages bore the insignia of the 'Greater Bombay Metropolitan Railway' and flew the Union Jack, revealing Bombay to be under British administrative control.</p>
-
-    <h3 style="color: #3F51B5; font-size: 16px; margin-top: 18px;">Question 3: Why was the presence of the East India Company building in Bombay shocking to Gaitonde?</h3>
-    <p><b style="color: #3F51B5;">Answer:</b> In Gaitonde's known history, the East India Company had lost its administrative charter and dissolved following the Revolt of 1857. In this alternate world, it still flourished as a powerful mercantile corporation operating under diplomatic treaties with an independent Maratha government.</p>
-
-    <h3 style="color: #3F51B5; font-size: 16px; margin-top: 18px;">Question 4: What historical revelation in Volume 5 of 'History of India' stunned Professor Gaitonde?</h3>
-    <p><b style="color: #3F51B5;">Answer:</b> Volume 5 revealed that Vishwasrao was not killed at Panipat; the bullet merely grazed his ear. Inspiring his troops, the Marathas routed Abdali, drove the Afghans across the Indus, established sovereign Indian supremacy, and industrialized the nation under a constitutional Peshwa democracy.</p>
-
-    <h3 style="color: #3F51B5; font-size: 16px; margin-top: 18px;">Question 5: How did the alternate Indian state handle the Mughal Emperor in Delhi?</h3>
-    <p><b style="color: #3F51B5;">Answer:</b> The victorious Marathas preserved the Mughal Emperor on the throne of Delhi merely as a symbolic figurehead to appease Muslim sentiments. Real political, legislative, and military control was exercised by the Peshwas through a modern constitutional parliament.</p>
-
-    <h3 style="color: #3F51B5; font-size: 16px; margin-top: 18px;">Question 6: How did the torn page of the Bhausahebanchi Bakhar end up in Gaitonde's pocket?</h3>
-    <p><b style="color: #3F51B5;">Answer:</b> While reading the rare manuscript in the Town Hall Library, Gaitonde discovered the passage describing Vishwasrao's miraculous survival. In an involuntary, absent-minded reflex, he tore out the page and stuffed it into his pocket alongside his notes before the library closed.</p>
-
-    <h3 style="color: #3F51B5; font-size: 16px; margin-top: 18px;">Question 7: Why did the audience at Azad Maidan violently attack Professor Gaitonde?</h3>
-    <p><b style="color: #3F51B5;">Answer:</b> The audience was modern and pragmatic, having abolished the custom of having a decorative chairperson on stage. When Gaitonde stubbornly sat on the unoccupied presidential chair and refused to step down, the enraged crowd pelted him with projectiles and stormed the stage.</p>
-
-    <h3 style="color: #3F51B5; font-size: 16px; margin-top: 18px;">Question 8: What happened to Gaitonde after he was thrown off the stage at Azad Maidan?</h3>
-    <p><b style="color: #3F51B5;">Answer:</b> Gaitonde was overwhelmed by the mob and knocked unconscious. When he opened his eyes, the alternate world had vanished; he found himself lying in a hospital bed in Pune in his familiar, original world, recovering from his highway accident.</p>
-
-    <h3 style="color: #3F51B5; font-size: 16px; margin-top: 18px;">Question 9: How did Rajendra Deshpande initially react to Gaitonde's narrative?</h3>
-    <p><b style="color: #3F51B5;">Answer:</b> Rajendra initially diagnosed the experience as an elaborate hallucination triggered by severe head trauma. He believed Gaitonde's intense pre-accident thoughts on Panipat had simply combined with his coma to produce a vivid, delusional dream.</p>
-
-    <h3 style="color: #3F51B5; font-size: 16px; margin-top: 18px;">Question 10: How did the torn page of the Bakhar dismantle Rajendra's hallucination theory?</h3>
-    <p><b style="color: #3F51B5;">Answer:</b> Gaitonde produced the actual physical paper from his pocket. The printed text explicitly stated that the bullet missed Vishwasrao. Comparing it with the standard Bakhar in their world &mdash; which recorded Vishwasrao's death &mdash; proved the artifact originated from an alternate physical universe.</p>
-
-    <h3 style="color: #3F51B5; margin-top: 18px;">Question 11: Explain the concept of 'Catastrophe Theory' as applied by Rajendra Deshpande.</h3>
-    <p><b style="color: #3F51B5;">Answer:</b> Catastrophe Theory studies sudden, dramatic shifts in non-linear systems resulting from tiny changes in initial conditions. At Panipat, where opposing armies were evenly balanced, a single bullet missing or hitting Vishwasrao served as the tipping point that radically altered the course of Indian history.</p>
-
-    <h3 style="color: #3F51B5; font-size: 16px; margin-top: 18px;">Question 12: Why did Professor Gaitonde resolve never to preside over another public meeting?</h3>
-    <p><b style="color: #3F51B5;">Answer:</b> Deeply shaken by the violent hostility of the crowd at Azad Maidan and humbled by his confrontation with parallel realities, Gaitonde withdrew his acceptance to chair his 1,000th meeting, realizing that historical vanity was trivial compared to cosmic reality.</p>
-  </div>
-
-  <!-- SECTION C: LONG ANSWER QUESTIONS -->
-  <h2 style="color: #3F51B5; font-weight: bold; border-bottom: 2px solid #3F51B5; padding-bottom: 6px; margin-top: 35px;">Section C: Long Answer Thematic / Analytical Questions (30 Marks &bull; 6 Marks Each &bull; 120&ndash;150 Words)</h2>
-
-  <div style="margin-top: 16px;">
-    <!-- LA 1 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #3F51B5; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #3F51B5; font-size: 16.5px; margin: 0 0 8px 0;">Question 13: Describe the alternate reality experienced by Professor Gaitonde in Bombay. How did it differ politically, socially, and economically from the India we know?</h3>
-      <p><b style="color: #3F51B5;">1. Thematic Introduction:</b> In Jayant Narlikar's <i>The Adventure</i>, Professor Gangadharpant Gaitonde is projected into an alternate timeline where Indian history diverged following a Maratha triumph at the Third Battle of Panipat in 1761.</p>
-      <p style="margin-top: 8px;"><b style="color: #3F51B5;">2. Comprehensive Core Analysis:</b> Politically, India was never colonized by the British Empire. Instead, the Peshwas defeated Abdali, established indigenous hegemony across India, and relegated the Mughal ruler to a ceremonial figurehead in Delhi. Over time, the Marathas embraced scientific enlightenment and constitutional democracy, transforming India into a self-reliant technological federation. Economically, the East India Company was never permitted to conquer territory; it was strictly confined to commercial trading outposts like Greater Bombay under long-term leases (expiring in 2001, mirroring Hong Kong). Socially, Bombay was an Anglo-Indian enclave with customs checkpoints at Sarhad, Union Jack flags, and British shops along Hornby Road, while the rest of India enjoyed sovereign pride, technological prowess, and democratic institutions free from colonial trauma.</p>
-      <p style="margin-top: 8px;"><b style="color: #3F51B5;">3. Global Conclusion:</b> Gaitonde witnessed an India that modernized on its own terms &mdash; an enlightened federation where traditional culture hybridized with Western technology without undergoing foreign subjugation.</p>
-    </div>
-
-    <!-- LA 2 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #3F51B5; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #3F51B5; font-size: 16.5px; margin: 0 0 8px 0;">Question 14: Analyze the turning point of the Third Battle of Panipat as recorded in the Bhausahebanchi Bakhar. How does a single microscopic event create a massive macroscopic historical divergence?</h3>
-      <p><b style="color: #3F51B5;">1. Thematic Introduction:</b> The core historical hinge of the narrative revolves around the fatal hour of the Third Battle of Panipat (14 January 1761), explored through contrasting versions of the Marathi historical chronicle, the <i>Bhausahebanchi Bakhar</i>.</p>
-      <p style="margin-top: 8px;"><b style="color: #3F51B5;">2. Comprehensive Core Analysis:</b> In our actual historical reality, the Peshwa heir, young Vishwasrao, was struck in the head by a stray Afghan bullet. The sight of their fallen prince triggered catastrophic panic throughout the Maratha ranks. Bhausaheb charged frantically into the fray and vanished, leading to the total collapse of the army. This defeat fatally broke Maratha imperial momentum, leaving India fragmented and opening the doorway for British imperial conquest. However, in the alternate Bakhar discovered by Gaitonde, the bullet missed Vishwasrao by a millimeter, merely grazing his ear. Inspiring his troops by his survival, Vishwasrao led a blistering counterattack that shattered Abdali's forces. This microscopic deviation &mdash; a bullet's trajectory altered by a fraction of an inch &mdash; altered the fate of an entire subcontinent for two centuries.</p>
-      <p style="margin-top: 8px;"><b style="color: #3F51B5;">3. Global Conclusion:</b> This dramatic episode illustrates the terrifying contingency of human history, demonstrating that vast empires and global destinies often pivot upon infinitesimal physical accidents.</p>
-    </div>
-
-    <!-- LA 3 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #3F51B5; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #3F51B5; font-size: 16.5px; margin: 0 0 8px 0;">Question 15: Explain the scientific synthesis offered by Rajendra Deshpande to resolve Professor Gaitonde's experience. How do Catastrophe Theory and Quantum Mechanics account for parallel universes?</h3>
-      <p><b style="color: #3F51B5;">1. Thematic Introduction:</b> Prof. Jayant Narlikar brilliantly resolves the apparent impossibility of Gaitonde's journey by having the physicist Rajendra Deshpande construct an empirical bridge between theoretical physics and historical reality.</p>
-      <p style="margin-top: 8px;"><b style="color: #3F51B5;">2. Comprehensive Core Analysis:</b> Rajendra invokes two pillars of modern science. First, <b>Catastrophe Theory</b>, which models non-linear systems where gradual changes culminate in sudden, radical shifts at critical bifurcation points. The Battle of Panipat was a historical bifurcation point: two evenly matched armies where a single bullet's path swung the outcome between total ruin and total triumph. Second, <b>Quantum Theory and the Many-Worlds Interpretation</b>. Unlike classical physics which assumes a single deterministic universe, subatomic physics proves that matter exists in probability superpositions. An electron can make a quantum leap between discrete orbits without traversing the intervening space. Similarly, the multiverse branches into countless coexisting parallel worlds. World A (our history) and World B (alternate Panipat) exist simultaneously. At the moment of collision, Gaitonde's intense mental focus on Panipat acted as a quantum trigger, causing his consciousness to transition across reality branches.</p>
-      <p style="margin-top: 8px;"><b style="color: #3F51B5;">3. Global Conclusion:</b> Rajendra proves that Gaitonde was neither insane nor dreaming; he had physically and mentally experienced an alternate branch of quantum reality, validated by the torn Bakhar page in his pocket.</p>
-    </div>
-
-    <!-- LA 4 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #3F51B5; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #3F51B5; font-size: 16.5px; margin: 0 0 8px 0;">Question 16: Critically examine the symbolism of the empty presidential chair at Azad Maidan and the subsequent riot. What cultural and philosophical conflict does this incident highlight?</h3>
-      <p><b style="color: #3F51B5;">1. Thematic Introduction:</b> The climactic confrontation at Azad Maidan, where Professor Gaitonde is pelted with tomatoes and evicted from the dais, serves as a powerful satirical and philosophical climax to his alternate reality adventure.</p>
-      <p style="margin-top: 8px;"><b style="color: #3F51B5;">2. Comprehensive Core Analysis:</b> To Professor Gaitonde &mdash; who took immense pride in his 999 presidential addresses &mdash; a public meeting without an official chairman seated in the central chair was an intolerable parliamentary anomaly. However, in this alternate, self-reliant India, democratic culture had evolved past decorative feudal rituals. Audiences had abolished the ceremonial role of the chairman, recognizing that verbose presidential introductions wasted time and placed a false figurehead above the speaker. When Gaitonde insisted on sitting in the chair, the crowd reacted with visceral outrage. The empty chair symbolized mature democratic empowerment: the gathering belonged to the public and the speaker, not to an arrogant, self-important dignitary. Gaitonde's stubborn clinging to the chair precipitated a riot, demonstrating that political progress requires dismantling ceremonial vanity.</p>
-      <p style="margin-top: 8px;"><b style="color: #3F51B5;">3. Global Conclusion:</b> The Azad Maidan clash punctured Gaitonde's academic ego, teaching him that history does not exist to glorify individuals, prompting his ultimate refusal to chair his 1,000th meeting.</p>
-    </div>
-
-    <!-- LA 5 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #3F51B5; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #3F51B5; font-size: 16.5px; margin: 0 0 8px 0;">Question 17: 'The Adventure' is an extraordinary fusion of scientific inquiry, historical speculation, and human drama. Discuss how Jayant Narlikar achieves this balance in the narrative.</h3>
-      <p><b style="color: #3F51B5;">1. Thematic Introduction:</b> In <i>The Adventure</i>, Prof. Jayant Narlikar transcends traditional science fiction conventions by harmonizing hard physics, counterfactual historiography, and engaging character psychology into a seamless narrative.</p>
-      <p style="margin-top: 8px;"><b style="color: #3F51B5;">2. Comprehensive Core Analysis:</b> The story succeeds because each narrative layer reinforces the other. The historical speculation is rigorously researched: Narlikar reimagines the post-Panipat subcontinent with plausible institutional logic (Peshwa modernization, commercial treaties with the East India Company, retention of Bombay as an enclave). The human drama remains grounded in Gaitonde's authentic bewilderment as a distinguished scholar encountering his own altered textbooks. Finally, the science is not treated as magical hand-waving, but as a rigorous philosophical dialogue between Gaitonde and Rajendra Deshpande. By grounding quantum indeterminacy and catastrophe theory in the physical evidence of the torn Bakhar page, Narlikar elevates speculative fiction to serious epistemological inquiry.</p>
-      <p style="margin-top: 8px;"><b style="color: #3F51B5;">3. Global Conclusion:</b> Narlikar demonstrates that science fiction can serve as a profound intellectual laboratory, expanding human consciousness by showing that reality is vastly richer and more complex than our single lived history.</p>
-    </div>
-  </div>
-
-  <!-- SECTION D: NCERT OFFICIAL TEXTBOOK EXERCISE SOLUTIONS -->
-  <h2 style="color: #3F51B5; font-weight: bold; border-bottom: 2px solid #3F51B5; padding-bottom: 6px; margin-top: 35px;">Section D: Complete Official NCERT Textbook Exercise Solutions</h2>
-
-  <div style="margin-top: 16px;">
-    <h3 style="color: #3F51B5; font-size: 16.5px;">I. Understanding the Text</h3>
-
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #3F51B5; border-radius: 4px;">
-      <p><b>Q1: Notice these expressions in the text. Infer their meaning from the context:</b></p>
-      <p style="margin-top: 6px;">
-        1. <b style="color: #3F51B5;">Blow-by-blow account:</b> A highly detailed, sequential record describing every single event or action as it happened.<br/>
-        2. <b style="color: #3F51B5;">Morale booster:</b> Something that increases confidence, enthusiasm, and courage in individuals or a group (e.g., Vishwasrao surviving the bullet).<br/>
-        3. <b style="color: #3F51B5;">Relegated to:</b> Assigned to an inferior, lower, or less important rank or position (e.g., Mughal Emperor relegated to a figurehead).<br/>
-        4. <b style="color: #3F51B5;">Political acumen:</b> Shrewd, sharp insight and keen judgment in handling political affairs and statecraft.<br/>
-        5. <b style="color: #3F51B5;">De facto:</b> Existing in actual fact or reality, whether legally or officially recognized or not.
-      </p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #3F51B5; border-radius: 4px;">
-      <p><b>Q2: 'You have neither been to the past nor the future. You were in the present experiencing a different world.' Explain this statement made by Rajendra to Professor Gaitonde.</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> Rajendra clarifies that Gaitonde did not engage in time travel. He did not travel backward to 1761 nor forward into a future century. Instead, he remained in the contemporary present (the 20th century), but his consciousness made a quantum leap into an <b>alternate branch of the multiverse</b>. In that parallel world, history had taken a different path after 1761 due to the Maratha victory at Panipat. Therefore, Gaitonde experienced an alternate present coexisting alongside our own present reality.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #3F51B5; border-radius: 4px;">
-      <p><b>Q3: What was the significance of the Catastrophe Theory in the context of the story?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> Catastrophe Theory demonstrates that in complex, non-linear systems, a tiny variation in initial conditions can cause a monumental shift in the overall state of the system. In the Third Battle of Panipat, the opposing armies of the Marathas and Abdali were evenly matched. The death of Vishwasrao was the catastrophic tipping point that crushed Maratha morale. Conversely, in the alternate world, the bullet missing Vishwasrao was the tiny variation that swung the catastrophe toward total Maratha victory and an uncolonized India.</p>
-    </div>
-
-    <h3 style="color: #3F51B5; font-size: 16.5px; margin-top: 25px;">II. Talking About the Text</h3>
-
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #3F51B5; border-radius: 4px;">
-      <p><b>Discuss: 'A single event may change the course of the history of a nation.'</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> History is frequently shaped by critical, unpredictable contingency points rather than rigid determinism. The trajectory of a single stray bullet at Panipat in 1761 decided whether the Marathas or the British would rule the subcontinent. Similar historical turning points &mdash; such as the assassination of Archduke Franz Ferdinand sparking World War I, or Cleopatra's fleet at Actium &mdash; confirm that microscopic events at pivotal bifurcations can redirect the entire future destiny of nations and civilizations.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #3F51B5; border-radius: 4px;">
-      <p><b>Discuss: Why did Professor Gaitonde decide that he would never preside over meetings again?</b></p>
-      <p><b style="color: #3F51B5;">Answer:</b> Gaitonde's humiliating experience at Azad Maidan &mdash; where the audience violently rejected the traditional ceremonial role of the chairman &mdash; delivered an indelible shock to his self-esteem. Furthermore, his mind-bending encounter with parallel universes made him realize the triviality of human vanity and academic credentials. He realized that presiding over meetings was a superficial, outdated formality, leading him to politely decline his 1,000th presidential engagement.</p>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 3: INTERACTIVE MCQS                           */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH9Mcqs = [
-  {
-    "id": "c11-eng-h9-m1",
-    "question": "What is the profession of Gangadharpant Gaitonde in the story 'The Adventure'?",
-    "options": [
-      "A):   Professor of History",
-      "B):   Astrophysicist and Cosmologist",
-      "C):   British Customs Officer",
-      "D):   High Court Advocate"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Textual Fact: Gangadharpant Gaitonde was an eminent Professor of History from Pune who had authored five volumes on Indian history."
+import { ChapterContent } from "../types";
+
+export const c11EngH9: ChapterContent = {
+  "id": "c11-eng-h9",
+  "number": 9,
+  "title": "The Adventure",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(140, 155, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #8C9BFF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #8C9BFF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #DCE1FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #DCE1FF; font-weight: 700; }\n  .hl { color: #8C9BFF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #8C9BFF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #8C9BFF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(140, 155, 255, 0.10); border: 1.5px dashed #8C9BFF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #8C9BFF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(140, 155, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(140, 155, 255, 0.18); border: 1px solid #8C9BFF; color: #DCE1FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(140, 155, 255, 0.2); color: #DCE1FF; }\n  .q-card .q-text, .q-card .sub-q { color: #8C9BFF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(140, 155, 255, 0.35) !important; } .q-card .q-title { color: #8C9BFF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #DCE1FF !important; } .q-card .sol-box { border-left-color: #8C9BFF !important; } .q-card .ext { background: rgba(140, 155, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Title</td><td>The Adventure</td></tr><tr><td style=\"white-space:nowrap\">Author</td><td>Jayant Narlikar (1938–2025)</td></tr><tr><td style=\"white-space:nowrap\">Book</td><td>Hornbill (Prose)</td></tr><tr><td style=\"white-space:nowrap\">Genre</td><td>Science fiction with history</td></tr><tr><td style=\"white-space:nowrap\">Main characters</td><td>Professor Gangadharpant Gaitonde and Rajendra Deshpande</td></tr><tr><td style=\"white-space:nowrap\">Place</td><td>Pune and Bombay, in two different worlds</td></tr><tr><td style=\"white-space:nowrap\">Turning point</td><td>The Battle of Panipat, 1761</td></tr><tr><td style=\"white-space:nowrap\">Central idea</td><td>One small event can change history, and many worlds may exist together</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Key Ideas at a Glance</div><div class=\"sol-step\"><div class=\"sec\">(a) Genre and form</div><div class=\"rev\">The story is <b>science fiction</b>. It is also called <b>alternate history</b>, because it imagines a different past and shows what the present would then be like.</div><div class=\"sec\">(b) The scientific idea</div><div class=\"rev\">It uses two ideas: <b>catastrophe theory</b> (a very small change may bring a huge result) and the <b>lack of determinism in quantum theory</b> (there may be many worlds, not one).</div><div class=\"sec\">(c) The turning point in history</div><div class=\"rev\">In our world, Vishwasrao was killed in the <b>Battle of Panipat (1761)</b> and the Marathas lost. In the other world, the bullet missed him and the Marathas won.</div><div class=\"sec\">(d) The proof</div><div class=\"rev\">A <b>torn page</b> of a book called <i>Bhausahebanchi Bakhar</i> is the proof that the Professor really saw another world.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. About the Author</div><div class=\"sol-step\"><div class=\"rev\"><b>Jayant Vishnu Narlikar</b> (1938–2025) was a great Indian astrophysicist, who studied the stars and the universe. He studied at <b>Cambridge</b> and worked with Sir Fred Hoyle on a theory of gravity.</div><div class=\"rev\">He was the founder-director of the <b>Inter-University Centre for Astronomy and Astrophysics (IUCAA)</b> in Pune and received the <b>Padma Vibhushan</b>.</div><div class=\"rev\">He also wrote science fiction in Marathi and English. He believed that stories can make science interesting to ordinary readers. This story joins his knowledge of physics with his love of history.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. The Meaning of the Title</div><div class=\"sol-step\"><div class=\"rev\">An adventure is an unusual and exciting experience. The Professor does not climb a mountain or cross a sea. His adventure is <b>in history and in the mind</b>. He travels into another world without leaving the present time. The title also suits the reader, who shares this exciting journey of thought.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Themes Explained</div><div class=\"sol-step\"><div class=\"sec\">(i) A small event may change history</div><div class=\"rev\">A bullet that moves a little to one side changes the fate of a whole country.</div><div class=\"sec\">(ii) Many worlds</div><div class=\"rev\">The world we see may not be the only one. Other worlds, in which events went differently, may exist at the same time.</div><div class=\"sec\">(iii) Science and imagination</div><div class=\"rev\">The story shows that imagination can ask questions and science can look for answers. Both are needed.</div><div class=\"sec\">(iv) Facts and proof</div><div class=\"rev\">Rajendra does not believe the Professor until he sees the torn page. A scientist needs <b>evidence</b>.</div><div class=\"sec\">(v) Pride and humility</div><div class=\"rev\">The Professor is proud of his presidential speeches. The angry crowd teaches him to be humble.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Summary of the Lesson</div><div class=\"sol-step\"><div class=\"sec\">(a) Before the accident</div><div class=\"rev\"><b>Professor Gangadharpant Gaitonde</b> is a historian of Pune, the author of five volumes on Indian history. He is going to give his <b>thousandth presidential address</b>, on the Battle of Panipat. He is thinking about what course history would have taken if the Marathas had <b>won</b> the battle. At that very moment his car collides with a <b>truck</b>.</div><div class=\"sec\">(b) The strange train journey</div><div class=\"pt\">He finds himself on the <b>Jijamata Express</b>, which runs from Pune to Bombay and is faster than the Deccan Queen he knows.</div><div class=\"pt\">At the small station of <b>Sarhad</b>, an Anglo-Indian in uniform checks permits. A fellow passenger, <b>Khan Sahib</b>, tells him that the British Raj begins here.</div><div class=\"pt\">The blue carriages carry the letters <b>GBMR</b> (Greater Bombay Metropolitan Railway) and a small Union Jack. Bombay is under British control.</div><div class=\"sec\">(c) Bombay in the other world</div><div class=\"pt\">Victoria Terminus is very neat and clean. Its staff are mostly Anglo-Indians, Parsees and British officers.</div><div class=\"pt\">On Hornby Road he sees the building of the <b>East India Company</b>, which in his own world had come to an end after 1857. He also sees British shops such as Boots and Woolworth.</div><div class=\"sec\">(d) In the library</div><div class=\"pt\">He goes to the <b>Town Hall Library</b> and takes out the five volumes of his own history. The first four are just as he wrote them.</div><div class=\"pt\">The <b>fifth volume</b> is different. The Marathas win the Battle of Panipat. A bullet <b>brushed past the ear</b> of Vishwasrao and missed him. This raised the spirits of the Maratha army, and Abdali’s forces were defeated.</div><div class=\"pt\">After that the Peshwas kept the Mughal emperor in Delhi only as a <b>figurehead</b>. They welcomed science and technology, and slowly India became a <b>democracy</b>. The East India Company was limited to small areas near Bombay, Calcutta and Madras. Bombay was leased to the British till <b>2001</b>.</div><div class=\"pt\">Then he reads the <i>Bhausahebanchi Bakhar</i> and finds the story of the bullet there too. When the library closes, he puts his notes into one pocket and, absent-mindedly, the <b>Bakhar</b> into another.</div><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 212\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"212\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#8C9BFF\" text-anchor=\"middle\" font-weight=\"700\">One bullet, two histories</text><circle cx=\"160\" cy=\"52\" r=\"6\" fill=\"#FFD54F\"/><text x=\"160\" y=\"78\" font-size=\"12\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">Battle of Panipat, 1761</text><path d=\"M150 88 L92 112\" stroke=\"#EF5350\" stroke-width=\"2\"/><path d=\"M170 88 L228 112\" stroke=\"#81C784\" stroke-width=\"2\"/><rect x=\"14\" y=\"114\" width=\"140\" height=\"84\" rx=\"8\" fill=\"none\" stroke=\"#EF5350\" stroke-width=\"1.6\"/><text x=\"84\" y=\"134\" font-size=\"11.5\" fill=\"#EF5350\" text-anchor=\"middle\" font-weight=\"700\">Our world</text><text x=\"84\" y=\"152\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Vishwasrao is killed</text><text x=\"84\" y=\"170\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Marathas lose</text><text x=\"84\" y=\"188\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">British rule comes</text><rect x=\"166\" y=\"114\" width=\"140\" height=\"84\" rx=\"8\" fill=\"none\" stroke=\"#81C784\" stroke-width=\"1.6\"/><text x=\"236\" y=\"134\" font-size=\"11.5\" fill=\"#81C784\" text-anchor=\"middle\" font-weight=\"700\">The other world</text><text x=\"236\" y=\"152\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Bullet misses him</text><text x=\"236\" y=\"170\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Marathas win</text><text x=\"236\" y=\"188\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">India stays free</text></svg></div><div class=\"diagram-caption\">The story asks what would have happened if the bullet had missed.</div></div><div class=\"sec\">(e) At Azad Maidan</div><div class=\"pt\">He sees a public lecture going on. The <b>presidential chair is empty</b>. As a man of 999 such meetings, he cannot bear it. He goes up and sits on the chair.</div><div class=\"pt\">The people protest. In this world there are no chairmen at meetings. They want only to hear the speaker.</div><div class=\"pt\">He refuses to leave and begins to speak. The crowd throws <b>tomatoes and eggs</b> at him and at last pushes him off the platform. He disappears in the crowd.</div><div class=\"sec\">(f) Back in his own world</div><div class=\"pt\">He comes back to the world he knows and tells the whole story to his friend <b>Rajendra Deshpande</b>.</div><div class=\"pt\">Rajendra first thinks that it was all his imagination, because he had been thinking about history when he was hit by the truck.</div><div class=\"pt\">The Professor then shows a <b>torn page</b> of the Bakhar. In our world’s copy the bullet kills Vishwasrao. On this page it misses him. Rajendra now takes the matter seriously.</div><div class=\"sec\">(g) Rajendra’s explanation</div><div class=\"pt\"><b>Catastrophe theory:</b> In the battle the two armies were evenly matched. The death or escape of Vishwasrao at the critical moment changed everything. A small change at such a point leads to a very different result.</div><div class=\"pt\"><b>Quantum theory:</b> We cannot be sure where an electron is. It may be here in one world and there in another. It may jump from one state to another. In the same way there may be many worlds, and the Professor made a <b>transition</b> from one to another and back.</div><div class=\"pt\"><b>The trigger:</b> At the time of the collision he was thinking about Panipat. This may have caused the jump.</div><div class=\"pt\">The Professor says that he will not give his thousandth address. He has already made it in the Azad Maidan, where he was <b>rudely interrupted</b>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. The Two Worlds Compared</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th>Point</th><th>Our world</th><th>The other world</th></tr><tr><td>The bullet</td><td>Killed Vishwasrao</td><td>Missed Vishwasrao</td></tr><tr><td>Panipat</td><td>Marathas lost</td><td>Marathas won</td></tr><tr><td>Company</td><td>Ruled India, then ended</td><td>Limited to a few trading places</td></tr><tr><td>Bombay</td><td>An Indian city</td><td>Leased to the British till 2001</td></tr><tr><td>India</td><td>Ruled by the British till 1947</td><td>Free, and grew into a democracy</td></tr><tr><td>Meetings</td><td>Have a chairman</td><td>Chair is left empty</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Character Sketches</div><div class=\"sol-step\"><div class=\"sec\">1. Professor Gangadharpant Gaitonde</div><div class=\"pt\"><span class=\"lbl\">Learned historian:</span> He has written five volumes of Indian history and is known for his knowledge of Panipat.</div><div class=\"pt\"><span class=\"lbl\">Curious and logical:</span> Finding himself in a strange world, he does not panic. He goes to a library to find out where history changed.</div><div class=\"pt\"><span class=\"lbl\">Proud and stubborn:</span> He loves presiding over meetings and will not leave the chair even when the people protest.</div><div class=\"pt\"><span class=\"lbl\">Humble at the end:</span> After his experience he gives up the idea of the thousandth address.</div><div class=\"sec\">2. Rajendra Deshpande</div><div class=\"pt\"><span class=\"lbl\">Scientific mind:</span> He is a mathematician and physicist who asks for evidence and explains with theories.</div><div class=\"pt\"><span class=\"lbl\">Open-minded:</span> At first he doubts, but he accepts the proof and thinks about it honestly.</div><div class=\"sec\">3. Khan Sahib</div><div class=\"pt\"><span class=\"lbl\">Fellow passenger:</span> He is a friendly and talkative businessman. Through him the Professor learns about the strange world.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. The Science Made Simple</div><div class=\"sol-step\"><div class=\"sec\">(a) Catastrophe theory</div><div class=\"rev\">Think of a ball resting on the top of a hill. A slight push to the left or the right sends it down into a completely different valley. The battle was like that ball. <b>One bullet</b> was the slight push. The theory was developed by the French mathematician <b>René Thom</b>.</div><div class=\"sec\">(b) Determinism</div><div class=\"rev\">It is the belief that if we know everything about the present, we can say exactly what will happen next. Large objects usually behave in this way.</div><div class=\"sec\">(c) Lack of determinism in quantum theory</div><div class=\"rev\">Very tiny things such as <b>electrons</b> do not. We can tell only how likely they are to be here or there. It is as if every possibility exists.</div><div class=\"sec\">(d) Many worlds</div><div class=\"rev\">Some scientists say that each possibility is real in some world. In one world the bullet kills Vishwasrao, in another it misses. Usually we can see only <b>one</b> world, the one in which we live.</div><div class=\"sec\">(e) Not time travel</div><div class=\"rev\">Rajendra makes this clear: the Professor was neither in the past nor in the future. He was in the <b>present</b>, experiencing a different world.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Literary Devices</div><div class=\"sol-step\"><div class=\"sec\">Alternate history</div><div class=\"rev\">The author changes one fact of the past and builds a whole new present on it. This makes us see how uncertain history is.</div><div class=\"sec\">Dramatic irony</div><div class=\"rev\" style=\"text-align:left!important\">The Professor reads in <b>his own book</b> facts that he never wrote.</div><div class=\"sec\">Symbolism</div><div class=\"rev\">The <b>empty chair</b> stands for a society that does not need showy leaders. The <b>torn page</b> stands for truth that cannot be denied.</div><div class=\"sec\">Suspense</div><div class=\"rev\">Strange details (the permit, the Union Jack, the Company’s building) come one by one. We want to know what has happened.</div><div class=\"sec\">Humour</div><div class=\"rev\">The Professor’s love of the chairman’s chair, the flying tomatoes and his last remark are amusing.</div><div class=\"sec\">Simile from science</div><div class=\"rev\">The Professor’s jump is compared with the jump of an <b>electron</b> from one state to another.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Style</div><div class=\"sol-step\"><div class=\"pt\"><b>Third-person narration</b> that follows the Professor closely.</div><div class=\"pt\"><b>Mixing of fact and imagination:</b> real places, real history and real science make the fantasy believable.</div><div class=\"pt\"><b>Dialogue:</b> The science is explained in a conversation between two friends.</div><div class=\"pt\"><b>Simple language</b> for difficult ideas.</div><div class=\"pt\"><b>Open ending:</b> Some mystery remains, and the reader goes on thinking.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Key Lines Explained</div><div class=\"sol-step\"><div class=\"sec\">“This is where the British Raj begins”</div><div class=\"rev\">For the Professor this is the first sign that he is not in the India he knows.</div><div class=\"sec\">“a bullet brushed past his ear”</div><div class=\"rev\">These few words are the <b>turning point</b> of the story. From them the whole other history follows.</div><div class=\"sec\">“You were in the present experiencing a different world”</div><div class=\"rev\">Rajendra removes a wrong idea. The adventure is not time travel. It is a passage to another world of the same time.</div><div class=\"sec\">The last remark about the thousandth address</div><div class=\"rev\">It is humorous, and it also shows that the Professor has learnt not to be proud.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 12. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">bakhar</td><td>a Marathi historical account</td></tr><tr><td style=\"white-space:nowrap\">catastrophe</td><td>a sudden great change or disaster</td></tr><tr><td style=\"white-space:nowrap\">bifurcation</td><td>division into two branches</td></tr><tr><td style=\"white-space:nowrap\">determinism</td><td>belief that every event is fixed by earlier causes</td></tr><tr><td style=\"white-space:nowrap\">transition</td><td>change from one state to another</td></tr><tr><td style=\"white-space:nowrap\">enclave</td><td>a small area surrounded by another country’s land</td></tr><tr><td style=\"white-space:nowrap\">figurehead</td><td>a ruler in name only</td></tr><tr><td style=\"white-space:nowrap\">anomaly</td><td>something unusual that does not fit</td></tr><tr><td style=\"white-space:nowrap\">melee</td><td>a confused fight or crowd</td></tr><tr><td style=\"white-space:nowrap\">blow-by-blow</td><td>telling every detail in order</td></tr><tr><td style=\"white-space:nowrap\">acumen</td><td>sharp judgment</td></tr><tr><td style=\"white-space:nowrap\">de facto</td><td>in actual fact</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 13. Story Milestones</div><div class=\"sol-step\"><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 356\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"356\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#8C9BFF\" text-anchor=\"middle\" font-weight=\"700\">The Adventure</text><text x=\"160\" y=\"38\" font-size=\"11\" fill=\"#CBD5E1\" text-anchor=\"middle\">Into another world and back</text><rect x=\"14\" y=\"50\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"70\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Professor thinks of Panipat;</text><text x=\"160\" y=\"86\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">his car hits a truck</text><line x1=\"160\" y1=\"98\" x2=\"160\" y2=\"105\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 111 L164 104 L156 104 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"112\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"132\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Jijamata Express; permits at Sarhad;</text><text x=\"160\" y=\"148\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">British Bombay</text><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"167\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 173 L164 166 L156 166 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"174\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"194\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Town Hall Library: volume five</text><text x=\"160\" y=\"210\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">says that the Marathas won</text><line x1=\"160\" y1=\"222\" x2=\"160\" y2=\"229\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 235 L164 228 L156 228 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"236\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"256\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Azad Maidan: the empty chair</text><text x=\"160\" y=\"272\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and the angry crowd</text><line x1=\"160\" y1=\"284\" x2=\"160\" y2=\"291\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 297 L164 290 L156 290 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"298\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"318\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Back home: the torn page</text><text x=\"160\" y=\"334\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and Rajendra’s explanation</text></svg></div><div class=\"diagram-caption\">The lesson in five steps</div></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c11-eng-h9-ext": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(140, 155, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #8C9BFF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #8C9BFF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #DCE1FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #DCE1FF; font-weight: 700; }\n  .hl { color: #8C9BFF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #8C9BFF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #8C9BFF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(140, 155, 255, 0.10); border: 1.5px dashed #8C9BFF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #8C9BFF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(140, 155, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(140, 155, 255, 0.18); border: 1px solid #8C9BFF; color: #DCE1FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(140, 155, 255, 0.2); color: #DCE1FF; }\n  .q-card .q-text, .q-card .sub-q { color: #8C9BFF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(140, 155, 255, 0.35) !important; } .q-card .q-title { color: #8C9BFF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #DCE1FF !important; } .q-card .sol-box { border-left-color: #8C9BFF !important; } .q-card .ext { background: rgba(140, 155, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Extract-Based Questions (1 Mark Each)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 1</div>\n    <div class=\"ext\">“The train stopped beyond the long tunnel at a small station called Sarhad. An Anglo-Indian in uniform went through the train checking permits. ‘This is where the British Raj begins, you’re going into British territory,’ Khan Sahib whispered. Gangadharpant nodded. He had not expected to find an Anglo-Indian checking permits on a train journey from Pune to Bombay...”</div>\n    <div class=\"sub-q\">Q1 (i): What station marked the entry into British territory in the alternate reality?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The small station called <b>Sarhad</b>.</div></div></div>\n    <div class=\"sub-q\">Q1 (ii): Who was Khan Sahib and what was his purpose on the train?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He was a fellow passenger, a businessman on a business journey.</div></div></div>\n    <div class=\"sub-q\">Q1 (iii): Why was Gangadharpant surprised to see an Anglo-Indian officer checking permits?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">In the world he knew, Pune and Bombay were in the same free country, and no permits were needed.</div></div></div>\n    <div class=\"sub-q\">Q1 (iv): What was the geopolitical status of Bombay in this alternate timeline?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">It was under British control. It was leased to the British till 2001.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 2</div>\n    <div class=\"ext\">“He took out the fifth volume and started reading from the beginning. The page he came to was the crucial one. The description of the Battle of Panipat was familiar up to the point when the two armies clashed. Then came the unexpected sentence: ‘And then Vishwasrao guided his horse to the melees where the elite troops were fighting, and a bullet brushed past his ear. By the grace of God, he was saved.’”</div>\n    <div class=\"sub-q\">Q2 (i): Where was Gangadharpant when he read this crucial historical account?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He was in the <b>Town Hall Library</b> in Bombay.</div></div></div>\n    <div class=\"sub-q\">Q2 (ii): What was the miraculous event described regarding Vishwasrao?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">A bullet brushed past the ear of Vishwasrao, and he was saved.</div></div></div>\n    <div class=\"sub-q\">Q2 (iii): How did this event contradict the history known to Gaitonde in his original world?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">In the history he knew, the bullet killed Vishwasrao, and the Marathas lost the battle.</div></div></div>\n    <div class=\"sub-q\">Q2 (iv): What was the immediate psychological effect of Vishwasrao’s survival on the Maratha army?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It raised their spirits. They fought with new courage and defeated Abdali’s forces.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 3</div>\n    <div class=\"ext\">“Gaitonde moved towards the presidential chair. The chair was unoccupied. He sat down on it. A loud gasp escaped the audience. The speaker stopped mid-sentence. ‘Get down from that chair!’ several voices shouted. ‘The chair must remain unoccupied,’ the speaker protested. ‘A meeting in this city does not have a chairman.’ Gaitonde could not accept such an anomaly...”</div>\n    <div class=\"sub-q\">Q3 (i): Where did this confrontation occur, and what event was taking place?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">It occurred at <b>Azad Maidan</b> in Bombay, where a public lecture was going on.</div></div></div>\n    <div class=\"sub-q\">Q3 (ii): Why did Gangadharpant insist on occupying the presidential chair?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">He had presided over 999 meetings. He felt that a meeting without a chairman was not proper.</div></div></div>\n    <div class=\"sub-q\">Q3 (iii): Why did the audience fiercely object to Gaitonde sitting on the chair?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">In that world meetings had no chairman. The people wanted to hear only the speaker.</div></div></div>\n    <div class=\"sub-q\">Q3 (iv): What violent action did the crowd take against Gangadharpant?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">They threw tomatoes and eggs at him and pushed him off the platform.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 4</div>\n    <div class=\"ext\">“Rajendra produced two scientific concepts to explain the phenomenon. One was catastrophe theory. The other was the lack of determinism in quantum theory. ‘You see, Professor Gaitonde, an electron can make a jump from one energy level to another. In fact, it does not exist in any fixed position until it is observed. Could it be that your mind made a similar jump between two alternative worlds?’”</div>\n    <div class=\"sub-q\">Q4 (i): Name the two scientific theories invoked by Rajendra Deshpande.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>Catastrophe theory</b> and the <b>lack of determinism in quantum theory</b>.</div></div></div>\n    <div class=\"sub-q\">Q4 (ii): How does Catastrophe Theory apply to the Third Battle of Panipat?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Whether the bullet hit or missed Vishwasrao was a small thing. But it changed the result of the battle and the history of India.</div></div></div>\n    <div class=\"sub-q\">Q4 (iii): What quantum behaviour did Rajendra compare to Gaitonde’s mental transition?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The jump of an electron from one energy level to another. The Professor’s mind made a similar jump between two worlds.</div></div></div>\n    <div class=\"sub-q\">Q4 (iv): What physical proof prevented Rajendra from dismissing Gaitonde’s story as a dream?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The torn page of the <i>Bhausahebanchi Bakhar</i>, which said that Vishwasrao had escaped the bullet.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h9-short": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(140, 155, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #8C9BFF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #8C9BFF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #DCE1FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #DCE1FF; font-weight: 700; }\n  .hl { color: #8C9BFF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #8C9BFF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #8C9BFF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(140, 155, 255, 0.10); border: 1.5px dashed #8C9BFF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #8C9BFF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(140, 155, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(140, 155, 255, 0.18); border: 1px solid #8C9BFF; color: #DCE1FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(140, 155, 255, 0.2); color: #DCE1FF; }\n  .q-card .q-text, .q-card .sub-q { color: #8C9BFF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(140, 155, 255, 0.35) !important; } .q-card .q-title { color: #8C9BFF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #DCE1FF !important; } .q-card .sol-box { border-left-color: #8C9BFF !important; } .q-card .ext { background: rgba(140, 155, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Short Answer Questions (3 Marks, 40–50 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">What was Professor Gaitonde planning to do before the car accident occurred?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The Professor was to give his <b>thousandth presidential address</b> at a seminar on the Battle of Panipat. He was also thinking deeply about what course history would have taken if the Marathas had won the battle. At that moment his car collided with a truck.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">What unusual sights greeted Professor Gaitonde at the Victoria Terminus station?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Victoria Terminus was remarkably <b>neat and clean</b>. The staff were mostly Anglo-Indians and Parsees, with some British officers. The railway was called the Greater Bombay Metropolitan Railway, and its carriages had the Union Jack painted on them. All this showed that Bombay was under British control.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Why was the presence of the East India Company building in Bombay shocking to Gaitonde?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">In the history that the Professor knew, the East India Company had <b>come to an end after the events of 1857</b>. Here it was still doing business, with its headquarters in Bombay. This showed him that history had taken a completely different course in this world.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">What historical revelation in Volume 5 of ‘History of India’ stunned Professor Gaitonde?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The fifth volume said that the <b>Marathas had won</b> the Battle of Panipat. Vishwasrao was not killed, because the bullet only brushed past his ear. The Marathas defeated Abdali, grew powerful and did not let the British rule India. This was the opposite of what he knew.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">How did the alternate Indian state handle the Mughal Emperor in Delhi?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The Peshwas kept the Mughal emperor on the throne of Delhi only as a <b>figurehead</b>. He had a title but no power. The real authority was with the Peshwas, and later, as the country moved towards democracy, with elected parliamentary bodies.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q6.</div>\n    <div class=\"q-text\">How did the torn page of the Bhausahebanchi Bakhar end up in Gaitonde’s pocket?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">While leaving the library, the Professor put his notes in one pocket and, <b>absent-mindedly</b>, the Bakhar in another. In the struggle at Azad Maidan the book was lost. Only one <b>torn page</b> remained with him, and it carried the account of Vishwasrao’s escape.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q7.</div>\n    <div class=\"q-text\">Why did the audience at Azad Maidan violently attack Professor Gaitonde?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">In that world people had given up the custom of having a <b>chairman</b> at meetings. When the Professor sat on the empty presidential chair, refused to get up and went on speaking, they became angry. They threw tomatoes and eggs and pushed him off.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q8.</div>\n    <div class=\"q-text\">What happened to Gaitonde after he was thrown off the stage at Azad Maidan?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The crowd attacked him on the platform, and he was pushed off and disappeared among the people. When he came to his senses, the strange world was gone. He was back in the <b>world he knew</b>, with only the torn page of the Bakhar in his pocket.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q9.</div>\n    <div class=\"q-text\">How did Rajendra Deshpande initially react to Gaitonde’s narrative?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">At first Rajendra <b>did not believe</b> it. He thought that the Professor’s mind had played a trick on him. Since he had been thinking of Panipat at the time of the accident, Rajendra felt that his imagination had made up the whole story.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q10.</div>\n    <div class=\"q-text\">How did the torn page of the Bakhar dismantle Rajendra’s hallucination theory?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The Professor showed Rajendra the <b>torn page</b>. It said that the bullet had missed Vishwasrao. Rajendra compared it with a copy of the Bakhar in their own world, where the bullet had killed him. The page was a solid fact, so the story could not be mere imagination.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q11.</div>\n    <div class=\"q-text\">Explain the concept of ‘Catastrophe Theory’ as applied by Rajendra Deshpande.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Catastrophe theory says that in a critical situation a <b>very small change</b> can lead to a very different result. At Panipat the two armies were evenly matched. The escape or death of Vishwasrao was the small change that decided the battle and changed history.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q12.</div>\n    <div class=\"q-text\">Why did Professor Gaitonde resolve never to preside over another public meeting?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The Professor had been insulted at Azad Maidan, where people threw things at him for sitting in the chair. The experience <b>humbled</b> him. He felt that he had already given his thousandth address there. So he decided never to preside over a meeting again.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h9-long": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(140, 155, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #8C9BFF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #8C9BFF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #DCE1FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #DCE1FF; font-weight: 700; }\n  .hl { color: #8C9BFF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #8C9BFF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #8C9BFF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(140, 155, 255, 0.10); border: 1.5px dashed #8C9BFF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #8C9BFF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(140, 155, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(140, 155, 255, 0.18); border: 1px solid #8C9BFF; color: #DCE1FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(140, 155, 255, 0.2); color: #DCE1FF; }\n  .q-card .q-text, .q-card .sub-q { color: #8C9BFF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(140, 155, 255, 0.35) !important; } .q-card .q-title { color: #8C9BFF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #DCE1FF !important; } .q-card .sol-box { border-left-color: #8C9BFF !important; } .q-card .ext { background: rgba(140, 155, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Long Answer Questions (6 Marks, 120–150 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Describe the alternate reality experienced by Professor Gaitonde in Bombay. How did it differ politically, socially, and economically from the India we know?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> In <i>The Adventure</i>, Professor Gaitonde enters a world in which the Marathas had won the Battle of Panipat in 1761.</div><div class=\"pt\"><b>Political difference:</b> India was never ruled by the British. The Peshwas became powerful and kept the Mughal emperor as a figurehead. Later the country became a democracy. Only Bombay was leased to the British, till 2001, and permits were checked at Sarhad.</div><div class=\"pt\"><b>Economic difference:</b> The East India Company still existed, but only as a trading company in a few places. India set up its own centres of science and technology.</div><div class=\"pt\"><b>Social difference:</b> Bombay had British shops, Anglo-Indian staff and the Union Jack. The rest of India was proud and self-reliant. At public meetings there were no chairmen.</div><div class=\"rev\"><b>Conclusion:</b> The Professor saw an India that had become modern in its own way, without losing its freedom. The difference began with one bullet.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Analyse the turning point of the Third Battle of Panipat as recorded in the Bhausahebanchi Bakhar. How does a single microscopic event create a massive macroscopic historical divergence?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The Battle of Panipat (1761) was fought between the Marathas and Ahmad Shah Abdali. The whole story turns on one moment of this battle.</div><div class=\"pt\"><b>In our history:</b> Vishwasrao, the son of the Peshwa, was killed by a bullet. The Maratha soldiers lost heart and were defeated. Their power declined, and later the British took over India.</div><div class=\"pt\"><b>In the other Bakhar:</b> The bullet only brushed past his ear. This raised the spirits of the soldiers. They defeated Abdali, the Marathas became the leading power, and the British could not rule India.</div><div class=\"pt\"><b>Why so small a thing mattered:</b> The armies were evenly matched. In such a situation a very small event can decide the result.</div><div class=\"rev\"><b>Conclusion:</b> A difference of a few inches in the path of a bullet produced two completely different histories. The story shows how much in history depends on chance.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Explain the scientific synthesis offered by Rajendra Deshpande to resolve Professor Gaitonde’s experience. How do Catastrophe Theory and Quantum Mechanics account for parallel universes?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Rajendra Deshpande explains the Professor’s strange experience with the help of two scientific ideas.</div><div class=\"pt\"><b>Catastrophe theory:</b> In a critical situation a small change can bring a completely different result. At Panipat the armies were evenly matched. Whether the bullet hit or missed Vishwasrao decided the battle.</div><div class=\"pt\"><b>Lack of determinism in quantum theory:</b> We cannot say exactly where an electron is or how it will move. It may jump from one state to another. So there may be many possible worlds, existing at the same time.</div><div class=\"pt\"><b>The transition:</b> At the time of the collision the Professor was thinking about Panipat. This may have made his mind jump to the world where the Marathas had won.</div><div class=\"rev\"><b>Conclusion:</b> Thus he was neither in the past nor in the future. He was in the present, experiencing a different world. The torn page of the Bakhar supports this explanation.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">Critically examine the symbolism of the empty presidential chair at Azad Maidan and the subsequent riot. What cultural and philosophical conflict does this incident highlight?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>Introduction:</b> The incident at Azad Maidan is both funny and meaningful.</div><div class=\"pt\"><b>What happened:</b> The Professor saw a lecture going on and the presidential chair empty. He went up and sat on it. The audience asked him to leave, but he refused and began to speak. They threw tomatoes and eggs and pushed him off the platform.</div><div class=\"pt\"><b>The Professor’s view:</b> He had presided over 999 meetings. For him a meeting without a chairman was improper.</div><div class=\"pt\"><b>The people’s view:</b> They had given up this old custom. They wanted to hear only the speaker, and not long speeches of thanks and introduction.</div><div class=\"pt\"><b>The symbol:</b> The empty chair stands for a society that cares for ideas more than for position.</div><div class=\"rev\"><b>Conclusion:</b> The clash is between old formality and new simplicity, and between personal pride and the wish of the people. It teaches the Professor humility, and he gives up his thousandth address.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">‘The Adventure’ is an extraordinary fusion of scientific inquiry, historical speculation, and human drama. Discuss how Jayant Narlikar achieves this balance in the narrative.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> <i>The Adventure</i> is special because it joins science, history and human feelings in one story.</div><div class=\"pt\"><b>History:</b> The author uses real facts about the Battle of Panipat, the Peshwas and the East India Company. Then he imagines what would have happened if one fact were different.</div><div class=\"pt\"><b>Science:</b> Catastrophe theory and quantum theory are explained in simple words through the talk of two friends. So the strange event seems possible.</div><div class=\"pt\"><b>Human drama:</b> The Professor is a real person. He is learned, curious, proud and stubborn. We share his surprise on the train and in the library and laugh at his trouble at Azad Maidan.</div><div class=\"pt\"><b>Proof and suspense:</b> The torn page keeps up our interest till the end.</div><div class=\"rev\"><b>Conclusion:</b> The balance makes the story exciting and thoughtful. It entertains us and also makes us think about chance, truth and the many possibilities of life.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h9-ncert": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(140, 155, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #8C9BFF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #8C9BFF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #DCE1FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #DCE1FF; font-weight: 700; }\n  .hl { color: #8C9BFF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #8C9BFF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #8C9BFF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(140, 155, 255, 0.10); border: 1.5px dashed #8C9BFF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #8C9BFF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(140, 155, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(140, 155, 255, 0.18); border: 1px solid #8C9BFF; color: #DCE1FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(140, 155, 255, 0.2); color: #DCE1FF; }\n  .q-card .q-text, .q-card .sub-q { color: #8C9BFF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(140, 155, 255, 0.35) !important; } .q-card .q-title { color: #8C9BFF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #DCE1FF !important; } .q-card .sol-box { border-left-color: #8C9BFF !important; } .q-card .ext { background: rgba(140, 155, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Understanding the Text</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Notice these expressions in the text. Infer their meaning from the context:</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">1. <b>Blow-by-blow account:</b> a description of an event in full detail, step by step.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">2. <b>Morale booster:</b> something that increases courage and confidence.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">3. <b>Relegated to:</b> put in a lower or less important position.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">4. <b>Political acumen:</b> good judgment in political matters.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">5. <b>De facto:</b> existing in actual fact, whether by right or not.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">‘You have neither been to the past nor the future. You were in the present experiencing a different world.’ Explain this statement made by Rajendra to Professor Gaitonde.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Rajendra means that the Professor did <b>not travel in time</b>. He did not go back to 1761 or forward to a later age. He remained in the present but passed into another world. In that world history had taken a different course after Panipat, because the Marathas had won. So he saw a different present.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">What was the significance of the Catastrophe Theory in the context of the story?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Catastrophe theory says that in a critical situation a small change can lead to a completely different result. At Panipat the two armies were evenly matched. In our world Vishwasrao was killed, the soldiers lost heart and the Marathas were defeated. In the other world the bullet missed him, and they won. The theory explains <b>how two different histories could begin from one moment</b>.</div></div></div>\n  </div>\n  <div class=\"q-card\"><div class=\"q-title\">✦ Talking About the Text</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Discuss: ‘A single event may change the course of the history of a nation.’</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">I agree with this statement. Big changes often begin with a single event. In the story, one bullet decided the Battle of Panipat and the future of India.</div><div class=\"rev\">Real history has such examples too. The murder of Archduke Franz Ferdinand in 1914 led to the First World War. Gandhiji was thrown out of a train in South Africa, and this incident helped to make him a great leader. So a single event can change the life of a nation.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Discuss: Why did Professor Gaitonde decide that he would never preside over meetings again?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Professor Gaitonde had presided over 999 meetings and was proud of it. At Azad Maidan he sat on the empty chair, but the crowd insulted him and threw him out. He learnt that people do not always value such formalities. He felt that he had already made his thousandth address there. So he decided never to preside over meetings again.</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c11-eng-h9-m2",
-    "question": "What milestone lecture was Professor Gaitonde preparing to deliver in Bombay?",
-    "options": [
-      "A):   His 100th presidential address",
-      "B):   His 1,000th presidential address",
-      "C):   His inaugural university lecture",
-      "D):   His retirement valedictory speech"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Textual Fact: Gaitonde was scheduled to deliver his landmark 1,000th presidential address at a seminar on the Battle of Panipat."
-  },
-  {
-    "id": "c11-eng-h9-m3",
-    "question": "Which train carried Professor Gaitonde from Pune to Bombay in the alternate reality?",
-    "options": [
-      "A):   Deccan Queen",
-      "B):   Frontier Mail",
-      "C):   Jijamata Express",
-      "D):   Flying Ranee"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Textual Fact: Gaitonde traveled on the Jijamata Express, which was faster than the Deccan Queen and stopped at Karjat, Kalyan, and Sarhad."
-  },
-  {
-    "id": "c11-eng-h9-m4",
-    "question": "At which border station did Anglo-Indian officers board the train to check permits?",
-    "options": [
-      "A):   Lonavala",
-      "B):   Khandala",
-      "C):   Dadar",
-      "D):   Sarhad"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Textual Fact: The train stopped at a small border outpost station called Sarhad, where permits were checked before entering British Bombay."
-  },
-  {
-    "id": "c11-eng-h9-m5",
-    "question": "In which year did the historic Third Battle of Panipat take place?",
-    "options": [
-      "A):   1761",
-      "B):   1857",
-      "C):   1526",
-      "D):   1757"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Historical Fact: The Third Battle of Panipat between the Marathas and Ahmad Shah Abdali was fought on 14 January 1761."
-  },
-  {
-    "id": "c11-eng-h9-m6",
-    "question": "In the alternate reality, what happened to Vishwasrao during the Battle of Panipat?",
-    "options": [
-      "A):   He was taken prisoner by Ahmad Shah Abdali",
-      "B):   A bullet brushed past his ear, missing him by a hair's breadth",
-      "C):   He fell from his elephant into the Yamuna river",
-      "D):   He signed a surrender treaty with the Afghan generals"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Key Turning Point: The alternate Bakhar records that the bullet brushed past Vishwasrao's ear, saving his life and rallying the Maratha troops."
-  },
-  {
-    "id": "c11-eng-h9-m7",
-    "question": "What historical document did Professor Gaitonde consult at the Town Hall Library in Bombay?",
-    "options": [
-      "A):   Baburnama",
-      "B):   Ain-i-Akbari",
-      "C):   Akbarnama",
-      "D):   Bhausahebanchi Bakhar"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Textual Fact: Gaitonde consulted the rare Marathi chronicle Bhausahebanchi Bakhar in the Town Hall Library."
-  },
-  {
-    "id": "c11-eng-h9-m8",
-    "question": "Who was the mathematical physicist with whom Gaitonde discussed his experience in Pune?",
-    "options": [
-      "A):   Khan Sahib",
-      "B):   Edgar Woolard",
-      "C):   Vinay Gaitonde",
-      "D):   Rajendra Deshpande"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Textual Fact: Rajendra Deshpande was a friend and mathematical physicist who explained the phenomenon using Catastrophe Theory and Quantum Mechanics."
-  },
-  {
-    "id": "c11-eng-h9-m9",
-    "question": "What physical proof did Professor Gaitonde possess to validate his journey to the alternate world?",
-    "options": [
-      "A):   A torn page of the Bhausahebanchi Bakhar preserved in his pocket",
-      "B):   A silver coin minted by the East India Company in 1990",
-      "C):   A transit permit issued by the British customs at Sarhad",
-      "D):   A photograph of the presidential chair at Azad Maidan"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Empirical Evidence: Gaitonde produced the torn page of the Bhausahebanchi Bakhar from his pocket, explicitly recording Vishwasrao's survival."
-  },
-  {
-    "id": "c11-eng-h9-m10",
-    "question": "Why did the audience at Azad Maidan violently object to Gaitonde sitting on the presidential chair?",
-    "options": [
-      "A):   The chair was officially reserved for the visiting British Governor",
-      "B):   The audience had abolished the custom of having a formal chairman presiding over meetings",
-      "C):   The chair had been painted wet with fresh varnish that morning",
-      "D):   Gaitonde was dressed in modern Western clothing instead of traditional attire"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Cultural Shift: In the alternate India, public meetings had discarded ceremonial chairmen, preferring to hear speakers directly without decorative figures."
-  },
-  {
-    "id": "c11-eng-h9-m11",
-    "question": "According to Rajendra Deshpande, how does Catastrophe Theory explain the outcome of Panipat?",
-    "options": [
-      "A):   A major earthquake struck Panipat, swallowing both opposing armies simultaneously",
-      "B):   Abdali's food supplies were contaminated by an unexpected fungal infection",
-      "C):   The Maratha artillery exploded due to substandard gunpowder imports",
-      "D):   A small initial variation &mdash; the bullet missing or hitting Vishwasrao &mdash; triggered a colossal divergence in national history"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Catastrophe Theory: In a finely balanced battle, a microscopic shift at the tipping point caused a monumental divergence in macroscopic historical reality."
-  },
-  {
-    "id": "c11-eng-h9-m12",
-    "question": "What status did the East India Company hold in the alternate reality discovered by Gaitonde?",
-    "options": [
-      "A):   It was a commercial trading corporation operating under leases and treaties with sovereign Marathas",
-      "B):   It ruled the entire Indian subcontinent with absolute imperial power from Delhi",
-      "C):   It had been completely expelled and outlawed from Asian maritime waters",
-      "D):   It was owned and operated exclusively by the Peshwa royal family"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Alternate Reality Fact: The East India Company was confined to commercial trading outposts like Bombay under strict treaties with the Maratha rulers."
-  },
-  {
-    "id": "c11-eng-h9-m13",
-    "question": "What quantum mechanical principle did Rajendra compare to Professor Gaitonde's mental transition?",
-    "options": [
-      "A):   Nuclear fission of heavy radioactive isotopes",
-      "B):   An electron making an abrupt quantum leap between different energy levels without traversing intermediate space",
-      "C):   Thermodynamic entropy causing irreversible cooling of cosmic nebulae",
-      "D):   Gravitational lensing bending starlight around supermassive black holes"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Quantum Mechanics: Rajendra likened Gaitonde's transition to an electron making a quantum leap between discrete probability states in the multiverse."
-  },
-  {
-    "id": "c11-eng-h9-m14",
-    "question": "How was the Mughal Emperor treated in the alternate post-Panipat India?",
-    "options": [
-      "A):   He was executed and the dynasty was extinguished",
-      "B):   He ruled as an absolute monarch over all of South Asia",
-      "C):   He was maintained as a titular, ceremonial figurehead to appease Muslim sentiments",
-      "D):   He was exiled to Rangoon under British military escort"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Political Statecraft: The victorious Peshwas kept the Mughal Emperor on the throne in Delhi as a titular figurehead, while real authority lay with the Marathas."
-  },
-  {
-    "id": "c11-eng-h9-m15",
-    "question": "What happened to Professor Gaitonde right before his quantum transition into the alternate world?",
-    "options": [
-      "A):   He drank a chemical potion in his university chemistry laboratory",
-      "B):   He was meditating under a sacred banyan tree in Pune",
-      "C):   He was hypnotized by a wandering ascetic on the banks of the Mula-Mutha river",
-      "D):   His car collided with a truck on the highway while he was contemplating the Battle of Panipat"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Inciting Incident: Gaitonde was involved in a highway collision with a truck while thinking deeply about what would have happened if Marathas won Panipat."
-  },
-  {
-    "id": "c11-eng-h9-m16",
-    "question": "What core philosophical challenge does 'The Adventure' present to classical historical determinism?",
-    "options": [
-      "A):   History does not follow a single predetermined track, but branches into multiple possible realities based on critical bifurcations",
-      "B):   Historical events are written exclusively by victorious military generals who fabricate all evidence",
-      "C):   Ancient manuscripts are completely unreliable and should be replaced by computer algorithms",
-      "D):   Human civilization is destined to collapse into global ice age within a century"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Philosophical Thesis: Narlikar demonstrates through quantum theory that historical reality is non-deterministic and can branch into multiple parallel timelines."
-  },
-  {
-    "id": "c11-eng-h9-m17",
-    "question": "Why did Professor Gaitonde ultimately decide to decline presiding over his 1,000th meeting?",
-    "options": [
-      "A):   He was fired from his professorship by the university vice-chancellor",
-      "B):   He lost his academic notes and could not remember the names of the Maratha generals",
-      "C):   His traumatic encounter with the hostile crowd and parallel worlds stripped him of ceremonial vanity",
-      "D):   He decided to permanently emigrate to the United Kingdom to teach at Oxford"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Psychological Resolution: The Azad Maidan humiliation and his cosmic awakening stripped Gaitonde of vanity, making ceremonial chairmanships feel utterly meaningless."
-  },
-  {
-    "id": "c11-eng-h9-m18",
-    "question": "According to the Many-Worlds Interpretation, what is the status of the alternate world Gaitonde visited?",
-    "options": [
-      "A):   It was a purely fictional illusion existing only inside Gaitonde's damaged brain cells",
-      "B):   It was a temporary digital simulation created by future time-travelers",
-      "C):   It exists as a real, tangible physical universe coexisting simultaneously in the multiverse",
-      "D):   It was an ancient memory from Gaitonde's previous biological reincarnation"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Multiverse Concept: Under the Many-Worlds theory, every quantum possibility branches into an equally real physical universe coexisting across the multiverse."
-  },
-  {
-    "id": "c11-eng-h9-m19",
-    "question": "What was the symbolic significance of the empty presidential chair at Azad Maidan?",
-    "options": [
-      "A):   It signified that the speaker had died moments before the lecture commenced",
-      "B):   It indicated that the hall was under strict police surveillance for tax evasion",
-      "C):   It symbolized a democratic society that has outgrown authoritarian figureheads in favor of direct communication",
-      "D):   It showed that the meeting was strictly reserved for school children"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Democratic Symbolism: An empty chair symbolized a mature, egalitarian public that values direct ideas from speakers rather than hollow ceremonial dignitaries."
-  },
-  {
-    "id": "c11-eng-h9-m20",
-    "question": "How does the story 'The Adventure' uniquely bridge the humanities and the physical sciences?",
-    "options": [
-      "A):   It recommends that all history textbooks be written by quantum physicists rather than historians",
-      "B):   It demonstrates that historical counterfactuals can be rigorously modeled through non-linear mathematics and quantum mechanics",
-      "C):   It argues that scientific laboratories should be funded entirely through historical museum ticket sales",
-      "D):   It asserts that mathematical formulas have no relevance to human consciousness or society"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Interdisciplinary Synthesis: Narlikar brilliantly uses Catastrophe Theory and Quantum Mechanics to provide a scientific framework for historical alternate realities."
-  }
-];
+  "introduction": "The Adventure",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c11-eng-h9-mcq-1",
+      "question": "<div style='text-align: justify;'>What is the profession of Gangadharpant Gaitonde in the story ‘The Adventure’?</div>",
+      "options": [
+        "A):   Professor of History",
+        "B):   Astrophysicist",
+        "C):   British customs officer",
+        "D):   High Court lawyer"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He was a historian of Pune who had written five volumes of Indian history.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-2",
+      "question": "<div style='text-align: justify;'>What milestone lecture was Professor Gaitonde preparing to deliver in Bombay?</div>",
+      "options": [
+        "A):   His hundredth presidential address",
+        "B):   His thousandth presidential address",
+        "C):   His first lecture at the university",
+        "D):   His farewell speech on retirement from service"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He was to give his thousandth presidential address at a seminar on Panipat.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-3",
+      "question": "<div style='text-align: justify;'>Which train carried Professor Gaitonde from Pune to Bombay in the alternate reality?</div>",
+      "options": [
+        "A):   Deccan Queen",
+        "B):   Frontier Mail",
+        "C):   Jijamata Express",
+        "D):   Flying Ranee"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Jijamata Express was faster than the Deccan Queen he knew.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-4",
+      "question": "<div style='text-align: justify;'>At which border station did Anglo-Indian officers board the train to check permits?</div>",
+      "options": [
+        "A):   Lonavala",
+        "B):   Khandala",
+        "C):   Dadar",
+        "D):   Sarhad"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Permits were checked at the small station called Sarhad.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-5",
+      "question": "<div style='text-align: justify;'>In which year did the historic Third Battle of Panipat take place?</div>",
+      "options": [
+        "A):   1526",
+        "B):   1761",
+        "C):   1757",
+        "D):   1857"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The battle was fought in 1761 between the Marathas and Ahmad Shah Abdali.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-6",
+      "question": "<div style='text-align: justify;'>In the alternate reality, what happened to Vishwasrao during the Battle of Panipat?</div>",
+      "options": [
+        "A):   He was taken prisoner by Abdali’s men",
+        "B):   A bullet brushed past his ear",
+        "C):   He fell from his elephant into a river",
+        "D):   He signed a treaty of surrender"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The bullet missed him, and this raised the spirits of the Maratha army.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-7",
+      "question": "<div style='text-align: justify;'>What historical document did Professor Gaitonde consult at the Town Hall Library in Bombay?</div>",
+      "options": [
+        "A):   Bhausahebanchi Bakhar",
+        "B):   Baburnama",
+        "C):   Ain-i-Akbari",
+        "D):   Akbarnama"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He read about Vishwasrao’s escape in the Bakhar.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-8",
+      "question": "<div style='text-align: justify;'>Who was the mathematical physicist with whom Gaitonde discussed his experience in Pune?</div>",
+      "options": [
+        "A):   Khan Sahib",
+        "B):   Edgar Woolard",
+        "C):   Rajendra Deshpande",
+        "D):   Vinay Gaitonde"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Rajendra explained the matter with the help of scientific theories.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-9",
+      "question": "<div style='text-align: justify;'>What physical proof did Professor Gaitonde possess to validate his journey to the alternate world?</div>",
+      "options": [
+        "A):   A torn page of the Bakhar",
+        "B):   A silver coin of the East India Company",
+        "C):   A permit stamped at the station of Sarhad",
+        "D):   A photograph of Azad Maidan"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The page said that Vishwasrao had escaped the bullet.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-10",
+      "question": "<div style='text-align: justify;'>Why did the audience at Azad Maidan violently object to Gaitonde sitting on the presidential chair?</div>",
+      "options": [
+        "A):   Their meetings had no chairman",
+        "B):   The chair was kept for the Governor",
+        "C):   The chair had been freshly painted",
+        "D):   He was not wearing the proper dress"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>People in that world wanted to hear only the speaker.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-11",
+      "question": "<div style='text-align: justify;'>According to Rajendra Deshpande, how does Catastrophe Theory explain the outcome of Panipat?</div>",
+      "options": [
+        "A):   An earthquake destroyed both the armies",
+        "B):   Abdali’s food was spoiled by a disease",
+        "C):   A small event changed the whole result",
+        "D):   The Maratha guns burst because of bad powder"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The escape or death of Vishwasrao decided the battle.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-12",
+      "question": "<div style='text-align: justify;'>What status did the East India Company hold in the alternate reality discovered by Gaitonde?</div>",
+      "options": [
+        "A):   It ruled the whole of India from Delhi with full power",
+        "B):   It was only a trading company in a few places",
+        "C):   It had been driven out of Asia",
+        "D):   It belonged to the Peshwa family"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Company was limited to small areas near Bombay, Calcutta and Madras.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-13",
+      "question": "<div style='text-align: justify;'>What quantum mechanical principle did Rajendra compare to Professor Gaitonde’s mental transition?</div>",
+      "options": [
+        "A):   The breaking of a heavy radioactive atom",
+        "B):   The slow cooling of clouds of gas",
+        "C):   The bending of starlight by a black hole",
+        "D):   An electron jumping from one state to another"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Professor’s mind made a similar jump between two worlds.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-14",
+      "question": "<div style='text-align: justify;'>How was the Mughal Emperor treated in the alternate post-Panipat India?</div>",
+      "options": [
+        "A):   He was put to death",
+        "B):   He ruled the whole of Asia",
+        "C):   He was sent away to Rangoon",
+        "D):   He was kept as a figurehead"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The real power was with the Peshwas.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-15",
+      "question": "<div style='text-align: justify;'>What happened to Professor Gaitonde right before his quantum transition into the alternate world?</div>",
+      "options": [
+        "A):   He drank a chemical in his laboratory",
+        "B):   His car hit a truck as he thought of Panipat",
+        "C):   He was meditating under a banyan tree in Pune",
+        "D):   A wandering holy man hypnotised him"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He was thinking of the Battle of Panipat at the time of the collision.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-16",
+      "question": "<div style='text-align: justify;'>What core philosophical challenge does ‘The Adventure’ present to classical historical determinism?</div>",
+      "options": [
+        "A):   History is written only by the generals who win",
+        "B):   Old books should be replaced by computers",
+        "C):   History may branch into many possible worlds",
+        "D):   Human life will end in an ice age"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The story suggests that different results of one event may exist in different worlds.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-17",
+      "question": "<div style='text-align: justify;'>Why did Professor Gaitonde ultimately decide to decline presiding over his 1,000th meeting?</div>",
+      "options": [
+        "A):   The university had dismissed him",
+        "B):   He had lost all his notes on the Marathas",
+        "C):   His experience at Azad Maidan humbled him",
+        "D):   He decided to settle in England"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He was insulted by the crowd and lost his pride in presiding over meetings.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-18",
+      "question": "<div style='text-align: justify;'>According to the Many-Worlds Interpretation, what is the status of the alternate world Gaitonde visited?</div>",
+      "options": [
+        "A):   It was an illusion in an injured brain",
+        "B):   It was a computer picture made in the future",
+        "C):   It was a memory of an earlier birth",
+        "D):   It exists as a real world beside ours"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>According to this view many worlds exist at the same time.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-19",
+      "question": "<div style='text-align: justify;'>What was the symbolic significance of the empty presidential chair at Azad Maidan?</div>",
+      "options": [
+        "A):   People valued ideas more than position",
+        "B):   The speaker had died before the lecture",
+        "C):   The police were watching the meeting",
+        "D):   The meeting was only for school children"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The people wanted to hear the speaker directly, without a chairman.</div>"
+    },
+    {
+      "id": "c11-eng-h9-mcq-20",
+      "question": "<div style='text-align: justify;'>How does the story ‘The Adventure’ uniquely bridge the humanities and the physical sciences?</div>",
+      "options": [
+        "A):   It says that physicists should write history books",
+        "B):   It asks museums to pay for laboratories",
+        "C):   It says that science has nothing to do with man",
+        "D):   It explains an imagined history with scientific theories"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Catastrophe theory and quantum theory are used to explain another course of history.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c11-eng-h9-ext",
+      "name": "Extracts",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h9-short",
+      "name": "Short Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h9-long",
+      "name": "Long Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h9-ncert",
+      "name": "NCERT",
+      "questions": []
+    }
+  ],
+  "examples": []
+};

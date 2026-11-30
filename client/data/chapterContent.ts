@@ -1034,7 +1034,7 @@ const c11EngHornbill = [
   { id: "c11-eng-h6", number: 6, title: "The Voice of the Rain", author: "Walt Whitman", type: "Poem", color: "#00BCD4" },
   { id: "c11-eng-h7", number: 7, title: "The Ailing Planet: The Green Movement's Role", author: "Nani Palkhivala", type: "Prose", color: "#4CAF50" },
   { id: "c11-eng-h8", number: 8, title: "Childhood", author: "Markus Natten", type: "Poem", color: "#E040FB" },
-  { id: "c11-eng-h9", number: 9, title: "The Adventure", author: "Jayant Narlikar", type: "Prose", color: "#3F51B5" },
+  { id: "c11-eng-h9", number: 9, title: "The Adventure", author: "Jayant Narlikar", type: "Prose", color: "#8C9BFF" },
   { id: "c11-eng-h10", number: 10, title: "Silk Road", author: "Nick Middleton", type: "Prose", color: "#8D6E63" },
   { id: "c11-eng-h11", number: 11, title: "Father to Son", author: "Elizabeth Jennings", type: "Poem", color: "#FF5722" },
 ];
