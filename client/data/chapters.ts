@@ -1213,7 +1213,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c7-hist-7",
         number: 7,
         name: "The Making Of Regional Cultures",
-        color: "#FF5722",
+        color: "#A98BFF",
       },
       {
         id: "c7-hist-8",
@@ -1348,6 +1348,7 @@ const C7_SST_GRADIENTS: Record<string, string[]> = {
   "c7-hist-4": ["#FFCA28", "#F57F17"], // Golden Amber (The Mughal Empire)
   "c7-hist-5": ["#FF5C5C", "#C62828"], // Bold Crimson (Tribes, Nomads And Settled Communities)
   "c7-hist-6": ["#29B6F6", "#0277BD"], // Electric Cyan (Devotional Paths To The Divine)
+  "c7-hist-7": ["#A98BFF", "#5E35B1"], // Violet Purple (The Making Of Regional Cultures)
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
