@@ -304,7 +304,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c11-math-11", number: 11, name: "Introduction to Three Dimensional Geometry", color: "#FF7A4D" },
       { id: "c11-math-12", number: 12, name: "Limits and Derivatives", color: "#38BDFF" },
       { id: "c11-math-13", number: 13, name: "Statistics", color: "#2DD4BF" },
-      { id: "c11-math-14", number: 14, name: "Probability", color: "#8E2DE2" },
+      { id: "c11-math-14", number: 14, name: "Probability", color: "#C084FC" },
     ],
   },
   "Class 10 Social Science": {
@@ -1695,7 +1695,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c11-math-11") return ["#FF7A4D", "#FF3D00"]; // Introduction to Three Dimensional Geometry
   if (chapterId === "c11-math-12") return ["#38BDFF", "#0072FF"]; // Limits and Derivatives
   if (chapterId === "c11-math-13") return ["#2DD4BF", "#11998E"]; // Statistics
-  if (chapterId === "c11-math-14") return ["#8E2DE2", "#4A00E0"]; // Probability
+  if (chapterId === "c11-math-14") return ["#C084FC", "#8E2DE2"]; // Probability
 
 
   // Class 11 Political Science (18 Chapters - Vibrant Two-Stop Gradients)
