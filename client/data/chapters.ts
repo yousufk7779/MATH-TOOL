@@ -1249,7 +1249,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c7-geo-8",
         number: 8,
         name: "Jammu & Kashmir - Life and People",
-        color: "#4CAF50",
+        color: "#B388FF",
       },
     ],
     Civics: [
@@ -1357,6 +1357,7 @@ const C7_SST_GRADIENTS: Record<string, string[]> = {
   "c7-geo-5": ["#2DD4BF", "#14B8A6"], // Bright Turquoise
   "c7-geo-6": ["#D4E157", "#C0CA33"], // Bright Lime
   "c7-geo-7": ["#FF7B7B", "#EF5350"], // Bright Coral
+  "c7-geo-8": ["#B388FF", "#9575CD"], // Bright Violet
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
