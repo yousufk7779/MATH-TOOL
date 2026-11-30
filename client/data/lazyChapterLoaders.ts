@@ -2076,19 +2076,7 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c12-eng-f13": () => require("./content/c12-eng-f13").c12EngF13,
   "c12-eng-v1": () => require("./content/c12-eng-v1").c12EngV1,
   "c12-eng-v2": () => require("./content/c12-eng-v2").c12EngV2,
-  "c12-eng-v3": () => {
-    const mod = require("./content/c12-eng-v3");
-    return {
-      id: "c12-eng-v3",
-      number: 3,
-      title: "Journey to the End of the Earth",
-      htmlOverview: mod.c12EngV3HtmlOverview,
-      htmlExercises: { "ex-c12-eng": mod.c12EngV3HtmlSolutions },
-      mcqs: mod.c12EngV3Mcqs,
-      exercises: [{ id: "ex-c12-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c12-eng-v3": () => require("./content/c12-eng-v3").c12EngV3,
   "c12-eng-v4": () => {
     const mod = require("./content/c12-eng-v4");
     return {
