@@ -1177,7 +1177,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c7-hist-1",
         number: 1,
         name: "Tracing Changes Through A Thousand Years",
-        color: "#FF5722",
+        color: "#FF7043",
       },
       {
         id: "c7-hist-2",
@@ -1340,6 +1340,11 @@ const C7_SCI_GRADIENTS: Record<string, string[]> = {
   "c7-sci-13": ["#4DB6AC", "#00695C"], // Clean Teal (Wastewater Story)
 };
 
+// Class 7 Social Science: per-chapter gradients
+const C7_SST_GRADIENTS: Record<string, string[]> = {
+  "c7-hist-1": ["#FF7043", "#D84315"], // Sunset Coral (Tracing Changes Through A Thousand Years)
+};
+
 export function getChapterGradient(chapter: Chapter | string): string[] {
   const chapterId = typeof chapter === "string" ? chapter : chapter.id;
 
@@ -1347,6 +1352,8 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (C7_MATH_GRADIENTS[chapterId]) return C7_MATH_GRADIENTS[chapterId];
   // Class 7 Science: per-chapter gradients
   if (C7_SCI_GRADIENTS[chapterId]) return C7_SCI_GRADIENTS[chapterId];
+  // Class 7 Social Science: per-chapter gradients
+  if (C7_SST_GRADIENTS[chapterId]) return C7_SST_GRADIENTS[chapterId];
   // Class 10 English: every chapter/module has its own bright two-stop gradient (Class Selector style)
   if (C10_ENGLISH_GRADIENTS[chapterId]) return C10_ENGLISH_GRADIENTS[chapterId];
   // Class 9 English: same per-button gradients as Class 10 English
