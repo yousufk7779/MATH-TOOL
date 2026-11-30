@@ -2698,6 +2698,7 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c7-eng-m3p": () => require("./content/c7-eng-m3p").c7EngM3p,
   // Class 7 English (JKBOSE) — Book 2: Let's Read
   "c7-eng-r1": () => require("./content/c7-eng-r1").c7EngR1,
+  "c7-eng-r2": () => require("./content/c7-eng-r2").c7EngR2,
 
   // Class 8 English (JKBOSE): placeholders until each unit is written
   ...Object.fromEntries(
