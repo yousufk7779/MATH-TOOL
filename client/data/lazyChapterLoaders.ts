@@ -2054,19 +2054,7 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c11-eng-s2": () => require("./content/c11-eng-s2").c11EngS2,
   "c11-eng-s3": () => require("./content/c11-eng-s3").c11EngS3,
   "c11-eng-s4": () => require("./content/c11-eng-s4").c11EngS4,
-  "c11-eng-s5": () => {
-    const mod = require("./content/c11-eng-s5");
-    return {
-      id: "c11-eng-s5",
-      number: 5,
-      title: "The Tale of Melon City",
-      htmlOverview: mod.c11EngS5HtmlOverview,
-      htmlExercises: { "ex-c11-eng": mod.c11EngS5HtmlSolutions },
-      mcqs: mod.c11EngS5Mcqs,
-      exercises: [{ id: "ex-c11-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c11-eng-s5": () => require("./content/c11-eng-s5").c11EngS5,
   "c11-eng-w1": () => {
     const mod = require("./content/c11-eng-w1");
     return {
