@@ -241,7 +241,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c12-eng-v1", number: 1, name: "The Third Level", color: "#00B0FF" },
       { id: "c12-eng-v2", number: 2, name: "The Tiger King", color: "#FF6D00" },
       { id: "c12-eng-v3", number: 3, name: "Journey to The End of the Earth", color: "#26C6DA" },
-      { id: "c12-eng-v4", number: 4, name: "The Enemy", color: "#D50000" },
+      { id: "c12-eng-v4", number: 4, name: "The Enemy", color: "#FF4D6D" },
       { id: "c12-eng-v5", number: 5, name: "On the Face of It", color: "#AB47BC" },
       { id: "c12-eng-v6", number: 6, name: "Memories of Childhood", color: "#64DD17" },
     ],
@@ -1936,7 +1936,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
       "c12-eng-v1": ["#00B0FF", "#0091EA"], // The Third Level
       "c12-eng-v2": ["#FF6D00", "#E65100"], // The Tiger King
       "c12-eng-v3": ["#26C6DA", "#00838F"], // Journey to The End of the Earth
-      "c12-eng-v4": ["#D50000", "#B71C1C"], // The Enemy
+      "c12-eng-v4": ["#FF4D6D", "#B71C1C"], // The Enemy
       "c12-eng-v5": ["#AB47BC", "#7B1FA2"], // On the Face of It
       "c12-eng-v6": ["#64DD17", "#33691E"], // Memories of Childhood
       // Writing & Grammar
