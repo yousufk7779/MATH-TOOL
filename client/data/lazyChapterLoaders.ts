@@ -2050,19 +2050,7 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c11-eng-h9": () => require("./content/c11-eng-h9").c11EngH9,
   "c11-eng-h10": () => require("./content/c11-eng-h10").c11EngH10,
   "c11-eng-h11": () => require("./content/c11-eng-h11").c11EngH11,
-  "c11-eng-s1": () => {
-    const mod = require("./content/c11-eng-s1");
-    return {
-      id: "c11-eng-s1",
-      number: 1,
-      title: "The Summer of the Beautiful White Horse",
-      htmlOverview: mod.c11EngS1HtmlOverview,
-      htmlExercises: { "ex-c11-eng": mod.c11EngS1HtmlSolutions },
-      mcqs: mod.c11EngS1Mcqs,
-      exercises: [{ id: "ex-c11-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c11-eng-s1": () => require("./content/c11-eng-s1").c11EngS1,
   "c11-eng-s2": () => {
     const mod = require("./content/c11-eng-s2");
     return {

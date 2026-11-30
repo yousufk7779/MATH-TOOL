@@ -1,704 +1,286 @@
-// Class 11 English (Snapshots) - Chapter 1: The Summer of the Beautiful White Horse by William Saroyan
-// Standardized for JKBOSE & CBSE / NCERT Curriculum
-// Gold Standard 3-Tab Architecture & Deep Literature Reference Guide
-// Theme Color: #00B0FF (Vibrant Azure / Armenian Pastoral Freedom Theme)
-
-const themeColor = "#00B0FF";
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 1: REFERENCE OVERVIEW                         */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngS1HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- QUICK GLOSSARY & KEY LITERARY CONCEPTS CARD -->
-  <div style="background: rgba(0, 176, 255, 0.06); border: 1.5px solid #00B0FF; border-radius: 12px; padding: 18px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-    <h2 class="text-center" style="color: #00B0FF; font-weight: bold; margin: 0 0 6px 0; font-size: 20px;">📖 Quick Glossary &amp; Essential Literary Snapshot</h2>
-    <p class="text-center" style="color: #80D8FF; margin: 0 0 16px 0; font-size: 14.5px;">Snapshots &bull; Chapter 1: The Summer of the Beautiful White Horse &bull; William Saroyan</p>
-
-    <div style="display: flex; flex-direction: column; gap: 12px;">
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #00B0FF; border-radius: 6px;">
-        <b style="color: #00B0FF; font-size: 16px; display: block; margin-bottom: 4px;">1. Genre &amp; Form:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Nostalgic Short Story / Pastoral Coming-of-Age Narrative. A lyrical, tender exploration of youthful longing, moral innocence, and immigrant tribal integrity set in California's San Joaquin Valley.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #00B0FF; border-radius: 6px;">
-        <b style="color: #00B0FF; font-size: 16px; display: block; margin-bottom: 4px;">2. Central Conflict:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">The moral dilemma between the boys' irresistible, romantic passion for horse-riding and their sacred family legacy &mdash; the eleven-century-old unbroken reputation of the Garoghlanian tribe for unwavering honesty and pride.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #00B0FF; border-radius: 6px;">
-        <b style="color: #00B0FF; font-size: 16px; display: block; margin-bottom: 4px;">3. The Spiritual &amp; Cultural Core:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">The concept of the 'crazy streak' &mdash; a vital, untamed, poetic eccentricity passed down ancestral bloodlines, juxtaposed against severe economic poverty and dignified moral resilience.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #00B0FF; border-radius: 6px;">
-        <b style="color: #00B0FF; font-size: 16px; display: block; margin-bottom: 4px;">4. Key Motifs &amp; Symbols:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;"><b>The White Horse</b> (purity, youthful aspiration, and unbridled freedom), <b>The Roar of Uncle Khosrove</b> (philosophical detachment from material catastrophe), <b>The Robbed Robin</b> (Mourad's deep, healing communion with vulnerable nature).</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION 1.1: ABOUT THE AUTHOR -->
-  <h2 style="color: #00B0FF; font-weight: bold; border-bottom: 2px solid #00B0FF; padding-bottom: 6px; margin-top: 30px;">1.1 About the Author &mdash; William Saroyan (1908&ndash;1981)</h2>
-  <p><b>William Saroyan</b> was a celebrated Armenian-American novelist, playwright, and short story writer. Born in Fresno, California, to Armenian immigrant parents who had fled Ottoman persecution, Saroyan grew up experiencing poverty, manual farm labor, and orphanages following his father's untimely death. Despite these hardships, Saroyan developed an exuberantly optimistic, lyrical voice celebrating human dignity, childlike wonder, and the warm communal life of Armenian immigrants in the American West.</p>
-  
-  <p>Saroyan achieved international acclaim with his 1934 short story collection <i>'The Daring Young Man on the Flying Trapeze'</i> and won the prestigious <b>Pulitzer Prize for Drama</b> in 1940 for his play <i>'The Time of Your Life'</i> (which he famously rejected, asserting that commerce should not judge art), as well as an <b>Academy Award</b> for the screenplay of <i>'The Human Comedy'</i> (1943). In <b>'The Summer of the Beautiful White Horse'</b> (the opening story of his renowned collection <i>'My Name Is Aram'</i>), Saroyan captures the golden simplicity, eccentric humor, and sacred ethical code of his own Armenian upbringing through the fictionalized <b>Garoghlanian tribe</b>.</p>
-
-  <!-- SECTION 1.2: CORE THEMATIC DIMENSIONS -->
-  <h2 style="color: #00B0FF; font-weight: bold; border-bottom: 2px solid #00B0FF; padding-bottom: 6px; margin-top: 30px;">1.2 Core Thematic Dimensions &amp; Conceptual Insights</h2>
-  <p>Saroyan weaves profound ethical, psychological, and sociological insights beneath a delightfully simple storyline:</p>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin: 18px 0;">
-    <div style="background: rgba(0, 176, 255, 0.08); border-left: 4px solid #00B0FF; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #00B0FF; font-size: 16px;">(i) The Garoghlanian Code &mdash; Poverty vs. Uncompromising Integrity:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">The Garoghlanian family lived in the most amazing and comical poverty in the world; nobody knew how they secured enough money to keep food in their bellies. Yet, for eleven centuries, their tribe had remained world-famous for their strict, inviolable <b>honesty</b>. They were proud first, honest next, and believed in right and wrong before anything else. Not a single member of the family could ever take advantage of anyone in the world, let alone steal.</p>
-    </div>
-
-    <div style="background: rgba(0, 176, 255, 0.08); border-left: 4px solid #00B0FF; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #00B0FF; font-size: 16px;">(ii) Childish Rationalization &mdash; Riding Passion vs. Theft:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">Saroyan masterfully explores the psychology of moral casuistry through nine-year-old Aram. Aram rationalizes that stealing a horse for a joyride is fundamentally distinct from stealing money. To two horse-crazy boys, it was not stealing at all unless they attempted to sell the horse for commercial gain &mdash; something they knew they would never dream of doing. This captures the pristine boundary between childlike romanticism and mature criminality.</p>
-    </div>
-
-    <div style="background: rgba(0, 176, 255, 0.08); border-left: 4px solid #00B0FF; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #00B0FF; font-size: 16px;">(iii) The 'Crazy Streak' &mdash; Spiritual Heredity vs. Biological Paternity:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">The Garoghlanian tribe believed that spiritual inheritance transcended physical paternity. Mourad's biological father was <b>Zorab</b>, a practical, hardworking man of common sense; however, spiritually, Mourad was the direct descendant of <b>Uncle Khosrove</b>, the embodiment of the tribe's legendary 'crazy streak'. This eccentric disposition is celebrated not as insanity, but as an exuberant, non-conformist life force that defies sterile societal conventions.</p>
-    </div>
-
-    <div style="background: rgba(0, 176, 255, 0.08); border-left: 4px solid #00B0FF; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #00B0FF; font-size: 16px;">(iv) Compassionate Conscience &mdash; John Byro's Transcendent Faith:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">When the Assyrian farmer John Byro discovers the boys walking his stolen horse, he examines the animal tooth-for-tooth. Though his senses confirm it is his exact horse, he refuses to accuse them, stating: <i>'I would swear it is my horse if I didn't know your parents. The fame of your family for honesty is well known to me.'</i> By choosing to trust the family's honor rather than incriminating the boys, Byro appeals directly to their moral conscience, prompting them to voluntarily return the horse without coercion.</p>
-    </div>
-  </div>
-
-  <!-- SECTION 1.3: DETAILED CHRONOLOGICAL STORYLINE -->
-  <h2 style="color: #00B0FF; font-weight: bold; border-bottom: 2px solid #00B0FF; padding-bottom: 6px; margin-top: 30px;">1.3 Detailed Chronological Storyline &amp; Plot Milestones</h2>
-  
-  <p><b style="color: #00B0FF;">1. The 4:00 AM Awakening:</b> Nine-year-old Aram is awakened at daybreak by a tap on the window of his bedroom on the edge of town on Walnut Avenue. Looking out, he rubs his eyes in utter disbelief: his thirteen-year-old cousin Mourad, who was considered crazy by everybody except Aram, is sitting upon a magnificent, snow-white horse. In their dialect, Mourad commands Aram to leap out of the window if he wishes to ride.</p>
-
-  <p><b style="color: #00B0FF;">2. The Psychological Reckoning:</b> Aram knows his family is steeped in desperate poverty. The entire Garoghlanian tribe is penniless; they could barely afford bread. Since horses cost upwards of hundreds of dollars, Mourad could not possibly have purchased it. Consequently, Mourad must have stolen it. Yet, the tribal law dictates that no Garoghlanian could ever be a thief. Aram confronts Mourad directly: <i>'Mourad, where did you steal this horse?'</i> Mourad evasively replies: <i>'Leap out of the window if you want to ride.'</i> Aram concludes that 'stealing' a ride for enjoyment is not real theft until money enters the equation.</p>
-
-  <p><b style="color: #00B0FF;">3. The Exhilarating Dawn Ride:</b> Aram leaps onto the horse behind Mourad. Within minutes, the horse gallops from Walnut Avenue past Olive Avenue, breathing the fresh morning air of the countryside. Mourad begins to sing &mdash; or rather, roar like a lion. Mourad possesses an instinctive, mystical connection with living creatures. He asks Aram to dismount so that he may ride alone. Under Mourad, the horse snorts, rears back on its hind legs, and races across a field of dry grass to an irrigation ditch, leaping over it gracefully and returning drenched in cooling spray.</p>
-
-  <p><b style="color: #00B0FF;">4. Aram's Humiliating Fall:</b> When Aram attempts his solo ride, fear overwhelms him. The horse refuses to run across the field to the irrigation ditch; instead, it bolts into the vineyard of Dikran Halabian, leaping over seven vines before pitching Aram violently into the dust and galloping away into the countryside. It takes Mourad half an hour of frantic searching through the morning fog to track down the runaway stallion.</p>
-
-  <p><b style="color: #00B0FF;">5. Concealing the Horse:</b> With the sun rising and neighbors stirring, the boys cannot risk discovery. Mourad leads the horse to the deserted vineyard of a farmer named <b>Fetvajian</b>, which once boasted flourishing vines and alfalfa. They hide the magnificent stallion in a secluded barn, where Mourad feeds it oats and dry alfalfa, revealing that he has been hiding and riding the horse for weeks.</p>
-
-  <p><b style="color: #00B0FF;">6. Uncle Khosrove's Fury &amp; John Byro's Visit:</b> That afternoon, the eccentric <b>Uncle Khosrove</b> visits Aram's house for coffee and cigarettes in the parlor. Soon, another visitor arrives: <b>John Byro</b>, a lonely Assyrian farmer who has learned Armenian to ease his isolation. Sorrowfully, Byro laments that his white horse, stolen over a month ago, has still not been recovered, rendering his sixty-dollar surrey useless. Uncle Khosrove roars with furious impatience: <i>'It is no harm! What is the loss of a horse? What is the loss of sixty dollars? What is anything? We have lost our homeland! Pay no attention to it!'</i> An insulted Byro walks out, slamming the screen door.</p>
-
-  <p><b style="color: #00B0FF;">7. Mourad's Healing of the Robin:</b> Aram runs immediately to Mourad's house. He finds Mourad sitting under a peach tree, gently nursing the injured wing of a young robin, talking softly to the bird until it takes flight into the sunshine. Aram informs Mourad of Byro's visit and begs him not to return the horse until Aram has learned to ride properly &mdash; suggesting they keep it for at least six months. Mourad scolds him: <i>'Are you inviting a Garoghlanian to steal? The horse must go back to its true owner!'</i> They agree to keep it for a few more weeks.</p>
-
-  <p><b style="color: #00B0FF;">8. The Fateful Encounter on the Road:</b> Two weeks later, as the boys lead the horse back to Fetvajian's barn after an early morning ride, they come face-to-face with John Byro on his way to town. Mourad insists on speaking, claiming: <i>'I have a way with farmers.'</i> Byro inspects the horse with meticulous attention, looking into its mouth and examining every single tooth. He acknowledges that the horse is the exact twin of his stolen beast, but proclaims that his faith in the Garoghlanian reputation for honesty prevents him from suspecting them: <i>'A suspicious man would believe his eyes instead of his heart.'</i> He wishes them a pleasant morning and departs.</p>
-
-  <p><b style="color: #00B0FF;">9. The Silent Dawn Return:</b> Overwhelmed by Byro's profound, trust-affirming generosity, the boys' moral conscience triumphs. Early the next morning, they lead the horse to John Byro's vineyard and put it quietly into his barn. Mourad wraps his arms around the horse's neck, presses his nose against the horse's velvety muzzle, pats it lovingly, and walks away. That afternoon, John Byro arrives at Aram's house in his surrey, showing Aram's mother the returned horse. He marvels that the horse is now stronger than ever, better-tempered, and well-trained &mdash; while Uncle Khosrove roars from the parlor: <i>'Quiet, man, quiet! Your horse has been returned. Pay no attention to it!'</i></p>
-
-  <!-- SECTION 1.4: COMPREHENSIVE CHARACTER SKETCHES -->
-  <h2 style="color: #00B0FF; font-weight: bold; border-bottom: 2px solid #00B0FF; padding-bottom: 6px; margin-top: 30px;">1.4 Comprehensive Character Sketches &amp; Psychological Profiles</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 15px;">
-    <!-- ARAM -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(0, 176, 255, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #00B0FF; margin: 0 0 8px 0; font-size: 18px;">1. Aram &mdash; The Reflective, Impressionable Narrator</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        Aram is a nine-year-old Armenian boy whose worldview is steeped in nostalgic wonder and romantic idealism. To him, the world is full of delightful mystery and life is a magnificent, waking dream. He is deeply in love with horses, a passion that borders on obsession. Despite his young age, Aram possesses sharp moral discernment: he is acutely aware of the Garoghlanian tribe's sacred eleven-century reputation for honesty. When confronted with Mourad's theft, Aram engages in ingenious childlike rationalization, distinguishing between borrowing for riding and stealing for monetary gain. His observant, sensitive nature allows him to appreciate Mourad's mystical affinity with animals, Uncle Khosrove's roaring eccentricities, and John Byro's dignified grace.
-      </p>
-    </div>
-
-    <!-- MOURAD -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(0, 176, 255, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #00B0FF; margin: 0 0 8px 0; font-size: 18px;">2. Mourad &mdash; The Free-Spirited Eccentric with a Pure Heart</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        Thirteen-year-old Mourad is regarded by the entire clan as the living heir to the Garoghlanian 'crazy streak'. He lives with an exuberant zest for life, rejecting rigid societal conventions in favor of authentic, visceral experiences. Crucially, Mourad's craziness is not destructive; rather, it manifests as a boundless, empathetic communion with the natural world. He famously boasts, <i>'I have a way with horses... I have a way with dogs... I have a way with farmers.'</i> He repairs the broken wing of an injured robin with tender reverence and transforms Byro's horse from an unruly animal into a gentle, disciplined steed. Mourad is guided by a high code of personal honor: though he yields to the temptation of riding, he refuses to become a thief, weeping quietly as he pats the horse goodbye.
-      </p>
-    </div>
-
-    <!-- UNCLE KHOSROVE -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(0, 176, 255, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #00B0FF; margin: 0 0 8px 0; font-size: 18px;">3. Uncle Khosrove &mdash; The Roaring Patriarch of Nihilistic Stoicism</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        Uncle Khosrove is an enormous man with a massive head of black hair, piercing eyes, and the largest mustache in the entire San Joaquin Valley. He possesses a furious temper, an explosive irritability, and an impatience so fierce that he stops anyone from speaking by roaring: <i>'It is no harm; pay no attention to it!'</i> Even when his own son Arak runs eight blocks to the barber shop to announce that their house is on fire, Khosrove roars, <i>'Enough, it is no harm, I say!'</i> Beneath this absurd, comic bluster lies a profound, tragic historical wound: Khosrove's homeland has been lost to war and exile, rendering all minor domestic losses trivial by comparison.
-      </p>
-    </div>
-
-    <!-- JOHN BYRO -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(0, 176, 255, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #00B0FF; margin: 0 0 8px 0; font-size: 18px;">4. John Byro &mdash; The Dignified, Compassionate Farmer</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        John Byro is an Assyrian farmer who has learned Armenian out of sheer loneliness in the American diaspora. Hardworking and patient, he suffers a heavy material blow when his sixty-dollar white horse is stolen, leaving his surrey useless and forcing him to walk ten miles in the sweltering heat with an aching leg. Byro represents the triumph of trust over suspicion. When he catches the boys with his horse, he examines it intimately, yet refuses to level an accusation. By attributing pure intentions to the boys out of respect for their family's historic honor, Byro awakens their dormant conscience, achieving the restoration of his horse without humiliation or hostility.
-      </p>
-    </div>
-  </div>
-
-  <!-- SECTION 1.5: MASTER LITERARY DEVICES TABLE -->
-  <h2 style="color: #00B0FF; font-weight: bold; border-bottom: 2px solid #00B0FF; padding-bottom: 6px; margin-top: 30px;">1.5 Master Table of Literary Devices &amp; Narrative Techniques</h2>
-
-  <div class="table-responsive" style="overflow-x: auto; margin-top: 15px;">
-    <table style="width: 100%; border-collapse: collapse; border: 1.5px solid #00B0FF; font-size: 14.5px;">
-      <thead>
-        <tr style="background: rgba(0, 176, 255, 0.2); color: #00B0FF;">
-          <th style="padding: 10px; border: 1px solid #00B0FF; text-align: left;">Literary Device</th>
-          <th style="padding: 10px; border: 1px solid #00B0FF; text-align: left;">Textual Line / Illustrative Example</th>
-          <th style="padding: 10px; border: 1px solid #00B0FF; text-align: left;">Artistic &amp; Thematic Significance</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3); font-weight: bold; color: #00B0FF;">1. Dramatic Irony</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3);">John Byro inspecting the horse: <i>'I would swear it is my horse if I didn't know your parents.'</i></td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3);">The reader and the boys know with certainty that it IS Byro's horse, while Byro outwardly pretends it is merely the twin, creating rich, poignant tension.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3); font-weight: bold; color: #00B0FF;">2. Symbolism</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3);">The Beautiful White Horse; The Injured Robin.</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3);">The horse symbolizes uncorrupted youthful freedom and nobility; the healing robin represents Mourad's gentle, life-affirming communion with vulnerable nature.</td>
-        </tr>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3); font-weight: bold; color: #00B0FF;">3. Situational Irony</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3);">Byro returning to report that his horse is now <i>'stronger than ever, better-tempered too'</i>.</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3);">A theft usually ruins or degrades property, yet the boys' loving care actually improves, trains, and ennobles the stolen animal.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3); font-weight: bold; color: #00B0FF;">4. Hyperbole &amp; Humor</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3);">Uncle Khosrove roaring at his son when his house is burning: <i>'It is no harm; pay no attention to it!'</i></td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3);">Exaggerated comic absurdity that simultaneously hints at the deep trauma of displaced refugees whose true 'home' was already destroyed.</td>
-        </tr>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3); font-weight: bold; color: #00B0FF;">5. Character Foil</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3);">Zorab (practical, earthly) contrasted with Mourad &amp; Uncle Khosrove (wild, poetic).</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3);">Demonstrates the Garoghlanian philosophical belief that spiritual temperament defies mere biological descent.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3); font-weight: bold; color: #00B0FF;">6. Nostalgic Pathos</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3);"><i>'One day back there in the good old days when I was nine and the world was full of every imaginable kind of magnificence...'</i></td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 176, 255, 0.3);">Establishes the tender, retrospective mood of lost innocence and golden pastoral childhood.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 1.6: VOCABULARY & GLOSSARY -->
-  <h2 style="color: #00B0FF; font-weight: bold; border-bottom: 2px solid #00B0FF; padding-bottom: 6px; margin-top: 30px;">1.6 High-Yield Vocabulary &amp; Contextual Glossary</h2>
-
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 15px;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #00B0FF; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #00B0FF;">Capricious:</b> <span style="color: #CBD5E1;">Given to sudden, unaccountable changes of mood or behavior; erratic, unpredictable.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #00B0FF; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #00B0FF;">Vagrant:</b> <span style="color: #CBD5E1;">A wanderer without settled home or regular work; nomadic, erratic, unsettled.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #00B0FF; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #00B0FF;">Surrey:</b> <span style="color: #CBD5E1;">A light, four-wheeled two-seated pleasure carriage drawn by horses.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #00B0FF; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #00B0FF;">Pious Stillness:</b> <span style="color: #CBD5E1;">A reverent, deeply religious, holy tranquility and peaceful quietude.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #00B0FF; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #00B0FF;">Irrigation Ditch:</b> <span style="color: #CBD5E1;">A man-made channel constructed to convey water across agricultural fields.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #00B0FF; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #00B0FF;">Alfalfa:</b> <span style="color: #CBD5E1;">A deep-rooted leguminous plant grown extensively as nutrient-dense fodder for cattle and horses.</span>
-    </div>
-  </div>
-
-  <!-- SECTION 1.7: CHRONOLOGICAL PLOT FLOW -->
-  <h2 style="color: #00B0FF; font-weight: bold; border-bottom: 2px solid #00B0FF; padding-bottom: 6px; margin-top: 30px;">1.7 Chronological Plot Flowchart</h2>
-
-  <div style="background: rgba(0, 176, 255, 0.05); border: 1.5px dashed #00B0FF; border-radius: 8px; padding: 16px; margin-top: 15px;">
-    <div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #E0E0E0;">
-      <div><b style="color: #00B0FF;">Step 1:</b> 4:00 AM window tapping &mdash; Mourad appears astride the magnificent snow-white horse.</div>
-      <div><b style="color: #00B0FF;">Step 2:</b> Moral dilemma &mdash; Aram rationalizes horse-riding passion vs Garoghlanian tribal honesty.</div>
-      <div><b style="color: #00B0FF;">Step 3:</b> Dawn ride &mdash; Mourad sings wildly; Aram is unseated and thrown into Dikran Halabian's vineyard.</div>
-      <div><b style="color: #00B0FF;">Step 4:</b> Seclusion &mdash; Hiding the horse in Fetvajian's deserted vineyard barn with oats and alfalfa.</div>
-      <div><b style="color: #00B0FF;">Step 5:</b> The Parlor Visit &mdash; Uncle Khosrove roars down John Byro's grief over his stolen horse.</div>
-      <div><b style="color: #00B0FF;">Step 6:</b> The Road to Town &mdash; Byro encounters the boys; chooses trust in their tribal honor over sensory proof.</div>
-      <div><b style="color: #00B0FF;">Step 7:</b> Silent Dawn Return &mdash; Conscience triumphs; horse returned secretly; found stronger and better-tempered.</div>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 2: BOARD SOLUTIONS                            */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngS1HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- SECTION A: EXTRACT-BASED QUESTIONS -->
-  <h2 style="color: #00B0FF; font-weight: bold; border-bottom: 2px solid #00B0FF; padding-bottom: 6px;">Section A: Extract-Based Objective Questions (1 Mark Each)</h2>
-
-  <!-- EXTRACT 1 -->
-  <div style="background: rgba(0, 176, 255, 0.05); border-left: 4px solid #00B0FF; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #80D8FF; font-weight: bold; font-size: 15px;">EXTRACT 1</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "One day back there in the good old days when I was nine and the world was full of every imaginable kind of magnificence, and life was still a delightful and mysterious dream, my cousin Mourad, who was considered crazy by everybody who knew him except me, came to my house at four in the morning and woke me up tapping on the window of my room."
-    </p>
-    <p><b style="color: #00B0FF;">(i) What was the age of the narrator, Aram, when this event took place?</b><br/>
-    <b>Answer:</b> Aram was nine years old.</p>
-    <p><b style="color: #00B0FF;">(ii) Why was Mourad considered 'crazy' by everybody who knew him?</b><br/>
-    <b>Answer:</b> He possessed an untamed, eccentric, and non-conformist disposition, known in the family as the ancestral 'crazy streak'.</p>
-    <p><b style="color: #00B0FF;">(iii) What time did Mourad visit Aram, and how did he wake him?</b><br/>
-    <b>Answer:</b> He visited at four in the morning and awakened Aram by tapping gently on the bedroom window.</p>
-    <p><b style="color: #00B0FF;">(iv) Identify the mood established by the opening words of the extract.</b><br/>
-    <b>Answer:</b> A mood of lyrical nostalgia, romantic innocence, and longing for the golden days of early childhood.</p>
-  </div>
-
-  <!-- EXTRACT 2 -->
-  <div style="background: rgba(0, 176, 255, 0.05); border-left: 4px solid #00B0FF; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #80D8FF; font-weight: bold; font-size: 15px;">EXTRACT 2</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "We were poor. We had no money. Our whole tribe was poverty-stricken. Every branch of the Garoghlanian family was living in the most amazing and comical poverty in the world. Nobody could understand where we ever got money enough to keep us with food in our bellies, not even the old men of the family. Most important of all, though, we were famous for our honesty."
-    </p>
-    <p><b style="color: #00B0FF;">(i) Why does the narrator describe their poverty as 'comical'?</b><br/>
-    <b>Answer:</b> Because despite being completely destitute without visible sources of income, everyone in the family inexplicably managed to survive and eat.</p>
-    <p><b style="color: #00B0FF;">(ii) For what supreme virtue was the Garoghlanian tribe world-renowned?</b><br/>
-    <b>Answer:</b> Uncompromising, eleven-century-old honesty and moral integrity.</p>
-    <p><b style="color: #00B0FF;">(iii) What did the tribe believe in before everything else?</b><br/>
-    <b>Answer:</b> They were proud first, honest next, and believed strictly in the distinction between right and wrong.</p>
-    <p><b style="color: #00B0FF;">(iv) What logical paradox did the sight of the horse present to Aram?</b><br/>
-    <b>Answer:</b> Since they were too poor to buy a horse and too honest to steal one, the horse's presence was an inexplicable impossibility.</p>
-  </div>
-
-  <!-- EXTRACT 3 -->
-  <div style="background: rgba(0, 176, 255, 0.05); border-left: 4px solid #00B0FF; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #80D8FF; font-weight: bold; font-size: 15px;">EXTRACT 3</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "A man could be the father of his son's flesh, but that did not mean that he was also the father of his spirit. The distribution of the various kinds of spirit of our tribe had been from the beginning capricious and vagrant."
-    </p>
-    <p><b style="color: #00B0FF;">(i) Who was Mourad's biological father, and what was his temperament?</b><br/>
-    <b>Answer:</b> Zorab, a practical, hardworking man of earthly common sense and no eccentricities.</p>
-    <p><b style="color: #00B0FF;">(ii) Whom was Mourad considered to have descended from spiritually?</b><br/>
-    <b>Answer:</b> His uncle Khosrove, the roaring, impatient embodiment of the tribe's crazy streak.</p>
-    <p><b style="color: #00B0FF;">(iii) Explain the meaning of 'capricious and vagrant' in this context.</b><br/>
-    <b>Answer:</b> Unpredictable, erratic, and nomadic, showing that psychological traits did not follow direct genetic lines.</p>
-    <p><b style="color: #00B0FF;">(iv) What philosophical belief of the tribe is reflected in this passage?</b><br/>
-    <b>Answer:</b> The belief that spiritual essence and temperament transcend physical biology and genetic inheritance.</p>
-  </div>
-
-  <!-- EXTRACT 4 -->
-  <div style="background: rgba(0, 176, 255, 0.05); border-left: 4px solid #00B0FF; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #80D8FF; font-weight: bold; font-size: 15px;">EXTRACT 4</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "The farmer looked into the mouth of the horse. Tooth for tooth, he said. I would swear it is my horse if I didn't know your parents. The fame of your family for honesty is well known to me. Yet the horse is the twin of my horse. A suspicious man would believe his eyes instead of his heart."
-    </p>
-    <p><b style="color: #00B0FF;">(i) Who was the farmer examining the horse?</b><br/>
-    <b>Answer:</b> John Byro, an Assyrian farmer.</p>
-    <p><b style="color: #00B0FF;">(ii) What conclusion did Byro reach after checking the horse's teeth?</b><br/>
-    <b>Answer:</b> Anatomically, it was identical to his stolen horse tooth for tooth.</p>
-    <p><b style="color: #00B0FF;">(iii) Why did Byro refuse to accuse the boys of theft?</b><br/>
-    <b>Answer:</b> Because of his profound reverence for their family's historic reputation for absolute honesty.</p>
-    <p><b style="color: #00B0FF;">(iv) How did Byro's statement affect the boys' subsequent actions?</b><br/>
-    <b>Answer:</b> It pricked their moral conscience, prompting them to secretly return the horse to Byro's barn the very next morning.</p>
-  </div>
-
-  <!-- SECTION B: SHORT ANSWER QUESTIONS -->
-  <h2 style="color: #00B0FF; font-weight: bold; border-bottom: 2px solid #00B0FF; padding-bottom: 6px; margin-top: 30px;">Section B: Short Answer Questions (3 Marks | 40-50 Words)</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 15px;">
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 4px 0; font-size: 16px;">Q1: How did Aram react when he first saw Mourad with the beautiful white horse?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Aram was filled with overwhelming wonder and disbelief. He rubbed his eyes to ensure he was not dreaming. While he desperately longed to ride the magnificent steed, he was tormented by the knowledge that their extreme poverty made purchasing it impossible, yet tribal honor strictly forbade theft.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 4px 0; font-size: 16px;">Q2: What were the defining hallmarks of the Garoghlanian tribe?</h3>
-      <p style="margin: 0;"><b>Answer:</b> The Garoghlanian tribe was characterized by extreme poverty coupled with eleven centuries of unbroken honesty. They were proud of their heritage first, honest next, and maintained a clear moral sense of right and wrong. No member would ever compromise their integrity or take advantage of anyone.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 4px 0; font-size: 16px;">Q3: How did Aram rationalize that Mourad's taking of the horse was not 'stealing'?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Aram reasoned with childlike logic that taking a horse merely to enjoy riding was completely different from stealing money. In his eyes, it would only become a genuine crime if they ever attempted to sell the horse for financial profit, which they never intended to do.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 4px 0; font-size: 16px;">Q4: Describe Uncle Khosrove's eccentric behavior with a suitable example.</h3>
-      <p style="margin: 0;"><b>Answer:</b> Uncle Khosrove was an impatient, bad-tempered man who silenced every conversation by roaring his catchphrase: <i>'It is no harm; pay no attention to it!'</i> Even when his son ran to report their house was burning, Khosrove dismissed it with his customary roar without rising from the barber's chair.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 4px 0; font-size: 16px;">Q5: How did Mourad's solo ride differ from Aram's solo ride?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Mourad rode with supreme mastery; the horse snorted, reared, leaped over an irrigation ditch, and returned obediently. Conversely, when Aram mounted, the terrified animal bolted into Dikran Halabian's vineyard, leaped over seven vines, pitched Aram into the dust, and fled into the fields.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 4px 0; font-size: 16px;">Q6: Where did the boys hide the horse, and how was it cared for?</h3>
-      <p style="margin: 0;"><b>Answer:</b> They hid the horse in the barn of a deserted vineyard belonging to farmer Fetvajian. Mourad tended to the animal with great skill and affection, feeding it oats and dry alfalfa, which kept the stallion well-nourished, strong, and increasingly disciplined.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 4px 0; font-size: 16px;">Q7: Why was John Byro so distressed during his visit to Aram's house?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Byro was an Assyrian farmer whose prized white horse had been stolen a month earlier. Without the horse, his sixty-dollar surrey was useless, and he was forced to walk ten miles under the scorching sun, which caused excruciating pain to his aching legs.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 4px 0; font-size: 16px;">Q8: How did Uncle Khosrove react to John Byro's complaint about his stolen horse?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Khosrove reacted with furious contempt, roaring that the loss of a horse and sixty dollars was trivial compared to the tragic loss of their ancestral homeland. Disgusted and insulted by Khosrove's relentless shouting, Byro stormed out, slamming the screen door.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 4px 0; font-size: 16px;">Q9: What does Mourad's interaction with the injured robin reveal about his personality?</h3>
-      <p style="margin: 0;"><b>Answer:</b> When Aram visited him, Mourad was gently repairing the damaged wing of a young robin, speaking to it with tenderness until it flew. This shows that his 'crazy streak' was not violent or reckless, but rooted in profound empathy and loving harmony with nature.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 4px 0; font-size: 16px;">Q10: Why did Aram ask Mourad to keep the horse for at least six months?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Aram was desperately eager to master the art of riding. Realizing that he could not even stay on the horse's back after two weeks of trying, he pleaded for six months so that he could acquire balance and riding confidence before returning it.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 4px 0; font-size: 16px;">Q11: How did John Byro behave when he encountered the boys walking his stolen horse?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Byro examined the horse minutely, checking its teeth and acknowledging it was the exact twin of his steed. However, instead of accusing them, he stated that his trust in their family's honesty was so great that he chose to believe his heart over his eyes.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 4px 0; font-size: 16px;">Q12: What changes did John Byro notice in the horse after it was returned?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Visiting Aram's home in his surrey, Byro joyfully announced that the horse had become stronger than ever before and significantly better-tempered. He thanked God for the miraculous improvement brought about by the boys' loving care and exercise.</p>
-    </div>
-  </div>
-
-  <!-- SECTION C: LONG ANSWER QUESTIONS -->
-  <h2 style="color: #00B0FF; font-weight: bold; border-bottom: 2px solid #00B0FF; padding-bottom: 6px; margin-top: 30px;">Section C: Long Answer Questions (5-6 Marks | 120-150 Words)</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 18px; margin-top: 15px;">
-    <!-- LA 1 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(0, 176, 255, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #00B0FF; margin: 0 0 8px 0; font-size: 17px;">Q1: Analyze the moral conflict faced by Aram and Mourad regarding the horse. How do they reconcile passion with integrity?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #00B0FF;">Introduction:</b> In William Saroyan's story, the central tension stems from the clash between youthful desire and ancestral ethical standards within the Garoghlanian tribe.<br/><br/>
-        <b style="color: #00B0FF;">Core Thematic Analysis:</b> For eleven centuries, the tribe maintained an unblemished reputation for honesty despite extreme poverty. Aram and Mourad belong to this proud heritage, yet both harbor an irresistible, burning passion for horses. When Mourad takes John Byro's horse, the boys navigate this dilemma through childlike moral rationalization: stealing for an innocent ride is distinct from stealing for commercial profit. However, their conscience is not dead. When John Byro generously expresses total faith in their family's honor rather than accusing them, his trust strikes at their core. They realize that continuing to conceal the horse would permanently stain their tribe's sacred name.<br/><br/>
-        <b style="color: #00B0FF;">Concluding Takeaway:</b> By voluntarily returning the horse without fear or external force, the boys demonstrate that true integrity is nurtured by faith and respect rather than punitive suspicion.
-      </p>
-    </div>
-
-    <!-- LA 2 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(0, 176, 255, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #00B0FF; margin: 0 0 8px 0; font-size: 17px;">Q2: Draw a detailed character sketch of Mourad. Why is he regarded as the natural heir to Uncle Khosrove's 'crazy streak'?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #00B0FF;">Introduction:</b> Mourad is the thirteen-year-old dynamic protagonist whose boundless zest for life embodies the romantic and eccentric spirit of Saroyan's fictional Armenian community.<br/><br/>
-        <b style="color: #00B0FF;">Core Thematic Analysis:</b> Mourad is deemed 'crazy' because he operates outside conventional social restraints, pursuing authentic joy rather than practical caution. The tribe believes that spirit does not follow biological parenthood: while his father Zorab is practical and sensible, Mourad inherits the spiritual madness of Uncle Khosrove. However, unlike Khosrove's aggressive roaring, Mourad's craziness manifests as a tender, mystical communion with nature. He possesses 'a way' with horses, birds, and dogs, nursing an injured robin and transforming a wild horse into a disciplined steed. Yet, beneath his wild exterior lies an unshakeable moral bedrock; he adamantly refuses to become a thief or allow their family name to be disgraced.<br/><br/>
-        <b style="color: #00B0FF;">Concluding Takeaway:</b> Mourad exemplifies the romantic ideal of a free spirit whose eccentricities are guided by intrinsic kindness, honor, and deep harmony with creation.
-      </p>
-    </div>
-
-    <!-- LA 3 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(0, 176, 255, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #00B0FF; margin: 0 0 8px 0; font-size: 17px;">Q3: Discuss the role and character of John Byro. How does his gentle wisdom resolve the crisis of the stolen horse?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #00B0FF;">Introduction:</b> John Byro, an Assyrian immigrant farmer, serves as the moral catalyst in the narrative whose profound trust accomplishes what anger could never achieve.<br/><br/>
-        <b style="color: #00B0FF;">Core Thematic Analysis:</b> Byro is an isolated figure who learned Armenian to overcome loneliness. When his horse is stolen, his livelihood suffers immensely, yet he shows remarkable restraint. When he encounters the boys leading his horse, he conducts a thorough physical inspection. Though his eyes verify that the horse is identical tooth-for-tooth, Byro deliberately refrains from making an accusation. Instead, he highlights the impeccable reputation of the Garoghlanian family, remarking that <i>'a suspicious man would believe his eyes instead of his heart.'</i> This masterstroke of psychological generosity appeals directly to the boys' honor, making them feel the immense burden of breaching tribal trust.<br/><br/>
-        <b style="color: #00B0FF;">Concluding Takeaway:</b> Byro's noble magnanimity proves that appealing to a person's dignity and conscience is far more transformative than confrontation, securing both the return of his property and the preservation of youthful innocence.
-      </p>
-    </div>
-
-    <!-- LA 4 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(0, 176, 255, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #00B0FF; margin: 0 0 8px 0; font-size: 17px;">Q4: Explore the significance of the Garoghlanian tribe's 'crazy streak'. How does Saroyan celebrate eccentricity in immigrant life?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #00B0FF;">Introduction:</b> The 'crazy streak' is an essential cultural motif in Saroyan's depiction of the Armenian diaspora, symbolizing an unyielding spiritual vitality that defies poverty and displacement.<br/><br/>
-        <b style="color: #00B0FF;">Core Thematic Analysis:</b> In conventional society, poverty often leads to despair or crime. However, the Garoghlanian tribe preserves its humanity and joy through eccentric individuality. Uncle Khosrove's perpetual roaring &mdash; <i>'It is no harm; pay no attention to it!'</i> &mdash; is not mere madness, but a philosophical armor against the profound tragedy of having lost their native homeland. Mourad's wild joyrides and animal whispers are expressions of this same untamed spirit. The tribe recognizes that every generation will produce someone with this capricious spark, accepting it with affectionate pride rather than suppressing it.<br/><br/>
-        <b style="color: #00B0FF;">Concluding Takeaway:</b> Saroyan demonstrates that eccentricity, when rooted in warmth and love, is not a social flaw, but a resilient celebratory defiance against bleak economic and historical realities.
-      </p>
-    </div>
-
-    <!-- LA 5 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(0, 176, 255, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #00B0FF; margin: 0 0 8px 0; font-size: 17px;">Q5: Contrast the personalities of Aram and Mourad. How does their dynamic enrich the narrative?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #00B0FF;">Introduction:</b> Aram and Mourad represent complementary facets of childhood: Aram is the reflective, innocent observer, while Mourad is the daring, charismatic man of action.<br/><br/>
-        <b style="color: #00B0FF;">Core Thematic Analysis:</b> Nine-year-old Aram views the world through a prism of wonder and philosophical inquiry. He is cautious, hesitant, and struggles with physical coordination, as evidenced by his comedic fall in the vineyard. In contrast, thirteen-year-old Mourad is fearless, intuitive, and physically adept, capable of calming spirited stallions and wounded birds. While Aram rationalizes their actions to soothe his conscience, Mourad lives entirely in the present moment. Yet, they share an unbreakable bond founded on mutual affection, tribal loyalty, and a shared reverence for equine beauty. Mourad guides Aram into adventure, while Aram's narration immortalizes Mourad's magnetic spirit.<br/><br/>
-        <b style="color: #00B0FF;">Concluding Takeaway:</b> The interplay between Aram's introspective sensitivity and Mourad's bold spontaneity infuses the story with humor, warmth, and enduring psychological authenticity.
-      </p>
-    </div>
-  </div>
-
-  <!-- SECTION D: NCERT OFFICIAL TEXTBOOK EXERCISE SOLUTIONS -->
-  <h2 style="color: #00B0FF; font-weight: bold; border-bottom: 2px solid #00B0FF; padding-bottom: 6px; margin-top: 30px;">Section D: NCERT Official Textbook Exercise Solutions (Reading with Insight)</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 15px;">
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 6px 0; font-size: 16px;">Q1: You will probably agree that this story does not have breathless adventure and exciting action. Then what in your opinion makes it interesting?</h3>
-      <p style="margin: 0;"><b>Answer:</b> The enduring charm of the story lies in its poignant psychological depth, tender nostalgia, subtle humor, and evocative pastoral atmosphere rather than pulse-pounding thrills. Saroyan captures the golden innocence of childhood when life feels magnificent and mysterious. The quirky eccentricities of Uncle Khosrove &mdash; roaring his indifferent motto even as his house burns &mdash; provide delightful comedic relief. Furthermore, the moral tension between the boys' overwhelming love for horse-riding and their sacred family legacy of eleven centuries of honesty engages the reader's deepest ethical sensibilities. The graceful encounter with John Byro and the ultimate triumph of honor over temptation leave a warm, uplifting impact on the reader's heart.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 6px 0; font-size: 16px;">Q2: Did the boys return the horse because they were conscience-stricken or because they were afraid?</h3>
-      <p style="margin: 0;"><b>Answer:</b> The boys returned the horse purely out of a deep conscience and reverence for their family honor, not out of fear. There was no threat of physical punishment or exposure, because John Byro made no accusation, offered no threats, and did not inform their parents. In fact, Byro deliberately gave them an honorable way out by declaring that the horse was merely the 'twin' of his stolen beast, affirming his total trust in their parents' honesty. It was precisely this immense trust and magnanimity that pricked their conscience. They realized that keeping the horse any longer would make them genuine thieves, shattering eleven centuries of unblemished tribal integrity. Hence, their decision was a noble, voluntary act of moral awakening.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 6px 0; font-size: 16px;">Q3: 'One day back there in the good old days...' Did the boys have something in common with Uncle Khosrove?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Yes, Mourad in particular was the direct spiritual heir to Uncle Khosrove's famous 'crazy streak'. The Garoghlanian tribe believed that spiritual temperament was erratic and did not necessarily pass from physical father to son. Uncle Khosrove was an enormous, impatient man with a furious temper who roared at everyone to pay no attention to loss. Mourad shared this same untamed passion, reckless eccentricity, and disregard for conventional rules. While Mourad did not roar violently at people, he displayed the same manic intensity &mdash; roaring in song while galloping at dawn, fearlessly taking an expensive horse for joyrides, and asserting his mysterious 'way' with all living creatures.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00B0FF; margin: 0 0 6px 0; font-size: 16px;">Q4: What impression do you form of the Garoghlanian tribe from this story?</h3>
-      <p style="margin: 0;"><b>Answer:</b> The Garoghlanian tribe emerges as a remarkable, deeply romanticized Armenian community that commands immense respect. Despite living in comical, grinding poverty where survival itself is a daily mystery, they never compromise their moral dignity. For over eleven centuries, their tribe has been celebrated for uncompromising honesty and pride. They place honor, truth, and the distinction between right and wrong above all material wealth. Moreover, they possess a rich cultural tolerance for individuality, affectionately embracing their members' 'crazy streaks'. Their deep spiritual resilience, strong family bonds, and innate harmony with nature make them an extraordinary exemplar of human integrity.</p>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 3: INTERACTIVE MCQS                           */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngS1Mcqs = [
-  {
-    "id": "c11-eng-s1-m1",
-    "question": "Who is the narrator of the story 'The Summer of the Beautiful White Horse'?",
-    "options": [
-      "A):   Aram",
-      "B):   Mourad",
-      "C):   John Byro",
-      "D):   Uncle Khosrove"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Nine-year-old Aram is the first-person narrator who recounts this nostalgic childhood experience."
+import { ChapterContent } from "../types";
+
+export const c11EngS1: ChapterContent = {
+  "id": "c11-eng-s1",
+  "number": 1,
+  "title": "The Summer of the Beautiful White Horse",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 176, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00B0FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00B0FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B3E5FC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #B3E5FC; font-weight: 700; }\n  .hl { color: #00B0FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #00B0FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #00B0FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(0, 176, 255, 0.10); border: 1.5px dashed #00B0FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #00B0FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(0, 176, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(0, 176, 255, 0.18); border: 1px solid #00B0FF; color: #B3E5FC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(0, 176, 255, 0.2); color: #B3E5FC; }\n  .q-card .q-text, .q-card .sub-q { color: #00B0FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(0, 176, 255, 0.35) !important; } .q-card .q-title { color: #00B0FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #B3E5FC !important; } .q-card .sol-box { border-left-color: #00B0FF !important; } .q-card .ext { background: rgba(0, 176, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Title</td><td>The Summer of the Beautiful White Horse</td></tr><tr><td style=\"white-space:nowrap\">Author</td><td>William Saroyan (1908–1981)</td></tr><tr><td style=\"white-space:nowrap\">Book</td><td>Snapshots (Supplementary Reader)</td></tr><tr><td style=\"white-space:nowrap\">Genre</td><td>Short story of childhood</td></tr><tr><td style=\"white-space:nowrap\">Narrator</td><td>Aram, nine years old</td></tr><tr><td style=\"white-space:nowrap\">Main characters</td><td>Aram, Mourad, Uncle Khosrove, John Byro</td></tr><tr><td style=\"white-space:nowrap\">Setting</td><td>The farming country of California, where Armenian families had settled</td></tr><tr><td style=\"white-space:nowrap\">Central idea</td><td>Trust and family honour can guide the conscience better than fear</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Key Ideas at a Glance</div><div class=\"sol-step\"><div class=\"sec\">(a) Genre and form</div><div class=\"rev\">It is a <b>nostalgic short story</b>. A grown-up man remembers the summer when he was nine. The mood is warm, funny and tender.</div><div class=\"sec\">(b) Central conflict</div><div class=\"rev\">The boys <b>love riding</b>, but their tribe is famous for <b>honesty</b>. Can they enjoy a stolen horse and still be Garoghlanians?</div><div class=\"sec\">(c) The crazy streak</div><div class=\"rev\">In every generation of the tribe there is someone wild and unusual. This “<b>crazy streak</b>” is not madness. It is a free and joyful spirit.</div><div class=\"sec\">(d) Key symbols</div><div class=\"rev\">The <b>white horse</b> stands for beauty, freedom and desire, <b>Uncle Khosrove’s roar</b> for the pain of a lost homeland, and the <b>robin</b> for Mourad’s kindness to living things.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. About the Author</div><div class=\"sol-step\"><div class=\"rev\"><b>William Saroyan</b> (1908–1981) was an American writer of <b>Armenian</b> parents. He was born in <b>Fresno, California</b>. His father died early, and he spent some years in an orphanage and did small jobs. Yet his writing is full of hope and humour.</div><div class=\"rev\">His book <i>The Daring Young Man on the Flying Trapeze</i> (1934) made him famous. He was given the <b>Pulitzer Prize</b> in 1940 for the play <i>The Time of Your Life</i> but refused it. He won an <b>Academy Award</b> for <i>The Human Comedy</i>.</div><div class=\"rev\">This story is from <b><i>My Name Is Aram</i></b>. The Garoghlanian tribe is drawn from his memories of his own people.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. The Meaning of the Title</div><div class=\"sol-step\"><div class=\"rev\">“<b>Summer</b>” tells us that the event lasted for one season. Summer is also the time of holidays, light and joy, like childhood itself. “<b>The beautiful white horse</b>” is the dream that came true for a short time. The title sounds like a fairy tale, and the story has the glow of a happy memory.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Themes Explained</div><div class=\"sol-step\"><div class=\"sec\">(i) Poverty and honesty</div><div class=\"rev\">The Garoghlanians are poor in money but rich in character. They are “proud first, honest next”. They believe in <b>right and wrong</b>.</div><div class=\"sec\">(ii) A child’s reasoning</div><div class=\"rev\">Aram argues that taking a horse for a ride is not the same as stealing money. It would be stealing only if they <b>sold</b> it. This is how children often excuse what they want to do.</div><div class=\"sec\">(iii) The inheritance of spirit</div><div class=\"rev\">Mourad is the son of practical Zorab but has the spirit of wild Uncle Khosrove. A man may be the father of his son’s flesh and not of his <b>spirit</b>.</div><div class=\"sec\">(iv) The power of trust</div><div class=\"rev\">John Byro does not accuse. He <b>trusts</b>. His trust awakens the boys’ conscience, which anger could not have done.</div><div class=\"sec\">(v) Love of nature and animals</div><div class=\"rev\">Mourad has “a way” with horses, dogs and birds. He wins them by love, not by force.</div><div class=\"sec\">(vi) Loss of homeland</div><div class=\"rev\">Behind Khosrove’s comic roar there is sorrow. The Armenians have <b>lost their country</b>, so other losses look small to him.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Summary of the Story</div><div class=\"sol-step\"><div class=\"sec\">(a) The tap on the window</div><div class=\"rev\">Aram, nine, is woken up at <b>four in the morning</b>. His cousin <b>Mourad</b>, thirteen, whom everybody except Aram thinks crazy, is sitting on a <b>beautiful white horse</b> and invites him to ride. Aram cannot believe his eyes.</div><div class=\"sec\">(b) Poor but honest</div><div class=\"rev\">Aram knows that the tribe is very poor. They could not have <b>bought</b> a horse. And for <b>eleven centuries</b> the Garoghlanians have been famous for honesty, so they could not have <b>stolen</b> one. Yet the horse is there. He decides that taking a horse for a ride is not stealing unless they try to sell it.</div><div class=\"sec\">(c) The ride</div><div class=\"rev\">They ride out into the country. Mourad sings, or rather <b>roars</b>. Then he rides alone. The horse runs over a field of dry grass, leaps across an <b>irrigation ditch</b> and comes back dripping wet.</div><div class=\"sec\">(d) Aram’s fall</div><div class=\"rev\">When Aram rides alone, the horse will not obey. It runs into <b>Dikran Halabian’s vineyard</b>, leaps over <b>seven vines</b> and throws him. It takes them half an hour to find it.</div><div class=\"sec\">(e) The hiding place</div><div class=\"rev\">They hide the horse in the barn of a deserted vineyard that once belonged to a farmer named <b>Fetvajian</b>. There are oats and dry alfalfa in the barn. Aram understands that Mourad has been riding the horse for some time.</div><div class=\"sec\">(f) Uncle Khosrove and John Byro</div><div class=\"rev\"><b>Uncle Khosrove</b> comes to Aram’s house. He is a huge man with the largest moustache in the valley, and he stops all talk by roaring, “<b>It is no harm; pay no attention to it.</b>” He had said so even when his own house was on fire. Then the farmer <b>John Byro</b>, an Assyrian who has learnt Armenian, comes and says that his white horse, which cost him <b>sixty dollars</b>, was stolen last month. His surrey is useless, and he has to walk, though his leg gives him pain. Khosrove roars at him, and he goes away in anger.</div><div class=\"sec\">(g) The robin</div><div class=\"rev\">Aram runs to Mourad, who is under a peach tree, trying to <b>repair the hurt wing of a young robin</b>. Aram wants to keep the horse till he learns to ride. Mourad is angry at the idea of stealing. The horse <b>must go back to its true owner</b>, but they keep it a little longer.</div><div class=\"sec\">(h) The meeting on the road</div><div class=\"rev\">One morning they meet <b>John Byro</b> while taking the horse back to the barn. Mourad says, “I have a way with farmers.” Byro looks at the horse, and into its mouth. It is the same, <b>tooth for tooth</b>. But he says that it must be the twin of his horse, because their family is famous for honesty: a suspicious man would believe his eyes instead of his <b>heart</b>.</div><div class=\"sec\">(i) The return</div><div class=\"rev\">Early next morning the boys take the horse to Byro’s barn. Mourad puts his arms round it, presses his nose against its nose, pats it, and they go away. That afternoon Byro comes in his surrey and shows Aram’s mother the horse. It is <b>stronger than ever and better-tempered too</b>. Khosrove roars, “Quiet, man, quiet. Your horse has been returned. Pay no attention to it.”</div><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 192\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"192\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#00B0FF\" text-anchor=\"middle\" font-weight=\"700\">Father by blood, father by spirit</text><rect x=\"20\" y=\"40\" width=\"120\" height=\"46\" rx=\"8\" fill=\"none\" stroke=\"#FFB74D\" stroke-width=\"1.6\"/><text x=\"80\" y=\"60\" font-size=\"12\" fill=\"#FFB74D\" text-anchor=\"middle\" font-weight=\"700\">Zorab</text><text x=\"80\" y=\"76\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">father, practical</text><rect x=\"180\" y=\"40\" width=\"120\" height=\"46\" rx=\"8\" fill=\"none\" stroke=\"#81C784\" stroke-width=\"1.6\"/><text x=\"240\" y=\"60\" font-size=\"12\" fill=\"#81C784\" text-anchor=\"middle\" font-weight=\"700\">Uncle Khosrove</text><text x=\"240\" y=\"76\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">crazy streak</text><rect x=\"100\" y=\"132\" width=\"120\" height=\"46\" rx=\"8\" fill=\"none\" stroke=\"#4FC3F7\" stroke-width=\"1.6\"/><text x=\"160\" y=\"152\" font-size=\"12\" fill=\"#4FC3F7\" text-anchor=\"middle\" font-weight=\"700\">Mourad</text><text x=\"160\" y=\"168\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">free and wild spirit</text><path d=\"M80 86 L140 132\" stroke=\"#FFB74D\" stroke-width=\"1.8\"/><path d=\"M240 86 L180 132\" stroke=\"#81C784\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><text x=\"84\" y=\"116\" font-size=\"10.5\" fill=\"#FFCC80\" text-anchor=\"middle\">body</text><text x=\"240\" y=\"116\" font-size=\"10.5\" fill=\"#A5D6A7\" text-anchor=\"middle\">spirit</text></svg></div><div class=\"diagram-caption\">The tribe believed that spirit does not always pass from father to son.</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Character Sketches</div><div class=\"sol-step\"><div class=\"sec\">1. Aram</div><div class=\"pt\"><span class=\"lbl\">Innocent and dreamy:</span> To him the world is full of magnificence, and life is a delightful and mysterious dream.</div><div class=\"pt\"><span class=\"lbl\">Thoughtful:</span> He worries about right and wrong and tries to find a reason that will quiet his conscience.</div><div class=\"pt\"><span class=\"lbl\">Eager to learn:</span> He wants very much to ride, though he is not yet good at it.</div><div class=\"sec\">2. Mourad</div><div class=\"pt\"><span class=\"lbl\">Free-spirited:</span> He enjoys being alive more than anyone Aram has known. He sings wildly and fears nothing.</div><div class=\"pt\"><span class=\"lbl\">Kind to animals:</span> He tames the horse, calms the dogs and heals the robin.</div><div class=\"pt\"><span class=\"lbl\">Honourable:</span> He takes the horse for joy, but never means to steal it. At last he gives it back with love.</div><div class=\"sec\">3. Uncle Khosrove</div><div class=\"pt\"><span class=\"lbl\">Loud and impatient:</span> He roars at everyone and will not listen.</div><div class=\"pt\"><span class=\"lbl\">Sad within:</span> He has lost his homeland. After such a loss, no other loss seems important.</div><div class=\"sec\">4. John Byro</div><div class=\"pt\"><span class=\"lbl\">Lonely but gentle:</span> He learnt Armenian because he was lonely.</div><div class=\"pt\"><span class=\"lbl\">Wise and trusting:</span> He knows the horse is his, yet he does not accuse the boys. His kindness wins back the horse.</div><div class=\"sec\">5. Zorab</div><div class=\"pt\"><span class=\"lbl\">Practical:</span> Mourad’s father is a sensible man. He is the opposite of his son, and he shows that spirit does not follow blood.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Aram and Mourad Compared</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Aram</th><th>Mourad</th></tr><tr><td style=\"white-space:nowrap\">Age</td><td>Nine</td><td>Thirteen</td></tr><tr><td style=\"white-space:nowrap\">Nature</td><td>Quiet, thinks a lot</td><td>Bold, acts at once</td></tr><tr><td style=\"white-space:nowrap\">Riding</td><td>Falls off</td><td>Rides like a master</td></tr><tr><td style=\"white-space:nowrap\">Animals</td><td>Loves them</td><td>Has “a way” with them</td></tr><tr><td style=\"white-space:nowrap\">Morals</td><td>Finds excuses</td><td>Says the horse must go back</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. Literary Devices</div><div class=\"sol-step\"><div class=\"sec\">Dramatic irony</div><div class=\"rev\">Byro says that the horse is the <i>twin</i> of his own. We and the boys know that it is <b>his</b> horse, and perhaps he knows it too.</div><div class=\"sec\">Symbolism</div><div class=\"rev\" style=\"text-align:left!important\">The <b>white horse</b> is freedom and beauty. The healed <b>robin</b> is kindness.</div><div class=\"sec\">Situational irony</div><div class=\"rev\">A stolen thing is usually harmed. Here the horse comes back <b>stronger and better-tempered</b>.</div><div class=\"sec\">Hyperbole and humour</div><div class=\"rev\">Khosrove says “It is no harm” even when <b>his house is on fire</b>. The exaggeration makes us laugh.</div><div class=\"sec\">Contrast (foil)</div><div class=\"rev\">Practical <b>Zorab</b> is set against wild <b>Mourad</b> and <b>Khosrove</b>; loud Khosrove against gentle <b>Byro</b>.</div><div class=\"sec\">Nostalgia</div><div class=\"rev\"><i>“One day back there in the good old days when I was nine”</i>: the opening sets the mood of a sweet memory.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Style</div><div class=\"sol-step\"><div class=\"pt\"><b>First-person narration</b> by a child, remembered by an adult.</div><div class=\"pt\"><b>Simple words and short talk</b>, as in real family life.</div><div class=\"pt\"><b>Humour and sadness</b> are mixed.</div><div class=\"pt\"><b>Pictures of nature</b> at dawn give freshness.</div><div class=\"pt\"><b>The moral</b> is shown through action and never preached.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Critical Notes</div><div class=\"sol-step\"><div class=\"sec\">(a) Was it really stealing?</div><div class=\"rev\">In the eyes of the law it was, because they took the horse without the owner’s leave. In Aram’s mind it was not, because they wanted only joy and no money. The author does not preach. He lets the boys find the right answer themselves, and this is the moral growth shown in the story.</div><div class=\"sec\">(b) Did John Byro know?</div><div class=\"rev\">He looked at the horse’s teeth, which are the surest way to know a horse. So he almost certainly knew. He called it the “twin” to give the boys a chance to correct their mistake with honour.</div><div class=\"sec\">(c) Why Khosrove is funny and tragic</div><div class=\"rev\">He uses one sentence for all occasions, and this makes us laugh. But a man who has lost his home and country may feel that nothing else can hurt him. Laughter and tears lie close together in this story.</div><div class=\"sec\">(d) The Armenian background</div><div class=\"rev\">Many Armenians left their land because of war and cruelty and settled in America. The families in the story keep their <b>language, pride and customs</b> in a new country.</div><div class=\"sec\">(e) The change in the boys</div><div class=\"rev\">At the beginning they think only of riding. At the end they think of a farmer’s need and of their family’s name. The return of the horse is their first step towards <b>growing up</b>.</div><div class=\"sec\">(f) The ending</div><div class=\"rev\">Khosrove’s last roar repeats the first one. The world goes on as before, but we and the boys have learnt something. The repeated joke gives the story a happy close.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Key Lines Explained</div><div class=\"sol-step\"><div class=\"sec\">“proud first, honest next”</div><div class=\"rev\">The order is meaningful. Their honesty comes from pride in their family name. They would not do anything to lower it.</div><div class=\"sec\">“A man could be the father of his son’s flesh”</div><div class=\"rev\">Children may be quite different from their parents. The mind and heart have a family tree of their own.</div><div class=\"sec\">“It is no harm; pay no attention to it”</div><div class=\"rev\">It is funny because he says it at the wrong time. It is sad because the greatest harm, the loss of homeland, has already happened to him.</div><div class=\"sec\">“A suspicious man would believe his eyes instead of his heart”</div><div class=\"rev\">This is the <b>turning point</b>. Byro chooses trust. The boys cannot bear to be trusted and still be wrong.</div><div class=\"sec\">“I have a way with farmers”</div><div class=\"rev\">Mourad believes that he has managed Byro. In fact, it is Byro who, by his goodness, has won over the boys.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 12. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">magnificence</td><td>great beauty and splendour</td></tr><tr><td style=\"white-space:nowrap\">capricious</td><td>changing without reason</td></tr><tr><td style=\"white-space:nowrap\">vagrant</td><td>wandering, not fixed</td></tr><tr><td style=\"white-space:nowrap\">streak</td><td>a special quality in a person’s nature</td></tr><tr><td style=\"white-space:nowrap\">pious</td><td>deeply religious</td></tr><tr><td style=\"white-space:nowrap\">surrey</td><td>a light four-wheeled horse carriage</td></tr><tr><td style=\"white-space:nowrap\">irrigation ditch</td><td>a channel that brings water to fields</td></tr><tr><td style=\"white-space:nowrap\">alfalfa</td><td>a plant grown as food for cattle and horses</td></tr><tr><td style=\"white-space:nowrap\">vineyard</td><td>a field where grapes are grown</td></tr><tr><td style=\"white-space:nowrap\">poverty-stricken</td><td>very poor</td></tr><tr><td style=\"white-space:nowrap\">enormous</td><td>very large</td></tr><tr><td style=\"white-space:nowrap\">furious</td><td>very angry</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 13. Story Milestones</div><div class=\"sol-step\"><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 356\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"356\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#00B0FF\" text-anchor=\"middle\" font-weight=\"700\">The White Horse</text><text x=\"160\" y=\"38\" font-size=\"11\" fill=\"#CBD5E1\" text-anchor=\"middle\">From a tap on the window to the return</text><rect x=\"14\" y=\"50\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"70\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">4 a.m.: Mourad comes</text><text x=\"160\" y=\"86\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">on a white horse</text><line x1=\"160\" y1=\"98\" x2=\"160\" y2=\"105\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 111 L164 104 L156 104 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"112\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"132\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">The ride; Aram is thrown</text><text x=\"160\" y=\"148\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">into the vineyard</text><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"167\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 173 L164 166 L156 166 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"174\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"194\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Horse hidden in Fetvajian’s barn;</text><text x=\"160\" y=\"210\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Byro complains, Khosrove roars</text><line x1=\"160\" y1=\"222\" x2=\"160\" y2=\"229\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 235 L164 228 L156 228 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"236\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"256\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Byro meets the boys and trusts</text><text x=\"160\" y=\"272\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">his heart, not his eyes</text><line x1=\"160\" y1=\"284\" x2=\"160\" y2=\"291\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 297 L164 290 L156 290 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"298\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"318\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Conscience wakes:</text><text x=\"160\" y=\"334\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">the horse is returned</text></svg></div><div class=\"diagram-caption\">The story in five steps</div></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c11-eng-s1-ext": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 176, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00B0FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00B0FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B3E5FC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #B3E5FC; font-weight: 700; }\n  .hl { color: #00B0FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #00B0FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #00B0FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(0, 176, 255, 0.10); border: 1.5px dashed #00B0FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #00B0FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(0, 176, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(0, 176, 255, 0.18); border: 1px solid #00B0FF; color: #B3E5FC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(0, 176, 255, 0.2); color: #B3E5FC; }\n  .q-card .q-text, .q-card .sub-q { color: #00B0FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(0, 176, 255, 0.35) !important; } .q-card .q-title { color: #00B0FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #B3E5FC !important; } .q-card .sol-box { border-left-color: #00B0FF !important; } .q-card .ext { background: rgba(0, 176, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Extract-Based Questions (1 Mark Each)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 1</div>\n    <div class=\"ext\">“One day back there in the good old days when I was nine and the world was full of every imaginable kind of magnificence, and life was still a delightful and mysterious dream, my cousin Mourad, who was considered crazy by everybody who knew him except me, came to my house at four in the morning and woke me up tapping on the window of my room.”</div>\n    <div class=\"sub-q\">Q1 (i): What was the age of the narrator, Aram, when this event took place?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He was <b>nine</b> years old.</div></div></div>\n    <div class=\"sub-q\">Q1 (ii): Why was Mourad considered ‘crazy’ by everybody who knew him?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">He was wild, unusual and free-spirited. People thought he had the crazy streak of the family.</div></div></div>\n    <div class=\"sub-q\">Q1 (iii): What time did Mourad visit Aram, and how did he wake him?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">He came at <b>four in the morning</b> and woke Aram by tapping on the window of his room.</div></div></div>\n    <div class=\"sub-q\">Q1 (iv): Identify the mood established by the opening words of the extract.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">A mood of <b>nostalgia</b>, a sweet memory of childhood and its wonder.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 2</div>\n    <div class=\"ext\">“We were poor. We had no money. Our whole tribe was poverty-stricken. Every branch of the Garoghlanian family was living in the most amazing and comical poverty in the world. Nobody could understand where we ever got money enough to keep us with food in our bellies, not even the old men of the family. Most important of all, though, we were famous for our honesty.”</div>\n    <div class=\"sub-q\">Q2 (i): Why does the narrator describe their poverty as ‘comical’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">They had no money, yet they somehow managed to eat. Nobody could understand how, and this seemed funny.</div></div></div>\n    <div class=\"sub-q\">Q2 (ii): For what supreme virtue was the Garoghlanian tribe world-renowned?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">For their <b>honesty</b>.</div></div></div>\n    <div class=\"sub-q\">Q2 (iii): What did the tribe believe in before everything else?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">They believed in right and wrong. They were proud first and honest next.</div></div></div>\n    <div class=\"sub-q\">Q2 (iv): What logical paradox did the sight of the horse present to Aram?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">They were too poor to buy a horse and too honest to steal one. Yet the horse was there.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 3</div>\n    <div class=\"ext\">“A man could be the father of his son’s flesh, but that did not mean that he was also the father of his spirit. The distribution of the various kinds of spirit of our tribe had been from the beginning capricious and vagrant.”</div>\n    <div class=\"sub-q\">Q3 (i): Who was Mourad’s biological father, and what was his temperament?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">His father was <b>Zorab</b>, a practical and sensible man.</div></div></div>\n    <div class=\"sub-q\">Q3 (ii): Whom was Mourad considered to have descended from spiritually?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">From his uncle <b>Khosrove</b>, who had the crazy streak.</div></div></div>\n    <div class=\"sub-q\">Q3 (iii): Explain the meaning of ‘capricious and vagrant’ in this context.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">‘Capricious’ means changing without reason and ‘vagrant’ means wandering. The spirit of the tribe did not pass in any fixed way.</div></div></div>\n    <div class=\"sub-q\">Q3 (iv): What philosophical belief of the tribe is reflected in this passage?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">They believed that a man’s spirit does not always come from his father. It may come from someone else in the family.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 4</div>\n    <div class=\"ext\">“The farmer looked into the mouth of the horse. Tooth for tooth, he said. I would swear it is my horse if I didn’t know your parents. The fame of your family for honesty is well known to me. Yet the horse is the twin of my horse. A suspicious man would believe his eyes instead of his heart.”</div>\n    <div class=\"sub-q\">Q4 (i): Who was the farmer examining the horse?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He was <b>John Byro</b>, an Assyrian farmer.</div></div></div>\n    <div class=\"sub-q\">Q4 (ii): What conclusion did Byro reach after checking the horse’s teeth?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He found that it was the same as his stolen horse, tooth for tooth.</div></div></div>\n    <div class=\"sub-q\">Q4 (iii): Why did Byro refuse to accuse the boys of theft?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He knew that their family was famous for honesty, and he trusted it.</div></div></div>\n    <div class=\"sub-q\">Q4 (iv): How did Byro’s statement affect the boys’ subsequent actions?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It touched their conscience, and they returned the horse to his barn early the next morning.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-s1-short": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 176, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00B0FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00B0FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B3E5FC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #B3E5FC; font-weight: 700; }\n  .hl { color: #00B0FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #00B0FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #00B0FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(0, 176, 255, 0.10); border: 1.5px dashed #00B0FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #00B0FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(0, 176, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(0, 176, 255, 0.18); border: 1px solid #00B0FF; color: #B3E5FC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(0, 176, 255, 0.2); color: #B3E5FC; }\n  .q-card .q-text, .q-card .sub-q { color: #00B0FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(0, 176, 255, 0.35) !important; } .q-card .q-title { color: #00B0FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #B3E5FC !important; } .q-card .sol-box { border-left-color: #00B0FF !important; } .q-card .ext { background: rgba(0, 176, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Short Answer Questions (3 Marks, 40–50 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">How did Aram react when he first saw Mourad with the beautiful white horse?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Aram was filled with <b>wonder and joy</b>. He rubbed his eyes to make sure that he was not dreaming. He wanted very much to ride the horse. But he was puzzled, because his family was too poor to buy a horse and too honest to steal one.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">What were the defining hallmarks of the Garoghlanian tribe?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The Garoghlanian tribe was very <b>poor</b>, but it had been famous for its <b>honesty</b> for eleven centuries. Its people were proud first and honest next. They believed in right and wrong. None of them would take advantage of anybody in the world, let alone steal.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">How did Aram rationalize that Mourad’s taking of the horse was not ‘stealing’?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Aram thought that stealing a horse <b>for a ride</b> was not the same as stealing something else, such as money. The boys were crazy about horses. It would become stealing only if they offered to <b>sell</b> the horse, and they would never do that.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">Describe Uncle Khosrove’s eccentric behaviour with a suitable example.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Uncle Khosrove was a furious and impatient man. He stopped everyone by roaring, “<b>It is no harm; pay no attention to it.</b>” Once, at the barber’s, his son told him that their house was on fire. He roared the same words and would not get up.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">How did Mourad’s solo ride differ from Aram’s solo ride?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">When <b>Mourad</b> rode alone, the horse ran over the field, leapt across the irrigation ditch and came back at his will. When <b>Aram</b> rode, the horse did not obey. It ran into a vineyard, leapt over seven vines, threw him down and ran away.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q6.</div>\n    <div class=\"q-text\">Where did the boys hide the horse, and how was it cared for?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">They hid the horse in the barn of a <b>deserted vineyard</b>, which had once belonged to a farmer named Fetvajian. There were <b>oats and dry alfalfa</b> in the barn. Mourad looked after the horse with love, and so it became stronger and better-tempered.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q7.</div>\n    <div class=\"q-text\">Why was John Byro so distressed during his visit to Aram’s house?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">John Byro’s <b>white horse</b> had been stolen the month before. It had cost him sixty dollars. Without it his surrey was of no use. He had to walk ten miles to the house, and his leg gave him pain. So he was very sad and troubled.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q8.</div>\n    <div class=\"q-text\">How did Uncle Khosrove react to John Byro’s complaint about his stolen horse?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Khosrove roared that it was no harm. What was the loss of a horse, he asked, when they had all <b>lost their homeland</b>? Why cry over it? He told Byro to pay no attention. Byro felt insulted and went away, slamming the screen door.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q9.</div>\n    <div class=\"q-text\">What does Mourad’s interaction with the injured robin reveal about his personality?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Mourad was trying to <b>mend the hurt wing</b> of a young robin and was talking to it softly. This shows that he was kind and patient. His craziness was never cruel. He loved all living things and had a special way with them.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q10.</div>\n    <div class=\"q-text\">Why did Aram ask Mourad to keep the horse for at least six months?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Aram loved horses, but he <b>could not ride well</b>. The horse had thrown him down, and he needed time to learn. So he wanted to keep it longer. Mourad agreed to wait, but made it clear that the horse must go back to its owner.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q11.</div>\n    <div class=\"q-text\">How did John Byro behave when he encountered the boys walking his stolen horse?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Byro was polite. He looked at the horse carefully, and even into its <b>mouth</b>. He found it exactly like his own. But he did not accuse the boys. He said that he knew of their family’s honesty, and so it must be the twin of his horse.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q12.</div>\n    <div class=\"q-text\">What changes did John Byro notice in the horse after it was returned?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">John Byro found that his horse was <b>stronger than ever</b>. It was also <b>better-tempered</b> than before. He was surprised and happy, and thanked God. The change was due to the love, good food and exercise that the boys had given it.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-s1-long": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 176, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00B0FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00B0FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B3E5FC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #B3E5FC; font-weight: 700; }\n  .hl { color: #00B0FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #00B0FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #00B0FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(0, 176, 255, 0.10); border: 1.5px dashed #00B0FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #00B0FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(0, 176, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(0, 176, 255, 0.18); border: 1px solid #00B0FF; color: #B3E5FC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(0, 176, 255, 0.2); color: #B3E5FC; }\n  .q-card .q-text, .q-card .sub-q { color: #00B0FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(0, 176, 255, 0.35) !important; } .q-card .q-title { color: #00B0FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #B3E5FC !important; } .q-card .sol-box { border-left-color: #00B0FF !important; } .q-card .ext { background: rgba(0, 176, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Long Answer Questions (5–6 Marks, 120–150 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Analyse the moral conflict faced by Aram and Mourad regarding the horse. How do they reconcile passion with integrity?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The story is about a conflict between a great love and a great tradition.</div><div class=\"pt\"><b>Their passion:</b> Aram and Mourad are crazy about horses. When Mourad gets a beautiful white horse, they cannot resist riding it.</div><div class=\"pt\"><b>Their tradition:</b> Their tribe has been famous for honesty for eleven centuries. No Garoghlanian could be a thief.</div><div class=\"pt\"><b>The excuse:</b> Aram tells himself that taking a horse for a ride is not stealing. It would be stealing only if they sold it. So they enjoy it secretly.</div><div class=\"pt\"><b>The awakening:</b> John Byro recognises the horse but says that he trusts the honesty of their family. His trust touches their conscience.</div><div class=\"rev\"><b>Conclusion:</b> They return the horse the next morning of their own will. Thus they enjoy their dream but do not give up their honour. The story shows that trust awakens goodness better than fear.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Draw a detailed character sketch of Mourad. Why is he regarded as the natural heir to Uncle Khosrove’s ‘crazy streak’?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Mourad, Aram’s thirteen-year-old cousin, is the most lively character in the story.</div><div class=\"pt\"><b>Crazy streak:</b> Everybody thinks that he is crazy. He gets up at four, rides wildly and roars songs to the sky. His father Zorab is practical, but Mourad has the spirit of Uncle Khosrove. The tribe believes that spirit does not always come from the father.</div><div class=\"pt\"><b>Love of life:</b> He enjoys being alive more than anyone else.</div><div class=\"pt\"><b>Way with animals:</b> He can control horses, calm dogs and heal a robin. He does it by love.</div><div class=\"pt\"><b>Sense of honour:</b> He will not hear of stealing. He says that the horse must go back to its true owner, and he keeps his word.</div><div class=\"rev\"><b>Conclusion:</b> He is the natural heir of Khosrove, but he is gentler. His craziness is only another name for freedom, joy and love of nature.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Discuss the role and character of John Byro. How does his gentle wisdom resolve the crisis of the stolen horse?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> John Byro is a lonely Assyrian farmer who has learnt to speak Armenian.</div><div class=\"pt\"><b>His loss:</b> His white horse, which cost sixty dollars, is stolen. His surrey is useless, and he has to walk with a painful leg. When he complains, Khosrove only roars at him.</div><div class=\"pt\"><b>His politeness:</b> He meets the boys with his own horse. He looks into its mouth and finds it the same, tooth for tooth.</div><div class=\"pt\"><b>His wisdom:</b> He does not accuse or threaten them. He says that the horse is the twin of his own, because their family is known for honesty. A suspicious man would believe his eyes instead of his heart.</div><div class=\"pt\"><b>The result:</b> His trust makes the boys ashamed, and they return the horse.</div><div class=\"rev\"><b>Conclusion:</b> By trusting them he saves the boys from disgrace and gets back his horse in better condition. He proves that kindness is a better teacher than punishment.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">Explore the significance of the Garoghlanian tribe’s ‘crazy streak’. How does Saroyan celebrate eccentricity in immigrant life?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Every generation of the Garoghlanian family has someone with a “crazy streak”. It gives the story its charm.</div><div class=\"pt\"><b>Uncle Khosrove:</b> He roars, “It is no harm; pay no attention to it”, even when his house is on fire. He is funny, but there is sorrow behind his roar. He has lost his homeland, and so other losses mean nothing.</div><div class=\"pt\"><b>Mourad:</b> He rides a horse at dawn, sings loudly and talks to birds. His craziness is full of joy and kindness.</div><div class=\"pt\"><b>The family’s attitude:</b> Nobody tries to change them. The tribe accepts them with love and humour.</div><div class=\"pt\"><b>Life of immigrants:</b> These people are poor and live far from their own land. Their unusual ways keep their spirit alive.</div><div class=\"rev\"><b>Conclusion:</b> Saroyan shows that being different is not a fault. When it is joined with love and honesty, it gives colour and strength to life.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">Contrast the personalities of Aram and Mourad. How does their dynamic enrich the narrative?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Aram and Mourad are cousins and close friends, but they are very different.</div><div class=\"pt\"><b>Age and nature:</b> Aram is nine, quiet and thoughtful. Mourad is thirteen, bold and quick to act.</div><div class=\"pt\"><b>Skill:</b> Mourad rides like a master, and the horse obeys him. Aram is thrown into the vineyard.</div><div class=\"pt\"><b>Thinking:</b> Aram worries about right and wrong and finds excuses. Mourad does not argue much, but he knows that the horse must be returned.</div><div class=\"pt\"><b>Common ground:</b> Both love horses, both are proud of their family, and both feel the touch of Byro’s trust.</div><div class=\"rev\"><b>Conclusion:</b> Their friendship makes the story rich. Mourad brings adventure, and Aram gives it meaning by watching, wondering and telling the story. Without Mourad nothing would happen, and without Aram we would never know the beauty of that summer.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-s1-ncert": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 176, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00B0FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00B0FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B3E5FC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #B3E5FC; font-weight: 700; }\n  .hl { color: #00B0FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #00B0FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #00B0FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(0, 176, 255, 0.10); border: 1.5px dashed #00B0FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #00B0FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(0, 176, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(0, 176, 255, 0.18); border: 1px solid #00B0FF; color: #B3E5FC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(0, 176, 255, 0.2); color: #B3E5FC; }\n  .q-card .q-text, .q-card .sub-q { color: #00B0FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(0, 176, 255, 0.35) !important; } .q-card .q-title { color: #00B0FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #B3E5FC !important; } .q-card .sol-box { border-left-color: #00B0FF !important; } .q-card .ext { background: rgba(0, 176, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Reading with Insight</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">You will probably agree that this story does not have breathless adventure and exciting action. Then what in your opinion makes it interesting?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The story is interesting because of its <b>characters, humour and truth to childhood</b>. Aram’s wonder, Mourad’s wild spirit and Uncle Khosrove’s roar amuse us. The question whether the boys are stealing keeps up our interest. John Byro’s noble trust and the quiet return of the horse touch our hearts. The fresh mornings of the countryside add beauty.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Did the boys return the horse because they were conscience-stricken or because they were afraid?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The boys returned the horse because they were <b>conscience-stricken</b>, not because they were afraid. Byro did not threaten them or complain to their parents. He said that he trusted their family’s honesty and that the horse must be the twin of his own. This trust touched their hearts. They felt that they must not bring shame to a family that had been honest for eleven centuries.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">‘One day back there in the good old days...’ Did the boys have something in common with Uncle Khosrove?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Yes. <b>Mourad</b> had much in common with Uncle Khosrove. He was considered his natural descendant in spirit, because both had the <b>crazy streak</b>. Both were wild, unusual and careless of what people thought. Khosrove roared at people, and Mourad roared when he sang. But Mourad was kinder and gentler. <b>Aram</b> shared their strong love of life, though he was quiet.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">What impression do you form of the Garoghlanian tribe from this story?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The Garoghlanian tribe leaves a <b>very good impression</b>. Its people are very poor but proud and honest. They have been famous for honesty for eleven centuries and believe in right and wrong. They are loving and tolerant, and accept people with a crazy streak. They have lost their homeland but not their self-respect, humour and joy of life.</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c11-eng-s1-m2",
-    "question": "At what time in the morning did Mourad come to tap on Aram's bedroom window?",
-    "options": [
-      "A):   Six in the morning",
-      "B):   Four in the morning",
-      "C):   Five in the morning",
-      "D):   Three in the morning"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Mourad arrived at daybreak, exactly at four in the morning, when dawn was just breaking."
-  },
-  {
-    "id": "c11-eng-s1-m3",
-    "question": "For how many centuries had the Garoghlanian tribe been famous for their honesty?",
-    "options": [
-      "A):   Five centuries",
-      "B):   Seven centuries",
-      "C):   Eleven centuries",
-      "D):   Nine centuries"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The story explicitly states that the Garoghlanian family had been famous for their honesty for eleven centuries."
-  },
-  {
-    "id": "c11-eng-s1-m4",
-    "question": "What was Uncle Khosrove's universal, roaring catchphrase?",
-    "options": [
-      "A):   'Silence, fool, do not speak!'",
-      "B):   'Life is an illusion of the mind!'",
-      "C):   'Everything happens for a purpose!'",
-      "D):   'It is no harm; pay no attention to it!'"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Uncle Khosrove silenced every complaint and crisis by roaring: 'It is no harm; pay no attention to it!'"
-  },
-  {
-    "id": "c11-eng-s1-m5",
-    "question": "What was the biological father's name of Mourad?",
-    "options": [
-      "A):   Dikran",
-      "B):   Khosrove",
-      "C):   Arak",
-      "D):   Zorab"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Mourad's biological father was Zorab, a practical man who was earthly and had no eccentricities."
-  },
-  {
-    "id": "c11-eng-s1-m6",
-    "question": "To which ethnic community did the lonely farmer John Byro belong?",
-    "options": [
-      "A):   Armenian",
-      "B):   Assyrian",
-      "C):   Greek",
-      "D):   Kurdish"
-    ],
-    "correctAnswer": "b",
-    "explanation": "John Byro was an Assyrian farmer who had learned to speak Armenian out of sheer loneliness."
-  },
-  {
-    "id": "c11-eng-s1-m7",
-    "question": "How did John Byro pay for his beautiful white horse?",
-    "options": [
-      "A):   Forty dollars",
-      "B):   Fifty dollars",
-      "C):   Sixty dollars",
-      "D):   One hundred dollars"
-    ],
-    "correctAnswer": "c",
-    "explanation": "John Byro stated to Uncle Khosrove that the stolen horse had cost him sixty dollars."
-  },
-  {
-    "id": "c11-eng-s1-m8",
-    "question": "In whose deserted vineyard barn did the boys conceal the horse?",
-    "options": [
-      "A):   Dikran Halabian's barn",
-      "B):   John Byro's barn",
-      "C):   Uncle Khosrove's stable",
-      "D):   Farmer Fetvajian's barn"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The boys hid the horse in the barn of a deserted vineyard that had once belonged to farmer Fetvajian."
-  },
-  {
-    "id": "c11-eng-s1-m9",
-    "question": "What small injured creature was Mourad nursing tenderly under the peach tree?",
-    "options": [
-      "A):   A young robin with an injured wing",
-      "B):   A baby squirrel with a hurt paw",
-      "C):   A wounded desert sparrow",
-      "D):   A frightened stray puppy"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Mourad was gently talking to and repairing the wing of a young robin that could not fly."
-  },
-  {
-    "id": "c11-eng-s1-m10",
-    "question": "Into whose vineyard did the horse bolt when Aram attempted to ride it alone?",
-    "options": [
-      "A):   John Byro's vineyard",
-      "B):   Farmer Fetvajian's vineyard",
-      "C):   Arak Garoghlanian's vineyard",
-      "D):   Dikran Halabian's vineyard"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The horse leaped over seven vines in the vineyard of Dikran Halabian before throwing Aram off into the dust."
-  },
-  {
-    "id": "c11-eng-s1-m11",
-    "question": "How did Uncle Khosrove react when his son Arak reported that their house was on fire?",
-    "options": [
-      "A):   He sprinted immediately with buckets of water",
-      "B):   He cursed his son for interrupting his haircut",
-      "C):   He fainted from sudden shock and distress",
-      "D):   He roared from the barber's chair that it was no harm"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Khosrove roared: 'Enough, it is no harm, I say!' refusing to get agitated even for his burning home."
-  },
-  {
-    "id": "c11-eng-s1-m12",
-    "question": "What food did Mourad feed the horse while hiding it in the deserted barn?",
-    "options": [
-      "A):   Oats and dry alfalfa",
-      "B):   Fresh apples and green grass",
-      "C):   Wheat grains and sweet clover",
-      "D):   Corn husks and barley meal"
-    ],
-    "correctAnswer": "a",
-    "explanation": "In Fetvajian's barn, Mourad gave the horse oats and dry alfalfa to keep it healthy and strong."
-  },
-  {
-    "id": "c11-eng-s1-m13",
-    "question": "Which literary device is prominently used when John Byro says, 'A suspicious man would believe his eyes instead of his heart'?",
-    "options": [
-      "A):   Simile",
-      "B):   Dramatic Irony",
-      "C):   Hyperbole",
-      "D):   Onomatopoeia"
-    ],
-    "correctAnswer": "b",
-    "explanation": "It is dramatic irony because the audience knows the horse is truly Byro's, while Byro outwardly appeals to heart over eyes."
-  },
-  {
-    "id": "c11-eng-s1-m14",
-    "question": "For how long had Mourad been keeping and riding the horse before Aram found out?",
-    "options": [
-      "A):   Only one morning",
-      "B):   About one week",
-      "C):   Over a month",
-      "D):   Six full months"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Byro mentions his horse had been missing for over a month, revealing Mourad had enjoyed rides for weeks."
-  },
-  {
-    "id": "c11-eng-s1-m15",
-    "question": "How did Mourad soothe and command animals, according to his own words?",
-    "options": [
-      "A):   'I have a way with them'",
-      "B):   'I feed them secret Armenian herbs'",
-      "C):   'I whisper ancient tribal chants'",
-      "D):   'I train them with a leather whip'"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Mourad repeatedly declared that he had 'a way' with horses, dogs, birds, and even farmers."
-  },
-  {
-    "id": "c11-eng-s1-m16",
-    "question": "Why did Aram rationalize that stealing a horse for a ride was not true stealing?",
-    "options": [
-      "A):   Because they were returning it before sunrise every morning",
-      "B):   Because horses belonged to the open nature and cannot be owned",
-      "C):   Because it would only be theft if they intended to sell it for money",
-      "D):   Because the Garoghlanian family had ancestral rights to all horses"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Aram reasoned that horse-stealing was not stealing money, and wouldn't be theft unless they tried to sell it."
-  },
-  {
-    "id": "c11-eng-s1-m17",
-    "question": "Why did John Byro not accuse the boys of stealing his horse upon encountering them on the road?",
-    "options": [
-      "A):   He was afraid of Mourad's violent physical temper",
-      "B):   His reverence for the Garoghlanian family's legendary honesty prevented him",
-      "C):   He was uncertain whether the horse was truly his own animal",
-      "D):   He had already collected insurance money for the lost carriage horse"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Byro revered the Garoghlanian family's eleven-century reputation for honesty and chose to trust their honor."
-  },
-  {
-    "id": "c11-eng-s1-m18",
-    "question": "What profound psychological effect did John Byro's trust have upon Aram and Mourad?",
-    "options": [
-      "A):   They mocked his foolishness and decided to keep the horse permanently",
-      "B):   They sold the horse immediately to Dikran Halabian to avoid getting caught",
-      "C):   It pricked their conscience and prompted them to return the horse the next dawn",
-      "D):   They abandoned the horse in the mountains so nobody could claim it"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Byro's refusal to accuse them touched their moral conscience, motivating them to return the horse early next morning."
-  },
-  {
-    "id": "c11-eng-s1-m19",
-    "question": "What unexpected change did John Byro observe in his horse after it was returned to his barn?",
-    "options": [
-      "A):   It was exhausted, lame in one leg, and frightened of strangers",
-      "B):   It was stronger than ever before and significantly better-tempered",
-      "C):   It refused to pull his surrey and wanted only dry alfalfa",
-      "D):   It had lost weight and was covered in mud and thistle burrs"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Byro marvelled that the horse was stronger than ever and better-tempered due to Mourad's excellent exercise and care."
-  },
-  {
-    "id": "c11-eng-s1-m20",
-    "question": "What philosophical tragedy underlies Uncle Khosrove's roaring indifference to domestic losses?",
-    "options": [
-      "A):   He had lost his native homeland to war and exile, making small losses meaningless",
-      "B):   He was suffering from a chronic neurological disorder affecting his hearing",
-      "C):   He had accumulated vast secret fortunes and did not care about sixty dollars",
-      "D):   He believed that speaking quietly was a sign of cowardice in Armenian culture"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Khosrove's catchphrase reflects the deep grief of a displaced refugee whose entire homeland had been lost."
-  }
-];
+  "introduction": "The Summer of the Beautiful White Horse",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c11-eng-s1-mcq-1",
+      "question": "<div style='text-align: justify;'>Who is the narrator of the story ‘The Summer of the Beautiful White Horse’?</div>",
+      "options": [
+        "A):   Aram",
+        "B):   Mourad",
+        "C):   John Byro",
+        "D):   Uncle Khosrove"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Nine-year-old Aram tells the story.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-2",
+      "question": "<div style='text-align: justify;'>At what time in the morning did Mourad come to tap on Aram’s bedroom window?</div>",
+      "options": [
+        "A):   Four in the morning",
+        "B):   Three in the morning",
+        "C):   Five in the morning",
+        "D):   Six in the morning"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Mourad came at four in the morning and tapped on the window.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-3",
+      "question": "<div style='text-align: justify;'>For how many centuries had the Garoghlanian tribe been famous for their honesty?</div>",
+      "options": [
+        "A):   Five centuries",
+        "B):   Seven centuries",
+        "C):   Eleven centuries",
+        "D):   Nine centuries"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The family had been famous for honesty for eleven centuries.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-4",
+      "question": "<div style='text-align: justify;'>What was Uncle Khosrove’s universal, roaring catchphrase?</div>",
+      "options": [
+        "A):   It is no harm; pay no attention to it",
+        "B):   Silence, fool, do not speak",
+        "C):   Life is only a dream of the mind",
+        "D):   Everything happens for a purpose"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He roared these words to stop everyone.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-5",
+      "question": "<div style='text-align: justify;'>What was the biological father’s name of Mourad?</div>",
+      "options": [
+        "A):   Zorab",
+        "B):   Dikran",
+        "C):   Khosrove",
+        "D):   Arak"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Zorab was a practical man, quite unlike his son.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-6",
+      "question": "<div style='text-align: justify;'>To which ethnic community did the lonely farmer John Byro belong?</div>",
+      "options": [
+        "A):   Armenian",
+        "B):   Assyrian",
+        "C):   Greek",
+        "D):   Kurdish"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He was an Assyrian who had learnt Armenian because he was lonely.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-7",
+      "question": "<div style='text-align: justify;'>How did John Byro pay for his beautiful white horse?</div>",
+      "options": [
+        "A):   Forty dollars",
+        "B):   Sixty dollars",
+        "C):   Fifty dollars",
+        "D):   A hundred dollars"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He said that the horse had cost him sixty dollars.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-8",
+      "question": "<div style='text-align: justify;'>In whose deserted vineyard barn did the boys conceal the horse?</div>",
+      "options": [
+        "A):   Dikran Halabian’s barn",
+        "B):   John Byro’s barn",
+        "C):   Uncle Khosrove’s stable",
+        "D):   Fetvajian’s barn"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It was the barn of a deserted vineyard that had once belonged to Fetvajian.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-9",
+      "question": "<div style='text-align: justify;'>What small injured creature was Mourad nursing tenderly under the peach tree?</div>",
+      "options": [
+        "A):   A baby squirrel with a hurt paw",
+        "B):   A wounded sparrow",
+        "C):   A young robin with a hurt wing",
+        "D):   A frightened puppy"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He was trying to mend the wing of a young robin.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-10",
+      "question": "<div style='text-align: justify;'>Into whose vineyard did the horse bolt when Aram attempted to ride it alone?</div>",
+      "options": [
+        "A):   John Byro’s vineyard",
+        "B):   Dikran Halabian’s vineyard",
+        "C):   Fetvajian’s vineyard",
+        "D):   Arak Garoghlanian’s vineyard"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The horse leapt over seven vines there and threw Aram.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-11",
+      "question": "<div style='text-align: justify;'>How did Uncle Khosrove react when his son Arak reported that their house was on fire?</div>",
+      "options": [
+        "A):   He ran home with buckets of water",
+        "B):   He scolded his son for coming there",
+        "C):   He fainted from shock",
+        "D):   He roared that it was no harm"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He said the same words even when his house was on fire.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-12",
+      "question": "<div style='text-align: justify;'>What food did Mourad feed the horse while hiding it in the deserted barn?</div>",
+      "options": [
+        "A):   Apples and green grass",
+        "B):   Wheat and sweet clover",
+        "C):   Corn husks and barley",
+        "D):   Oats and dry alfalfa"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>There were oats and dry alfalfa in the barn.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-13",
+      "question": "<div style='text-align: justify;'>Which literary device is prominently used when John Byro says, ‘A suspicious man would believe his eyes instead of his heart’?</div>",
+      "options": [
+        "A):   Simile",
+        "B):   Hyperbole",
+        "C):   Dramatic irony",
+        "D):   Onomatopoeia"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>We know that the horse is really Byro’s own.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-14",
+      "question": "<div style='text-align: justify;'>For how long had Mourad been keeping and riding the horse before Aram found out?</div>",
+      "options": [
+        "A):   Only one morning",
+        "B):   About one week",
+        "C):   Six full months",
+        "D):   Over a month"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Byro said that his horse had been missing since the month before.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-15",
+      "question": "<div style='text-align: justify;'>How did Mourad soothe and command animals, according to his own words?</div>",
+      "options": [
+        "A):   I feed them secret herbs",
+        "B):   I have a way with them",
+        "C):   I sing old tribal songs to them",
+        "D):   I train them with a whip"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He said that he had a way with horses, dogs and farmers.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-16",
+      "question": "<div style='text-align: justify;'>Why did Aram rationalize that stealing a horse for a ride was not true stealing?</div>",
+      "options": [
+        "A):   They did not mean to sell it for money",
+        "B):   They returned it every day before sunrise",
+        "C):   Nobody can be the owner of a horse",
+        "D):   Their family had a right to all horses"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He thought it would be stealing only if they tried to sell it.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-17",
+      "question": "<div style='text-align: justify;'>Why did John Byro not accuse the boys of stealing his horse upon encountering them on the road?</div>",
+      "options": [
+        "A):   He was afraid of Mourad’s temper",
+        "B):   He was not sure that it was his horse",
+        "C):   He trusted their family’s honesty",
+        "D):   He had got money for the lost horse"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He knew that the family was famous for its honesty.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-18",
+      "question": "<div style='text-align: justify;'>What profound psychological effect did John Byro’s trust have upon Aram and Mourad?</div>",
+      "options": [
+        "A):   They laughed at him and kept the horse for ever",
+        "B):   They sold the horse to Dikran Halabian",
+        "C):   They left the horse in the mountains",
+        "D):   It touched their conscience, and they returned the horse"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>They took the horse back to Byro’s barn early the next morning.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-19",
+      "question": "<div style='text-align: justify;'>What unexpected change did John Byro observe in his horse after it was returned to his barn?</div>",
+      "options": [
+        "A):   It was tired and lame in one leg",
+        "B):   It was stronger and better-tempered",
+        "C):   It refused to pull the surrey",
+        "D):   It was thin and covered with mud"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The boys’ care and exercise had improved the horse.</div>"
+    },
+    {
+      "id": "c11-eng-s1-mcq-20",
+      "question": "<div style='text-align: justify;'>What philosophical tragedy underlies Uncle Khosrove’s roaring indifference to domestic losses?</div>",
+      "options": [
+        "A):   He could not hear properly",
+        "B):   He had a lot of hidden money",
+        "C):   He had lost his homeland",
+        "D):   He thought quiet speech was cowardly"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>After losing his country, other losses seemed small to him.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c11-eng-s1-ext",
+      "name": "Extracts",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-s1-short",
+      "name": "Short Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-s1-long",
+      "name": "Long Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-s1-ncert",
+      "name": "NCERT",
+      "questions": []
+    }
+  ],
+  "examples": []
+};
