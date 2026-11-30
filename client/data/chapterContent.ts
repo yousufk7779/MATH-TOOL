@@ -1161,7 +1161,7 @@ const c11EngWriting = [
   { id: "c11-eng-w1", number: 1, title: "Note-Making & Summarizing", marks: "10 Marks", section: "Reading Skills", color: "#FF512F" },
   { id: "c11-eng-w2", number: 2, title: "Notice, Poster & Advertisement Writing", marks: "4 Marks", section: "Writing Skills", color: "#00C6FF" },
   { id: "c11-eng-w3", number: 3, title: "Formal & Business Letter Writing", marks: "6 Marks", section: "Writing Skills", color: "#26C2B5" },
-  { id: "c11-eng-w4", number: 4, title: "Personal Email Writing", marks: "4 Marks", section: "Writing Skills", color: "#8E2DE2" },
+  { id: "c11-eng-w4", number: 4, title: "Personal Email Writing", marks: "4 Marks", section: "Writing Skills", color: "#B78CFF" },
   { id: "c11-eng-w5", number: 5, title: "Article, Speech, Report & Debate Writing", marks: "8 Marks", section: "Writing Skills", color: "#FF8A65" },
   { id: "c11-eng-w6", number: 6, title: "Grammar Error Correction Master Toolkit", marks: "8 Marks", section: "Grammar", color: "#FDC830" },
 ];

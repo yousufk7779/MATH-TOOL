@@ -184,7 +184,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c11-eng-w1", number: 1, name: "Note-Making & Summarizing", color: "#FF512F", marks: "10 Marks", section: "Reading Skills" },
       { id: "c11-eng-w2", number: 2, name: "Notice, Poster & Advertisement Writing", color: "#00C6FF", marks: "4 Marks", section: "Writing Skills" },
       { id: "c11-eng-w3", number: 3, name: "Formal & Business Letter Writing", color: "#26C2B5", marks: "6 Marks", section: "Writing Skills" },
-      { id: "c11-eng-w4", number: 4, name: "Personal Email Writing", color: "#8E2DE2", marks: "4 Marks", section: "Writing Skills" },
+      { id: "c11-eng-w4", number: 4, name: "Personal Email Writing", color: "#B78CFF", marks: "4 Marks", section: "Writing Skills" },
       { id: "c11-eng-w5", number: 5, name: "Article, Speech, Report & Debate Writing", color: "#FF8A65", marks: "8 Marks", section: "Writing Skills" },
       { id: "c11-eng-w6", number: 6, name: "Grammar Error Correction Master Toolkit", color: "#FDC830", marks: "8 Marks", section: "Grammar" },
     ],
@@ -1909,7 +1909,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
       "c11-eng-w1": ["#FF512F", "#DD2476"], // Note-making
       "c11-eng-w2": ["#00C6FF", "#0072FF"], // Notice & Poster
       "c11-eng-w3": ["#26C2B5", "#11998E"], // Letters
-      "c11-eng-w4": ["#8E2DE2", "#4A00E0"], // Email
+      "c11-eng-w4": ["#B78CFF", "#8E2DE2"], // Email
       "c11-eng-w5": ["#FF8A65", "#FF3D00"], // Article & Speech
       "c11-eng-w6": ["#FDC830", "#F37335"], // Grammar Toolkit
     };
