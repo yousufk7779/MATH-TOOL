@@ -1,765 +1,298 @@
-// Class 12 English - Writing Module 4: Resume & Cover Letter Writing
-// Theme Color: #8E2DE2
-// Gold Standard Reference Standard & Full Board Exemplars Suite
+import { ChapterContent } from "../types";
 
-export const c12EngW4HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.75; color: #E2E8F0; max-width: 950px; margin: 0 auto; padding: 12px; font-size: 15.5px;">
-
-  <!-- Quick Blueprint & Marking Scheme Card -->
-  <div style="background: rgba(15, 23, 42, 0.92); border: 1.5px solid #8E2DE2; border-radius: 12px; padding: 20px; margin-bottom: 25px; box-shadow: 0 4px 22px rgba(142, 45, 226, 0.15);">
-    <h2 class="text-center" style="color: #8E2DE2; font-size: 20px; font-weight: 800; margin: 0 0 6px 0; display: flex; align-items: center; justify-content: center; gap: 8px;">
-      <span>💼</span> Application for a Job with Bio-Data &mdash; Master Exam Blueprint
-    </h2>
-    <p class="text-center" style="color: #BA68C8; margin: 0 0 16px 0; font-size: 14.5px; font-weight: 500;">
-      Long Writing Skills Hub &bull; Section B &bull; 5 Marks Guaranteed High-Scoring Template
-    </p>
-
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; font-size: 14px; color: #CBD5E1;">
-      <div style="background: rgba(142, 45, 226, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #8E2DE2;">
-        <b style="color: #8E2DE2; font-size: 15px;">Total Marks: 5 Marks</b><br/>
-        Format: 1M | Content: 2M | Expression: 2M
-      </div>
-      <div style="background: rgba(142, 45, 226, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #8E2DE2;">
-        <b style="color: #8E2DE2; font-size: 15px;">Two-Part Architecture</b><br/>
-        Part I: Covering Letter + Part II: Bio-Data
-      </div>
-      <div style="background: rgba(142, 45, 226, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #8E2DE2;">
-        <b style="color: #8E2DE2; font-size: 15px;">Tabular Qualifications Grid</b><br/>
-        Clean chronological table with percentages
-      </div>
-      <div style="background: rgba(142, 45, 226, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #8E2DE2;">
-        <b style="color: #8E2DE2; font-size: 15px;">Two Verified Referees</b><br/>
-        Professional names, designations &amp; phone
-      </div>
-    </div>
-  </div>
-
-  <!-- Section 1: Structural Anatomy of Job Application -->
-  <h2 style="color: #8E2DE2; font-size: 20px; font-weight: 800; border-bottom: 2px solid #8E2DE2; padding-bottom: 6px; margin: 30px 0 16px 0;">
-    1. Structural Anatomy of a Full-Score Job Application
-  </h2>
-  <p>
-    An Application for a Job is an official commercial presentation of your professional profile. Under board evaluation rubrics, it must be presented in two distinct, harmonized segments: a formal <b>Covering Letter</b> establishing candidature, followed by a separate, structured <b>Bio-Data (Curriculum Vitae / Resume)</b> detailing your credentials.
-  </p>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin: 18px 0;">
-    <!-- Part 1: Covering Letter -->
-    <div style="background: rgba(142, 45, 226, 0.06); border-left: 4px solid #8E2DE2; padding: 16px 20px; border-radius: 6px;">
-      <b style="color: #8E2DE2; font-size: 16.5px;">Part I: The Covering Letter Structure (100% Left-Aligned)</b>
-      <ul style="margin: 8px 0 0 0; padding-left: 20px; color: #FFFFFF; line-height: 1.7;">
-        <li><b>Sender&rsquo;s Address &amp; Date:</b> Modern full block format without trailing commas.</li>
-        <li><b>Receiver&rsquo;s Address:</b> The Principal / The Human Resources Manager / The Managing Director.</li>
-        <li><b>Subject Line:</b> Clearly states the post applied for (e.g., <i>&ldquo;Subject: Application for the Post of Senior Accountant&rdquo;</i>).</li>
-        <li><b>Paragraph 1 (Source &amp; Post):</b> Reference newspaper name, advertisement date, and role (<i>&ldquo;In response to your advertisement in &lsquo;The Times of India&rsquo; dated 10th October 2026...&rdquo;</i>).</li>
-        <li><b>Paragraph 2 (Credentials &amp; Value Addition):</b> Highlight core qualifications, years of experience, and alignment with organizational goals.</li>
-        <li><b>Paragraph 3 (Enclosure &amp; Interview Availability):</b> Express readiness for an interview and mention enclosed Bio-Data (<i>&ldquo;My detailed bio-data is enclosed herewith for your kind perusal. I look forward to an opportunity for personal interaction...&rdquo;</i>).</li>
-        <li><b>Sign-Off &amp; Enclosure Line:</b> <i>&ldquo;Yours faithfully&rdquo;</i>, Signature, Full Name in Capitals, and mandatory line: <b>Encl.: Bio-Data and Testimonials</b>.</li>
-      </ul>
-    </div>
-
-    <!-- Part 2: Bio-Data Structure -->
-    <div style="background: rgba(142, 45, 226, 0.06); border-left: 4px solid #8E2DE2; padding: 16px 20px; border-radius: 6px;">
-      <b style="color: #8E2DE2; font-size: 16.5px;">Part II: The Master Bio-Data / Curriculum Vitae Layout</b>
-      <ul style="margin: 8px 0 0 0; padding-left: 20px; color: #FFFFFF; line-height: 1.7;">
-        <li><b>1. Personal Particulars:</b> Full Name, Father&rsquo;s Name, Date of Birth &amp; Age, Permanent Address, Mobile Number, Email ID, Nationality, Marital Status.</li>
-        <li><b>2. Educational Qualifications:</b> Presented in a <b>neat 5-column tabular grid</b>: S.No. | Examination Passed | Board / University | Year of Passing | Percentage &amp; Division. (List degrees chronologically or in reverse chronological order).</li>
-        <li><b>3. Professional Experience:</b> Details of previous employers, designations held, and duration of service.</li>
-        <li><b>4. Key Skills &amp; Languages:</b> Technical proficiencies, software expertise, and fluency in languages (e.g., English, Hindi).</li>
-        <li><b>5. References (Minimum Two Professional Referees):</b> Name, Designation, Institution, and Contact Phone numbers of two non-family professional referees who can attest to character and competence.</li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- Section 2: Universal Fill-in-the-Blank Bio-Data Card -->
-  <h2 style="color: #8E2DE2; font-size: 20px; font-weight: 800; border-bottom: 2px solid #8E2DE2; padding-bottom: 6px; margin: 35px 0 16px 0;">
-    2. Universal Master Bio-Data / CV Layout Template
-  </h2>
-
-  <div style="background: #111B27; border: 1.5px solid #8E2DE2; border-radius: 10px; padding: 18px; font-family: 'Courier New', Courier, monospace; font-size: 13.5px; line-height: 1.65; margin: 18px 0; box-shadow: 0 4px 18px rgba(0,0,0,0.35);">
-    <div style="text-align: center; font-weight: 900; color: #8E2DE2; font-size: 16px; margin-bottom: 12px; letter-spacing: 1px;">
-      CURRICULUM VITAE / BIO-DATA
-    </div>
-    <b>1. PERSONAL DETAILS:</b><br/>
-    &bull; Full Name: [Candidate's Name]<br/>
-    &bull; Father's Name: Shri [Father's Name]<br/>
-    &bull; Date of Birth &amp; Age: [DD/MM/YYYY], [XX] Years<br/>
-    &bull; Gender &amp; Nationality: [Male/Female], Indian<br/>
-    &bull; Permanent Address: [House No., Street, City, State - PIN]<br/>
-    &bull; Contact Phone &amp; Email: +91 9811XXXXXX | email@domain.com<br/><br/>
-
-    <b>2. EDUCATIONAL QUALIFICATIONS:</b><br/>
-    <div style="overflow-x: auto; margin: 6px 0;">
-      <table style="width: 100%; border-collapse: collapse; font-size: 12.5px; text-align: left; background: rgba(0,0,0,0.4);">
-        <tr style="border-bottom: 1px solid #8E2DE2; color: #8E2DE2;">
-          <th style="padding: 5px;">S.No.</th><th style="padding: 5px;">Exam Passed</th><th style="padding: 5px;">Board / Univ.</th><th style="padding: 5px;">Year</th><th style="padding: 5px;">% / Div.</th>
-        </tr>
-        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-          <td style="padding: 5px;">1.</td><td style="padding: 5px;">Post Graduation (M.A./M.Com/MCA)</td><td style="padding: 5px;">Delhi University</td><td style="padding: 5px;">2023</td><td style="padding: 5px;">82% (1st Div.)</td>
-        </tr>
-        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-          <td style="padding: 5px;">2.</td><td style="padding: 5px;">Graduation (B.A./B.Com/B.Sc.)</td><td style="padding: 5px;">Jammu University</td><td style="padding: 5px;">2021</td><td style="padding: 5px;">85% (1st Div.)</td>
-        </tr>
-        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-          <td style="padding: 5px;">3.</td><td style="padding: 5px;">Senior Secondary (Class XII)</td><td style="padding: 5px;">CBSE / JKBOSE</td><td style="padding: 5px;">2018</td><td style="padding: 5px;">92% (1st Div.)</td>
-        </tr>
-        <tr>
-          <td style="padding: 5px;">4.</td><td style="padding: 5px;">Secondary School (Class X)</td><td style="padding: 5px;">CBSE / JKBOSE</td><td style="padding: 5px;">2016</td><td style="padding: 5px;">94% (1st Div.)</td>
-        </tr>
-      </table>
-    </div><br/>
-
-    <b>3. WORK EXPERIENCE:</b> [e.g. 5 Years as Senior PGT at DPS Srinagar]<br/>
-    <b>4. KEY SKILLS &amp; PROFICIENCIES:</b> [e.g. Smart-Board teaching, ERP, Public Speaking]<br/>
-    <b>5. LANGUAGES KNOWN:</b> English (Fluent), Hindi, Kashmiri/Dogri<br/>
-    <b>6. SALARY EXPECTED:</b> Negotiable as per institutional norms / 7th Pay Commission<br/>
-    <b>7. PROFESSIONAL REFERENCES:</b><br/>
-    &bull; 1. Dr. K.S. Rathore, Principal, Model College, Jammu (Ph: 98101-XXXXX)<br/>
-    &bull; 2. Mrs. Sunita Mehra, HOD, St. Joseph's Academy, Dehradun (Ph: 98712-XXXXX)<br/><br/>
-    <div style="text-align: right; margin-top: 8px;">
-      Signature: Sd/-<br/>
-      Date: [Current Date] &bull; Place: [City]
-    </div>
-  </div>
-
-  <!-- Section 3: Critical Pitfalls Box -->
-  <div style="background: rgba(255, 82, 82, 0.08); border-left: 4px solid #FF5252; padding: 16px; border-radius: 6px; margin: 30px 0;">
-    <h3 style="color: #FF5252; margin: 0 0 8px 0; font-size: 17px; font-weight: bold;">⚠️ Critical Board Exam Pitfalls to Avoid:</h3>
-    <ul style="margin: 0; padding-left: 20px; color: #FFFFFF; font-size: 14.5px; line-height: 1.7;">
-      <li><b>Forgetting the &lsquo;Encl.: Bio-Data&rsquo; Tag:</b> The covering letter introduces the resume. Missing the enclosure notation at the bottom of the covering letter costs marks under Format.</li>
-      <li><b>Writing Educational Qualifications in Paragraphs:</b> Writing sentences like <i>"I completed Class X in 2016 with 90% and then Class XII in 2018..."</i> is poor presentation. Evaluators award full marks only for structured tabular grids.</li>
-      <li><b>Omitting Professional References:</b> A Bio-Data without at least two credible referees (with official designations and phone numbers) is deemed incomplete.</li>
-      <li><b>Unrealistic Age vs Qualification Timelines:</b> Ensure your dates match logically (e.g. an applicant with an M.A., B.Ed., and 5 years experience must be around 28&ndash;32 years old, not 18!).</li>
-    </ul>
-  </div>
-
-</div>
-`;
-
-export const c12EngW4HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.75; color: #E2E8F0; max-width: 950px; margin: 0 auto; padding: 12px; font-size: 15.5px;">
-
-  <div style="background: rgba(142, 45, 226, 0.06); border: 1.5px solid #8E2DE2; border-radius: 12px; padding: 18px; margin-bottom: 25px; text-align: center;">
-    <h2 style="color: #8E2DE2; margin: 0 0 6px 0; font-size: 20px; font-weight: bold;">📚 High-Scoring Board Exemplars &amp; Model Applications</h2>
-    <p style="color: #BA68C8; margin: 0; font-size: 14.5px;">5 Comprehensive Board Solved Exemplars (Covering Letter + Complete Bio-Data Grid) + Practice Bank</p>
-  </div>
-
-  <!-- EXEMPLAR 1: PGT ENGLISH -->
-  <div style="margin: 25px 0;">
-    <h3 style="color: #8E2DE2; margin-bottom: 8px;">Exemplar 1: Application for the Post of Senior PGT English</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Rahul/Rhea, M.A. (English), B.Ed., CTET qualified, residing at 16, Gandhi Nagar, Jammu. In response to an advertisement in &lsquo;The Daily Excelsior&rsquo; for the post of Senior PGT English in Army Public School, Udhampur, write an application letter along with your complete Bio-Data.
-    </p>
-
-    <div style="background: #111B27; border: 1.5px solid #8E2DE2; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      <!-- Part 1: Covering Letter -->
-      <div style="border-bottom: 1px dashed rgba(142, 45, 226, 0.4); padding-bottom: 14px; margin-bottom: 14px;">
-        16, Gandhi Nagar<br/>
-        Jammu &ndash; 180004<br/><br/>
-        12th October 2026<br/><br/>
-        The Principal<br/>
-        Army Public School<br/>
-        Udhampur &ndash; 182101<br/><br/>
-        <b>Subject: Application for the Post of Senior PGT English</b><br/><br/>
-        Respected Madam<br/><br/>
-        With reference to your advertisement published in &lsquo;The Daily Excelsior&rsquo; dated 8th October 2026 inviting applications for the post of Senior Post Graduate Teacher (PGT) in English, I wish to offer my candidature for the same.<br/><br/>
-        I have completed my Master of Arts in English Literature from Jammu University with 78% aggregate marks, followed by a Bachelor of Education (B.Ed.) degree and CTET (Paper-II) certification. I possess six years of dedicated teaching experience in reputed CBSE-affiliated schools, guiding senior secondary batches to exemplary academic performance in board examinations. My instructional methodology combines deep literary appreciation with interactive language workshops and digital smart-classroom pedagogy.<br/><br/>
-        I am enthusiastic about contributing to Army Public School&rsquo;s distinguished academic heritage. My comprehensive Bio-Data is enclosed herewith for your kind consideration. I eagerly anticipate the opportunity to present my credentials in a personal interview.<br/><br/>
-        Yours faithfully<br/>
-        Sd/-<br/>
-        <b>(RAHUL SHARMA)</b><br/>
-        Encl.: Bio-Data and Certified Testimonials
-      </div>
-
-      <!-- Part 2: Bio-Data -->
-      <div style="font-family: 'Courier New', Courier, monospace; font-size: 13.5px; line-height: 1.6;">
-        <div style="text-align: center; font-weight: 800; color: #8E2DE2; font-size: 15px; margin-bottom: 10px;">
-          CURRICULUM VITAE / BIO-DATA
-        </div>
-        <b>1. PERSONAL PARTICULARS:</b><br/>
-        &bull; Full Name: Rahul Sharma<br/>
-        &bull; Father&rsquo;s Name: Shri K.L. Sharma<br/>
-        &bull; Date of Birth &amp; Age: 14th June 1994 (32 Years)<br/>
-        &bull; Gender &amp; Nationality: Male, Indian<br/>
-        &bull; Permanent Address: 16, Gandhi Nagar, Jammu (J&amp;K) &ndash; 180004<br/>
-        &bull; Contact Phone &amp; Email: +91 94191-23456 | <i>rsharma.eng@gmail.com</i><br/><br/>
-
-        <b>2. EDUCATIONAL QUALIFICATIONS:</b><br/>
-        <div style="overflow-x: auto; margin: 6px 0;">
-          <table style="width: 100%; border-collapse: collapse; font-size: 12.5px; text-align: left; background: rgba(0,0,0,0.4);">
-            <tr style="border-bottom: 1px solid #8E2DE2; color: #8E2DE2;">
-              <th style="padding: 5px;">S.No.</th><th style="padding: 5px;">Exam</th><th style="padding: 5px;">Board / University</th><th style="padding: 5px;">Year</th><th style="padding: 5px;">% / Div.</th>
-            </tr>
-            <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-              <td style="padding: 5px;">1.</td><td style="padding: 5px;">M.A. (English Lit.)</td><td style="padding: 5px;">University of Jammu</td><td style="padding: 5px;">2018</td><td style="padding: 5px;">78% (1st Div.)</td>
-            </tr>
-            <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-              <td style="padding: 5px;">2.</td><td style="padding: 5px;">B.Ed. (English/SST)</td><td style="padding: 5px;">Jammu University</td><td style="padding: 5px;">2020</td><td style="padding: 5px;">84% (1st Div.)</td>
-            </tr>
-            <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-              <td style="padding: 5px;">3.</td><td style="padding: 5px;">B.A. (Hons. English)</td><td style="padding: 5px;">Govt. MAM College, Jammu</td><td style="padding: 5px;">2016</td><td style="padding: 5px;">80% (1st Div.)</td>
-            </tr>
-            <tr>
-              <td style="padding: 5px;">4.</td><td style="padding: 5px;">Class XII (AISSCE)</td><td style="padding: 5px;">CBSE, New Delhi</td><td style="padding: 5px;">2013</td><td style="padding: 5px;">88% (1st Div.)</td>
-            </tr>
-          </table>
-        </div><br/>
-
-        <b>3. PROFESSIONAL EXPERIENCE:</b><br/>
-        &bull; 4 Years as PGT English at Heritage School, Jammu (2022 &ndash; Present)<br/>
-        &bull; 2 Years as TGT English at Army Public School, BD Bari (2020 &ndash; 2022)<br/><br/>
-        <b>4. SKILLS &amp; EXTRA-CURRICULAR:</b> CTET Qualified (Paper II), Debate Club Coordinator, Proficient in Google Classroom &amp; Smart-Board pedagogy.<br/>
-        <b>5. LANGUAGES KNOWN:</b> English (Fluent), Hindi, Dogri<br/>
-        <b>6. SALARY EXPECTED:</b> Negotiable as per Army Welfare Education Society (AWES) norms.<br/>
-        <b>7. REFERENCES:</b><br/>
-        &bull; 1. Prof. Sunita Tickoo, HOD English, Jammu University (Ph: 0191-2435678)<br/>
-        &bull; 2. Mr. Jagdish Chander, Principal, Heritage School, Jammu (Ph: 98100-34567)<br/><br/>
-        <div style="text-align: right;">
-          Signature: Sd/-<br/>
-          Date: 12th October 2026 &bull; Place: Jammu
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 2: CHARTERED ACCOUNTANT -->
-  <div style="margin: 25px 0;">
-    <h3 style="color: #8E2DE2; margin-bottom: 8px;">Exemplar 2: Application for the Post of Senior Financial Analyst / CA</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are CA Mohit Bansal, residing at Flat 302, Green Enclave, Sector 21, Chandigarh. In response to an ad in &lsquo;The Tribune&rsquo; for Senior Financial Analyst at Apex Global Industrial Enterprises, Mohali, write an application letter with complete Bio-Data.
-    </p>
-
-    <div style="background: #111B27; border: 1.5px solid #8E2DE2; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      <div style="border-bottom: 1px dashed rgba(142, 45, 226, 0.4); padding-bottom: 14px; margin-bottom: 14px;">
-        Flat 302, Green Enclave, Sector 21<br/>
-        Chandigarh &ndash; 160022<br/><br/>
-        5th September 2026<br/><br/>
-        The Director of Human Resources<br/>
-        M/s Apex Global Industrial Enterprises<br/>
-        Industrial Area, Phase-VIII, Mohali &ndash; 160071<br/><br/>
-        <b>Subject: Application for the Position of Senior Financial Analyst</b><br/><br/>
-        Sir<br/><br/>
-        This has reference to your advertisement in &lsquo;The Tribune&rsquo; dated 1st September 2026 inviting applications for the executive post of Senior Financial Analyst in your prestigious conglomerate.<br/><br/>
-        I am a certified Chartered Accountant (ICAI) and hold a Bachelor of Commerce (Honours) degree from Panjab University with 86% aggregate marks. Over the past five years at M/s Deloitte &amp; Touche, I have spearheaded statutory corporate audits, direct tax structuring, and cross-border M&amp;A financial due diligence. I am adept at automated financial modeling on SAP ERP, Advanced Excel, and Power BI dashboards.<br/><br/>
-        Given your organization&rsquo;s ambitious expansion across North India, my technical expertise in tax compliance and cost-optimization will yield immediate strategic value. My detailed Bio-Data is enclosed herewith. I look forward to an interview at your earliest convenience.<br/><br/>
-        Yours faithfully<br/>
-        Sd/-<br/>
-        <b>(CA MOHIT BANSAL)</b><br/>
-        Encl.: Curriculum Vitae &amp; Credentials
-      </div>
-
-      <div style="font-family: 'Courier New', Courier, monospace; font-size: 13.5px; line-height: 1.6;">
-        <div style="text-align: center; font-weight: 800; color: #8E2DE2; font-size: 15px; margin-bottom: 10px;">
-          CURRICULUM VITAE
-        </div>
-        <b>1. PERSONAL DETAILS:</b> Mohit Bansal | S/o Shri R.K. Bansal | D.O.B: 20/07/1995 (31 Yrs) | Indian | Mobile: 98140-66778 | Email: <i>mohit.ca.audit@gmail.com</i><br/><br/>
-        <b>2. ACADEMIC QUALIFICATIONS:</b><br/>
-        <div style="overflow-x: auto; margin: 6px 0;">
-          <table style="width: 100%; border-collapse: collapse; font-size: 12.5px; text-align: left; background: rgba(0,0,0,0.4);">
-            <tr style="border-bottom: 1px solid #8E2DE2; color: #8E2DE2;">
-              <th style="padding: 5px;">Exam</th><th style="padding: 5px;">Institution</th><th style="padding: 5px;">Board/Univ.</th><th style="padding: 5px;">Year</th><th style="padding: 5px;">% / Div.</th>
-            </tr>
-            <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-              <td style="padding: 5px;">Chartered Accountancy (CA)</td><td style="padding: 5px;">ICAI, New Delhi</td><td style="padding: 5px;">ICAI</td><td style="padding: 5px;">2020</td><td style="padding: 5px;">Passed (All India Rank 42)</td>
-            </tr>
-            <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-              <td style="padding: 5px;">B.Com (Honours)</td><td style="padding: 5px;">SD College, Chandigarh</td><td style="padding: 5px;">Panjab University</td><td style="padding: 5px;">2016</td><td style="padding: 5px;">86% (Gold Medalist)</td>
-            </tr>
-            <tr>
-              <td style="padding: 5px;">Class XII (Commerce)</td><td style="padding: 5px;">DAV Public School, Chd</td><td style="padding: 5px;">CBSE</td><td style="padding: 5px;">2013</td><td style="padding: 5px;">94% (1st Div.)</td>
-            </tr>
-          </table>
-        </div><br/>
-        <b>3. WORK EXPERIENCE:</b> 5 Years as Senior Audit Consultant, Deloitte India, Gurugram (2021 &ndash; 2026)<br/>
-        <b>4. IT &amp; PROFESSIONAL PROFICIENCIES:</b> SAP S/4HANA Finance, Bloomberg Terminal, Tally Prime, Corporate Valuation.<br/>
-        <b>5. REFERENCES:</b><br/>
-        &bull; 1. CA Rajesh Singhania, Senior Partner, Singhania &amp; Co., New Delhi (Ph: 98112-99887)<br/>
-        &bull; 2. Dr. A.K. Malhotra, Dean of Commerce, Panjab University, Chandigarh (Ph: 0172-2534567)<br/><br/>
-        <div style="text-align: right;">
-          Signature: Sd/- &bull; Date: 5th September 2026
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 3: SOFTWARE ENGINEER -->
-  <div style="margin: 25px 0;">
-    <h3 style="color: #8E2DE2; margin-bottom: 8px;">Exemplar 3: Application for the Post of Full-Stack Software Engineer</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Kunal Sen, B.Tech (Computer Science), residing at 42, Civil Lines, Dehradun. Write an application letter with Bio-Data to the Head of Talent Acquisition, TechNexus Solutions, Noida, for the post of Full-Stack Software Developer.
-    </p>
-
-    <div style="background: #111B27; border: 1.5px solid #8E2DE2; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      <div style="border-bottom: 1px dashed rgba(142, 45, 226, 0.4); padding-bottom: 14px; margin-bottom: 14px;">
-        42, Civil Lines<br/>
-        Dehradun &ndash; 248001<br/><br/>
-        18th November 2026<br/><br/>
-        The Head of Talent Acquisition<br/>
-        M/s TechNexus Solutions Pvt. Ltd.<br/>
-        Sector 62, Noida &ndash; 201309<br/><br/>
-        <b>Subject: Application for the Post of Full-Stack Software Developer</b><br/><br/>
-        Sir<br/><br/>
-        In response to your vacancy notice posted on LinkedIn and published in &lsquo;The Indian Express&rsquo; dated 14th November 2026, I wish to present my candidature for the position of Full-Stack Software Developer.<br/><br/>
-        I graduated with a B.Tech in Computer Science &amp; Engineering from IIT Roorkee with a Cumulative Grade Point Average of 8.9/10. Over the past three years at CloudScale Technologies, I have engineered scalable web applications, designed low-latency microservices with Node.js and React, and optimized PostgreSQL databases handling over 2 million daily queries. My open-source code repositories are hosted on GitHub.<br/><br/>
-        I am keen to bring my engineering rigor and passion for modern cloud architectures to TechNexus. Enclosed please find my comprehensive resume. I would welcome an opportunity for a technical interview.<br/><br/>
-        Yours faithfully<br/>
-        Sd/-<br/>
-        <b>(KUNAL SEN)</b><br/>
-        Encl.: Resume &amp; Project Portfolio
-      </div>
-
-      <div style="font-family: 'Courier New', Courier, monospace; font-size: 13.5px; line-height: 1.6;">
-        <div style="text-align: center; font-weight: 800; color: #8E2DE2; font-size: 15px; margin-bottom: 10px;">
-          RESUME / BIO-DATA
-        </div>
-        <b>1. PERSONAL DETAILS:</b> Kunal Sen | S/o Dr. S.K. Sen | D.O.B: 11/03/1998 (28 Yrs) | Indian | Mobile: +91 99100-88776 | Email: <i>kunal.sen.dev@gmail.com</i> | GitHub: <i>github.com/kunalsen</i><br/><br/>
-        <b>2. ACADEMIC QUALIFICATIONS:</b><br/>
-        <div style="overflow-x: auto; margin: 6px 0;">
-          <table style="width: 100%; border-collapse: collapse; font-size: 12.5px; text-align: left; background: rgba(0,0,0,0.4);">
-            <tr style="border-bottom: 1px solid #8E2DE2; color: #8E2DE2;">
-              <th style="padding: 5px;">Exam</th><th style="padding: 5px;">Institution</th><th style="padding: 5px;">Board/Univ.</th><th style="padding: 5px;">Year</th><th style="padding: 5px;">CGPA / %</th>
-            </tr>
-            <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-              <td style="padding: 5px;">B.Tech (CSE)</td><td style="padding: 5px;">IIT Roorkee</td><td style="padding: 5px;">IIT Roorkee</td><td style="padding: 5px;">2021</td><td style="padding: 5px;">8.9 CGPA (1st Class)</td>
-            </tr>
-            <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-              <td style="padding: 5px;">Class XII (PCM)</td><td style="padding: 5px;">St. Joseph's Academy, Ddn</td><td style="padding: 5px;">CBSE</td><td style="padding: 5px;">2017</td><td style="padding: 5px;">96% (Distinction)</td>
-            </tr>
-            <tr>
-              <td style="padding: 5px;">Class X</td><td style="padding: 5px;">St. Joseph's Academy, Ddn</td><td style="padding: 5px;">ICSE</td><td style="padding: 5px;">2015</td><td style="padding: 5px;">95% (Distinction)</td>
-            </tr>
-          </table>
-        </div><br/>
-        <b>3. TECHNICAL STACK:</b> TypeScript, JavaScript, React.js, Node.js, Next.js, Python, PostgreSQL, Redis, Docker, AWS (EC2, S3).<br/>
-        <b>4. WORK EXPERIENCE:</b> 3 Years as Software Development Engineer (SDE-II), CloudScale Tech, Gurugram (2021 &ndash; Present).<br/>
-        <b>5. REFERENCES:</b><br/>
-        &bull; 1. Prof. Arvind Verma, Department of CSE, IIT Roorkee (Email: <i>averma@iitr.ac.in</i>)<br/>
-        &bull; 2. Mr. Manish Saxena, VP Engineering, CloudScale Tech, Gurugram (Ph: 98110-44556)<br/><br/>
-        <div style="text-align: right;">
-          Signature: Sd/- &bull; Date: 18th November 2026
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 4: CLINICAL PSYCHOLOGIST -->
-  <div style="margin: 25px 0;">
-    <h3 style="color: #8E2DE2; margin-bottom: 8px;">Exemplar 4: Application for the Post of Clinical Child Psychologist / Counselor</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Dr. Shalini Mukherjee, M.Sc. Clinical Psychology, residing at 88, Park Street, New Delhi. Write an application letter with Bio-Data to the Chairman, Springdales Education Society, Delhi, for the post of Senior Student Counselor.
-    </p>
-
-    <div style="background: #111B27; border: 1.5px solid #8E2DE2; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      <div style="border-bottom: 1px dashed rgba(142, 45, 226, 0.4); padding-bottom: 14px; margin-bottom: 14px;">
-        88, Park Street<br/>
-        New Delhi &ndash; 110001<br/><br/>
-        10th December 2026<br/><br/>
-        The Chairman<br/>
-        Springdales Education Society<br/>
-        Pusa Road, New Delhi &ndash; 110005<br/><br/>
-        <b>Subject: Application for the Post of Senior Student Counselor &amp; Psychologist</b><br/><br/>
-        Respected Sir<br/><br/>
-        I am writing in response to your advertisement published in &lsquo;The Hindustan Times&rsquo; dated 5th December 2026 for the post of Senior Student Counselor and Child Psychologist across your network of institutions.<br/><br/>
-        I hold an M.Sc. in Clinical Psychology from Delhi University followed by M.Phil. from NIMHANS, Bengaluru, and am officially registered with the Rehabilitation Council of India (RCI). Over the past six years at Fortis Healthcare and Modern School, I have specialized in adolescent behavioral counseling, cognitive behavioral therapy (CBT) for exam stress, and learning disability remediation.<br/><br/>
-        I am deeply dedicated to fostering student emotional well-being and resilience. My complete curriculum vitae is enclosed for your perusal. I look forward to an opportunity for an interview.<br/><br/>
-        Yours faithfully<br/>
-        Sd/-<br/>
-        <b>(DR. SHALINI MUKHERJEE)</b><br/>
-        Encl.: Bio-Data and RCI License Copy
-      </div>
-
-      <div style="font-family: 'Courier New', Courier, monospace; font-size: 13.5px; line-height: 1.6;">
-        <div style="text-align: center; font-weight: 800; color: #8E2DE2; font-size: 15px; margin-bottom: 10px;">
-          CURRICULUM VITAE
-        </div>
-        <b>1. PERSONAL DETAILS:</b> Dr. Shalini Mukherjee | D/o Dr. P.K. Mukherjee | D.O.B: 18/04/1992 (34 Yrs) | Indian | Mobile: +91 98188-77665 | Email: <i>shalini.psych@gmail.com</i><br/><br/>
-        <b>2. ACADEMIC QUALIFICATIONS:</b><br/>
-        <div style="overflow-x: auto; margin: 6px 0;">
-          <table style="width: 100%; border-collapse: collapse; font-size: 12.5px; text-align: left; background: rgba(0,0,0,0.4);">
-            <tr style="border-bottom: 1px solid #8E2DE2; color: #8E2DE2;">
-              <th style="padding: 5px;">Exam</th><th style="padding: 5px;">Institution</th><th style="padding: 5px;">Board/Univ.</th><th style="padding: 5px;">Year</th><th style="padding: 5px;">% / Grade</th>
-            </tr>
-            <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-              <td style="padding: 5px;">M.Phil. (Clinical Psych.)</td><td style="padding: 5px;">NIMHANS, Bengaluru</td><td style="padding: 5px;">NIMHANS</td><td style="padding: 5px;">2018</td><td style="padding: 5px;">Distinction</td>
-            </tr>
-            <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-              <td style="padding: 5px;">M.Sc. (Psychology)</td><td style="padding: 5px;">Delhi University</td><td style="padding: 5px;">DU</td><td style="padding: 5px;">2016</td><td style="padding: 5px;">82% (1st Div.)</td>
-            </tr>
-            <tr>
-              <td style="padding: 5px;">B.A. (Hons. Psychology)</td><td style="padding: 5px;">Lady Shri Ram College, Delhi</td><td style="padding: 5px;">DU</td><td style="padding: 5px;">2014</td><td style="padding: 5px;">84% (1st Div.)</td>
-            </tr>
-          </table>
-        </div><br/>
-        <b>3. PROFESSIONAL EXPERIENCE:</b><br/>
-        &bull; 4 Years as Senior Student Counselor, Modern School, Barakhamba Road (2022 &ndash; Present)<br/>
-        &bull; 2 Years as Clinical Psychologist, Department of Psychiatry, Fortis Hospital (2020 &ndash; 2022)<br/><br/>
-        <b>4. REGISTRATION:</b> RCI Registered Clinical Psychologist (Reg. No. A-45892)<br/>
-        <b>5. REFERENCES:</b><br/>
-        &bull; 1. Dr. K.K. Aggarwal, Senior Consultant Psychiatrist, Fortis Hospital, New Delhi (Ph: 98111-22334)<br/>
-        &bull; 2. Dr. Vijaylakshmi S., Principal, Modern School, New Delhi (Ph: 011-23314567)<br/><br/>
-        <div style="text-align: right;">
-          Signature: Sd/- &bull; Date: 10th December 2026
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 5: MARKETING MANAGER -->
-  <div style="margin: 25px 0;">
-    <h3 style="color: #8E2DE2; margin-bottom: 8px;">Exemplar 5: Application for the Post of Senior Marketing Manager</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Neha Mehra, MBA (Marketing), residing at 54, Mall Road, Ludhiana. Write a job application with Bio-Data to the Managing Director, M/s Vardhman Textiles Ltd., Ludhiana, for the post of Senior Brand Marketing Manager.
-    </p>
-
-    <div style="background: #111B27; border: 1.5px solid #8E2DE2; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      <div style="border-bottom: 1px dashed rgba(142, 45, 226, 0.4); padding-bottom: 14px; margin-bottom: 14px;">
-        54, Mall Road<br/>
-        Ludhiana &ndash; 141001<br/><br/>
-        15th September 2026<br/><br/>
-        The Managing Director<br/>
-        M/s Vardhman Textiles Ltd.<br/>
-        Chandigarh Road, Ludhiana &ndash; 141010<br/><br/>
-        <b>Subject: Application for the Post of Senior Brand Marketing Manager</b><br/><br/>
-        Sir<br/><br/>
-        This has reference to your advertisement in &lsquo;The Economic Times&rsquo; dated 11th September 2026 inviting applications for the executive post of Senior Brand Marketing Manager.<br/><br/>
-        I completed my Master of Business Administration (MBA) with specialization in Marketing &amp; Brand Strategy from Faculty of Management Studies (FMS), Delhi University. Over the past seven years at Trident Group, I have spearheaded national retail campaigns, expanded digital D2C brand channels by 65%, and managed marketing budgets exceeding ₹25 Crores annually. My domain expertise covers consumer research, digital brand activation, and retail network expansion.<br/><br/>
-        Vardhman Textiles has long set the benchmark for global fabric manufacturing. I am eager to leverage my strategic brand experience to accelerate your global market expansion. My Bio-Data is enclosed herewith. I look forward to meeting you for a formal discussion.<br/><br/>
-        Yours faithfully<br/>
-        Sd/-<br/>
-        <b>(NEHA MEHRA)</b><br/>
-        Encl.: Bio-Data &amp; Portfolio
-      </div>
-
-      <div style="font-family: 'Courier New', Courier, monospace; font-size: 13.5px; line-height: 1.6;">
-        <div style="text-align: center; font-weight: 800; color: #8E2DE2; font-size: 15px; margin-bottom: 10px;">
-          CURRICULUM VITAE
-        </div>
-        <b>1. PERSONAL DETAILS:</b> Neha Mehra | D/o Shri R.P. Mehra | D.O.B: 05/08/1993 (33 Yrs) | Indian | Mobile: +91 98150-12345 | Email: <i>neha.marketing@gmail.com</i><br/><br/>
-        <b>2. ACADEMIC QUALIFICATIONS:</b><br/>
-        <div style="overflow-x: auto; margin: 6px 0;">
-          <table style="width: 100%; border-collapse: collapse; font-size: 12.5px; text-align: left; background: rgba(0,0,0,0.4);">
-            <tr style="border-bottom: 1px solid #8E2DE2; color: #8E2DE2;">
-              <th style="padding: 5px;">Exam</th><th style="padding: 5px;">Institution</th><th style="padding: 5px;">Board/Univ.</th><th style="padding: 5px;">Year</th><th style="padding: 5px;">% / Grade</th>
-            </tr>
-            <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-              <td style="padding: 5px;">MBA (Marketing)</td><td style="padding: 5px;">FMS, Delhi</td><td style="padding: 5px;">Delhi University</td><td style="padding: 5px;">2019</td><td style="padding: 5px;">84% (1st Div.)</td>
-            </tr>
-            <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-              <td style="padding: 5px;">B.Com (Hons.)</td><td style="padding: 5px;">Shri Ram College of Commerce (SRCC)</td><td style="padding: 5px;">Delhi University</td><td style="padding: 5px;">2016</td><td style="padding: 5px;">88% (1st Div.)</td>
-            </tr>
-            <tr>
-              <td style="padding: 5px;">Class XII (AISSCE)</td><td style="padding: 5px;">Sacred Heart Convent, Ldh</td><td style="padding: 5px;">CBSE</td><td style="padding: 5px;">2013</td><td style="padding: 5px;">95% (Distinction)</td>
-            </tr>
-          </table>
-        </div><br/>
-        <b>3. WORK EXPERIENCE:</b> 7 Years as Brand Manager at Trident Group, Ludhiana (2019 &ndash; Present)<br/>
-        <b>4. KEY SKILLS:</b> Omnichannel brand marketing, Google/Meta Ads Analytics, FMCG product launches, public relations.<br/>
-        <b>5. REFERENCES:</b><br/>
-        &bull; 1. Mr. Harish Thapar, Vice President (Marketing), Trident Group, Ludhiana (Ph: 98141-88990)<br/>
-        &bull; 2. Prof. Sanjeev Mittal, Dean, FMS Delhi University, New Delhi (Ph: 011-27667890)<br/><br/>
-        <div style="text-align: right;">
-          Signature: Sd/- &bull; Date: 15th September 2026
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- PART B: PRACTICE BANK -->
-  <h2 style="color: #8E2DE2; font-weight: bold; border-bottom: 2px solid #8E2DE2; padding-bottom: 6px; margin-top: 35px;">
-    Part B: Board Exam Practice Bank with Examiner Keys
-  </h2>
-
-  <div style="display: flex; flex-direction: column; gap: 18px; margin: 18px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #8E2DE2; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #8E2DE2; font-size: 16px;">Practice Q1 (Application for PGT Chemistry):</b>
-      <p style="margin: 6px 0; color: #FFFFFF;">
-        You are Amit/Amrita, M.Sc. Chemistry with B.Ed., residing at 22, Model Town, Jalandhar. Write a job application with Bio-Data for the post of PGT Chemistry in Hansraj Public School, Jalandhar.
-      </p>
-      <span style="color: #BA68C8; font-size: 14px;">
-        <b>Examiner Evaluation Key:</b> Two-part format. Qualifications grid must list M.Sc. (Chemistry), B.Ed., B.Sc. (Medical/Non-Medical), and Class XII. Include laboratory safety certifications and 2 academic referees.
-      </span>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #8E2DE2; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #8E2DE2; font-size: 16px;">Practice Q2 (Application for Senior Graphic Designer):</b>
-      <p style="margin: 6px 0; color: #FFFFFF;">
-        You are Priya/Praveen, B.Des. from National Institute of Design (NID). Write an application letter with Bio-Data to the Creative Director, PixelCraft Studios, Bangalore, for the post of Lead UI/UX and Graphic Designer.
-      </p>
-      <span style="color: #BA68C8; font-size: 14px;">
-        <b>Examiner Evaluation Key:</b> High-impact covering letter citing Figma, Adobe Creative Cloud proficiencies. Bio-Data must feature portfolio Behance link, design awards, and industry references.
-      </span>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #8E2DE2; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #8E2DE2; font-size: 16px;">Practice Q3 (Application for Sports Coach / Physical Director):</b>
-      <p style="margin: 6px 0; color: #FFFFFF;">
-        You are Vikram Singh, M.P.Ed. from NIS Patiala, national-level athletics medalist. Write an application letter with Bio-Data to the Principal, St. Stephen&rsquo;s Senior Secondary School, Chandigarh, for the post of Physical Education Director.
-      </p>
-      <span style="color: #BA68C8; font-size: 14px;">
-        <b>Examiner Evaluation Key:</b> Highlight NIS coaching credentials, sports achievements, first-aid CPR certification, and coaching references.
-      </span>
-    </div>
-  </div>
-
-</div>
-`;
-
-export const c12EngW4Mcqs = [
-  {
-    "id": "c12-eng-w4-m1",
-    "question": "What are the two mandatory distinct components of an Application for a Job?",
-    "options": [
-      "A):   A Covering Letter and a detailed Bio-Data / Curriculum Vitae",
-      "B):   An advertisement and a newspaper editorial",
-      "C):   A letter of complaint and a police report",
-      "D):   A speech and a debate argument"
-    ],
-    "correctAnswer": "a",
-    "explanation": "A job application must comprise a formal covering letter followed by an enclosed Bio-Data / CV."
+export const c12EngW4: ChapterContent = {
+  "id": "c12-eng-w4",
+  "number": 4,
+  "title": "Resume & Cover Letter Writing",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(179, 136, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #B388FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #B388FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E2D1FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #E2D1FF; font-weight: 700; }\n  .hl { color: #B388FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #B388FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #B388FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(179, 136, 255, 0.10); border: 1.5px dashed #B388FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #B388FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(179, 136, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(179, 136, 255, 0.18); border: 1px solid #B388FF; color: #E2D1FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(179, 136, 255, 0.2); color: #E2D1FF; }\n  .q-card .q-text, .q-card .sub-q { color: #B388FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(179, 136, 255, 0.35) !important; } .q-card .q-title { color: #B388FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #E2D1FF !important; } .q-card .sol-box { border-left-color: #B388FF !important; } .q-card .ext { background: rgba(179, 136, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Section</td><td>Creative Writing Skills</td></tr><tr><td style=\"white-space:nowrap\">Marks</td><td>5</td></tr><tr><td style=\"white-space:nowrap\">Two parts</td><td>Covering letter and bio-data (resume)</td></tr><tr><td style=\"white-space:nowrap\">Layout</td><td>Full block: everything at the left</td></tr><tr><td style=\"white-space:nowrap\">Qualifications</td><td>In a table</td></tr><tr><td style=\"white-space:nowrap\">References</td><td>At least two</td></tr><tr><td style=\"white-space:nowrap\">Must write</td><td>Encl.: Bio-data</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Marking Scheme</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Part</th><th>Marks and what is expected</th></tr><tr><td style=\"white-space:nowrap\">Format</td><td>1 mark: parts of the letter and the bio-data</td></tr><tr><td style=\"white-space:nowrap\">Content</td><td>2 marks: post, qualification, experience, details</td></tr><tr><td style=\"white-space:nowrap\">Expression</td><td>2 marks: grammar, polite style, good order</td></tr></table></div><div class=\"rev\" style=\"text-align:left!important\"><b>Total: 5 marks.</b></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. What is a Job Application?</div><div class=\"sol-step\"><div class=\"rev\">A job application tells an employer <b>who you are, what you have studied and why you are fit for the post</b>. It has two parts.</div><div class=\"pt\"><b>Part I, the covering letter:</b> a short formal letter in which you apply for the post.</div><div class=\"pt\"><b>Part II, the bio-data:</b> a list of facts about you. It is also called <b>resume</b> or <b>curriculum vitae (CV)</b>, which is Latin for ‘course of life’.</div><div class=\"rev\">A good application is <b>true, neat, brief and confident</b>. It neither boasts nor begs.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. Part I: The Covering Letter</div><div class=\"sol-step\"><div class=\"sec\">(i) Addresses and date</div><div class=\"rev\">Sender’s address (without name), date, and receiver’s post and address, all at the left.</div><div class=\"sec\">(ii) Subject</div><div class=\"rev\" style=\"text-align:left!important\">“Subject: Application for the post of ...”</div><div class=\"sec\">(iii) Paragraph 1: source and post</div><div class=\"rev\">“With reference to your advertisement in (newspaper) dated (date), I wish to apply for the post of ...”</div><div class=\"sec\">(iv) Paragraph 2: fitness for the post</div><div class=\"rev\">Your main qualification, experience and skills, and how they will help the employer.</div><div class=\"sec\">(v) Paragraph 3: request</div><div class=\"rev\" style=\"text-align:left!important\">Mention the enclosed bio-data and your readiness for an interview.</div><div class=\"sec\">(vi) Close</div><div class=\"rev\" style=\"text-align:left!important\">Yours faithfully, signature, name in capitals, and <b>Encl.: Bio-data</b>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Part II: The Bio-Data</div><div class=\"sol-step\"><div class=\"sec\">(i) Personal details</div><div class=\"rev\">Name, father’s name, date of birth and age, address, phone, email, nationality.</div><div class=\"sec\">(ii) Educational qualifications</div><div class=\"rev\">A <b>table</b> with examination, board or university, year and marks. Begin with the highest degree, or go from school to university. Keep one order.</div><div class=\"sec\">(iii) Experience</div><div class=\"rev\" style=\"text-align:left!important\">Post, institution and years.</div><div class=\"sec\">(iv) Skills and languages</div><div class=\"rev\">Computer skills, training, hobbies useful for the post, and languages known.</div><div class=\"sec\">(v) Salary expected</div><div class=\"rev\" style=\"text-align:left!important\">‘Negotiable’ is a safe word.</div><div class=\"sec\">(vi) References</div><div class=\"rev\">At least <b>two persons</b> with post and phone number. They must not be relatives.</div><div class=\"sec\">(vii) Declaration</div><div class=\"rev\">“I hereby declare that the above particulars are true to the best of my knowledge.” Then signature, date and place.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Format of the Bio-Data</div><div class=\"sol-step\"><div style=\"border:1.5px solid #B388FF;border-radius:8px;padding:12px 12px;background:rgba(179, 136, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#E2D1FF\">BIO-DATA</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Personal details</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Name:</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Father’s name:</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Date of birth and age:</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Address:</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Phone and email:</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Nationality:</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Educational qualifications</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">(table of examination, board, year, marks)</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Work experience</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Skills and languages known</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Salary expected</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">References</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">1. Name, post, phone</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">2. Name, post, phone</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Declaration</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Signature, date, place</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Letter and Bio-Data Compared</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Covering letter</th><th>Bio-data</th></tr><tr><td style=\"white-space:nowrap\">Form</td><td>Paragraphs</td><td>Headings and table</td></tr><tr><td style=\"white-space:nowrap\">Language</td><td>Full sentences</td><td>Short facts</td></tr><tr><td style=\"white-space:nowrap\">Purpose</td><td>To request and convince</td><td>To inform</td></tr><tr><td style=\"white-space:nowrap\">Close</td><td>Yours faithfully</td><td>Signature and date</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Method, Step by Step</div><div class=\"sol-step\"><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 418\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"418\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#B388FF\" text-anchor=\"middle\" font-weight=\"700\">Job application in six steps</text><text x=\"160\" y=\"38\" font-size=\"11\" fill=\"#CBD5E1\" text-anchor=\"middle\">From advertisement to signature</text><rect x=\"14\" y=\"50\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"70\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Note the post, the newspaper</text><text x=\"160\" y=\"86\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and the employer</text><line x1=\"160\" y1=\"98\" x2=\"160\" y2=\"105\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 111 L164 104 L156 104 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"112\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"132\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">List suitable qualifications</text><text x=\"160\" y=\"148\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and experience</text><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"167\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 173 L164 166 L156 166 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"174\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"201\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Write three short paragraphs</text><line x1=\"160\" y1=\"222\" x2=\"160\" y2=\"229\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 235 L164 228 L156 228 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"236\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"263\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Write ‘Encl.: Bio-data’</text><line x1=\"160\" y1=\"284\" x2=\"160\" y2=\"291\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 297 L164 290 L156 290 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"298\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"318\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Make the table</text><text x=\"160\" y=\"334\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">of qualifications</text><line x1=\"160\" y1=\"346\" x2=\"160\" y2=\"353\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 359 L164 352 L156 352 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"360\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"380\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Add two references</text><text x=\"160\" y=\"396\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and sign</text></svg></div><div class=\"diagram-caption\">Check that age, years and degrees agree</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. Useful Expressions</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">For</th><th>Expressions</th></tr><tr><td style=\"white-space:nowrap\">Beginning</td><td>With reference to your advertisement; I wish to apply for the post of</td></tr><tr><td style=\"white-space:nowrap\">Qualification</td><td>I hold a degree in; I have passed; I am qualified in</td></tr><tr><td style=\"white-space:nowrap\">Experience</td><td>I have worked for five years as; I have been handling</td></tr><tr><td style=\"white-space:nowrap\">Confidence</td><td>I am confident that I can; My experience will help me to</td></tr><tr><td style=\"white-space:nowrap\">Ending</td><td>My bio-data is enclosed; I shall be available for an interview on any date</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Common Mistakes and How to Avoid Them</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><colgroup><col style=\"width:46%%\"><col style=\"width:54%%\"></colgroup><tr><th>Mistake</th><th>Correct way</th></tr><tr><td>No ‘Encl.: Bio-data’</td><td>Write it below your name</td></tr><tr><td>Degrees in a paragraph</td><td>Make a table</td></tr><tr><td>No references</td><td>Give two with phone numbers</td></tr><tr><td>Relatives as referees</td><td>Teachers or former employers</td></tr><tr><td>Age does not match degrees</td><td>Check years: M.A., B.Ed. and 5 years’ work means about 28–32</td></tr><tr><td>Begging or boasting</td><td>Be polite and confident</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">applicant</td><td>one who applies</td></tr><tr><td style=\"white-space:nowrap\">resume / CV</td><td>a short record of one’s life and work</td></tr><tr><td style=\"white-space:nowrap\">qualification</td><td>degree or training that makes one fit</td></tr><tr><td style=\"white-space:nowrap\">testimonials</td><td>certificates of character or work</td></tr><tr><td style=\"white-space:nowrap\">referee</td><td>person who can speak about you</td></tr><tr><td style=\"white-space:nowrap\">enclosed</td><td>put inside with the letter</td></tr><tr><td style=\"white-space:nowrap\">candidature</td><td>being a candidate</td></tr><tr><td style=\"white-space:nowrap\">negotiable</td><td>open to discussion</td></tr><tr><td style=\"white-space:nowrap\">declaration</td><td>a formal statement</td></tr><tr><td style=\"white-space:nowrap\">proficiency</td><td>skill</td></tr></table></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c12-eng-w4-s1": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(179, 136, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #B388FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #B388FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E2D1FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #E2D1FF; font-weight: 700; }\n  .hl { color: #B388FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #B388FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #B388FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(179, 136, 255, 0.10); border: 1.5px dashed #B388FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #B388FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(179, 136, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(179, 136, 255, 0.18); border: 1px solid #B388FF; color: #E2D1FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(179, 136, 255, 0.2); color: #E2D1FF; }\n  .q-card .q-text, .q-card .sub-q { color: #B388FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(179, 136, 255, 0.35) !important; } .q-card .q-title { color: #B388FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #E2D1FF !important; } .q-card .sol-box { border-left-color: #B388FF !important; } .q-card .ext { background: rgba(179, 136, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Solved Sample 1</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Senior PGT English</div>\n    <div class=\"q-text\">You are Rahul/Rhea, M.A. (English), B.Ed., CTET qualified, residing at 16, Gandhi Nagar, Jammu. In response to an advertisement in ‘The Daily Excelsior’ for the post of Senior PGT English in Army Public School, Udhampur, write an application letter along with your complete Bio-Data.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"sec\">Part I: Covering letter</div><div style=\"border:1.5px solid #B388FF;border-radius:8px;padding:12px 12px;background:rgba(179, 136, 255,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">16, Gandhi Nagar</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Jammu 180004</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">12 October 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Principal</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Army Public School</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Udhampur 182101</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: Application for the post of Senior PGT English</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Respected Madam</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">With reference to your advertisement in ‘The Daily Excelsior’ dated 8 October 2026, I wish to apply for the post of Senior PGT English in your school.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">I hold an M.A. in English from the University of Jammu with 78% marks and a B.Ed. degree, and I have qualified CTET. I have taught English in CBSE schools for six years, four of them as PGT. My students have done very well in the board examinations. I use smart boards and group activities to make lessons interesting, and I have also been in charge of the debating society.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">I am confident that I can serve your school well. My bio-data is enclosed. I shall be available for an interview on any date convenient to you.</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours faithfully</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">RAHUL SHARMA</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Encl.: Bio-data and testimonials</div></div><div class=\"sec\">Part II: Bio-data</div><div style=\"border:1.5px solid #B388FF;border-radius:8px;padding:12px 12px;background:rgba(179, 136, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#E2D1FF\">BIO-DATA</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Personal details</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Name:</b> Rahul Sharma</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Father’s name:</b> Shri K.L. Sharma</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Date of birth:</b> 14 June 1994 (32 years)</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Nationality:</b> Indian</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Address:</b> 16, Gandhi Nagar, Jammu 180004</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Phone:</b> 94191-23XXX</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Email:</b> rsharma@xyz.com</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Educational qualifications</div><div style=\"margin:6px 0\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Exam</th><th>Board, year, marks</th></tr><tr><td style=\"white-space:nowrap\">B.Ed.</td><td>University of Jammu, 2020, 84%</td></tr><tr><td style=\"white-space:nowrap\">M.A. English</td><td>University of Jammu, 2018, 78%</td></tr><tr><td style=\"white-space:nowrap\">B.A. (Hons.)</td><td>University of Jammu, 2016, 80%</td></tr><tr><td style=\"white-space:nowrap\">Class XII</td><td>CBSE, 2013, 88%</td></tr><tr><td style=\"white-space:nowrap\">Class X</td><td>CBSE, 2011, 90%</td></tr></table></div></div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Work experience</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">PGT English, Heritage School, Jammu (2022 to present)</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">TGT English, Army Public School, BD Bari (2020–2022)</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Skills</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">CTET (Paper II); Google Classroom; debate club coordinator</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Languages known</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">English, Hindi, Dogri</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Salary expected</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Negotiable</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">References</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">1. Prof. Sunita Tickoo, Head, Dept. of English, University of Jammu, Ph: 0191-2435XXX</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">2. Mr Jagdish Chander, Principal, Heritage School, Jammu, Ph: 98100-34XXX</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Signature</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Date: 12 October 2026</div></div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w4-s2": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(179, 136, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #B388FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #B388FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E2D1FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #E2D1FF; font-weight: 700; }\n  .hl { color: #B388FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #B388FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #B388FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(179, 136, 255, 0.10); border: 1.5px dashed #B388FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #B388FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(179, 136, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(179, 136, 255, 0.18); border: 1px solid #B388FF; color: #E2D1FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(179, 136, 255, 0.2); color: #E2D1FF; }\n  .q-card .q-text, .q-card .sub-q { color: #B388FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(179, 136, 255, 0.35) !important; } .q-card .q-title { color: #B388FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #E2D1FF !important; } .q-card .sol-box { border-left-color: #B388FF !important; } .q-card .ext { background: rgba(179, 136, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Solved Sample 2</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Senior Financial Analyst</div>\n    <div class=\"q-text\">You are CA Mohit Bansal, residing at Flat 302, Green Enclave, Sector 21, Chandigarh. In response to an ad in ‘The Tribune’ for Senior Financial Analyst at Apex Global Industrial Enterprises, Mohali, write an application letter with complete Bio-Data.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"sec\">Part I: Covering letter</div><div style=\"border:1.5px solid #B388FF;border-radius:8px;padding:12px 12px;background:rgba(179, 136, 255,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Flat 302, Green Enclave, Sector 21</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Chandigarh 160022</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">5 September 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Director of Human Resources</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">M/s Apex Global Industrial Enterprises</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Industrial Area, Mohali 160071</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: Application for the post of Senior Financial Analyst</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sir</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">With reference to your advertisement in ‘The Tribune’ dated 1 September 2026, I wish to apply for the post of Senior Financial Analyst in your company.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">I am a Chartered Accountant and hold a B.Com. (Honours) degree from Panjab University with 86% marks. For the last five years I have worked as a senior audit consultant with Deloitte India. I have handled company audits, taxation and financial planning. I am skilled in the use of SAP, Advanced Excel and Power BI.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Your company is growing fast, and I am confident that my experience in taxation and cost control will be useful to it. My bio-data is enclosed. I shall be glad to appear for an interview at any time that suits you.</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours faithfully</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">CA MOHIT BANSAL</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Encl.: Bio-data and certificates</div></div><div class=\"sec\">Part II: Bio-data</div><div style=\"border:1.5px solid #B388FF;border-radius:8px;padding:12px 12px;background:rgba(179, 136, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#E2D1FF\">BIO-DATA</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Personal details</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Name:</b> Mohit Bansal</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Father’s name:</b> Shri R.K. Bansal</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Date of birth:</b> 20 July 1995 (31 years)</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Nationality:</b> Indian</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Address:</b> Flat 302, Green Enclave, Sector 21, Chandigarh</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Phone:</b> 98140-66XXX</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Email:</b> mohit.ca@xyz.com</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Educational qualifications</div><div style=\"margin:6px 0\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Exam</th><th>Board, year, marks</th></tr><tr><td style=\"white-space:nowrap\">CA</td><td>ICAI, 2020, Passed</td></tr><tr><td style=\"white-space:nowrap\">B.Com. (Hons.)</td><td>Panjab University, 2016, 86%</td></tr><tr><td style=\"white-space:nowrap\">Class XII</td><td>CBSE, 2013, 94%</td></tr><tr><td style=\"white-space:nowrap\">Class X</td><td>CBSE, 2011, 92%</td></tr></table></div></div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Work experience</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Senior Audit Consultant, Deloitte India, Gurugram (2021–2026)</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Skills</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">SAP, Tally Prime, Advanced Excel, Power BI</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Languages known</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">English, Hindi, Punjabi</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Salary expected</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Negotiable</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">References</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">1. CA Rajesh Singhania, Senior Partner, Singhania &amp; Co., New Delhi, Ph: 98112-99XXX</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">2. Dr. A.K. Malhotra, Dean of Commerce, Panjab University, Ph: 0172-2534XXX</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Signature</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Date: 5 September 2026</div></div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w4-s3": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(179, 136, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #B388FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #B388FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E2D1FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #E2D1FF; font-weight: 700; }\n  .hl { color: #B388FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #B388FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #B388FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(179, 136, 255, 0.10); border: 1.5px dashed #B388FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #B388FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(179, 136, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(179, 136, 255, 0.18); border: 1px solid #B388FF; color: #E2D1FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(179, 136, 255, 0.2); color: #E2D1FF; }\n  .q-card .q-text, .q-card .sub-q { color: #B388FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(179, 136, 255, 0.35) !important; } .q-card .q-title { color: #B388FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #E2D1FF !important; } .q-card .sol-box { border-left-color: #B388FF !important; } .q-card .ext { background: rgba(179, 136, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Solved Sample 3</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Full-Stack Software Developer</div>\n    <div class=\"q-text\">You are Kunal Sen, B.Tech (Computer Science), residing at 42, Civil Lines, Dehradun. Write an application letter with Bio-Data to the Head of Talent Acquisition, TechNexus Solutions, Noida, for the post of Full-Stack Software Developer.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"sec\">Part I: Covering letter</div><div style=\"border:1.5px solid #B388FF;border-radius:8px;padding:12px 12px;background:rgba(179, 136, 255,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">42, Civil Lines</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Dehradun 248001</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">18 November 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Head of Talent Acquisition</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">TechNexus Solutions</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sector 62, Noida 201309</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: Application for the post of Full-Stack Software Developer</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sir</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">With reference to your advertisement in ‘The Indian Express’ dated 14 November 2026, I wish to apply for the post of Full-Stack Software Developer in your company.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">I completed my B.Tech. in Computer Science from IIT Roorkee with a CGPA of 8.9. Since 2021 I have been working as a software engineer with CloudScale Technologies. I have built web applications with React and Node.js and managed large databases. I have also led a small team and finished every project in time. I enjoy solving difficult problems and learning new tools.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">I am sure that my skills will be of use to TechNexus. My bio-data is enclosed. I shall be happy to appear for a technical test and interview on any date.</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours faithfully</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">KUNAL SEN</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Encl.: Bio-data and list of projects</div></div><div class=\"sec\">Part II: Bio-data</div><div style=\"border:1.5px solid #B388FF;border-radius:8px;padding:12px 12px;background:rgba(179, 136, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#E2D1FF\">BIO-DATA</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Personal details</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Name:</b> Kunal Sen</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Father’s name:</b> Dr. S.K. Sen</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Date of birth:</b> 11 March 1999 (27 years)</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Nationality:</b> Indian</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Address:</b> 42, Civil Lines, Dehradun</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Phone:</b> 99100-88XXX</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Email:</b> kunal.sen@xyz.com</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Educational qualifications</div><div style=\"margin:6px 0\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Exam</th><th>Board, year, marks</th></tr><tr><td style=\"white-space:nowrap\">B.Tech.</td><td>Computer Science, IIT Roorkee, 2021, 8.9 CGPA</td></tr><tr><td style=\"white-space:nowrap\">Class XII</td><td>CBSE, 2017, 96%</td></tr><tr><td style=\"white-space:nowrap\">Class X</td><td>CBSE, 2015, 95%</td></tr></table></div></div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Work experience</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Software Engineer, CloudScale Technologies, Gurugram (2021 to present)</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Technical skills</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">JavaScript, TypeScript, React, Node.js, Python, PostgreSQL, Docker, AWS</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Languages known</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">English, Hindi, Bengali</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Salary expected</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Negotiable</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">References</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">1. Prof. Arvind Verma, Dept. of CSE, IIT Roorkee, Ph: 01332-28XXX</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">2. Mr Manish Saxena, Vice President, CloudScale Technologies, Ph: 98110-44XXX</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Signature</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Date: 18 November 2026</div></div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w4-s4": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(179, 136, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #B388FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #B388FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E2D1FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #E2D1FF; font-weight: 700; }\n  .hl { color: #B388FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #B388FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #B388FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(179, 136, 255, 0.10); border: 1.5px dashed #B388FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #B388FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(179, 136, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(179, 136, 255, 0.18); border: 1px solid #B388FF; color: #E2D1FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(179, 136, 255, 0.2); color: #E2D1FF; }\n  .q-card .q-text, .q-card .sub-q { color: #B388FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(179, 136, 255, 0.35) !important; } .q-card .q-title { color: #B388FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #E2D1FF !important; } .q-card .sol-box { border-left-color: #B388FF !important; } .q-card .ext { background: rgba(179, 136, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Solved Sample 4</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Senior Student Counselor</div>\n    <div class=\"q-text\">You are Dr. Shalini Mukherjee, M.Sc. Clinical Psychology, residing at 88, Park Street, New Delhi. Write an application letter with Bio-Data to the Chairman, Springdales Education Society, Delhi, for the post of Senior Student Counselor.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"sec\">Part I: Covering letter</div><div style=\"border:1.5px solid #B388FF;border-radius:8px;padding:12px 12px;background:rgba(179, 136, 255,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">88, Park Street</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">New Delhi 110001</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">10 December 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Chairman</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Springdales Education Society</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Pusa Road, New Delhi 110005</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: Application for the post of Senior Student Counsellor</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Respected Sir</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">With reference to your advertisement in ‘The Hindustan Times’ dated 5 December 2026, I wish to apply for the post of Senior Student Counsellor.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">I hold an M.Sc. in Clinical Psychology from Delhi University and an M.Phil. from NIMHANS, Bengaluru. I am registered with the Rehabilitation Council of India. For the last six years I have worked in a hospital and in a school. I have helped children to face exam stress, fear and learning difficulties, and I have held workshops for teachers and parents.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">I love to work with children and am confident that I can help your students to be happy and strong. My bio-data is enclosed. I shall be available for an interview on any date.</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours faithfully</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">DR. SHALINI MUKHERJEE</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Encl.: Bio-data and copy of RCI certificate</div></div><div class=\"sec\">Part II: Bio-data</div><div style=\"border:1.5px solid #B388FF;border-radius:8px;padding:12px 12px;background:rgba(179, 136, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#E2D1FF\">BIO-DATA</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Personal details</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Name:</b> Dr. Shalini Mukherjee</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Father’s name:</b> Dr. P.K. Mukherjee</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Date of birth:</b> 18 April 1992 (34 years)</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Nationality:</b> Indian</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Address:</b> 88, Park Street, New Delhi</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Phone:</b> 98188-77XXX</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Email:</b> shalini@xyz.com</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Educational qualifications</div><div style=\"margin:6px 0\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Exam</th><th>Board, year, marks</th></tr><tr><td style=\"white-space:nowrap\">M.Phil.</td><td>Clinical Psychology, NIMHANS, 2018, Distinction</td></tr><tr><td style=\"white-space:nowrap\">M.Sc.</td><td>Clinical Psychology, Delhi University, 2016, 82%</td></tr><tr><td style=\"white-space:nowrap\">B.A. (Hons.)</td><td>Delhi University, 2014, 84%</td></tr><tr><td style=\"white-space:nowrap\">Class XII</td><td>CBSE, 2011, 90%</td></tr></table></div></div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Work experience</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Senior Student Counsellor, Modern School, New Delhi (2022 to present)</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Clinical Psychologist, Fortis Hospital (2020–2022)</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Registration</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Rehabilitation Council of India, No. A-45XXX</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Languages known</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">English, Hindi, Bengali</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Salary expected</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Negotiable</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">References</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">1. Dr. K.K. Aggarwal, Senior Psychiatrist, Fortis Hospital, New Delhi, Ph: 98111-22XXX</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">2. Dr. Vijaylakshmi S., Principal, Modern School, New Delhi, Ph: 011-23314XXX</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Signature</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Date: 10 December 2026</div></div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w4-s5": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(179, 136, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #B388FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #B388FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E2D1FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #E2D1FF; font-weight: 700; }\n  .hl { color: #B388FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #B388FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #B388FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(179, 136, 255, 0.10); border: 1.5px dashed #B388FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #B388FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(179, 136, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(179, 136, 255, 0.18); border: 1px solid #B388FF; color: #E2D1FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(179, 136, 255, 0.2); color: #E2D1FF; }\n  .q-card .q-text, .q-card .sub-q { color: #B388FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(179, 136, 255, 0.35) !important; } .q-card .q-title { color: #B388FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #E2D1FF !important; } .q-card .sol-box { border-left-color: #B388FF !important; } .q-card .ext { background: rgba(179, 136, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Solved Sample 5</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Senior Brand Marketing Manager</div>\n    <div class=\"q-text\">You are Neha Mehra, MBA (Marketing), residing at 54, Mall Road, Ludhiana. Write a job application with Bio-Data to the Managing Director, M/s Vardhman Textiles Ltd., Ludhiana, for the post of Senior Brand Marketing Manager.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"sec\">Part I: Covering letter</div><div style=\"border:1.5px solid #B388FF;border-radius:8px;padding:12px 12px;background:rgba(179, 136, 255,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">54, Mall Road</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Ludhiana 141001</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">15 September 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Managing Director</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">M/s Vardhman Textiles Ltd.</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Ludhiana 141010</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: Application for the post of Senior Brand Marketing Manager</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sir</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">With reference to your advertisement in ‘The Economic Times’ dated 11 September 2026, I wish to apply for the post of Senior Brand Marketing Manager in your company.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">I hold an MBA in Marketing from the Faculty of Management Studies, Delhi. For the last seven years I have worked as Brand Manager with Trident Group. I have planned sales campaigns all over the country and increased online sales by 65%. I have also managed large budgets and trained new members of the team.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Your company is known for the quality of its cloth. I am confident that I can help to make its brands still more popular in India and abroad. My bio-data is enclosed. I shall be glad to meet you for an interview.</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours faithfully</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">NEHA MEHRA</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Encl.: Bio-data and testimonials</div></div><div class=\"sec\">Part II: Bio-data</div><div style=\"border:1.5px solid #B388FF;border-radius:8px;padding:12px 12px;background:rgba(179, 136, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#E2D1FF\">BIO-DATA</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Personal details</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Name:</b> Neha Mehra</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Father’s name:</b> Shri R.P. Mehra</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Date of birth:</b> 5 August 1995 (31 years)</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Nationality:</b> Indian</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Address:</b> 54, Mall Road, Ludhiana</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Phone:</b> 98150-12XXX</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\"><b>Email:</b> neha@xyz.com</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Educational qualifications</div><div style=\"margin:6px 0\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Exam</th><th>Board, year, marks</th></tr><tr><td style=\"white-space:nowrap\">MBA</td><td>Marketing, Delhi University, 2019, 84%</td></tr><tr><td style=\"white-space:nowrap\">B.Com. (Hons.)</td><td>Delhi University, 2016, 88%</td></tr><tr><td style=\"white-space:nowrap\">Class XII</td><td>CBSE, 2013, 95%</td></tr><tr><td style=\"white-space:nowrap\">Class X</td><td>CBSE, 2011, 93%</td></tr></table></div></div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Work experience</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Brand Manager, Trident Group, Ludhiana (2019 to present)</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Skills</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Brand planning, online advertising, market research, public relations</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Languages known</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">English, Hindi, Punjabi</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Salary expected</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Negotiable</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">References</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">1. Mr Harish Thapar, Vice President (Marketing), Trident Group, Ph: 98141-88XXX</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">2. Prof. Sanjeev Mittal, Dean, FMS, Delhi University, Ph: 011-27667XXX</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Signature</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Date: 15 September 2026</div></div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w4-prac": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(179, 136, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #B388FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #B388FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E2D1FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #E2D1FF; font-weight: 700; }\n  .hl { color: #B388FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #B388FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #B388FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(179, 136, 255, 0.10); border: 1.5px dashed #B388FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #B388FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(179, 136, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(179, 136, 255, 0.18); border: 1px solid #B388FF; color: #E2D1FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(179, 136, 255, 0.2); color: #E2D1FF; }\n  .q-card .q-text, .q-card .sub-q { color: #B388FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(179, 136, 255, 0.35) !important; } .q-card .q-title { color: #B388FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #E2D1FF !important; } .q-card .sol-box { border-left-color: #B388FF !important; } .q-card .ext { background: rgba(179, 136, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Practice Questions</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q1. Application for PGT Chemistry</div>\n    <div class=\"q-text\">You are Amit/Amrita, M.Sc. Chemistry with B.Ed., residing at 22, Model Town, Jalandhar. Write a job application with Bio-Data for the post of PGT Chemistry in Hansraj Public School, Jalandhar.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\">Covering letter and bio-data, both</div><div class=\"pt\">Table with M.Sc. (Chemistry), B.Ed., B.Sc. and Class XII</div><div class=\"pt\">Skill in laboratory work and safety</div><div class=\"pt\">Two references from the field of education</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q2. Application for Senior Graphic Designer</div>\n    <div class=\"q-text\">You are Priya/Praveen, B.Des. from National Institute of Design (NID). Write an application letter with Bio-Data to the Creative Director, PixelCraft Studios, Bangalore, for the post of Lead UI/UX and Graphic Designer.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\">Mention Figma and Adobe Creative Cloud in the covering letter</div><div class=\"pt\">Degree: B.Des. from NID</div><div class=\"pt\">Portfolio link and design awards</div><div class=\"pt\">Two references from the industry</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q3. Application for Sports Coach / Physical Director</div>\n    <div class=\"q-text\">You are Vikram Singh, M.P.Ed. from NIS Patiala, national-level athletics medalist. Write an application letter with Bio-Data to the Principal, St. Stephen’s Senior Secondary School, Chandigarh, for the post of Physical Education Director.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\">M.P.Ed. and training at NIS Patiala</div><div class=\"pt\">National-level medals in athletics</div><div class=\"pt\">First-aid and CPR certificate</div><div class=\"pt\">Two references, such as coaches</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c12-eng-w4-m2",
-    "question": "What is the total board marks weightage for the Job Application question?",
-    "options": [
-      "A):   10 Marks total",
-      "B):   5 Marks (Format 1M, Content 2M, Expression 2M)",
-      "C):   3 Marks total",
-      "D):   8 Marks total"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Job Application with Bio-Data carries 5 marks under the CBSE/JKBOSE senior secondary marking scheme."
-  },
-  {
-    "id": "c12-eng-w4-m3",
-    "question": "What notation is placed at the end of the covering letter to indicate enclosed documents?",
-    "options": [
-      "A):   'P.S. (Post Script)'",
-      "B):   'N.B. (Nota Bene)'",
-      "C):   'Encl.: Bio-Data / Curriculum Vitae'",
-      "D):   'Copy forwarded to Police'"
-    ],
-    "correctAnswer": "c",
-    "explanation": "'Encl.: Bio-Data' is the standard notation indicating that the resume is enclosed with the covering letter."
-  },
-  {
-    "id": "c12-eng-w4-m4",
-    "question": "How should the Educational Qualifications section in the Bio-Data ideally be organized?",
-    "options": [
-      "A):   As an informal narrative paragraph",
-      "B):   Using pie charts",
-      "C):   In reverse alphabetical order",
-      "D):   In a structured tabular grid showing Exam, Institution, Board/University, Year, and Percentage"
-    ],
-    "correctAnswer": "d",
-    "explanation": "A neat tabular grid provides clear, chronological, and verifiable presentation of academic milestones."
-  },
-  {
-    "id": "c12-eng-w4-m5",
-    "question": "What is the minimum recommended number of professional References required in a Bio-Data?",
-    "options": [
-      "A):   At least two credible professional referees with designations and phone numbers",
-      "B):   Ten personal relatives",
-      "C):   Zero references",
-      "D):   Only the student's parents"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Board rubrics mandate listing at least two credible referees (e.g., college professors or past employers)."
-  },
-  {
-    "id": "c12-eng-w4-m6",
-    "question": "What essential information should be cited in the opening paragraph of the covering letter?",
-    "options": [
-      "A):   The candidate's childhood hobbies",
-      "B):   The name of the newspaper, date of advertisement, and the specific post applied for",
-      "C):   The salary demanded immediately",
-      "D):   A critique of the company's website"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Paragraph 1 must cite the newspaper advertisement source, date, and the post being applied for."
-  },
-  {
-    "id": "c12-eng-w4-m7",
-    "question": "Under the modern block format, how must the covering letter be aligned?",
-    "options": [
-      "A):   Right-aligned for signature and center-aligned for subject",
-      "B):   Alternating between left and right margins",
-      "C):   Strictly aligned to the left margin throughout",
-      "D):   Indented with five spaces per paragraph"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Modern block format demands strict left alignment for all components of the letter and bio-data."
-  },
-  {
-    "id": "c12-eng-w4-m8",
-    "question": "Which personal detail should be included in the personal dossier of the Bio-Data?",
-    "options": [
-      "A):   Candidate's bank PIN number",
-      "B):   Social media passwords",
-      "C):   Favorite movie actor",
-      "D):   Date of Birth, Father's Name, Permanent Address, and Contact Coordinates"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Essential personal details include Date of Birth, Father's Name, Nationality, Address, Phone, and Email."
-  },
-  {
-    "id": "c12-eng-w4-m9",
-    "question": "What complimentary close is most standard for an Application for a Job?",
-    "options": [
-      "A):   'Yours faithfully' or 'Yours sincerely'",
-      "B):   'Cheers'",
-      "C):   'Yours obediently'",
-      "D):   'Your true pal'"
-    ],
-    "correctAnswer": "a",
-    "explanation": "'Yours faithfully' or 'Yours sincerely' is the formal standard complimentary closure."
-  },
-  {
-    "id": "c12-eng-w4-m10",
-    "question": "Why should family members and close friends be avoided as References in a professional Bio-Data?",
-    "options": [
-      "A):   Because they do not have phones",
-      "B):   Because professional references must be objective authorities capable of verifying work ethics and competence",
-      "C):   Because the law prohibits family names",
-      "D):   Because referees must be foreign nationals"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Referees must be objective professionals (professors, employers) who can vouch for character and skill."
-  },
-  {
-    "id": "c12-eng-w4-m11",
-    "question": "What is the recommended overall word limit for the Job Application (Letter + Bio-Data)?",
-    "options": [
-      "A):   50 words",
-      "B):   500 words",
-      "C):   120 to 150 words",
-      "D):   300 words"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The official board word limit for long writing skills is 120 to 150 words."
-  },
-  {
-    "id": "c12-eng-w4-m12",
-    "question": "What concluding phrase is appropriate in the third paragraph of the covering letter?",
-    "options": [
-      "A):   'Give me this job or I will apply elsewhere.'",
-      "B):   'I have no other options left.'",
-      "C):   'I hope to visit your office for free coffee.'",
-      "D):   'Looking forward to a favorable response and an opportunity to attend an interview.'"
-    ],
-    "correctAnswer": "d",
-    "explanation": "A courteous statement expressing anticipation of an interview is standard professional etiquette."
-  },
-  {
-    "id": "c12-eng-w4-m13",
-    "question": "In what chronological order should educational qualifications ideally be listed in the table?",
-    "options": [
-      "A):   Highest degree first (Reverse Chronological) or Chronological from School to University",
-      "B):   Random order based on exam difficulty",
-      "C):   Sorted by subject name",
-      "D):   Only the highest degree should be listed"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Either reverse chronological (highest degree first) or chronological progression (school to postgrad) is standard."
-  },
-  {
-    "id": "c12-eng-w4-m14",
-    "question": "What software proficiency is commonly cited under skills for administrative and accounting roles?",
-    "options": [
-      "A):   Video game streaming tools",
-      "B):   Tally Prime, Advanced MS Excel, ERP software, and MS Office",
-      "C):   Movie editing filters",
-      "D):   Social media chat bots"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Proficiency in MS Office, Excel, ERP, and Tally demonstrates workplace readiness."
-  },
-  {
-    "id": "c12-eng-w4-m15",
-    "question": "What declaration closes the Bio-Data document before the candidate's signature?",
-    "options": [
-      "A):   A poem on hard work",
-      "B):   A guarantee to never take sick leave",
-      "C):   A solemn affirmation stating: 'I hereby declare that the particulars stated above are true to the best of my knowledge'",
-      "D):   A list of family properties"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The standard legal declaration affirms that all submitted details are authentic and truthful."
-  },
-  {
-    "id": "c12-eng-w4-m16",
-    "question": "What is the penalty if a student writes only the covering letter and forgets the Bio-Data?",
-    "options": [
-      "A):   Loss of substantial marks allocated to Content and Format",
-      "B):   No penalty at all",
-      "C):   Automatic bonus marks",
-      "D):   Immediate cancellation of the paper"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Omitting the Bio-Data leaves the task incomplete, resulting in major deductions in Content and Format."
-  },
-  {
-    "id": "c12-eng-w4-m17",
-    "question": "What does the abbreviation 'CV' stand for in job applications?",
-    "options": [
-      "A):   Certified Verification",
-      "B):   Curriculum Vitae (Latin for 'course of life')",
-      "C):   Commercial Validity",
-      "D):   Corporate Vision"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Curriculum Vitae is a Latin expression literally translating to 'the course of one's life'."
-  },
-  {
-    "id": "c12-eng-w4-m18",
-    "question": "What tone should be maintained throughout the covering letter?",
-    "options": [
-      "A):   Overly boastful and arrogant",
-      "B):   Desperate and pleading",
-      "C):   Casual and humorous",
-      "D):   Courteous, confident, professional, and respectful"
-    ],
-    "correctAnswer": "d",
-    "explanation": "A balanced tone of professional confidence, humility, and courtesy is mandatory."
-  },
-  {
-    "id": "c12-eng-w4-m19",
-    "question": "Can fictitious academic scores and dates be written in the exam Bio-Data?",
-    "options": [
-      "A):   No, examiners verify past marksheets with universities",
-      "B):   Only government officers can write dates",
-      "C):   Yes, plausible academic credentials (e.g., 85% in CBSE) are fully accepted in exam simulations",
-      "D):   Only zero marks are permitted"
-    ],
-    "correctAnswer": "c",
-    "explanation": "In board exams, realistic plausible details are expected to demonstrate knowledge of layout."
-  },
-  {
-    "id": "c12-eng-w4-m20",
-    "question": "In the 5-mark marking scheme, what is assessed under 'Format' (1 Mark)?",
-    "options": [
-      "A):   Quality of paper used",
-      "B):   Length of handwriting only",
-      "C):   Drawing margins with red pens",
-      "D):   Sender's address, date, receiver's address, subject, salutation, covering letter, closure, and structured Bio-Data"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The Format mark evaluates complete, accurate presentation of all structural blocks of the letter and bio-data."
-  }
-];
+  "introduction": "Resume & Cover Letter Writing",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c12-eng-w4-mcq-1",
+      "question": "<div style='text-align: justify;'>What are the two mandatory distinct components of an Application for a Job?</div>",
+      "options": [
+        "A):   An advertisement and an editorial",
+        "B):   A complaint letter and a police report",
+        "C):   A covering letter and a bio-data",
+        "D):   A speech and a debate"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The application has two parts.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-2",
+      "question": "<div style='text-align: justify;'>What is the total board marks weightage for the Job Application question?</div>",
+      "options": [
+        "A):   3 marks",
+        "B):   5 marks",
+        "C):   8 marks",
+        "D):   10 marks"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Format 1, content 2 and expression 2 make 5 marks.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-3",
+      "question": "<div style='text-align: justify;'>What notation is placed at the end of the covering letter to indicate enclosed documents?</div>",
+      "options": [
+        "A):   ‘P.S.: I am a good worker’",
+        "B):   ‘N.B. (Nota Bene)’",
+        "C):   ‘Copy to the Police’",
+        "D):   ‘Encl.: Bio-data’"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It shows that the bio-data is sent with the letter.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-4",
+      "question": "<div style='text-align: justify;'>How should the Educational Qualifications section in the Bio-Data ideally be organised?</div>",
+      "options": [
+        "A):   In a paragraph written like a short story",
+        "B):   In a pie chart with many bright colours",
+        "C):   In a table with exam, board, year and marks",
+        "D):   In the reverse order of the English alphabet"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A table is clear and easy to read.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-5",
+      "question": "<div style='text-align: justify;'>What is the minimum recommended number of professional References required in a Bio-Data?</div>",
+      "options": [
+        "A):   At least two",
+        "B):   Ten or more relatives",
+        "C):   None at all",
+        "D):   Only the parents"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Two referees with designations and phone numbers are needed.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-6",
+      "question": "<div style='text-align: justify;'>What essential information should be cited in the opening paragraph of the covering letter?</div>",
+      "options": [
+        "A):   The games that one played as a small child",
+        "B):   The salary that one wants to get at once",
+        "C):   The faults of the company’s website",
+        "D):   The newspaper, its date and the post"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The first paragraph tells the source and the post.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-7",
+      "question": "<div style='text-align: justify;'>Under the modern block format, how must the covering letter be aligned?</div>",
+      "options": [
+        "A):   The signature on the right side",
+        "B):   Everything at the left margin",
+        "C):   Lines to the left and to the right by turns",
+        "D):   Each paragraph five spaces inside"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>This is the block format.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-8",
+      "question": "<div style='text-align: justify;'>Which personal detail should be included in the personal dossier of the Bio-Data?</div>",
+      "options": [
+        "A):   The secret number of one’s bank card",
+        "B):   Date of birth, father’s name, address and phone",
+        "C):   The passwords of one’s social media",
+        "D):   The name of one’s favourite film actor"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>These facts are needed by the employer.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-9",
+      "question": "<div style='text-align: justify;'>What complimentary close is most standard for an Application for a Job?</div>",
+      "options": [
+        "A):   ‘Yours faithfully’",
+        "B):   ‘Cheers’",
+        "C):   ‘With lots of love to you’",
+        "D):   ‘Your true pal’"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>It is a formal letter.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-10",
+      "question": "<div style='text-align: justify;'>Why should family members and close friends be avoided as References in a professional Bio-Data?</div>",
+      "options": [
+        "A):   They do not have any telephones in the house",
+        "B):   They may not give a fair opinion of one’s work",
+        "C):   The law does not allow names of the family",
+        "D):   The referees must be people from abroad"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Referees should be teachers or former employers.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-11",
+      "question": "<div style='text-align: justify;'>What is the recommended overall word limit for the Job Application (Letter + Bio-Data)?</div>",
+      "options": [
+        "A):   120 to 150 words",
+        "B):   Only 50 words",
+        "C):   300 to 350 words",
+        "D):   At least 500 words"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The answer should not be too long.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-12",
+      "question": "<div style='text-align: justify;'>What concluding phrase is appropriate in the third paragraph of the covering letter?</div>",
+      "options": [
+        "A):   ‘Give me this job or I will apply somewhere else.’",
+        "B):   ‘I have no other choice left, so please help me.’",
+        "C):   ‘I hope to visit your office for some free coffee.’",
+        "D):   ‘I shall be available for an interview on any date.’"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It is polite and confident.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-13",
+      "question": "<div style='text-align: justify;'>In what chronological order should educational qualifications ideally be listed in the table?</div>",
+      "options": [
+        "A):   Any order, according to how hard each one was",
+        "B):   The order of the names of the different subjects",
+        "C):   Highest degree first, or from school to university",
+        "D):   Only the highest degree, and nothing else at all"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>One clear order should be followed.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-14",
+      "question": "<div style='text-align: justify;'>What software proficiency is commonly cited under skills for administrative and accounting roles?</div>",
+      "options": [
+        "A):   Tools for the streaming of video games",
+        "B):   Filters for editing of movies",
+        "C):   Tally Prime, MS Excel and MS Office",
+        "D):   Chat bots of the social media"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>These are used in office and accounts work.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-15",
+      "question": "<div style='text-align: justify;'>What declaration closes the Bio-Data document before the candidate’s signature?</div>",
+      "options": [
+        "A):   ‘Hard work is the only key to all the success in our life.’",
+        "B):   ‘I promise that I shall never ask for any leave from work.’",
+        "C):   ‘My family owns a lot of land and many houses in the city.’",
+        "D):   ‘The above particulars are true to the best of my knowledge.’"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It is a declaration of truth.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-16",
+      "question": "<div style='text-align: justify;'>What is the penalty if a student writes only the covering letter and forgets the Bio-Data?</div>",
+      "options": [
+        "A):   Nothing is lost at all",
+        "B):   Extra marks are given for it",
+        "C):   The whole paper is cancelled",
+        "D):   Marks of format and content are lost"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The bio-data is a necessary part.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-17",
+      "question": "<div style='text-align: justify;'>What does the abbreviation ‘CV’ stand for in job applications?</div>",
+      "options": [
+        "A):   Certified Verification",
+        "B):   Curriculum Vitae",
+        "C):   Commercial Validity",
+        "D):   Corporate Vision"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>It is Latin for ‘course of life’.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-18",
+      "question": "<div style='text-align: justify;'>What tone should be maintained throughout the covering letter?</div>",
+      "options": [
+        "A):   Polite, confident and professional",
+        "B):   Proud, boastful and very arrogant",
+        "C):   Sad, helpless and full of begging",
+        "D):   Casual, funny and full of jokes"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The letter should make a good impression.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-19",
+      "question": "<div style='text-align: justify;'>Can fictitious academic scores and dates be written in the exam Bio-Data?</div>",
+      "options": [
+        "A):   Yes, if they are reasonable",
+        "B):   No, examiners check the old marksheets",
+        "C):   No, only officers may write dates",
+        "D):   Yes, but only zero marks are allowed"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The examination answer is only an exercise.</div>"
+    },
+    {
+      "id": "c12-eng-w4-mcq-20",
+      "question": "<div style='text-align: justify;'>In the 5-mark marking scheme, what is assessed under ‘Format’ (1 Mark)?</div>",
+      "options": [
+        "A):   The quality of the paper and the colour of the ink",
+        "B):   The length of the answer and the size of the words",
+        "C):   All the parts of the letter and an orderly bio-data",
+        "D):   The margins and the lines drawn with a red pen"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Format carries 1 mark.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c12-eng-w4-s1",
+      "name": "Sample 1",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w4-s2",
+      "name": "Sample 2",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w4-s3",
+      "name": "Sample 3",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w4-s4",
+      "name": "Sample 4",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w4-s5",
+      "name": "Sample 5",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w4-prac",
+      "name": "Practice",
+      "questions": []
+    }
+  ],
+  "examples": []
+};
