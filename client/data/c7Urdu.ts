@@ -1,0 +1,39 @@
+// Class 7 Urdu (JKBOSE — بہارستانِ اردو، اُردو کی ساتویں کتاب)
+// Single source of truth for the Class 7 Urdu buttons: category, number, Urdu title, book page and colour.
+// Titles, نثر / نظم labels and lesson numbers follow the book's contents page (فہرست, pp. 3–4). Numbers are the book's
+// own lesson numbers in both lists, so "سبق ۷" in the app is lesson 7 in the book. Only finished lessons are listed.
+
+import type { Chapter } from "./chapters";
+
+export type C7UrduCategory = "Prose" | "Nazms";
+
+export interface C7UrduEntry {
+  id: string;
+  number: number;
+  name: string;
+  category: C7UrduCategory;
+  /** صنف */
+  genre: string;
+  /** page in the textbook where the lesson starts */
+  page: number;
+  gradient: [string, string];
+}
+
+export const C7_URDU: C7UrduEntry[] = [
+  // حصۂ نثر
+  // حصۂ نظم
+  { id: "c7-urdu-1", number: 1, name: "ترانۂ وحدت", category: "Nazms", genre: "نظم", page: 7, gradient: ["#2ECC8F", "#0B6E4F"] },
+];
+
+/** Chapter lists per category, in the shape ChapterListScreen expects (otherSubjectsData["Class 7 Urdu"]). */
+export function c7UrduTopics(): Record<string, Chapter[]> {
+  const out: Record<string, Chapter[]> = {};
+  for (const e of C7_URDU) {
+    (out[e.category] ||= []).push({ id: e.id, number: e.number, name: e.name, color: e.gradient[0] });
+  }
+  return out;
+}
+
+export const C7_URDU_GRADIENTS: Record<string, string[]> = Object.fromEntries(
+  C7_URDU.map((e) => [e.id, e.gradient]),
+);

@@ -72,6 +72,7 @@ export const JiguuLogo = memo(function JiguuLogo({
     route.name === "Class7" ||
     route.name === "Class7SocialScience" ||
     route.name === "Class7English" ||
+    route.name === "Class7Urdu" ||
     params?.className === "Class 7" ||
     (typeof params?.subject === "string" &&
       params.subject.includes("Class 7")) ||

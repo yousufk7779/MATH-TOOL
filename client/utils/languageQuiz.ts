@@ -1,6 +1,6 @@
 /**
  * Chapter quizzes, built offline from the MCQs already inside every chapter:
- * English (Class 7–10), Urdu (Class 8–10) and Social Science (Class 7 & 8).
+ * English (Class 7–10), Urdu (Class 7–10) and Social Science (Class 7 & 8).
  * Class 8 English units have no MCQs of their own: their quiz MCQs are in data/c8EnglishQuiz.
  * Class 7 English quiz MCQs are in data/c7EnglishQuiz, one set per chapter or poem of each book; the Quiz
  * screen can start a mixed quiz or a quiz of one chapter.
@@ -16,6 +16,7 @@ import { C7_ENGLISH, C7EnglishBook } from "@/data/c7English";
 import { c7EnglishQuizMcqs } from "@/data/c7EnglishQuiz";
 import { C8_ENGLISH } from "@/data/c8English";
 import { c8EnglishQuizMcqs } from "@/data/c8EnglishQuiz";
+import { C7_URDU } from "@/data/c7Urdu";
 import { C8_URDU } from "@/data/c8Urdu";
 import { C9_URDU } from "@/data/c9Urdu";
 import { C10_URDU } from "@/data/c10Urdu";
@@ -33,7 +34,7 @@ const sstChapters = (key: string): ChapterRef[] =>
     .map((c) => ({ id: c.id, name: c.name }));
 
 const CHAPTER_LISTS: Record<string, Record<string, ChapterRef[]>> = {
-  "Class 7": { English: C7_ENGLISH, "Social Science": sstChapters("Class 7 Social Science") },
+  "Class 7": { English: C7_ENGLISH, Urdu: C7_URDU, "Social Science": sstChapters("Class 7 Social Science") },
   "Class 8": { English: C8_ENGLISH, Urdu: C8_URDU, "Social Science": sstChapters("Class 8 Social Science") },
   "Class 9": { English: C9_ENGLISH, Urdu: C9_URDU },
   "Class 10": { English: C10_ENGLISH, Urdu: C10_URDU },

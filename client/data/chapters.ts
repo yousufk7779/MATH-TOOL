@@ -3,6 +3,7 @@ import { c10EnglishTopics, C10_ENGLISH_GRADIENTS } from "./c10English";
 import { c9EnglishTopics, C9_ENGLISH_GRADIENTS } from "./c9English";
 import { c8EnglishTopics, C8_ENGLISH_GRADIENTS } from "./c8English";
 import { c7EnglishTopics, C7_ENGLISH_GRADIENTS } from "./c7English";
+import { c7UrduTopics, C7_URDU_GRADIENTS } from "./c7Urdu";
 import { c8UrduTopics, C8_URDU_GRADIENTS } from "./c8Urdu";
 import { c9UrduTopics, C9_URDU_GRADIENTS } from "./c9Urdu";
 import { c10UrduTopics, C10_URDU_GRADIENTS } from "./c10Urdu";
@@ -150,6 +151,8 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
   "Class 8 English": c8EnglishTopics(),
   // Class 7 English (JKBOSE): Book 1 Melody, Book 2 Let's Read
   "Class 7 English": c7EnglishTopics(),
+  // Class 7 Urdu (JKBOSE بہارستانِ اردو، اُردو کی ساتویں کتاب): Prose, Nazms
+  "Class 7 Urdu": c7UrduTopics(),
   // Class 8 Urdu (JKBOSE بہارستانِ اردو، اُردو کی آٹھویں کتاب): Prose, Nazms
   "Class 8 Urdu": c8UrduTopics(),
   // Class 9 Urdu (JKBOSE بہارستانِ اردو): Prose, Ghazals, Nazms, Grammar & Writing
@@ -1389,6 +1392,8 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (C8_ENGLISH_GRADIENTS[chapterId]) return C8_ENGLISH_GRADIENTS[chapterId];
   // Class 7 English: per-chapter gradients
   if (C7_ENGLISH_GRADIENTS[chapterId]) return C7_ENGLISH_GRADIENTS[chapterId];
+  // Class 7 Urdu: per-chapter gradients
+  if (C7_URDU_GRADIENTS[chapterId]) return C7_URDU_GRADIENTS[chapterId];
   // Class 8 Urdu: per-chapter gradients
   if (C8_URDU_GRADIENTS[chapterId]) return C8_URDU_GRADIENTS[chapterId];
   // Class 9 Urdu: per-chapter gradients
