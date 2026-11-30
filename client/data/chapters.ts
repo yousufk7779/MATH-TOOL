@@ -170,7 +170,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c11-eng-h7", number: 7, name: "The Ailing Planet: The Green Movement's Role", color: "#4CAF50", marks: "Prose", section: "Prose" },
       { id: "c11-eng-h8", number: 8, name: "Childhood", color: "#E040FB", marks: "Poem", section: "Poetry" },
       { id: "c11-eng-h9", number: 9, name: "The Adventure", color: "#8C9BFF", marks: "Prose", section: "Prose" },
-      { id: "c11-eng-h10", number: 10, name: "Silk Road", color: "#8D6E63", marks: "Prose", section: "Prose" },
+      { id: "c11-eng-h10", number: 10, name: "Silk Road", color: "#D7A98C", marks: "Prose", section: "Prose" },
       { id: "c11-eng-h11", number: 11, name: "Father to Son", color: "#FF5722", marks: "Poem", section: "Poetry" },
     ],
     Snapshots: [
@@ -1899,7 +1899,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
       "c11-eng-h7": ["#4CAF50", "#388E3C"], // Green Movement (The Ailing Planet)
       "c11-eng-h8": ["#E040FB", "#AA00FF"], // Nostalgic Magenta (Childhood)
       "c11-eng-h9": ["#8C9BFF", "#3F51B5"], // History Indigo (The Adventure)
-      "c11-eng-h10": ["#8D6E63", "#5D4037"], // Mountain Silk (Silk Road)
+      "c11-eng-h10": ["#D7A98C", "#8D6E63"], // Mountain Silk (Silk Road)
       "c11-eng-h11": ["#FF5722", "#E64A19"], // Deep Sunset (Father to Son)
       "c11-eng-s1": ["#00B0FF", "#0091EA"], // Electric Azure (Summer of Beautiful White Horse)
       "c11-eng-s2": ["#7C4DFF", "#651FFF"], // Deep Violet (The Address)

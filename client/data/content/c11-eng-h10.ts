@@ -1,695 +1,286 @@
-// Class 11 English (Hornbill) - Chapter 10: Silk Road by Nick Middleton
-// Standardized for JKBOSE & CBSE / NCERT Curriculum
-// Gold Standard 3-Tab Architecture & Deep High-Altitude Travelogue Guide
-// Theme Color: #8D6E63 (Earthy Brown / Himalayan Mountain Odyssey Theme)
-
-const themeColor = "#8D6E63";
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 1: REFERENCE OVERVIEW                         */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH10HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- QUICK GLOSSARY & TRAVELOGUE SNAPSHOT CARD -->
-  <div style="background: rgba(141, 110, 99, 0.08); border: 1.5px solid #8D6E63; border-radius: 12px; padding: 18px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-    <h2 class="text-center" style="color: #8D6E63; font-weight: bold; margin: 0 0 6px 0; font-size: 20px;">📖 Quick Glossary &amp; Essential Travelogue Snapshot</h2>
-    <p class="text-center" style="color: #D7CCC8; margin: 0 0 16px 0; font-size: 14.5px;">Hornbill Prose &bull; Chapter 10: Silk Road &bull; Nick Middleton</p>
-
-    <div style="display: flex; flex-direction: column; gap: 12px;">
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #8D6E63; border-radius: 6px;">
-        <b style="color: #8D6E63; font-size: 16px; display: block; margin-bottom: 4px;">1. Form &amp; Genre:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">High-Altitude Travel Narrative &amp; Geographical Memoir. Chronicles an arduous, humorous, and culturally rich journey across the ancient Silk Road route on the Tibetan Plateau toward Mount Kailash to perform the sacred <i>Kora</i>.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #8D6E63; border-radius: 6px;">
-        <b style="color: #8D6E63; font-size: 16px; display: block; margin-bottom: 4px;">2. Central Pilgrimage Quest:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Undertaking the sacred circumambulation (<b>Kora</b>) of <b>Mount Kailash</b> &mdash; revered equally in Hinduism, Buddhism, Jainism, and Bon &mdash; overcoming altitude sickness, extreme cold, and cultural disorientation.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #8D6E63; border-radius: 6px;">
-        <b style="color: #8D6E63; font-size: 16px; display: block; margin-bottom: 4px;">3. The Key Companions:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;"><b>Tsetan</b> (experienced, resourceful Tibetan driver-mechanic), <b>Daniel</b> (translator en route to Lhasa), and <b>Norbu</b> (an English-speaking Tibetan scholar from the Chinese Academy of Social Sciences in Beijing).</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #8D6E63; border-radius: 6px;">
-        <b style="color: #8D6E63; font-size: 16px; display: block; margin-bottom: 4px;">4. Stark Realism vs Romantic Myth:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Contrasts the mystical legends of <b>Lake Manasarovar</b> and Mount Kailash with the grim, garbage-strewn reality of <b>Hor</b> and the decrepit, windblown desolation of <b>Darchen</b>.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION 2.1: ABOUT THE AUTHOR -->
-  <h2 style="color: #8D6E63; font-weight: bold; border-bottom: 2px solid #8D6E63; padding-bottom: 6px; margin-top: 30px;">2.1 About the Author &mdash; Nick Middleton</h2>
-  <div style="background: rgba(255,255,255,0.03); border-radius: 8px; padding: 16px; margin: 16px 0; border: 1px solid rgba(255,255,255,0.1);">
-    <p><b>Nick Middleton</b> (born 1960) is an internationally acclaimed British physical geographer, Oxford University academic, Fellow of St Anne's College, environmental consultant, and intrepid explorer. He has authored over thirty authoritative volumes on geography, climate extremes, and natural disasters, including <i>Going to Extremes</i>, <i>Surviving Extremes</i>, and <i>Rivers: A Very Short Introduction</i>.</p>
-    <p style="margin-top: 10px;">As a professional geographer, Middleton brings a keen scientific eye to his travel writing. Rather than romanticizing the mystical Orient with exotic stereotypes, he renders the harsh physical geography of Tibet &mdash; its atmospheric pressure differentials, permafrost, scree slopes, and biological adaptations &mdash; with self-deprecating British humor, clinical geographic accuracy, and deep human empathy.</p>
-  </div>
-
-  <!-- SECTION 2.2: DETAILED THEMATIC EXPOSITION -->
-  <h2 style="color: #8D6E63; font-weight: bold; border-bottom: 2px solid #8D6E63; padding-bottom: 6px; margin-top: 30px;">2.2 Deep Geographical &amp; Narrative Analysis</h2>
-
-  <h3 style="color: #8D6E63; margin-top: 20px;">(i) Departure from Ravu &amp; The Tibetan Plateau Landscape</h3>
-  <p>The travelogue opens on a pristine dawn at <b>Ravu</b>, where Nick prepares to embark on the challenging trek toward Mount Kailash. His host, <b>Lhamo</b>, gifts him a long-sleeved sheepskin coat &mdash; the traditional heavy attire worn by Tibetan pastoral nomads (<i>drokbas</i>) &mdash; to protect against the sub-zero Himalayan winds. Accompanied by <b>Tsetan</b>, an expert Tibetan driver whose four-wheel-drive vehicle handles treacherous mountainous terrain, and <b>Daniel</b>, an English-speaking companion returning to Lhasa, they set off across the plateau.</p>
-  <p style="margin-top: 10px;">As they ascend onto the rolling highlands, the geography unfolds with stark grandeur. Middleton observes wild herds of <b>Kyang</b> (Tibetan wild asses) galloping in synchronized formation across the arid grasslands, kicking up colossal plumes of golden dust. Solitary nomad families live in dark tents fashioned from woven yak hair, guarded by fearsome <b>Tibetan Mastiffs</b>.</p>
-  <p style="margin-top: 10px;">These massive black dogs &mdash; revered in ancient history as guard dogs for imperial Chinese courts &mdash; display ferocious territorial aggression. Spotting the approaching vehicle, they charge headlong like explosive projectiles, barking thunderously with enormous jaws and running alongside the car for hundreds of meters before retreating into their pasture perimeter.</p>
-
-  <h3 style="color: #8D6E63; margin-top: 20px;">(ii) The High Passes: Snowdrifts &amp; Engineering Improvisation</h3>
-  <p>The journey climbs through sharp switchbacks and dizzying elevations. At <b>5,210 meters</b>, atmospheric pressure drops precipitously. The vehicle begins to labor; the thin air starves the engine of oxygen, and Middleton suffers from a throbbing high-altitude headache. The fuel tank hisses violently when Tsetan loosens the cap to release expanding pressurized vapors.</p>
-  <p style="margin-top: 10px;">Suddenly, the road is completely barricaded by an impassable sheet of <b>frozen snow and ice</b> spanning a steep mountain curve. A sheer drop plunges into the valley below. Tsetan displays remarkable mountain ingenuity: instead of risking a slide down the abyss, he shovels handfuls of coarse dirt, dust, and gravel from the mountain slope across the glistening ice, creating a textured surface that provides traction for the tires. Slowly, with masterly precision, Tsetan steers the vehicle across the treacherous glaze.</p>
-  <p style="margin-top: 10px;">They reach the summit of the pass at an altitude of <b>5,515 meters</b>. In accordance with ancient Buddhist tradition, the summit is marked by a sacred <b>cairn of rocks</b> adorned with tattered prayer flags and white silk scarves (*katas*). Tsetan and the passengers circumambulate the cairn in a clockwise direction to ensure safe passage before descending the perilous northern slopes.</p>
-
-  <h3 style="color: #8D6E63; margin-top: 20px;">(iii) Hor: The Shattered Illusion of Lake Manasarovar</h3>
-  <p>By late afternoon, the travelers arrive at <b>Hor</b>, an ancient settlement situated along the historic East-West trade route on the shores of sacred <b>Lake Manasarovar</b>. Here, Daniel bids farewell, hitching a ride on a passing commercial transport truck toward Lhasa.</p>
-  <p style="margin-top: 10px;">Middleton presents a devastating, unvarnished contrast between mythic spiritual lore and grim ecological reality. Classical Hindu and Buddhist scriptures celebrate Lake Manasarovar as the supreme spiritual cradle of the four great sacred Asian rivers &mdash; the Indus, the Ganges, the Sutlej, and the Brahmaputra (though scientifically, only the Sutlej genuinely originates from the lake, while the headwaters of the others rise near Mount Kailash).</p>
-  <p style="margin-top: 10px;">However, the town of <b>Hor</b> itself is an unspeakably grim, dust-choked eyesore. Devoid of vegetation, it sits amid years of uncollected urban debris &mdash; rusting metal cans, shattered glass bottles, and windblown plastic refuse littered haphazardly across the barren gravel. Middleton waits in Hor's lone, dilapidated cafe &mdash; a crude concrete room staffed by a Chinese youth who wipes tables with a grease-stained rag &mdash; while Tsetan repairs two punctured tires using water from a roadside bucket.</p>
-
-  <h3 style="color: #8D6E63; margin-top: 20px;">(iv) Darchen &amp; The Nocturnal Respiratory Crisis</h3>
-  <p>They reach <b>Darchen</b>, the traditional staging post for Mount Kailash pilgrims, around 10:30 p.m. Situated at an altitude of over 4,700 meters, Darchen proves bitterly cold, windy, and austere.</p>
-  <p style="margin-top: 10px;">That night, Middleton suffers a terrifying medical emergency caused by acute <b>high-altitude pulmonary congestion</b>. His nasal passages are blocked; breathing through his mouth causes his throat to become raw, raspy, and parched. Most alarmingly, whenever he drifts toward sleep, his chest tightens and his subconscious breathing ceases (*sleep apnea* triggered by hypoxic atmospheric pressure), forcing him to gasp awake in terror. Fearing that falling asleep might prove fatal, the exhausted geographer spends the entire night sitting upright against his pillow, struggling for breath.</p>
-  <p style="margin-top: 10px;">The next morning, Tsetan takes him to the <b>Darchen Medical College</b>. The facility resembles an austere monastery rather than a hospital. The Tibetan physician &mdash; dressed not in a sterile white lab coat, but in a thick traditional woolen tunic and a fur-trimmed cap &mdash; performs the classical Tibetan diagnostic ritual of feeling the pulses in Middleton's wrists. He diagnoses him with acute cold and high-altitude reaction, prescribing a 5-day regimen of traditional <b>Tibetan herbal medicine</b>: brown herbal pellets packaged in hand-folded paper packets that resemble cinnamon powder and pellets of dried dung. Middleton consumes them religiously in warm water; remarkably, the remedy relieves his sinuses, and that night, he sleeps peacefully like a log.</p>
-
-  <h3 style="color: #8D6E63; margin-top: 20px;">(v) Desolation Turned to Camaraderie: Meeting Norbu</h3>
-  <p>Once healthy, Middleton confronts a demoralizing reality: <b>Darchen is virtually deserted</b>. Having arrived early in the pilgrimage season, he finds no other travelers or international tourists. The dusty town is cluttered with heaps of garbage, barking stray dogs, and decrepit shanties. To make matters worse, Tsetan departs back to Lhasa, leaving Middleton isolated. The prospect of performing the solitary, 54-kilometer high-altitude <i>Kora</i> around Mount Kailash alone in sub-zero terrain feels overwhelming and hazardous.</p>
-  <p style="margin-top: 10px;">While nursing his frustration over black tea in Darchen's only functional cafe, Middleton notices a man reading an English novel. Striking up a conversation, he meets <b>Norbu</b>, an ethnic Tibetan scholar employed at the <b>Chinese Academy of Social Sciences in Beijing</b>. Norbu has spent years writing academic research monographs on the religious significance of the Kailash <i>Kora</i> in Buddhist literature, yet had never actually set foot on the mountain to perform the physical ritual himself.</p>
-  <p style="margin-top: 10px;">Neither Middleton nor Norbu fits the stereotype of the devout, self-abnegating ascetic. Norbu is rotund, out of shape, and comical, cheerfully declaring that his generous belly was not designed for the grueling ritual of prostrations across rocky scree: <i>"It's too much work!"</i> he laughs. Instead, the pragmatic scholar and the physical geographer form a delighted alliance: they decide to hire a pair of yaks to transport their luggage and undertake the sacred Kailash <i>Kora</i> together as intellectual companions, turning isolation into warm, humorous camaraderie.</p>
-
-  <!-- SECTION 2.3: MASTER COMPARISON MATRIX -->
-  <h2 style="color: #8D6E63; font-weight: bold; border-bottom: 2px solid #8D6E63; padding-bottom: 6px; margin-top: 35px;">2.3 Master Comparison Matrix: Sacred Myth vs Ground Reality</h2>
-
-  <div style="overflow-x: auto; margin: 20px 0;" class="table-container">
-    <table style="width: 100%; border-collapse: collapse; border: 1.5px solid #8D6E63; font-size: 15px;">
-      <thead>
-        <tr style="background: rgba(141, 110, 99, 0.25); color: #8D6E63;">
-          <th style="border: 1px solid #8D6E63; padding: 12px; text-align: left; width: 22%;">Aspect</th>
-          <th style="border: 1px solid #8D6E63; padding: 12px; text-align: left; width: 38%;">The Sacred Myth / Romantic Expectation</th>
-          <th style="border: 1px solid #8D6E63; padding: 12px; text-align: left; width: 40%;">The Physical Reality / Middleton's Observations</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;"><b style="color: #8D6E63;">Lake Manasarovar</b></td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;">Holy freshwater lake praised by travelers (Sven Hedin, Ekai Kawaguchi) as celestial paradise; origin of 4 sacred rivers.</td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;">Scientifically, only the Sutlej flows out; its shore settlement of Hor is a grim, bleak, rubbish-strewn eyesore of rusted cans.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;"><b style="color: #8D6E63;">Town of Darchen</b></td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;">Bustling, vibrant spiritual base camp teeming with devout, prayerful pilgrims embarking on sacred circumambulation.</td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;">Desolate, wind-blasted, dusty outpost cluttered with trash and wild dogs; deserted due to arriving too early in the season.</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;"><b style="color: #8D6E63;">Pilgrims (The Ideal)</b></td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;">Austere, ascetic, intensely pious spiritual seekers performing exhausting physical prostrations around the 54-km perimeter.</td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;">Norbu: an out-of-shape Beijing academic who dislikes prostrations because his belly is too large; Middleton: a skeptical, cold-afflicted geographer.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;"><b style="color: #8D6E63;">Medical Treatment</b></td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;">High-tech clinical oxygen tanks or mystical spiritual healing chants.</td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;">Tibetan monastic doctor feeling wrist pulse; prescribing foul-looking brown pellets wrapped in newspaper that cure him completely.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 2.4: MASTER LITERARY & STYLISTIC DEVICES TABLE -->
-  <h2 style="color: #8D6E63; font-weight: bold; border-bottom: 2px solid #8D6E63; padding-bottom: 6px; margin-top: 35px;">2.4 Master Literary &amp; Stylistic Devices Table</h2>
-
-  <div style="overflow-x: auto; margin: 20px 0;" class="table-container">
-    <table style="width: 100%; border-collapse: collapse; border: 1.5px solid #8D6E63; font-size: 15px;">
-      <thead>
-        <tr style="background: rgba(141, 110, 99, 0.25); color: #8D6E63;">
-          <th style="border: 1px solid #8D6E63; padding: 12px; text-align: left; width: 22%;">Literary Device</th>
-          <th style="border: 1px solid #8D6E63; padding: 12px; text-align: left; width: 38%;">Textual Illustration</th>
-          <th style="border: 1px solid #8D6E63; padding: 12px; text-align: left; width: 40%;">Narrative Purpose &amp; Critical Effect</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;"><b style="color: #8D6E63;">Simile &amp; Metaphor</b></td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px; font-style: italic; color: #D7CCC8;">"running as fast as a bullet" (Tibetan mastiff) / "like a huge white lake" (snowdrifts)</td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;">Creates dynamic, vivid sensory impressions of speed, raw wildness, and sheer geographical scale across the barren landscape.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;"><b style="color: #8D6E63;">Self-Deprecating Humor</b></td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px; font-style: italic; color: #D7CCC8;">Middleton gasping awake afraid he'd die / Norbu laughing that his fat stomach was not built for prostrations.</td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;">Humanizes the perilous journey, deflating pretentious explorer heroics and establishing an engaging, relatable bond with the reader.</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;"><b style="color: #8D6E63;">Dramatic Contrast</b></td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px; font-style: italic; color: #D7CCC8;">The pristine spiritual legends of Lake Manasarovar contrasted with Hor's filthy heaps of rubbish.</td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;">Exposes the harsh reality of human environmental neglect, puncturing romanticized oriental myths with journalistic honesty.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;"><b style="color: #8D6E63;">Sensory Imagery</b></td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px; font-style: italic; color: #D7CCC8;">"parched throat", "hissing petrol tank", "crunching gravel", "foul herbal pellets tasting like cinnamon"</td>
-          <td style="border: 1px solid #8D6E63; padding: 10px 12px;">Evokes the tactile, olfactory, and auditory physical reality of extreme high-altitude travel with visceral immediacy.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 2.5: COMPREHENSIVE VOCABULARY GLOSSARY -->
-  <h2 style="color: #8D6E63; font-weight: bold; border-bottom: 2px solid #8D6E63; padding-bottom: 6px; margin-top: 35px;">2.5 High-Frequency Board Vocabulary &amp; Regional Terminology</h2>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 20px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #8D6E63; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #8D6E63;">1. Kora:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">The sacred ritual circumambulation performed clockwise around a holy mountain (such as Mount Kailash) or Buddhist temple.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #8D6E63; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #8D6E63;">2. Drokba:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">Tibetan pastoral nomads who herd yaks and sheep across the high plains, living in yak-hair tents and wearing long sheepskin coats.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #8D6E63; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #8D6E63;">3. Kyang:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">The Tibetan wild ass (<i>Equus kiang</i>), celebrated for its speed, stamina, and synchronized herd galloping across high arid plateaus.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #8D6E63; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #8D6E63;">4. Cairn:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">A human-made mound of rough stones piled up as a high-altitude landmark or sacred Buddhist shrine draped with prayer flags.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #8D6E63; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #8D6E63;">5. Sleep Apnea:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">A potentially serious sleep disorder in which breathing repeatedly stops and starts, exacerbated here by acute hypoxic high altitude.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #8D6E63; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #8D6E63;">6. Prostration:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">The devotional act of casting oneself stretched face down on the ground in total reverence, performed by devout pilgrims circling Mount Kailash.</span>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 2: BOARD SOLUTIONS                           */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH10HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- SECTION A: EXTRACT-BASED QUESTIONS -->
-  <h2 style="color: #8D6E63; font-weight: bold; border-bottom: 2px solid #8D6E63; padding-bottom: 6px;">Section A: Extract-Based Comprehension Questions (16 Marks &bull; 1 Mark Each)</h2>
-  <p style="margin-bottom: 20px; color: #D7CCC8; font-size: 14.5px;">Read the following passages from Nick Middleton's travelogue and answer the accompanying questions accurately.</p>
-
-  <!-- EXTRACT 1 -->
-  <div style="background: rgba(141, 110, 99, 0.06); border: 1.5px solid #8D6E63; border-radius: 8px; padding: 16px; margin: 16px 0;">
-    <b style="color: #8D6E63; font-size: 16px;">Passage Extract 1:</b>
-    <p style="font-style: italic; color: #D7CCC8; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;As we passed these nomad tents, pitched in lonely isolation, there would almost certainly be a Tibetan mastiff standing guard. These big, black dogs would tilt their great big heads when they became aware of our approach and fix us in their sights. As we drew nearer, they would explode into action, speeding directly towards us, like a bullet from a gun and nearly as fast...&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #8D6E63; margin: 10px 0 4px 0; font-size: 15.5px;">Question 1.1:</h3>
-      <p><b>Where were the Tibetan mastiffs stationed and what was their primary function?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> They were stationed outside isolated nomad tents, acting as fierce guard dogs to protect families, livestock, and property.</p>
-
-      <h3 style="color: #8D6E63; margin: 14px 0 4px 0; font-size: 15.5px;">Question 1.2:</h3>
-      <p><b>Identify the literary device used to describe the speed of the dogs.</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> A <b>simile</b> is used in the phrase: <i>"speeding directly towards us, like a bullet from a gun"</i>.</p>
-
-      <h3 style="color: #8D6E63; margin: 14px 0 4px 0; font-size: 15.5px;">Question 1.3:</h3>
-      <p><b>Why were Tibetan mastiffs prized in the imperial courts of China in ancient times?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> They were highly prized as ferocious hunting dogs and bodyguard animals due to their immense size, fearless courage, and powerful jaws.</p>
-
-      <h3 style="color: #8D6E63; margin: 14px 0 4px 0; font-size: 15.5px;">Question 1.4:</h3>
-      <p><b>How did the mastiffs behave once the car passed beyond their territory?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> After fiercely chasing the vehicle for a hundred meters or more, they would stop, bark a final warning, and trot back to their posts.</p>
-    </div>
-  </div>
-
-  <!-- EXTRACT 2 -->
-  <div style="background: rgba(141, 110, 99, 0.06); border: 1.5px solid #8D6E63; border-radius: 8px; padding: 16px; margin: 24px 0;">
-    <b style="color: #8D6E63; font-size: 16px;">Passage Extract 2:</b>
-    <p style="font-style: italic; color: #D7CCC8; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;By late afternoon we had reached the small town of Hor, back on the main east-west highway that followed the old trade route from Lhasa to Kashmir. Daniel, who was returning to Lhasa, found a ride in a truck, so Tsetan and I bade him farewell outside the town's only cafe. Hor was a grim, miserable place. There was no vegetation whatsoever, just dust and rocks, liberally scattered with years of accumulated rubbish...&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #8D6E63; margin: 10px 0 4px 0; font-size: 15.5px;">Question 2.1:</h3>
-      <p><b>What historic trade highway passed through the town of Hor?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> The historic East-West highway that traced the ancient trade route connecting <b>Lhasa to Kashmir</b>.</p>
-
-      <h3 style="color: #8D6E63; margin: 14px 0 4px 0; font-size: 15.5px;">Question 2.2:</h3>
-      <p><b>Why did Daniel depart from Nick and Tsetan at Hor?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> Daniel's mission was complete and he needed to return to his base in <b>Lhasa</b>, hitching a ride on a passing commercial truck.</p>
-
-      <h3 style="color: #8D6E63; margin: 14px 0 4px 0; font-size: 15.5px;">Question 2.3:</h3>
-      <p><b>How does the author describe the physical environment of Hor?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> Hor is described as a grim, miserable place completely devoid of vegetation, smothered in dust and rocks, and strewn with years of accumulated garbage.</p>
-
-      <h3 style="color: #8D6E63; margin: 14px 0 4px 0; font-size: 15.5px;">Question 2.4:</h3>
-      <p><b>Why was the grim reality of Hor deeply disappointing to travelers?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> Hor sits on the sacred shore of Lake Manasarovar; travelers expect spiritual splendor, but encounter filthy, depressing squalor.</p>
-    </div>
-  </div>
-
-  <!-- EXTRACT 3 -->
-  <div style="background: rgba(141, 110, 99, 0.06); border: 1.5px solid #8D6E63; border-radius: 8px; padding: 16px; margin: 24px 0;">
-    <b style="color: #8D6E63; font-size: 16px;">Passage Extract 3:</b>
-    <p style="font-style: italic; color: #D7CCC8; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;The doctor wore a thick, woollen tunic and a fur hat. No white coat. When I explained my symptoms, he asked me a few questions while feeling the veins in my wrist. 'It's a cold,' he said through Tsetan. 'A cold and the effects of altitude. I'll give you something for it.' He gave me a five-day course of Tibetan medicine &mdash; a brownish powder in fifteen small packages...&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #8D6E63; margin: 10px 0 4px 0; font-size: 15.5px;">Question 3.1:</h3>
-      <p><b>Where did this medical examination take place and what was unusual about the doctor's attire?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> It took place at the <b>Darchen Medical College</b>. The doctor wore a traditional thick woollen tunic and a fur cap instead of a modern white clinical coat.</p>
-
-      <h3 style="color: #8D6E63; margin: 14px 0 4px 0; font-size: 15.5px;">Question 3.2:</h3>
-      <p><b>What diagnostic procedure did the Tibetan doctor use to assess Middleton?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> He felt the pulses and veins in the author's wrist, practicing traditional Tibetan pulse diagnosis.</p>
-
-      <h3 style="color: #8D6E63; margin: 14px 0 4px 0; font-size: 15.5px;">Question 3.3:</h3>
-      <p><b>What was the doctor's diagnosis of Middleton's ailment?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> He diagnosed him with an acute common cold exacerbated by the severe physiological effects of high altitude.</p>
-
-      <h3 style="color: #8D6E63; margin: 14px 0 4px 0; font-size: 15.5px;">Question 3.4:</h3>
-      <p><b>How effective was the prescribed Tibetan herbal medicine?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> It was miraculously effective: it cleared his congested sinuses, enabling him to sleep deeply and peacefully that very night.</p>
-    </div>
-  </div>
-
-  <!-- EXTRACT 4 -->
-  <div style="background: rgba(141, 110, 99, 0.06); border: 1.5px solid #8D6E63; border-radius: 8px; padding: 16px; margin: 24px 0;">
-    <b style="color: #8D6E63; font-size: 16px;">Passage Extract 4:</b>
-    <p style="font-style: italic; color: #D7CCC8; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;'I'm Norbu,' he said. 'I work in Beijing at the Chinese Academy of Social Sciences.' He was Tibetan, he told me, but worked in Beijing. He was there, he explained, to do the kora. My heart jumped. Norbu had been writing academic papers about the Kailash Kora and its importance in various Buddhist texts for years, but he had never actually done it himself...&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #8D6E63; margin: 10px 0 4px 0; font-size: 15.5px;">Question 4.1:</h3>
-      <p><b>Who was Norbu and where was he employed?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> Norbu was an ethnic Tibetan academic employed in Beijing at the prestigious <b>Chinese Academy of Social Sciences</b>.</p>
-
-      <h3 style="color: #8D6E63; margin: 14px 0 4px 0; font-size: 15.5px;">Question 4.2:</h3>
-      <p><b>Why did Middleton's heart jump when Norbu revealed his plan?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> Middleton had been dreading doing the hazardous, solitary trek around Mount Kailash alone; finding an English-speaking companion brought immense relief.</p>
-
-      <h3 style="color: #8D6E63; margin: 14px 0 4px 0; font-size: 15.5px;">Question 4.3:</h3>
-      <p><b>What paradox characterized Norbu's academic relationship with Mount Kailash?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> He had written scholarly papers analyzing the Kailash Kora for years, yet had never actually undertaken the physical pilgrimage himself.</p>
-
-      <h3 style="color: #8D6E63; margin: 14px 0 4px 0; font-size: 15.5px;">Question 4.4:</h3>
-      <p><b>How did Norbu react to the idea of performing devotional prostrations during the Kora?</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> He laughed and rejected the idea, stating that his large belly and lack of fitness made prostrations impossible.</p>
-    </div>
-  </div>
-
-  <!-- SECTION B: SHORT ANSWER QUESTIONS -->
-  <h2 style="color: #8D6E63; font-weight: bold; border-bottom: 2px solid #8D6E63; padding-bottom: 6px; margin-top: 35px;">Section B: Short Answer Conceptual Questions (36 Marks &bull; 3 Marks Each &bull; 40&ndash;50 Words)</h2>
-
-  <div style="margin-top: 16px;">
-    <h3 style="color: #8D6E63; font-size: 16px;">Question 1: What parting gift did Lhamo give to Nick Middleton, and why was it necessary?</h3>
-    <p><b style="color: #8D6E63;">Answer:</b> Lhamo gave him a long-sleeved sheepskin coat (a traditional <i>drokba</i> coat). It was essential because the expedition was heading into sub-zero high-altitude altitudes near Mount Kailash, where freezing Himalayan gale-force winds would penetrate ordinary Western winter jackets.</p>
-
-    <h3 style="color: #8D6E63; font-size: 16px; margin-top: 18px;">Question 2: Describe the behavior of the Kyang observed across the Tibetan plateau.</h3>
-    <p><b style="color: #8D6E63;">Answer:</b> The Kyang (Tibetan wild asses) grazed in large herds across the arid grasslands. Whenever the vehicle approached, they bounded away in synchronized formation, maneuvering with extraordinary agility and kicking up massive clouds of blinding dust across the plateau.</p>
-
-    <h3 style="color: #8D6E63; font-size: 16px; margin-top: 18px;">Question 3: How did the Tibetan mastiffs guard the nomad tents against intruders?</h3>
-    <p><b style="color: #8D6E63;">Answer:</b> The massive, black Tibetan mastiffs stood vigilant outside nomad encampments. Catching sight of the car, they charged like bullets, barking thunderously with enormous jaws and pursuing the speeding car fearlessly for over a hundred meters before relenting.</p>
-
-    <h3 style="color: #8D6E63; font-size: 16px; margin-top: 18px;">Question 4: What ingenious method did Tsetan use to cross the icy mountain snowdrift?</h3>
-    <p><b style="color: #8D6E63;">Answer:</b> A sheet of treacherous frozen snow blocked the narrow curve beside a sheer drop. Tsetan grabbed handfuls of dry soil, dust, and gravel from the hillside and threw it over the ice, providing essential tire traction that allowed the car to cross safely.</p>
-
-    <h3 style="color: #8D6E63; font-size: 16px; margin-top: 18px;">Question 5: What physical symptoms did Nick experience as the vehicle reached high altitude?</h3>
-    <p><b style="color: #8D6E63;">Answer:</b> As they climbed past 5,200 meters, low atmospheric pressure caused his sinuses to become painfully congested, resulting in a throbbing headache. He felt nauseous, chest-constricted, and parched, while the car's fuel tank hissed loudly from pressurized fumes.</p>
-
-    <h3 style="color: #8D6E63; font-size: 16px; margin-top: 18px;">Question 6: How did the party mark their arrival at the top of the pass at 5,515 meters?</h3>
-    <p><b style="color: #8D6E63;">Answer:</b> The summit was crowned by a traditional Buddhist cairn of rough stones draped with prayer flags and white silk scarves. In accordance with sacred Buddhist customs, Tsetan and the passengers completed a clockwise circumambulation around the cairn for safety.</p>
-
-    <h3 style="color: #8D6E63; font-size: 16px; margin-top: 18px;">Question 7: Why was Nick Middleton bitterly disappointed with the town of Hor?</h3>
-    <p><b style="color: #8D6E63;">Answer:</b> Hor, situated on sacred Lake Manasarovar, was expected to be an idyllic, spiritually inspiring sanctuary. Instead, it was a bleak, miserable, dust-choked settlement without a single blade of grass, filled with mounds of rusted metal cans and windblown plastic garbage.</p>
-
-    <h3 style="color: #8D6E63; font-size: 16px; margin-top: 18px;">Question 8: Describe Nick's terrifying nocturnal health crisis during his first night in Darchen.</h3>
-    <p><b style="color: #8D6E63;">Answer:</b> Middleton suffered acute nocturnal sleep apnea due to high altitude and blocked nasal passages. Every time he drifted to sleep, his breathing stopped, jolting him awake in suffocating terror. Afraid that sleeping would cause his death, he sat awake the entire night.</p>
-
-    <h3 style="color: #8D6E63; font-size: 16px; margin-top: 18px;">Question 9: How did the Tibetan doctor diagnose and treat Middleton's illness in Darchen?</h3>
-    <p><b style="color: #8D6E63;">Answer:</b> The doctor felt the veins in his wrist, diagnosing a severe cold complicated by high altitude. He prescribed a five-day course of brown herbal powders and pellets wrapped in paper packets, which cleared his congestion and cured him overnight.</p>
-
-    <h3 style="color: #8D6E63; font-size: 16px; margin-top: 18px;">Question 10: Why did Darchen initially seem so bleak and depressing to Middleton once Tsetan left?</h3>
-    <p><b style="color: #8D6E63;">Answer:</b> He had arrived too early in the season, finding the town dusty, empty, and devoid of pilgrims or English speakers. With Tsetan returning to Lhasa, Middleton felt isolated, vulnerable, and daunted by the prospect of trekking around Mount Kailash alone.</p>
-
-    <h3 style="color: #8D6E63; font-size: 16px; margin-top: 18px;">Question 11: Who was Norbu, and why did he prove to be an ideal companion for Middleton?</h3>
-    <p><b style="color: #8D6E63;">Answer:</b> Norbu was an educated, English-speaking Tibetan scholar from the Chinese Academy of Social Sciences in Beijing. He was also seeking a companion to do the Kora. His secular outlook, academic background, and humorous pragmatism made him an ideal traveling partner.</p>
-
-    <h3 style="color: #8D6E63; font-size: 16px; margin-top: 18px;">Question 12: How did Norbu's physical condition humorously shape their strategy for the Kora?</h3>
-    <p><b style="color: #8D6E63;">Answer:</b> Norbu was stout, out of shape, and laughed that his large belly made traditional religious prostrations impossible. Instead, they decided to hire yaks to carry their heavy packs, opting for an unpretentious, sensible trek rather than an ascetic ordeal.</p>
-  </div>
-
-  <!-- SECTION C: LONG ANSWER QUESTIONS -->
-  <h2 style="color: #8D6E63; font-weight: bold; border-bottom: 2px solid #8D6E63; padding-bottom: 6px; margin-top: 35px;">Section C: Long Answer Thematic / Analytical Questions (30 Marks &bull; 6 Marks Each &bull; 120&ndash;150 Words)</h2>
-
-  <div style="margin-top: 16px;">
-    <!-- LA 1 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #8D6E63; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #8D6E63; font-size: 16.5px; margin: 0 0 8px 0;">Question 13: Trace the physical challenges and atmospheric hazards faced by Nick Middleton during his high-altitude ascent. How does physical geography impact human physiology?</h3>
-      <p><b style="color: #8D6E63;">1. Thematic Introduction:</b> As an Oxford physical geographer, Nick Middleton provides a vivid, medically accurate account of how extreme high altitude and dropping atmospheric pressure torment the human body during Himalayan exploration.</p>
-      <p style="margin-top: 8px;"><b style="color: #8D6E63;">2. Comprehensive Core Analysis:</b> As their vehicle climbed past 5,200 meters toward the 5,515-meter pass, the thinning atmosphere drastically reduced oxygen availability. The engine struggled and sputtered, while expanding fuel vapors hissed violently against the fuel cap. Middleton suffered from acute altitude sickness: pounding headaches, congested sinuses, and nausea. The crisis peaked at Darchen (4,700 meters), where severe nocturnal sleep apnea set in. Whenever his conscious control relaxed into sleep, his hypoxic brain failed to trigger automatic breathing, jolting him awake gasping for air. His throat became raw and parched from breathing frigid mouth air. Only the traditional pulse diagnosis and herbal remedy from the Tibetan doctor relieved his respiratory distress, proving that survival at high altitude requires physiological acclimatization and specialized pharmacology.</p>
-      <p style="margin-top: 8px;"><b style="color: #8D6E63;">3. Global Conclusion:</b> Middleton demonstrates that nature at extreme altitudes remains indifferent to human will; geography dictates the strict physical terms on which humanity can tread upon the roof of the world.</p>
-    </div>
-
-    <!-- LA 2 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #8D6E63; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #8D6E63; font-size: 16.5px; margin: 0 0 8px 0;">Question 14: Contrast the sacred, mystical reputation of Lake Manasarovar in classical scripture with Nick Middleton's unvarnished account of Hor. What environmental lesson does this juxtaposition convey?</h3>
-      <p><b style="color: #8D6E63;">1. Thematic Introduction:</b> In one of the most powerful sections of <i>Silk Road</i>, Middleton creates a jarring juxtaposition between ancient religious mythology and modern environmental reality at Lake Manasarovar and the settlement of Hor.</p>
-      <p style="margin-top: 8px;"><b style="color: #8D6E63;">2. Comprehensive Core Analysis:</b> Classical Hindu, Buddhist, and Jain cosmologies venerate Lake Manasarovar as the supreme spiritual lake of divine contemplation and purity, heralded as the source of four sacred rivers. European travelers like Sven Hedin and Ekai Kawaguchi wrote ecstatic descriptions of its sublime beauty. However, when Middleton reaches Hor on the lake's shore, he confronts a desolate, miserable wasteland. There is not a single plant or tree; instead, decades of accumulated urban garbage &mdash; rusted tin cans, shattered glass bottles, and rotting plastic waste &mdash; lie scattered across the rocky dust. The lone cafe is a filthy concrete cell operated by a youth with a greasy rag. The stark contrast exposes the tragic gap between theoretical spiritual veneration and practical ecological stewardship.</p>
-      <p style="margin-top: 8px;"><b style="color: #8D6E63;">3. Global Conclusion:</b> Middleton delivers a stinging environmental indictment, reminding readers that without civic responsibility, human tourism and commerce inevitably defile even the holiest spiritual sanctuaries on Earth.</p>
-    </div>
-
-    <!-- LA 3 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #8D6E63; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #8D6E63; font-size: 16.5px; margin: 0 0 8px 0;">Question 15: Examine the character and indispensable role of Tsetan in the narrative. How does his mountain expertise embody the resilience and resourcefulness of Himalayan drivers?</h3>
-      <p><b style="color: #8D6E63;">1. Thematic Introduction:</b> Throughout the hazardous expedition from Ravu to Darchen, Tsetan &mdash; the skilled Tibetan driver and guide &mdash; emerges as the unsung hero whose technical ingenuity, composure, and local wisdom guarantee the travelers' survival.</p>
-      <p style="margin-top: 8px;"><b style="color: #8D6E63;">2. Comprehensive Core Analysis:</b> Tsetan is far more than a chauffeur; he is a master of mountain survival. When a frozen sheet of snow blocks a narrow curve overlooking a sheer precipice, Tsetan remains calm. Instead of panicking, he throws dry dirt and gravel over the ice to create tire traction, steering the four-wheel drive across the glaze with millimeter precision. When tires puncture on the rough scree of Hor, he patches them efficiently using a bucket of water. When Middleton falls critically ill in Darchen, Tsetan acts as an empathetic caregiver, taking him directly to the Tibetan Medical College and translating between the Tibetan physician and the British author. Although a commercial driver who pragmatically remarks that a passenger's death would be bad for business, his genuine warmth and Buddhist equanimity make him an invaluable guardian.</p>
-      <p style="margin-top: 8px;"><b style="color: #8D6E63;">3. Global Conclusion:</b> Tsetan embodies the quiet fortitude and practical genius of Himalayan native guides, without whose expertise high-altitude expeditions would inevitably end in catastrophe.</p>
-    </div>
-
-    <!-- LA 4 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #8D6E63; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #8D6E63; font-size: 16.5px; margin: 0 0 8px 0;">Question 16: Analyze the accidental meeting between Nick Middleton and Norbu at Darchen. How does their partnership redefine the concept of a pilgrimage?</h3>
-      <p><b style="color: #8D6E63;">1. Thematic Introduction:</b> The serendipitous meeting between Nick Middleton and Norbu in a dilapidated Darchen cafe transforms a bleak, solitary ordeal into a delightful, secular, and intellectually enriching partnership.</p>
-      <p style="margin-top: 8px;"><b style="color: #8D6E63;">2. Comprehensive Core Analysis:</b> After Tsetan's departure, Middleton was marooned in a deserted, garbage-strewn town, intimidated by the prospect of trekking around Kailash alone. Enter Norbu: an ethnic Tibetan scholar from the Chinese Academy of Social Sciences in Beijing. Norbu presents a delightful paradox: he has authored scholarly treatises on the Buddhist significance of the Kailash Kora for years, yet has never set foot on the mountain. Neither traveler conforms to the ascetic stereotype of the devout, self-mortifying pilgrim. Norbu is stout, out of shape, and laughs that his ample belly was not built for exhausting prostrations. Middleton is a skeptical Western geographer. Recognizing their mutual limitations, they reject rigid religious fanaticism and hire yaks to carry their luggage, embarking on the Kora as companions driven by genuine curiosity, mutual respect, and warm humor.</p>
-      <p style="margin-top: 8px;"><b style="color: #8D6E63;">3. Global Conclusion:</b> Their alliance proves that a pilgrimage need not be an austere, fanatical trial; it can be an authentic human celebration of shared endeavor, intellectual fellowship, and cross-cultural friendship.</p>
-    </div>
-
-    <!-- LA 5 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #8D6E63; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #8D6E63; font-size: 16.5px; margin: 0 0 8px 0;">Question 17: How does Nick Middleton employ British self-deprecating humor and realistic travelogue conventions to dismantle romanticized Western perceptions of Tibet?</h3>
-      <p><b style="color: #8D6E63;">1. Thematic Introduction:</b> In <i>Silk Road</i>, Nick Middleton deliberately breaks away from the mystical 'Shangri-La' tradition of Western travel writing, utilizing dry, self-deprecating British wit and rigorous geographical realism to depict contemporary Tibet as it truly exists.</p>
-      <p style="margin-top: 8px;"><b style="color: #8D6E63;">2. Comprehensive Core Analysis:</b> 19th-century Western literature frequently portrayed Tibet as an ethereal, magical realm inhabited exclusively by serene lamas and enlightened sages. Middleton shatters this romantic caricature. He depicts Hor as a miserable dump of rusted cans, and Darchen as a dusty shantytown full of stray dogs and windblown debris. Rather than casting himself as a heroic, stoic adventurer, Middleton pokes fun at his own frailties: he suffers from blocked nostrils, pants for breath, is terrified of dying in his sleep, and takes herbal pellets that look like dung. Furthermore, his partnership with Norbu &mdash; who prefers hiring yaks over prostrating his large belly &mdash; injects refreshing comic realism into a traditionally solemn rite. This unpretentious honesty does not diminish the awe of Mount Kailash, but grounds it in authentic human reality.</p>
-      <p style="margin-top: 8px;"><b style="color: #8D6E63;">3. Global Conclusion:</b> By stripping away mystical pretension, Middleton offers a richer, more enduring tribute to Tibet &mdash; honoring its rugged geography, cultural pragmatism, and vibrant humanity with unvarnished truth.</p>
-    </div>
-  </div>
-
-  <!-- SECTION D: NCERT OFFICIAL TEXTBOOK EXERCISE SOLUTIONS -->
-  <h2 style="color: #8D6E63; font-weight: bold; border-bottom: 2px solid #8D6E63; padding-bottom: 6px; margin-top: 35px;">Section D: Complete Official NCERT Textbook Exercise Solutions</h2>
-
-  <div style="margin-top: 16px;">
-    <h3 style="color: #8D6E63; font-size: 16.5px;">I. Understanding the Text</h3>
-
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #8D6E63; border-radius: 4px;">
-      <p><b>Q1: Give reasons for the following:</b></p>
-      <p style="margin-top: 6px;">
-        <b>(i) As a farewell gift, Lhamo gave the author a long-sleeved sheepskin coat.</b><br/>
-        <b style="color: #8D6E63;">Answer:</b> The author was heading toward Mount Kailash to perform the Kora at extreme high altitude. Lhamo, knowing the bitterly cold winds and sub-zero weather of the Tibetan highlands, gifted him a traditional <i>drokba</i> sheepskin coat for essential warmth.
-      </p>
-      <p style="margin-top: 8px;">
-        <b>(ii) Tsetan was eager to have other passengers with him in the car.</b><br/>
-        <b style="color: #8D6E63;">Answer:</b> Traveling through isolated high-altitude mountain passes with sheer precipices and snowdrifts is dangerous. Having passengers ensured shared costs, mutual assistance in emergencies, and companionship on lonely roads.
-      </p>
-      <p style="margin-top: 8px;">
-        <b>(iii) The author’s experience at Hor was in stark contrast to earlier accounts of the place.</b><br/>
-        <b style="color: #8D6E63;">Answer:</b> Previous travelers like Ekai Kawaguchi and Sven Hedin were moved to tears by the sacred, pristine beauty of Lake Manasarovar. In contrast, Middleton found Hor to be a grim, miserable, dust-blown town without vegetation, choked with years of accumulated garbage and rusted tin cans.
-      </p>
-      <p style="margin-top: 8px;">
-        <b>(iv) The author was disappointed with Darchen.</b><br/>
-        <b style="color: #8D6E63;">Answer:</b> The author arrived early in the pilgrimage season and found Darchen virtually deserted, dusty, and cluttered with garbage. There were no other pilgrims or English-speaking companions to do the Kora with, making him feel isolated and vulnerable.
-      </p>
-      <p style="margin-top: 8px;">
-        <b>(v) The author could not sleep on his first night in Darchen.</b><br/>
-        <b style="color: #8D6E63;">Answer:</b> He suffered from severe high-altitude nasal congestion and sleep apnea. His nostrils were blocked, and every time he drifted toward sleep, his chest constricted and breathing stopped, waking him up in suffocating terror.
-      </p>
-      <p style="margin-top: 8px;">
-        <b>(vi) The author’s meeting with Norbu was a stroke of good luck.</b><br/>
-        <b style="color: #8D6E63;">Answer:</b> Middleton was feeling lonely, dejected, and worried about doing the Kora alone. Meeting Norbu &mdash; an English-speaking Tibetan scholar from Beijing who also wanted to do the Kora &mdash; provided the ideal partner with whom he could share expenses, hire yaks, and complete the trek.
-      </p>
-    </div>
-
-    <h3 style="color: #8D6E63; font-size: 16.5px; margin-top: 25px;">II. Talking About the Text</h3>
-
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #8D6E63; border-radius: 4px;">
-      <p><b>Discuss: The sensitive behaviour of hill-folk.</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> The hill-folk in the narrative &mdash; such as Lhamo, Tsetan, and the Tibetan physician &mdash; display remarkable warmth, generosity, and quiet empathy. Lhamo gives a warm sheepskin coat to a departing guest; Tsetan navigates perilous snowdrifts with supreme care, nurses Nick patiently through his medical crisis, and ensures he receives proper care before leaving. The Tibetan doctor treats him gently and effectively. Despite living in extreme, impoverished conditions, the mountain people exhibit deep compassion, honesty, and hospitality toward outsiders.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #8D6E63; border-radius: 4px;">
-      <p><b>Discuss: The reasons why people undertake such arduous journeys like the Kailash Kora.</b></p>
-      <p><b style="color: #8D6E63;">Answer:</b> People undertake challenging pilgrimages like the Kailash Kora for a mixture of profound spiritual faith, cultural tradition, personal challenge, and intellectual curiosity. For believers, circumambulating sacred Mount Kailash cleanses a lifetime of sins and leads toward spiritual liberation. For adventurers and geographers like Middleton, it offers the ultimate test of human endurance against extreme natural elements, while providing deep cross-cultural communion and transformative awe in the presence of untouched nature.</p>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 3: INTERACTIVE MCQS                           */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH10Mcqs = [
-  {
-    "id": "c11-eng-h10-m1",
-    "question": "What gift did Lhamo give to Nick Middleton as he departed from Ravu?",
-    "options": [
-      "A):   A long-sleeved sheepskin coat",
-      "B):   A brass prayer wheel",
-      "C):   A silver Tibetan amulet",
-      "D):   A woolen balaclava cap"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Textual Fact: Lhamo gifted Nick a long-sleeved sheepskin coat (drokba coat) to protect him against sub-zero mountain winds."
+import { ChapterContent } from "../types";
+
+export const c11EngH10: ChapterContent = {
+  "id": "c11-eng-h10",
+  "number": 10,
+  "title": "Silk Road",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(215, 169, 140, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #D7A98C; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #D7A98C; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #F3E0D5; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #F3E0D5; font-weight: 700; }\n  .hl { color: #D7A98C; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #D7A98C; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #D7A98C; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(215, 169, 140, 0.10); border: 1.5px dashed #D7A98C; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #D7A98C; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(215, 169, 140, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(215, 169, 140, 0.18); border: 1px solid #D7A98C; color: #F3E0D5; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(215, 169, 140, 0.2); color: #F3E0D5; }\n  .q-card .q-text, .q-card .sub-q { color: #D7A98C !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(215, 169, 140, 0.35) !important; } .q-card .q-title { color: #D7A98C !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #F3E0D5 !important; } .q-card .sol-box { border-left-color: #D7A98C !important; } .q-card .ext { background: rgba(215, 169, 140, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Title</td><td>Silk Road</td></tr><tr><td style=\"white-space:nowrap\">Author</td><td>Nick Middleton (born 1960)</td></tr><tr><td style=\"white-space:nowrap\">Book</td><td>Hornbill (Prose)</td></tr><tr><td style=\"white-space:nowrap\">Genre</td><td>Travelogue (an account of a journey)</td></tr><tr><td style=\"white-space:nowrap\">Place</td><td>Tibet: Ravu, Hor and Darchen</td></tr><tr><td style=\"white-space:nowrap\">Aim of the journey</td><td>To do the <i>kora</i> of Mount Kailash</td></tr><tr><td style=\"white-space:nowrap\">Companions</td><td>Tsetan, Daniel and, later, Norbu</td></tr><tr><td style=\"white-space:nowrap\">Central idea</td><td>Real travel is hard and full of surprises, but kind people make it worthwhile</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Key Ideas at a Glance</div><div class=\"sol-step\"><div class=\"sec\">(a) Genre and form</div><div class=\"rev\">The lesson is a <b>travelogue</b>. The author tells what he saw, felt and suffered on a journey across the high land of <b>Tibet</b>, along an old trade route. It is true, detailed and often funny.</div><div class=\"sec\">(b) The aim</div><div class=\"rev\">He wants to do the <b>kora</b>, a holy walk round <b>Mount Kailash</b>. The mountain is sacred to Hindus, Buddhists, Jains and followers of the Bon religion.</div><div class=\"sec\">(c) The companions</div><div class=\"rev\"><b>Tsetan</b> is the driver, <b>Daniel</b> is the interpreter who goes back to Lhasa, and <b>Norbu</b> is a Tibetan scholar whom he meets at Darchen.</div><div class=\"sec\">(d) Dream and reality</div><div class=\"rev\">The author expects holy and beautiful places. He finds <b>dust, rubbish, cold and illness</b>. He describes both honestly.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. About the Author</div><div class=\"sol-step\"><div class=\"rev\"><b>Nick Middleton</b> (born 1960) is a British geographer, teacher and writer. He teaches at <b>Oxford University</b>. He has written many books on geography and travel, including <i>Going to Extremes</i> and <i>Surviving Extremes</i>.</div><div class=\"rev\">As a geographer, he looks closely at land, weather and people. As a traveller, he laughs at his own weakness. So his writing gives us both <b>knowledge and enjoyment</b>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. The Meaning of the Title</div><div class=\"sol-step\"><div class=\"rev\">The <b>Silk Road</b> was a group of old trade routes that joined China with Central Asia, West Asia and Europe. Silk was carried along them, and so were ideas and religions. The author travels along an old highway of this kind between Lhasa and Kashmir. The title reminds us that he is <b>one more traveller on a very ancient road</b>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Themes Explained</div><div class=\"sol-step\"><div class=\"sec\">(i) Expectation and reality</div><div class=\"rev\">Earlier travellers praised Lake Manasarovar with tears of joy. The author finds the town of Hor on its shore full of rubbish. He does not hide the truth.</div><div class=\"sec\">(ii) Human beings against nature</div><div class=\"rev\">High mountains, ice, thin air and cold test the body. Nature is grand, but not always kind.</div><div class=\"sec\">(iii) Kindness of hill people</div><div class=\"rev\">Lhamo’s gift, Tsetan’s care and the doctor’s treatment show warm hearts in a cold land.</div><div class=\"sec\">(iv) Meeting of cultures</div><div class=\"rev\">A British geographer and Tibetan people live, eat and travel together. They learn from one another.</div><div class=\"sec\">(v) A new kind of pilgrimage</div><div class=\"rev\">Neither the author nor Norbu is a usual, very religious pilgrim. Their pilgrimage is made of <b>curiosity, friendship and good humour</b>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Summary of the Lesson</div><div class=\"sol-step\"><div class=\"sec\">(a) Leaving Ravu</div><div class=\"pt\">The author leaves Ravu early in the morning. <b>Lhamo</b> gives him a farewell gift, a <b>long-sleeved sheepskin coat</b> of the kind worn by the men there.</div><div class=\"pt\"><b>Tsetan</b> drives, and <b>Daniel</b> goes with them to return to Lhasa. They take a short cut towards the south-west and Mount Kailash.</div><div class=\"sec\">(b) The plateau</div><div class=\"pt\">They see <b>gazelles</b> and great herds of <b>kyang</b>, the wild asses, galloping and turning in close formation and raising clouds of dust.</div><div class=\"pt\">They pass the dark tents of <b>drokbas</b> (nomads), guarded by huge black <b>Tibetan mastiffs</b>. These dogs rush at the car like a bullet from a gun, chase it for about a hundred metres and then go back. Such dogs were once taken to the imperial courts of China as hunting dogs.</div><div class=\"sec\">(c) Snow on the road</div><div class=\"pt\">As they climb, the road is blocked by <b>snow and ice</b> at a bend, with a steep fall on one side.</div><div class=\"pt\">Tsetan throws <b>handfuls of dirt</b> on the frozen surface so that the wheels will not slip, and drives across slowly. The others get out to make the car lighter.</div><div class=\"pt\">At a greater height there is snow again. He goes round it, driving up the hillside.</div><div class=\"pt\">The author gets a severe <b>headache</b>. At the top of the pass, <b>5,515 metres</b> high, there is a pile of rocks with white silk scarves and prayer flags. They go round it once in the <b>clockwise</b> direction, as is the custom. The petrol in the tank also expands in the thin air, and Tsetan lets out the gas with a hiss.</div><div class=\"sec\">(d) Hor, a bitter disappointment</div><div class=\"pt\">By late afternoon they reach <b>Hor</b>, a small town on the old trade route from Lhasa to Kashmir. <b>Daniel</b> leaves in a truck for Lhasa.</div><div class=\"pt\">Hor stands on the shore of <b>Lake Manasarovar</b>, the holiest lake in Tibet. Four great rivers were believed to rise from it, but only the <b>Sutlej</b> really flows from it.</div><div class=\"pt\">The town is a <b>grim, miserable place</b> with no plants, only dust, rocks and rubbish. Earlier visitors such as the Japanese monk <b>Ekai Kawaguchi</b> and <b>Sven Hedin</b> had been deeply moved by the lake.</div><div class=\"pt\">They drink tea in the only cafe while two punctures are repaired.</div><div class=\"sec\">(e) Illness at Darchen</div><div class=\"pt\">They reach <b>Darchen</b> after 10.30 at night. The author has a blocked nose and cannot breathe properly. Whenever he is about to sleep, his chest feels heavy and he wakes up. He is afraid that if he slept, he might not wake up again. So he <b>sits up all night</b>.</div><div class=\"pt\">Next day Tsetan takes him to the <b>Darchen Medical College</b>. The doctor wears a thick woollen tunic, a fur hat and no white coat. He feels the author’s pulse and says that it is a <b>cold and the effect of height</b>.</div><div class=\"pt\">He gives him a five-day course of <b>Tibetan medicine</b> in fifteen small paper packets: brown powder that tastes of cinnamon, and dark pellets. After a day of it he sleeps <b>very soundly</b>.</div><div class=\"pt\">Tsetan then goes back to Lhasa. As a Buddhist he is not troubled by the thought of the author’s death, but as a businessman he feels it would be <b>bad for business</b>.</div><div class=\"sec\">(f) Lonely, and then Norbu</div><div class=\"pt\">By day Darchen looks dusty and half empty, with heaps of rubbish. It is <b>too early in the season</b>, and there are no pilgrims. The author is lonely, because no one speaks English.</div><div class=\"pt\">In the only cafe he meets <b>Norbu</b>, a Tibetan who works in Beijing at the <b>Chinese Academy of Social Sciences</b>. He has written about the Kailash kora but has never done it.</div><div class=\"pt\">Norbu is fat and finds walking hard. They decide to do the kora together, <b>hire yaks</b> to carry their luggage, and not prostrate themselves on the way. “My tummy is too big,” says Norbu.</div><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 212\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"212\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#D7A98C\" text-anchor=\"middle\" font-weight=\"700\">The journey by height</text><polyline points=\"30,168 92,132 152,62 214,122 280,110\" fill=\"none\" stroke=\"#D7A98C\" stroke-width=\"2.4\"/><line x1=\"20\" y1=\"184\" x2=\"304\" y2=\"184\" stroke=\"#94A3B8\"/><circle cx=\"30\" cy=\"168\" r=\"5\" fill=\"#F3E0D5\"/><text x=\"30\" y=\"200\" font-size=\"10.8\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">Ravu</text><circle cx=\"92\" cy=\"132\" r=\"5\" fill=\"#F3E0D5\"/><text x=\"92\" y=\"200\" font-size=\"10.8\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">icy road</text><circle cx=\"152\" cy=\"62\" r=\"5\" fill=\"#F3E0D5\"/><text x=\"152\" y=\"200\" font-size=\"10.8\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">top of pass</text><circle cx=\"214\" cy=\"122\" r=\"5\" fill=\"#F3E0D5\"/><text x=\"214\" y=\"200\" font-size=\"10.8\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">Hor</text><circle cx=\"280\" cy=\"110\" r=\"5\" fill=\"#F3E0D5\"/><text x=\"280\" y=\"200\" font-size=\"10.8\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">Darchen</text><text x=\"152\" y=\"48\" font-size=\"11\" fill=\"#FFCC80\" text-anchor=\"middle\" font-weight=\"700\">5,515 m</text></svg></div><div class=\"diagram-caption\">A simple sketch of the route (not to scale).</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Places at a Glance</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Place</th><th>What happens there</th></tr><tr><td style=\"white-space:nowrap\">Ravu</td><td>Lhamo gives the sheepskin coat; the journey begins</td></tr><tr><td style=\"white-space:nowrap\">Plateau</td><td>Kyang, nomad tents and mastiffs</td></tr><tr><td style=\"white-space:nowrap\">The pass</td><td>Snow, headache, pile of rocks, 5,515 m</td></tr><tr><td style=\"white-space:nowrap\">Hor</td><td>Daniel leaves; rubbish near the holy lake</td></tr><tr><td style=\"white-space:nowrap\">Darchen</td><td>Illness, the doctor, loneliness, Norbu</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Expectation and Reality</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Expectation</th><th>Reality</th></tr><tr><td style=\"white-space:nowrap\">Lake town</td><td>Holy and beautiful</td><td>Hor is dusty and dirty</td></tr><tr><td style=\"white-space:nowrap\">Rivers</td><td>Four rise from the lake</td><td>Only the Sutlej does</td></tr><tr><td style=\"white-space:nowrap\">Darchen</td><td>Full of pilgrims</td><td>Nearly empty</td></tr><tr><td style=\"white-space:nowrap\">Pilgrim</td><td>Strict and devout</td><td>Norbu, fat and jolly</td></tr><tr><td style=\"white-space:nowrap\">Doctor</td><td>White coat, machines</td><td>Tunic, pulse, herbs</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. Character Sketches</div><div class=\"sol-step\"><div class=\"sec\">1. The author, Nick Middleton</div><div class=\"pt\"><span class=\"lbl\">Adventurous:</span> He travels through a hard land, in thin air and bitter cold.</div><div class=\"pt\"><span class=\"lbl\">Honest and humorous:</span> He admits his fear, his illness and his loneliness, and laughs at himself.</div><div class=\"pt\"><span class=\"lbl\">Keen observer:</span> He notices animals, dogs, rocks, rubbish and the way people behave.</div><div class=\"sec\">2. Tsetan</div><div class=\"pt\"><span class=\"lbl\">Skilful driver:</span> He crosses ice on a dangerous bend with a simple trick, some dirt.</div><div class=\"pt\"><span class=\"lbl\">Caring:</span> He takes the sick author to the doctor and waits till he is better.</div><div class=\"pt\"><span class=\"lbl\">Practical and religious:</span> He is a good Buddhist and also a sensible businessman.</div><div class=\"sec\">3. Norbu</div><div class=\"pt\"><span class=\"lbl\">Learned:</span> He writes academic papers on the kora.</div><div class=\"pt\"><span class=\"lbl\">Cheerful and frank:</span> He laughs at his own big stomach and makes the author feel at ease.</div><div class=\"sec\">4. Lhamo and the Tibetan doctor</div><div class=\"pt\"><span class=\"lbl\">Kind and gentle:</span> Lhamo’s gift and the doctor’s treatment show the warmth of hill people.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Background Notes</div><div class=\"sol-step\"><div class=\"sec\">(a) Mount Kailash and the kora</div><div class=\"rev\">Mount Kailash (over 6,600 metres) stands in western Tibet. For Hindus it is the home of Lord Shiva. Pilgrims do not climb it. They walk <b>round</b> it. This walk is called <b>kora</b>, or <i>parikrama</i>. Buddhists and Hindus go clockwise. Some pilgrims measure the whole path with their bodies, lying flat at every step. This is called <b>prostration</b>.</div><div class=\"sec\">(b) Why we feel ill at great heights</div><div class=\"rev\">The higher we go, the <b>thinner the air</b> and the less oxygen we get with each breath. It may cause headache, breathlessness and poor sleep. The body needs some days to get used to it.</div><div class=\"sec\">(c) Why the petrol tank hissed</div><div class=\"rev\">At a great height the pressure of the air outside is low. The vapour in the tank pushes outwards and <b>escapes with a hiss</b> when the cap is loosened.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Literary Devices</div><div class=\"sol-step\"><div class=\"sec\">Simile</div><div class=\"rev\" style=\"text-align:left!important\"><i>“like a bullet from a gun”</i> shows the speed of the mastiffs.</div><div class=\"sec\">Metaphor and personification</div><div class=\"rev\" style=\"text-align:left!important\">The dogs <i>“explode into action”</i>: their sudden rush is like an explosion.</div><div class=\"sec\">Humour at his own cost</div><div class=\"rev\">The author jokes about his fear of dying in sleep and about his strange medicine. Norbu jokes about his tummy.</div><div class=\"sec\">Contrast</div><div class=\"rev\">The <b>holy</b> lake and the <b>dirty</b> town stand side by side. So do the devout pilgrim and the two unfit friends.</div><div class=\"sec\">Imagery</div><div class=\"rev\"><i>“dust and rocks, liberally scattered with years of accumulated rubbish”</i> makes us see Hor clearly.</div><div class=\"sec\">Irony</div><div class=\"rev\">Norbu knows everything about the kora from books, but <b>he has never done it</b>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Style</div><div class=\"sol-step\"><div class=\"pt\"><b>First-person account</b> in the order of time.</div><div class=\"pt\"><b>Exact details</b> of height, place and weather.</div><div class=\"pt\"><b>Light tone:</b> Even serious trouble is told with a smile.</div><div class=\"pt\"><b>Lively verbs</b> for animals and movement.</div><div class=\"pt\"><b>Local words</b> such as <i>drokba</i>, <i>kyang</i> and <i>kora</i> give the feel of the place.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 12. Key Lines Explained</div><div class=\"sol-step\"><div class=\"sec\">“Hor was a grim, miserable place”</div><div class=\"rev\">The short sentence shows the author’s shock. It stands against all the beautiful things he had read about the holy lake.</div><div class=\"sec\">The thought that it would be bad for business</div><div class=\"rev\">Tsetan is a Buddhist and accepts death calmly. But the death of a passenger would harm his work. The remark is both honest and funny.</div><div class=\"sec\">“My heart jumped”</div><div class=\"rev\">After lonely days the author hears a friendly voice in English. His joy is as sudden as his earlier sadness was long.</div><div class=\"sec\">“My tummy is too big”</div><div class=\"rev\">Norbu laughs at himself. With this joke the fear of the hard walk disappears and friendship begins.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 13. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">kora</td><td>holy walk round a sacred place</td></tr><tr><td style=\"white-space:nowrap\">drokba</td><td>Tibetan nomad who keeps yaks and sheep</td></tr><tr><td style=\"white-space:nowrap\">kyang</td><td>Tibetan wild ass</td></tr><tr><td style=\"white-space:nowrap\">mastiff</td><td>large strong guard dog</td></tr><tr><td style=\"white-space:nowrap\">cairn</td><td>pile of stones put up as a mark</td></tr><tr><td style=\"white-space:nowrap\">plateau</td><td>high flat land</td></tr><tr><td style=\"white-space:nowrap\">swathe</td><td>a long strip</td></tr><tr><td style=\"white-space:nowrap\">grim</td><td>cheerless, unpleasant</td></tr><tr><td style=\"white-space:nowrap\">accumulated</td><td>collected over a long time</td></tr><tr><td style=\"white-space:nowrap\">altitude</td><td>height above sea level</td></tr><tr><td style=\"white-space:nowrap\">prostration</td><td>lying flat on the ground in worship</td></tr><tr><td style=\"white-space:nowrap\">sleep apnea</td><td>stopping of breath again and again in sleep</td></tr><tr><td style=\"white-space:nowrap\">forlorn</td><td>lonely and unhappy</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 14. Story Milestones</div><div class=\"sol-step\"><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 356\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"356\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#D7A98C\" text-anchor=\"middle\" font-weight=\"700\">Silk Road</text><text x=\"160\" y=\"38\" font-size=\"11\" fill=\"#CBD5E1\" text-anchor=\"middle\">From Ravu to Darchen</text><rect x=\"14\" y=\"50\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"70\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Ravu: Lhamo’s sheepskin coat;</text><text x=\"160\" y=\"86\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Tsetan drives off</text><line x1=\"160\" y1=\"98\" x2=\"160\" y2=\"105\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 111 L164 104 L156 104 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"112\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"132\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Plateau: kyang, nomads</text><text x=\"160\" y=\"148\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and Tibetan mastiffs</text><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"167\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 173 L164 166 L156 166 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"174\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"194\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Icy road, headache, and the</text><text x=\"160\" y=\"210\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">pass at 5,515 metres</text><line x1=\"160\" y1=\"222\" x2=\"160\" y2=\"229\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 235 L164 228 L156 228 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"236\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"256\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Hor: rubbish near the holy lake;</text><text x=\"160\" y=\"272\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Daniel leaves</text><line x1=\"160\" y1=\"284\" x2=\"160\" y2=\"291\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 297 L164 290 L156 290 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"298\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"318\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Darchen: illness, Tibetan medicine,</text><text x=\"160\" y=\"334\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and friendship with Norbu</text></svg></div><div class=\"diagram-caption\">The journey in five steps</div></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c11-eng-h10-ext": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(215, 169, 140, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #D7A98C; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #D7A98C; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #F3E0D5; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #F3E0D5; font-weight: 700; }\n  .hl { color: #D7A98C; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #D7A98C; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #D7A98C; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(215, 169, 140, 0.10); border: 1.5px dashed #D7A98C; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #D7A98C; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(215, 169, 140, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(215, 169, 140, 0.18); border: 1px solid #D7A98C; color: #F3E0D5; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(215, 169, 140, 0.2); color: #F3E0D5; }\n  .q-card .q-text, .q-card .sub-q { color: #D7A98C !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(215, 169, 140, 0.35) !important; } .q-card .q-title { color: #D7A98C !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #F3E0D5 !important; } .q-card .sol-box { border-left-color: #D7A98C !important; } .q-card .ext { background: rgba(215, 169, 140, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Extract-Based Questions (1 Mark Each)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 1</div>\n    <div class=\"ext\">“As we passed these nomad tents, pitched in lonely isolation, there would almost certainly be a Tibetan mastiff standing guard. These big, black dogs would tilt their great big heads when they became aware of our approach and fix us in their sights. As we drew nearer, they would explode into action, speeding directly towards us, like a bullet from a gun and nearly as fast...”</div>\n    <div class=\"sub-q\">Q1 (i): Where were the Tibetan mastiffs stationed and what was their primary function?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">They stood near the lonely tents of the nomads and guarded them.</div></div></div>\n    <div class=\"sub-q\">Q1 (ii): Identify the literary device used to describe the speed of the dogs.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>Simile</b>: ‘like a bullet from a gun’.</div></div></div>\n    <div class=\"sub-q\">Q1 (iii): Why were Tibetan mastiffs prized in the imperial courts of China in ancient times?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">They were large, strong and fearless. So they were taken to the imperial courts of China as hunting dogs.</div></div></div>\n    <div class=\"sub-q\">Q1 (iv): How did the mastiffs behave once the car passed beyond their territory?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">They chased it for about a hundred metres, and then slowed down and went back.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 2</div>\n    <div class=\"ext\">“By late afternoon we had reached the small town of Hor, back on the main east-west highway that followed the old trade route from Lhasa to Kashmir. Daniel, who was returning to Lhasa, found a ride in a truck, so Tsetan and I bade him farewell outside the town’s only cafe. Hor was a grim, miserable place. There was no vegetation whatsoever, just dust and rocks, liberally scattered with years of accumulated rubbish...”</div>\n    <div class=\"sub-q\">Q2 (i): What historic trade highway passed through the town of Hor?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The main east-west highway, which followed the old trade route from Lhasa to Kashmir.</div></div></div>\n    <div class=\"sub-q\">Q2 (ii): Why did Daniel depart from Nick and Tsetan at Hor?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He was returning to Lhasa and found a ride in a truck.</div></div></div>\n    <div class=\"sub-q\">Q2 (iii): How does the author describe the physical environment of Hor?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It was a grim, miserable place. It had no vegetation, only dust and rocks, with years of rubbish scattered about.</div></div></div>\n    <div class=\"sub-q\">Q2 (iv): Why was the grim reality of Hor deeply disappointing to travelers?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It stands on the shore of the holy Lake Manasarovar. People expect beauty and holiness there, but find dirt and rubbish.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 3</div>\n    <div class=\"ext\">“The doctor wore a thick, woollen tunic and a fur hat. No white coat. When I explained my symptoms, he asked me a few questions while feeling the veins in my wrist. ‘It’s a cold,’ he said through Tsetan. ‘A cold and the effects of altitude. I’ll give you something for it.’ He gave me a five-day course of Tibetan medicine — a brownish powder in fifteen small packages...”</div>\n    <div class=\"sub-q\">Q3 (i): Where did this medical examination take place and what was unusual about the doctor’s attire?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">At the Darchen Medical College. The doctor wore a thick woollen tunic and a fur hat, and no white coat.</div></div></div>\n    <div class=\"sub-q\">Q3 (ii): What diagnostic procedure did the Tibetan doctor use to assess Middleton?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He asked a few questions and felt the veins (pulse) in the author’s wrist.</div></div></div>\n    <div class=\"sub-q\">Q3 (iii): What was the doctor’s diagnosis of Middleton’s ailment?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He said that it was a cold and the effects of altitude.</div></div></div>\n    <div class=\"sub-q\">Q3 (iv): How effective was the prescribed Tibetan herbal medicine?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It was very effective. After it the author could breathe easily and slept soundly.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 4</div>\n    <div class=\"ext\">“‘I’m Norbu,’ he said. ‘I work in Beijing at the Chinese Academy of Social Sciences.’ He was Tibetan, he told me, but worked in Beijing. He was there, he explained, to do the kora. My heart jumped. Norbu had been writing academic papers about the Kailash Kora and its importance in various Buddhist texts for years, but he had never actually done it himself...”</div>\n    <div class=\"sub-q\">Q4 (i): Who was Norbu and where was he employed?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Norbu was a Tibetan scholar. He worked in Beijing at the Chinese Academy of Social Sciences.</div></div></div>\n    <div class=\"sub-q\">Q4 (ii): Why did Middleton’s heart jump when Norbu revealed his plan?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">He was lonely and afraid of doing the kora alone. Now he had found a companion who could speak English.</div></div></div>\n    <div class=\"sub-q\">Q4 (iii): What paradox characterized Norbu’s academic relationship with Mount Kailash?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">He had written about the Kailash kora for years, but had never done it himself.</div></div></div>\n    <div class=\"sub-q\">Q4 (iv): How did Norbu react to the idea of performing devotional prostrations during the Kora?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He laughed at the idea, because his tummy was too big for it.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h10-short": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(215, 169, 140, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #D7A98C; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #D7A98C; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #F3E0D5; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #F3E0D5; font-weight: 700; }\n  .hl { color: #D7A98C; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #D7A98C; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #D7A98C; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(215, 169, 140, 0.10); border: 1.5px dashed #D7A98C; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #D7A98C; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(215, 169, 140, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(215, 169, 140, 0.18); border: 1px solid #D7A98C; color: #F3E0D5; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(215, 169, 140, 0.2); color: #F3E0D5; }\n  .q-card .q-text, .q-card .sub-q { color: #D7A98C !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(215, 169, 140, 0.35) !important; } .q-card .q-title { color: #D7A98C !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #F3E0D5 !important; } .q-card .sol-box { border-left-color: #D7A98C !important; } .q-card .ext { background: rgba(215, 169, 140, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Short Answer Questions (3 Marks, 40–50 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">What parting gift did Lhamo give to Nick Middleton, and why was it necessary?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Lhamo gave the author a <b>long-sleeved sheepskin coat</b>, like those worn by the men of the place. He was going to Mount Kailash to do the kora. It would be very cold and windy there, and the coat would keep him warm on the high mountains.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Describe the behaviour of the Kyang observed across the Tibetan plateau.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The kyang, or <b>wild asses</b>, were seen in large herds on the plateau. When the car came near, they galloped away, wheeling and turning together in close formation, as if they were practising movements. They raised great clouds of dust behind them as they ran.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">How did the Tibetan mastiffs guard the nomad tents against intruders?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The mastiffs were huge black dogs who stood guard near the tents. When they saw the car, they fixed their eyes on it and <b>rushed at it like a bullet</b>, barking loudly. They chased it for about a hundred metres and then returned to their place.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">What ingenious method did Tsetan use to cross the icy mountain snowdrift?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The road at a bend was covered with ice, and there was a steep fall on one side. Tsetan threw <b>handfuls of dirt</b> on the frozen surface. This gave the wheels a grip. Then he drove slowly and carefully across it, while the others walked.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">What physical symptoms did Nick experience as the vehicle reached high altitude?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">As they climbed higher, the air became <b>thinner</b> and the pressure fell. The author felt a severe headache, and breathing was not easy. He drank hot water and felt a little better only when they came down on the other side of the pass.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q6.</div>\n    <div class=\"q-text\">How did the party mark their arrival at the top of the pass at 5,515 meters?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The top of the pass was marked by a <b>large pile of rocks</b> (a cairn), decorated with white silk scarves and worn prayer flags. Following the custom, they all walked round it once in the <b>clockwise direction</b> to pray for safety on the road.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q7.</div>\n    <div class=\"q-text\">Why was Nick Middleton bitterly disappointed with the town of Hor?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Hor stood on the shore of the holy Lake Manasarovar, so he expected a beautiful and peaceful place. But it was <b>grim and miserable</b>. There were no plants, only dust, rocks and rubbish collected over many years. The only cafe was also poor and dirty.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q8.</div>\n    <div class=\"q-text\">Describe Nick’s terrifying nocturnal health crisis during his first night in Darchen.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">His nose was blocked, and he could not breathe properly. Whenever he was about to fall asleep, his <b>chest felt heavy</b> and he woke up suddenly. He feared that if he slept he might not wake up again. So he sat up the whole night.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q9.</div>\n    <div class=\"q-text\">How did the Tibetan doctor diagnose and treat Middleton’s illness in Darchen?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The doctor asked him some questions and <b>felt the pulse</b> in his wrist. He said that it was a cold and the effect of height. He gave a five-day course of Tibetan medicine, brown powder and pellets in small packets. It soon made him well.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q10.</div>\n    <div class=\"q-text\">Why did Darchen initially seem so bleak and depressing to Middleton once Tsetan left?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Darchen was dusty and partly in ruins, with <b>heaps of rubbish</b>. The author had come too early in the season, and there were no pilgrims. Tsetan had gone, and nobody spoke English. He felt lonely and did not like the thought of doing the kora alone.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q11.</div>\n    <div class=\"q-text\">Who was Norbu, and why did he prove to be an ideal companion for Middleton?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Norbu was a Tibetan <b>scholar</b> who worked in Beijing. He spoke English and had come to do the kora. Like the author, he was not a very religious pilgrim. He was educated, frank and cheerful. So he proved to be an ideal companion for the author.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q12.</div>\n    <div class=\"q-text\">How did Norbu’s physical condition humorously shape their strategy for the Kora?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Norbu was fat and found it hard to walk. He laughed and said that his <b>tummy was too big</b> for prostrations. So the two decided to walk the kora in a simple way and to <b>hire yaks</b> to carry their luggage.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h10-long": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(215, 169, 140, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #D7A98C; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #D7A98C; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #F3E0D5; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #F3E0D5; font-weight: 700; }\n  .hl { color: #D7A98C; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #D7A98C; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #D7A98C; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(215, 169, 140, 0.10); border: 1.5px dashed #D7A98C; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #D7A98C; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(215, 169, 140, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(215, 169, 140, 0.18); border: 1px solid #D7A98C; color: #F3E0D5; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(215, 169, 140, 0.2); color: #F3E0D5; }\n  .q-card .q-text, .q-card .sub-q { color: #D7A98C !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(215, 169, 140, 0.35) !important; } .q-card .q-title { color: #D7A98C !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #F3E0D5 !important; } .q-card .sol-box { border-left-color: #D7A98C !important; } .q-card .ext { background: rgba(215, 169, 140, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Long Answer Questions (6 Marks, 120–150 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Trace the physical challenges and atmospheric hazards faced by Nick Middleton during his high-altitude ascent. How does physical geography impact human physiology?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> On his way to Mount Kailash, Nick Middleton faced many hardships because of the height and the weather.</div><div class=\"pt\"><b>Dangerous roads:</b> Ice and snow covered the road at a bend with a steep fall. Tsetan had to throw dirt on the ice and drive slowly across it.</div><div class=\"pt\"><b>Thin air:</b> As they climbed to 5,515 metres, the author got a severe headache. Even the petrol tank hissed because the air pressure was low.</div><div class=\"pt\"><b>Illness:</b> At Darchen his nose was blocked and his chest felt heavy. He woke up whenever he was about to sleep, and sat up all night in fear.</div><div class=\"pt\"><b>Cold and loneliness:</b> The wind was bitter, and there was no companion.</div><div class=\"rev\"><b>Conclusion:</b> At great heights there is less oxygen and the body needs time to adjust. The author’s troubles show how strongly geography affects human health. A local doctor’s medicine and Tsetan’s care helped him to recover.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Contrast the sacred, mystical reputation of Lake Manasarovar in classical scripture with Nick Middleton’s unvarnished account of Hor. What environmental lesson does this juxtaposition convey?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Lake Manasarovar is one of the holiest lakes for Hindus and Buddhists. The author’s account of Hor, the town on its shore, is very different from its fame.</div><div class=\"pt\"><b>The fame:</b> Old texts praise the lake. Four great rivers, the Indus, the Ganges, the Sutlej and the Brahmaputra, were believed to rise from it. Ekai Kawaguchi and Sven Hedin were deeply moved by its beauty.</div><div class=\"pt\"><b>The reality:</b> Only the Sutlej really flows from the lake. Hor was a grim, miserable place. It had no vegetation, only dust and rocks, and rubbish collected over years. The cafe was poor and dirty.</div><div class=\"pt\"><b>The contrast:</b> People worship the lake but do not keep its shore clean.</div><div class=\"rev\"><b>Conclusion:</b> The account teaches us that respect must be shown in action. If we call a place holy, we must also protect it from dirt and pollution. Otherwise our worship has no meaning.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Examine the character and indispensable role of Tsetan in the narrative. How does his mountain expertise embody the resilience and resourcefulness of Himalayan drivers?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Tsetan is the Tibetan driver who takes the author from Ravu to Darchen. Without him the journey would have been impossible.</div><div class=\"pt\"><b>Skilful:</b> When ice blocked the road at a dangerous bend, he threw dirt on it and drove across safely. At another place he drove round the snow. He knew the mountains well.</div><div class=\"pt\"><b>Calm and resourceful:</b> He never lost his patience. He had the punctured tyres repaired at Hor and solved every problem in a simple way.</div><div class=\"pt\"><b>Caring:</b> When the author fell ill, he took him to the Darchen Medical College and left only when he was better.</div><div class=\"pt\"><b>Religious but practical:</b> He was a good Buddhist, yet he joked that the author’s death would be bad for business.</div><div class=\"rev\"><b>Conclusion:</b> Tsetan represents the drivers of the Himalayas, brave, patient and clever with few resources. He is more a friend and a guardian than a mere driver.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">Analyse the accidental meeting between Nick Middleton and Norbu at Darchen. How does their partnership redefine the concept of a pilgrimage?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The meeting with Norbu at Darchen changed the author’s mood and gave his journey a happy turn.</div><div class=\"pt\"><b>Before the meeting:</b> Tsetan had left. Darchen was dusty and empty, because it was too early in the season. The author was lonely and afraid of doing the kora alone.</div><div class=\"pt\"><b>The meeting:</b> In the cafe he met Norbu, a Tibetan scholar from the Chinese Academy of Social Sciences in Beijing. He had written papers about the kora but had never done it.</div><div class=\"pt\"><b>The partnership:</b> Neither of them was a usual pilgrim. Norbu laughed that his tummy was too big for prostrations. They decided to walk together and to hire yaks for their luggage.</div><div class=\"rev\"><b>Conclusion:</b> Their partnership shows that a pilgrimage need not be only a hard religious duty. It can also be a journey of friendship, learning and simple joy, open to people of different countries and beliefs.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">How does Nick Middleton employ British self-deprecating humor and realistic travelogue conventions to dismantle romanticized Western perceptions of Tibet?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Many Western writers had shown Tibet as a land of dreams, full of mystery and holy men. Nick Middleton describes it as he found it.</div><div class=\"pt\"><b>Realistic description:</b> Hor is dirty, Darchen is dusty and half in ruins, and the cafes are poor. He does not hide these facts.</div><div class=\"pt\"><b>Humour about himself:</b> He is not a hero. He has a blocked nose, fears that he may die in his sleep, and takes medicine that looks very strange.</div><div class=\"pt\"><b>Humour about others:</b> Tsetan thinks that a dead passenger would be bad for business, and Norbu laughs at his own tummy. The jokes are gentle and not insulting.</div><div class=\"pt\"><b>Balance:</b> He also praises the wide plains, the kyang, the mastiffs and the kindness of people.</div><div class=\"rev\"><b>Conclusion:</b> Because he is honest and funny, we trust him. He breaks the false picture of Tibet but makes us love the real land and its warm-hearted people.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h10-ncert": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(215, 169, 140, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #D7A98C; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #D7A98C; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #F3E0D5; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #F3E0D5; font-weight: 700; }\n  .hl { color: #D7A98C; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #D7A98C; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #D7A98C; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(215, 169, 140, 0.10); border: 1.5px dashed #D7A98C; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #D7A98C; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(215, 169, 140, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(215, 169, 140, 0.18); border: 1px solid #D7A98C; color: #F3E0D5; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(215, 169, 140, 0.2); color: #F3E0D5; }\n  .q-card .q-text, .q-card .sub-q { color: #D7A98C !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(215, 169, 140, 0.35) !important; } .q-card .q-title { color: #D7A98C !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #F3E0D5 !important; } .q-card .sol-box { border-left-color: #D7A98C !important; } .q-card .ext { background: rgba(215, 169, 140, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Understanding the Text</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Give reasons for the following:</div>\n    \n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(i)</div>\n    <div class=\"q-text\">As a farewell gift, Lhamo gave the author a long-sleeved sheepskin coat.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The author was going to Mount Kailash to do the kora. It would be very cold there. Lhamo gave him the coat as a parting gift so that it would keep him warm.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(ii)</div>\n    <div class=\"q-text\">Tsetan was eager to have other passengers with him in the car.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The road was long and lonely and went through high and dangerous mountains. Other passengers meant company, help in trouble and sharing of the cost.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(iii)</div>\n    <div class=\"q-text\">The author’s experience at Hor was in stark contrast to earlier accounts of the place.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Earlier visitors such as Ekai Kawaguchi and Sven Hedin were deeply moved by the beauty and holiness of Lake Manasarovar. The author found Hor, on its shore, a grim and miserable place with no vegetation, only dust, rocks and rubbish.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(iv)</div>\n    <div class=\"q-text\">The author was disappointed with Darchen.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Darchen was dusty, partly in ruins and full of rubbish. He had come too early in the season, so there were no pilgrims. He had no companion with whom he could talk or do the kora.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(v)</div>\n    <div class=\"q-text\">The author could not sleep on his first night in Darchen.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">His nose was blocked, and he could not breathe properly because of the cold and the height. Whenever he was about to sleep, his chest felt heavy and he woke up. He was afraid that he might die in his sleep.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(vi)</div>\n    <div class=\"q-text\">The author’s meeting with Norbu was a stroke of good luck.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">He was lonely and worried about doing the kora alone. Norbu knew English, had studied the kora and also wanted to do it. So he got a good companion just when he needed one.</div></div></div>\n  </div>\n  <div class=\"q-card\"><div class=\"q-title\">✦ Talking About the Text</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Discuss: The sensitive behaviour of hill-folk.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The people of the hills in this lesson are simple, kind and thoughtful. <b>Lhamo</b> gives a warm coat to a departing guest without being asked. <b>Tsetan</b> drives with great care, takes the sick author to a doctor and leaves only when he is better.</div><div class=\"rev\">The <b>Tibetan doctor</b> treats him gently, and <b>Norbu</b> makes friends with him at once. Hill people live a hard life in a cold land, but they have warm hearts. They respect guests, help strangers and are true to their faith.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Discuss: The reasons why people undertake such arduous journeys like the Kailash Kora.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">People undertake such difficult journeys for many reasons:</div><div class=\"pt\"><b>Faith:</b> They believe that going round the holy mountain washes away sins and brings blessings.</div><div class=\"pt\"><b>Tradition:</b> Their forefathers did it, and they wish to continue the custom.</div><div class=\"pt\"><b>Adventure:</b> Some want to test their strength and courage.</div><div class=\"pt\"><b>Knowledge:</b> Scholars and travellers want to study the land, people and culture.</div><div class=\"pt\"><b>Peace of mind:</b> The beauty and silence of the mountains give joy and new energy.</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c11-eng-h10-m2",
-    "question": "Who was the driver hired to drive Nick Middleton across the Tibetan plateau?",
-    "options": [
-      "A):   Norbu",
-      "B):   Tsetan",
-      "C):   Daniel",
-      "D):   Khan Sahib"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Textual Fact: Tsetan was the experienced, resourceful Tibetan driver who drove his four-wheel-drive vehicle."
-  },
-  {
-    "id": "c11-eng-h10-m3",
-    "question": "What is the local Tibetan name for the wild ass observed galloping across the plains?",
-    "options": [
-      "A):   Drokba",
-      "B):   Yak",
-      "C):   Kyang",
-      "D):   Kora"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Textual Fact: The Tibetan wild asses are called 'Kyang', celebrated for galloping across the arid pastures in coordinated herds."
-  },
-  {
-    "id": "c11-eng-h10-m4",
-    "question": "Which aggressive guard animal protected the isolated nomad tents on the plateau?",
-    "options": [
-      "A):   Snow leopards",
-      "B):   Tibetan wolves",
-      "C):   Himalayan brown bears",
-      "D):   Tibetan mastiffs"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Textual Fact: Tibetan mastiffs were enormous, ferocious black dogs stationed as guards outside nomad encampments."
-  },
-  {
-    "id": "c11-eng-h10-m5",
-    "question": "At what high altitude was the summit of the mountain pass marked by a stone cairn?",
-    "options": [
-      "A):   5,515 meters",
-      "B):   4,700 meters",
-      "C):   5,210 meters",
-      "D):   6,100 meters"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Textual Fact: The summit of the high mountain pass reached an elevation of 5,515 meters, marked by a cairn of rocks."
-  },
-  {
-    "id": "c11-eng-h10-m6",
-    "question": "On the shore of which sacred lake is the town of Hor located?",
-    "options": [
-      "A):   Lake Baikal",
-      "B):   Lake Manasarovar",
-      "C):   Pangong Tso",
-      "D):   Dal Lake"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Textual Fact: Hor was located on the shore of Lake Manasarovar along the historic Lhasa-Kashmir trade route."
-  },
-  {
-    "id": "c11-eng-h10-m7",
-    "question": "What medical symptom caused Nick Middleton to spend his first night awake in Darchen?",
-    "options": [
-      "A):   Severe food poisoning and fever",
-      "B):   A fractured ankle suffered on the scree",
-      "C):   Acute nocturnal breathing blockage (sleep apnea) due to altitude and cold",
-      "D):   Total temporary blindness from solar glare"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Medical Fact: Blocked nasal passages and low atmospheric pressure caused sleep apnea, jolting him awake gasping for air whenever he dozed off."
-  },
-  {
-    "id": "c11-eng-h10-m8",
-    "question": "Where did Norbu work as an academic researcher?",
-    "options": [
-      "A):   Oxford University in England",
-      "B):   Tibet University in Lhasa",
-      "C):   Jawaharlal Nehru University in New Delhi",
-      "D):   Chinese Academy of Social Sciences in Beijing"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Textual Fact: Norbu was an ethnic Tibetan academic working in Beijing at the Chinese Academy of Social Sciences."
-  },
-  {
-    "id": "c11-eng-h10-m9",
-    "question": "How did Tsetan successfully negotiate the vehicle across the frozen snowdrift?",
-    "options": [
-      "A):   By throwing dry dirt and gravel over the ice to provide wheel traction",
-      "B):   By pouring boiling water from the radiator over the snow to melt it",
-      "C):   By waiting five hours for the afternoon sun to dissolve the ice layer",
-      "D):   By strapping metal spiked chains around all four tires"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Mountain Ingenuity: Tsetan scooped up handfuls of dirt and gravel from the slope and spread it across the ice to prevent the car from skidding."
-  },
-  {
-    "id": "c11-eng-h10-m10",
-    "question": "Why was the town of Hor such a bitter disappointment to the author?",
-    "options": [
-      "A):   It was a bleak, miserable town devoid of vegetation, strewn with years of accumulated garbage and rusted cans",
-      "B):   The Chinese authorities confiscated his passport and expedition notes",
-      "C):   The local monks refused to admit foreign travelers into the monastery",
-      "D):   A flash flood had washed away all bridges connecting Hor to Darchen"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Environmental Reality: Despite Lake Manasarovar's holy reputation, Hor was a depressing, filthy town covered in windblown rubbish and rusted tin cans."
-  },
-  {
-    "id": "c11-eng-h10-m11",
-    "question": "What river is scientifically known to actually issue directly from Lake Manasarovar?",
-    "options": [
-      "A):   The Indus",
-      "B):   The Ganges",
-      "C):   The Brahmaputra",
-      "D):   The Sutlej"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Geographical Fact: While myth claims four great rivers flow from the lake, only the Sutlej actually emerges directly from Lake Manasarovar."
-  },
-  {
-    "id": "c11-eng-h10-m12",
-    "question": "What was unusual about the doctor at the Darchen Medical College?",
-    "options": [
-      "A):   He wore a thick woolen tunic and a fur hat instead of a traditional white medical coat",
-      "B):   He was an American tourist who had retired to study herbal medicine",
-      "C):   He used an electric electrocardiogram machine powered by solar cells",
-      "D):   He spoke fluent French but could not understand any Tibetan dialect"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Textual Detail: The Tibetan doctor wore a traditional warm woollen tunic and fur cap, examining Nick by feeling the pulses in his wrist."
-  },
-  {
-    "id": "c11-eng-h10-m13",
-    "question": "Why did the prospect of doing the Kora alone terrify Nick Middleton initially in Darchen?",
-    "options": [
-      "A):   He had lost all his money and credit cards in the Hor cafe",
-      "B):   He had arrived too early in the season, finding the town empty of pilgrims, while his driver Tsetan had departed",
-      "C):   The mountain was completely cordoned off by local security police",
-      "D):   He had never read any travel books or route maps about Mount Kailash"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Isolation & Anxiety: Darchen was deserted because he was early; with no other pilgrims and Tsetan gone, trekking 54 km at high altitude alone was perilous."
-  },
-  {
-    "id": "c11-eng-h10-m14",
-    "question": "Why did Norbu refuse to perform the traditional prostrations around Mount Kailash?",
-    "options": [
-      "A):   His religious doctrine strictly forbade physical genuflection on rocky soil",
-      "B):   He was recovering from a broken wrist suffered in a bicycle accident",
-      "C):   He was corpulent, out of shape, and his large belly made prostrations physically exhausting",
-      "D):   He believed prostrations were banned by the municipal government of Beijing"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Humorous Honesty: Norbu laughed that his ample tummy was not built for arduous physical prostrations around the 54-km perimeter."
-  },
-  {
-    "id": "c11-eng-h10-m15",
-    "question": "How did Nick and Norbu decide to transport their luggage during the Kailash Kora?",
-    "options": [
-      "A):   They carried their heavy backpacks on their own shoulders",
-      "B):   They hired a local motorized four-wheel-drive jeep",
-      "C):   They hired a pair of yaks to carry their bags",
-      "D):   They sent their luggage ahead by helicopter courier service"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Practical Decision: Realizing their physical limitations, they sensibly decided to hire yaks to carry their heavy luggage during the trek."
-  },
-  {
-    "id": "c11-eng-h10-m16",
-    "question": "What core thematic dichotomy does Nick Middleton explore throughout 'Silk Road'?",
-    "options": [
-      "A):   The unbridgeable philosophical conflict between Buddhism and Christianity",
-      "B):   The contrast between romanticized spiritual mythology and the harsh, unvarnished physical reality of Tibetan travel",
-      "C):   The superiority of British automobile engineering over Japanese vehicles",
-      "D):   The economic competition between silk production and sheep farming"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Thematic Thesis: Middleton balances the sacred myths of Kailash/Manasarovar with the realistic hardships of trash, altitude sickness, and austere towns."
-  },
-  {
-    "id": "c11-eng-h10-m17",
-    "question": "What makes Nick Middleton's narrative voice distinctive compared to traditional Victorian explorer memoirs?",
-    "options": [
-      "A):   He claims divine visions and performs religious rituals without skepticism",
-      "B):   He maintains an aggressive colonial superiority over all local Asian people",
-      "C):   He writes purely in mathematical equations and meteorological charts",
-      "D):   He displays dry, self-deprecating British humor, openly admitting his physical frailties and fears"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Literary Voice: Middleton's self-deprecating wit humanizes the perilous trek, making his anxieties, illnesses, and humor deeply relatable."
-  },
-  {
-    "id": "c11-eng-h10-m18",
-    "question": "How does Tsetan's attitude toward Middleton's possible death reveal the pragmatic mindset of Himalayan drivers?",
-    "options": [
-      "A):   He would have celebrated because he could seize all the passenger's luggage",
-      "B):   He was terrified of criminal prosecution and execution by international tribunals",
-      "C):   As a devout Buddhist, he believed death led to heaven, but as a businessman, a dead passenger was bad for business",
-      "D):   He refused to transport sick passengers without a signed legal waiver"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Pragmatic Philosophy: Tsetan cheerfully remarked that while Buddhist belief welcomed death, having a client die on his watch would be terrible for his business reputation."
-  },
-  {
-    "id": "c11-eng-h10-m19",
-    "question": "What cultural significance did circumambulating the cairn in a clockwise direction hold?",
-    "options": [
-      "A):   It was a solar ritual to prevent car batteries from discharging in the frost",
-      "B):   It was an athletic warm-up exercise to prevent muscle cramps at high altitude",
-      "C):   It was a legal requirement enforced by Chinese border security outposts",
-      "D):   It was a traditional Buddhist practice to show reverence and invoke protective blessings for safe passage across mountain passes"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Spiritual Tradition: In Tibetan Buddhist tradition, circumambulating shrines and cairns clockwise (*kora*) invokes sacred harmony and safe travel."
-  },
-  {
-    "id": "c11-eng-h10-m20",
-    "question": "How does the partnership between Nick and Norbu redefine the modern concept of a pilgrimage?",
-    "options": [
-      "A):   It shows that only professional athletes should attempt to travel in the Himalayas",
-      "B):   It proves that a pilgrimage can be an authentic intellectual and secular human journey rooted in mutual friendship and curiosity",
-      "C):   It demonstrates that Western tourists should always finance Asian scholars",
-      "D):   It proves that religious texts have zero relevance to geographical exploration"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Modern Pilgrimage: Middleton and Norbu show that a pilgrimage does not require fanatical asceticism; it can be an authentic journey of human connection and mutual discovery."
-  }
-];
+  "introduction": "Silk Road",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c11-eng-h10-mcq-1",
+      "question": "<div style='text-align: justify;'>What gift did Lhamo give to Nick Middleton as he departed from Ravu?</div>",
+      "options": [
+        "A):   A brass prayer wheel",
+        "B):   A silver Tibetan charm",
+        "C):   A long-sleeved sheepskin coat",
+        "D):   A woollen cap"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Lhamo gave him a long-sleeved sheepskin coat to keep him warm.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-2",
+      "question": "<div style='text-align: justify;'>Who was the driver hired to drive Nick Middleton across the Tibetan plateau?</div>",
+      "options": [
+        "A):   Norbu",
+        "B):   Daniel",
+        "C):   Khan Sahib",
+        "D):   Tsetan"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Tsetan was the skilful Tibetan driver.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-3",
+      "question": "<div style='text-align: justify;'>What is the local Tibetan name for the wild ass observed galloping across the plains?</div>",
+      "options": [
+        "A):   Kyang",
+        "B):   Drokba",
+        "C):   Yak",
+        "D):   Kora"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The wild asses of Tibet are called kyang.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-4",
+      "question": "<div style='text-align: justify;'>Which aggressive guard animal protected the isolated nomad tents on the plateau?</div>",
+      "options": [
+        "A):   Snow leopards",
+        "B):   Tibetan mastiffs",
+        "C):   Tibetan wolves",
+        "D):   Himalayan brown bears"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Huge black mastiffs guarded the tents of the nomads.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-5",
+      "question": "<div style='text-align: justify;'>At what high altitude was the summit of the mountain pass marked by a stone cairn?</div>",
+      "options": [
+        "A):   4,700 metres",
+        "B):   5,210 metres",
+        "C):   6,100 metres",
+        "D):   5,515 metres"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The top of the pass was 5,515 metres high and was marked by a pile of rocks.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-6",
+      "question": "<div style='text-align: justify;'>On the shore of which sacred lake is the town of Hor located?</div>",
+      "options": [
+        "A):   Lake Baikal",
+        "B):   Pangong Tso",
+        "C):   Dal Lake",
+        "D):   Lake Manasarovar"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Hor stands on the shore of Lake Manasarovar.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-7",
+      "question": "<div style='text-align: justify;'>What medical symptom caused Nick Middleton to spend his first night awake in Darchen?</div>",
+      "options": [
+        "A):   Food poisoning with fever and vomiting all night",
+        "B):   Trouble in breathing because of height and cold",
+        "C):   A broken ankle from a fall",
+        "D):   Loss of sight because of the sun"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>His nose was blocked, and he woke up whenever he was about to sleep.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-8",
+      "question": "<div style='text-align: justify;'>Where did Norbu work as an academic researcher?</div>",
+      "options": [
+        "A):   Oxford University, England",
+        "B):   Tibet University, Lhasa",
+        "C):   Chinese Academy of Social Sciences, Beijing",
+        "D):   Jawaharlal Nehru University, New Delhi"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Norbu worked in Beijing at the Chinese Academy of Social Sciences.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-9",
+      "question": "<div style='text-align: justify;'>How did Tsetan successfully negotiate the vehicle across the frozen snowdrift?</div>",
+      "options": [
+        "A):   By throwing dirt on the ice",
+        "B):   By pouring hot water on the snow",
+        "C):   By waiting for the sun to melt it",
+        "D):   By putting chains round the tyres"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The dirt gave the wheels a grip on the ice.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-10",
+      "question": "<div style='text-align: justify;'>Why was the town of Hor such a bitter disappointment to the author?</div>",
+      "options": [
+        "A):   His passport was taken away by the police",
+        "B):   The monks did not let him in",
+        "C):   It was bleak and full of rubbish",
+        "D):   A flood had washed away the bridges"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>There was no vegetation, only dust, rocks and rubbish.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-11",
+      "question": "<div style='text-align: justify;'>What river is scientifically known to actually issue directly from Lake Manasarovar?</div>",
+      "options": [
+        "A):   The Sutlej",
+        "B):   The Indus",
+        "C):   The Ganges",
+        "D):   The Brahmaputra"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Four rivers were believed to rise from the lake, but only the Sutlej does.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-12",
+      "question": "<div style='text-align: justify;'>What was unusual about the doctor at the Darchen Medical College?</div>",
+      "options": [
+        "A):   He was a retired American tourist",
+        "B):   He used a machine run by sunlight",
+        "C):   He spoke French but no Tibetan",
+        "D):   He wore a woollen tunic and a fur hat"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He did not wear a white coat.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-13",
+      "question": "<div style='text-align: justify;'>Why did the prospect of doing the Kora alone terrify Nick Middleton initially in Darchen?</div>",
+      "options": [
+        "A):   He had lost all his money in the cafe at Hor",
+        "B):   The police had closed the mountain",
+        "C):   He had no books or maps of the place",
+        "D):   There were no pilgrims and Tsetan had left"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He had come too early in the season and was alone.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-14",
+      "question": "<div style='text-align: justify;'>Why did Norbu refuse to perform the traditional prostrations around Mount Kailash?</div>",
+      "options": [
+        "A):   His religion did not allow it",
+        "B):   He had a broken wrist",
+        "C):   His tummy was too big",
+        "D):   The government had banned it"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Norbu laughed and said that his tummy was too big.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-15",
+      "question": "<div style='text-align: justify;'>How did Nick and Norbu decide to transport their luggage during the Kailash Kora?</div>",
+      "options": [
+        "A):   They carried it themselves",
+        "B):   They hired a jeep",
+        "C):   They hired yaks",
+        "D):   They sent it by helicopter"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>They decided to hire yaks to carry their luggage.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-16",
+      "question": "<div style='text-align: justify;'>What core thematic dichotomy does Nick Middleton explore throughout ‘Silk Road’?</div>",
+      "options": [
+        "A):   The conflict of two great religions of the world",
+        "B):   The dream of Tibet and the reality",
+        "C):   British cars and Japanese cars",
+        "D):   Silk trade and sheep farming"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He contrasts the holy fame of places with what he really finds.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-17",
+      "question": "<div style='text-align: justify;'>What makes Nick Middleton’s narrative voice distinctive compared to traditional Victorian explorer memoirs?</div>",
+      "options": [
+        "A):   He laughs at himself and admits his fears",
+        "B):   He claims to have had holy visions",
+        "C):   He thinks himself better than the local people",
+        "D):   He writes only in figures and charts"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>His honest humour makes the account friendly and true to life.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-18",
+      "question": "<div style='text-align: justify;'>How does Tsetan’s attitude toward Middleton’s possible death reveal the pragmatic mindset of Himalayan drivers?</div>",
+      "options": [
+        "A):   He would be happy to keep the author’s luggage",
+        "B):   Death was not a worry, but it was bad for business",
+        "C):   He was afraid of being hanged by a foreign court",
+        "D):   He would not carry sick people without a paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>As a Buddhist he accepted death, but as a businessman he did not want it.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-19",
+      "question": "<div style='text-align: justify;'>What cultural significance did circumambulating the cairn in a clockwise direction hold?</div>",
+      "options": [
+        "A):   It kept the car battery from freezing",
+        "B):   It was a Buddhist custom to pray for a safe journey",
+        "C):   It was an exercise to warm the muscles of the legs",
+        "D):   It was ordered by the border police"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Buddhists go round holy places in the clockwise direction.</div>"
+    },
+    {
+      "id": "c11-eng-h10-mcq-20",
+      "question": "<div style='text-align: justify;'>How does the partnership between Nick and Norbu redefine the modern concept of a pilgrimage?</div>",
+      "options": [
+        "A):   It can be a journey of friendship and learning",
+        "B):   Only athletes should travel in the Himalayas",
+        "C):   Western tourists should pay for Asian scholars",
+        "D):   Religious books are of no use to travellers"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>They go together out of curiosity and friendship, without hard rituals.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c11-eng-h10-ext",
+      "name": "Extracts",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h10-short",
+      "name": "Short Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h10-long",
+      "name": "Long Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h10-ncert",
+      "name": "NCERT",
+      "questions": []
+    }
+  ],
+  "examples": []
+};
