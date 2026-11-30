@@ -29,6 +29,7 @@ export const C7_URDU: C7UrduEntry[] = [
   { id: "c7-urdu-9", number: 9, name: "ڈاک کا انوکھا ٹکٹ", category: "Prose", genre: "نثر", page: 52, gradient: ["#1DE9B6", "#11998E"] },
   { id: "c7-urdu-11", number: 11, name: "تین کہانیاں", category: "Prose", genre: "نثر", page: 63, gradient: ["#8E9BFF", "#4776E6"] },
   { id: "c7-urdu-12", number: 12, name: "سرینگر سے کرگل تک", category: "Prose", genre: "نثر", page: 68, gradient: ["#4FACFE", "#0072FF"] },
+  { id: "c7-urdu-13", number: 13, name: "نیوٹن کا کارنامہ", category: "Prose", genre: "نثر", page: 77, gradient: ["#FF7A85", "#FFC371"] },
   // حصۂ نظم
   { id: "c7-urdu-1", number: 1, name: "ترانۂ وحدت", category: "Nazms", genre: "نظم", page: 7, gradient: ["#2ECC8F", "#0B6E4F"] },
   { id: "c7-urdu-4", number: 4, name: "نعت", category: "Nazms", genre: "نظم", page: 29, gradient: ["#FF4DA6", "#FC6767"] },
