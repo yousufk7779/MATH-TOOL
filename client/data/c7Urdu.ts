@@ -25,6 +25,8 @@ export const C7_URDU: C7UrduEntry[] = [
   { id: "c7-urdu-3", number: 3, name: "اخلاقِ نبوی ﷺ", category: "Prose", genre: "نثر", page: 20, gradient: ["#F39C12", "#D35400"] },
   { id: "c7-urdu-5", number: 5, name: "بھلے اور بُرے کی پہچان", category: "Prose", genre: "نثر", page: 33, gradient: ["#2ED3B7", "#0B7A75"] },
   { id: "c7-urdu-6", number: 6, name: "شری رام چندر جی", category: "Prose", genre: "نثر", page: 37, gradient: ["#FF8A65", "#FF3D00"] },
+  { id: "c7-urdu-8", number: 8, name: "شاہِ ہمدانؒ", category: "Prose", genre: "نثر", page: 47, gradient: ["#FDC830", "#F37335"] },
+  { id: "c7-urdu-9", number: 9, name: "ڈاک کا انوکھا ٹکٹ", category: "Prose", genre: "نثر", page: 52, gradient: ["#1DE9B6", "#11998E"] },
   // حصۂ نظم
   { id: "c7-urdu-1", number: 1, name: "ترانۂ وحدت", category: "Nazms", genre: "نظم", page: 7, gradient: ["#2ECC8F", "#0B6E4F"] },
   { id: "c7-urdu-4", number: 4, name: "نعت", category: "Nazms", genre: "نظم", page: 29, gradient: ["#FF4DA6", "#FC6767"] },
