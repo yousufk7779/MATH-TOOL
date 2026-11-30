@@ -1258,7 +1258,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c7-civ-2",
         number: 2,
         name: "Role of the Government in Health",
-        color: "#9C27B0",
+        color: "#FF8A65",
       },
       {
         id: "c7-civ-3",
@@ -1359,6 +1359,7 @@ const C7_SST_GRADIENTS: Record<string, string[]> = {
   "c7-geo-7": ["#FF7B7B", "#EF5350"], // Bright Coral
   "c7-geo-8": ["#B388FF", "#9575CD"], // Bright Violet
   "c7-civ-1": ["#5C9DFF", "#3D7DE0"], // Bright Blue
+  "c7-civ-2": ["#FF8A65", "#F4663B"], // Bright Salmon
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
