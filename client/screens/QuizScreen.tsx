@@ -378,7 +378,15 @@ export default function QuizScreen() {
                 style={[styles.startButton, urduBooks && styles.startButtonUr]}
               >
                 <ThemedText style={[styles.startButtonText, styles.bookButtonText, urduBooks && styles.urBookButtonText]}>
-                  {it.label}
+                  {/* ﷺ is a tall ligature: smaller, so it stays inside the button */}
+                  {it.label.includes("ﷺ") ? (
+                    <>
+                      {it.label.replace("ﷺ", "")}
+                      <ThemedText style={styles.urSmallLigature}>ﷺ</ThemedText>
+                    </>
+                  ) : (
+                    it.label
+                  )}
                 </ThemedText>
               </LinearGradient>
             </Pressable>
@@ -842,9 +850,10 @@ const styles = StyleSheet.create({
   bookButtonText: {
     textAlign: "center",
   },
-  startButtonUr: { paddingVertical: 8 },
+  startButtonUr: { paddingTop: 8, paddingBottom: 14 },
   urSubtitle: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(17, 38) },
-  urBookButtonText: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(16, 36) },
+  urBookButtonText: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(16, 36, 1.9, 0.7) },
+  urSmallLigature: { fontFamily: URDU_FONT, fontSize: 10, color: "#FFF" },
   // Active quiz — one fixed, non-scrolling screen: top bar, progress, question/options, reserved bottom panel
   quizScreen: {
     flex: 1,
