@@ -22,6 +22,8 @@ export const C7_ENGLISH: C7EnglishEntry[] = [
   { id: "c7-eng-m1p", number: 1, name: "The Squirrel (Poem)", book: "Melody", gradient: ["#00C6FF", "#0072FF"] },
   { id: "c7-eng-m2", number: 2, name: "A Gift of Chappals", book: "Melody", gradient: ["#F39C12", "#D35400"] },
   { id: "c7-eng-m2p", number: 2, name: "The Rebel (Poem)", book: "Melody", gradient: ["#14CDB5", "#96C93D"] },
+  { id: "c7-eng-m3", number: 3, name: "Gopal and the Hilsa-fish", book: "Melody", gradient: ["#FF8A65", "#FF3D00"] },
+  { id: "c7-eng-m3p", number: 3, name: "The Shed (Poem)", book: "Melody", gradient: ["#E040FB", "#7B1FA2"] },
   // Book 2: Let's Read
 ];
 
