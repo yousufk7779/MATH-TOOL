@@ -1026,7 +1026,7 @@ for (let i = 1; i <= 18; i++) {
 
 // Initialize Class 11 English (Hornbill, Snapshots, Writing & Grammar)
 const c11EngHornbill = [
-  { id: "c11-eng-h1", number: 1, title: "The Portrait of a Lady", author: "Khushwant Singh", type: "Prose", color: "#E91E63" },
+  { id: "c11-eng-h1", number: 1, title: "The Portrait of a Lady", author: "Khushwant Singh", type: "Prose", color: "#FF4F8B" },
   { id: "c11-eng-h2", number: 2, title: "A Photograph", author: "Shirley Toulson", type: "Poem", color: "#9C27B0" },
   { id: "c11-eng-h3", number: 3, title: "We're Not Afraid to Die... If We Can All Be Together", author: "Gordon Cook & Alan East", type: "Prose", color: "#2196F3" },
   { id: "c11-eng-h4", number: 4, title: "Discovering Tut: The Saga Continues", author: "A.R. Williams", type: "Prose", color: "#FF9800" },

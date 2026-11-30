@@ -2039,19 +2039,7 @@ export const lazyChapterLoaders: Record<string, () => any> = {
       isHtmlView: true,
     };
   },
-  "c11-eng-h1": () => {
-    const mod = require("./content/c11-eng-h1");
-    return {
-      id: "c11-eng-h1",
-      number: 1,
-      title: "The Portrait of a Lady",
-      htmlOverview: mod.c11EngH1HtmlOverview,
-      htmlExercises: { "ex-c11-eng": mod.c11EngH1HtmlSolutions },
-      mcqs: mod.c11EngH1Mcqs,
-      exercises: [{ id: "ex-c11-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c11-eng-h1": () => require("./content/c11-eng-h1").c11EngH1,
   "c11-eng-h2": () => {
     const mod = require("./content/c11-eng-h2");
     return {
