@@ -2071,32 +2071,8 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c12-eng-f8": () => require("./content/c12-eng-f8").c12EngF8,
   "c12-eng-f9": () => require("./content/c12-eng-f9").c12EngF9,
   "c12-eng-f10": () => require("./content/c12-eng-f10").c12EngF10,
-  "c12-eng-f11": () => {
-    const mod = require("./content/c12-eng-f11");
-    return {
-      id: "c12-eng-f11",
-      number: 11,
-      title: "A Thing of Beauty",
-      htmlOverview: mod.c12EngF11HtmlOverview,
-      htmlExercises: { "ex-c12-eng": mod.c12EngF11HtmlSolutions },
-      mcqs: mod.c12EngF11Mcqs,
-      exercises: [{ id: "ex-c12-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
-  "c12-eng-f12": () => {
-    const mod = require("./content/c12-eng-f12");
-    return {
-      id: "c12-eng-f12",
-      number: 12,
-      title: "A Roadside Stand",
-      htmlOverview: mod.c12EngF12HtmlOverview,
-      htmlExercises: { "ex-c12-eng": mod.c12EngF12HtmlSolutions },
-      mcqs: mod.c12EngF12Mcqs,
-      exercises: [{ id: "ex-c12-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c12-eng-f11": () => require("./content/c12-eng-f11").c12EngF11,
+  "c12-eng-f12": () => require("./content/c12-eng-f12").c12EngF12,
   "c12-eng-f13": () => {
     const mod = require("./content/c12-eng-f13");
     return {
