@@ -296,7 +296,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c11-math-3", number: 3, name: "Trigonometric Functions", color: "#9D7BFF" },
       { id: "c11-math-4", number: 4, name: "Complex Numbers and Quadratic Equations", color: "#FF9100" },
       { id: "c11-math-5", number: 5, name: "Linear Inequalities", color: "#00E676" },
-      { id: "c11-math-6", number: 6, name: "Permutations and Combinations", color: "#FF007F" },
+      { id: "c11-math-6", number: 6, name: "Permutations and Combinations", color: "#FF55A8" },
       { id: "c11-math-7", number: 7, name: "Binomial Theorem", color: "#2979FF" },
       { id: "c11-math-8", number: 8, name: "Sequences and Series", color: "#FDC830" },
       { id: "c11-math-9", number: 9, name: "Straight Lines", color: "#E040FB" },
@@ -1687,7 +1687,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c11-math-3") return ["#9D7BFF", "#6C63FF"]; // Trigonometric Functions
   if (chapterId === "c11-math-4") return ["#FF9100", "#FF3D00"]; // Complex Numbers and Quadratic Equations
   if (chapterId === "c11-math-5") return ["#00E676", "#00B0FF"]; // Linear Inequalities
-  if (chapterId === "c11-math-6") return ["#FF007F", "#E91E63"]; // Permutations and Combinations
+  if (chapterId === "c11-math-6") return ["#FF55A8", "#E91E63"]; // Permutations and Combinations
   if (chapterId === "c11-math-7") return ["#2979FF", "#1565C0"]; // Binomial Theorem
   if (chapterId === "c11-math-8") return ["#FDC830", "#F37335"]; // Sequences and Series
   if (chapterId === "c11-math-9") return ["#E040FB", "#8E24AA"]; // Straight Lines
