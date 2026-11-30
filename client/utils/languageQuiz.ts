@@ -2,6 +2,8 @@
  * Chapter quizzes, built offline from the MCQs already inside every chapter:
  * English (Class 7–10), Urdu (Class 8–10) and Social Science (Class 7 & 8).
  * Class 8 English units have no MCQs of their own: their quiz MCQs are in data/c8EnglishQuiz.
+ * Class 7 English quiz MCQs are in data/c7EnglishQuiz, one set per chapter or poem of each book; the Quiz
+ * screen can start a mixed quiz or a quiz of one chapter.
  *
  * Each quiz takes one random MCQ from each of `count` randomly chosen chapters, so every start or replay
  * is different and, over a few plays, every chapter is covered. Options are shuffled and the correct
@@ -10,7 +12,8 @@
 import { lazyChapterLoaders } from "@/data/lazyChapterLoaders";
 import { C9_ENGLISH } from "@/data/c9English";
 import { C10_ENGLISH } from "@/data/c10English";
-import { C7_ENGLISH } from "@/data/c7English";
+import { C7_ENGLISH, C7EnglishBook } from "@/data/c7English";
+import { c7EnglishQuizMcqs } from "@/data/c7EnglishQuiz";
 import { C8_ENGLISH } from "@/data/c8English";
 import { c8EnglishQuizMcqs } from "@/data/c8EnglishQuiz";
 import { C8_URDU } from "@/data/c8Urdu";
@@ -43,6 +46,14 @@ export function hasChapterQuiz(className: string, subject: string): boolean {
 /** English/Urdu chapter quiz available for this class */
 export function hasLanguageQuiz(className: string, subject: string): boolean {
   return (subject === "English" || subject === "Urdu") && hasChapterQuiz(className, subject);
+}
+
+/** Books whose chapters can be practised one by one; a chapter is listed once its quiz is ready */
+export function quizBooksFor(className: string, subject: string): { book: C7EnglishBook; chapters: typeof C7_ENGLISH }[] {
+  if (className !== "Class 7" || subject !== "English") return [];
+  return (["Melody", "Let's Read"] as C7EnglishBook[])
+    .map((book) => ({ book, chapters: C7_ENGLISH.filter((c) => c.book === book && c7EnglishQuizMcqs(c.id).length > 0) }))
+    .filter((b) => b.chapters.length > 0);
 }
 
 // Chapter MCQ options are stored as "A):   text" (English) or "الف)   text" (Urdu); the quiz shows its own badge
@@ -90,14 +101,21 @@ export function generateLanguageQuiz(
   return generateChapterQuiz(subject, className, count);
 }
 
-export function generateChapterQuiz(subject: string, className: string, count: number = 10): QuizQuestion[] {
-  const chapters = CHAPTER_LISTS[className]?.[subject];
-  if (!chapters) return [];
+/** Pass `chapterId` for a quiz of that chapter only */
+export function generateChapterQuiz(
+  subject: string,
+  className: string,
+  count: number = 10,
+  chapterId?: string,
+): QuizQuestion[] {
+  const all = CHAPTER_LISTS[className]?.[subject];
+  if (!all) return [];
+  const chapters = chapterId ? all.filter((c) => c.id === chapterId) : all;
 
   // load each chapter's MCQs once (bundled content, synchronous require)
   const pools = shuffle(chapters)
     .map((ch) => {
-      const quizOnly = c8EnglishQuizMcqs(ch.id);
+      const quizOnly: ChapterMcq[] = ch.id.startsWith("c7-eng-") ? c7EnglishQuizMcqs(ch.id) : c8EnglishQuizMcqs(ch.id);
       if (quizOnly.length) return { ch, mcqs: shuffle<ChapterMcq>(quizOnly) };
       try {
         const loader = lazyChapterLoaders[ch.id];
