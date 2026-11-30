@@ -1219,7 +1219,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c7-hist-8",
         number: 8,
         name: "Eighteenth-Century Political Formations",
-        color: "#FF5722",
+        color: "#FF5C9A",
       },
     ],
     Geography: [
@@ -1349,6 +1349,7 @@ const C7_SST_GRADIENTS: Record<string, string[]> = {
   "c7-hist-5": ["#FF5C5C", "#C62828"], // Bold Crimson (Tribes, Nomads And Settled Communities)
   "c7-hist-6": ["#29B6F6", "#0277BD"], // Electric Cyan (Devotional Paths To The Divine)
   "c7-hist-7": ["#A98BFF", "#5E35B1"], // Violet Purple (The Making Of Regional Cultures)
+  "c7-hist-8": ["#FF5C9A", "#C2185B"], // Neon Rose (Eighteenth-Century Political Formations)
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
