@@ -1,592 +1,274 @@
-// Class 11 English (Writing & Grammar) - Module 1: Note-Making & Summarizing
-// Standardized for JKBOSE & CBSE / NCERT Curriculum
-// Gold Standard 3-Tab Architecture & Master Skills Toolkit
-// Theme Color: #FF512F (Deep Flame Coral / Sunset Orange Theme)
+import { ChapterContent } from "../types";
 
-const themeColor = "#FF512F";
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 1: REFERENCE OVERVIEW                         */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngW1HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- QUICK GLOSSARY & EXAM MARKING SCHEME CARD -->
-  <div style="background: rgba(255, 81, 47, 0.06); border: 1.5px solid #FF512F; border-radius: 12px; padding: 18px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-    <h2 class="text-center" style="color: #FF512F; font-weight: bold; margin: 0 0 6px 0; font-size: 20px;">📝 Note-Making &amp; Summarizing &mdash; Master Exam Blueprint</h2>
-    <p class="text-center" style="color: #FF8A65; margin: 0 0 16px 0; font-size: 14.5px;">Reading Skills Hub &bull; Section A &bull; 10 Marks Guaranteed Strategy</p>
-
-    <div style="display: flex; flex-direction: column; gap: 12px;">
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FF512F; border-radius: 6px;">
-        <b style="color: #FF512F; font-size: 16px; display: block; margin-bottom: 4px;">1. Exact Board Marking Scheme (10 Marks Total):</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">
-          &bull; <b>Title:</b> 1 Mark (Brief, relevant, captivating &mdash; max 3 to 5 words)<br/>
-          &bull; <b>Numbering &amp; Indentation:</b> 1 Mark (Clear decimal or alphanumeric hierarchy)<br/>
-          &bull; <b>Key / Glossary of Abbreviations:</b> 1 Mark (Minimum 4 to 6 abbreviations in a neat box)<br/>
-          &bull; <b>Notes Content:</b> 2 Marks (Minimum 3 to 4 main headings with sub-points; no full sentences)<br/>
-          &bull; <b>Summary (50&ndash;80 words):</b> 5 Marks (Content: 3 Marks + Expression &amp; Grammar: 2 Marks)
-        </span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FF512F; border-radius: 6px;">
-        <b style="color: #FF512F; font-size: 16px; display: block; margin-bottom: 4px;">2. Core Pedagogical Purpose:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Note-making is an essential academic life-skill. It trains the brain to extract core conceptual gems from voluminous prose, discard redundant illustrations, and reconstruct complex data into high-retention structural frameworks.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FF512F; border-radius: 6px;">
-        <b style="color: #FF512F; font-size: 16px; display: block; margin-bottom: 4px;">3. The Golden Negative Rule:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;"><b>NEVER WRITE COMPLETE SENTENCES IN NOTES!</b> Using full grammatical sentences with verbs and auxiliary clauses results in an immediate loss of marks. Use phrases, fragments, and abbreviations only.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION 1.1: FUNDAMENTAL PRINCIPLES -->
-  <h2 style="color: #FF512F; font-weight: bold; border-bottom: 2px solid #FF512F; padding-bottom: 6px; margin-top: 30px;">1.1 Fundamental Principles &amp; Golden Rules of Note-Making</h2>
-  <p>Note-making is the art of condensing vast informational passages into concise, organized, and readily recallable notes. In CBSE and JKBOSE examinations, candidates are provided with an unseen passage of 400 to 500 words and are required to prepare structured notes followed by an executive summary.</p>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin: 18px 0;">
-    <div style="background: rgba(255, 81, 47, 0.08); border-left: 4px solid #FF512F; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FF512F; font-size: 16px;">(i) Sift and Condense (The 75% Reduction Rule):</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">Effective notes must compress the original passage by 70% to 80%. Omit all rhetorical anecdotes, conversational fluff, secondary examples, statistics, and repetitive elaborations. Retain only the skeleton of ideas &mdash; core concepts, causes, effects, and solutions.</p>
-    </div>
-
-    <div style="background: rgba(255, 81, 47, 0.08); border-left: 4px solid #FF512F; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FF512F; font-size: 16px;">(ii) Logical Grouping &amp; Distinct Headings:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">Divide the passage into 3 to 4 distinct thematic sections. Each section receives a bold <b>Main Heading</b> (e.g., <i>1. Origins &amp; Causes</i>, <i>2. Ecological Ramifications</i>). Under each main heading, record 3 to 4 <b>Sub-points</b> (1.1, 1.2, 1.3), and where necessary, <b>Sub-sub-points</b> (1.1.1, 1.1.2).</p>
-    </div>
-
-    <div style="background: rgba(255, 81, 47, 0.08); border-left: 4px solid #FF512F; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FF512F; font-size: 16px;">(iii) Phraseology vs. Full Syntax:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">Always write notes in crisp, telegram-style phrases. Drop auxiliary verbs (<i>is, are, was, were</i>), articles (<i>a, an, the</i>), and relative pronouns (<i>which, that</i>). For instance, instead of writing <i>'Deforestation is causing severe soil erosion across tropical regions'</i>, write: <i>'Defor. &rarr; severe soil erosion in tropics'</i>.</p>
-    </div>
-  </div>
-
-  <!-- SECTION 1.2: INDENTATION SYSTEMS -->
-  <h2 style="color: #FF512F; font-weight: bold; border-bottom: 2px solid #FF512F; padding-bottom: 6px; margin-top: 30px;">1.2 Standard Numbering &amp; Indentation Systems</h2>
-  <p>Indentation is the deliberate visual shifting of text to the right to reflect hierarchical subordination. Board examiners strictly penalize notes that lack visual indentation. Two standard systems are recognized:</p>
-
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin: 18px 0;">
-    <!-- DECIMAL SYSTEM -->
-    <div style="background: rgba(15, 23, 42, 0.8); border: 1px solid rgba(255, 81, 47, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #FF512F; margin: 0 0 10px 0; font-size: 16.5px;">Format A: The Decimal System (Highly Recommended)</h3>
-      <pre style="color: #E2E8F0; font-size: 14px; margin: 0; line-height: 1.6; font-family: monospace;">
-TITLE: [Captivating &amp; Relevant Title]
-
-1. Main Heading
-   1.1 Sub-heading
-   1.2 Sub-heading
-       1.2.1 Sub-sub-heading
-       1.2.2 Sub-sub-heading
-   1.3 Sub-heading
-
-2. Main Heading
-   2.1 Sub-heading
-   2.2 Sub-heading
-   2.3 Sub-heading
-
-3. Main Heading
-   3.1 Sub-heading
-   3.2 Sub-heading
-      </pre>
-    </div>
-
-    <!-- ALPHANUMERIC SYSTEM -->
-    <div style="background: rgba(15, 23, 42, 0.8); border: 1px solid rgba(255, 81, 47, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #FF512F; margin: 0 0 10px 0; font-size: 16.5px;">Format B: Alphanumeric / Roman System</h3>
-      <pre style="color: #E2E8F0; font-size: 14px; margin: 0; line-height: 1.6; font-family: monospace;">
-TITLE: [Captivating &amp; Relevant Title]
-
-I. Main Heading
-   A. Sub-heading
-   B. Sub-heading
-      (i) Sub-sub-heading
-      (ii) Sub-sub-heading
-   C. Sub-heading
-
-II. Main Heading
-   A. Sub-heading
-   B. Sub-heading
-   C. Sub-heading
-
-III. Main Heading
-   A. Sub-heading
-   B. Sub-heading
-      </pre>
-    </div>
-  </div>
-
-  <!-- SECTION 1.3: MASTER ABBREVIATIONS TOOLKIT -->
-  <h2 style="color: #FF512F; font-weight: bold; border-bottom: 2px solid #FF512F; padding-bottom: 6px; margin-top: 30px;">1.3 The Art of Abbreviations &amp; Symbols (1 Mark Guaranteed)</h2>
-  <p>To score the dedicated 1 mark for the Key to Abbreviations, you must use at least 4 to 6 abbreviations consistently in your notes, and compile them into a dedicated <b>Key to Abbreviations Box</b> at the end of your notes.</p>
-
-  <h3 style="color: #FF512F; margin: 15px 0 8px 0; font-size: 17px;">4 Standard Methods to Create Legitimate Abbreviations:</h3>
-  <ul style="margin: 0 0 15px 20px; line-height: 1.8;">
-    <li><b style="color: #FF512F;">1. First Few Letters (Truncation):</b> Dropping the end of words &mdash; e.g., <i>info.</i> (information), <i>govt.</i> (government), <i>defor.</i> (deforestation), <i>edu.</i> (education).</li>
-    <li><b style="color: #FF512F;">2. First &amp; Last Letters (Contraction):</b> Dropping inner vowels &mdash; e.g., <i>dept.</i> (department), <i>mfg.</i> (manufacturing), <i>wk.</i> (week), <i>yr.</i> (year), <i>dr.</i> (doctor).</li>
-    <li><b style="color: #FF512F;">3. Standard Acronyms:</b> Capital letters of organizations or concepts &mdash; e.g., <i>WHO</i>, <i>UNESCO</i>, <i>AI</i>, <i>ISRO</i>, <i>NASA</i>, <i>DNA</i>, <i>GDP</i>.</li>
-    <li><b style="color: #FF512F;">4. Universal Mathematical &amp; Logic Symbols:</b> Standard shorthand notations &mdash; e.g., <b>&amp;</b> (and), <b>%</b> (percentage), <b>&rarr;</b> (leads to / results in), <b>&uarr;</b> (increase / rising), <b>&darr;</b> (decrease / falling), <b>w/o</b> (without), <b>b/w</b> (between), <b>b/c</b> (because), <b>i.e.</b> (that is), <b>e.g.</b> (for example).</li>
-  </ul>
-
-  <!-- ABBREVIATIONS MASTER TABLE -->
-  <div class="table-responsive" style="overflow-x: auto; margin-top: 15px;">
-    <table style="width: 100%; border-collapse: collapse; border: 1.5px solid #FF512F; font-size: 14.5px;">
-      <thead>
-        <tr style="background: rgba(255, 81, 47, 0.2); color: #FF512F;">
-          <th style="padding: 10px; border: 1px solid #FF512F; text-align: left;">Abbreviation</th>
-          <th style="padding: 10px; border: 1px solid #FF512F; text-align: left;">Full Word Meaning</th>
-          <th style="padding: 10px; border: 1px solid #FF512F; text-align: left;">Abbreviation</th>
-          <th style="padding: 10px; border: 1px solid #FF512F; text-align: left;">Full Word Meaning</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3); font-weight: bold; color: #FF512F;">approx.</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3);">approximately</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3); font-weight: bold; color: #FF512F;">envt. / env.</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3);">environment</td>
-        </tr>
-        <tr>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3); font-weight: bold; color: #FF512F;">b/w</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3);">between</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3); font-weight: bold; color: #FF512F;">b/c</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3);">because</td>
-        </tr>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3); font-weight: bold; color: #FF512F;">w/o</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3);">without</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3); font-weight: bold; color: #FF512F;">devpt.</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3);">development</td>
-        </tr>
-        <tr>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3); font-weight: bold; color: #FF512F;">tech.</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3);">technology</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3); font-weight: bold; color: #FF512F;">comm.</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3);">communication</td>
-        </tr>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3); font-weight: bold; color: #FF512F;">popn.</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3);">population</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3); font-weight: bold; color: #FF512F;">econ.</td>
-          <td style="padding: 8px 10px; border: 1px solid rgba(255, 81, 47, 0.3);">economy / economic</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 1.4: SUMMARIZING RULES -->
-  <h2 style="color: #FF512F; font-weight: bold; border-bottom: 2px solid #FF512F; padding-bottom: 6px; margin-top: 30px;">1.4 Golden Rules of Executive Summarizing (5 Marks)</h2>
-  <p>The Summary is an objective, cohesive paragraph distilling the essence of your prepared notes. Examiners award <b>3 Marks for Content</b> and <b>2 Marks for Expression, Grammar, and Coherence</b>.</p>
-
-  <div style="display: flex; flex-direction: column; gap: 12px; margin: 15px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FF512F; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FF512F;">Rule 1: Base Summary ONLY on Your Notes:</b>
-      <span style="color: #E2E8F0; display: block; margin-top: 4px;">Do not re-read the original passage to write the summary! Derive the summary strictly by connecting the headings and sub-points of your prepared notes.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FF512F; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FF512F;">Rule 2: Strictly Complete Grammatical Sentences:</b>
-      <span style="color: #E2E8F0; display: block; margin-top: 4px;">Unlike notes, the summary MUST consist of fully formed, grammatically complete sentences linked with smooth logical transitions (<i>consequently, furthermore, in addition, however</i>).</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FF512F; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FF512F;">Rule 3: Strict Word Limit Compliance (50 to 80 words):</b>
-      <span style="color: #E2E8F0; display: block; margin-top: 4px;">Writing less than 45 words or exceeding 85 words leads to penalty deductions. Aim for a single tight paragraph of 65 to 75 words.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FF512F; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FF512F;">Rule 4: Zero Personal Opinions or External Quotes:</b>
-      <span style="color: #E2E8F0; display: block; margin-top: 4px;">Never insert first-person commentary (<i>'In my opinion...', 'I think...'</i>). Maintain strict third-person objective detachment.</span>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 2: BOARD SOLUTIONS                            */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngW1HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <h2 style="color: #FF512F; font-weight: bold; border-bottom: 2px solid #FF512F; padding-bottom: 6px;">Master Solved Passages (High-Frequency Board Formats)</h2>
-
-  <!-- SOLVED SAMPLE 1 -->
-  <div style="background: rgba(255, 81, 47, 0.05); border: 1.5px solid #FF512F; border-radius: 8px; padding: 16px; margin: 20px 0;">
-    <h3 style="color: #FF512F; margin: 0 0 10px 0; font-size: 18px;">Solved Sample 1: Artificial Intelligence &amp; Human Cognitive Evolution</h3>
-    
-    <div style="background: rgba(0,0,0,0.3); padding: 14px; border-radius: 6px; margin-bottom: 14px; font-size: 14.5px; color: #E2E8F0;">
-      <b style="color: #FF8A65;">PASSAGE TEXT:</b><br/>
-      Artificial Intelligence (AI) represents the most profound technological revolution since the advent of the steam engine. While automation historically replaced manual labor, AI algorithms now mimic, augment, and frequently surpass human cognitive functions such as pattern recognition, language translation, and strategic decision-making. In contemporary healthcare, machine-learning models diagnose radiologic abnormalities with speed and accuracy exceeding veteran clinicians. In financial markets, predictive neural networks execute high-frequency trades within microseconds. However, this hyper-computational supremacy has triggered urgent ethical and sociological debates. Sociologists caution that over-reliance on generative AI algorithms risks cognitive atrophy among youth, diminishing critical thinking, analytical writing skills, and deep reading stamina. Furthermore, algorithmic bias inherited from skewed historical datasets perpetuates structural discrimination in loan approvals, recruitment matrices, and predictive policing. The displacement of white-collar employment looms as an imminent economic challenge, necessitating the radical overhaul of educational curricula toward emotional intelligence, creativity, and interdisciplinary problem-solving. Ultimately, the future of civilization hinges not on defeating algorithmic intelligence, but on cultivating symbiotic harmony between human consciousness and machine efficiency.
-    </div>
-
-    <!-- NOTES SECTION -->
-    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(255, 81, 47, 0.4); border-radius: 6px; padding: 16px;">
-      <h4 style="color: #FF512F; margin: 0 0 8px 0; font-size: 16px;">(a) TITLE: Artificial Intelligence: Promises &amp; Perils</h4>
-
-      <pre style="color: #FFFFFF; font-size: 14.5px; line-height: 1.6; font-family: monospace; white-space: pre-wrap; margin: 0;">
-1. AI Capabilities &amp; Applications
-   1.1 Surpasses human cognitive functions
-       1.1.1 Pattern recog. &amp; lang. trans.
-       1.1.2 Strategic decision-making
-   1.2 Healthcare: radiologic diagnosis
-   1.3 Finance: microsec. neural trading
-
-2. Cognitive &amp; Sociological Risks
-   2.1 Over-reliance &rarr; cognitive atrophy in youth
-       2.1.1 &darr; critical thinking &amp; analytical writing
-       2.1.2 Loss of deep reading stamina
-   2.2 Algorithmic bias &amp; discrimination
-       2.2.1 Biased loan approvals &amp; hiring
-       2.2.2 Skewed predictive policing
-
-3. Economic &amp; Educational Imperatives
-   3.1 Threat to white-collar employment
-   3.2 Overhaul of educational curricula
-       3.2.1 Emphasis on emotional intel. (EQ)
-       3.2.2 Creativity &amp; interdisciplinary skills
-   3.3 Symbiotic harmony b/w human &amp; machine
-      </pre>
-
-      <!-- KEY TO ABBREVIATIONS -->
-      <div style="margin-top: 14px; border-top: 1px dashed rgba(255, 81, 47, 0.4); padding-top: 10px;">
-        <b style="color: #FF512F; font-size: 14.5px;">Key to Abbreviations:</b>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 6px; margin-top: 6px; font-size: 13.5px; color: #CBD5E1;">
-          <div><b>AI:</b> Artificial Intelligence</div>
-          <div><b>recog.:</b> recognition</div>
-          <div><b>lang.:</b> language</div>
-          <div><b>trans.:</b> translation</div>
-          <div><b>microsec.:</b> microseconds</div>
-          <div><b>&darr;:</b> reduced / decreasing</div>
-          <div><b>intel.:</b> intelligence</div>
-          <div><b>b/w:</b> between</div>
-        </div>
-      </div>
-
-      <!-- SUMMARY -->
-      <div style="margin-top: 16px; background: rgba(0,0,0,0.3); padding: 12px 14px; border-left: 3px solid #FF512F; border-radius: 4px;">
-        <b style="color: #FF512F; font-size: 15px;">(b) SUMMARY (Approx. 65 words):</b>
-        <p style="margin: 6px 0 0 0; color: #FFFFFF; font-size: 14px; line-height: 1.6;">
-          Artificial Intelligence surpasses human cognitive abilities in pattern recognition, healthcare diagnostics, and financial neural trading. However, over-reliance on algorithms causes cognitive atrophy, eroding analytical thinking and reading stamina in youth. Inherited algorithmic bias leads to discrimination in hiring and loans, while white-collar jobs face displacement. Consequently, education must prioritize emotional intelligence and creative skills to foster symbiotic human-machine harmony.
-        </p>
-      </div>
-    </div>
-  </div>
-
-  <!-- SOLVED SAMPLE 2 -->
-  <div style="background: rgba(255, 81, 47, 0.05); border: 1.5px solid #FF512F; border-radius: 8px; padding: 16px; margin: 20px 0;">
-    <h3 style="color: #FF512F; margin: 0 0 10px 0; font-size: 18px;">Solved Sample 2: The Science of Deep Work &amp; Digital Distraction</h3>
-    
-    <div style="background: rgba(0,0,0,0.3); padding: 14px; border-radius: 6px; margin-bottom: 14px; font-size: 14.5px; color: #E2E8F0;">
-      <b style="color: #FF8A65;">PASSAGE TEXT:</b><br/>
-      In an era dominated by hyper-connected digital devices, uninterrupted concentration has become the rarest and most valuable commodity in the modern economy. The capacity to focus without distraction on cognitively demanding tasks &mdash; termed 'Deep Work' &mdash; is the key differentiator between exceptional intellectual mastery and mediocre output. Modern cognitive neuroscience demonstrates that constant task-switching induced by smartphone notifications, email chimes, and algorithmic feeds leaves what researchers term 'attention residue'. When a professional shifts focus from a complex problem to a quick notification, a portion of their cognitive processing capacity remains trapped in the previous task, severely impairing problem-solving efficiency for up to twenty minutes. To cultivate profound mental stamina, individuals must institute intentional digital hygiene protocols. These include scheduling sacred 90-minute blocks of deep work in distraction-free environments, practicing digital minimalism by eliminating non-essential apps, and embracing boredom rather than constantly soothing the restless mind with instant dopamine hits. Ultimately, the ability to cultivate sustained focus will determine personal fulfillment, scientific breakthroughs, and professional leadership in the twenty-first century.
-    </div>
-
-    <!-- NOTES SECTION -->
-    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(255, 81, 47, 0.4); border-radius: 6px; padding: 16px;">
-      <h4 style="color: #FF512F; margin: 0 0 8px 0; font-size: 16px;">(a) TITLE: Deep Work: Mastery Against Digital Distraction</h4>
-
-      <pre style="color: #FFFFFF; font-size: 14.5px; line-height: 1.6; font-family: monospace; white-space: pre-wrap; margin: 0;">
-1. The Significance of Deep Work
-   1.1 Rare &amp; valuable in modern economy
-   1.2 Focus on cognitively demanding tasks
-   1.3 Differentiates mastery from mediocre output
-
-2. The Neurological Cost of Distraction
-   2.1 Constant task-switching &rarr; attention residue
-   2.2 Triggered by smartph. notifications &amp; feeds
-   2.3 Impairs cognitive efficiency for 20 mins.
-
-3. Protocols for Digital Hygiene
-   3.1 Sched. 90-min. distraction-free blocks
-   3.2 Digital minimalism &mdash; eliminate non-essential apps
-   3.3 Embrace boredom vs. dopamine hits
-   3.4 Key to prof. leadership &amp; breakthroughs
-      </pre>
-
-      <!-- KEY TO ABBREVIATIONS -->
-      <div style="margin-top: 14px; border-top: 1px dashed rgba(255, 81, 47, 0.4); padding-top: 10px;">
-        <b style="color: #FF512F; font-size: 14.5px;">Key to Abbreviations:</b>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 6px; margin-top: 6px; font-size: 13.5px; color: #CBD5E1;">
-          <div><b>smartph.:</b> smartphone</div>
-          <div><b>mins.:</b> minutes</div>
-          <div><b>sched.:</b> schedule / scheduling</div>
-          <div><b>prof.:</b> professional</div>
-          <div><b>&rarr;:</b> leads to / results in</div>
-          <div><b>&amp;:</b> and</div>
-        </div>
-      </div>
-
-      <!-- SUMMARY -->
-      <div style="margin-top: 16px; background: rgba(0,0,0,0.3); padding: 12px 14px; border-left: 3px solid #FF512F; border-radius: 4px;">
-        <b style="color: #FF512F; font-size: 15px;">(b) SUMMARY (Approx. 60 words):</b>
-        <p style="margin: 6px 0 0 0; color: #FFFFFF; font-size: 14px; line-height: 1.6;">
-          Deep work &mdash; the ability to focus without distraction on demanding tasks &mdash; is crucial for intellectual mastery. Frequent task-switching from smartphone notifications leaves attention residue that impairs cognitive processing for twenty minutes. By scheduling 90-minute focused blocks, adopting digital minimalism, and resisting instant dopamine hits, professionals can master deep concentration and achieve high-level success.
-        </p>
-      </div>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 3: INTERACTIVE MCQS                           */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngW1Mcqs = [
-  {
-    "id": "c11-eng-w1-m1",
-    "question": "What is the total mark weightage for the Note-Making & Summarizing question in Board examinations?",
-    "options": [
-      "A):   10 Marks",
-      "B):   5 Marks",
-      "C):   8 Marks",
-      "D):   12 Marks"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Note-Making carries a total of 10 marks (Notes, Title & Abbreviations = 5 Marks; Summary = 5 Marks)."
+export const c11EngW1: ChapterContent = {
+  "id": "c11-eng-w1",
+  "number": 1,
+  "title": "Note-Making & Summarizing",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 81, 47, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF512F; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF512F; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC9BD; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC9BD; font-weight: 700; }\n  .hl { color: #FF512F; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF512F; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF512F; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 81, 47, 0.10); border: 1.5px dashed #FF512F; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF512F; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 81, 47, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 81, 47, 0.18); border: 1px solid #FF512F; color: #FFC9BD; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 81, 47, 0.2); color: #FFC9BD; }\n  .q-card .q-text, .q-card .sub-q { color: #FF512F !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 81, 47, 0.35) !important; } .q-card .q-title { color: #FF512F !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC9BD !important; } .q-card .sol-box { border-left-color: #FF512F !important; } .q-card .ext { background: rgba(255, 81, 47, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Section</td><td>Reading Skills</td></tr><tr><td style=\"white-space:nowrap\">Marks</td><td>10</td></tr><tr><td style=\"white-space:nowrap\">Passage</td><td>Unseen, about 400–500 words</td></tr><tr><td style=\"white-space:nowrap\">Part (a)</td><td>Notes with title and key: 5 marks</td></tr><tr><td style=\"white-space:nowrap\">Part (b)</td><td>Summary: 5 marks</td></tr><tr><td style=\"white-space:nowrap\">Summary length</td><td>50–80 words</td></tr><tr><td style=\"white-space:nowrap\">Golden rule</td><td>No full sentences in notes; full sentences in the summary</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Marking Scheme</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th>Part</th><th>Marks and what is expected</th></tr><tr><td>Title</td><td>1 mark: short and suitable, 3 to 5 words</td></tr><tr><td>Numbering and indentation</td><td>1 mark: clear order of points</td></tr><tr><td>Key to abbreviations</td><td>1 mark: at least 4 to 6, in a neat box</td></tr><tr><td>Notes</td><td>2 marks: 3 or 4 main headings with sub-points</td></tr><tr><td>Summary</td><td>5 marks: content 3, expression and grammar 2</td></tr></table></div><div class=\"rev\" style=\"text-align:left!important\"><b>Total: 10 marks.</b></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. What is Note-Making?</div><div class=\"sol-step\"><div class=\"rev\">Note-making is writing the <b>important points</b> of a passage in a short and well-arranged form. Good notes help us to understand, remember and revise quickly.</div><div class=\"rev\">It is a skill for life. We use it in class, while studying for examinations, in meetings and in offices.</div><div class=\"sec\">The golden rule</div><div class=\"rev\"><b>Never write complete sentences in notes.</b> Use phrases, key words and abbreviations. Full sentences lose marks.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. Rules of Good Notes</div><div class=\"sol-step\"><div class=\"sec\">(i) Select and shorten</div><div class=\"rev\">Keep only about <b>one-fourth</b> of the passage. Leave out stories, examples, repetition and extra figures. Keep the main ideas, causes, effects and solutions.</div><div class=\"sec\">(ii) Group the ideas</div><div class=\"rev\">Divide the passage into <b>3 or 4 parts</b>. Give each part a main heading. Under each heading write 3 or 4 sub-points. If needed, write sub-sub-points.</div><div class=\"sec\">(iii) Use phrases</div><div class=\"rev\">Leave out helping verbs (<i>is, are, was</i>), articles (<i>a, an, the</i>) and words like <i>which</i> and <i>that</i>.</div><div class=\"tbl-wrap\"><table class=\"dt\"><colgroup><col style=\"width:56%\"><col style=\"width:44%\"></colgroup><tr><th>Full sentence (wrong)</th><th>Note (right)</th></tr><tr><td>Deforestation is causing severe soil erosion across tropical regions.</td><td>Defor. → severe soil erosion in tropics</td></tr></table></div><div class=\"sec\">(iv) Keep the same form</div><div class=\"rev\">Points under one heading should look alike. If one begins with a noun, let the others begin with nouns too.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Numbering and Indentation</div><div class=\"sol-step\"><div class=\"rev\"><b>Indentation</b> means moving the sub-points a little to the right. It shows which point comes under which. Notes without indentation lose marks.</div><div class=\"sec\">Format A: Decimal system (recommended)</div><div style=\"border:1.5px solid rgba(255, 81, 47,0.4);border-radius:8px;padding:10px 12px\"><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">TITLE</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">1. Main heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.1 Sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.2 Sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:66px;text-indent:-34px\">1.2.1 Sub-sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:66px;text-indent:-34px\">1.2.2 Sub-sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.3 Sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">2. Main heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.1 Sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.2 Sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.3 Sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">3. Main heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.1 Sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.2 Sub-heading</div></div><div class=\"sec\">Format B: Roman and letter system</div><div style=\"border:1.5px solid rgba(255, 81, 47,0.4);border-radius:8px;padding:10px 12px\"><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">TITLE</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">I. Main heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">A. Sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">B. Sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:66px;text-indent:-34px\">(i) Sub-sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:66px;text-indent:-34px\">(ii) Sub-sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">C. Sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">II. Main heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">A. Sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">B. Sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">C. Sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">III. Main heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">A. Sub-heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">B. Sub-heading</div></div><div class=\"rev\" style=\"text-align:left!important\">Choose <b>one</b> system and use it throughout.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Abbreviations and Symbols</div><div class=\"sol-step\"><div class=\"rev\">Use at least <b>4 to 6 abbreviations</b> in your notes. Write them again with their full forms in a box called <b>Key to Abbreviations</b>.</div><div class=\"sec\">Four ways to make abbreviations</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">1. <b>First few letters:</b> info. (information), govt. (government), defor. (deforestation), edu. (education)</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">2. <b>First and last letters:</b> dept. (department), mfg. (manufacturing), wk. (week), yr. (year), dr. (doctor)</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">3. <b>Capital letters (acronyms):</b> WHO, UNESCO, AI, ISRO, NASA, DNA, GDP</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">4. <b>Symbols:</b> &amp; (and), % (per cent), → (leads to), ↑ (rise), ↓ (fall), w/o (without), b/w (between), b/c (because), i.e. (that is), e.g. (for example)</div><div class=\"sec\">Useful list</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Short form</th><th>Full form</th></tr><tr><td style=\"white-space:nowrap\">approx.</td><td>approximately</td></tr><tr><td style=\"white-space:nowrap\">envt. / env.</td><td>environment</td></tr><tr><td style=\"white-space:nowrap\">b/w</td><td>between</td></tr><tr><td style=\"white-space:nowrap\">b/c</td><td>because</td></tr><tr><td style=\"white-space:nowrap\">w/o</td><td>without</td></tr><tr><td style=\"white-space:nowrap\">devpt.</td><td>development</td></tr><tr><td style=\"white-space:nowrap\">tech.</td><td>technology</td></tr><tr><td style=\"white-space:nowrap\">comm.</td><td>communication</td></tr><tr><td style=\"white-space:nowrap\">popn.</td><td>population</td></tr><tr><td style=\"white-space:nowrap\">econ.</td><td>economy, economic</td></tr></table></div><div class=\"rev\">Do not abbreviate the <b>title</b>, and do not use so many abbreviations that the notes become hard to read.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Rules of a Good Summary</div><div class=\"sol-step\"><div class=\"sec\">Rule 1: Write it from your notes</div><div class=\"rev\">Join the headings and sub-points of your notes. Do not copy lines from the passage.</div><div class=\"sec\">Rule 2: Use complete sentences</div><div class=\"rev\">Unlike notes, a summary is a <b>paragraph</b> of correct sentences. Link them with words such as <i>however, moreover, therefore, in addition</i>.</div><div class=\"sec\">Rule 3: Keep to the word limit</div><div class=\"rev\" style=\"text-align:left!important\">Write <b>50 to 80 words</b>. Aim at 65 to 75.</div><div class=\"sec\">Rule 4: No personal opinion</div><div class=\"rev\">Do not write “I think” or “In my opinion”. Do not add examples or quotations. Write in the third person.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Notes and Summary Compared</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Notes</th><th>Summary</th></tr><tr><td style=\"white-space:nowrap\">Form</td><td>Points with numbers</td><td>One paragraph</td></tr><tr><td style=\"white-space:nowrap\">Language</td><td>Phrases</td><td>Full sentences</td></tr><tr><td style=\"white-space:nowrap\">Short forms</td><td>Yes, with key</td><td>No</td></tr><tr><td style=\"white-space:nowrap\">Title</td><td>Needed</td><td>Optional</td></tr><tr><td style=\"white-space:nowrap\">Length</td><td>As needed, short</td><td>50–80 words</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. Method, Step by Step</div><div class=\"sol-step\"><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 356\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"356\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#FF512F\" text-anchor=\"middle\" font-weight=\"700\">Note-making in five steps</text><text x=\"160\" y=\"38\" font-size=\"11\" fill=\"#CBD5E1\" text-anchor=\"middle\">From passage to summary</text><rect x=\"14\" y=\"50\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"70\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Read the passage twice and</text><text x=\"160\" y=\"86\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">find the main idea</text><line x1=\"160\" y1=\"98\" x2=\"160\" y2=\"105\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 111 L164 104 L156 104 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"112\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"132\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Mark 3 or 4 main points;</text><text x=\"160\" y=\"148\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">these become headings</text><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"167\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 173 L164 166 L156 166 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"174\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"194\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Write sub-points in short phrases</text><text x=\"160\" y=\"210\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">with abbreviations</text><line x1=\"160\" y1=\"222\" x2=\"160\" y2=\"229\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 235 L164 228 L156 228 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"236\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"256\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Give a title and</text><text x=\"160\" y=\"272\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">a key to abbreviations</text><line x1=\"160\" y1=\"284\" x2=\"160\" y2=\"291\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 297 L164 290 L156 290 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"298\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"318\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Write the summary from your notes,</text><text x=\"160\" y=\"334\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">in 50–80 words</text></svg></div><div class=\"diagram-caption\">Follow the same order in the examination</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Common Mistakes and How to Avoid Them</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th>Mistake</th><th>Correct way</th></tr><tr><td>Full sentences in notes</td><td>Use phrases and key words</td></tr><tr><td>No indentation</td><td>Move sub-points to the right</td></tr><tr><td>Only one sub-point</td><td>Give at least two, or join it to the heading</td></tr><tr><td>Very long title</td><td>Use 3 to 5 words</td></tr><tr><td>No key</td><td>List 4 to 6 short forms in a box</td></tr><tr><td>Summary too long</td><td>Count the words; stop at 80</td></tr><tr><td>Own opinion added</td><td>Keep to the passage</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">indentation</td><td>moving a line to the right</td></tr><tr><td style=\"white-space:nowrap\">abbreviation</td><td>short form of a word</td></tr><tr><td style=\"white-space:nowrap\">acronym</td><td>word made from first letters</td></tr><tr><td style=\"white-space:nowrap\">condense</td><td>to make shorter</td></tr><tr><td style=\"white-space:nowrap\">concise</td><td>short and clear</td></tr><tr><td style=\"white-space:nowrap\">coherent</td><td>well connected</td></tr><tr><td style=\"white-space:nowrap\">objective</td><td>not based on personal feeling</td></tr><tr><td style=\"white-space:nowrap\">hierarchy</td><td>order of importance</td></tr></table></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c11-eng-w1-s1": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 81, 47, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF512F; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF512F; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC9BD; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC9BD; font-weight: 700; }\n  .hl { color: #FF512F; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF512F; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF512F; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 81, 47, 0.10); border: 1.5px dashed #FF512F; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF512F; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 81, 47, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 81, 47, 0.18); border: 1px solid #FF512F; color: #FFC9BD; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 81, 47, 0.2); color: #FFC9BD; }\n  .q-card .q-text, .q-card .sub-q { color: #FF512F !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 81, 47, 0.35) !important; } .q-card .q-title { color: #FF512F !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC9BD !important; } .q-card .sol-box { border-left-color: #FF512F !important; } .q-card .ext { background: rgba(255, 81, 47, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Solved Sample 1</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Artificial Intelligence &amp; Human Cognitive Evolution</div>\n    <div class=\"sec\" style=\"margin:0 0 8px!important\">Passage</div>\n    <div class=\"ext\" style=\"font-style:normal;text-align:left!important\">Artificial Intelligence (AI) represents the most profound technological revolution since the advent of the steam engine. While automation historically replaced manual labour, AI algorithms now mimic, augment, and frequently surpass human cognitive functions such as pattern recognition, language translation, and strategic decision-making. In contemporary healthcare, machine-learning models diagnose radiologic abnormalities with speed and accuracy exceeding veteran clinicians. In financial markets, predictive neural networks execute high-frequency trades within microseconds. However, this hyper-computational supremacy has triggered urgent ethical and sociological debates. Sociologists caution that over-reliance on generative AI algorithms risks cognitive atrophy among youth, diminishing critical thinking, analytical writing skills, and deep reading stamina. Furthermore, algorithmic bias inherited from skewed historical datasets perpetuates structural discrimination in loan approvals, recruitment matrices, and predictive policing. The displacement of white-collar employment looms as an imminent economic challenge, necessitating the radical overhaul of educational curricula toward emotional intelligence, creativity, and interdisciplinary problem-solving. Ultimately, the future of civilisation hinges not on defeating algorithmic intelligence, but on cultivating symbiotic harmony between human consciousness and machine efficiency.</div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(a) Notes</div>\n    \n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid rgba(255, 81, 47,0.4);border-radius:8px;padding:10px 12px\"><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">TITLE: Artificial Intelligence: Promises &amp; Perils</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">1. AI capabilities &amp; applications</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.1 Surpasses human cognitive functions</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:66px;text-indent:-34px\">1.1.1 Pattern recog. &amp; lang. trans.</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:66px;text-indent:-34px\">1.1.2 Strategic decision-making</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.2 Healthcare: radiologic diagnosis</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.3 Finance: microsec. neural trading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">2. Cognitive &amp; sociological risks</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.1 Over-reliance → cognitive atrophy in youth</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:66px;text-indent:-34px\">2.1.1 ↓ critical thinking &amp; analytical writing</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:66px;text-indent:-34px\">2.1.2 Loss of deep reading stamina</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.2 Algorithmic bias &amp; discrimination</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:66px;text-indent:-34px\">2.2.1 Biased loan approvals &amp; hiring</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:66px;text-indent:-34px\">2.2.2 Skewed predictive policing</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">3. Economic &amp; educational imperatives</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.1 Threat to white-collar employment</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.2 Overhaul of educational curricula</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:66px;text-indent:-34px\">3.2.1 Emphasis on emotional intel. (EQ)</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:66px;text-indent:-34px\">3.2.2 Creativity &amp; interdisciplinary skills</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.3 Symbiotic harmony b/w human &amp; machine</div></div><div class=\"sec\">Key to Abbreviations</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Short form</th><th>Full form</th></tr><tr><td style=\"white-space:nowrap\">AI</td><td>Artificial Intelligence</td></tr><tr><td style=\"white-space:nowrap\">recog.</td><td>recognition</td></tr><tr><td style=\"white-space:nowrap\">lang.</td><td>language</td></tr><tr><td style=\"white-space:nowrap\">trans.</td><td>translation</td></tr><tr><td style=\"white-space:nowrap\">microsec.</td><td>microseconds</td></tr><tr><td style=\"white-space:nowrap\">→</td><td>leads to</td></tr><tr><td style=\"white-space:nowrap\">↓</td><td>reduced, decreasing</td></tr><tr><td style=\"white-space:nowrap\">intel.</td><td>intelligence</td></tr><tr><td style=\"white-space:nowrap\">EQ</td><td>emotional quotient</td></tr><tr><td style=\"white-space:nowrap\">b/w</td><td>between</td></tr><tr><td style=\"white-space:nowrap\">&amp;</td><td>and</td></tr></table></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(b) Summary (about 65 words)</div>\n    \n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Artificial Intelligence surpasses human abilities in pattern recognition, medical diagnosis and financial trading. However, too much dependence on it weakens critical thinking, writing and deep reading among the young. Biased data also leads to unfair treatment in loans, hiring and policing, while many white-collar jobs are in danger. Therefore, education must develop emotional intelligence and creativity, so that human beings and machines can work in harmony.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-w1-s2": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 81, 47, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF512F; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF512F; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC9BD; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC9BD; font-weight: 700; }\n  .hl { color: #FF512F; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF512F; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF512F; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 81, 47, 0.10); border: 1.5px dashed #FF512F; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF512F; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 81, 47, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 81, 47, 0.18); border: 1px solid #FF512F; color: #FFC9BD; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 81, 47, 0.2); color: #FFC9BD; }\n  .q-card .q-text, .q-card .sub-q { color: #FF512F !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 81, 47, 0.35) !important; } .q-card .q-title { color: #FF512F !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC9BD !important; } .q-card .sol-box { border-left-color: #FF512F !important; } .q-card .ext { background: rgba(255, 81, 47, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Solved Sample 2</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">The Science of Deep Work &amp; Digital Distraction</div>\n    <div class=\"sec\" style=\"margin:0 0 8px!important\">Passage</div>\n    <div class=\"ext\" style=\"font-style:normal;text-align:left!important\">In an era dominated by hyper-connected digital devices, uninterrupted concentration has become the rarest and most valuable commodity in the modern economy. The capacity to focus without distraction on cognitively demanding tasks — termed ‘Deep Work’ — is the key differentiator between exceptional intellectual mastery and mediocre output. Modern cognitive neuroscience demonstrates that constant task-switching induced by smartphone notifications, email chimes, and algorithmic feeds leaves what researchers term ‘attention residue’. When a professional shifts focus from a complex problem to a quick notification, a portion of their cognitive processing capacity remains trapped in the previous task, severely impairing problem-solving efficiency for up to twenty minutes. To cultivate profound mental stamina, individuals must institute intentional digital hygiene protocols. These include scheduling sacred 90-minute blocks of deep work in distraction-free environments, practicing digital minimalism by eliminating non-essential apps, and embracing boredom rather than constantly soothing the restless mind with instant dopamine hits. Ultimately, the ability to cultivate sustained focus will determine personal fulfillment, scientific breakthroughs, and professional leadership in the twenty-first century.</div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(a) Notes</div>\n    \n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid rgba(255, 81, 47,0.4);border-radius:8px;padding:10px 12px\"><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">TITLE: Deep Work: Mastery Against Digital Distraction</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">1. Significance of deep work</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.1 Rare &amp; valuable in modern economy</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.2 Focus on cognitively demanding tasks</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.3 Difference b/w mastery &amp; mediocre output</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">2. Neurological cost of distraction</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.1 Constant task-switching → attention residue</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.2 Triggered by smartph. notifications &amp; feeds</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.3 Impaired cognitive efficiency for 20 mins.</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">3. Protocols for digital hygiene</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.1 Sched. 90-min. distraction-free blocks</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.2 Digital minimalism: no non-essential apps</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.3 Boredom accepted, not dopamine hits</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.4 Key to prof. leadership &amp; breakthroughs</div></div><div class=\"sec\">Key to Abbreviations</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Short form</th><th>Full form</th></tr><tr><td style=\"white-space:nowrap\">smartph.</td><td>smartphone</td></tr><tr><td style=\"white-space:nowrap\">min. / mins.</td><td>minute / minutes</td></tr><tr><td style=\"white-space:nowrap\">sched.</td><td>scheduling</td></tr><tr><td style=\"white-space:nowrap\">prof.</td><td>professional</td></tr><tr><td style=\"white-space:nowrap\">b/w</td><td>between</td></tr><tr><td style=\"white-space:nowrap\">→</td><td>leads to, results in</td></tr><tr><td style=\"white-space:nowrap\">&amp;</td><td>and</td></tr></table></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(b) Summary (about 65 words)</div>\n    \n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Deep work, the ability to focus without distraction on demanding tasks, is rare and leads to mastery. Frequent task-switching caused by smartphone notifications leaves attention residue, which reduces mental efficiency for up to twenty minutes. Therefore, people should plan ninety-minute periods of undisturbed work, remove unnecessary apps and accept boredom instead of seeking instant pleasure. Such focus brings personal fulfilment, scientific success and professional leadership.</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c11-eng-w1-m2",
-    "question": "What is the supreme negative rule when writing notes for note-making?",
-    "options": [
-      "A):   Never use bold markers or colored inks",
-      "B):   Never include numbers in headings",
-      "C):   Never write more than two headings",
-      "D):   Never write complete grammatical sentences"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Complete grammatical sentences are strictly forbidden in notes; only phrases and abbreviations should be used."
-  },
-  {
-    "id": "c11-eng-w1-m3",
-    "question": "What is the minimum number of abbreviations that must be included in the Key to Abbreviations box?",
-    "options": [
-      "A):   Ten abbreviations",
-      "B):   One abbreviation",
-      "C):   Four to five abbreviations",
-      "D):   Eight abbreviations"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Examiners require a minimum of 4 to 5 abbreviations recorded in a neat box to award the full 1 mark."
-  },
-  {
-    "id": "c11-eng-w1-m4",
-    "question": "What is the standard prescribed word limit for the executive summary?",
-    "options": [
-      "A):   120 to 150 words",
-      "B):   100 to 120 words",
-      "C):   20 to 30 words",
-      "D):   50 to 80 words"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The official board word limit for summary writing is strictly 50 to 80 words (approximately one-third of the text)."
-  },
-  {
-    "id": "c11-eng-w1-m5",
-    "question": "How many marks are specifically dedicated to the Title of the passage?",
-    "options": [
-      "A):   1 Mark",
-      "B):   2 Marks",
-      "C):   3 Marks",
-      "D):   Half a mark"
-    ],
-    "correctAnswer": "a",
-    "explanation": "A brief, relevant title that captures the central theme of the passage carries exactly 1 mark."
-  },
-  {
-    "id": "c11-eng-w1-m6",
-    "question": "Which of the following elements should be ruthlessly omitted while making notes?",
-    "options": [
-      "A):   Main headings and concepts",
-      "B):   Cause and effect relationships",
-      "C):   Logical conclusions",
-      "D):   Illustrative examples, anecdotes, and repetitive statistics"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Illustrations, anecdotes, personal stories, and statistical clutter must be discarded to keep notes concise."
-  },
-  {
-    "id": "c11-eng-w1-m7",
-    "question": "What visual formatting technique is mandatory to show the logical hierarchy of sub-points?",
-    "options": [
-      "A):   Underlining every single word with red ink",
-      "B):   Writing in all capital letters throughout",
-      "C):   Proper Indentation (shifting sub-points to the right)",
-      "D):   Enclosing every sentence inside a wooden frame"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Indentation &mdash; shifting sub-headings to the right under main headings &mdash; is compulsory for clarity."
-  },
-  {
-    "id": "c11-eng-w1-m8",
-    "question": "Where should the information for writing the summary strictly be derived from?",
-    "options": [
-      "A):   From external encyclopedias and internet articles",
-      "B):   From the candidate's personal childhood memories",
-      "C):   From the student's own imagination and opinions",
-      "D):   Strictly from the prepared notes, not the original passage"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The summary must be written directly from the candidate's prepared notes to demonstrate synthesis."
-  },
-  {
-    "id": "c11-eng-w1-m9",
-    "question": "Which of the following is an example of abbreviation formed by contraction (first and last letters)?",
-    "options": [
-      "A):   'dept.' for department",
-      "B):   'intro.' for introduction",
-      "C):   'WHO' for World Health Organization",
-      "D):   'e.g.' for exempli gratia"
-    ],
-    "correctAnswer": "a",
-    "explanation": "'dept.' retains the initial and terminal consonants, omitting the middle vowels, making it a contraction."
-  },
-  {
-    "id": "c11-eng-w1-m10",
-    "question": "What logic symbol is universally recognized to denote 'leads to', 'results in', or 'causes'?",
-    "options": [
-      "A):   The ampersand sign (&)",
-      "B):   A forward-pointing arrow (&rarr;)",
-      "C):   A percentage symbol (%)",
-      "D):   An asterisk (*)"
-    ],
-    "correctAnswer": "b",
-    "explanation": "A horizontal arrow (&rarr;) is universally accepted in note-making to signify consequences and outcomes."
-  },
-  {
-    "id": "c11-eng-w1-m11",
-    "question": "How does the language of the summary differ fundamentally from the language of notes?",
-    "options": [
-      "A):   The summary must be written in Latin verse couplets",
-      "B):   The summary must be written in point-form with abbreviations",
-      "C):   The summary must contain full, grammatically complete sentences",
-      "D):   The summary must contain humorous dialogues and jokes"
-    ],
-    "correctAnswer": "c",
-    "explanation": "While notes use phrases and fragments, the summary must be composed in full, cohesive grammatical sentences."
-  },
-  {
-    "id": "c11-eng-w1-m12",
-    "question": "In the decimal numbering system, what represents a sub-sub-heading under the second sub-point of the first heading?",
-    "options": [
-      "A):   1.2.1",
-      "B):   2.1.1",
-      "C):   1.1.2",
-      "D):   2.2.1"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Under Heading 1 &rarr; Sub-point 1.2, the first sub-sub-point is designated as 1.2.1."
-  },
-  {
-    "id": "c11-eng-w1-m13",
-    "question": "Which of the following words is correctly abbreviated using the first few letters (truncation)?",
-    "options": [
-      "A):   'UNESCO'",
-      "B):   'defor.' for deforestation",
-      "C):   'govt.' for government",
-      "D):   'w/o' for without"
-    ],
-    "correctAnswer": "b",
-    "explanation": "'defor.' is formed by truncating the word to its first five letters."
-  },
-  {
-    "id": "c11-eng-w1-m14",
-    "question": "What is the penalty if a student writes the summary in 150 words instead of the prescribed 50 to 80 words?",
-    "options": [
-      "A):   Immediate cancellation of the entire English examination paper",
-      "B):   The student is awarded double marks for extra effort",
-      "C):   Deduction of marks under the Expression and Formatting criteria",
-      "D):   No penalty is applied as long as spelling is correct"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Exceeding the word limit results in deductions under expression and format for failure to summarize concisely."
-  },
-  {
-    "id": "c11-eng-w1-m15",
-    "question": "What should be placed around the Key to Abbreviations to ensure professional presentation?",
-    "options": [
-      "A):   A neat, ruler-drawn rectangular box",
-      "B):   A circle drawn with red crayon",
-      "C):   Double quotation marks around each line",
-      "D):   A floral border pattern"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Board toppers and examiners recommend enclosing the Key to Abbreviations inside a neat rectangular box."
-  },
-  {
-    "id": "c11-eng-w1-m16",
-    "question": "Identify the flawed note entry among the following options:",
-    "options": [
-      "A):   1.1 Defor. &rarr; soil erosion &amp; loss of bio-diversity",
-      "B):   1.2 Global warming is increasing because industrial emissions are rising across the world",
-      "C):   1.3 &uarr; carbon footprint in urban zones",
-      "D):   1.4 Tech. solutions: solar &amp; wind power"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Option B is a full grammatical sentence with auxiliary verbs and clauses, violating the fundamental rule of note-making."
-  },
-  {
-    "id": "c11-eng-w1-m17",
-    "question": "Why should personal opinions and external knowledge never be included in the summary?",
-    "options": [
-      "A):   Because the examiner does not have access to modern encyclopedias",
-      "B):   Because note-making tests objective comprehension of the passage, not subjective editorial opinion",
-      "C):   Because opinions require legal copyright permissions",
-      "D):   Because the Board only permits opinions in mathematics exams"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The exercise tests objective synthesis of given text; external opinions distort the author's intended message."
-  },
-  {
-    "id": "c11-eng-w1-m18",
-    "question": "What is the ideal number of main headings for a 450-word reading passage?",
-    "options": [
-      "A):   Exactly ten to twelve main headings",
-      "B):   Only one single heading for the whole text",
-      "C):   Three to four comprehensive main headings",
-      "D):   Twenty short headings"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Three to four main headings provide balanced, proportionate coverage without over-fragmenting the content."
-  },
-  {
-    "id": "c11-eng-w1-m19",
-    "question": "Which of the following is the most effective title for a passage discussing sleep deprivation in adolescents?",
-    "options": [
-      "A):   A Very Long Story About Boys and Girls Who Don't Sleep at Night",
-      "B):   Sleep Deprivation in Teens: Causes, Impact &amp; Remedies",
-      "C):   Biology",
-      "D):   Why You Should Turn Off Your Smartphone Before Going to Bed"
-    ],
-    "correctAnswer": "b",
-    "explanation": "A good title is crisp (4-6 words), informative, relevant, and covers causes, impact, and solutions."
-  },
-  {
-    "id": "c11-eng-w1-m20",
-    "question": "How does note-making directly benefit students in higher academic and professional life?",
-    "options": [
-      "A):   It teaches them how to forge signatures on official documents",
-      "B):   It eliminates the need to attend college lectures or read textbooks",
-      "C):   It guarantees an immediate high-salary job in international airlines",
-      "D):   It trains the mind to rapidly analyze complex reports, discard noise, and retain core data"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Note-making is an essential executive skill for synthesizing information, preparing briefings, and studying efficiently."
-  }
-];
+  "introduction": "Note-Making & Summarizing",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c11-eng-w1-mcq-1",
+      "question": "<div style='text-align: justify;'>What is the total mark weightage for the Note-Making & Summarizing question in Board examinations?</div>",
+      "options": [
+        "A):   5 marks",
+        "B):   8 marks",
+        "C):   12 marks",
+        "D):   10 marks"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Notes with title and key carry 5 marks, and the summary carries 5.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-2",
+      "question": "<div style='text-align: justify;'>What is the supreme negative rule when writing notes for note-making?</div>",
+      "options": [
+        "A):   Never use numbers in headings",
+        "B):   Never use coloured ink or bold letters",
+        "C):   Never write more than two headings",
+        "D):   Never write complete sentences"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Only phrases and abbreviations are used in notes.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-3",
+      "question": "<div style='text-align: justify;'>What is the minimum number of abbreviations that must be included in the Key to Abbreviations box?</div>",
+      "options": [
+        "A):   One abbreviation",
+        "B):   Eight abbreviations",
+        "C):   Ten abbreviations",
+        "D):   Four to five abbreviations"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>At least four to five abbreviations should be given in a neat box.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-4",
+      "question": "<div style='text-align: justify;'>What is the standard prescribed word limit for the executive summary?</div>",
+      "options": [
+        "A):   20 to 30 words",
+        "B):   50 to 80 words",
+        "C):   100 to 120 words",
+        "D):   120 to 150 words"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The summary should be within 50 to 80 words.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-5",
+      "question": "<div style='text-align: justify;'>How many marks are specifically dedicated to the Title of the passage?</div>",
+      "options": [
+        "A):   1 mark",
+        "B):   Half a mark",
+        "C):   2 marks",
+        "D):   3 marks"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A short and suitable title carries 1 mark.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-6",
+      "question": "<div style='text-align: justify;'>Which of the following elements should be ruthlessly omitted while making notes?</div>",
+      "options": [
+        "A):   Main headings and important ideas",
+        "B):   Causes and their effects",
+        "C):   Examples, stories and repeated figures",
+        "D):   Conclusions and solutions"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Examples, stories and repetition are left out to keep the notes short.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-7",
+      "question": "<div style='text-align: justify;'>What visual formatting technique is mandatory to show the logical hierarchy of sub-points?</div>",
+      "options": [
+        "A):   Underlining every word in red",
+        "B):   Writing everything in capital letters",
+        "C):   Indentation",
+        "D):   Drawing a frame round each sentence"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Sub-points are moved to the right under the main headings.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-8",
+      "question": "<div style='text-align: justify;'>Where should the information for writing the summary strictly be derived from?</div>",
+      "options": [
+        "A):   From books and the internet",
+        "B):   From one’s own childhood memories",
+        "C):   From the prepared notes",
+        "D):   From one’s imagination"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The summary should be written from the notes.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-9",
+      "question": "<div style='text-align: justify;'>Which of the following is an example of abbreviation formed by contraction (first and last letters)?</div>",
+      "options": [
+        "A):   ‘intro.’ for introduction",
+        "B):   ‘dept.’ for department",
+        "C):   ‘WHO’ for World Health Organization",
+        "D):   ‘e.g.’ for for example"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘dept.’ keeps the beginning and the end of the word.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-10",
+      "question": "<div style='text-align: justify;'>What logic symbol is universally recognised to denote ‘leads to’, ‘results in’, or ‘causes’?</div>",
+      "options": [
+        "A):   An arrow (→)",
+        "B):   The sign &amp;",
+        "C):   The sign %",
+        "D):   A star (*)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>An arrow shows a result or an effect.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-11",
+      "question": "<div style='text-align: justify;'>How does the language of the summary differ fundamentally from the language of notes?</div>",
+      "options": [
+        "A):   It has complete sentences",
+        "B):   It is written in verse",
+        "C):   It is written in points with short forms",
+        "D):   It has jokes and dialogues"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Notes have phrases, but a summary has full sentences.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-12",
+      "question": "<div style='text-align: justify;'>In the decimal numbering system, what represents a sub-sub-heading under the second sub-point of the first heading?</div>",
+      "options": [
+        "A):   2.1.1",
+        "B):   1.2.1",
+        "C):   1.1.2",
+        "D):   2.2.1"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Under heading 1 and sub-point 1.2, the first sub-sub-point is 1.2.1.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-13",
+      "question": "<div style='text-align: justify;'>Which of the following words is correctly abbreviated using the first few letters (truncation)?</div>",
+      "options": [
+        "A):   ‘defor.’ for deforestation",
+        "B):   ‘UNESCO’",
+        "C):   ‘dept.’ for department",
+        "D):   ‘w/o’ for without"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘defor.’ is made from the first few letters of the word.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-14",
+      "question": "<div style='text-align: justify;'>What is the penalty if a student writes the summary in 150 words instead of the prescribed 50 to 80 words?</div>",
+      "options": [
+        "A):   Marks are deducted",
+        "B):   The whole paper is cancelled",
+        "C):   Double marks are given",
+        "D):   Nothing happens if spelling is correct"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A very long summary loses marks for not being concise.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-15",
+      "question": "<div style='text-align: justify;'>What should be placed around the Key to Abbreviations to ensure professional presentation?</div>",
+      "options": [
+        "A):   A circle in red crayon",
+        "B):   Quotation marks on each line",
+        "C):   A neat box",
+        "D):   A border of flowers"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The key is written inside a neat box.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-16",
+      "question": "<div style='text-align: justify;'>Identify the flawed note entry among the following options:</div>",
+      "options": [
+        "A):   1.1 Defor. → soil erosion &amp; loss of biodiversity",
+        "B):   1.3 ↑ carbon footprint in urban zones",
+        "C):   1.2 Global warming is increasing because emissions are rising",
+        "D):   1.4 Tech. solutions: solar &amp; wind power"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It is a full sentence. Notes should have only phrases.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-17",
+      "question": "<div style='text-align: justify;'>Why should personal opinions and external knowledge never be included in the summary?</div>",
+      "options": [
+        "A):   The examiner does not have an encyclopedia",
+        "B):   The task tests understanding of the passage",
+        "C):   Opinions need legal permission",
+        "D):   Opinions are allowed only in mathematics"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Personal opinions change the author’s meaning.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-18",
+      "question": "<div style='text-align: justify;'>What is the ideal number of main headings for a 450-word reading passage?</div>",
+      "options": [
+        "A):   Only one",
+        "B):   Three to four",
+        "C):   Ten to twelve",
+        "D):   Exactly twenty"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Three or four main headings cover a passage properly.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-19",
+      "question": "<div style='text-align: justify;'>Which of the following is the most effective title for a passage discussing sleep deprivation in adolescents?</div>",
+      "options": [
+        "A):   A Very Long Story About Boys and Girls Who Do Not Sleep",
+        "B):   Biology",
+        "C):   Why You Should Turn Off Your Phone Before You Go to Bed at Night",
+        "D):   Sleep Deprivation in Teens: Causes and Remedies"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A good title is short, suitable and covers the main idea.</div>"
+    },
+    {
+      "id": "c11-eng-w1-mcq-20",
+      "question": "<div style='text-align: justify;'>How does note-making directly benefit students in higher academic and professional life?</div>",
+      "options": [
+        "A):   It teaches us to copy signatures",
+        "B):   It removes the need to read books or attend classes",
+        "C):   It gives us a job in an airline at once",
+        "D):   It trains us to find and keep the main ideas"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Note-making helps us to understand long texts and remember them.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c11-eng-w1-s1",
+      "name": "Sample 1",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-w1-s2",
+      "name": "Sample 2",
+      "questions": []
+    }
+  ],
+  "examples": []
+};
