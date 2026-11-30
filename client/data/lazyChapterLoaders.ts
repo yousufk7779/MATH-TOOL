@@ -2043,19 +2043,7 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c11-eng-h2": () => require("./content/c11-eng-h2").c11EngH2,
   "c11-eng-h3": () => require("./content/c11-eng-h3").c11EngH3,
   "c11-eng-h4": () => require("./content/c11-eng-h4").c11EngH4,
-  "c11-eng-h5": () => {
-    const mod = require("./content/c11-eng-h5");
-    return {
-      id: "c11-eng-h5",
-      number: 5,
-      title: "The Laburnum Top",
-      htmlOverview: mod.c11EngH5HtmlOverview,
-      htmlExercises: { "ex-c11-eng": mod.c11EngH5HtmlSolutions },
-      mcqs: mod.c11EngH5Mcqs,
-      exercises: [{ id: "ex-c11-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c11-eng-h5": () => require("./content/c11-eng-h5").c11EngH5,
   "c11-eng-h6": () => {
     const mod = require("./content/c11-eng-h6");
     return {

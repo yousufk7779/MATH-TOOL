@@ -1,839 +1,286 @@
-// Class 11 English (Hornbill) - Chapter 5: The Laburnum Top by Ted Hughes
-// Standardized for JKBOSE & CBSE / NCERT Curriculum
-// Gold Standard 3-Tab Architecture & Deep Poetry Reference Guide
-// Theme Color: #FBC02D (Laburnum Gold / Vibrant Autumn Yellow)
+import { ChapterContent } from "../types";
 
-const themeColor = "#FBC02D";
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 1: REFERENCE OVERVIEW                         */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH5HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- QUICK GLOSSARY & POETIC SNAPSHOT CARD -->
-  <div style="background: rgba(251, 192, 45, 0.07); border: 1.5px solid #FBC02D; border-radius: 12px; padding: 18px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-    <h2 class="text-center" style="color: #FBC02D; font-weight: bold; margin: 0 0 6px 0; font-size: 20px;">📖 Quick Glossary &amp; Essential Poetic Snapshot</h2>
-    <p class="text-center" style="color: #FFF59D; margin: 0 0 16px 0; font-size: 14.5px;">Hornbill Poetry &bull; Chapter 5: The Laburnum Top &bull; Ted Hughes</p>
-
-    <div style="display: flex; flex-direction: column; gap: 12px;">
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FBC02D; border-radius: 6px;">
-        <b style="color: #FBC02D; font-size: 16px; display: block; margin-bottom: 4px;">1. Form &amp; Genre:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Short Lyrical Nature Poem in Free Verse. An intense, evocative meditation on the transformative vitality of nature, maternal instinct, and the fragile boundary between life and death.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FBC02D; border-radius: 6px;">
-        <b style="color: #FBC02D; font-size: 16px; display: block; margin-bottom: 4px;">2. Central Philosophical Antithesis:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Static dormancy vs. explosive kinetic vitality. The laburnum tree in autumn is silent, yellowing, and death-like; the arrival of the goldfinch turns it into a pulsating, vibrating 'engine' of life, only to sink back into profound silence upon her departure.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FBC02D; border-radius: 6px;">
-        <b style="color: #FBC02D; font-size: 16px; display: block; margin-bottom: 4px;">3. The Ecological Symbiosis:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">The tree provides quiet shelter, protective foliage, and nesting sanctuary for the fledglings; in return, the mother goldfinch provides energy, motion, music, and life to the otherwise silent tree.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FBC02D; border-radius: 6px;">
-        <b style="color: #FBC02D; font-size: 16px; display: block; margin-bottom: 4px;">4. Master Poetic Devices:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;"><b>Extended Metaphor:</b> <i>'the engine of her family'</i>, <i>'a machine starts up'</i> &bull; <b>Simile:</b> <i>'sleek as a lizard'</i> &bull; <b>Alliteration:</b> <i>'September sunlight'</i>, <i>'tree trembles and thrills'</i> &bull; <b>Transferred Epithet:</b> <i>'barred face identity mask'</i>.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION 2.1: ABOUT THE POET -->
-  <h2 style="color: #FBC02D; font-weight: bold; border-bottom: 2px solid #FBC02D; padding-bottom: 6px; margin-top: 30px;">2.1 About the Poet &mdash; Ted Hughes (1930&ndash;1998)</h2>
-  <p><b>Edward James 'Ted' Hughes</b> was one of the most formidable, celebrated, and influential English poets of the twentieth century. Appointed British Poet Laureate in 1984, a title he held until his death in 1998, Hughes was born in Mytholmroyd, West Riding of Yorkshire. He studied anthropology and archaeology at Pembroke College, Cambridge, disciplines that profoundly shaped his primal, unsentimental perspective on the natural world.</p>
-  
-  <p>Hughes's poetry is renowned for its intense muscularity of language, physical immediacy, and its fascination with the raw vitality, predatory instincts, and primal beauty of animal life (as exemplified in his seminal collections <i>The Hawk in the Rain</i>, <i>Crow</i>, and <i>Lupercal</i>). In <b>'The Laburnum Top'</b>, Hughes captures a brief, magical encounter between an unassuming yellow-flowered tree and a tiny yellow-plumaged songbird. With economic brilliance, he illustrates how love, maternal purpose, and kinetic energy temporarily electrify an otherwise dormant natural world.</p>
-
-  <!-- SECTION 2.2: STANZA-BY-STANZA ANALYSIS -->
-  <h2 style="color: #FBC02D; font-weight: bold; border-bottom: 2px solid #FBC02D; padding-bottom: 6px; margin-top: 30px;">2.2 Stanza-by-Stanza Deep Exegesis &amp; Line-by-Line Paraphrase</h2>
-
-  <!-- STANZA 1 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1.5px solid #FBC02D; border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <h3 style="color: #FBC02D; margin-top: 0; font-size: 18px;">Stanza 1: The Autumn Silence &amp; Dormant Landscape (Lines 1&ndash;3)</h3>
-    <div style="background: rgba(251, 192, 45, 0.1); border-left: 3px solid #FBC02D; padding: 10px 14px; margin-bottom: 12px; font-style: italic; color: #FFFDE7;">
-      "The Laburnum top is silent, quite still<br>
-      In the afternoon yellow September sunlight,<br>
-      A few leaves yellowing, all its seeds fallen."
-    </div>
-    <div style="color: #FFFFFF; font-size: 15px; line-height: 1.7;">
-      <p><b style="color: #FBC02D;">Explanatory Commentary:</b> The poem opens upon a serene, death-like tableau. The top branches of the laburnum tree stand utterly mute and motionless. The setting is early autumn &mdash; a golden afternoon in September. The sunlight is yellow, bathing the tree in warm, pale radiance.</p>
-      <p><b style="color: #FBC02D;">The Yellow Motif:</b> Notice Hughes's deliberate, hypnotic repetition of the color yellow: the yellow September sunlight, the yellowing autumn leaves, and the naturally golden flowers and wood of the laburnum. Yellow signifies both the mellow beauty of autumn and the onset of decay, melancholy, and dormancy.</p>
-      <p><b style="color: #FBC02D;">Seeds Fallen &mdash; The Cycle of Mortality:</b> The laburnum is known for its poisonous seeds, all of which have now dropped to the ground. The tree appears stripped, barren, and exhausted &mdash; an image of static silence bordering on physical death.</p>
-    </div>
-  </div>
-
-  <!-- STANZA 2 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1.5px solid #FBC02D; border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <h3 style="color: #FBC02D; margin-top: 0; font-size: 18px;">Stanza 2: The Arrival &amp; Ignition of the Living Engine (Lines 4&ndash;9)</h3>
-    <div style="background: rgba(251, 192, 45, 0.1); border-left: 3px solid #FBC02D; padding: 10px 14px; margin-bottom: 12px; font-style: italic; color: #FFFDE7;">
-      "Till the goldfinch comes, with a twitching chirrup<br>
-      A suddenness, a startlement, at a branch end.<br>
-      Then sleek as a lizard, and alert, and abrupt,<br>
-      She enters the thickness, and a machine starts up<br>
-      Of chitterings, and a tremor of wings, and trillings &mdash;<br>
-      The whole tree trembles and thrills."
-    </div>
-    <div style="color: #FFFFFF; font-size: 15px; line-height: 1.7;">
-      <p><b style="color: #FBC02D;">Explanatory Commentary:</b> The profound silence is shattered by the sudden, dramatic arrival of a goldfinch &mdash; a lively, yellow-feathered songbird. She lands at the branch tip with a rapid, jerky twitch and an abrupt chirrup, causing an instant startlement in the tranquil scene.</p>
-      <p><b style="color: #FBC02D;">Sleek as a Lizard:</b> The poet employs a startling, unconventional simile: <i>'sleek as a lizard'</i>. Like a lizard, the bird moves with smooth, rapid, cautious precision, exceptionally alert to predators before slipping stealthily into the dense foliage ('the thickness') where her nest is concealed.</p>
-      <p><b style="color: #FBC02D;">The Machine Starts Up:</b> The instant the mother bird enters the nest, a dormant <i>'machine'</i> springs into deafening action. The hungry young chicks erupt into a cacophony of high-pitched chirps ('chitterings'), fluttering wings ('tremor of wings'), and musical vibrations ('trillings'). The entire tree, previously inert, now visibly vibrates, shakes, and <i>'trembles and thrills'</i> with joyous kinetic energy.</p>
-    </div>
-  </div>
-
-  <!-- STANZA 3 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1.5px solid #FBC02D; border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <h3 style="color: #FBC02D; margin-top: 0; font-size: 18px;">Stanza 3: The Engine of the Family &amp; The Identity Mask (Lines 10&ndash;12)</h3>
-    <div style="background: rgba(251, 192, 45, 0.1); border-left: 3px solid #FBC02D; padding: 10px 14px; margin-bottom: 12px; font-style: italic; color: #FFFDE7;">
-      "It is the engine of her family.<br>
-      She stokes it full, then flirts out to a branch-end<br>
-      Showing her barred face identity mask"
-    </div>
-    <div style="color: #FFFFFF; font-size: 15px; line-height: 1.7;">
-      <p><b style="color: #FBC02D;">Explanatory Commentary:</b> The poet extends the industrial metaphor: the nest of hungry chicks is <i>'the engine of her family'</i>. The mother bird acts as the stoker who fuels the engine by feeding her young ones with nutritious food ('she stokes it full').</p>
-      <p><b style="color: #FBC02D;">Flirts Out to a Branch End:</b> Having nourished her brood, she moves rapidly and playfully ('flirts out') to the tip of an outer branch.</p>
-      <p><b style="color: #FBC02D;">The Barred Face Identity Mask:</b> Because the goldfinch's yellow body feathers blend seamlessly into the yellowing laburnum leaves (providing natural camouflage), only her distinctive black-and-white striped ('barred') facial markings are exposed. This barred pattern serves as an 'identity mask', enabling her chicks to recognize their mother while keeping her safe from watching predators.</p>
-    </div>
-  </div>
-
-  <!-- STANZA 4 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1.5px solid #FBC02D; border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <h3 style="color: #FBC02D; margin-top: 0; font-size: 18px;">Stanza 4: The Eerie Departure &amp; Return to the Void (Lines 13&ndash;15)</h3>
-    <div style="background: rgba(251, 192, 45, 0.1); border-left: 3px solid #FBC02D; padding: 10px 14px; margin-bottom: 12px; font-style: italic; color: #FFFDE7;">
-      "Then with eerie delicate whistle-chirrup whisperings<br>
-      She launches away, towards the infinite &mdash;<br>
-      And the laburnum subsides to empty."
-    </div>
-    <div style="color: #FFFFFF; font-size: 15px; line-height: 1.7;">
-      <p><b style="color: #FBC02D;">Explanatory Commentary:</b> Poised on the branch tip, the bird emits strange, delicate, whisper-like whistle chirrups ('eerie delicate whistle-chirrup whisperings') &mdash; a farewell vocalization of ghostly, tender beauty.</p>
-      <p><b style="color: #FBC02D;">Launches Towards the Infinite:</b> She takes flight, soaring outward into the vast, boundless expanse of the blue sky ('the infinite').</p>
-      <p><b style="color: #FBC02D;">The Laburnum Subsides to Empty:</b> The instant the life-giving bird departs, the dynamic energy collapses. The noise, trembling, and vitality vanish as abruptly as they arrived. The laburnum tree sinks back into its former state of desolate, empty, death-like stillness. The cycle returns to silence.</p>
-    </div>
-  </div>
-
-  <!-- SECTION 2.3: THREE-PHASE MATRIX -->
-  <h2 style="color: #FBC02D; font-weight: bold; border-bottom: 2px solid #FBC02D; padding-bottom: 6px; margin-top: 30px;">2.3 Comparative Matrix: The Three Temporal Phases of the Laburnum</h2>
-  
-  <div class="table-container" style="overflow-x: auto; margin: 18px 0;">
-    <table style="width: 100%; border-collapse: collapse; background: rgba(0,0,0,0.35); font-size: 14.5px; border: 1px solid rgba(251, 192, 45, 0.4);">
-      <thead>
-        <tr style="background: #FBC02D; color: #000000;">
-          <th style="padding: 10px; border: 1px solid #F57F17; text-align: left; width: 22%;">Phase</th>
-          <th style="padding: 10px; border: 1px solid #F57F17; text-align: left; width: 38%;">Visual &amp; Auditory State</th>
-          <th style="padding: 10px; border: 1px solid #F57F17; text-align: left; width: 40%;">Philosophical &amp; Symbolic Meaning</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #FBC02D;">1. Before Arrival</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"silent, quite still... yellow September sunlight... seeds fallen"</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Represents static nature, autumn decay, isolation, and dormant matter awaiting an animating life force.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #FBC02D;">2. During Presence</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"machine starts up... chitterings, tremor of wings... tree trembles and thrills"</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Represents maternal devotion, explosive vitality, joy, and the catalytic transformation of lifeless matter into ecstatic energy.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #FBC02D;">3. After Departure</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"launches away towards infinite... subsides to empty"</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Represents the transience of worldly joy, the return of existential silence, and the eternal mystery of cosmic detachment.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 2.4: LITERARY DEVICES TABLE -->
-  <h2 style="color: #FBC02D; font-weight: bold; border-bottom: 2px solid #FBC02D; padding-bottom: 6px; margin-top: 30px;">2.4 Poetic &amp; Literary Devices Master Table</h2>
-  <p>Board examination questions frequently test figurative devices, onomatopoeia, and metaphorical comparisons from this poem:</p>
-
-  <div class="table-container" style="overflow-x: auto; margin: 18px 0;">
-    <table style="width: 100%; border-collapse: collapse; background: rgba(0,0,0,0.35); font-size: 14.5px; border: 1px solid rgba(251, 192, 45, 0.4);">
-      <thead>
-        <tr style="background: #FBC02D; color: #000000;">
-          <th style="padding: 10px; border: 1px solid #F57F17; text-align: left; width: 22%;">Literary Device</th>
-          <th style="padding: 10px; border: 1px solid #F57F17; text-align: left; width: 38%;">Textual Quote</th>
-          <th style="padding: 10px; border: 1px solid #F57F17; text-align: left; width: 40%;">Literary Significance</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #FBC02D;">Simile</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"Then sleek as a lizard, and alert, and abrupt"</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Compares the bird's smooth, agile, stealthy, and hyper-vigilant movements to a lizard slipping between stones.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #FBC02D;">Extended Metaphor</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"...a machine starts up" / "It is the engine of her family."</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Compares the nest of hungry chicks to an engine, the mother bird to fuel/stoker, and their fluttering chirps to running mechanical gears.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #FBC02D;">Alliteration</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"September sunlight" / "tree trembles and thrills"</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Repetition of consonant sounds ('s' and 't') enhances the musicality, rhythm, and pulsating sensory effect of the poem.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #FBC02D;">Personification</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"The whole tree trembles and thrills."</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Endows the inanimate laburnum tree with human emotional excitation, shaking with thrilled pleasure at the presence of life.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #FBC02D;">Onomatopoeia</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"twitching chirrup", "chitterings", "trillings", "whistle-chirrup whisperings"</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Words that phonetically mimic the actual acoustic sounds of avian vocalization, generating vivid auditory immersion.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #FBC02D;">Transferred Epithet</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"Showing her barred face identity mask"</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">The striped ('barred') facial pattern acts as an identification badge that uniquely reveals the mother's presence to her nestlings.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 2.5: VOCABULARY GLOSSARY -->
-  <h2 style="color: #FBC02D; font-weight: bold; border-bottom: 2px solid #FBC02D; padding-bottom: 6px; margin-top: 30px;">2.5 Vocabulary &amp; Botanical Glossary</h2>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin: 16px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FBC02D; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #FBC02D;">Laburnum:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">A small ornamental deciduous tree (Golden Chain) with hanging yellow flowers and poisonous brown seeds.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FBC02D; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #FBC02D;">Goldfinch:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">A small European wild songbird with yellow feathers on its wings and a distinctive red, black, and white face.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FBC02D; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #FBC02D;">Twitching Chirrup:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">A series of short, jerky bird calls accompanied by sudden, spasmodic wing or tail movements.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FBC02D; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #FBC02D;">Startlement:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">A state of sudden, mild shock, alarm, or surprise caused by an unexpected intrusion.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FBC02D; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #FBC02D;">Trillings:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">Repeated, rapid vocal musical sounds produced by small singing birds.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FBC02D; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #FBC02D;">Subsides:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">Settles down; collapses back into a quieter, lower, or less active state.</span>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 2: BOARD EXAM SOLUTIONS                       */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH5HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- SECTION HEADER -->
-  <div style="background: rgba(251, 192, 45, 0.12); border-left: 5px solid #FBC02D; padding: 12px 18px; border-radius: 4px; margin-bottom: 24px;">
-    <h2 style="color: #FBC02D; font-weight: bold; margin: 0; font-size: 20px;">
-      BOARD EXAMINATION QUESTIONS &amp; ANSWERS &bull; THE LABURNUM TOP
-    </h2>
-    <span style="color: #FFF59D; font-size: 14px;">Section A: Stanza Extract Questions (1M) &bull; Section B: Short Answers (3M) &bull; Section C: Long Answers (6M) &bull; Section D: NCERT Official Solutions</span>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- SECTION A: EXTRACT-BASED QUESTIONS (1 MARK EACH)                           -->
-  <!-- ========================================================================= -->
-  <h2 style="color: #FBC02D; font-weight: bold; border-bottom: 2px solid #FBC02D; padding-bottom: 6px; margin-top: 25px;">
-    SECTION A: Extract-Based Objective Questions (1 Mark Each)
-  </h2>
-
-  <!-- EXTRACT 1 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(251, 192, 45, 0.35); border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <p style="font-style: italic; color: #F8FAFC; margin-top: 0; line-height: 1.6;">
-      <b>Extract 1:</b> "The Laburnum top is silent, quite still<br>
-      In the afternoon yellow September sunlight,<br>
-      A few leaves yellowing, all its seeds fallen."
-    </p>
-    
-    <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px;">
-      <div>
-        <b style="color: #FBC02D;">Q1 (i): What season and month are depicted in the opening lines?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> The autumn season in the month of September is depicted in the opening lines.</span>
-      </div>
-      <div>
-        <b style="color: #FBC02D;">Q1 (ii): What physical condition is the laburnum tree in before the bird's arrival?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> The laburnum tree is silent, quite still, with its leaves yellowing and all its seeds fallen.</span>
-      </div>
-      <div>
-        <b style="color: #FBC02D;">Q1 (iii): Identify the poetic device in the phrase 'September sunlight'.</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Alliteration, due to the repetition of the consonant sound 's'.</span>
-      </div>
-      <div>
-        <b style="color: #FBC02D;">Q1 (iv): What does the recurring color 'yellow' symbolize in this stanza?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Yellow symbolizes autumn sunlight, fading vitality, dormancy, and the quiet approach of winter decay.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- EXTRACT 2 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(251, 192, 45, 0.35); border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <p style="font-style: italic; color: #F8FAFC; margin-top: 0; line-height: 1.6;">
-      <b>Extract 2:</b> "Till the goldfinch comes, with a twitching chirrup<br>
-      A suddenness, a startlement, at a branch end.<br>
-      Then sleek as a lizard, and alert, and abrupt,<br>
-      She enters the thickness, and a machine starts up"
-    </p>
-    
-    <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px;">
-      <div>
-        <b style="color: #FBC02D;">Q2 (i): What interrupts the silent stillness of the laburnum tree?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> The sudden, twitching arrival of a mother goldfinch with an abrupt chirrup at a branch tip.</span>
-      </div>
-      <div>
-        <b style="color: #FBC02D;">Q2 (ii): To what is the movement of the goldfinch compared, and why?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Her movement is compared to a lizard ('sleek as a lizard') because she moves with smooth, rapid, cautious agility to protect her young from predators.</span>
-      </div>
-      <div>
-        <b style="color: #FBC02D;">Q2 (iii): What is the 'machine' that starts up when she enters the thickness?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> The 'machine' is a metaphor for her nest of baby fledglings, who erupt into joyful, energetic chirping upon sensing her arrival.</span>
-      </div>
-      <div>
-        <b style="color: #FBC02D;">Q2 (iv): Name the figure of speech in 'sleek as a lizard'.</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Simile, indicated by the explicit comparison using 'as'.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- EXTRACT 3 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(251, 192, 45, 0.35); border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <p style="font-style: italic; color: #F8FAFC; margin-top: 0; line-height: 1.6;">
-      <b>Extract 3:</b> "Of chitterings, and a tremor of wings, and trillings &mdash;<br>
-      The whole tree trembles and thrills.<br>
-      It is the engine of her family.<br>
-      She stokes it full, then flirts out to a branch-end"
-    </p>
-    
-    <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px;">
-      <div>
-        <b style="color: #FBC02D;">Q3 (i): Why does the whole tree 'tremble and thrill'?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Because the intense flutter of wings and loud, ecstatic chirping of the hungry baby birds reverberate throughout the tree's branches.</span>
-      </div>
-      <div>
-        <b style="color: #FBC02D;">Q3 (ii): What does the phrase 'stokes it full' mean in this context?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> It means the mother goldfinch feeds her hungry chicks to their full capacity, fueling her family's 'engine'.</span>
-      </div>
-      <div>
-        <b style="color: #FBC02D;">Q3 (iii): Identify the poetic device in 'tree trembles and thrills'.</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Alliteration (repetition of 'tr' / 'th') and Personification (attributing human emotional excitation to the tree).</span>
-      </div>
-      <div>
-        <b style="color: #FBC02D;">Q3 (iv): What does the word 'flirts' signify here?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> 'Flirts' signifies moving swiftly, lightly, and playfully toward the branch tip.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- EXTRACT 4 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(251, 192, 45, 0.35); border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <p style="font-style: italic; color: #F8FAFC; margin-top: 0; line-height: 1.6;">
-      <b>Extract 4:</b> "Showing her barred face identity mask<br>
-      Then with eerie delicate whistle-chirrup whisperings<br>
-      She launches away, towards the infinite &mdash;<br>
-      And the laburnum subsides to empty."
-    </p>
-    
-    <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px;">
-      <div>
-        <b style="color: #FBC02D;">Q4 (i): What is meant by the goldfinch's 'barred face identity mask'?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> The dark, striped markings on her face that identify her to her nestlings while her yellow body blends into the yellow laburnum leaves.</span>
-      </div>
-      <div>
-        <b style="color: #FBC02D;">Q4 (ii): Where does the goldfinch fly away to?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> She launches away into the vast, boundless sky ('towards the infinite').</span>
-      </div>
-      <div>
-        <b style="color: #FBC02D;">Q4 (iii): What happens to the laburnum tree after the bird takes flight?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> The laburnum tree instantly subsides back into its original state of empty silence, stillness, and solitude.</span>
-      </div>
-      <div>
-        <b style="color: #FBC02D;">Q4 (iv): Identify the sound device used in 'whistle-chirrup whisperings'.</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Onomatopoeia and alliteration, mimicking the whisper-like farewell notes of the retreating bird.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- SECTION B: SHORT ANSWER QUESTIONS (3 MARKS EACH | 40-50 WORDS)             -->
-  <!-- ========================================================================= -->
-  <h2 style="color: #FBC02D; font-weight: bold; border-bottom: 2px solid #FBC02D; padding-bottom: 6px; margin-top: 30px;">
-    SECTION B: Short Answer Questions (3 Marks Each | 40-50 Words)
-  </h2>
-
-  <!-- Q1 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #FBC02D; font-size: 16px;">Q1: How does the poet describe the laburnum tree before the arrival of the goldfinch?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> In the opening stanza, the laburnum tree is depicted as utterly silent, still, and lifeless. Bathed in pale September afternoon sunlight, its yellowing leaves and dropped poisonous seeds symbolize autumn decay, melancholy, and a death-like dormancy.</p>
-  </div>
-
-  <!-- Q2 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #FBC02D; font-size: 16px;">Q2: What is the significance of the color 'yellow' in the poem?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The color yellow dominates the poem: yellow September sunlight, yellowing leaves, the yellow laburnum flowers, and the yellow feathers of the goldfinch. It represents both autumn decay and the camouflage that enables the bird to merge seamlessly with the tree.</p>
-  </div>
-
-  <!-- Q3 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #FBC02D; font-size: 16px;">Q3: Why is the movement of the goldfinch compared to a lizard?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The goldfinch is described as <i>'sleek as a lizard, and alert, and abrupt'</i>. Like a cautious reptile, she slips into the dense foliage with smooth, stealthy agility and hyper-vigilance, ensuring that predators cannot locate her concealed nest of vulnerable chicks.</p>
-  </div>
-
-  <!-- Q4 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #FBC02D; font-size: 16px;">Q4: What transforms the silent tree into a trembling, living entity?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The entry of the mother goldfinch into the nest awakens her hungry young brood. Their sudden eruption of chitterings, fluttering wings, and vocal trillings electrifies the tree, making it shake, vibrate, and thrill with dynamic parental love and kinetic life.</p>
-  </div>
-
-  <!-- Q5 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #FBC02D; font-size: 16px;">Q5: Explain the extended metaphor: 'It is the engine of her family.'</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The poet compares the nest of baby chicks to a mechanical engine. Just as an engine creates power, noise, and motion when stoked with fuel, the nest erupts into energetic sounds when the mother bird feeds them, keeping the family running.</p>
-  </div>
-
-  <!-- Q6 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #FBC02D; font-size: 16px;">Q6: What is meant by the phrase 'barred face identity mask'?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The goldfinch's yellow body feathers blend into the yellow laburnum leaves for camouflage. Her dark, striped ('barred') facial markings act as an 'identity mask', serving as a visual badge that helps her young fledglings instantly recognize their mother.</p>
-  </div>
-
-  <!-- Q7 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #FBC02D; font-size: 16px;">Q7: How does Ted Hughes depict the bird's departure from the tree?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> After feeding her family, the goldfinch flirts out to a branch tip, emits eerie, delicate whisper-chirrups, and launches herself into the vast, infinite sky, demonstrating her freedom, detachment, and wild instinctual nature.</p>
-  </div>
-
-  <!-- Q8 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #FBC02D; font-size: 16px;">Q8: Explain the concluding line: 'And the laburnum subsides to empty.'</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The moment the goldfinch departs, the intense noise and vitality immediately evaporate. The laburnum tree collapses back into its former state of profound, desolate silence and emptiness, highlighting the fleeting nature of life's vibrant moments.</p>
-  </div>
-
-  <!-- Q9 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #FBC02D; font-size: 16px;">Q9: What symbiotic relationship exists between the laburnum tree and the goldfinch?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The laburnum tree provides shelter, security, and a hidden nesting haven for the bird's vulnerable family. In return, the goldfinch infuses life, song, animation, and vibrant joy into the otherwise mute, dormant, and decaying tree.</p>
-  </div>
-
-  <!-- Q10 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #FBC02D; font-size: 16px;">Q10: Identify two examples of onomatopoeia used in the poem and explain their effect.</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The words <i>'chitterings'</i>, <i>'trillings'</i>, and <i>'whistle-chirrup'</i> mimic the actual auditory sounds made by the goldfinch and her chicks, creating an immersive sensory experience that allows the reader to hear the burst of birdlife.</p>
-  </div>
-
-  <!-- Q11 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #FBC02D; font-size: 16px;">Q11: Why is the laburnum tree described as poisonous in botanical reality?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The laburnum tree (Golden Chain) produces seeds and foliage containing cytisine, a toxic alkaloid. The fallen poisonous seeds emphasize the motif of danger and death, making the thriving nest of innocent birds within its foliage an ironic marvel.</p>
-  </div>
-
-  <!-- Q12 -->
-  <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px; margin: 14px 0;">
-    <b style="color: #FBC02D; font-size: 16px;">Q12: What universal truth about life and death does Ted Hughes convey in this poem?</b>
-    <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> Hughes illustrates that life is dynamic, temporary, and cyclical. Vitality and joy arrive like a sudden burst of energy, transforming inert existence into ecstatic purpose; yet when the spirit departs, matter inevitably returns to quiet emptiness and peace.</p>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- SECTION C: LONG ANSWER QUESTIONS (6 MARKS EACH | 120-150 WORDS)            -->
-  <!-- ========================================================================= -->
-  <h2 style="color: #FBC02D; font-weight: bold; border-bottom: 2px solid #FBC02D; padding-bottom: 6px; margin-top: 30px;">
-    SECTION C: Long Answer / Thematic Questions (6 Marks Each | 120-150 Words)
-  </h2>
-
-  <!-- LONG QUESTION 1 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(251, 192, 45, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #FBC02D; margin-top: 0; font-size: 17px;">
-      Q1: Trace the transformation of the laburnum tree from death-like silence to vibrant ecstasy and back to emptiness.
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> In <i>'The Laburnum Top'</i>, Ted Hughes crafts a cyclical narrative that dramatizes the extraordinary metamorphosis of a quiet tree through the catalyst of avian life.</p>
-      
-      <p><b>2. Core Thematic Analysis:</b>
-      <br>&bull; <b style="color: #FBC02D;">The Initial Stillness:</b> The poem opens upon a tranquil autumn afternoon in September. The laburnum stands silent and motionless, with yellowing leaves and fallen seeds, evoking a sense of melancholic decay and static inertia.
-      <br>&bull; <b style="color: #FBC02D;">The Eruption of Vitality:</b> The arrival of the mother goldfinch abruptly shatters this silence. Sleek and alert as a lizard, she enters the foliage to feed her chicks. Instantly, an avian <i>'machine'</i> starts up &mdash; wing tremors, rapid chitterings, and trillings cause the entire tree to shake, vibrate, and thrill with kinetic life.
-      <br>&bull; <b style="color: #FBC02D;">The Return to the Void:</b> Once she stokes her family's engine and flirts to a branch tip, she launches away into the boundless sky. Her departure immediately extinguishes the excitement, and the tree subsides once more into empty silence.</p>
-      
-      <p><b>3. Concluding Takeaway:</b> This dramatic arc mirrors the fragility and brevity of existence &mdash; showing that vitality is a brief, radiant spark against an eternal background of stillness.</p>
-    </div>
-  </div>
-
-  <!-- LONG QUESTION 2 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(251, 192, 45, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #FBC02D; margin-top: 0; font-size: 17px;">
-      Q2: Discuss the imagery and sensory details employed by Ted Hughes in 'The Laburnum Top'. How do they enhance the poem's thematic impact?
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> Ted Hughes is celebrated for his muscular, tactile, and highly evocative imagery. In <i>'The Laburnum Top'</i>, he deploys visual, auditory, and kinetic sensations to bridge the gap between inanimate matter and animal consciousness.</p>
-      
-      <p><b>2. Core Thematic Analysis:</b>
-      <br>&bull; <b style="color: #FBC02D;">Visual Imagery &amp; The Yellow Harmony:</b> Hughes establishes a monochromatic autumn palette &mdash; yellow afternoon sunlight, yellowing leaves, and the golden plumage of the bird. This visual harmony emphasizes protective camouflage and seasonal decline.
-      <br>&bull; <b style="color: #FBC02D;">Auditory &amp; Onomatopoeic Brilliance:</b> The poem shifts from deathly silence to a crescendo of sound. Phrases like <i>'twitching chirrup'</i>, <i>'chitterings'</i>, <i>'trillings'</i>, and <i>'whistle-chirrup whisperings'</i> create an auditory feast that recreates the genuine acoustic presence of nesting chicks.
-      <br>&bull; <b style="color: #FBC02D;">Kinetic &amp; Tactile Sensation:</b> Words like <i>'sleek as a lizard'</i>, <i>'tremor of wings'</i>, and <i>'tree trembles and thrills'</i> allow the reader to physically feel the physical shudder of the leaves and the vibration of the branches.</p>
-      
-      <p><b>3. Concluding Takeaway:</b> Through these vivid sensory layers, Hughes elevates a routine natural occurrence into an unforgettable, living reality.</p>
-    </div>
-  </div>
-
-  <!-- LONG QUESTION 3 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(251, 192, 45, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #FBC02D; margin-top: 0; font-size: 17px;">
-      Q3: Analyze the role of the mother goldfinch as the 'engine of her family'. How does Hughes depict maternal devotion and instinct?
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> Maternal instinct is a universal driving force across all animal species. In <i>'The Laburnum Top'</i>, Ted Hughes portrays the mother goldfinch not with sentimental romance, but with fierce, purposeful, and protective natural devotion.</p>
-      
-      <p><b>2. Core Thematic Analysis:</b>
-      <br>&bull; <b style="color: #FBC02D;">Cautious Vigilance:</b> Before approaching her nest, the mother lands at the branch tip, moving <i>'sleek as a lizard, and alert, and abrupt'</i>. She checks for watching predators, demonstrating an instinctual responsibility to safeguard her helpless brood.
-      <br>&bull; <b style="color: #FBC02D;">The Provider &amp; Stoker:</b> Comparing her family to an engine, Hughes presents the mother as the indispensable engineer. She 'stokes it full' with nourishing food, satisfying their hunger and sparking their physical energy into joyous movement.
-      <br>&bull; <b style="color: #FBC02D;">The Mask of Identity:</b> By displaying her <i>'barred face identity mask'</i>, she establishes a private, safe recognition with her nestlings while maintaining her camouflage against the yellow leaves.</p>
-      
-      <p><b>3. Concluding Takeaway:</b> Hughes masterfully honors motherhood as a vital, relentless, and instinctual force that animates and sustains the natural world.</p>
-    </div>
-  </div>
-
-  <!-- LONG QUESTION 4 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(251, 192, 45, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #FBC02D; margin-top: 0; font-size: 17px;">
-      Q4: How does the poem illustrate the profound ecological interconnectedness between different components of the natural ecosystem?
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> Far from being isolated entities, living organisms in nature exist in dynamic, reciprocal relationships. <i>'The Laburnum Top'</i> is a sublime poetic exposition of ecological symbiosis.</p>
-      
-      <p><b>2. Core Thematic Analysis:</b>
-      <br>&bull; <b style="color: #FBC02D;">The Tree's Contribution:</b> The laburnum, despite its poisonous seeds and dormant branches, acts as a protective nursery. Its dense, leafy crown shields the nest from harsh weather and hides the nestlings from predators.
-      <br>&bull; <b style="color: #FBC02D;">The Bird's Gift:</b> In exchange for this shelter, the goldfinch brings life, music, and kinetic joy. Without the bird, the tree is a silent, decaying fixture of autumn; with the bird, it becomes a vibrating, thrilling monument of vitality.
-      <br>&bull; <b style="color: #FBC02D;">Harmonious Coexistence:</b> Neither organism diminishes the other; rather, their interaction creates a fleeting, perfect harmony that enriches both.</p>
-      
-      <p><b>3. Concluding Takeaway:</b> The poem serves as a reminder of nature's delicate balance, where every creature &mdash; from a majestic tree to a tiny bird &mdash; depends upon the other for meaning and vitality.</p>
-    </div>
-  </div>
-
-  <!-- LONG QUESTION 5 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(251, 192, 45, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #FBC02D; margin-top: 0; font-size: 17px;">
-      Q5: Comment on the contrast between the words 'the infinite' and 'subsides to empty' in the final two lines of the poem.
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> The conclusion of <i>'The Laburnum Top'</i> juxtaposes two contrasting concepts &mdash; the boundless freedom of the cosmos and the desolate emptiness of earthly matter.</p>
-      
-      <p><b>2. Core Thematic Analysis:</b>
-      <br>&bull; <b style="color: #FBC02D;">Launching Towards the Infinite:</b> When the goldfinch takes flight into <i>'the infinite'</i>, she transcends the physical constraints of the tree. The infinite sky represents boundless potential, divine space, and the mysterious eternity where wild creatures belong.
-      <br>&bull; <b style="color: #FBC02D;">Subsiding to Empty:</b> Simultaneously, the laburnum tree <i>'subsides to empty'</i>. Stripped of the bird's animating spirit, the physical tree shrinks back into silent, inert abandonment. The word 'subsides' conveys a gentle, sad deflation of energy.
-      <br>&bull; <b style="color: #FBC02D;">The Metaphysical Dichotomy:</b> This sharp contrast illustrates that while the spirit/life force is limitless and eternal (the infinite), physical matter without that animating spark remains empty, quiet, and lifeless.</p>
-      
-      <p><b>3. Concluding Takeaway:</b> Hughes concludes with a haunting philosophical epiphany on the transient, miraculous nature of life's visitations.</p>
-    </div>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- SECTION D: NCERT OFFICIAL TEXTBOOK EXERCISE SOLUTIONS                      -->
-  <!-- ========================================================================= -->
-  <h2 style="color: #FBC02D; font-weight: bold; border-bottom: 2px solid #FBC02D; padding-bottom: 6px; margin-top: 30px;">
-    SECTION D: NCERT Official Textbook Exercise Solutions
-  </h2>
-
-  <h3 style="color: #FBC02D; font-weight: bold; margin-top: 20px;">Think It Out</h3>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin: 16px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FBC02D; font-size: 16px;">Q1: What do you notice about the beginning and the ending of the poem?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The beginning and the ending of the poem present an identical atmosphere of profound stillness, silence, and solitude. At the opening, the laburnum top is <i>'silent, quite still'</i>; at the conclusion, after the goldfinch launches away into the sky, the tree <i>'subsides to empty'</i>. This circular structure highlights that the noisy, energetic flurry of life brought by the bird is a temporary, beautiful intrusion into an otherwise silent, dormant universe.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FBC02D; font-size: 16px;">Q2: To what is the bird's movement compared? What is the basis for the comparison?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The bird's movement is compared to that of a lizard (<i>'sleek as a lizard, and alert, and abrupt'</i>). The basis of this comparison lies in the smooth, stealthy, swift, and hyper-cautious nature of a lizard's movements. Like a reptile dodging predators, the mother goldfinch moves with extreme stealth and vigilance so as not to betray the secret location of her nest hidden in the thick leaves.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FBC02D; font-size: 16px;">Q3: Why is the image of the engine evoked by the poet?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The image of the engine is evoked because an engine is a machine that generates sudden noise, mechanical motion, and tremendous energy when fueled. Similarly, the nest of young fledglings is dormant until the mother arrives; upon her entry, it bursts into a frenzy of chitterings, wing vibrations, and trillings, acting as the dynamic engine of life that makes the entire tree shake with energy.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FBC02D; font-size: 16px;">Q4: What do you like most about the poem?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> What is most captivating about the poem is Ted Hughes's masterful sensory contrast &mdash; shifting from the serene, golden autumn silence of the tree to an explosive, joyful crescendo of birdlife, and then slipping back into haunting stillness. The vivid metaphors of the lizard and the family engine bring nature to life with remarkable precision and emotional resonance.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FBC02D; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FBC02D; font-size: 16px;">Q5: What does the phrase 'her barred face identity mask' mean?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The goldfinch has yellow plumage that provides perfect camouflage against the yellowing laburnum leaves. Her face, however, has distinct black-and-white stripes ('bars'). This 'barred face' acts like an identity badge or mask, allowing her nestlings to immediately recognize their mother while keeping her body hidden from enemies.</p>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 3: INTERACTIVE SMART QUIZ                     */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH5Mcqs = [
-  // --- TIER 1: BASIC RECALL, POET FACTS, BIRD & TREE (Q1 to Q8) ---
-  {
-    id: "c11-eng-h5-mcq-1",
-    question: "Who is the poet of the famous nature poem 'The Laburnum Top'?",
-    options: [
-      "A):   Shirley Toulson",
-      "B):   Ted Hughes",
-      "C):   Walt Whitman",
-      "D):   Markus Natten"
-    ],
-    correctAnswer: "b",
-    explanation: "The poem 'The Laburnum Top' was composed by eminent British Poet Laureate Ted Hughes."
+export const c11EngH5: ChapterContent = {
+  "id": "c11-eng-h5",
+  "number": 5,
+  "title": "The Laburnum Top",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(251, 192, 45, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FBC02D; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FBC02D; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFF3C4; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFF3C4; font-weight: 700; }\n  .hl { color: #FBC02D; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FBC02D; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FBC02D; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(251, 192, 45, 0.10); border: 1.5px dashed #FBC02D; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FBC02D; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(251, 192, 45, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(251, 192, 45, 0.18); border: 1px solid #FBC02D; color: #FFF3C4; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(251, 192, 45, 0.2); color: #FFF3C4; }\n  .q-card .q-text, .q-card .sub-q { color: #FBC02D !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(251, 192, 45, 0.35) !important; } .q-card .q-title { color: #FBC02D !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFF3C4 !important; } .q-card .sol-box { border-left-color: #FBC02D !important; } .q-card .ext { background: rgba(251, 192, 45, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Title</td><td>The Laburnum Top</td></tr><tr><td style=\"white-space:nowrap\">Poet</td><td>Ted Hughes (1930–1998)</td></tr><tr><td style=\"white-space:nowrap\">Book</td><td>Hornbill (Poetry)</td></tr><tr><td style=\"white-space:nowrap\">Form</td><td>Short nature poem in free verse</td></tr><tr><td style=\"white-space:nowrap\">Time</td><td>A September afternoon (autumn)</td></tr><tr><td style=\"white-space:nowrap\">Subjects</td><td>A laburnum tree, a goldfinch and her chicks</td></tr><tr><td style=\"white-space:nowrap\">Tone</td><td>Quiet, then excited, then quiet again</td></tr><tr><td style=\"white-space:nowrap\">Central idea</td><td>Life and love can wake up a silent world, but only for a while</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Key Ideas at a Glance</div><div class=\"sol-step\"><div class=\"sec\">(a) Form and genre</div><div class=\"rev\">It is a <b>short lyric poem about nature</b>, written in <b>free verse</b>. It has no regular rhyme. The poet describes one small scene very closely.</div><div class=\"sec\">(b) Central contrast</div><div class=\"rev\"><b>Stillness and movement.</b> The tree is silent and yellowing. The goldfinch fills it with sound and motion. When she leaves, it is silent again.</div><div class=\"sec\">(c) Living together</div><div class=\"rev\">The tree gives the birds <b>shelter</b>. The birds give the tree <b>life and music</b>. Each needs the other.</div><div class=\"sec\">(d) Main devices</div><div class=\"rev\"><b>Metaphor</b> (“the engine of her family”), <b>simile</b> (“sleek as a lizard”), <b>alliteration</b> (“September sunlight”), <b>onomatopoeia</b> (“chitterings”) and <b>personification</b> (“trembles and thrills”).</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. About the Poet</div><div class=\"sol-step\"><div class=\"rev\"><b>Ted Hughes</b> (Edward James Hughes, 1930–1998) was one of the greatest English poets of the twentieth century. He was born in <b>Mytholmroyd</b>, Yorkshire, and studied archaeology and anthropology at Pembroke College, <b>Cambridge</b>. He was the British <b>Poet Laureate</b> from 1984 until his death.</div><div class=\"rev\">He is famous for poems about <b>animals and nature</b>. He does not make animals sweet or human. He shows their energy, instinct and strength. His books include <i>The Hawk in the Rain</i>, <i>Lupercal</i> and <i>Crow</i>.</div><div class=\"rev\">In this poem he watches a tiny bird visit a tree. Out of this small event he makes a picture of life itself: it comes suddenly, fills the world with joy and goes away.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. The Meaning of the Title</div><div class=\"sol-step\"><div class=\"rev\">A <b>laburnum</b> is a small tree with hanging yellow flowers and <b>poisonous seeds</b>. The “top” is its upper part, where the bird has her nest. The poem never leaves this place. The treetop is like a <b>stage</b>: it is empty, an actor comes, there is great excitement, the actor leaves, and the stage is empty again.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Explanation, Part by Part</div><div class=\"sol-step\"><div class=\"sec\">Lines 1–3: The silent tree</div><div class=\"rev\"><b>In simple words:</b> The top of the laburnum tree is silent and still in the yellow sunlight of a September afternoon. A few leaves are turning yellow, and all the seeds have fallen.</div><div class=\"pt\"><b>Yellow:</b> The sunlight and the leaves are yellow. It is a beautiful colour, but in autumn it also means fading and decay.</div><div class=\"pt\"><b>Fallen seeds:</b> The tree has finished its work for the year. It looks tired and nearly lifeless.</div><div class=\"pt\">The slow, quiet lines make us <b>wait</b> for something to happen.</div><div class=\"sec\">Lines 4–9: The goldfinch arrives</div><div class=\"rev\"><b>In simple words:</b> A goldfinch comes suddenly with a short, jerky chirp and sits at the end of a branch. Then, smooth, watchful and quick like a lizard, she goes into the thick leaves. At once a “machine” starts: chirping, fluttering and trilling. The whole tree shakes with excitement.</div><div class=\"pt\"><b>“A suddenness, a startlement”:</b> Her coming is a surprise to the tree, and to us.</div><div class=\"pt\"><b>“Sleek as a lizard”:</b> She moves smoothly and carefully so that no enemy finds her nest.</div><div class=\"pt\"><b>“A machine starts up”:</b> The hungry chicks begin to chirp and flutter all together, like a machine that has been switched on.</div><div class=\"pt\"><b>“Trembles and thrills”:</b> The tree shakes because of the birds, and it also seems to feel joy.</div><div class=\"sec\">Lines 10–12: The engine of her family</div><div class=\"rev\"><b>In simple words:</b> The nest is the engine of her family. She fills it with fuel, that is, she feeds her chicks. Then she moves lightly to the end of a branch and shows her striped face.</div><div class=\"pt\"><b>“Engine”:</b> An engine makes noise and movement and gives power. The nest does the same.</div><div class=\"pt\"><b>“Stokes it full”:</b> To stoke is to put fuel into a fire. Food is the fuel of the chicks.</div><div class=\"pt\"><b>“Barred face identity mask”:</b> Her body is hard to see among the yellow leaves. Her striped face is like a mask or an identity card by which she can be known.</div><div class=\"sec\">Lines 13–15: She flies away</div><div class=\"rev\"><b>In simple words:</b> With strange, soft whistles and chirps she flies away towards the endless sky. The laburnum becomes empty and silent again.</div><div class=\"pt\"><b>“Eerie”:</b> strange and a little ghostly. Her parting sounds are beautiful but mysterious.</div><div class=\"pt\"><b>“The infinite”:</b> the open sky that has no end.</div><div class=\"pt\"><b>“Subsides to empty”:</b> to subside is to sink down slowly. The excitement sinks, and the tree returns to what it was.</div><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 178\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"178\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#FBC02D\" text-anchor=\"middle\" font-weight=\"700\">Silence, life, silence</text><path d=\"M20 92 H112 L118 78 L126 106 L134 62 L142 118 L150 52 L158 122 L166 56 L174 116 L182 68 L190 104 L198 82 L204 92 H300\" fill=\"none\" stroke=\"#FBC02D\" stroke-width=\"2.2\"/><text x=\"62\" y=\"148\" font-size=\"12\" fill=\"#FFF3C4\" text-anchor=\"middle\" font-weight=\"700\">Before</text><text x=\"62\" y=\"164\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">silent and still</text><text x=\"160\" y=\"148\" font-size=\"12\" fill=\"#FFF3C4\" text-anchor=\"middle\" font-weight=\"700\">With the bird</text><text x=\"160\" y=\"164\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">trembles and thrills</text><text x=\"258\" y=\"148\" font-size=\"12\" fill=\"#FFF3C4\" text-anchor=\"middle\" font-weight=\"700\">After</text><text x=\"258\" y=\"164\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">empty again</text></svg></div><div class=\"diagram-caption\">The tree comes alive only while the goldfinch is there.</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. The Three Phases Compared</div><div class=\"sol-step\"><div class=\"sec\">Before the bird</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Sight</td><td>Still tree, yellow light, fallen seeds</td></tr><tr><td style=\"white-space:nowrap\">Sound</td><td>Silence</td></tr><tr><td style=\"white-space:nowrap\">Meaning</td><td>Nature asleep, waiting for life</td></tr></table></div><div class=\"sec\">While the bird is there</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Sight</td><td>Fluttering wings, shaking branches</td></tr><tr><td style=\"white-space:nowrap\">Sound</td><td>Chitterings and trillings</td></tr><tr><td style=\"white-space:nowrap\">Meaning</td><td>A mother’s love, energy and joy</td></tr></table></div><div class=\"sec\">After the bird</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Sight</td><td>Empty treetop</td></tr><tr><td style=\"white-space:nowrap\">Sound</td><td>Silence again</td></tr><tr><td style=\"white-space:nowrap\">Meaning</td><td>Joy is short; life comes and goes</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Themes Explained</div><div class=\"sol-step\"><div class=\"sec\">(i) Life wakes up the lifeless</div><div class=\"rev\">A tree that looks dead becomes full of movement when a tiny bird enters it. A <b>small living thing can change its whole surroundings</b>.</div><div class=\"sec\">(ii) A mother’s love</div><div class=\"rev\">The goldfinch is careful, quick and hard-working. She hides her nest, feeds her young and goes out again for food. She is the <b>power that keeps her family going</b>.</div><div class=\"sec\">(iii) Nature’s partnership</div><div class=\"rev\">Tree and bird help each other. Nature is a <b>web</b> in which every part is joined to the others.</div><div class=\"sec\">(iv) Joy does not last</div><div class=\"rev\">The excitement ends as suddenly as it began. The poem reminds us that life’s bright moments are <b>short and precious</b>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Symbols and What They Mean</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Symbol</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">Laburnum</td><td>Quiet, waiting nature; also a home</td></tr><tr><td style=\"white-space:nowrap\">Goldfinch</td><td>Life, energy, a mother’s care</td></tr><tr><td style=\"white-space:nowrap\">Yellow</td><td>Autumn light and slow fading</td></tr><tr><td style=\"white-space:nowrap\">Engine</td><td>The power that keeps the family alive</td></tr><tr><td style=\"white-space:nowrap\">The infinite</td><td>Freedom and the unknown</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. Poetic Devices</div><div class=\"sol-step\"><div class=\"sec\">Simile</div><div class=\"rev\"><i>“sleek as a lizard”</i>: the bird’s smooth, quick and careful movement is compared to a lizard’s.</div><div class=\"sec\">Extended metaphor</div><div class=\"rev\"><i>“a machine starts up”</i>, <i>“the engine of her family”</i>, <i>“She stokes it full”</i>: the nest of chicks is spoken of as an engine, and their food as its fuel, over several lines.</div><div class=\"sec\">Alliteration</div><div class=\"rev\"><i>“September sunlight”</i> repeats the s-sound. <i>“tree trembles and thrills”</i> repeats the t-sounds and gives a feeling of shaking.</div><div class=\"sec\">Personification</div><div class=\"rev\"><i>“The whole tree trembles and thrills”</i>: the tree feels excitement like a person.</div><div class=\"sec\">Onomatopoeia</div><div class=\"rev\"><i>“chirrup”</i>, <i>“chitterings”</i>, <i>“trillings”</i>, <i>“whisperings”</i>: these words sound like the noises they name.</div><div class=\"sec\">Metaphor (the mask)</div><div class=\"rev\"><i>“her barred face identity mask”</i>: her striped face is spoken of as a mask that shows who she is.</div><div class=\"sec\">Repetition</div><div class=\"rev\">The word <i>yellow</i> comes back in <i>“yellowing”</i>, so the whole scene takes on one colour.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Structure and Style</div><div class=\"sol-step\"><div class=\"pt\"><b>Circular structure:</b> The poem begins and ends in silence. The bird’s visit is the bright centre.</div><div class=\"pt\"><b>Long and short movements:</b> Quiet lines open and close the poem. In the middle the lines run on quickly, like the bird.</div><div class=\"pt\"><b>Sound follows sense:</b> Soft s-sounds for the quiet, sharp ch- and t-sounds for the birds.</div><div class=\"pt\"><b>Nature and machine:</b> It is unusual to compare a bird’s family to an engine. This fresh comparison shows power instead of mere prettiness.</div><div class=\"pt\"><b>Present tense:</b> Everything happens before our eyes.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Critical Appreciation</div><div class=\"sol-step\"><div class=\"rev\"><b>Subject:</b> The poem is about a very ordinary thing, a bird feeding her chicks. The poet looks at it so closely that it becomes wonderful.</div><div class=\"rev\"><b>Exact observation:</b> The jerky chirp, the quick entry into the leaves, the pause at the branch-end and the striped face are details seen by someone who has really watched birds.</div><div class=\"rev\"><b>Verbs and nouns:</b> Hughes turns actions into things: “a suddenness, a startlement”. We feel the shock before we know its cause.</div><div class=\"rev\"><b>No moral is stated:</b> The poet does not tell us what to think. The tree, the bird and the silence speak for themselves.</div><div class=\"rev\"><b>Message:</b> Life is a gift that comes and goes. Love and work fill the world with meaning, and even a short visit of joy is worth waiting for.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Key Lines Explained</div><div class=\"sol-step\"><div class=\"sec\">“The Laburnum top is silent, quite still”</div><div class=\"rev\">The opening sets a mood of deep quiet. The tree is like a person asleep. It also prepares a strong contrast with the noise that follows.</div><div class=\"sec\">“The whole tree trembles and thrills”</div><div class=\"rev\" style=\"text-align:left!important\">This is the <b>climax</b>. Bird, chicks and tree seem to become one living thing.</div><div class=\"sec\">“It is the engine of her family”</div><div class=\"rev\">The line joins nature and machine. The nest is the centre of the family’s life. The mother keeps it running by her labour.</div><div class=\"sec\">“And the laburnum subsides to empty”</div><div class=\"rev\">The last word, <b>“empty”</b>, is important. Once life has been there, its absence is felt more strongly than the first silence.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 12. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">laburnum</td><td>small tree with hanging yellow flowers and poisonous seeds</td></tr><tr><td style=\"white-space:nowrap\">goldfinch</td><td>small singing bird with yellow on its wings</td></tr><tr><td style=\"white-space:nowrap\">twitching</td><td>making sudden, quick, jerky movements</td></tr><tr><td style=\"white-space:nowrap\">chirrup</td><td>short, sharp sounds of a bird</td></tr><tr><td style=\"white-space:nowrap\">startlement</td><td>a sudden surprise</td></tr><tr><td style=\"white-space:nowrap\">sleek</td><td>smooth and shining</td></tr><tr><td style=\"white-space:nowrap\">abrupt</td><td>sudden</td></tr><tr><td style=\"white-space:nowrap\">chitterings</td><td>rapid chirping sounds</td></tr><tr><td style=\"white-space:nowrap\">tremor</td><td>a shaking movement</td></tr><tr><td style=\"white-space:nowrap\">trillings</td><td>quick repeated musical notes of a bird</td></tr><tr><td style=\"white-space:nowrap\">stokes</td><td>fills with fuel; here, feeds</td></tr><tr><td style=\"white-space:nowrap\">flirts</td><td>here, moves quickly and lightly</td></tr><tr><td style=\"white-space:nowrap\">barred</td><td>marked with stripes</td></tr><tr><td style=\"white-space:nowrap\">eerie</td><td>strange and a little frightening</td></tr><tr><td style=\"white-space:nowrap\">subsides</td><td>sinks down, becomes quiet</td></tr></table></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c11-eng-h5-ext": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(251, 192, 45, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FBC02D; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FBC02D; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFF3C4; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFF3C4; font-weight: 700; }\n  .hl { color: #FBC02D; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FBC02D; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FBC02D; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(251, 192, 45, 0.10); border: 1.5px dashed #FBC02D; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FBC02D; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(251, 192, 45, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(251, 192, 45, 0.18); border: 1px solid #FBC02D; color: #FFF3C4; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(251, 192, 45, 0.2); color: #FFF3C4; }\n  .q-card .q-text, .q-card .sub-q { color: #FBC02D !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(251, 192, 45, 0.35) !important; } .q-card .q-title { color: #FBC02D !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFF3C4 !important; } .q-card .sol-box { border-left-color: #FBC02D !important; } .q-card .ext { background: rgba(251, 192, 45, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Extract-Based Questions (1 Mark Each)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 1</div>\n    <div class=\"ext poem\">“The Laburnum top is silent, quite still<br>In the afternoon yellow September sunlight,<br>A few leaves yellowing, all its seeds fallen.”</div>\n    <div class=\"sub-q\">Q1 (i): What season and month are depicted in the opening lines?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The season is <b>autumn</b> and the month is <b>September</b>.</div></div></div>\n    <div class=\"sub-q\">Q1 (ii): What physical condition is the laburnum tree in before the bird’s arrival?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It is silent and quite still. A few leaves are turning yellow, and all its seeds have fallen.</div></div></div>\n    <div class=\"sub-q\">Q1 (iii): Identify the poetic device in the phrase ‘September sunlight’.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>Alliteration</b>. The s-sound is repeated.</div></div></div>\n    <div class=\"sub-q\">Q1 (iv): What does the recurring colour ‘yellow’ symbolise in this stanza?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It stands for the autumn sunlight and for the fading and quietness of nature before winter.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 2</div>\n    <div class=\"ext poem\">“Till the goldfinch comes, with a twitching chirrup<br>A suddenness, a startlement, at a branch end.<br>Then sleek as a lizard, and alert, and abrupt,<br>She enters the thickness, and a machine starts up”</div>\n    <div class=\"sub-q\">Q2 (i): What interrupts the silent stillness of the laburnum tree?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">A goldfinch comes suddenly with a twitching chirrup and sits at a branch end.</div></div></div>\n    <div class=\"sub-q\">Q2 (ii): To what is the movement of the goldfinch compared, and why?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It is compared to a <b>lizard</b>, because she moves smoothly, quickly and carefully so as not to be seen by enemies.</div></div></div>\n    <div class=\"sub-q\">Q2 (iii): What is the ‘machine’ that starts up when she enters the thickness?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It is the nest of chicks, who begin to chirp and flutter noisily when their mother comes.</div></div></div>\n    <div class=\"sub-q\">Q2 (iv): Name the figure of speech in ‘sleek as a lizard’.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>Simile</b>. The comparison is made with the word ‘as’.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 3</div>\n    <div class=\"ext poem\">“Of chitterings, and a tremor of wings, and trillings —<br>The whole tree trembles and thrills.<br>It is the engine of her family.<br>She stokes it full, then flirts out to a branch-end”</div>\n    <div class=\"sub-q\">Q3 (i): Why does the whole tree ‘tremble and thrill’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The chicks flutter their wings and chirp loudly when their mother comes, and the movement shakes the whole tree.</div></div></div>\n    <div class=\"sub-q\">Q3 (ii): What does the phrase ‘stokes it full’ mean in this context?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">She feeds her chicks fully, as one puts fuel into an engine.</div></div></div>\n    <div class=\"sub-q\">Q3 (iii): Identify the poetic device in ‘tree trembles and thrills’.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Alliteration</b> (repeated t-sounds) and <b>personification</b> (the tree feels excitement like a person).</div></div></div>\n    <div class=\"sub-q\">Q3 (iv): What does the word ‘flirts’ signify here?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">It means that she moves quickly, lightly and playfully.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 4</div>\n    <div class=\"ext poem\">“Showing her barred face identity mask<br>Then with eerie delicate whistle-chirrup whisperings<br>She launches away, towards the infinite —<br>And the laburnum subsides to empty.”</div>\n    <div class=\"sub-q\">Q4 (i): What is meant by the goldfinch’s ‘barred face identity mask’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It means her striped face, by which she can be recognised while her body is hidden among the yellow leaves.</div></div></div>\n    <div class=\"sub-q\">Q4 (ii): Where does the goldfinch fly away to?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">She flies away into the endless sky, ‘towards the infinite’.</div></div></div>\n    <div class=\"sub-q\">Q4 (iii): What happens to the laburnum tree after the bird takes flight?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">It becomes silent, still and empty again.</div></div></div>\n    <div class=\"sub-q\">Q4 (iv): Identify the sound device used in ‘whistle-chirrup whisperings’.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Onomatopoeia</b> (also alliteration). The words sound like the soft notes of the bird.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h5-short": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(251, 192, 45, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FBC02D; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FBC02D; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFF3C4; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFF3C4; font-weight: 700; }\n  .hl { color: #FBC02D; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FBC02D; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FBC02D; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(251, 192, 45, 0.10); border: 1.5px dashed #FBC02D; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FBC02D; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(251, 192, 45, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(251, 192, 45, 0.18); border: 1px solid #FBC02D; color: #FFF3C4; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(251, 192, 45, 0.2); color: #FFF3C4; }\n  .q-card .q-text, .q-card .sub-q { color: #FBC02D !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(251, 192, 45, 0.35) !important; } .q-card .q-title { color: #FBC02D !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFF3C4 !important; } .q-card .sol-box { border-left-color: #FBC02D !important; } .q-card .ext { background: rgba(251, 192, 45, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Short Answer Questions (3 Marks, 40–50 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">How does the poet describe the laburnum tree before the arrival of the goldfinch?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Before the goldfinch comes, the top of the laburnum is <b>silent and quite still</b>. It stands in the yellow sunlight of a September afternoon. A few of its leaves are turning yellow, and all its seeds have fallen. It looks tired, quiet and almost lifeless.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">What is the significance of the colour ‘yellow’ in the poem?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Yellow fills the poem: the <b>yellow September sunlight</b>, the <b>yellowing leaves</b> and the yellow on the goldfinch. It shows the beauty of autumn and also its fading. It helps the bird too, because she cannot be seen easily among the yellow leaves.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Why is the movement of the goldfinch compared to a lizard?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The goldfinch is “sleek as a lizard, and alert, and abrupt”. Like a lizard, she moves <b>smoothly, quickly and carefully</b>. She is watchful because she does not want any enemy to see her and find the nest where her chicks are hidden.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">What transforms the silent tree into a trembling, living entity?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The goldfinch enters the thick leaves where her nest is. Her chicks begin to <b>chirp, trill and flutter</b> their wings in excitement. Their noise and movement shake the branches. The silent tree comes alive, and it “trembles and thrills” with sound and motion.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">Explain the extended metaphor: ‘It is the engine of her family.’</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The nest is compared to an <b>engine</b>. An engine starts with noise and movement when it gets fuel. In the same way, the chicks start chirping and fluttering when their mother comes. She feeds them, as one stokes an engine, and keeps the family going.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q6.</div>\n    <div class=\"q-text\">What is meant by the phrase ‘barred face identity mask’?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The goldfinch has dark stripes or <b>bars on her face</b>. Her body is hidden among the yellow leaves, but the striped face can be seen. It works like a mask that shows who she is, so that her young ones can recognise her.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q7.</div>\n    <div class=\"q-text\">How does Ted Hughes depict the bird’s departure from the tree?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">After feeding her chicks, the goldfinch moves lightly to the end of a branch. She makes strange, soft <b>whistle-chirrup whisperings</b>. Then she launches herself into the open sky, “towards the infinite”. Her going is quick, graceful and a little mysterious.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q8.</div>\n    <div class=\"q-text\">Explain the concluding line: ‘And the laburnum subsides to empty.’</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">When the goldfinch flies away, the sounds and the movement stop. The tree slowly sinks back into <b>silence and stillness</b>, as it was before she came. The line shows that the tree’s excitement depended on the bird, and that such joy is short.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q9.</div>\n    <div class=\"q-text\">What symbiotic relationship exists between the laburnum tree and the goldfinch?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The tree and the bird <b>help each other</b>. The laburnum gives the goldfinch a safe and hidden place for her nest and her chicks. The goldfinch and her family give sound, movement and life to the tree, which is otherwise silent and still.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q10.</div>\n    <div class=\"q-text\">Identify two examples of onomatopoeia used in the poem and explain their effect.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">“Chitterings” and “trillings” are two examples of <b>onomatopoeia</b>. They sound like the quick, sharp notes of the chicks. With such words we can almost hear the birds. They make the tree’s sudden change from silence to noise very lively.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q11.</div>\n    <div class=\"q-text\">Why is the laburnum tree described as poisonous in botanical reality?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">In nature, the seeds and other parts of the laburnum contain a <b>poison called cytisine</b>. So the tree is dangerous to eat. It is surprising that a tree connected with poison becomes a safe and happy home for the goldfinch’s tender chicks.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q12.</div>\n    <div class=\"q-text\">What universal truth about life and death does Ted Hughes convey in this poem?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The poem shows that <b>life and joy come and go</b>. The bird’s visit fills the silent tree with energy, but when she leaves, it is empty again. Happy moments are short, so they are precious. Love and activity give meaning to life.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h5-long": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(251, 192, 45, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FBC02D; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FBC02D; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFF3C4; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFF3C4; font-weight: 700; }\n  .hl { color: #FBC02D; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FBC02D; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FBC02D; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(251, 192, 45, 0.10); border: 1.5px dashed #FBC02D; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FBC02D; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(251, 192, 45, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(251, 192, 45, 0.18); border: 1px solid #FBC02D; color: #FFF3C4; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(251, 192, 45, 0.2); color: #FFF3C4; }\n  .q-card .q-text, .q-card .sub-q { color: #FBC02D !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(251, 192, 45, 0.35) !important; } .q-card .q-title { color: #FBC02D !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFF3C4 !important; } .q-card .sol-box { border-left-color: #FBC02D !important; } .q-card .ext { background: rgba(251, 192, 45, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Long Answer Questions (6 Marks, 120–150 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Trace the transformation of the laburnum tree from death-like silence to vibrant ecstasy and back to emptiness.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> In <i>The Laburnum Top</i>, Ted Hughes shows how a silent tree becomes full of life and then falls silent again.</div><div class=\"pt\"><b>Silence:</b> It is a September afternoon. The treetop is silent and quite still in the yellow sunlight. Some leaves are yellowing, and all the seeds have fallen. The tree seems tired and lifeless.</div><div class=\"pt\"><b>Excitement:</b> Suddenly a goldfinch comes with a twitching chirrup. Sleek and alert as a lizard, she enters the leaves. At once a “machine starts up” of chitterings, wings and trillings. Her chicks are excited, and “the whole tree trembles and thrills”.</div><div class=\"pt\"><b>Emptiness:</b> She feeds them, moves to a branch-end, and with whisper-like notes flies towards the infinite. The laburnum “subsides to empty”.</div><div class=\"rev\"><b>Conclusion:</b> The tree comes back to its first state. The change shows that living things bring joy to the world, but such joy lasts only for a short time.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Discuss the imagery and sensory details employed by Ted Hughes in ‘The Laburnum Top’. How do they enhance the poem’s thematic impact?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Ted Hughes uses words that appeal to our eyes, ears and sense of touch. They make a small scene very real.</div><div class=\"pt\"><b>Pictures for the eye:</b> We see the “yellow September sunlight”, the yellowing leaves, the bird “sleek as a lizard” and her “barred face identity mask”. Yellow spreads over the whole scene.</div><div class=\"pt\"><b>Sounds for the ear:</b> The poem moves from silence to “chirrup”, “chitterings”, “trillings” and “whisperings”. These words sound like the birds themselves.</div><div class=\"pt\"><b>Movement:</b> Words like “tremor of wings”, “trembles and thrills” and “flirts out” make us feel the shaking of the tree.</div><div class=\"pt\"><b>Unusual comparison:</b> The nest is called an engine. We feel its noise and power.</div><div class=\"rev\"><b>Conclusion:</b> These images show the contrast between stillness and life, which is the main idea of the poem. They turn an ordinary sight into a wonderful experience.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Analyse the role of the mother goldfinch as the ‘engine of her family’. How does Hughes depict maternal devotion and instinct?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The goldfinch is the centre of the poem. Through her, Hughes shows a mother’s love as a strong natural instinct.</div><div class=\"pt\"><b>Careful:</b> She does not fly straight to her nest. She stops at a branch end and then slips in, “sleek as a lizard, and alert, and abrupt”. She makes sure that no enemy finds her chicks.</div><div class=\"pt\"><b>Provider:</b> The nest is “the engine of her family”. She “stokes it full”, that is, she feeds the chicks well. Without her the engine would stop.</div><div class=\"pt\"><b>Giver of joy:</b> Her coming fills the chicks with excitement, and the whole tree trembles and thrills.</div><div class=\"pt\"><b>Known by her face:</b> Her striped face is an “identity mask” by which she can be recognised.</div><div class=\"pt\"><b>Tireless:</b> After feeding them she flies out again.</div><div class=\"rev\"><b>Conclusion:</b> The poet does not praise her in sweet words. He shows her at work. Her quiet, constant care keeps her family alive.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">How does the poem illustrate the profound ecological interconnectedness between different components of the natural ecosystem?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The poem shows that the parts of nature are connected and depend on one another.</div><div class=\"pt\"><b>What the tree gives:</b> The laburnum gives the goldfinch a place for her nest. Its thick leaves hide the chicks and protect them from enemies and bad weather. Its yellow colour helps to hide the bird.</div><div class=\"pt\"><b>What the bird gives:</b> Without the bird, the tree is silent and still, with yellowing leaves and fallen seeds. When she comes, it is filled with chirping and movement. It “trembles and thrills”.</div><div class=\"pt\"><b>Mother and chicks:</b> The chicks depend on their mother for food. She works for them as one feeds an engine.</div><div class=\"pt\"><b>When one leaves:</b> As soon as the bird flies away, the tree becomes empty. This shows how much it depended on her.</div><div class=\"rev\"><b>Conclusion:</b> Nature is like one large family. Every living thing, big or small, has something to give and something to receive.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">Comment on the contrast between the words ‘the infinite’ and ‘subsides to empty’ in the final two lines of the poem.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The last two lines place two opposite ideas side by side. The bird goes “towards the infinite”, and the tree “subsides to empty”.</div><div class=\"pt\"><b>“The infinite”:</b> It is the wide, endless sky. The bird is free to go anywhere. The phrase suggests freedom, mystery and a life without limits.</div><div class=\"pt\"><b>“Subsides to empty”:</b> The tree cannot move. When the bird leaves, its noise and shaking slowly die down. “Subsides” suggests that its energy sinks. “Empty” tells us that something precious has gone.</div><div class=\"pt\"><b>The contrast:</b> One goes up and out, the other sinks back. One is movement and freedom, the other is stillness and silence.</div><div class=\"rev\"><b>Conclusion:</b> The contrast shows that the bird brought the life which the tree does not have by itself. When life departs, only emptiness is left. So the poem ends with beauty and a little sadness.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h5-ncert": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(251, 192, 45, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FBC02D; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FBC02D; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFF3C4; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFF3C4; font-weight: 700; }\n  .hl { color: #FBC02D; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FBC02D; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FBC02D; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(251, 192, 45, 0.10); border: 1.5px dashed #FBC02D; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FBC02D; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(251, 192, 45, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(251, 192, 45, 0.18); border: 1px solid #FBC02D; color: #FFF3C4; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(251, 192, 45, 0.2); color: #FFF3C4; }\n  .q-card .q-text, .q-card .sub-q { color: #FBC02D !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(251, 192, 45, 0.35) !important; } .q-card .q-title { color: #FBC02D !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFF3C4 !important; } .q-card .sol-box { border-left-color: #FBC02D !important; } .q-card .ext { background: rgba(251, 192, 45, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Think It Out</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">What do you notice about the beginning and the ending of the poem?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">At the beginning the laburnum top is <b>silent and quite still</b>. At the end it “<b>subsides to empty</b>”. So the poem begins and ends in silence. The noise and movement in the middle come only from the goldfinch and her chicks. This shows that joy and life come for a short time and go away.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">To what is the bird’s movement compared? What is the basis for the comparison?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The bird’s movement is compared to that of a <b>lizard</b>. Like a lizard, she is sleek, alert and abrupt. She moves smoothly, quickly and carefully into the thick leaves, so that no enemy will notice her or find her nest.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Why is the image of the engine evoked by the poet?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">An engine makes noise and movement when it is started and needs fuel to run. The nest is silent until the mother bird comes. Then the chicks start chirping and fluttering like an engine. She feeds them, as one stokes an engine, and keeps the family alive.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">What do you like most about the poem?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Model answer:</b> I like most the sudden change from silence to life. The still, yellow tree begins to tremble and thrill when the little goldfinch enters it. I also like the comparison of the nest to an engine, because it is new and shows the energy of the chicks and the work of their mother.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">What does the phrase ‘her barred face identity mask’ mean?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The goldfinch has dark stripes or bars on her face. Her body cannot be seen easily among the yellow leaves, but her striped face can be seen. It is like a mask that shows her <b>identity</b>, so that her chicks can recognise her.</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    id: "c11-eng-h5-mcq-2",
-    question: "In which month of the year is the poem set?",
-    options: [
-      "A):   April",
-      "B):   December",
-      "C):   July",
-      "D):   September"
-    ],
-    correctAnswer: "d",
-    explanation: "The poem is explicitly set 'in the afternoon yellow September sunlight', capturing the early autumn season."
-  },
-  {
-    id: "c11-eng-h5-mcq-3",
-    question: "What physical state is the laburnum tree in during the opening lines of the poem?",
-    options: [
-      "A):   Vigorously swaying in a stormy breeze",
-      "B):   Covered in blossoming purple flowers",
-      "C):   Silent and quite still with yellowing leaves",
-      "D):   Full of singing nightingales"
-    ],
-    correctAnswer: "c",
-    explanation: "The opening line states: 'The Laburnum top is silent, quite still... a few leaves yellowing, all its seeds fallen.'"
-  },
-  {
-    id: "c11-eng-h5-mcq-4",
-    question: "Which bird arrives at the laburnum tree to disrupt the silence?",
-    options: [
-      "A):   A nightingale",
-      "B):   A cuckoo",
-      "C):   A sparrow",
-      "D):   A goldfinch"
-    ],
-    correctAnswer: "d",
-    explanation: "The silence is shattered by the arrival of a goldfinch, a small singing bird with yellow wing feathers."
-  },
-  {
-    id: "c11-eng-h5-mcq-5",
-    question: "To what reptile does the poet compare the sleek, abrupt movement of the goldfinch?",
-    options: [
-      "A):   A chameleon",
-      "B):   A lizard",
-      "C):   A garden snake",
-      "D):   A gecko"
-    ],
-    correctAnswer: "b",
-    explanation: "The poet uses the simile: 'Then sleek as a lizard, and alert, and abrupt, she enters the thickness.'"
-  },
-  {
-    id: "c11-eng-h5-mcq-6",
-    question: "What happens to the tree when the mother bird enters the thickness of the leaves?",
-    options: [
-      "A):   All its remaining yellow leaves fall to the ground",
-      "B):   The branches snap under the weight of the birds",
-      "C):   The tree catches fire from the afternoon heat",
-      "D):   The whole tree trembles and thrills with vibrant life"
-    ],
-    correctAnswer: "d",
-    explanation: "The flutter of wings and loud chirping cause the whole tree to tremble and thrill with kinetic energy."
-  },
-  {
-    id: "c11-eng-h5-mcq-7",
-    question: "What does the poet metaphorically call the nest of hungry, chirping chicks?",
-    options: [
-      "A):   The fortress of the forest",
-      "B):   The music box of autumn",
-      "C):   The golden crown of nature",
-      "D):   The engine of her family"
-    ],
-    correctAnswer: "d",
-    explanation: "The poet refers to the brood as 'the engine of her family', which the mother bird stokes full with food."
-  },
-  {
-    id: "c11-eng-h5-mcq-8",
-    question: "Where does the goldfinch fly away to after feeding her young ones?",
-    options: [
-      "A):   Towards the infinite sky",
-      "B):   To the neighboring oak tree",
-      "C):   Down to the forest floor",
-      "D):   Into a dark cavern"
-    ],
-    correctAnswer: "a",
-    explanation: "The poet writes: 'She launches away, towards the infinite &mdash; and the laburnum subsides to empty.'"
-  },
-
-  // --- TIER 2: POETIC DEVICES, IMAGERY, BOTANICAL & SENSORY (Q9 to Q15) ---
-  {
-    id: "c11-eng-h5-mcq-9",
-    question: "What poetic device is prominent in the line: 'September sunlight'?",
-    options: [
-      "A):   Oxymoron",
-      "B):   Hyperbole",
-      "C):   Alliteration",
-      "D):   Metaphor"
-    ],
-    correctAnswer: "c",
-    explanation: "The close repetition of the initial consonant sound 's' in 'September sunlight' is alliteration."
-  },
-  {
-    id: "c11-eng-h5-mcq-10",
-    question: "Which figure of speech is exemplified by 'a machine starts up'?",
-    options: [
-      "A):   Metaphor",
-      "B):   Simile",
-      "C):   Personification",
-      "D):   Irony"
-    ],
-    correctAnswer: "a",
-    explanation: "Equating the sudden burst of chirping chicks to a mechanical engine starting up is an extended metaphor."
-  },
-  {
-    id: "c11-eng-h5-mcq-11",
-    question: "What does the phrase 'barred face identity mask' signify about the goldfinch?",
-    options: [
-      "A):   Her dark facial stripes serve as a recognition mark while her body is camouflaged",
-      "B):   She wears an artificial bandage to recover from an injury",
-      "C):   Her eyes are covered by black prison bars",
-      "D):   She is a nocturnal bird that only flies in disguise"
-    ],
-    correctAnswer: "a",
-    explanation: "The black-and-white striped markings on her face reveal her identity to her chicks among the yellow leaves."
-  },
-  {
-    id: "c11-eng-h5-mcq-12",
-    question: "What sound effect is created by words like 'chitterings', 'trillings', and 'whistle-chirrup'?",
-    options: [
-      "A):   Hyperbole",
-      "B):   Euphemism",
-      "C):   Onomatopoeia",
-      "D):   Paradox"
-    ],
-    correctAnswer: "c",
-    explanation: "Words that phonetically mimic natural auditory sounds are examples of onomatopoeia."
-  },
-  {
-    id: "c11-eng-h5-mcq-13",
-    question: "What is the botanical characteristic of the seeds of the laburnum tree?",
-    options: [
-      "A):   They are sweet, edible nuts loved by squirrels",
-      "B):   They are bright red berries used in medicines",
-      "C):   They are poisonous to humans and animals",
-      "D):   They remain green throughout the winter"
-    ],
-    correctAnswer: "c",
-    explanation: "Laburnum seeds are notoriously poisonous, adding an undertone of mortality to the tree's silent aura."
-  },
-  {
-    id: "c11-eng-h5-mcq-14",
-    question: "What does the word 'flirts' mean in the phrase: 'then flirts out to a branch-end'?",
-    options: [
-      "A):   Falls down helplessly",
-      "B):   Moves lightly, swiftly, and playfully",
-      "C):   Sings an aggressive warning call",
-      "D):   Hides fearfully behind the bark"
-    ],
-    correctAnswer: "b",
-    explanation: "In avian movement, 'flirts' means darting or hopping quickly, lightly, and playfully to the branch end."
-  },
-  {
-    id: "c11-eng-h5-mcq-15",
-    question: "What happens to the laburnum tree in the very last line of the poem?",
-    options: [
-      "A):   It blossoms into fresh green leaves",
-      "B):   It is cut down by woodcutters",
-      "C):   It collapses into the ground",
-      "D):   It subsides back into its original empty silence"
-    ],
-    correctAnswer: "d",
-    explanation: "The poem ends: 'And the laburnum subsides to empty', returning to its original state of quiet dormancy."
-  },
-
-  // --- TIER 3: INFERENCE, PHILOSOPHICAL & THEMATIC UNDERSTANDING (Q16 to Q20) ---
-  {
-    id: "c11-eng-h5-mcq-16",
-    question: "Why does the poet repeatedly emphasize the color yellow throughout the first two stanzas?",
-    options: [
-      "A):   To create visual harmony between the sunlight, the autumn leaves, and the camouflaged bird",
-      "B):   Because yellow is the international color of cowardice",
-      "C):   To indicate that the tree is in the middle of a hot summer drought",
-      "D):   To symbolize commercial gold wealth and royal power"
-    ],
-    correctAnswer: "a",
-    explanation: "The yellow sunlight, yellow leaves, and yellow feathers create a unified aesthetic of autumn and camouflage."
-  },
-  {
-    id: "c11-eng-h5-mcq-17",
-    question: "What philosophical contrast does the poem draw between the tree and the bird?",
-    options: [
-      "A):   The tree represents eternal anger while the bird represents forgiveness",
-      "B):   The tree represents inanimate stillness while the bird represents dynamic, animating vitality",
-      "C):   The tree represents youth while the bird represents old age",
-      "D):   The tree represents artificial technology while the bird represents organic nature"
-    ],
-    correctAnswer: "b",
-    explanation: "The tree is static and dormant; the bird is kinetic energy that temporarily electrifies it with purposeful life."
-  },
-  {
-    id: "c11-eng-h5-mcq-18",
-    question: "What does the phrase 'towards the infinite' suggest about the bird's flight?",
-    options: [
-      "A):   She is migrating to South America for the winter",
-      "B):   She is flying into a man-made cage",
-      "C):   She is ascending into the boundless, eternal mystery of the open sky",
-      "D):   She is falling into the nearby river"
-    ],
-    correctAnswer: "c",
-    explanation: "'The infinite' evokes the boundless cosmic sky, symbolizing freedom, transcendence, and natural detachment."
-  },
-  {
-    id: "c11-eng-h5-mcq-19",
-    question: "Which figure of speech is present in: 'The whole tree trembles and thrills'?",
-    options: [
-      "A):   Personification and Alliteration",
-      "B):   Metonymy and Oxymoron",
-      "C):   Simile and Paradox",
-      "D):   Understatement and Euphemism"
-    ],
-    correctAnswer: "a",
-    explanation: "Giving human emotional excitement to the tree is Personification; repeating 'tr' / 'th' sounds is Alliteration."
-  },
-  {
-    id: "c11-eng-h5-mcq-20",
-    question: "What is the overarching symbolic message of 'The Laburnum Top'?",
-    options: [
-      "A):   Urban machinery is superior to natural ecosystems",
-      "B):   Motherhood and love possess the miraculous power to awaken dormant life and bring joy to the stillest world",
-      "C):   Autumn is an evil season that destroys all animal life",
-      "D):   Birds should avoid nesting in flowering trees"
-    ],
-    correctAnswer: "b",
-    explanation: "The core theme is that maternal love and purposeful vitality can transform inert matter into a thrilling engine of life."
-  }
-];
+  "introduction": "The Laburnum Top",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c11-eng-h5-mcq-1",
+      "question": "<div style='text-align: justify;'>Who is the poet of the famous nature poem ‘The Laburnum Top’?</div>",
+      "options": [
+        "A):   Ted Hughes",
+        "B):   Shirley Toulson",
+        "C):   Walt Whitman",
+        "D):   Markus Natten"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The poem is by Ted Hughes, who was British Poet Laureate from 1984 to 1998.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-2",
+      "question": "<div style='text-align: justify;'>In which month of the year is the poem set?</div>",
+      "options": [
+        "A):   April",
+        "B):   September",
+        "C):   July",
+        "D):   December"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The poem speaks of ‘afternoon yellow September sunlight’.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-3",
+      "question": "<div style='text-align: justify;'>What physical state is the laburnum tree in during the opening lines of the poem?</div>",
+      "options": [
+        "A):   Silent and still, with yellowing leaves",
+        "B):   Swaying hard in a stormy wind",
+        "C):   Covered with purple flowers in full summer bloom",
+        "D):   Full of singing nightingales"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The laburnum top is ‘silent, quite still’, and a few leaves are yellowing.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-4",
+      "question": "<div style='text-align: justify;'>Which bird arrives at the laburnum tree to disrupt the silence?</div>",
+      "options": [
+        "A):   A nightingale",
+        "B):   A cuckoo",
+        "C):   A sparrow",
+        "D):   A goldfinch"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The silence lasts ‘till the goldfinch comes’.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-5",
+      "question": "<div style='text-align: justify;'>To what reptile does the poet compare the sleek, abrupt movement of the goldfinch?</div>",
+      "options": [
+        "A):   A chameleon",
+        "B):   A lizard",
+        "C):   A garden snake",
+        "D):   A crocodile"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She is ‘sleek as a lizard, and alert, and abrupt’.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-6",
+      "question": "<div style='text-align: justify;'>What happens to the tree when the mother bird enters the thickness of the leaves?</div>",
+      "options": [
+        "A):   All its yellow leaves fall to the ground",
+        "B):   Its branches snap under the birds",
+        "C):   It catches fire in the afternoon heat",
+        "D):   The whole tree trembles and thrills"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The fluttering and chirping of the chicks shake the whole tree.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-7",
+      "question": "<div style='text-align: justify;'>What does the poet metaphorically call the nest of hungry, chirping chicks?</div>",
+      "options": [
+        "A):   The fortress of the forest",
+        "B):   The music box of autumn",
+        "C):   The golden crown of nature",
+        "D):   The engine of her family"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The nest is ‘the engine of her family’, and she ‘stokes it full’.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-8",
+      "question": "<div style='text-align: justify;'>Where does the goldfinch fly away to after feeding her young ones?</div>",
+      "options": [
+        "A):   Towards the infinite sky",
+        "B):   To the neighbouring oak tree",
+        "C):   Down to the forest floor",
+        "D):   Into a dark cave"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘She launches away, towards the infinite’.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-9",
+      "question": "<div style='text-align: justify;'>What poetic device is prominent in the line: ‘September sunlight’?</div>",
+      "options": [
+        "A):   Oxymoron",
+        "B):   Hyperbole",
+        "C):   Alliteration",
+        "D):   Metaphor"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The s-sound is repeated in ‘September sunlight’.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-10",
+      "question": "<div style='text-align: justify;'>Which figure of speech is exemplified by ‘a machine starts up’?</div>",
+      "options": [
+        "A):   Simile",
+        "B):   Metaphor",
+        "C):   Oxymoron",
+        "D):   Irony"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The noise of the chicks is spoken of as a machine, without ‘like’ or ‘as’.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-11",
+      "question": "<div style='text-align: justify;'>What does the phrase ‘barred face identity mask’ signify about the goldfinch?</div>",
+      "options": [
+        "A):   A bandage which she wears on an injury",
+        "B):   Her striped face, by which she is known",
+        "C):   Black bars that cover both her eyes",
+        "D):   A disguise which she wears only at night"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Her body is hidden among the leaves, but her striped face can be recognised.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-12",
+      "question": "<div style='text-align: justify;'>What sound effect is created by words like ‘chitterings’, ‘trillings’, and ‘whistle-chirrup’?</div>",
+      "options": [
+        "A):   Hyperbole",
+        "B):   Euphemism",
+        "C):   Onomatopoeia",
+        "D):   Paradox"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>These words sound like the noises of the birds.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-13",
+      "question": "<div style='text-align: justify;'>What is the botanical characteristic of the seeds of the laburnum tree?</div>",
+      "options": [
+        "A):   They are sweet nuts loved by squirrels",
+        "B):   They are red berries used as medicine",
+        "C):   They are poisonous",
+        "D):   They stay green all winter"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The seeds of the laburnum contain poison.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-14",
+      "question": "<div style='text-align: justify;'>What does the word ‘flirts’ mean in the phrase: ‘then flirts out to a branch-end’?</div>",
+      "options": [
+        "A):   Falls down helplessly from the nest",
+        "B):   Sings a loud and angry warning call",
+        "C):   Hides behind the bark in fear",
+        "D):   Moves quickly, lightly and playfully"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Here ‘flirts’ describes the bird’s quick, light movement.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-15",
+      "question": "<div style='text-align: justify;'>What happens to the laburnum tree in the very last line of the poem?</div>",
+      "options": [
+        "A):   It becomes silent and empty again",
+        "B):   It puts out fresh green leaves",
+        "C):   It is cut down by the woodcutters",
+        "D):   It falls to the ground in a storm"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘And the laburnum subsides to empty.’</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-16",
+      "question": "<div style='text-align: justify;'>Why does the poet repeatedly emphasise the colour yellow throughout the first two stanzas?</div>",
+      "options": [
+        "A):   To show that yellow is the colour of cowards",
+        "B):   To show that there is a summer drought",
+        "C):   To join the sunlight, the leaves and the bird in one colour",
+        "D):   To stand for gold and royal power"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Yellow gives the whole scene the colour of autumn and helps to hide the bird.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-17",
+      "question": "<div style='text-align: justify;'>What philosophical contrast does the poem draw between the tree and the bird?</div>",
+      "options": [
+        "A):   The tree is stillness; the bird is life and movement",
+        "B):   The tree is anger; the bird is forgiveness and peace",
+        "C):   The tree is youth; the bird is old age",
+        "D):   The tree is a machine; the bird is nature"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The still tree comes alive only when the bird is there.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-18",
+      "question": "<div style='text-align: justify;'>What does the phrase ‘towards the infinite’ suggest about the bird’s flight?</div>",
+      "options": [
+        "A):   She is leaving for another country for the winter",
+        "B):   She is flying into a cage",
+        "C):   She is falling into a river",
+        "D):   She rises into the endless open sky"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘The infinite’ is the boundless sky and suggests freedom.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-19",
+      "question": "<div style='text-align: justify;'>Which figure of speech is present in: ‘The whole tree trembles and thrills’?</div>",
+      "options": [
+        "A):   Metonymy and oxymoron",
+        "B):   Personification and alliteration",
+        "C):   Simile and paradox",
+        "D):   Understatement and euphemism"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The tree feels excitement like a person, and the t-sound is repeated.</div>"
+    },
+    {
+      "id": "c11-eng-h5-mcq-20",
+      "question": "<div style='text-align: justify;'>What is the overarching symbolic message of ‘The Laburnum Top’?</div>",
+      "options": [
+        "A):   Machines in cities are better than nature",
+        "B):   Autumn is a cruel season that kills animals",
+        "C):   A mother’s love can fill a still world with life",
+        "D):   Birds should not nest in flowering trees"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The goldfinch brings energy and joy to the silent tree.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c11-eng-h5-ext",
+      "name": "Extracts",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h5-short",
+      "name": "Short Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h5-long",
+      "name": "Long Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h5-ncert",
+      "name": "NCERT",
+      "questions": []
+    }
+  ],
+  "examples": []
+};
