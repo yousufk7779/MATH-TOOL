@@ -28,6 +28,8 @@ export const C7_ENGLISH: C7EnglishEntry[] = [
   { id: "c7-eng-m4p", number: 4, name: "Chivvy (Poem)", book: "Melody", gradient: ["#8E9BFF", "#4776E6"] },
   { id: "c7-eng-m5", number: 5, name: "Quality", book: "Melody", gradient: ["#FDC830", "#F37335"] },
   { id: "c7-eng-m5p", number: 5, name: "Trees (Poem)", book: "Melody", gradient: ["#2ECC8F", "#0B6E4F"] },
+  { id: "c7-eng-m6", number: 6, name: "Expert Detectives", book: "Melody", gradient: ["#00C6FF", "#0072FF"] },
+  { id: "c7-eng-m6p", number: 6, name: "Mystery of the Talking Fan (Poem)", book: "Melody", gradient: ["#FF8A65", "#FF3D00"] },
   // Book 2: Let's Read
   { id: "c7-eng-r1", number: 1, name: "The Tiny Teacher", book: "Let's Read", gradient: ["#00C6FF", "#0072FF"] },
   { id: "c7-eng-r2", number: 2, name: "Bringing Up Kari", book: "Let's Read", gradient: ["#F39C12", "#D35400"] },
