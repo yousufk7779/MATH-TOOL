@@ -67,10 +67,10 @@ export const c7Sci6: ChapterContent = {
       "id": "c7-sci-6-mcq-4",
       "question": "<div style='text-align: justify;'>Normal breathing rate of an adult at rest is:</div>",
       "options": [
-        "A):   9-12",
-        "B):   15-18",
-        "C):   21-24",
-        "D):   30-33"
+        "A):   9–12",
+        "B):   15–18",
+        "C):   21–24",
+        "D):   30–33"
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>The normal breathing rate of an adult at rest is 15–18 times per minute.</div>"
