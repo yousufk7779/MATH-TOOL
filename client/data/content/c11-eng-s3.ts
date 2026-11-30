@@ -1,723 +1,286 @@
-// Class 11 English (Snapshots) - Chapter 3: Mother's Day by J.B. Priestley
-// Standardized for JKBOSE & CBSE / NCERT Curriculum
-// Gold Standard 3-Tab Architecture & Deep Literature Reference Guide
-// Theme Color: #FF4081 (Vibrant Pink / Maternal Dignity & Domestic Satire Theme)
-
-const themeColor = "#FF4081";
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 1: REFERENCE OVERVIEW                         */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngS3HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- QUICK GLOSSARY & KEY DRAMATIC SNAPSHOT CARD -->
-  <div style="background: rgba(255, 64, 129, 0.06); border: 1.5px solid #FF4081; border-radius: 12px; padding: 18px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-    <h2 class="text-center" style="color: #FF4081; font-weight: bold; margin: 0 0 6px 0; font-size: 20px;">🎭 Quick Glossary &amp; Essential Dramatic Snapshot</h2>
-    <p class="text-center" style="color: #FF80AB; margin: 0 0 16px 0; font-size: 14.5px;">Snapshots &bull; Chapter 3: Mother's Day &bull; J.B. Priestley</p>
-
-    <div style="display: flex; flex-direction: column; gap: 12px;">
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FF4081; border-radius: 6px;">
-        <b style="color: #FF4081; font-size: 16px; display: block; margin-bottom: 4px;">1. Genre &amp; Form:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">One-Act Satirical Comedy / Domestic Social Problem Play. A sharp, humorous, and socially perceptive critique of the unpaid, unappreciated domestic enslavement of suburban British mothers.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FF4081; border-radius: 6px;">
-        <b style="color: #FF4081; font-size: 16px; display: block; margin-bottom: 4px;">2. Central Conflict:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">The clash between an unselfish, doting mother who is treated like an unpaid household maid, and her self-centered, demanding family members who enjoy an eight-hour working day while expecting her to work twenty-four hours a day, seven days a week.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FF4081; border-radius: 6px;">
-        <b style="color: #FF4081; font-size: 16px; display: block; margin-bottom: 4px;">3. The Parapsychological Dramatic Catalyst:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">The mystical Eastern personality/body swap orchestrated by Mrs. Fitzgerald, which temporarily infuses the submissive Mrs. Pearson with fearless, sharp-tongued authority to deliver shock therapy to her pampered family.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FF4081; border-radius: 6px;">
-        <b style="color: #FF4081; font-size: 16px; display: block; margin-bottom: 4px;">4. Key Motifs &amp; Symbols:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;"><b>The Cigarette &amp; Glass of Stout</b> (bold defiance of domestic subservience), <b>The Yellow Silk Dress</b> (shallow vanity and unearned privilege), <b>'Pompey-Ompey Pearson'</b> (the deflation of hollow patriarchal pomposity), <b>A Game of Rummy</b> (restoration of genuine family togetherness).</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION 1.1: ABOUT THE PLAYWRIGHT -->
-  <h2 style="color: #FF4081; font-weight: bold; border-bottom: 2px solid #FF4081; padding-bottom: 6px; margin-top: 30px;">1.1 About the Playwright &mdash; J.B. Priestley (1894&ndash;1984)</h2>
-  <p><b>John Boynton Priestley</b> was one of twentieth-century Britain's most versatile, outspoken, and influential novelists, dramatists, and social commentators. Born in Bradford, Yorkshire, Priestley served as an infantryman in World War I, an experience that deeply shaped his lifelong socialist convictions and sharp skepticism toward social privilege, hypocrisy, and entrenched class hierarchies. Following his graduation from Trinity Hall, Cambridge, he achieved phenomenal literary success with his novel <i>'The Good Companions'</i> (1929) and established himself as a master dramatist with landmark plays such as <i>'An Inspector Calls'</i> (1945), <i>'Dangerous Corner'</i> (1932), and <i>'Time and the Conways'</i> (1937).</p>
-  
-  <p>Priestley's dramatic genius lay in utilizing accessible theatrical conventions &mdash; farcical comedy, time experiments, and supernatural twists &mdash; to deliver potent sociological critiques. In <b>'Mother's Day'</b> (written in the 1950s), Priestley tackled the pervasive, invisible exploitation of housewives in middle-class post-war Britain. At a time when trade unions were fighting for forty-hour workweeks and paid weekends for factory and office workers, Priestley humorously yet incisively demanded equal labor rights, leisure, and profound respect for the woman who ran the household.</p>
-
-  <!-- SECTION 1.2: CORE THEMATIC DIMENSIONS -->
-  <h2 style="color: #FF4081; font-weight: bold; border-bottom: 2px solid #FF4081; padding-bottom: 6px; margin-top: 30px;">1.2 Core Thematic Dimensions &amp; Sociological Critique</h2>
-  <p>Beneath the uproarious humor and witty repartee, Priestley addresses fundamental feminist and familial issues:</p>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin: 18px 0;">
-    <div style="background: rgba(255, 64, 129, 0.08); border-left: 4px solid #FF4081; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FF4081; font-size: 16px;">(i) The Unpaid Domestic Enslavement of Housewives:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">Priestley exposes the double standard governing labor in the domestic sphere. Husband George, daughter Doris, and son Cyril each work an eight-hour day outside the home and return expecting immediate service, ironed garments, hot tea, and total subservience. Meanwhile, Mrs. Pearson works around the clock, seven days a week, with no wages, no fixed hours, no off-days, and not even a word of gratitude. Her labor is rendered entirely invisible because it is performed under the guise of maternal love.</p>
-    </div>
-
-    <div style="background: rgba(255, 64, 129, 0.08); border-left: 4px solid #FF4081; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FF4081; font-size: 16px;">(ii) Submissiveness as an Enabler of Family Selfishness:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">A crucial psychological insight of the play is that Mrs. Pearson's excessive gentleness, timid anxiety, and eagerness to please are directly responsible for spoiling her family. Mrs. Fitzgerald astutely warns her that being excessively soft does not earn genuine love; it merely breeds contempt and thoughtless arrogance. As Mrs. Fitzgerald declares: <i>'Husbands, sons, daughters ought to be taking notice of wives an' mothers, not giving 'em orders an' treating 'em like dirt.'</i></p>
-    </div>
-
-    <div style="background: rgba(255, 64, 129, 0.08); border-left: 4px solid #FF4081; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FF4081; font-size: 16px;">(iii) The Radical Manifesto &mdash; The Domestic 40-Hour Week:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">When transformed by Mrs. Fitzgerald's commanding spirit, Mrs. Pearson delivers a revolutionary ultimatum: she will work forty hours a week, exactly like the rest of them. On weekends, if the family wants her to cook or iron, they must ask politely, treat her with dignity, and take her out or assist in the kitchen. If not, she will enjoy a two-day weekend of complete rest. This radical redefinition of domestic contracts anticipates modern debates on shared household chores and work-life balance.</p>
-    </div>
-
-    <div style="background: rgba(255, 64, 129, 0.08); border-left: 4px solid #FF4081; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #FF4081; font-size: 16px;">(iv) Deflation of Patriarchal Pomposity &amp; Suburban Pretense:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">George Pearson assumes an aura of solemn dignity at home, demanding unquestioned deference while spending his evenings at the Club. The transformed Mrs. Pearson shatters this fragile masculine vanity by informing him that his fellow club members secretly mock him behind his back as <i>'Pompey-Ompey Pearson'</i> because he is slow, pompous, and ridiculously full of himself. By stripping away unearned airs, the play enforces authentic self-awareness.</p>
-    </div>
-  </div>
-
-  <!-- SECTION 1.3: DETAILED CHRONOLOGICAL STORYLINE -->
-  <h2 style="color: #FF4081; font-weight: bold; border-bottom: 2px solid #FF4081; padding-bottom: 6px; margin-top: 30px;">1.3 Detailed Chronological Storyline &amp; Dramatic Milestones</h2>
-  
-  <p><b style="color: #FF4081;">1. The Fortune-Telling Consultation:</b> The play opens in the comfortably furnished living room of the Pearson suburban home. Mrs. Annie Pearson &mdash; a worried, pleasant-looking woman in her forties &mdash; is having her fortune told with cards by her neighbor, <b>Mrs. Fitzgerald</b>, an assertive, deep-voiced woman who learned occult arts in the East where her husband served in the army. Mrs. Fitzgerald warns Mrs. Pearson that she must assert her authority immediately, otherwise she will remain a permanent doormat for her selfish household.</p>
-
-  <p><b style="color: #FF4081;">2. The Reluctant Matron &amp; The Magical Swap:</b> When Mrs. Pearson timidly protests that she loves her family too much to cause a confrontation, Mrs. Fitzgerald takes decisive action. Seizing Mrs. Pearson's hands across the table, gazing deeply into her eyes, and murmuring an ancient Eastern incantation &mdash; <i>'arshtatta dum... arshtatta lam... arshtatta lam dumona...'</i> &mdash; the two women swap personalities. The dominant, fearless spirit of Mrs. Fitzgerald now inhabits the body of Mrs. Pearson, while Mrs. Pearson's gentle, bewildered soul enters Mrs. Fitzgerald's form.</p>
-
-  <p><b style="color: #FF4081;">3. The Shocking Transformation:</b> Left alone in her house, the transformed Mrs. Pearson coolly lights a cigarette, pours herself a glass of stout, and relaxes at the table playing cards. This visual defiance marks the total overthrow of traditional suburban submissiveness.</p>
-
-  <p><b style="color: #FF4081;">4. Doris's Defeat &amp; The Teapot Crisis:</b> Twenty-year-old daughter <b>Doris</b> bursts into the room, demanding her yellow silk dress be ironed and tea served immediately for her date with <b>Charlie Spence</b>. Instead of the usual hurried compliance, she is stunned to see her mother smoking and drinking stout. When Doris whines about tea, Mrs. Pearson indifferently replies that she had hers and hasn't bothered to prepare any for Doris. When Doris insists her mother iron the dress, Mrs. Pearson laughs mockingly. Mrs. Pearson then ruthlessly insults Doris's suitor Charlie Spence, calling him <i>'buck-toothed and half-witted'</i>. Shattered and weeping hysterically, Doris runs to her room.</p>
-
-  <p><b style="color: #FF4081;">5. Cyril's Demands &amp; The 40-Hour Manifesto:</b> Son <b>Cyril</b> enters briskly, demanding tea, ironed shirts, and mended clothes. When told there is no tea, he protests angrily, arguing that he has put in an exhausting eight hours of work at the office. Mrs. Pearson snaps back that she has worked just as hard and will now be instituting a strict <b>forty-hour week</b>: eight hours a day for five days, with two full days off on Saturday and Sunday. When Cyril and Doris commiserate in disbelief, wondering if their mother has suffered a mental breakdown or concussion, Mrs. Pearson coolly warns them that she has merely decided to stop being their unpaid servant.</p>
-
-  <p><b style="color: #FF4081;">6. The Confrontation with George Pearson:</b> Husband <b>George Pearson</b> arrives home, pompous and self-important. He declines tea, stating he is rushing off to the Club for snooker and drinks, but becomes furiously indignant upon finding that no tea was made for him anyway. Mrs. Pearson mocks his illogical anger: why get furious over not having tea when he had no intention of drinking it? She pours herself more stout, deeply embarrassing George, who views day-drinking as unrespectable.</p>
-
-  <p><b style="color: #FF4081;">7. The 'Pompey-Ompey' Revelation:</b> When George threatens to complain, Mrs. Pearson delivers the ultimate blow to his masculine ego. She reveals that his fellow club members do not admire him at all; behind his back, they laugh at his ponderous walk and pompous airs, openly calling him <b>'Pompey-Ompey Pearson'</b>. Stunned, George calls in Cyril, who reluctantly confirms that the club members indeed mock his father. George is shattered and walks out in a daze of humiliation.</p>
-
-  <p><b style="color: #FF4081;">8. Mrs. Fitzgerald's Distress &amp; The Final Showdown:</b> The real Mrs. Pearson (in Mrs. Fitzgerald's body) enters the room, utterly horrified to find her husband and children sobbing, demoralized, and bewildered. She cannot bear to see them suffer and urgently begs Mrs. Fitzgerald to reverse the spell. Mrs. Fitzgerald warns her: <i>'Don't you start soft-soaping 'em, or you'll undo all the good I've done!'</i></p>
-
-  <p><b style="color: #FF4081;">9. The Reverse Spell &amp; The Reclaimed Self:</b> Dismissing the family to the other room, Mrs. Fitzgerald takes Mrs. Pearson's hands once more, repeats the magic chant, and restores each woman to her own physical body. Mrs. Fitzgerald gives Mrs. Pearson one final strict instruction: she must maintain a firm look and steady voice, or the family will slide right back into their old selfish patterns.</p>
-
-  <p><b style="color: #FF4081;">10. The Restored Harmony &amp; A Game of Rummy:</b> When the family returns timidly into the room, Mrs. Pearson smiles affectionately but sets firm ground rules: the family will stay home tonight, Doris and Cyril will help prepare dinner, and they will all play a nice round of <b>rummy</b> together while George finishes the crossword puzzle. Relieved, respectful, and genuinely grateful to have their mother happy, the chastened family eagerly agrees, restoring domestic balance through newfound dignity.</p>
-
-  <!-- SECTION 1.4: COMPREHENSIVE CHARACTER SKETCHES -->
-  <h2 style="color: #FF4081; font-weight: bold; border-bottom: 2px solid #FF4081; padding-bottom: 6px; margin-top: 30px;">1.4 Comprehensive Character Sketches &amp; Dramatic Profiles</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 15px;">
-    <!-- MRS. ANNIE PEARSON -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(255, 64, 129, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #FF4081; margin: 0 0 8px 0; font-size: 18px;">1. Mrs. Annie Pearson &mdash; The Self-Sacrificing, Doting Matron</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        Annie Pearson is a pleasant, plump woman in her forties with a nervous, hurried manner and an anxious Cockney suburban lilt. Her overwhelming love for her family has become her greatest tragic flaw: she caters to their every whim, irons their clothes, prepares endless meals, and endures their rude dismissals without uttering a single complaint. She is deeply lonely and longs for family companionship in the evenings, but lacks the courage to stand up to them. Through the dramatic shock therapy engineered by Mrs. Fitzgerald, Annie learns that setting firm boundaries is not unloving, but essential for earning genuine respect and preserving domestic harmony.
-      </p>
-    </div>
-
-    <!-- MRS. FITZGERALD -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(255, 64, 129, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #FF4081; margin: 0 0 8px 0; font-size: 18px;">2. Mrs. Fitzgerald &mdash; The Formidable, Radical Agent of Change</h3>
-      <p style="margin: 0; color: #FF4081; margin: 0 0 8px 0; font-size: 18px;"></p>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        Mrs. Fitzgerald is a heavy, commanding, and formidable woman with a deep Irish voice and an uncompromising personality. Having lived abroad in the East where her husband was in the quartermaster's corps, she has acquired both occult knowledge and a tough, cosmopolitan realism. Unapologetically smoking cigarettes and drinking stout, she is fiercely protective of Annie. When persuasion fails, she uses magical realism to deliver a masterclass in assertive parenting and spousal equality. Fearless, witty, and unapologetic, she acts as the radical feminist catalyst who shatters suburban patriarchal entitlement.
-      </p>
-    </div>
-
-    <!-- GEORGE PEARSON -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(255, 64, 129, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #FF4081; margin: 0 0 8px 0; font-size: 18px;">3. George Pearson &mdash; The Pompous, Self-Important Patriarch</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        George Pearson is about fifty years old &mdash; solemn, self-important, slow-moving, and exceedingly pompous. He embodies patriarchal entitlement in suburban England, expecting hot tea and domestic subservience on demand, even when he has no intention of staying home. He prefers the social prestige of his gentlemen's Club over his own family's company, naively believing that his clubmates revere him. The devastating revelation that he is the butt of their jokes &mdash; derisively nicknamed 'Pompey-Ompey Pearson' &mdash; punctures his fragile pride and forces him to acknowledge his own domestic neglect.
-      </p>
-    </div>
-
-    <!-- DORIS PEARSON -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(255, 64, 129, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #FF4081; margin: 0 0 8px 0; font-size: 18px;">4. Doris Pearson &mdash; The Spoiled, Vain Adolescent</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        Doris is an attractive twenty-year-old girl who works in an office but remains thoroughly self-absorbed and spoiled at home. She treats her mother like an unpaid personal maid, commanding her to press her yellow silk dress and make tea without so much as a polite request. Her emotional maturity is painfully shallow, illustrated by her infatuation with Charlie Spence, a buck-toothed boy who offers little intellectual or emotional substance. Her hysterical tears when her mother refuses to wait on her reveal her deep emotional dependency on maternal validation.
-      </p>
-    </div>
-
-    <!-- CYRIL PEARSON -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(255, 64, 129, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #FF4081; margin: 0 0 8px 0; font-size: 18px;">5. Cyril Pearson &mdash; The Brisk, Entitled Young Bachelor</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        Cyril is a brisk, self-important young man who works eight hours a day in an office and considers that fact alone to exempt him from any domestic responsibility. He treats his home as a convenience hotel, demanding tea, mended clothes, and instant service while rushing out for evening entertainment. Brash and quick to complain, he is thoroughly disoriented when his mother refuses to obey his orders and challenges his right to exploit her labor, ultimately forcing him into a long-overdue moment of humility.
-      </p>
-    </div>
-  </div>
-
-  <!-- SECTION 1.5: MASTER DRAMATIC DEVICES TABLE -->
-  <h2 style="color: #FF4081; font-weight: bold; border-bottom: 2px solid #FF4081; padding-bottom: 6px; margin-top: 30px;">1.5 Master Table of Dramatic Devices &amp; Theatrical Techniques</h2>
-
-  <div class="table-responsive" style="overflow-x: auto; margin-top: 15px;">
-    <table style="width: 100%; border-collapse: collapse; border: 1.5px solid #FF4081; font-size: 14.5px;">
-      <thead>
-        <tr style="background: rgba(255, 64, 129, 0.2); color: #FF4081;">
-          <th style="padding: 10px; border: 1px solid #FF4081; text-align: left;">Dramatic Device</th>
-          <th style="padding: 10px; border: 1px solid #FF4081; text-align: left;">Dramatic Action / Illustrative Dialogue</th>
-          <th style="padding: 10px; border: 1px solid #FF4081; text-align: left;">Theatrical &amp; Sociological Function</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3); font-weight: bold; color: #FF4081;">1. Body / Personality Swap</td>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3);">The Eastern occult chant transferring Mrs. Fitzgerald's spirit into Mrs. Pearson.</td>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3);">Acts as the theatrical catalyst enabling the oppressed protagonist to speak forbidden truths without breaking psychological realism.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3); font-weight: bold; color: #FF4081;">2. Dramatic Irony</td>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3);">The family members assuming their mother has gone insane or suffered a concussion.</td>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3);">The audience knows the real identity behind Mrs. Pearson's body, creating rich comic tension and dramatic engagement.</td>
-        </tr>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3); font-weight: bold; color: #FF4081;">3. Satire &amp; Farcical Comedy</td>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3);">Mrs. Pearson taking sips of stout, smoking, and mocking Charlie Spence's buck-teeth.</td>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3);">Utilizes razor-sharp wit to ridicule conservative post-war gender stereotypes and suburban self-delusion.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3); font-weight: bold; color: #FF4081;">4. Character Foils</td>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3);">Mrs. Pearson (timid, self-effacing) vs. Mrs. Fitzgerald (assertive, dominant).</td>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3);">Highlights the stark contrast between debilitating submissiveness and liberating personal assertiveness.</td>
-        </tr>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3); font-weight: bold; color: #FF4081;">5. Reversal of Power Dynamics</td>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3);">The mother issuing ultimatums for an eight-hour day and forty-hour week.</td>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3);">Overthrows traditional domestic hierarchy, compelling the oppressors to experience the vulnerability of the oppressed.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3); font-weight: bold; color: #FF4081;">6. Symbolic Closure</td>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3);">The family sitting together for a game of rummy and dinner preparation.</td>
-          <td style="padding: 10px; border: 1px solid rgba(255, 64, 129, 0.3);">Represents the genuine restoration of domestic unity, mutual respect, and authentic familial affection.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 1.6: VOCABULARY & GLOSSARY -->
-  <h2 style="color: #FF4081; font-weight: bold; border-bottom: 2px solid #FF4081; padding-bottom: 6px; margin-top: 30px;">1.6 High-Yield Dramatic Vocabulary &amp; Contextual Glossary</h2>
-
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 15px;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FF4081; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #FF4081;">Stout:</b> <span style="color: #CBD5E1;">A dark, heavy, fermented malt beer; drinking it in the parlor symbolizes Mrs. Pearson's brazen rebellion.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FF4081; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #FF4081;">Cockney:</b> <span style="color: #CBD5E1;">A traditional working-class London dialect and accent, characteristic of Mrs. Pearson's hurried speech.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FF4081; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #FF4081;">Flurried:</b> <span style="color: #CBD5E1;">Agitated, nervous, and confused; describing Mrs. Pearson's chronic anxious state before the swap.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FF4081; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #FF4081;">Pompey-Ompey:</b> <span style="color: #CBD5E1;">A mocking, derisive nickname given to George Pearson by his clubmates, ridiculing his slow, pompous strut.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FF4081; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #FF4081;">Rummy:</b> <span style="color: #CBD5E1;">A popular card game played by families; chosen by Mrs. Pearson to foster evening domestic togetherness.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FF4081; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #FF4081;">Incantation:</b> <span style="color: #CBD5E1;">A series of magical words chanted as a ritual spell to initiate the personality transfer.</span>
-    </div>
-  </div>
-
-  <!-- SECTION 1.7: CHRONOLOGICAL PLOT FLOW -->
-  <h2 style="color: #FF4081; font-weight: bold; border-bottom: 2px solid #FF4081; padding-bottom: 6px; margin-top: 30px;">1.7 Chronological Dramatic Flowchart</h2>
-
-  <div style="background: rgba(255, 64, 129, 0.05); border: 1.5px dashed #FF4081; border-radius: 8px; padding: 16px; margin-top: 15px;">
-    <div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #E0E0E0;">
-      <div><b style="color: #FF4081;">Step 1:</b> Card fortune-telling &mdash; Mrs. Fitzgerald counsels Mrs. Pearson to stand up to her demanding family.</div>
-      <div><b style="color: #FF4081;">Step 2:</b> The Occult Swap &mdash; Chanting <i>'arshtatta dum'</i>, the two women exchange bodies and temperaments.</div>
-      <div><b style="color: #FF4081;">Step 3:</b> Defiant Posture &mdash; Transformed Mrs. Pearson smokes, drinks stout, and refuses domestic servitude.</div>
-      <div><b style="color: #FF4081;">Step 4:</b> Doris humbled &mdash; Yellow dress un-ironed; Charlie Spence ridiculed as 'buck-toothed and half-witted'.</div>
-      <div><b style="color: #FF4081;">Step 5:</b> Cyril roasted &mdash; The 40-hour domestic week ultimatum issued against eight-hour office complaints.</div>
-      <div><b style="color: #FF4081;">Step 6:</b> George deflated &mdash; The 'Pompey-Ompey Pearson' club nickname exposed; male pomposity crushed.</div>
-      <div><b style="color: #FF4081;">Step 7:</b> Restoration &amp; Rummy &mdash; Reverse spell cast; firm boundaries established; family unites in genuine respect.</div>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 2: BOARD SOLUTIONS                            */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngS3HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- SECTION A: EXTRACT-BASED QUESTIONS -->
-  <h2 style="color: #FF4081; font-weight: bold; border-bottom: 2px solid #FF4081; padding-bottom: 6px;">Section A: Extract-Based Objective Questions (1 Mark Each)</h2>
-
-  <!-- EXTRACT 1 -->
-  <div style="background: rgba(255, 64, 129, 0.05); border-left: 4px solid #FF4081; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #FF80AB; font-weight: bold; font-size: 15px;">EXTRACT 1</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "MRS. FITZGERALD: Husbands, sons, daughters ought to be taking notice of wives an' mothers, not giving 'em orders an' treating 'em like dirt. An' don't tell me you don't mind, because I know you do.<br/>
-      MRS. PEARSON: I suppose I do &mdash; in a way &mdash; but I'm so fond of them, and you see, it's so difficult &mdash;"
-    </p>
-    <p><b style="color: #FF4081;">(i) What complaint does Mrs. Fitzgerald voice regarding husbands and children?</b><br/>
-    <b>Answer:</b> That they treat wives and mothers like unpaid servants, ordering them about and ignoring their feelings.</p>
-    <p><b style="color: #FF4081;">(ii) Why does Mrs. Pearson find it difficult to confront her family?</b><br/>
-    <b>Answer:</b> Because she loves them too dearly and is excessively gentle, timid, and afraid of unpleasant conflict.</p>
-    <p><b style="color: #FF4081;">(iii) What role does Mrs. Fitzgerald assume in Mrs. Pearson's life?</b><br/>
-    <b>Answer:</b> An assertive counselor, candid friend, and radical mentor determined to liberate her from domestic exploitation.</p>
-    <p><b style="color: #FF4081;">(iv) What underlying societal problem does this dialogue expose?</b><br/>
-    <b>Answer:</b> The widespread, unacknowledged domestic subjugation and invisible labor of middle-class housewives.</p>
-  </div>
-
-  <!-- EXTRACT 2 -->
-  <div style="background: rgba(255, 64, 129, 0.05); border-left: 4px solid #FF4081; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #FF80AB; font-weight: bold; font-size: 15px;">EXTRACT 2</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "DORIS: Did you say you might go off for the week-end?<br/>
-      MRS. PEARSON: Yes, I said might. I don't know yet. But you've got to understand, all of you, that I'm joining the movement.<br/>
-      DORIS: What movement?<br/>
-      MRS. PEARSON: The forty-hour week for all. And weekends off."
-    </p>
-    <p><b style="color: #FF4081;">(i) What 'movement' does Mrs. Pearson claim to be joining?</b><br/>
-    <b>Answer:</b> The movement for a strict forty-hour working week with weekends off for housewives.</p>
-    <p><b style="color: #FF4081;">(ii) How many hours a day had Mrs. Pearson previously been working?</b><br/>
-    <b>Answer:</b> Nearly twenty-four hours a day, seven days a week, without breaks or holidays.</p>
-    <p><b style="color: #FF4081;">(iii) Why is Doris shocked by her mother's statement?</b><br/>
-    <b>Answer:</b> Because she had always taken her mother's round-the-clock domestic servitude completely for granted.</p>
-    <p><b style="color: #FF4081;">(iv) What term from the labor rights movement does Priestley adapt to household duties?</b><br/>
-    <b>Answer:</b> The 'forty-hour week', satirically demanding equal industrial rights for homemakers.</p>
-  </div>
-
-  <!-- EXTRACT 3 -->
-  <div style="background: rgba(255, 64, 129, 0.05); border-left: 4px solid #FF4081; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #FF80AB; font-weight: bold; font-size: 15px;">EXTRACT 3</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "MRS. PEARSON: It's that Charlie Spence you're going out with, isn't it?<br/>
-      DORIS: Yes. What's wrong with him?<br/>
-      MRS. PEARSON: Nothing, if you don't mind buck-teeth and being half-witted. If I were your age, I'd find somebody who's got some sense and looks like something."
-    </p>
-    <p><b style="color: #FF4081;">(i) With whom is Doris planning an evening date?</b><br/>
-    <b>Answer:</b> Charlie Spence.</p>
-    <p><b style="color: #FF4081;">(ii) How does the transformed Mrs. Pearson brutally describe Charlie Spence?</b><br/>
-    <b>Answer:</b> As 'buck-toothed and half-witted'.</p>
-    <p><b style="color: #FF4081;">(iii) What effect do her mother's caustic remarks have on Doris?</b><br/>
-    <b>Answer:</b> Doris is deeply offended, bursts into hysterical tears, and rushes out of the room.</p>
-    <p><b style="color: #FF4081;">(iv) What truth about Doris's romantic choices is Mrs. Pearson trying to convey?</b><br/>
-    <b>Answer:</b> That Doris is wasting her time on an unimpressive, foolish boy merely out of shallow vanity and convenience.</p>
-  </div>
-
-  <!-- EXTRACT 4 -->
-  <div style="background: rgba(255, 64, 129, 0.05); border-left: 4px solid #FF4081; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #FF80AB; font-weight: bold; font-size: 15px;">EXTRACT 4</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "GEORGE: They don't call me names.<br/>
-      MRS. PEARSON: Oh, yes, they do. You're always there, and they don't want you. They call you Pompey-Ompey Pearson because they think you're so slow and pompous.<br/>
-      GEORGE: Never!"
-    </p>
-    <p><b style="color: #FF4081;">(i) Where do people call George by this derisive nickname?</b><br/>
-    <b>Answer:</b> At his gentlemen's Club.</p>
-    <p><b style="color: #FF4081;">(ii) What exact nickname do the club members give George Pearson?</b><br/>
-    <b>Answer:</b> 'Pompey-Ompey Pearson'.</p>
-    <p><b style="color: #FF4081;">(iii) Why do they call him by that name?</b><br/>
-    <b>Answer:</b> Because they consider him pompous, slow-moving, solemn, and ridiculously self-important.</p>
-    <p><b style="color: #FF4081;">(iv) Who reluctantly confirms this humiliating truth to George?</b><br/>
-    <b>Answer:</b> His own son, Cyril.</p>
-  </div>
-
-  <!-- SECTION B: SHORT ANSWER QUESTIONS -->
-  <h2 style="color: #FF4081; font-weight: bold; border-bottom: 2px solid #FF4081; padding-bottom: 6px; margin-top: 30px;">Section B: Short Answer Questions (3 Marks | 40-50 Words)</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 15px;">
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 4px 0; font-size: 16px;">Q1: Contrast the physical appearance and personality of Mrs. Pearson with Mrs. Fitzgerald.</h3>
-      <p style="margin: 0;"><b>Answer:</b> Mrs. Pearson is a pleasant, plump woman in her forties with a timid, nervous manner and an anxious voice. In sharp contrast, Mrs. Fitzgerald is older, heavier, sinister, and commanding, with a deep Irish voice, smoking cigarettes and exuding fearless self-confidence.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 4px 0; font-size: 16px;">Q2: Where and how did Mrs. Fitzgerald acquire her esoteric occult knowledge?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Mrs. Fitzgerald spent twelve years living in the Orient (Asia), where her husband was posted as a British army quartermaster. During her stay, she learned fortune-telling, card divination, and the ancient Eastern ritual of swapping personalities.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 4px 0; font-size: 16px;">Q3: Why was Mrs. Pearson initially hesitant to stand up to her family?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Mrs. Pearson genuinely loved her family and dreaded unpleasant domestic scenes. She excused their thoughtless demands by assuming they were merely busy, always prioritizing their comfort and happiness over her own dignity, despite feeling deeply miserable inside.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 4px 0; font-size: 16px;">Q4: How did the personality exchange take place between the two women?</h3>
-      <p style="margin: 0;"><b>Answer:</b> The two women sat face to face, holding each other's hands across the table while gazing into each other's eyes. Mrs. Fitzgerald chanted the magical spell <i>'arshtatta dum... arshtatta lam...'</i>, and their spirits quietly swapped physical bodies.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 4px 0; font-size: 16px;">Q5: How did Doris Pearson react when she first entered the living room?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Doris was dumbfounded to see her mother smoking cigarettes, drinking stout, and playing patience. Expecting her yellow silk dress ironed and tea waiting, she was appalled when her mother refused to comply and mocked her date with Charlie Spence.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 4px 0; font-size: 16px;">Q6: Why did Cyril Pearson complain when he arrived home from his office?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Cyril expected immediate tea and his mended clothes prepared. When his mother told him she hadn't bothered to prepare tea, he protested angrily that he had done an exhausting eight-hour workday and felt entitled to be served without question.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 4px 0; font-size: 16px;">Q7: What radical domestic policy did the transformed Mrs. Pearson announce?</h3>
-      <p style="margin: 0;"><b>Answer:</b> She announced that she would adopt the standard industrial forty-hour working week: eight hours a day for five days, with weekends off. If the family wanted her services on Saturday and Sunday, they must ask nicely and treat her with respect.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 4px 0; font-size: 16px;">Q8: How did Mrs. Pearson humiliate her husband George regarding his evening habits?</h3>
-      <p style="margin: 0;"><b>Answer:</b> When George declined tea because he was heading to his Club, she ridiculed his anger at missing a beverage he never wanted. She pointed out that he spent all his evenings at the Club where members secretly mocked him as 'Pompey-Ompey Pearson'.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 4px 0; font-size: 16px;">Q9: What was George Pearson's reaction to learning his club nickname?</h3>
-      <p style="margin: 0;"><b>Answer:</b> George was devastated and incredulous. His pompous pride collapsed when his son Cyril reluctantly confirmed that the club members indeed called him 'Pompey-Ompey Pearson' because he was so slow and self-important, leaving him deeply shaken.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 4px 0; font-size: 16px;">Q10: Why did the real Mrs. Pearson enter in distress and beg to reverse the spell?</h3>
-      <p style="margin: 0;"><b>Answer:</b> In Mrs. Fitzgerald's body, the real Annie Pearson could not endure seeing her husband and children weeping, humiliated, and bewildered. Her compassionate motherly instincts overwhelmed her, and she pleaded with Mrs. Fitzgerald to end the harsh treatment immediately.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 4px 0; font-size: 16px;">Q11: What parting advice did Mrs. Fitzgerald give to Mrs. Pearson after reversing the swap?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Mrs. Fitzgerald strictly warned Annie not to apologize, explain, or become overly soft, as that would undo all the progress. She told her to maintain a firm, resolute expression and voice to ensure the family stayed obedient.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 4px 0; font-size: 16px;">Q12: How does the play conclude, and what does the final scene signify?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Mrs. Pearson announces that the family will stay in for dinner, help cook, and play a game of rummy together. The chastened family eagerly agrees, signifying the successful restoration of mutual respect, domestic balance, and authentic love.</p>
-    </div>
-  </div>
-
-  <!-- SECTION C: LONG ANSWER QUESTIONS -->
-  <h2 style="color: #FF4081; font-weight: bold; border-bottom: 2px solid #FF4081; padding-bottom: 6px; margin-top: 30px;">Section C: Long Answer Questions (5-6 Marks | 120-150 Words)</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 18px; margin-top: 15px;">
-    <!-- LA 1 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(255, 64, 129, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #FF4081; margin: 0 0 8px 0; font-size: 17px;">Q1: 'Mother's Day' is a satirical comedy with a serious sociological message. Discuss how Priestley exposes domestic exploitation.</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #FF4081;">Introduction:</b> In 'Mother's Day', J.B. Priestley utilizes farcical comedy and witty satire to expose the systemic, unacknowledged domestic servitude of suburban British housewives.<br/><br/>
-        <b style="color: #FF4081;">Core Thematic Analysis:</b> The play highlights the glaring injustice in how household labor is treated compared to industrial work. While husband George, daughter Doris, and son Cyril work eight hours a day in offices and demand leisure, mother Annie Pearson works around the clock without holidays, wages, or appreciation. Her family treats home as a hotel and her as an unpaid maid. By having Mrs. Fitzgerald engineer a body swap, Priestley gives Mrs. Pearson the audacity to go on strike, demand a forty-hour week, and refuse to wait on them hand and foot. The resulting chaos exposes the family's utter helplessness when deprived of maternal care.<br/><br/>
-        <b style="color: #FF4081;">Concluding Takeaway:</b> Priestley proves that a mother's affection must be met with reciprocal respect and shared labor, rather than taken for granted as unconditional servitude.
-      </p>
-    </div>
-
-    <!-- LA 2 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(255, 64, 129, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #FF4081; margin: 0 0 8px 0; font-size: 17px;">Q3: Compare and contrast Mrs. Pearson and Mrs. Fitzgerald. How does their friendship illustrate two opposing models of womanhood?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #FF4081;">Introduction:</b> Priestley constructs Mrs. Pearson and Mrs. Fitzgerald as striking character foils to dramatize the contrast between submissive passivity and empowering assertiveness.<br/><br/>
-        <b style="color: #FF4081;">Core Thematic Analysis:</b> Mrs. Pearson represents traditional, self-effacing suburban domesticity. Gentle, anxious, and eager to please, she allows her love for her family to turn her into an exploited doormat. In stark contrast, Mrs. Fitzgerald is an experienced, worldly woman of the East. Bold, deep-voiced, smoking cigarettes and drinking stout, she possesses a radical feminist understanding of power dynamics. She recognizes that Mrs. Pearson's meekness is not kindness, but an enabler of family tyranny. By stepping into Mrs. Pearson's shoes, Mrs. Fitzgerald provides the exact dosage of tough love required to break the cycle of entitlement.<br/><br/>
-        <b style="color: #FF4081;">Concluding Takeaway:</b> The play demonstrates that while tenderness is precious, it must be reinforced with Mrs. Fitzgerald's resolute self-respect to prevent domestic abuse and preserve human dignity.
-      </p>
-    </div>
-
-    <!-- LA 3 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(255, 64, 129, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #FF4081; margin: 0 0 8px 0; font-size: 17px;">Q3: Analyze the psychological impact of the 'shock therapy' on Doris, Cyril, and George. Was such harshness justified?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #FF4081;">Introduction:</b> The radical shock treatment administered by the transformed Mrs. Pearson shatters the complacent selfishness of her family, paving the way for domestic reform.<br/><br/>
-        <b style="color: #FF4081;">Core Thematic Analysis:</b> Doris, Cyril, and George had grown completely blind to their own arrogance. Doris treated her mother like a ladies' maid; Cyril acted like a demanding boarder; and George treated her with dismissive condescension. Gentle pleas had failed for years. The shock of finding their mother drinking stout, refusing to cook or iron, and openly mocking their vanity &mdash; ridiculing Charlie Spence and revealing George's 'Pompey-Ompey' nickname &mdash; forced them into emotional crisis. Though tears flowed and pride was wounded, the harshness was deeply therapeutic: it forced them to experience vulnerability, appreciate her indispensability, and recognize her personhood.<br/><br/>
-        <b style="color: #FF4081;">Concluding Takeaway:</b> The drastic measures were fully justified, as only a seismic psychological shock could dismantle years of ingrained entitlement and re-establish a healthy domestic balance.
-      </p>
-    </div>
-
-    <!-- LA 4 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(255, 64, 129, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #FF4081; margin: 0 0 8px 0; font-size: 17px;">Q4: Discuss the theatrical effectiveness of the body-swap device in 'Mother's Day'. Why did Priestley choose this convention?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #FF4081;">Introduction:</b> The parapsychological body-swap convention is the central dramatic engine of Priestley's play, seamlessly blending farcical comedy with incisive social critique.<br/><br/>
-        <b style="color: #FF4081;">Core Thematic Analysis:</b> In realistic drama, a chronically timid character like Mrs. Pearson could never realistically transform overnight into a formidable matriarch without straining credibility. By introducing the Eastern magic ritual learned by Mrs. Fitzgerald, Priestley preserves psychological consistency while unleashing maximum theatrical disruption. The device generates immense dramatic irony: the audience relishes the spectacle of Mrs. Pearson's familiar gentle frame delivering devastating, witty barbs, while the bewildered family struggles to make sense of the sudden rebellion. Furthermore, it allows the real Mrs. Pearson to witness her family's reform from an objective distance.<br/><br/>
-        <b style="color: #FF4081;">Concluding Takeaway:</b> The body swap elevates what could have been a grim domestic quarrel into an exuberant, thought-provoking theatrical masterpiece that delights and instructs simultaneously.
-      </p>
-    </div>
-
-    <!-- LA 5 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(255, 64, 129, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #FF4081; margin: 0 0 8px 0; font-size: 17px;">Q5: What are the underlying feminist themes in 'Mother's Day'? How relevant is the play in modern contemporary society?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #FF4081;">Introduction:</b> Though written in the mid-twentieth century, 'Mother's Day' presents progressive feminist themes on unpaid domestic labor, emotional equality, and personal self-respect that remain intensely relevant today.<br/><br/>
-        <b style="color: #FF4081;">Core Thematic Analysis:</b> The play directly addresses the 'second shift' and the invisible economy of domestic housework. Long before modern sociological terms existed, Priestley framed a homemaker's work as real labor deserving equal working hours, designated rest, and mutual collaboration. In contemporary society, where women often juggle professional careers alongside domestic duties, the expectation for mothers to remain selfless, unpaid caregivers persists. The play's message &mdash; that love should never mean self-erasure, and that domestic harmony requires the active participation of all family members &mdash; serves as a timeless, urgent reminder for modern households.<br/><br/>
-        <b style="color: #FF4081;">Concluding Takeaway:</b> 'Mother's Day' remains a universally resonant play, championing maternal dignity, shared domestic responsibility, and the fundamental right of every woman to be respected in her own home.
-      </p>
-    </div>
-  </div>
-
-  <!-- SECTION D: NCERT OFFICIAL TEXTBOOK EXERCISE SOLUTIONS -->
-  <h2 style="color: #FF4081; font-weight: bold; border-bottom: 2px solid #FF4081; padding-bottom: 6px; margin-top: 30px;">Section D: NCERT Official Textbook Exercise Solutions (Reading with Insight)</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 15px;">
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 6px 0; font-size: 16px;">Q1: This play, written in the 1950s, is a humorous and satirical depiction of the status of the mother in the family. What are the issues it raises?</h3>
-      <p style="margin: 0;"><b>Answer:</b> The play raises fundamental issues regarding the status, dignity, and rights of a mother in a patriarchal family. It highlights how a mother's endless, unpaid domestic labor &mdash; cooking, cleaning, mending, and waiting on family members &mdash; is taken completely for granted. While husbands and working children demand fixed eight-hour working days and weekends off, the mother is expected to work twenty-four hours a day, seven days a week, without wages, appreciation, or leisure. Furthermore, it addresses the psychological issue of submissiveness: excessive self-sacrifice by mothers often spoils family members, turning them into selfish, demanding tyrants who lack basic respect for the person who sustains the home.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 6px 0; font-size: 16px;">Q2: Do you think it caricatures these issues or do you think that the problems it raises are genuine? How does the play resolve the issues? Do you agree with the resolution?</h3>
-      <p style="margin: 0;"><b>Answer:</b> While the play uses farcical comedy and dramatic exaggeration (caricature) &mdash; such as the occult body-swap and Mrs. Pearson smoking stout in the parlor &mdash; the core problems it raises are profoundly genuine and universally recognizable. In countless homes, mothers are treated like domestic servants rather than equal human partners. The play resolves this crisis through shock therapy: Mrs. Fitzgerald temporarily takes over Mrs. Pearson's persona, treating the family with cold indifference and blunt truth until their arrogant entitlement collapses. Once restored, Mrs. Pearson maintains firm boundaries, establishing that the family must help prepare meals and spend quality time together playing rummy. This resolution is satisfying and realistic: it does not break the family apart, but re-establishes domestic harmony founded on reciprocal respect.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 6px 0; font-size: 16px;">Q3: If you were to write about these issues today, what would be some of the incidents, writing style and comedy you would use?</h3>
-      <p style="margin: 0;"><b>Answer:</b> In a modern adaptation, the play would reflect contemporary realities: a working mother who works a demanding corporate job yet returns home to a 'second shift' of endless cooking and housework, while her husband and teenage children are glued to smartphones, video games, and social media. The comedy could feature modern digital absurdities &mdash; children ordering their mother to bring food while live-streaming, or demanding she iron designer clothes for Instagram photos. The dramatic twist could involve the mother going on a 'digital and domestic strike', changing the home Wi-Fi password, refusing to clean, and broadcasting their domestic incompetence online. The ultimate resolution would remain unchanged: collaborative chores, shared respect, and genuine screen-free family engagement.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #FF4081; margin: 0 0 6px 0; font-size: 16px;">Q4: Is drama a good medium for conveying a social message? Discuss.</h3>
-      <p style="margin: 0;"><b>Answer:</b> Drama is an extraordinarily powerful medium for conveying social messages because it presents human conflicts dynamically through living dialogue, physical action, and immediate emotional interaction. Unlike dry lectures or didactic essays, drama engages the audience's empathy and sense of humor simultaneously. In 'Mother's Day', Priestley uses comedy and sharp wit as sugar-coating for a potent social critique: while laughing at George's pompous vanity or Doris's tantrums, audience members involuntarily recognize their own domestic thoughtlessness. The visceral spectacle of seeing a mother pushed to rebellion forces viewers to examine their own households, making theatrical performance one of the most effective instruments of social consciousness and ethical reform.</p>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 3: INTERACTIVE MCQS                           */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngS3Mcqs = [
-  {
-    "id": "c11-eng-s3-m1",
-    "question": "What is Mrs. Annie Pearson's natural personality at the beginning of the play?",
-    "options": [
-      "A):   Pleasant, timid, worried, and overly eager to please",
-      "B):   Stern, domineering, aggressive, and bad-tempered",
-      "C):   Ambitious, cynical, wealthy, and aristocratic",
-      "D):   Careless, absent-minded, unloving, and detached"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Annie Pearson is described as a pleasant, plump woman in her forties who is timid, anxious, and eager to please."
+import { ChapterContent } from "../types";
+
+export const c11EngS3: ChapterContent = {
+  "id": "c11-eng-s3",
+  "number": 3,
+  "title": "Mother's Day",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 64, 129, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF4081; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF4081; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC1D6; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC1D6; font-weight: 700; }\n  .hl { color: #FF4081; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF4081; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF4081; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 64, 129, 0.10); border: 1.5px dashed #FF4081; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF4081; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 64, 129, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 64, 129, 0.18); border: 1px solid #FF4081; color: #FFC1D6; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 64, 129, 0.2); color: #FFC1D6; }\n  .q-card .q-text, .q-card .sub-q { color: #FF4081 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 64, 129, 0.35) !important; } .q-card .q-title { color: #FF4081 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC1D6 !important; } .q-card .sol-box { border-left-color: #FF4081 !important; } .q-card .ext { background: rgba(255, 64, 129, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Title</td><td>Mother’s Day</td></tr><tr><td style=\"white-space:nowrap\">Playwright</td><td>J.B. Priestley (1894–1984)</td></tr><tr><td style=\"white-space:nowrap\">Book</td><td>Snapshots (Supplementary Reader)</td></tr><tr><td style=\"white-space:nowrap\">Genre</td><td>One-act comedy with a social message</td></tr><tr><td style=\"white-space:nowrap\">Scene</td><td>The living room of the Pearsons, in a London suburb</td></tr><tr><td style=\"white-space:nowrap\">Characters</td><td>Mrs. Pearson, Mrs. Fitzgerald, George, Doris, Cyril</td></tr><tr><td style=\"white-space:nowrap\">Time</td><td>One afternoon, in the 1950s</td></tr><tr><td style=\"white-space:nowrap\">Central idea</td><td>A mother is not a servant; she must be respected and helped</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Key Ideas at a Glance</div><div class=\"sol-step\"><div class=\"sec\">(a) Genre and form</div><div class=\"rev\">It is a <b>one-act play</b>. It is a <b>comedy</b> and a <b>satire</b>: it makes us laugh at the faults of a family and of society.</div><div class=\"sec\">(b) Central conflict</div><div class=\"rev\">A loving mother works all day for a selfish family. They give orders and never thank her. Should she go on, or <b>stand up for herself</b>?</div><div class=\"sec\">(c) The magic</div><div class=\"rev\">Her neighbour, Mrs. Fitzgerald, knows an old spell of the East. The two women <b>exchange personalities</b> for a short time.</div><div class=\"sec\">(d) Key symbols</div><div class=\"rev\">The <b>cigarette and stout</b> (refusal to be a servant), the <b>yellow silk dress</b> (Doris’s vanity), “<b>Pompey-Ompey</b>” (George’s false pride) and the <b>game of rummy</b> (a family that is together again).</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. About the Playwright</div><div class=\"sol-step\"><div class=\"rev\"><b>John Boynton Priestley</b> (1894–1984) was an English novelist, playwright and broadcaster. He was born in <b>Bradford</b>, Yorkshire. He fought in the First World War and studied at <b>Cambridge</b>.</div><div class=\"rev\">His novel <i>The Good Companions</i> (1929) made him famous. His best-known plays are <i>Dangerous Corner</i>, <i>Time and the Conways</i> and <b><i>An Inspector Calls</i></b>.</div><div class=\"rev\">He cared for justice and equality. In this play he speaks for <b>housewives</b>, whose work is never counted and seldom thanked.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. The Meaning of the Title</div><div class=\"sol-step\"><div class=\"rev\">Mother’s Day is a special day on which people give gifts and thanks to their mothers. In this play there are no gifts. But it becomes <b>the mother’s day</b> in another sense: for the first time her wishes are heard and obeyed. The title is <b>ironic</b> at first and <b>true</b> at the end.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Themes Explained</div><div class=\"sol-step\"><div class=\"sec\">(i) The unpaid work of a mother</div><div class=\"rev\">Her husband and children work eight hours a day, five days a week. She works <b>all day, every day</b>, without wages, holidays or thanks.</div><div class=\"sec\">(ii) Too much softness spoils</div><div class=\"rev\">Mrs. Pearson’s great love has made her family selfish. <b>Love without self-respect</b> is taken for granted.</div><div class=\"sec\">(iii) Equal rights at home</div><div class=\"rev\">She demands a <b>forty-hour week</b> and free weekends, just like other workers. The idea sounds funny, but it is fair.</div><div class=\"sec\">(iv) False pride</div><div class=\"rev\">George thinks that he is admired at his club. In fact, people <b>laugh</b> at him. A man who neglects his home for the praise of others may lose both.</div><div class=\"sec\">(v) A happy family needs sharing</div><div class=\"rev\">The play ends with everyone helping and playing together. <b>Respect and shared work</b> make a home happy.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Summary of the Play</div><div class=\"sol-step\"><div class=\"sec\">(a) The two neighbours</div><div class=\"rev\"><b>Mrs. Annie Pearson</b>, a pleasant but worried woman in her forties, is having her fortune told by <b>Mrs. Fitzgerald</b>, who is older, heavier and strong-minded, smokes and speaks in a deep Irish voice. She spent twelve years in the East, where her husband was in the army.</div><div class=\"rev\">Mrs. Fitzgerald tells her to become the <b>boss</b> in her own house. Her husband goes out every night, and her children only give orders. Mrs. Pearson is too fond of them and afraid of unpleasantness.</div><div class=\"sec\">(b) The exchange</div><div class=\"rev\">Mrs. Fitzgerald offers to do it for her. They hold hands and look into each other’s eyes, and she says the words <b>“Arshtatta dum...”</b>. Their personalities change places. The bold spirit is now in Mrs. Pearson’s body. The real Mrs. Pearson, in the other body, is frightened and goes next door.</div><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 206\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"206\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#FF4081\" text-anchor=\"middle\" font-weight=\"700\">The exchange of personalities</text><rect x=\"12\" y=\"40\" width=\"132\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#FFC1D6\" stroke-width=\"1.6\"/><text x=\"78\" y=\"61\" font-size=\"11.5\" fill=\"#FFC1D6\" text-anchor=\"middle\" font-weight=\"700\">Mrs. Pearson</text><text x=\"78\" y=\"78\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">gentle and timid</text><rect x=\"176\" y=\"40\" width=\"132\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#80DEEA\" stroke-width=\"1.6\"/><text x=\"242\" y=\"61\" font-size=\"11.5\" fill=\"#80DEEA\" text-anchor=\"middle\" font-weight=\"700\">Mrs. Fitzgerald</text><text x=\"242\" y=\"78\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">bold and firm</text><path d=\"M78 94 L242 140\" stroke=\"#FFC1D6\" stroke-width=\"1.8\"/><path d=\"M242 94 L78 140\" stroke=\"#80DEEA\" stroke-width=\"1.8\"/><rect x=\"12\" y=\"142\" width=\"132\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#80DEEA\" stroke-width=\"1.6\"/><text x=\"78\" y=\"163\" font-size=\"11.5\" fill=\"#80DEEA\" text-anchor=\"middle\" font-weight=\"700\">Mrs. Pearson’s body</text><text x=\"78\" y=\"180\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">bold spirit inside</text><rect x=\"176\" y=\"142\" width=\"132\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#FFC1D6\" stroke-width=\"1.6\"/><text x=\"242\" y=\"163\" font-size=\"11.5\" fill=\"#FFC1D6\" text-anchor=\"middle\" font-weight=\"700\">Mrs. Fitzgerald’s body</text><text x=\"242\" y=\"180\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">gentle spirit inside</text></svg></div><div class=\"diagram-caption\">The bold spirit in the mother’s body teaches the family a lesson.</div></div><div class=\"sec\">(c) Doris</div><div class=\"rev\"><b>Doris</b>, a pretty girl just over twenty, comes in and asks for her <b>yellow silk</b> dress to be ironed. She is shocked to see her mother smoking and playing cards. There is no tea, and the dress is not ready. Her mother makes fun of her boyfriend <b>Charlie Spence</b>, calling him “buck-toothed and half-witted”. Doris runs out in tears.</div><div class=\"sec\">(d) Cyril</div><div class=\"rev\"><b>Cyril</b> asks for his tea and his clothes. He is told that there is no tea and that his mother does not mean to mend his things. When he says that he has done <b>eight hours’ work</b>, she says that she has done the same, and that from now on she too will have a <b>forty-hour week</b>, with Saturday and Sunday free. She drinks <b>stout</b>. The children think that she has hit her head.</div><div class=\"sec\">(e) George</div><div class=\"rev\"><b>George Pearson</b>, about fifty, heavy and pompous, comes in and finds Doris crying. He does not want tea, because he is going to the <b>club</b>, yet he is annoyed that there is none. He does not like his wife drinking stout. She tells him that at the club they laugh at him and call him “<b>Pompey-Ompey Pearson</b>”. Cyril admits that it is true. George is deeply hurt.</div><div class=\"sec\">(f) The return</div><div class=\"rev\">The real Mrs. Pearson comes in, in Mrs. Fitzgerald’s body. She cannot bear to see her family unhappy and asks to change back. They hold hands again, and each returns to her own body. Mrs. Fitzgerald warns her not to be <b>soft</b>: no apologies and no explanations, or all the good will be undone.</div><div class=\"sec\">(g) The new order</div><div class=\"rev\">The family comes in, now timid. Mrs. Pearson smiles, but speaks firmly. She wants them to <b>stay at home</b> that evening and have a <b>game of rummy</b>. The children will get the <b>supper</b> ready while she has a talk with George. They all agree. Mrs. Fitzgerald leaves, satisfied.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Character Sketches</div><div class=\"sol-step\"><div class=\"sec\">1. Mrs. Pearson</div><div class=\"pt\"><span class=\"lbl\">Loving and self-sacrificing:</span> She does everything for her family and never complains.</div><div class=\"pt\"><span class=\"lbl\">Timid:</span> She is nervous, easily confused and afraid of hurting others.</div><div class=\"pt\"><span class=\"lbl\">Changed at the end:</span> She remains kind but learns to be firm.</div><div class=\"sec\">2. Mrs. Fitzgerald</div><div class=\"pt\"><span class=\"lbl\">Bold and strong-willed:</span> She smokes, drinks stout and speaks plainly.</div><div class=\"pt\"><span class=\"lbl\">Wise friend:</span> She sees the problem clearly and cures it with courage and humour.</div><div class=\"pt\"><span class=\"lbl\">Experienced:</span> She learnt fortune-telling and magic in the East.</div><div class=\"sec\">3. George Pearson</div><div class=\"pt\"><span class=\"lbl\">Pompous:</span> He is slow, solemn and proud, and expects to be served.</div><div class=\"pt\"><span class=\"lbl\">Neglectful:</span> He spends his evenings at the club and leaves his wife alone.</div><div class=\"pt\"><span class=\"lbl\">Humbled:</span> The nickname breaks his pride.</div><div class=\"sec\">4. Doris Pearson</div><div class=\"pt\"><span class=\"lbl\">Spoilt and vain:</span> She thinks only of her dress and her boyfriend, and orders her mother about.</div><div class=\"pt\"><span class=\"lbl\">Weak inside:</span> A few sharp words make her cry.</div><div class=\"sec\">5. Cyril Pearson</div><div class=\"pt\"><span class=\"lbl\">Demanding:</span> He treats his home like a hotel.</div><div class=\"pt\"><span class=\"lbl\">Unfair:</span> He thinks that only his own work is work. But he is honest when his father asks about the nickname.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Mrs. Pearson and Mrs. Fitzgerald Compared</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Mrs. Pearson</th><th>Mrs. Fitzgerald</th></tr><tr><td style=\"white-space:nowrap\">Age</td><td>In her forties</td><td>Older</td></tr><tr><td style=\"white-space:nowrap\">Looks</td><td>Pleasant, worried</td><td>Heavy, strong</td></tr><tr><td style=\"white-space:nowrap\">Voice</td><td>Light, flurried</td><td>Deep, Irish</td></tr><tr><td style=\"white-space:nowrap\">Nature</td><td>Gentle, timid</td><td>Bold, firm</td></tr><tr><td style=\"white-space:nowrap\">Belief</td><td>Love means serving</td><td>Love needs respect</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. Before and After</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Before</th><th>After</th></tr><tr><td style=\"white-space:nowrap\">Mother</td><td>Orders are given to her</td><td>Her wishes are respected</td></tr><tr><td style=\"white-space:nowrap\">Work</td><td>She does everything</td><td>All share the work</td></tr><tr><td style=\"white-space:nowrap\">Evenings</td><td>She is left alone</td><td>Family plays rummy</td></tr><tr><td style=\"white-space:nowrap\">George</td><td>Proud, goes to the club</td><td>Humble, stays at home</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Dramatic Devices</div><div class=\"sol-step\"><div class=\"sec\">Exchange of personalities</div><div class=\"rev\">It is the main device. It makes the impossible possible: a timid mother can say what she has never dared to say.</div><div class=\"sec\">Dramatic irony</div><div class=\"rev\">The audience knows who is really speaking. The family does not, and thinks that mother has gone mad or has <b>hit her head</b>. This causes laughter.</div><div class=\"sec\">Satire and farce</div><div class=\"rev\">The sight of a respectable mother smoking, drinking and insulting Charlie is funny. Under the fun there is sharp criticism.</div><div class=\"sec\">Contrast (foil)</div><div class=\"rev\" style=\"text-align:left!important\">Timid Mrs. Pearson is set against bold Mrs. Fitzgerald.</div><div class=\"sec\">Reversal</div><div class=\"rev\">The one who always obeyed now gives orders, and those who gave orders have to obey.</div><div class=\"sec\">Symbolic ending</div><div class=\"rev\">The <b>game of rummy</b> and the shared supper show that the family has become one again.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Critical Notes</div><div class=\"sol-step\"><div class=\"sec\">(a) Is the treatment too harsh?</div><div class=\"rev\">The words used for Charlie and George are cruel. But soft words had failed for years. The shock is like a bitter medicine.</div><div class=\"sec\">(b) Why is the magic needed?</div><div class=\"rev\">Mrs. Pearson could never have done it herself. Without the spell the play would be either unreal or sad. With it, the play is both <b>funny and possible</b> on the stage.</div><div class=\"sec\">(c) Who is to blame?</div><div class=\"rev\">The family is selfish, but Mrs. Pearson too is a little to blame, because she let them become so. The play tells mothers as well as families to <b>change</b>.</div><div class=\"sec\">(d) Is it still true today?</div><div class=\"rev\">In many homes women work in offices and also do all the housework. So the message of the play is fresh even now.</div><div class=\"sec\">(e) Language</div><div class=\"rev\">The dialogues are short, natural and lively. Mrs. Fitzgerald’s dropped letters (“an’”, “’em”) show her way of speaking.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Key Lines Explained</div><div class=\"sol-step\"><div class=\"sec\">“treating ’em like dirt”</div><div class=\"rev\">Mrs. Fitzgerald’s plain words describe how the family behaves. They open Mrs. Pearson’s eyes.</div><div class=\"sec\">“The forty-hour week for all. And weekends off.”</div><div class=\"rev\">It is the language of workers’ unions. When a mother uses it, we laugh and then see that it is <b>just</b>.</div><div class=\"sec\">“They call you Pompey-Ompey Pearson”</div><div class=\"rev\">The comic name destroys George’s false idea of himself. He learns that real respect must be earned at home.</div><div class=\"sec\">The warning not to be soft</div><div class=\"rev\">A habit returns easily. Mrs. Pearson must be firm in voice and face, or the lesson will be forgotten.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 12. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">stout</td><td>a strong dark beer</td></tr><tr><td style=\"white-space:nowrap\">Cockney</td><td>the way of speaking of East London people</td></tr><tr><td style=\"white-space:nowrap\">flurried</td><td>nervous and confused</td></tr><tr><td style=\"white-space:nowrap\">sinister</td><td>seeming evil or dangerous</td></tr><tr><td style=\"white-space:nowrap\">pompous</td><td>full of self-importance</td></tr><tr><td style=\"white-space:nowrap\">incantation</td><td>magic words</td></tr><tr><td style=\"white-space:nowrap\">patience</td><td>a card game for one player</td></tr><tr><td style=\"white-space:nowrap\">rummy</td><td>a card game for two or more players</td></tr><tr><td style=\"white-space:nowrap\">half-witted</td><td>foolish</td></tr><tr><td style=\"white-space:nowrap\">indignant</td><td>angry at something unfair</td></tr><tr><td style=\"white-space:nowrap\">apologetic</td><td>saying or showing that one is sorry</td></tr><tr><td style=\"white-space:nowrap\">soft-soap</td><td>to speak too sweetly to please someone</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 13. Play Milestones</div><div class=\"sol-step\"><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 356\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"356\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#FF4081\" text-anchor=\"middle\" font-weight=\"700\">Mother’s Day</text><text x=\"160\" y=\"38\" font-size=\"11\" fill=\"#CBD5E1\" text-anchor=\"middle\">How the family learns its lesson</text><rect x=\"14\" y=\"50\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"70\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Mrs. Fitzgerald advises;</text><text x=\"160\" y=\"86\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">the two exchange personalities</text><line x1=\"160\" y1=\"98\" x2=\"160\" y2=\"105\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 111 L164 104 L156 104 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"112\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"132\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Doris: no tea, no ironed dress;</text><text x=\"160\" y=\"148\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">she cries</text><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"167\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 173 L164 166 L156 166 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"174\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"194\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Cyril: the forty-hour week</text><text x=\"160\" y=\"210\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">is announced</text><line x1=\"160\" y1=\"222\" x2=\"160\" y2=\"229\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 235 L164 228 L156 228 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"236\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"256\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">George: “Pompey-Ompey Pearson”;</text><text x=\"160\" y=\"272\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">his pride is broken</text><line x1=\"160\" y1=\"284\" x2=\"160\" y2=\"291\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 297 L164 290 L156 290 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"298\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"318\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">They change back; family stays home</text><text x=\"160\" y=\"334\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">for supper and rummy</text></svg></div><div class=\"diagram-caption\">The play in five steps</div></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c11-eng-s3-ext": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 64, 129, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF4081; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF4081; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC1D6; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC1D6; font-weight: 700; }\n  .hl { color: #FF4081; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF4081; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF4081; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 64, 129, 0.10); border: 1.5px dashed #FF4081; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF4081; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 64, 129, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 64, 129, 0.18); border: 1px solid #FF4081; color: #FFC1D6; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 64, 129, 0.2); color: #FFC1D6; }\n  .q-card .q-text, .q-card .sub-q { color: #FF4081 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 64, 129, 0.35) !important; } .q-card .q-title { color: #FF4081 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC1D6 !important; } .q-card .sol-box { border-left-color: #FF4081 !important; } .q-card .ext { background: rgba(255, 64, 129, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Extract-Based Questions (1 Mark Each)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 1</div>\n    <div class=\"ext\">“MRS. FITZGERALD: Husbands, sons, daughters ought to be taking notice of wives an’ mothers, not giving ‘em orders an’ treating ‘em like dirt. An’ don’t tell me you don’t mind, because I know you do.<br>MRS. PEARSON: I suppose I do — in a way — but I’m so fond of them, and you see, it’s so difficult —“</div>\n    <div class=\"sub-q\">Q1 (i): What complaint does Mrs. Fitzgerald voice regarding husbands and children?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">They give orders to wives and mothers and treat them like dirt.</div></div></div>\n    <div class=\"sub-q\">Q1 (ii): Why does Mrs. Pearson find it difficult to confront her family?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">She is very fond of them. She is also timid and does not like unpleasantness.</div></div></div>\n    <div class=\"sub-q\">Q1 (iii): What role does Mrs. Fitzgerald assume in Mrs. Pearson’s life?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">She is a frank friend and adviser who wants Mrs. Pearson to stand up for herself.</div></div></div>\n    <div class=\"sub-q\">Q1 (iv): What underlying societal problem does this dialogue expose?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Mothers and housewives are not respected, and their work is taken for granted.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 2</div>\n    <div class=\"ext\">“DORIS: Did you say you might go off for the week-end?<br>MRS. PEARSON: Yes, I said might. I don’t know yet. But you’ve got to understand, all of you, that I’m joining the movement.<br>DORIS: What movement?<br>MRS. PEARSON: The forty-hour week for all. And weekends off.”</div>\n    <div class=\"sub-q\">Q2 (i): What ‘movement’ does Mrs. Pearson claim to be joining?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The movement for a forty-hour week with weekends off.</div></div></div>\n    <div class=\"sub-q\">Q2 (ii): How many hours a day had Mrs. Pearson previously been working?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">Almost all day, seven days a week, without any rest or holiday.</div></div></div>\n    <div class=\"sub-q\">Q2 (iii): Why is Doris shocked by her mother’s statement?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">She had always taken it for granted that her mother would do all the work.</div></div></div>\n    <div class=\"sub-q\">Q2 (iv): What term from the labour rights movement does Priestley adapt to household duties?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The <b>‘forty-hour week’</b>.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 3</div>\n    <div class=\"ext\">“MRS. PEARSON: It’s that Charlie Spence you’re going out with, isn’t it?<br>DORIS: Yes. What’s wrong with him?<br>MRS. PEARSON: Nothing, if you don’t mind buck-teeth and being half-witted. If I were your age, I’d find somebody who’s got some sense and looks like something.”</div>\n    <div class=\"sub-q\">Q3 (i): With whom is Doris planning an evening date?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">With <b>Charlie Spence</b>.</div></div></div>\n    <div class=\"sub-q\">Q3 (ii): How does the transformed Mrs. Pearson brutally describe Charlie Spence?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">She says that he has buck teeth and is half-witted.</div></div></div>\n    <div class=\"sub-q\">Q3 (iii): What effect do her mother’s caustic remarks have on Doris?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">She is hurt and runs out of the room in tears.</div></div></div>\n    <div class=\"sub-q\">Q3 (iv): What truth about Doris’s romantic choices is Mrs. Pearson trying to convey?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">That he is foolish and unattractive, and that Doris should find somebody better.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 4</div>\n    <div class=\"ext\">“GEORGE: They don’t call me names.<br>MRS. PEARSON: Oh, yes, they do. You’re always there, and they don’t want you. They call you Pompey-Ompey Pearson because they think you’re so slow and pompous.<br>GEORGE: Never!”</div>\n    <div class=\"sub-q\">Q4 (i): Where do people call George by this derisive nickname?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">At his <b>club</b>.</div></div></div>\n    <div class=\"sub-q\">Q4 (ii): What exact nickname do the club members give George Pearson?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>Pompey-Ompey Pearson</b>.</div></div></div>\n    <div class=\"sub-q\">Q4 (iii): Why do they call him by that name?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">They think that he is slow and pompous.</div></div></div>\n    <div class=\"sub-q\">Q4 (iv): Who reluctantly confirms this humiliating truth to George?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">His son, <b>Cyril</b>.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-s3-short": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 64, 129, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF4081; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF4081; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC1D6; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC1D6; font-weight: 700; }\n  .hl { color: #FF4081; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF4081; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF4081; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 64, 129, 0.10); border: 1.5px dashed #FF4081; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF4081; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 64, 129, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 64, 129, 0.18); border: 1px solid #FF4081; color: #FFC1D6; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 64, 129, 0.2); color: #FFC1D6; }\n  .q-card .q-text, .q-card .sub-q { color: #FF4081 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 64, 129, 0.35) !important; } .q-card .q-title { color: #FF4081 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC1D6 !important; } .q-card .sol-box { border-left-color: #FF4081 !important; } .q-card .ext { background: rgba(255, 64, 129, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Short Answer Questions (3 Marks, 40–50 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Contrast the physical appearance and personality of Mrs. Pearson with Mrs. Fitzgerald.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Mrs. Pearson</b> is a pleasant but worried-looking woman in her forties. She is gentle, timid and speaks in a flurried way. <b>Mrs. Fitzgerald</b> is older, heavier and a strong personality. She smokes, has a deep Irish voice and speaks boldly. They are opposite in looks and nature.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Where and how did Mrs. Fitzgerald acquire her esoteric occult knowledge?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Mrs. Fitzgerald spent <b>twelve years in the East</b>, where her husband was posted in the army as a quartermaster. There she learnt many strange things from the people, such as telling fortunes and the old spell for <b>exchanging personalities</b> with another person.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Why was Mrs. Pearson initially hesitant to stand up to her family?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Mrs. Pearson was <b>very fond</b> of her husband and children. She was also timid and did not like quarrels. She felt that they were thoughtless but not bad. She put their happiness before her own, though she was lonely and unhappy at heart.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">How did the personality exchange take place between the two women?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The two women sat facing each other and <b>held hands</b> across the table. They looked into each other’s eyes. Mrs. Fitzgerald spoke the magic words, “Arshtatta dum, arshtatta lam...”. Soon their personalities changed places, and each woman found herself in the other’s body.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">How did Doris Pearson react when she first entered the living room?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Doris wanted her <b>yellow silk dress</b> ironed and her tea made. She was shocked to see her mother smoking and playing cards. She was told that there was no tea and that she could iron the dress herself. When her boyfriend was insulted, she ran out crying.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q6.</div>\n    <div class=\"q-text\">Why did Cyril Pearson complain when he arrived home from his office?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Cyril expected his <b>tea</b> and his mended <b>clothes</b> to be ready. His mother told him that she had not bothered to do these things. He complained that he had done eight hours’ hard work, and felt that she ought to look after him.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q7.</div>\n    <div class=\"q-text\">What radical domestic policy did the transformed Mrs. Pearson announce?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">She announced that she would work only <b>forty hours a week</b>, eight hours a day for five days, like the others. She would have Saturday and Sunday free. If they wanted her to do anything on these days, they must ask very nicely.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q8.</div>\n    <div class=\"q-text\">How did Mrs. Pearson humiliate her husband George regarding his evening habits?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">George said he did not want tea, as he was going to the club. Yet he was angry that there was none. She laughed at this. She also told him that at the club people made fun of him and called him “<b>Pompey-Ompey Pearson</b>”.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q9.</div>\n    <div class=\"q-text\">What was George Pearson’s reaction to learning his club nickname?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">George could not believe it and was <b>deeply hurt</b>. He asked Cyril, who admitted that it was true. George had thought that everybody at the club respected him. Now his pride was broken, and he looked crushed and walked out of the room.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q10.</div>\n    <div class=\"q-text\">Why did the real Mrs. Pearson enter in distress and beg to reverse the spell?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">She was in Mrs. Fitzgerald’s body and saw that her husband and children were unhappy, confused and in tears. Her <b>loving heart</b> could not bear it. She thought that they had been punished enough. So she begged Mrs. Fitzgerald to change back at once.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q11.</div>\n    <div class=\"q-text\">What parting advice did Mrs. Fitzgerald give to Mrs. Pearson after reversing the swap?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Mrs. Fitzgerald told her not to be <b>soft</b> with them. She must not apologise or explain anything. She should look firm and speak firmly, for if she went back to her old ways, all the good that had been done would be lost.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q12.</div>\n    <div class=\"q-text\">How does the play conclude, and what does the final scene signify?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">At the end Mrs. Pearson asks the family to <b>stay at home</b>. They will play rummy, and the children will prepare supper while she talks to George. They gladly agree. The scene shows that respect and love have returned and that the family is happy together.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-s3-long": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 64, 129, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF4081; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF4081; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC1D6; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC1D6; font-weight: 700; }\n  .hl { color: #FF4081; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF4081; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF4081; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 64, 129, 0.10); border: 1.5px dashed #FF4081; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF4081; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 64, 129, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 64, 129, 0.18); border: 1px solid #FF4081; color: #FFC1D6; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 64, 129, 0.2); color: #FFC1D6; }\n  .q-card .q-text, .q-card .sub-q { color: #FF4081 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 64, 129, 0.35) !important; } .q-card .q-title { color: #FF4081 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC1D6 !important; } .q-card .sol-box { border-left-color: #FF4081 !important; } .q-card .ext { background: rgba(255, 64, 129, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Long Answer Questions (5–6 Marks, 120–150 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">‘Mother’s Day’ is a satirical comedy with a serious sociological message. Discuss how Priestley exposes domestic exploitation.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> <i>Mother’s Day</i> makes us laugh, but it also shows how badly a mother may be treated in her own home.</div><div class=\"pt\"><b>Her endless work:</b> Mrs. Pearson cooks, irons, mends and serves from morning till night. She has no wages, no holidays and no thanks.</div><div class=\"pt\"><b>The family’s selfishness:</b> Doris orders her to iron a dress, Cyril asks for tea and clothes, and George leaves her alone every evening for his club.</div><div class=\"pt\"><b>Comic treatment:</b> Through magic, bold Mrs. Fitzgerald enters her body. The mother smokes, drinks stout and refuses to work.</div><div class=\"pt\"><b>The serious demand:</b> She asks for a forty-hour week and free weekends. It sounds funny, but it is just.</div><div class=\"rev\"><b>Conclusion:</b> Priestley exposes the exploitation of mothers with satire and wit. He tells us that a mother’s love should be met with respect, help and gratitude.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Compare and contrast Mrs. Pearson and Mrs. Fitzgerald. How does their friendship illustrate two opposing models of womanhood?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Mrs. Pearson and Mrs. Fitzgerald are neighbours and friends, but they are opposite in character.</div><div class=\"pt\"><b>Mrs. Pearson:</b> She is gentle, loving and timid. She thinks that serving the family is her duty and bears everything in silence. Her softness has spoilt her husband and children.</div><div class=\"pt\"><b>Mrs. Fitzgerald:</b> She is bold, strong and outspoken. She smokes and drinks stout. She believes that wives and mothers must be respected and must be the masters of their own homes.</div><div class=\"pt\"><b>Their friendship:</b> Mrs. Fitzgerald feels for her friend and offers to set things right. Mrs. Pearson, in turn, brings love and forgiveness.</div><div class=\"rev\"><b>Conclusion:</b> They show two models of womanhood, one that only gives and one that demands respect. The play suggests that the best way lies between them: a woman should be loving and also firm.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Analyse the psychological impact of the ‘shock therapy’ on Doris, Cyril, and George. Was such harshness justified?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The changed Mrs. Pearson gives a severe shock to each member of the family.</div><div class=\"pt\"><b>Doris:</b> She gets no tea and no ironed dress, and her boyfriend is called half-witted. She cries and begins to see that her mother is not a servant.</div><div class=\"pt\"><b>Cyril:</b> He hears about the forty-hour week. He understands that his mother’s work is also work.</div><div class=\"pt\"><b>George:</b> He learns that he is laughed at as Pompey-Ompey Pearson. His false pride breaks, and he stays at home.</div><div class=\"pt\"><b>Was it justified?</b> The words were cruel. But gentle ways had failed for years, and nothing else would have opened their eyes.</div><div class=\"rev\"><b>Conclusion:</b> The harshness was like a bitter medicine. It did not last long, and it came from a good motive. At the end the family became kinder and happier. So it was justified.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">Discuss the theatrical effectiveness of the body-swap device in ‘Mother’s Day’. Why did Priestley choose this convention?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The exchange of personalities is the most important device in the play.</div><div class=\"pt\"><b>It makes the change possible:</b> Mrs. Pearson is too timid to fight. Through the spell, bold Mrs. Fitzgerald does it for her. So the sudden change in the mother is explained.</div><div class=\"pt\"><b>It creates comedy:</b> The family thinks that mother has gone mad or hit her head. The audience knows the truth. This dramatic irony causes much laughter.</div><div class=\"pt\"><b>It allows plain speaking:</b> The mother can say harsh truths to Doris, Cyril and George which she would never say herself.</div><div class=\"pt\"><b>It teaches the mother too:</b> She sees how firmness works, and learns to be firm.</div><div class=\"rev\"><b>Conclusion:</b> Priestley chose this device because it joins fun with a serious message. Without it the play might be a sad family quarrel. With it, it is lively and memorable.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">What are the underlying feminist themes in ‘Mother’s Day’? How relevant is the play in modern contemporary society?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> <i>Mother’s Day</i> was written in the 1950s, but its ideas about women are modern.</div><div class=\"pt\"><b>Housework is work:</b> The play says that cooking, washing and caring are real work and deserve rest and respect.</div><div class=\"pt\"><b>Equality at home:</b> If others have fixed hours and weekends, why not the mother? All members should share the work.</div><div class=\"pt\"><b>Self-respect:</b> A woman should not lose herself in serving others. Love does not mean slavery.</div><div class=\"pt\"><b>Sisterhood:</b> One woman helps another to find courage.</div><div class=\"rev\"><b>Conclusion:</b> The play is very relevant today. Many women work in offices and still do all the work at home. Some families take them for granted. The play reminds us to share the work, to say thank you and to give every mother the respect that she deserves, not on one day but every day.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-s3-ncert": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 64, 129, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF4081; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF4081; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC1D6; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC1D6; font-weight: 700; }\n  .hl { color: #FF4081; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF4081; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF4081; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 64, 129, 0.10); border: 1.5px dashed #FF4081; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF4081; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 64, 129, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 64, 129, 0.18); border: 1px solid #FF4081; color: #FFC1D6; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 64, 129, 0.2); color: #FFC1D6; }\n  .q-card .q-text, .q-card .sub-q { color: #FF4081 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 64, 129, 0.35) !important; } .q-card .q-title { color: #FF4081 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC1D6 !important; } .q-card .sol-box { border-left-color: #FF4081 !important; } .q-card .ext { background: rgba(255, 64, 129, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Reading with Insight</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">This play, written in the 1950s, is a humorous and satirical depiction of the status of the mother in the family. What are the issues it raises?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The play raises these issues:</div><div class=\"pt\">A mother works all day without wages, rest or holidays.</div><div class=\"pt\">Her work is taken for granted, and no one thanks her.</div><div class=\"pt\">Her husband and children order her about and treat her like a servant.</div><div class=\"pt\">She is left lonely, while the others go out to enjoy themselves.</div><div class=\"pt\">Too much softness on her part makes the family selfish.</div><div class=\"pt\">She has a right to respect, leisure and help in housework.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Do you think it caricatures these issues or do you think that the problems it raises are genuine? How does the play resolve the issues? Do you agree with the resolution?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The problems are <b>genuine</b>. In many homes the mother is treated in this way. But they are shown with some <b>exaggeration</b> (caricature) to make us laugh, for example, the magic exchange and the mother drinking stout.</div><div class=\"rev\">The issues are resolved by a shock. Mrs. Fitzgerald, in Mrs. Pearson’s body, teaches the family a lesson. Then Mrs. Pearson stays firm, and they agree to stay at home and help.</div><div class=\"rev\">I agree with the spirit of the resolution. Respect and sharing are the right answer, though in real life it must come through talking and not through magic.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">If you were to write about these issues today, what would be some of the incidents, writing style and comedy you would use?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Model answer:</b> Today I would write about a mother who works in an office and then does all the housework. Her children are busy with mobile phones and games, and her husband with television. One day she goes on strike. She changes the Wi-Fi password and says that it will be given only to those who help at home. The style would be light, with funny dialogues about burnt food and unwashed clothes. At the end they all cook and eat together.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">Is drama a good medium for conveying a social message? Discuss.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Yes, drama is a very good medium for a social message. We <b>see and hear</b> real people on the stage, so we feel with them. Dialogue, action and humour hold our attention. In this play we laugh at George, Doris and Cyril, and then we think of our own homes. A lecture may be forgotten, but a good play stays in the mind and can change our behaviour.</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c11-eng-s3-m2",
-    "question": "Where did Mrs. Fitzgerald live for twelve years, acquiring occult knowledge?",
-    "options": [
-      "A):   In Paris, France",
-      "B):   In the Orient (Asia)",
-      "C):   In New York City",
-      "D):   In rural Ireland"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Mrs. Fitzgerald learned her fortune-telling and magic spells in the East where her husband was in the army quartermaster's."
-  },
-  {
-    "id": "c11-eng-s3-m3",
-    "question": "What magic words does Mrs. Fitzgerald chant to initiate the personality exchange?",
-    "options": [
-      "A):   'Abracadabra sim sala bim'",
-      "B):   'Hocus pocus dominocus'",
-      "C):   'Arshtatta dum... arshtatta lam... arshtatta lam dumona...'",
-      "D):   'Alakazam presto change-o'"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The Eastern incantation chanted while holding hands is 'arshtatta dum... arshtatta lam... arshtatta lam dumona...'"
-  },
-  {
-    "id": "c11-eng-s3-m4",
-    "question": "What dress did Doris Pearson demand her mother iron for her evening date?",
-    "options": [
-      "A):   Her red velvet frock",
-      "B):   Her blue denim skirt",
-      "C):   Her black evening gown",
-      "D):   Her yellow silk dress"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Doris rushed in demanding her yellow silk dress be ironed for her date with Charlie Spence."
-  },
-  {
-    "id": "c11-eng-s3-m5",
-    "question": "How did the transformed Mrs. Pearson ruthlessly describe Doris's boyfriend Charlie Spence?",
-    "options": [
-      "A):   'Buck-toothed and half-witted'",
-      "B):   'Selfish and arrogant'",
-      "C):   'Greedy and uncultured'",
-      "D):   'Lazy and penniless'"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Mrs. Pearson brutally told Doris that Charlie Spence was 'buck-toothed and half-witted'."
-  },
-  {
-    "id": "c11-eng-s3-m6",
-    "question": "What was Cyril Pearson's chief complaint when he arrived home from work?",
-    "options": [
-      "A):   His bicycle had a flat tyre",
-      "B):   His father had taken his pocket money",
-      "C):   His favorite radio show was canceled",
-      "D):   His tea was not ready and clothes were not mended"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Cyril demanded tea and his mended clothes, protesting angrily that he had worked an exhausting eight-hour day."
-  },
-  {
-    "id": "c11-eng-s3-m7",
-    "question": "What derisive nickname was George Pearson secretly given by his club members?",
-    "options": [
-      "A):   'Silly-Billy George'",
-      "B):   'Pompous Pete'",
-      "C):   'Pompey-Ompey Pearson'",
-      "D):   'Old Snooker-Face'"
-    ],
-    "correctAnswer": "c",
-    "explanation": "At his Club, the members secretly mocked George's pompous, slow strut by calling him 'Pompey-Ompey Pearson'."
-  },
-  {
-    "id": "c11-eng-s3-m8",
-    "question": "What card game did Mrs. Pearson propose for the family to play together at the end of the play?",
-    "options": [
-      "A):   Poker",
-      "B):   Bridge",
-      "C):   Blackjack",
-      "D):   Rummy"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Mrs. Pearson chose a family game of rummy while George finished his crossword and the children helped with dinner."
-  },
-  {
-    "id": "c11-eng-s3-m9",
-    "question": "What was the transformed Mrs. Pearson doing in the living room when her family returned?",
-    "options": [
-      "A):   Smoking a cigarette and drinking a glass of stout",
-      "B):   Baking a large chocolate cake",
-      "C):   Packing her bags to leave the city forever",
-      "D):   Reading a French fashion magazine in bed"
-    ],
-    "correctAnswer": "a",
-    "explanation": "She was smoking, drinking a glass of stout, and playing patience, defying traditional housewife subservience."
-  },
-  {
-    "id": "c11-eng-s3-m10",
-    "question": "What industrial labor concept did Mrs. Pearson apply to her household duties?",
-    "options": [
-      "A):   A compulsory retirement age of fifty",
-      "B):   Overtime pay doubled on public holidays",
-      "C):   A forty-hour week with weekends off",
-      "D):   A trade union membership fee"
-    ],
-    "correctAnswer": "c",
-    "explanation": "She declared she would join the movement for a forty-hour week: eight hours a day for five days, with two days off."
-  },
-  {
-    "id": "c11-eng-s3-m11",
-    "question": "Why was George Pearson angry that no tea was prepared, even though he didn't want any?",
-    "options": [
-      "A):   He wanted to pour it into a thermos for his snooker match",
-      "B):   He believed it was a matter of principle and wifely duty",
-      "C):   He wanted to offer it to Mrs. Fitzgerald as hospitality",
-      "D):   He had invited five club members over for a late snack"
-    ],
-    "correctAnswer": "b",
-    "explanation": "George felt insulted on principle, believing a wife must always prepare tea regardless of whether the husband drinks it."
-  },
-  {
-    "id": "c11-eng-s3-m12",
-    "question": "Which dramatic device creates humor when the children assume their mother suffered a concussion?",
-    "options": [
-      "A):   Dramatic Irony",
-      "B):   Pathetic Fallacy",
-      "C):   Tragic Flaw",
-      "D):   Oxymoron"
-    ],
-    "correctAnswer": "a",
-    "explanation": "It is dramatic irony because the audience knows the secret personality swap while the confused family does not."
-  },
-  {
-    "id": "c11-eng-s3-m13",
-    "question": "What did Mrs. Fitzgerald (in Mrs. Pearson's body) threaten to do when George was rude to her?",
-    "options": [
-      "A):   Sue him in the county municipal court",
-      "B):   Slap him across his big, flat face",
-      "C):   Lock him out of the master bedroom",
-      "D):   Throw his snooker cues into the fire"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Mrs. Pearson firmly warned George that if he shouted at her again, she would slap him across his big, flat face."
-  },
-  {
-    "id": "c11-eng-s3-m14",
-    "question": "Why did the real Mrs. Pearson (in Mrs. Fitzgerald's body) desperately beg to reverse the spell?",
-    "options": [
-      "A):   She had an urgent appointment at the hospital",
-      "B):   She missed her own clothes and jewelry",
-      "C):   She couldn't bear to see her husband and children crying and humiliated",
-      "D):   She feared the magic spell would become permanent at sunset"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Her motherly heart could not tolerate seeing her family demoralized, weeping, and in emotional agony."
-  },
-  {
-    "id": "c11-eng-s3-m15",
-    "question": "What warning did Mrs. Fitzgerald give Annie right after they returned to their original bodies?",
-    "options": [
-      "A):   'Don't start soft-soaping them or you'll undo all the good I've done'",
-      "B):   'Make sure George pays you twenty pounds every Friday night'",
-      "C):   'Never let Doris marry Charlie Spence under any condition'",
-      "D):   'Throw all the snooker balls in the dustbin immediately'"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Mrs. Fitzgerald warned Annie to stay firm and not start apologizing or soft-soaping, or the lesson would be lost."
-  },
-  {
-    "id": "c11-eng-s3-m16",
-    "question": "What was the fundamental cause of the Pearson family's selfish and rude behavior toward their mother?",
-    "options": [
-      "A):   They were naturally cruel and psychopathic individuals",
-      "B):   Severe financial debts that had driven the household into madness",
-      "C):   George Pearson's strict military background in the colonial army",
-      "D):   Mrs. Pearson's excessive submissiveness and willingness to be treated like a doormat"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Mrs. Pearson's excessive tenderness and refusal to assert boundaries directly enabled and spoiled her family."
-  },
-  {
-    "id": "c11-eng-s3-m17",
-    "question": "How does the play challenge traditional mid-twentieth-century gender stereotypes?",
-    "options": [
-      "A):   By demanding that women completely abandon family life and join the military",
-      "B):   By portraying men as physically weaker and incapable of working in offices",
-      "C):   By validating domestic housework as real labor that warrants equal hours, dignity, and leisure",
-      "D):   By declaring that card fortune-telling should replace traditional British law"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The play redefines housework as genuine labor, demanding equal hours, weekends off, and mutual family respect."
-  },
-  {
-    "id": "c11-eng-s3-m18",
-    "question": "What makes George Pearson's indignation at his club nickname particularly pathetic?",
-    "options": [
-      "A):   He had spent his life savings buying shares in the club bar",
-      "B):   His entire social self-worth depended on the hollow illusion of being admired by club members",
-      "C):   He had won twenty snooker tournaments under that exact nickname",
-      "D):   He had designed the club's official crest and constitution"
-    ],
-    "correctAnswer": "b",
-    "explanation": "George neglected his real family for clubmates who viewed him as a pompous, slow-witted laughingstock."
-  },
-  {
-    "id": "c11-eng-s3-m19",
-    "question": "Why was the 'body-swap' convention necessary for the dramatic resolution of the play?",
-    "options": [
-      "A):   Because the law in 1950s Britain forbade real mothers from shouting at their children",
-      "B):   Because Mrs. Fitzgerald wanted to permanently take over the Pearson house",
-      "C):   Because George Pearson was legally blind and could only recognize voices",
-      "D):   Because the real Mrs. Pearson lacked the inner psychological strength to deliver harsh truths herself"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Timid Annie could never have enacted the necessary shock therapy on her own without Mrs. Fitzgerald's spirit."
-  },
-  {
-    "id": "c11-eng-s3-m20",
-    "question": "What is the ultimate sociological message of J.B. Priestley's 'Mother's Day'?",
-    "options": [
-      "A):   That mothers should permanently abandon their families and seek independence",
-      "B):   That domestic harmony requires mutual respect, shared labor, and firm maternal boundaries",
-      "C):   That occult spells are the only realistic way to resolve modern marital conflicts",
-      "D):   That children should be sent to boarding schools at the age of five"
-    ],
-    "correctAnswer": "b",
-    "explanation": "True domestic love cannot flourish in exploitation; it requires reciprocal respect, shared chores, and boundaries."
-  }
-];
+  "introduction": "Mother's Day",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c11-eng-s3-mcq-1",
+      "question": "<div style='text-align: justify;'>What is Mrs. Annie Pearson’s natural personality at the beginning of the play?</div>",
+      "options": [
+        "A):   Stern, proud and bad-tempered",
+        "B):   Pleasant, timid and eager to please",
+        "C):   Ambitious, rich and clever",
+        "D):   Careless, forgetful and unloving"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She is a gentle and worried woman in her forties.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-2",
+      "question": "<div style='text-align: justify;'>Where did Mrs. Fitzgerald live for twelve years, acquiring occult knowledge?</div>",
+      "options": [
+        "A):   In Paris",
+        "B):   In New York",
+        "C):   In rural Ireland",
+        "D):   In the East"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Her husband was posted there in the army.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-3",
+      "question": "<div style='text-align: justify;'>What magic words does Mrs. Fitzgerald chant to initiate the personality exchange?</div>",
+      "options": [
+        "A):   Arshtatta dum, arshtatta lam",
+        "B):   Abracadabra, sim sala bim",
+        "C):   Hocus pocus, dominocus",
+        "D):   Alakazam, presto, change-o"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>These are the magic words she speaks while holding hands.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-4",
+      "question": "<div style='text-align: justify;'>What dress did Doris Pearson demand her mother iron for her evening date?</div>",
+      "options": [
+        "A):   Her new red velvet frock",
+        "B):   Her yellow silk dress",
+        "C):   Her blue denim skirt",
+        "D):   Her black evening gown"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Doris wanted her yellow silk ironed for the evening.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-5",
+      "question": "<div style='text-align: justify;'>How did the transformed Mrs. Pearson ruthlessly describe Doris’s boyfriend Charlie Spence?</div>",
+      "options": [
+        "A):   Selfish, arrogant and unkind to her",
+        "B):   Buck-toothed and half-witted",
+        "C):   Greedy and rude to elders",
+        "D):   Lazy and without money"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Mrs. Pearson made fun of Charlie Spence in these words.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-6",
+      "question": "<div style='text-align: justify;'>What was Cyril Pearson’s chief complaint when he arrived home from work?</div>",
+      "options": [
+        "A):   His tea and clothes were not ready",
+        "B):   His bicycle had a flat tyre",
+        "C):   His father had taken his pocket money",
+        "D):   His favourite radio show was cancelled"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He expected his mother to serve him after his day’s work.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-7",
+      "question": "<div style='text-align: justify;'>What derisive nickname was George Pearson secretly given by his club members?</div>",
+      "options": [
+        "A):   Silly-Billy George",
+        "B):   Pompous Pete",
+        "C):   Pompey-Ompey Pearson",
+        "D):   Old Snooker-Face"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>They called him so because he was slow and pompous.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-8",
+      "question": "<div style='text-align: justify;'>What card game did Mrs. Pearson propose for the family to play together at the end of the play?</div>",
+      "options": [
+        "A):   Poker",
+        "B):   Bridge",
+        "C):   Rummy",
+        "D):   Blackjack"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>She asked the family to stay at home and play rummy.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-9",
+      "question": "<div style='text-align: justify;'>What was the transformed Mrs. Pearson doing in the living room when her family returned?</div>",
+      "options": [
+        "A):   Baking a very large chocolate cake",
+        "B):   Packing her bags to leave home",
+        "C):   Smoking and drinking stout",
+        "D):   Reading a fashion magazine in bed"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>She did what the family had never seen her do.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-10",
+      "question": "<div style='text-align: justify;'>What industrial labour concept did Mrs. Pearson apply to her household duties?</div>",
+      "options": [
+        "A):   Retirement at the age of fifty",
+        "B):   Double pay for work on holidays",
+        "C):   A forty-hour week with weekends off",
+        "D):   Membership of a trade union"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>She wanted the same hours as the others.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-11",
+      "question": "<div style='text-align: justify;'>Why was George Pearson angry that no tea was prepared, even though he didn’t want any?</div>",
+      "options": [
+        "A):   He thought it was her duty to have it ready",
+        "B):   He wanted to take it to the club in a flask",
+        "C):   He wanted to offer it to Mrs. Fitzgerald",
+        "D):   He had invited five friends from the club"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He did not want tea, yet he felt that it should have been there.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-12",
+      "question": "<div style='text-align: justify;'>Which dramatic device creates humor when the children assume their mother suffered a concussion?</div>",
+      "options": [
+        "A):   Pathetic fallacy",
+        "B):   Tragic flaw",
+        "C):   Oxymoron",
+        "D):   Dramatic irony"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The audience knows about the exchange, but the family does not.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-13",
+      "question": "<div style='text-align: justify;'>What did Mrs. Fitzgerald (in Mrs. Pearson’s body) threaten to do when George was rude to her?</div>",
+      "options": [
+        "A):   Take him to court",
+        "B):   Lock him out of the room",
+        "C):   Burn his snooker cues",
+        "D):   Slap his face"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>She said that she would slap his face.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-14",
+      "question": "<div style='text-align: justify;'>Why did the real Mrs. Pearson (in Mrs. Fitzgerald’s body) desperately beg to reverse the spell?</div>",
+      "options": [
+        "A):   She could not bear to see her family unhappy",
+        "B):   She had to go to the hospital at once",
+        "C):   She missed her own clothes and jewellery",
+        "D):   She feared that the spell would never end"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Her loving heart could not bear their tears.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-15",
+      "question": "<div style='text-align: justify;'>What warning did Mrs. Fitzgerald give Annie right after they returned to their original bodies?</div>",
+      "options": [
+        "A):   Make George pay you every Friday",
+        "B):   Do not be soft with them",
+        "C):   Never let Doris marry Charlie",
+        "D):   Throw away the snooker balls"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>If she became soft again, all the good would be undone.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-16",
+      "question": "<div style='text-align: justify;'>What was the fundamental cause of the Pearson family’s selfish and rude behaviour toward their mother?</div>",
+      "options": [
+        "A):   They were cruel people by birth",
+        "B):   She had been too soft with them",
+        "C):   They were worried about heavy debts",
+        "D):   George had been a strict soldier"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She let them treat her as a servant, and so they became selfish.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-17",
+      "question": "<div style='text-align: justify;'>How does the play challenge traditional mid-twentieth-century gender stereotypes?</div>",
+      "options": [
+        "A):   It asks women to leave their families for the army",
+        "B):   It shows that men cannot work in offices",
+        "C):   It treats housework as real work that deserves respect",
+        "D):   It wants fortune-tellers to replace judges"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The mother asks for fixed hours, rest and respect.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-18",
+      "question": "<div style='text-align: justify;'>What makes George Pearson’s indignation at his club nickname particularly pathetic?</div>",
+      "options": [
+        "A):   He had spent all his savings on the club’s bar",
+        "B):   He had won many games under that name",
+        "C):   He had designed the badge of the club",
+        "D):   He had believed that everyone there admired him"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He neglected his family for people who laughed at him.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-19",
+      "question": "<div style='text-align: justify;'>Why was the ‘body-swap’ convention necessary for the dramatic resolution of the play?</div>",
+      "options": [
+        "A):   Mothers were not allowed to shout by law",
+        "B):   Mrs. Fitzgerald wanted to own the house",
+        "C):   George could recognise people only by voice",
+        "D):   Mrs. Pearson was too timid to do it herself"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Only Mrs. Fitzgerald’s bold spirit could speak so harshly.</div>"
+    },
+    {
+      "id": "c11-eng-s3-mcq-20",
+      "question": "<div style='text-align: justify;'>What is the ultimate sociological message of J.B. Priestley’s ‘Mother’s Day’?</div>",
+      "options": [
+        "A):   A happy home needs respect and shared work",
+        "B):   Mothers should leave their families for ever",
+        "C):   Magic is the only way to solve family problems",
+        "D):   Children should be sent away to school early"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Love must be joined with respect and help.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c11-eng-s3-ext",
+      "name": "Extracts",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-s3-short",
+      "name": "Short Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-s3-long",
+      "name": "Long Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-s3-ncert",
+      "name": "NCERT",
+      "questions": []
+    }
+  ],
+  "examples": []
+};
