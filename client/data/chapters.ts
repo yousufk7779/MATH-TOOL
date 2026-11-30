@@ -1161,7 +1161,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c7-sci-12",
         number: 12,
         name: "Forests: Our Lifeline",
-        color: "#E91E63",
+        color: "#9CCC65",
       },
       {
         id: "c7-sci-13",
@@ -1336,6 +1336,7 @@ const C7_SCI_GRADIENTS: Record<string, string[]> = {
   "c7-sci-9": ["#D4E157", "#9E9D24"], // Motion Lime (Motion and Time)
   "c7-sci-10": ["#8C9EFF", "#3949AB"], // Electric Indigo (Electric Current and its Effects)
   "c7-sci-11": ["#FFA726", "#EF6C00"], // Light Orange (Light)
+  "c7-sci-12": ["#9CCC65", "#558B2F"], // Forest Lime (Forests: Our Lifeline)
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {

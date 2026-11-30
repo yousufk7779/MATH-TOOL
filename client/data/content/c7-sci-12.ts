@@ -1,200 +1,158 @@
 import { ChapterContent } from "../types";
 
 export const c7Sci12: ChapterContent = {
-  id: "c7-sci-12",
-  number: 12,
-  title: "Forests: Our Lifeline",
-  introduction:
-    '<span style="color: #FFFFFF;">Forests are large areas covered with trees and plants. They serve as green lungs for our planet. Forests provide food, shelter, and oxygen to various organisms.</span>',
-  definitions: [
+  "id": "c7-sci-12",
+  "number": 12,
+  "title": "Forests: Our Lifeline",
+  "introduction": "Forests are large areas covered with trees and plants. They serve as green lungs for our planet. Forests provide food, shelter, and oxygen to various organisms.",
+  "definitions": [
     {
-      term: "Basic Concepts",
-      description:
-        '<span style="color: #FFFFFF;">The forest ecosystem includes decomposers, autotrophs, and heterotrophs. Forests prevent soil erosion and maintain the water cycle.</span>',
-    },
+      "term": "Basic Concepts",
+      "description": "The forest ecosystem includes decomposers, autotrophs, and heterotrophs. Forests prevent soil erosion and maintain the water cycle."
+    }
   ],
-  keyPoints: [
-    '<span style="color: #FFFFFF;">Plants and animals in a forest depend on each other (food chain).</span>',
-    '<span style="color: #FFFFFF;">Decomposers help maintain the nutrient cycle.</span>',
-    '<span style="color: #FFFFFF;">Forests help in bringing rain and cooling the atmosphere.</span>',
-    '<span style="color: #FFFFFF;">Deforestation leads to global warming and loss of wildlife.</span>',
+  "keyPoints": [
+    "Plants and animals in a forest depend on each other (food chain).",
+    "Decomposers help maintain the nutrient cycle.",
+    "Forests help in bringing rain and cooling the atmosphere.",
+    "Deforestation leads to global warming and loss of wildlife."
   ],
-  formulas: [],
-  crux: [],
-  exercises: [
+  "formulas": [],
+  "crux": [],
+  "exercises": [
     {
-      id: "ncert-solutions",
-      name: "NCERT Solutions",
-      questions: [
-        {
-          id: "q1",
-          number: "1",
-          question:
-            "Explain how animals dwelling in the forest help it grow and regenerate.",
-          solution: [
-            '<span style="color: #FFFFFF;">Answer:<br/>Animals help in seed dispersal, pollination, and provide nutrients through their droppings. Decomposers recycle dead matter into nutrients.</span>',
-          ],
-          answer: "",
-        },
-        {
-          id: "q2",
-          number: "2",
-          question: "Explain how forests prevent floods.",
-          solution: [
-            '<span style="color: #FFFFFF;">Answer:<br/>Forests act as natural absorbers. Roots allow water to seep into the ground, and the canopy reduces the speed of raindrops.</span>',
-          ],
-          answer: "",
-        },
-        {
-          id: "q3",
-          number: "3",
-          question:
-            "What are decomposers? Name any two of them. What do they do in the forest?",
-          solution: [
-            '<span style="color: #FFFFFF;">Answer:<br/>Organisms that break down dead matter into humus. Examples: Fungi and bacteria. They return nutrients to the soil.</span>',
-          ],
-          answer: "",
-        },
-        {
-          id: "q4",
-          number: "4",
-          question:
-            "Explain the role of forests in maintaining the balance between oxygen and carbon dioxide.",
-          solution: [
-            '<span style="color: #FFFFFF;">Answer:<br/>Plants take in CO2 and release O2 during photosynthesis. Animals use O2 and release CO2, creating a balanced cycle.</span>',
-          ],
-          answer: "",
-        },
-        {
-          id: "q5",
-          number: "5",
-          question: "Explain why there is no waste in a forest.",
-          solution: [
-            '<span style="color: #FFFFFF;">Answer:<br/>Everything dead is converted into humus by decomposers, which provides nutrients for new plant growth.</span>',
-          ],
-          answer: "",
-        },
-        {
-          id: "q7",
-          number: "7",
-          question: "Fill in the blanks:",
-          solution: [
-            '<span style="color: #FFFFFF;">Answer:<br/>(a) pollination, (b) air, water, (c) lowest, (d) soil</span>',
-          ],
-          answer: "",
-        },
-        {
-          id: "q8",
-          number: "8",
-          question: "Why should we worry about forest issues far from us?",
-          solution: [
-            '<span style="color: #FFFFFF;">Answer:<br/>Because forests affect global climate, rainfall, and oxygen levels, which impacts everyone on Earth.</span>',
-          ],
-          answer: "",
-        },
-        {
-          id: "q9",
-          number: "9",
-          question:
-            "Explain why there is a need for a variety of animals and plants in a forest.",
-          solution: [
-            '<span style="color: #FFFFFF;">Answer:<br/>A variety ensures a stable food chain and ecological balance, helping the forest ecosystem survive and thrive.</span>',
-          ],
-          answer: "",
-        },
-      ],
-    },
+      "id": "ncert-solutions",
+      "name": "NCERT Solutions",
+      "questions": []
+    }
   ],
-  examples: [],
-  mcqs: [
+  "examples": [],
+  "mcqs": [
     {
-      id: "c7-sci-12-mcq-1",
-      question: "Which of the following is NOT a forest product?",
-      options: ["(a) Gum", "(b) Sealing wax", "(c) Kerosene", "(d) Honey"],
-      correctAnswer: "c",
-    },
-    {
-      id: "c7-sci-12-mcq-2",
-      question: "The uppermost layer of a forest is called:",
-      options: ["(a) Canopy", "(b) Understorey", "(c) Herb layer", "(d) Floor"],
-      correctAnswer: "a",
-    },
-    {
-      id: "c7-sci-12-mcq-3",
-      question:
-        "Microorganisms which convert dead plants and animals to humus are called:",
-      options: [
-        "(a) Producers",
-        "(b) Consumers",
-        "(c) Decomposers",
-        "(d) Parasites",
+      "id": "c7-sci-12-mcq-1",
+      "question": "<div style='text-align: justify;'>Which of the following is NOT a forest product?</div>",
+      "options": [
+        "A):   Gum",
+        "B):   Sealing wax",
+        "C):   Kerosene",
+        "D):   Honey"
       ],
-      correctAnswer: "c",
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Kerosene is obtained from petroleum. Gum, sealing wax and honey are forest products.</div>"
     },
     {
-      id: "c7-sci-12-mcq-4",
-      question: "Forests are called ______ lungs.",
-      options: ["(a) Blue", "(b) Red", "(c) Green", "(d) White"],
-      correctAnswer: "c",
-    },
-    {
-      id: "c7-sci-12-mcq-5",
-      question: "Humus is a ______ colored substance.",
-      options: ["(a) Light", "(b) Dark", "(c) Green", "(d) Transparent"],
-      correctAnswer: "b",
-    },
-    {
-      id: "c7-sci-12-mcq-6",
-      question: "Which of the following layer is just below the canopy?",
-      options: [
-        "(a) Understorey",
-        "(b) Herb layer",
-        "(c) Shrub layer",
-        "(d) Floor",
+      "id": "c7-sci-12-mcq-2",
+      "question": "<div style='text-align: justify;'>The uppermost layer of a forest is called:</div>",
+      "options": [
+        "A):   Canopy",
+        "B):   Understorey",
+        "C):   Herb layer",
+        "D):   Floor"
       ],
-      correctAnswer: "a",
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The branches of tall trees form the canopy, the uppermost layer of a forest.</div>"
     },
     {
-      id: "c7-sci-12-mcq-7",
-      question:
-        "Deforestation leads to an increase in the amount of ______ in air.",
-      options: [
-        "(a) Oxygen",
-        "(b) Nitrogen",
-        "(c) Carbon dioxide",
-        "(d) Hydrogen",
+      "id": "c7-sci-12-mcq-3",
+      "question": "<div style='text-align: justify;'>Microorganisms which convert dead plants and animals to humus are called:</div>",
+      "options": [
+        "A):   Producers",
+        "B):   Consumers",
+        "C):   Decomposers",
+        "D):   Parasites"
       ],
-      correctAnswer: "c",
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Decomposers convert dead plants and animals into humus.</div>"
     },
     {
-      id: "c7-sci-12-mcq-8",
-      question: "Which organism is a decomposer?",
-      options: ["(a) Eagle", "(b) Lion", "(c) Fungi", "(d) Deer"],
-      correctAnswer: "c",
-    },
-    {
-      id: "c7-sci-12-mcq-9",
-      question: "Forests help in:",
-      options: [
-        "(a) Soil erosion",
-        "(b) Global warming",
-        "(c) Recharging groundwater",
-        "(d) Increasing pollution",
+      "id": "c7-sci-12-mcq-4",
+      "question": "<div style='text-align: justify;'>Forests are called ______ lungs.</div>",
+      "options": [
+        "A):   Blue",
+        "B):   Red",
+        "C):   Green",
+        "D):   White"
       ],
-      correctAnswer: "c",
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Forests release oxygen. So, they are called green lungs.</div>"
     },
     {
-      id: "c7-sci-12-mcq-10",
-      question: "The sequence of eating and being eaten is called:",
-      options: [
-        "(a) Food web",
-        "(b) Food chain",
-        "(c) Ecosystem",
-        "(d) Habitat",
+      "id": "c7-sci-12-mcq-5",
+      "question": "<div style='text-align: justify;'>Humus is a ______ coloured substance.</div>",
+      "options": [
+        "A):   Light",
+        "B):   Dark",
+        "C):   Green",
+        "D):   Transparent"
       ],
-      correctAnswer: "b",
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Humus is a dark coloured substance.</div>"
     },
+    {
+      "id": "c7-sci-12-mcq-6",
+      "question": "<div style='text-align: justify;'>Which of the following layer is just below the canopy?</div>",
+      "options": [
+        "A):   Understorey",
+        "B):   Herb layer",
+        "C):   Shrub layer",
+        "D):   Floor"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The understorey is just below the canopy.</div>"
+    },
+    {
+      "id": "c7-sci-12-mcq-7",
+      "question": "<div style='text-align: justify;'>Deforestation leads to an increase in the amount of ______ in air.</div>",
+      "options": [
+        "A):   Oxygen",
+        "B):   Nitrogen",
+        "C):   Carbon dioxide",
+        "D):   Hydrogen"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Trees use carbon dioxide. With fewer trees, its amount in air increases.</div>"
+    },
+    {
+      "id": "c7-sci-12-mcq-8",
+      "question": "<div style='text-align: justify;'>Which organism is a decomposer?</div>",
+      "options": [
+        "A):   Eagle",
+        "B):   Lion",
+        "C):   Fungi",
+        "D):   Deer"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Fungi break down dead matter. So, they are decomposers.</div>"
+    },
+    {
+      "id": "c7-sci-12-mcq-9",
+      "question": "<div style='text-align: justify;'>Forests help in:</div>",
+      "options": [
+        "A):   Soil erosion",
+        "B):   Global warming",
+        "C):   Recharging groundwater",
+        "D):   Increasing pollution"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Forests allow rain water to seep into the ground. This recharges groundwater.</div>"
+    },
+    {
+      "id": "c7-sci-12-mcq-10",
+      "question": "<div style='text-align: justify;'>The sequence of eating and being eaten is called:</div>",
+      "options": [
+        "A):   Food web",
+        "B):   Food chain",
+        "C):   Ecosystem",
+        "D):   Habitat"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A food chain is the sequence of eating and being eaten.</div>"
+    }
   ],
-  summary: [],
-  isHtmlView: false,
+  "summary": [],
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #9CCC65; color: #DCEDC8; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #9CCC65; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #9CCC65; padding-right: 9px; color: #DCEDC8; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #9CCC65; font-weight: 700; color: #DCEDC8; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(156, 204, 101, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #9CCC65; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #9CCC65 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(156, 204, 101, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #9CCC65 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #DCEDC8; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #DCEDC8 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #9CCC65 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(156, 204, 101, 0.15); border: 1px solid #9CCC65; color: #DCEDC8; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(156, 204, 101, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(156, 204, 101, 0.2); color: #DCEDC8; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #DCEDC8; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #DCEDC8; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #9CCC65; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Forests</div><div class=\"pr s\"><span class=\"lb\">Forests</span> are large areas covered with trees and plants. They serve as <span class=\"lb\">green lungs</span> for our planet.</div><div class=\"pr s\">They provide food, shelter and oxygen to various organisms.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Layers of a Forest</div><div class=\"li\"><span>•</span><span><span class=\"lb\">Canopy:</span> the uppermost layer of a forest.</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Understorey:</span> the layer just below the canopy.</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Herbs</span> form the lowest layer.</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Forest Ecosystem</div><div class=\"pr s\">The forest ecosystem includes autotrophs, heterotrophs and decomposers.</div><div class=\"pr s\">Plants and animals in a forest depend on each other. The sequence of eating and being eaten is called a <span class=\"lb\">food chain</span>.</div><div class=\"pr s\"><span class=\"lb\">Decomposers</span> convert dead plants and animals into humus. They help to maintain the nutrient cycle. <span class=\"lb\">Humus</span> is a dark coloured substance.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Importance of Forests</div><div class=\"li\"><span>1.</span><span>They prevent soil erosion.</span></div><div class=\"li\"><span>2.</span><span>They maintain the water cycle.</span></div><div class=\"li\"><span>3.</span><span>They help in bringing rain and cooling the atmosphere.</span></div><div class=\"li\"><span>4.</span><span>They help in recharging groundwater.</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 5. Deforestation</div><div class=\"pr s\"><span class=\"lb\">Deforestation</span> leads to global warming and loss of wildlife. It increases the amount of carbon dioxide in air.</div></div>\n</div>",
+  "htmlExercises": {
+    "ncert-solutions": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #9CCC65; color: #DCEDC8; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #9CCC65; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #9CCC65; padding-right: 9px; color: #DCEDC8; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #9CCC65; font-weight: 700; color: #DCEDC8; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(156, 204, 101, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #9CCC65; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #9CCC65 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(156, 204, 101, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #9CCC65 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #DCEDC8; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #DCEDC8 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #9CCC65 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(156, 204, 101, 0.15); border: 1px solid #9CCC65; color: #DCEDC8; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(156, 204, 101, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(156, 204, 101, 0.2); color: #DCEDC8; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #DCEDC8; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #DCEDC8; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #9CCC65; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Explain how animals dwelling in the forest help it grow and regenerate.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Animals help in seed dispersal.</span></div><div class=\"li\"><span>2.</span><span>They help in pollination.</span></div><div class=\"li\"><span>3.</span><span>They provide nutrients to the soil through their droppings.</span></div><div class=\"li\"><span>4.</span><span>Decomposers recycle dead matter into nutrients.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">By seed dispersal, pollination and by adding nutrients to the soil</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Explain how forests prevent floods.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Forests act as natural absorbers of water.</span></div><div class=\"li\"><span>2.</span><span>The roots of trees allow water to seep into the ground.</span></div><div class=\"li\"><span>3.</span><span>The canopy reduces the speed of raindrops.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Forests absorb rain water and let it seep into the ground. So, they prevent floods.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">What are decomposers? Name any two of them. What do they do in the forest?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"sec\">Decomposers</div><div class=\"pr s\">Organisms that break down dead matter into humus are called decomposers.</div><div class=\"sec\">Examples</div><div class=\"pr s\">Fungi and bacteria</div><div class=\"sec\">Work in the forest</div><div class=\"pr s\">They return nutrients to the soil.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Decomposers break down dead matter into humus. Fungi and bacteria return nutrients to the soil.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Explain the role of forests in maintaining the balance between oxygen and carbon dioxide.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Plants take in carbon dioxide <span class=\"nb\">(CO₂)</span> and release oxygen <span class=\"nb\">(O₂)</span> during photosynthesis.</span></div><div class=\"li\"><span>2.</span><span>Animals use O₂ and release CO₂.</span></div><div class=\"li\"><span>3.</span><span>This creates a balanced cycle.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Plants use CO₂ and release O₂, and animals use O₂ and release CO₂. So, the balance is maintained.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 5:</div><div class=\"q-text\">Explain why there is no waste in a forest.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Everything dead is converted into humus by decomposers.</span></div><div class=\"li\"><span>2.</span><span>Humus provides nutrients for new plant growth.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Decomposers convert all dead matter into humus, which is used by plants.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 7:</div><div class=\"q-text\">Fill in the blanks:</div><div class=\"sub-item first\"><div class=\"sub-q\">(a) The insects, butterflies, honeybees and birds help flowering plants in ________.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">They carry pollen from one flower to another.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">pollination</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(b) A forest is a purifier of ________ and ________.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Forests clean the air we breathe and the water that seeps into the ground.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">air, water</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(c) Herbs form the ________ layer in the forest.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Trees form the upper layers and herbs are the smallest plants.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">lowest</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(d) The decaying leaves and animal droppings in a forest enrich the ________.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">They change into humus, which adds nutrients.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">soil</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 8:</div><div class=\"q-text\">Why should we worry about forest issues far from us?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Forests affect global climate, rainfall and oxygen levels.</span></div><div class=\"li\"><span>2.</span><span>This impacts everyone on Earth.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Forests affect the climate, rainfall and oxygen levels of the whole Earth.</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 9:</div><div class=\"q-text\">Explain why there is a need for a variety of animals and plants in a forest.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>A variety ensures a stable food chain.</span></div><div class=\"li\"><span>2.</span><span>It maintains ecological balance.</span></div><div class=\"li\"><span>3.</span><span>It helps the forest ecosystem to survive and thrive.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">A variety of animals and plants keeps the food chain stable and maintains ecological balance.</span></div></div></div>\n</div>"
+  }
 };
