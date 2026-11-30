@@ -3,296 +3,148 @@ import { ChapterContent } from "../types";
 const themeColor = "#26C6DA"; // Matches getChapterGradient for c7-geo-2
 
 export const c7Geo2: ChapterContent = {
-  id: "c7-geo-2",
-  number: 2,
-  title: "Inside Our Earth",
-  isHtmlView: true,
-  htmlOverview: `
-        <div style="padding: 10px; color: #fff; text-align: justify; font-family: sans-serif;">
-            <p style="line-height: 1.6; font-size: 16px;">Just like an onion, the Earth is made up of several concentric layers, one inside another. This chapter takes us on a journey deep inside our planet to explore its layers, the rocks and minerals that form its crust, and the rock cycle that constantly reshapes it.</p>
-            
-            <h3 style="color: ${themeColor}; text-align: left; margin-top: 25px;">Three Layers of the Earth</h3>
-            <p><b style="color: ${themeColor};">Crust:</b> The uppermost and thinnest layer of the Earth, about 35 km on continental masses (made of Silica and Alumina—<i>Sial</i>) and 5 km on ocean floors (made of Silica and Magnesium—<i>Sima</i>).</p>
-            <p><b style="color: ${themeColor};">Mantle:</b> The middle layer extending up to a depth of 2900 km beneath the crust.</p>
-            <p><b style="color: ${themeColor};">Core:</b> The innermost layer with a radius of about 3500 km, mainly made of Nickel and Iron (<i>Nife</i>), experiencing extremely high temperature and pressure.</p>
-
-            <h3 style="color: ${themeColor}; text-align: left; margin-top: 25px;">Types of Rocks</h3>
-            <ul style="text-align: left; line-height: 1.6;">
-                <li><b style="color: ${themeColor};">Igneous Rocks:</b> Formed when molten magma cools and solidifies. They are called primary rocks (e.g., Granite, Basalt). Can be intrusive or extrusive.</li>
-                <li><b style="color: ${themeColor};">Sedimentary Rocks:</b> Formed by the compression and hardening of accumulated sediments transported by wind and water (e.g., Sandstone). Often contain fossils.</li>
-                <li><b style="color: ${themeColor};">Metamorphic Rocks:</b> Formed when igneous and sedimentary rocks change under great heat and pressure (e.g., Clay into slate, Limestone into marble).</li>
-            </ul>
-
-            <h3 style="color: ${themeColor}; text-align: left; margin-top: 25px;">The Rock Cycle</h3>
-            <p>A continuous process in which one type of rock changes into another under certain conditions in a cyclic manner. Molten magma cools to become igneous rocks, which break down to form sedimentary rocks, which then change to metamorphic rocks under heat and pressure. Finally, under extreme heat, metamorphic rocks melt back into magma.</p>
-        </div>
-    `,
-  htmlExercises: {
-    "c7g2-ex-all": `
-            <div style="padding: 10px; color: #fff; text-align: justify; font-family: sans-serif;">
-                
-                <!-- Q1 -->
-                <h3 style="color: ${themeColor}; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; margin-top: 20px;">1. Answer the following questions:</h3>
-                
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(i) What are the three layers of the earth?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> The three layers of the Earth are:
-                        <ol style="margin: 5px 0 0 20px; padding: 0; text-align: left; color: #E0E0E0;">
-                            <li><b>Crust</b></li>
-                            <li><b>Mantle</b></li>
-                            <li><b>Core</b></li>
-                        </ol>
-                    </p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(ii) What is a rock?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Any natural mass of mineral matter that makes up the Earth's crust is called a rock. Rocks can be of different colors, sizes, and textures.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(iii) Name three types of rocks.</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> The three major types of rocks are:
-                        <ul style="margin: 5px 0 0 20px; padding: 0; text-align: left; color: #E0E0E0;">
-                            <li>Igneous rocks</li>
-                            <li>Sedimentary rocks</li>
-                            <li>Metamorphic rocks</li>
-                        </ul>
-                    </p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(iv) How are extrusive and intrusive rocks formed?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> 
-                        <ul style="margin: 5px 0 0 20px; padding: 0; text-align: left; color: #E0E0E0; list-style-type: none;">
-                            <li><b>1. Extrusive Rocks:</b> Formed when molten lava erupts onto the Earth's surface and cools down rapidly into solid rock (e.g., Basalt). They have a fine-grained structure.</li>
-                            <li style="margin-top: 10px;"><b>2. Intrusive Rocks:</b> Formed when molten magma cools down slowly deep inside the Earth's crust (e.g., Granite). They have a large-grained structure.</li>
-                        </ul>
-                    </p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(v) What do you mean by a rock cycle?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> The continuous process in which one type of rock changes into another under certain conditions in a cyclic manner is known as the rock cycle (e.g., Magma → Igneous → Sedimentary → Metamorphic → Magma).</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(vi) What are the uses of rocks?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Rocks are useful in several ways:
-                        <ul style="margin: 5px 0 0 20px; padding: 0; text-align: left; color: #E0E0E0;">
-                            <li>For building roads, houses, and bridges.</li>
-                            <li>As sources of fuel like coal, petroleum, and natural gas.</li>
-                            <li>For manufacturing products like cement, chalk, and talcum powder.</li>
-                        </ul>
-                    </p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(vii) What are metamorphic rocks?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Rocks that change from igneous or sedimentary forms under extreme heat and pressure are called metamorphic rocks. Example: Clay changing into slate and limestone into marble.</p>
-                </div>
-
-                <!-- Q2 -->
-                <h3 style="color: ${themeColor}; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; margin-top: 30px;">2. Tick the correct answer:</h3>
-                
-                <div style="margin-bottom: 20px; text-align: left; color: #E0E0E0; line-height: 1.5;">
-                    <p><b>(i) The rock which is made up of molten magma is:</b></p>
-                    <p style="margin-left: 15px;">(a) Igneous &nbsp;&nbsp;&nbsp;&nbsp; (b) Sedimentary &nbsp;&nbsp;&nbsp;&nbsp; (c) Metamorphic</p>
-                    <p style="margin-left: 15px; color: ${themeColor};"><b>✓ Answer: (a) Igneous</b></p>
-                </div>
-
-                <div style="margin-bottom: 20px; text-align: left; color: #E0E0E0; line-height: 1.5;">
-                    <p><b>(ii) The innermost layer of the earth is:</b></p>
-                    <p style="margin-left: 15px;">(a) Crust &nbsp;&nbsp;&nbsp;&nbsp; (b) Core &nbsp;&nbsp;&nbsp;&nbsp; (c) Mantle</p>
-                    <p style="margin-left: 15px; color: ${themeColor};"><b>✓ Answer: (b) Core</b></p>
-                </div>
-
-                <div style="margin-bottom: 20px; text-align: left; color: #E0E0E0; line-height: 1.5;">
-                    <p><b>(iii) Gold, petroleum and coal are examples of:</b></p>
-                    <p style="margin-left: 15px;">(a) Rocks &nbsp;&nbsp;&nbsp;&nbsp; (b) Minerals &nbsp;&nbsp;&nbsp;&nbsp; (c) Fossils</p>
-                    <p style="margin-left: 15px; color: ${themeColor};"><b>✓ Answer: (b) Minerals</b></p>
-                </div>
-
-                <div style="margin-bottom: 20px; text-align: left; color: #E0E0E0; line-height: 1.5;">
-                    <p><b>(iv) Rocks which contain fossils are:</b></p>
-                    <p style="margin-left: 15px;">(a) Sedimentary rocks &nbsp;&nbsp;&nbsp;&nbsp; (b) Metamorphic rocks &nbsp;&nbsp;&nbsp;&nbsp; (c) Igneous rocks</p>
-                    <p style="margin-left: 15px; color: ${themeColor};"><b>✓ Answer: (a) Sedimentary rocks</b></p>
-                </div>
-
-                <div style="margin-bottom: 20px; text-align: left; color: #E0E0E0; line-height: 1.5;">
-                    <p><b>(v) The thinnest layer of the earth is:</b></p>
-                    <p style="margin-left: 15px;">(a) Crust &nbsp;&nbsp;&nbsp;&nbsp; (b) Mantle &nbsp;&nbsp;&nbsp;&nbsp; (c) Core</p>
-                    <p style="margin-left: 15px; color: ${themeColor};"><b>✓ Answer: (a) Crust</b></p>
-                </div>
-
-                <!-- Q3 -->
-                <h3 style="color: ${themeColor}; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; margin-top: 30px;">3. Match the following:</h3>
-                
-                <table style="width: 100%; border-collapse: collapse; margin-top: 10px; color: #E0E0E0; text-align: left; font-size: 14px; line-height: 1.5;">
-                    <thead>
-                        <tr style="border-bottom: 2px solid rgba(255,255,255,0.2);">
-                            <th style="padding: 8px;">Items</th>
-                            <th style="padding: 8px;">Correct Matches</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(i) Core</td>
-                            <td style="padding: 8px;">(e) Innermost layer</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(ii) Minerals</td>
-                            <td style="padding: 8px;">(d) Has definite chemical composition</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(iii) Rocks</td>
-                            <td style="padding: 8px;">(b) Used for roads and buildings</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(iv) Clay</td>
-                            <td style="padding: 8px;">(f) Changes into slate</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(v) Sial</td>
-                            <td style="padding: 8px;">(c) Made of silicon and alumina</td>
-                        </tr>
-                    </tbody>
-                </table>
-
-                <!-- Q4 -->
-                <h3 style="color: ${themeColor}; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; margin-top: 35px;">4. Give reasons:</h3>
-                
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(i) We cannot go to the centre of the earth:</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> We cannot go to the center of the Earth because the temperature and pressure there are extremely high, and it lies about 6,000 km deep below the ocean floor, making drilling impossible.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(ii) Sedimentary rocks are formed from sediments:</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Rocks break down into small fragments called sediments. These fragments are carried by wind or water and deposited in layers. Over time, these layers are compressed and hardened to form sedimentary rocks.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(iii) Limestone is changed into marble:</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Limestone is a sedimentary rock. Under extreme heat and pressure deep inside the Earth, it undergoes a complete physical and chemical change to transform into marble, which is a metamorphic rock.</p>
-                </div>
-
-            </div>
-        `,
+  "id": "c7-geo-2",
+  "number": 2,
+  "title": "Inside Our Earth",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FF8A50; color: #FFD3BD; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FF8A50; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FF8A50; padding-right: 9px; color: #FFD3BD; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FF8A50; font-weight: 700; color: #FFD3BD; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 138, 80, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF8A50; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FF8A50 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 138, 80, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF8A50 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFD3BD; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFD3BD !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FF8A50 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 138, 80, 0.15); border: 1px solid #FF8A50; color: #FFD3BD; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 138, 80, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 138, 80, 0.2); color: #FFD3BD; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFD3BD; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #FFD3BD; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FF8A50; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Layers of the Earth</div><div class=\"pr s\">Just like an onion, the Earth is made up of several concentric layers, one inside another.</div><div class=\"diagram-card\"><svg viewBox=\"0 0 310 196\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"112\" cy=\"98\" rx=\"88\" ry=\"88\" fill=\"#6D4C41\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><ellipse cx=\"112\" cy=\"98\" rx=\"82\" ry=\"82\" fill=\"#EF6C00\" stroke=\"#FFCC80\" stroke-width=\"1\" stroke-linecap=\"round\"/><ellipse cx=\"112\" cy=\"98\" rx=\"48\" ry=\"48\" fill=\"#FDD835\" stroke=\"#FFF59D\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"174\" y1=\"38\" x2=\"226\" y2=\"38\" stroke=\"#FFFFFF\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><ellipse cx=\"174\" cy=\"38\" rx=\"2.4\" ry=\"2.4\" fill=\"#FFFFFF\" stroke=\"#FFFFFF\" stroke-width=\"0.5\" stroke-linecap=\"round\"/><text x=\"232\" y=\"43.3\" text-anchor=\"start\" font-size=\"15\" font-weight=\"700\" fill=\"#FFD3BD\">Crust</text><line x1=\"176\" y1=\"98\" x2=\"226\" y2=\"98\" stroke=\"#FFFFFF\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><ellipse cx=\"176\" cy=\"98\" rx=\"2.4\" ry=\"2.4\" fill=\"#FFFFFF\" stroke=\"#FFFFFF\" stroke-width=\"0.5\" stroke-linecap=\"round\"/><text x=\"232\" y=\"103.3\" text-anchor=\"start\" font-size=\"15\" font-weight=\"700\" fill=\"#FFD3BD\">Mantle</text><line x1=\"134\" y1=\"120\" x2=\"226\" y2=\"158\" stroke=\"#FFFFFF\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><ellipse cx=\"134\" cy=\"120\" rx=\"2.4\" ry=\"2.4\" fill=\"#FFFFFF\" stroke=\"#FFFFFF\" stroke-width=\"0.5\" stroke-linecap=\"round\"/><text x=\"232\" y=\"163.3\" text-anchor=\"start\" font-size=\"15\" font-weight=\"700\" fill=\"#FFD3BD\">Core</text></svg><div class=\"diagram-caption\">Three layers of the Earth</div></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Crust:</span> The uppermost and thinnest layer. It is about 35 km thick on continental masses (made of silica and alumina – <span class=\"lb\">Sial</span>) and 5 km on ocean floors (made of silica and magnesium – <span class=\"lb\">Sima</span>).</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Mantle:</span> The middle layer. It extends up to a depth of 2900 km beneath the crust.</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Core:</span> The innermost layer with a radius of about 3500 km. It is mainly made of nickel and iron <span class=\"nb\">(<span class=\"lb\">Nife</span>)</span> and has extremely high temperature and pressure.</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Types of Rocks</div><div class=\"li\"><span>•</span><span><span class=\"lb\">Igneous rocks:</span> Formed when molten magma cools and solidifies. They are called primary rocks. They can be intrusive or extrusive. Examples: granite, basalt</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Sedimentary rocks:</span> Formed when sediments carried by wind and water are compressed and hardened. They often contain fossils. Example: sandstone</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Metamorphic rocks:</span> Formed when igneous and sedimentary rocks change under great heat and pressure. Examples: clay into slate, limestone into marble</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Rock Cycle</div><div class=\"pr s\">The <span class=\"lb\">rock cycle</span> is a continuous process in which one type of rock changes into another under certain conditions in a cyclic manner.</div><div class=\"diagram-card\"><svg viewBox=\"0 0 320 252\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"117,12 203,12 203,48 117,48\" fill=\"#C62828\" stroke=\"#FFFFFF\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"160\" y=\"34.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">Magma</text><polygon points=\"184,106 308,106 308,142 184,142\" fill=\"#6D4C41\" stroke=\"#FFFFFF\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"246\" y=\"128.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">Igneous rocks</text><polygon points=\"86,200 234,200 234,236 86,236\" fill=\"#8D6E63\" stroke=\"#FFFFFF\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"160\" y=\"222.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">Sedimentary rocks</text><polygon points=\"6,106 142,106 142,142 6,142\" fill=\"#455A64\" stroke=\"#FFFFFF\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"74\" y=\"128.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">Metamorphic rocks</text><line x1=\"206\" y1=\"40\" x2=\"240\" y2=\"102\" stroke=\"#FFD3BD\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M232.4 97.1 L240 102 L240 93\" fill=\"none\" stroke=\"#FFD3BD\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"146\" x2=\"206\" y2=\"196\" stroke=\"#FFD3BD\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M206.9 187 L206 196 L214 191.9\" fill=\"none\" stroke=\"#FFD3BD\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"112\" y1=\"196\" x2=\"82\" y2=\"146\" stroke=\"#FFD3BD\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M89.8 150.6 L82 146 L82.4 155\" fill=\"none\" stroke=\"#FFD3BD\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"82\" y1=\"102\" x2=\"114\" y2=\"40\" stroke=\"#FFD3BD\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M114.2 49 L114 40 L106.5 45\" fill=\"none\" stroke=\"#FFD3BD\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"262\" y=\"70.5\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#FFD3BD\">cooling</text><text x=\"272\" y=\"176.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#FFD3BD\">breaking</text><text x=\"272\" y=\"192.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#FFD3BD\">down</text><text x=\"46\" y=\"172.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#FFD3BD\">heat and</text><text x=\"46\" y=\"188.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#FFD3BD\">pressure</text><text x=\"62\" y=\"70.5\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#FFD3BD\">melting</text></svg><div class=\"diagram-caption\">Rock cycle</div></div></div>\n</div>",
+  "htmlExercises": {
+    "c7g2-ex-all": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FF8A50; color: #FFD3BD; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FF8A50; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FF8A50; padding-right: 9px; color: #FFD3BD; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FF8A50; font-weight: 700; color: #FFD3BD; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 138, 80, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF8A50; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FF8A50 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 138, 80, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF8A50 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFD3BD; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFD3BD !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FF8A50 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 138, 80, 0.15); border: 1px solid #FF8A50; color: #FFD3BD; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 138, 80, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 138, 80, 0.2); color: #FFD3BD; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFD3BD; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #FFD3BD; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FF8A50; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Answer the following questions:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) What are the three layers of the earth?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Crust</span></div><div class=\"li\"><span>2.</span><span>Mantle</span></div><div class=\"li\"><span>3.</span><span>Core</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Crust, mantle and core</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) What is a rock?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Any natural mass of mineral matter that makes up the Earth's crust is called a rock.</span></div><div class=\"li\"><span>2.</span><span>Rocks can be of different colours, sizes and textures.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Any natural mass of mineral matter that makes up the Earth's crust</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) Name three types of rocks.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Igneous rocks</span></div><div class=\"li\"><span>2.</span><span>Sedimentary rocks</span></div><div class=\"li\"><span>3.</span><span>Metamorphic rocks</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Igneous, sedimentary and metamorphic rocks</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) How are extrusive and intrusive rocks formed?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Extrusive rocks:</span> They are formed when molten lava erupts onto the Earth's surface and cools down rapidly into solid rock. They have a fine-grained structure. Example: basalt</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Intrusive rocks:</span> They are formed when molten magma cools down slowly deep inside the Earth's crust. They have a large-grained structure. Example: granite</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Extrusive rocks form when lava cools rapidly on the surface. Intrusive rocks form when magma cools slowly inside the crust.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) What do you mean by a rock cycle?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">The continuous process in which one type of rock changes into another under certain conditions in a cyclic manner is known as the rock cycle.</div><div>Magma → Igneous → Sedimentary → Metamorphic → Magma</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">The continuous process in which one type of rock changes into another in a cyclic manner</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vi) What are the uses of rocks?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>For building roads, houses and bridges</span></div><div class=\"li\"><span>2.</span><span>As sources of fuel like coal, petroleum and natural gas</span></div><div class=\"li\"><span>3.</span><span>For manufacturing products like cement, chalk and talcum powder</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">For building, as sources of fuel and for manufacturing products</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vii) What are metamorphic rocks?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Rocks that change from igneous or sedimentary forms under extreme heat and pressure are called metamorphic rocks.</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Examples:</span> clay changing into slate, and limestone into marble</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Rocks that change from igneous or sedimentary forms under extreme heat and pressure</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Tick the correct answer:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) The rock which is made up of molten magma is:</div><div class=\"opt\">(a) Igneous</div><div class=\"opt\">(b) Sedimentary</div><div class=\"opt\">(c) Metamorphic</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Igneous rocks are formed when molten magma cools and solidifies.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(a) Igneous</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) The innermost layer of the earth is:</div><div class=\"opt\">(a) Crust</div><div class=\"opt\">(b) Core</div><div class=\"opt\">(c) Mantle</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">The core lies at the centre of the Earth.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(b) Core</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) Gold, petroleum and coal are examples of:</div><div class=\"opt\">(a) Rocks</div><div class=\"opt\">(b) Minerals</div><div class=\"opt\">(c) Fossils</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">They are naturally occurring substances called minerals.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(b) Minerals</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) Rocks which contain fossils are:</div><div class=\"opt\">(a) Sedimentary rocks</div><div class=\"opt\">(b) Metamorphic rocks</div><div class=\"opt\">(c) Igneous rocks</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Remains of plants and animals get trapped between layers of sediments.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(a) Sedimentary rocks</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) The thinnest layer of the earth is:</div><div class=\"opt\">(a) Crust</div><div class=\"opt\">(b) Mantle</div><div class=\"opt\">(c) Core</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">The crust is only about 35 km thick on continents and 5 km on ocean floors.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(a) Crust</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Match the following:</div><div class=\"tw\"><table class=\"dt l\" style=\"font-size:13.5px\"><tr><th>Column A</th><th>Column B</th></tr><tr><td><span class=\"nb\">(i) Core</span></td><td>(a) Used for roads and buildings</td></tr><tr><td><span class=\"nb\"><span class=\"nb\">(ii)</span> Minerals</span></td><td>(b) Made of silicon and alumina</td></tr><tr><td><span class=\"nb\"><span class=\"nb\">(iii)</span> Rocks</span></td><td>(c) Has definite chemical composition</td></tr><tr><td><span class=\"nb\"><span class=\"nb\">(iv)</span> Clay</span></td><td>(d) Innermost layer</td></tr><tr><td><span class=\"nb\">(v) Sial</span></td><td>(e) Changes into slate</td></tr></table></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"tw\"><table class=\"dt l\" style=\"font-size:13.5px\"><tr><th>Column A</th><th>Answer</th></tr><tr><td><span class=\"nb\">(i) Core</span></td><td>(d) Innermost layer</td></tr><tr><td><span class=\"nb\"><span class=\"nb\">(ii)</span> Minerals</span></td><td>(c) Has definite chemical composition</td></tr><tr><td><span class=\"nb\"><span class=\"nb\">(iii)</span> Rocks</span></td><td>(a) Used for roads and buildings</td></tr><tr><td><span class=\"nb\"><span class=\"nb\">(iv)</span> Clay</span></td><td>(e) Changes into slate</td></tr><tr><td><span class=\"nb\">(v) Sial</span></td><td>(b) Made of silicon and alumina</td></tr></table></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(i) – (d), <span class=\"nb\">(ii)</span> – (c), <span class=\"nb\">(iii)</span> – (a), <span class=\"nb\">(iv)</span> – (e), (v) – (b)</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Give reasons:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) We cannot go to the centre of the earth:</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>The temperature and pressure at the centre are extremely high.</span></div><div class=\"li\"><span>2.</span><span>It lies about 6,000 km deep below the ocean floor. So, drilling is impossible.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Because of extremely high temperature and pressure and the great depth of about 6,000 km</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) Sedimentary rocks are formed from sediments:</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Rocks break down into small fragments called sediments.</span></div><div class=\"li\"><span>2.</span><span>These fragments are carried by wind or water and deposited in layers.</span></div><div class=\"li\"><span>3.</span><span>Over time, these layers are compressed and hardened to form sedimentary rocks.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Layers of sediments are compressed and hardened over time to form sedimentary rocks.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) Limestone is changed into marble:</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Limestone is a sedimentary rock.</span></div><div class=\"li\"><span>2.</span><span>Under extreme heat and pressure deep inside the Earth, it undergoes a complete physical and chemical change.</span></div><div class=\"li\"><span>3.</span><span>It changes into marble, which is a metamorphic rock.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Extreme heat and pressure change limestone into marble, a metamorphic rock.</span></div></div></div></div>\n</div>"
   },
-  introduction:
-    "In this chapter, we learn about the Earth's layers, rock types, and the rock cycle.",
-  definitions: [],
-  keyPoints: [],
-  formulas: [],
-  crux: [],
-  exercises: [{ id: "c7g2-ex-all", name: "Chapter Solutions", questions: [] }],
-  examples: [],
-  mcqs: [
+  "introduction": "In this chapter, we learn about the Earth's layers, rock types, and the rock cycle.",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "exercises": [
     {
-      id: "cg2-mcq-1",
-      question: "Which is the thinnest layer of the Earth?",
-      options: ["Mantle", "Core", "Crust", "Sima"],
-      correctAnswer: "c",
-      explanation:
-        "The crust is the outermost and thinnest layer of the Earth, only about 5km thick on ocean floors.",
-    },
-    {
-      id: "cg2-mcq-2",
-      question: "The innermost layer of the Earth is the:",
-      options: ["Crust", "Mantle", "Core", "Sial"],
-      correctAnswer: "c",
-      explanation:
-        "The core lies at the center of the Earth and has a radius of about 3500 km.",
-    },
-    {
-      id: "cg2-mcq-3",
-      question: "The Earth's core is mainly made up of:",
-      options: [
-        "Silica and Alumina",
-        "Silica and Magnesium",
-        "Nickel and Iron",
-        "Alumina and Iron",
-      ],
-      correctAnswer: "c",
-      explanation:
-        "The innermost layer (core) is also called 'nife' because it is made of Nickel (Ni) and Iron (Fe).",
-    },
-    {
-      id: "cg2-mcq-4",
-      question:
-        "Rocks formed by the cooling and solidifying of molten magma are called:",
-      options: [
-        "Igneous rocks",
-        "Sedimentary rocks",
-        "Metamorphic rocks",
-        "Fossil rocks",
-      ],
-      correctAnswer: "a",
-      explanation:
-        "Igneous rocks are primary rocks formed directly when molten magma cools and solidifies.",
-    },
-    {
-      id: "cg2-mcq-5",
-      question:
-        "Which type of rock cools down slowly deep inside the Earth's crust?",
-      options: [
-        "Extrusive igneous rock",
-        "Intrusive igneous rock",
-        "Sedimentary rock",
-        "Metamorphic rock",
-      ],
-      correctAnswer: "b",
-      explanation:
-        "Intrusive rocks (like granite) cool down slowly deep inside, forming large grain crystals.",
-    },
-    {
-      id: "cg2-mcq-6",
-      question: "Rocks that contain fossils of dead plants and animals are:",
-      options: [
-        "Igneous rocks",
-        "Metamorphic rocks",
-        "Sedimentary rocks",
-        "Hard rocks",
-      ],
-      correctAnswer: "c",
-      explanation:
-        "Sedimentary rocks are formed by layers of sediments that trap shells, plant remains, and fossils.",
-    },
-    {
-      id: "cg2-mcq-7",
-      question:
-        "Under extreme heat and pressure, limestone changes into which metamorphic rock?",
-      options: ["Granite", "Basalt", "Marble", "Slate"],
-      correctAnswer: "c",
-      explanation:
-        "Marble is a metamorphic rock formed by the transformation of limestone.",
-    },
-    {
-      id: "cg2-mcq-8",
-      question: "The continental mass of the Earth's crust is mainly made of:",
-      options: ["Sial", "Sima", "Nife", "Slate"],
-      correctAnswer: "a",
-      explanation:
-        "Continental crust is called Sial because it consists of Silica (si) and Alumina (al).",
-    },
-    {
-      id: "cg2-mcq-9",
-      question: "The oceanic crust mainly consists of:",
-      options: ["Sial", "Sima", "Nife", "Granite"],
-      correctAnswer: "b",
-      explanation:
-        "Oceanic crust is called Sima because it consists of Silica (si) and Magnesium (ma).",
-    },
-    {
-      id: "cg2-mcq-10",
-      question:
-        "The continuous process in which one rock type transforms into another is the:",
-      options: ["Rock cycle", "Water cycle", "Life cycle", "Soil cycle"],
-      correctAnswer: "a",
-      explanation:
-        "The rock cycle is the continuous transformation of rocks under geological conditions.",
-    },
+      "id": "c7g2-ex-all",
+      "name": "Chapter Solutions",
+      "questions": []
+    }
   ],
-  summary: [],
+  "examples": [],
+  "mcqs": [
+    {
+      "id": "cg2-mcq-1",
+      "question": "<div style='text-align: justify;'>Which is the thinnest layer of the Earth?</div>",
+      "options": [
+        "A):   Mantle",
+        "B):   Core",
+        "C):   Crust",
+        "D):   Sima"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The crust is the outermost and thinnest layer of the Earth, only about 5 km thick on ocean floors.</div>"
+    },
+    {
+      "id": "cg2-mcq-2",
+      "question": "<div style='text-align: justify;'>The innermost layer of the Earth is the:</div>",
+      "options": [
+        "A):   Crust",
+        "B):   Mantle",
+        "C):   Core",
+        "D):   Sial"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The core lies at the centre of the Earth and has a radius of about 3500 km.</div>"
+    },
+    {
+      "id": "cg2-mcq-3",
+      "question": "<div style='text-align: justify;'>The Earth's core is mainly made up of:</div>",
+      "options": [
+        "A):   Silica and Alumina",
+        "B):   Silica and Magnesium",
+        "C):   Nickel and Iron",
+        "D):   Alumina and Iron"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The innermost layer (core) is also called 'nife' because it is made of Nickel (Ni) and Iron (Fe).</div>"
+    },
+    {
+      "id": "cg2-mcq-4",
+      "question": "<div style='text-align: justify;'>Rocks formed by the cooling and solidifying of molten magma are called:</div>",
+      "options": [
+        "A):   Igneous rocks",
+        "B):   Sedimentary rocks",
+        "C):   Metamorphic rocks",
+        "D):   Fossil rocks"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Igneous rocks are primary rocks formed directly when molten magma cools and solidifies.</div>"
+    },
+    {
+      "id": "cg2-mcq-5",
+      "question": "<div style='text-align: justify;'>Which type of rock cools down slowly deep inside the Earth's crust?</div>",
+      "options": [
+        "A):   Extrusive igneous rock",
+        "B):   Intrusive igneous rock",
+        "C):   Sedimentary rock",
+        "D):   Metamorphic rock"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Intrusive rocks (like granite) cool down slowly deep inside, forming large grain crystals.</div>"
+    },
+    {
+      "id": "cg2-mcq-6",
+      "question": "<div style='text-align: justify;'>Rocks that contain fossils of dead plants and animals are:</div>",
+      "options": [
+        "A):   Igneous rocks",
+        "B):   Metamorphic rocks",
+        "C):   Sedimentary rocks",
+        "D):   Hard rocks"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Sedimentary rocks are formed by layers of sediments that trap shells, plant remains, and fossils.</div>"
+    },
+    {
+      "id": "cg2-mcq-7",
+      "question": "<div style='text-align: justify;'>Under extreme heat and pressure, limestone changes into which metamorphic rock?</div>",
+      "options": [
+        "A):   Granite",
+        "B):   Basalt",
+        "C):   Marble",
+        "D):   Slate"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Marble is a metamorphic rock formed by the transformation of limestone.</div>"
+    },
+    {
+      "id": "cg2-mcq-8",
+      "question": "<div style='text-align: justify;'>The continental mass of the Earth's crust is mainly made of:</div>",
+      "options": [
+        "A):   Sial",
+        "B):   Sima",
+        "C):   Nife",
+        "D):   Slate"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Continental crust is called Sial because it consists of silica (si) and alumina (al).</div>"
+    },
+    {
+      "id": "cg2-mcq-9",
+      "question": "<div style='text-align: justify;'>The oceanic crust mainly consists of:</div>",
+      "options": [
+        "A):   Sial",
+        "B):   Sima",
+        "C):   Nife",
+        "D):   Granite"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Oceanic crust is called Sima because it consists of silica (si) and magnesium (ma).</div>"
+    },
+    {
+      "id": "cg2-mcq-10",
+      "question": "<div style='text-align: justify;'>The continuous process in which one rock type transforms into another is the:</div>",
+      "options": [
+        "A):   Rock cycle",
+        "B):   Water cycle",
+        "C):   Life cycle",
+        "D):   Soil cycle"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The rock cycle is the continuous transformation of rocks under geological conditions.</div>"
+    }
+  ],
+  "summary": []
 };
