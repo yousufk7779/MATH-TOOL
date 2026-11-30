@@ -3,259 +3,148 @@ import { ChapterContent } from "../types";
 const themeColor = "#66BB6A"; // Matches getChapterGradient for c7-geo-1
 
 export const c7Geo1: ChapterContent = {
-  id: "c7-geo-1",
-  number: 1,
-  title: "Environment",
-  isHtmlView: true,
-  htmlOverview: `
-        <div style="padding: 10px; color: #fff; text-align: justify; font-family: sans-serif;">
-            <p style="line-height: 1.6; font-size: 16px;">Our environment is everything that surrounds us—including living things (biotic) like plants and animals, and non-living things (abiotic) like land, water, and air. This chapter helps us understand the natural environment, human-made modifications, and the delicate balance of ecosystems.</p>
-            
-            <h3 style="color: ${themeColor}; text-align: left; margin-top: 25px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px;">Key Domains of Environment</h3>
-            <p><b style="color: ${themeColor};">Lithosphere:</b> The solid crust or the hard top layer of the Earth made of rocks and minerals, covered by a thin layer of soil.</p>
-            <p><b style="color: ${themeColor};">Hydrosphere:</b> The domain of water, comprising various sources of water like rivers, lakes, seas, and oceans.</p>
-            <p><b style="color: ${themeColor};">Atmosphere:</b> The thin blanket of air that surrounds the Earth, held by the gravitational force of the Earth.</p>
-            <p><b style="color: ${themeColor};">Biosphere:</b> A narrow zone of the Earth where land, water, and air interact with each other to support life.</p>
- 
-            <h3 style="color: ${themeColor}; text-align: left; margin-top: 25px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px;">Biotic vs Abiotic</h3>
-            <ul style="text-align: left; line-height: 1.6; font-size: 15px; padding-left: 20px;">
-                <li><b style="color: ${themeColor};">Biotic:</b> The world of living organisms (e.g., plants and animals).</li>
-                <li><b style="color: ${themeColor};">Abiotic:</b> The world of non-living elements (e.g., land, water, air).</li>
-            </ul>
- 
-            <h3 style="color: ${themeColor}; text-align: left; margin-top: 25px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px;">Ecosystem</h3>
-            <p style="line-height: 1.6; font-size: 15px;">It is a system formed by the interaction of all living organisms with each other and with the physical and chemical factors of the environment in which they live, all linked by transfer of energy and material.</p>
-        </div>
-    `,
-  htmlExercises: {
-    "c7g1-ex-all": `
-            <div style="padding: 10px; color: #fff; text-align: justify; font-family: sans-serif;">
-                
-                <!-- Q1 -->
-                <h3 style="color: ${themeColor}; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; margin-top: 20px;">1. Answer the following questions:</h3>
-                
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(i) What is an ecosystem?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> An ecosystem is a community of living organisms interacting with each other and their physical environment, linked by the transfer of energy and materials.</p>
-                </div>
- 
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(ii) What do you mean by natural environment?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> The natural environment consists of all living and non-living things that occur naturally on Earth. It comprises land (lithosphere), water (hydrosphere), air (atmosphere), plants, and animals.</p>
-                </div>
- 
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(iii) Which are the major components of the environment?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> The major components are:
-                        <ul style="margin: 5px 0 0 20px; padding: 0; text-align: left; color: #E0E0E0;">
-                            <li><b>Natural environment:</b> Land, water, air, plants, and animals.</li>
-                            <li><b>Human-made environment:</b> Buildings, parks, bridges, roads, and factories.</li>
-                            <li><b>Human environment:</b> Individuals, families, communities, and societies.</li>
-                        </ul>
-                    </p>
-                </div>
- 
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(iv) Give four examples of human made environment.</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Four examples are:
-                        <ol style="margin: 5px 0 0 20px; padding: 0; text-align: left; color: #E0E0E0;">
-                            <li>Buildings</li>
-                            <li>Roads and Bridges</li>
-                            <li>Parks</li>
-                            <li>Factories</li>
-                        </ol>
-                    </p>
-                </div>
- 
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(v) What is lithosphere?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> The lithosphere is the solid crust or the hard top layer of the Earth. It is made of rocks and minerals and is covered by a thin layer of soil. It provides land for agriculture, forests, and human settlements.</p>
-                </div>
- 
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(vi) Which are the two major components of biotic environment?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> The two major components are:
-                        <ul style="margin: 5px 0 0 20px; padding: 0; text-align: left; color: #E0E0E0;">
-                            <li>Plants</li>
-                            <li>Animals</li>
-                        </ul>
-                    </p>
-                </div>
- 
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(vii) What is biosphere?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> The biosphere is the narrow zone of the Earth where land, water, and air interact with each other to support life. It includes both plant and animal kingdoms.</p>
-                </div>
- 
-                <!-- Q2 -->
-                <h3 style="color: ${themeColor}; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; margin-top: 30px;">2. Tick the correct answer:</h3>
-                
-                <div style="margin-bottom: 20px; text-align: left; color: #E0E0E0; line-height: 1.5;">
-                    <p><b>(i) Which is not a natural ecosystem?</b></p>
-                    <p style="margin-left: 15px;">(a) Desert &nbsp;&nbsp;&nbsp;&nbsp; (b) Aquarium &nbsp;&nbsp;&nbsp;&nbsp; (c) Forest</p>
-                    <p style="margin-left: 15px; color: ${themeColor};"><b>✓ Answer: (b) Aquarium</b></p>
-                </div>
- 
-                <div style="margin-bottom: 20px; text-align: left; color: #E0E0E0; line-height: 1.5;">
-                    <p><b>(ii) Which is not a component of human environment?</b></p>
-                    <p style="margin-left: 15px;">(a) Land &nbsp;&nbsp;&nbsp;&nbsp; (b) Religion &nbsp;&nbsp;&nbsp;&nbsp; (c) Community</p>
-                    <p style="margin-left: 15px; color: ${themeColor};"><b>✓ Answer: (a) Land</b></p>
-                </div>
- 
-                <div style="margin-bottom: 20px; text-align: left; color: #E0E0E0; line-height: 1.5;">
-                    <p><b>(iii) Which is a human made environment?</b></p>
-                    <p style="margin-left: 15px;">(a) Mountain &nbsp;&nbsp;&nbsp;&nbsp; (b) Sea &nbsp;&nbsp;&nbsp;&nbsp; (c) Road</p>
-                    <p style="margin-left: 15px; color: ${themeColor};"><b>✓ Answer: (c) Road</b></p>
-                </div>
- 
-                <div style="margin-bottom: 20px; text-align: left; color: #E0E0E0; line-height: 1.5;">
-                    <p><b>(iv) Which is a threat to environment?</b></p>
-                    <p style="margin-left: 15px;">(a) Growing plant &nbsp;&nbsp;&nbsp;&nbsp; (b) Growing population &nbsp;&nbsp;&nbsp;&nbsp; (c) Growing crops</p>
-                    <p style="margin-left: 15px; color: ${themeColor};"><b>✓ Answer: (b) Growing population</b></p>
-                </div>
- 
-                <!-- Q3 -->
-                <h3 style="color: ${themeColor}; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; margin-top: 30px;">3. Match the following:</h3>
-                
-                <table style="width: 100%; border-collapse: collapse; margin-top: 10px; color: #E0E0E0; text-align: left; font-size: 14px; line-height: 1.5;">
-                    <thead>
-                        <tr style="border-bottom: 2px solid rgba(255,255,255,0.2);">
-                            <th style="padding: 8px;">Items</th>
-                            <th style="padding: 8px;">Correct Matches</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(i) Biosphere</td>
-                            <td style="padding: 8px;">(e) Narrow zone where land, water and air interact</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(ii) Atmosphere</td>
-                            <td style="padding: 8px;">(a) Blanket of air which surrounds the earth</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(iii) Hydrosphere</td>
-                            <td style="padding: 8px;">(b) Domain of water</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(iv) Environment</td>
-                            <td style="padding: 8px;">(d) Our surroundings</td>
-                        </tr>
-                    </tbody>
-                </table>
- 
-                <!-- Q4 -->
-                <h3 style="color: ${themeColor}; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; margin-top: 35px;">4. Give reasons:</h3>
-                
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(i) Man modifies his environment:</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Humans modify the natural environment to satisfy their growing needs and live comfortably. For example, they build houses, roads, factories, and clear land for farming.</p>
-                </div>
- 
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(ii) Plants and animals depend on each other:</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Plants produce food and oxygen, which animals need to survive. In return, animals breathe out carbon dioxide needed by plants, and their waste adds nutrients to the soil.</p>
-                </div>
- 
-            </div>
-        `,
+  "id": "c7-geo-1",
+  "number": 1,
+  "title": "Environment",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #66BB6A; color: #C8E6C9; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #66BB6A; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #66BB6A; padding-right: 9px; color: #C8E6C9; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #66BB6A; font-weight: 700; color: #C8E6C9; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(102, 187, 106, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #66BB6A; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #66BB6A !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(102, 187, 106, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #66BB6A !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #C8E6C9; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #C8E6C9 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #66BB6A !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(102, 187, 106, 0.15); border: 1px solid #66BB6A; color: #C8E6C9; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(102, 187, 106, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(102, 187, 106, 0.2); color: #C8E6C9; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #C8E6C9; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #C8E6C9; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #66BB6A; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Environment</div><div class=\"pr s\">Our <span class=\"lb\">environment</span> is everything that surrounds us. It includes living and non-living things.</div><div class=\"pr s\">It has three major components: natural, human-made and human environment.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Biotic and Abiotic</div><div class=\"li\"><span>•</span><span><span class=\"lb\">Biotic:</span> The world of living organisms, such as plants and animals.</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Abiotic:</span> The world of non-living elements, such as land, water and air.</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Domains of the Environment</div><div class=\"li\"><span>•</span><span><span class=\"lb\">Lithosphere:</span> The solid crust or the hard top layer of the Earth. It is made of rocks and minerals and covered by a thin layer of soil.</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Hydrosphere:</span> The domain of water. It includes rivers, lakes, seas and oceans.</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Atmosphere:</span> The thin blanket of air that surrounds the Earth. It is held by the gravitational force of the Earth.</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Biosphere:</span> A narrow zone of the Earth where land, water and air interact with each other to support life.</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Ecosystem</div><div class=\"pr\">An <span class=\"lb\">ecosystem</span> is a system formed by the interaction of all living organisms with each other and with the physical and chemical factors of the environment in which they live. All of them are linked by the transfer of energy and material.</div></div>\n</div>",
+  "htmlExercises": {
+    "c7g1-ex-all": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #66BB6A; color: #C8E6C9; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #66BB6A; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #66BB6A; padding-right: 9px; color: #C8E6C9; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #66BB6A; font-weight: 700; color: #C8E6C9; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(102, 187, 106, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #66BB6A; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #66BB6A !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(102, 187, 106, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #66BB6A !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #C8E6C9; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #C8E6C9 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #66BB6A !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(102, 187, 106, 0.15); border: 1px solid #66BB6A; color: #C8E6C9; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(102, 187, 106, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(102, 187, 106, 0.2); color: #C8E6C9; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #C8E6C9; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #C8E6C9; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #66BB6A; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Answer the following questions:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) What is an ecosystem?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>An ecosystem is a community of living organisms.</span></div><div class=\"li\"><span>2.</span><span>They interact with each other and with their physical environment.</span></div><div class=\"li\"><span>3.</span><span>They are linked by the transfer of energy and materials.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">A community of living organisms interacting with each other and with their physical environment</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) What do you mean by natural environment?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>The natural environment consists of all living and non-living things that occur naturally on Earth.</span></div><div class=\"li\"><span>2.</span><span>It comprises land <span class=\"nb\">(lithosphere),</span> water <span class=\"nb\">(hydrosphere),</span> air <span class=\"nb\">(atmosphere),</span> plants and animals.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">All living and non-living things that occur naturally on Earth</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) Which are the major components of the environment?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Natural environment:</span> land, water, air, plants and animals</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Human-made environment:</span> buildings, parks, bridges, roads and factories</span></div><div class=\"li\"><span>3.</span><span><span class=\"lb\">Human environment:</span> individuals, families, communities and societies</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Natural, human-made and human environment</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) Give four examples of human made environment.</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Buildings</span></div><div class=\"li\"><span>2.</span><span>Roads and bridges</span></div><div class=\"li\"><span>3.</span><span>Parks</span></div><div class=\"li\"><span>4.</span><span>Factories</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Buildings, roads and bridges, parks and factories</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) What is lithosphere?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>The lithosphere is the solid crust or the hard top layer of the Earth.</span></div><div class=\"li\"><span>2.</span><span>It is made of rocks and minerals and is covered by a thin layer of soil.</span></div><div class=\"li\"><span>3.</span><span>It provides land for agriculture, forests and human settlements.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">The solid crust or the hard top layer of the Earth</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vi) Which are the two major components of biotic environment?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Plants</span></div><div class=\"li\"><span>2.</span><span>Animals</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Plants and animals</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vii) What is biosphere?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>The biosphere is the narrow zone of the Earth where land, water and air interact with each other to support life.</span></div><div class=\"li\"><span>2.</span><span>It includes both plant and animal kingdoms.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">The narrow zone of the Earth where land, water and air interact to support life</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Tick the correct answer:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Which is not a natural ecosystem?</div><div class=\"opt\">(a) Desert</div><div class=\"opt\">(b) Aquarium</div><div class=\"opt\">(c) Forest</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">An aquarium is made by humans. Deserts and forests occur naturally.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(b) Aquarium</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) Which is not a component of human environment?</div><div class=\"opt\">(a) Land</div><div class=\"opt\">(b) Religion</div><div class=\"opt\">(c) Community</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Land is a component of the natural environment.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(a) Land</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) Which is a human made environment?</div><div class=\"opt\">(a) Mountain</div><div class=\"opt\">(b) Sea</div><div class=\"opt\">(c) Road</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Roads are built by humans. Mountains and seas are natural.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(c) Road</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) Which is a threat to environment?</div><div class=\"opt\">(a) Growing plant</div><div class=\"opt\">(b) Growing population</div><div class=\"opt\">(c) Growing crops</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">A growing population increases the pressure on natural resources.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(b) Growing population</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Match the following:</div><div class=\"tw\"><table class=\"dt l\" style=\"font-size:13.5px\"><tr><th>Column A</th><th>Column B</th></tr><tr><td>(i) Biosphere</td><td>(a) Blanket of air which surrounds the earth</td></tr><tr><td><span class=\"nb\">(ii)</span> Atmosphere</td><td>(b) Domain of water</td></tr><tr><td><span class=\"nb\">(iii)</span> Hydrosphere</td><td>(c) Our surroundings</td></tr><tr><td><span class=\"nb\">(iv)</span> Environment</td><td>(d) Narrow zone where land, water and air interact</td></tr></table></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"tw\"><table class=\"dt l\" style=\"font-size:13.5px\"><tr><th>Column A</th><th>Answer</th></tr><tr><td>(i) Biosphere</td><td>(d) Narrow zone where land, water and air interact</td></tr><tr><td><span class=\"nb\">(ii)</span> Atmosphere</td><td>(a) Blanket of air which surrounds the earth</td></tr><tr><td><span class=\"nb\">(iii)</span> Hydrosphere</td><td>(b) Domain of water</td></tr><tr><td><span class=\"nb\">(iv)</span> Environment</td><td>(c) Our surroundings</td></tr></table></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(i) – (d), <span class=\"nb\">(ii)</span> – (a), <span class=\"nb\">(iii)</span> – (b), <span class=\"nb\">(iv)</span> – (c)</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Give reasons:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Man modifies his environment:</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Humans modify the natural environment to satisfy their growing needs and live comfortably.</span></div><div class=\"li\"><span>2.</span><span>For example, they build houses, roads and factories, and clear land for farming.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">To satisfy growing needs and live comfortably</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) Plants and animals depend on each other:</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Plants produce food and oxygen, which animals need to survive.</span></div><div class=\"li\"><span>2.</span><span>Animals breathe out carbon dioxide, which plants need.</span></div><div class=\"li\"><span>3.</span><span>The waste of animals adds nutrients to the soil.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Plants give food and oxygen to animals. Animals give carbon dioxide and nutrients to plants.</span></div></div></div></div>\n</div>"
   },
-  introduction:
-    "In this chapter, we explore our environment, key domains, and ecosystems.",
-  definitions: [],
-  keyPoints: [],
-  formulas: [],
-  crux: [],
-  exercises: [{ id: "c7g1-ex-all", name: "Chapter Solutions", questions: [] }],
-  examples: [],
-  mcqs: [
+  "introduction": "In this chapter, we explore our environment, key domains, and ecosystems.",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "exercises": [
     {
-      id: "cg1-mcq-1",
-      question: "What is the world of living organisms called?",
-      options: ["Abiotic", "Biotic", "Artificial", "Modern"],
-      correctAnswer: "b",
-      explanation:
-        "Biotic refers to the living components of the environment, like plants and animals.",
-    },
-    {
-      id: "cg1-mcq-2",
-      question: "Which of the following is NOT a natural ecosystem?",
-      options: ["Forest", "Aquarium", "Desert", "Ocean"],
-      correctAnswer: "b",
-      explanation:
-        "An aquarium is human-made, whereas forests, deserts, and oceans occur naturally.",
-    },
-    {
-      id: "cg1-mcq-3",
-      question:
-        "The solid crust or the hard top layer of the Earth is called the:",
-      options: ["Atmosphere", "Hydrosphere", "Lithosphere", "Biosphere"],
-      correctAnswer: "c",
-      explanation:
-        "Lithosphere is the solid top layer made of rocks and minerals.",
-    },
-    {
-      id: "cg1-mcq-4",
-      question: "Which gas protects us from the harmful rays of the sun?",
-      options: ["Oxygen", "Ozone", "Nitrogen", "Helium"],
-      correctAnswer: "b",
-      explanation:
-        "The ozone layer in the atmosphere filters out harmful ultraviolet (UV) solar rays.",
-    },
-    {
-      id: "cg1-mcq-5",
-      question: "The domain of water is referred to as:",
-      options: ["Atmosphere", "Hydrosphere", "Biosphere", "Lithosphere"],
-      correctAnswer: "b",
-      explanation:
-        "Hydrosphere is the water domain of the Earth, including oceans, rivers, and lakes.",
-    },
-    {
-      id: "cg1-mcq-6",
-      question: "The thin blanket of air that surrounds the Earth is the:",
-      options: ["Biosphere", "Atmosphere", "Lithosphere", "Hydrosphere"],
-      correctAnswer: "b",
-      explanation:
-        "The atmosphere is the protective layer of air held by the Earth's gravity.",
-    },
-    {
-      id: "cg1-mcq-7",
-      question:
-        "The narrow zone where land, water, and air interact to support life is:",
-      options: ["Troposphere", "Stratosphere", "Biosphere", "Mesosphere"],
-      correctAnswer: "c",
-      explanation:
-        "Biosphere is the zone of life where biotic and abiotic components interact.",
-    },
-    {
-      id: "cg1-mcq-8",
-      question: "Which of these is a human-made environment?",
-      options: ["Mountain", "Sea", "Road", "Forest"],
-      correctAnswer: "c",
-      explanation:
-        "Roads are built by humans, while mountains, seas, and forests are natural.",
-    },
-    {
-      id: "cg1-mcq-9",
-      question: "When is World Environment Day celebrated every year?",
-      options: ["5th June", "15th August", "26th January", "2nd October"],
-      correctAnswer: "a",
-      explanation:
-        "World Environment Day is celebrated globally on June 5th to raise eco-awareness.",
-    },
-    {
-      id: "cg1-mcq-10",
-      question: "Which of the following is a threat to our environment?",
-      options: [
-        "Growing plants",
-        "Growing population",
-        "Growing crops",
-        "Rainfall",
-      ],
-      correctAnswer: "b",
-      explanation:
-        "Rapidly growing human population increases pressure on natural resources.",
-    },
+      "id": "c7g1-ex-all",
+      "name": "Chapter Solutions",
+      "questions": []
+    }
   ],
-  summary: [],
+  "examples": [],
+  "mcqs": [
+    {
+      "id": "cg1-mcq-1",
+      "question": "<div style='text-align: justify;'>What is the world of living organisms called?</div>",
+      "options": [
+        "A):   Abiotic",
+        "B):   Biotic",
+        "C):   Artificial",
+        "D):   Modern"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Biotic refers to the living components of the environment, like plants and animals.</div>"
+    },
+    {
+      "id": "cg1-mcq-2",
+      "question": "<div style='text-align: justify;'>Which of the following is NOT a natural ecosystem?</div>",
+      "options": [
+        "A):   Forest",
+        "B):   Aquarium",
+        "C):   Desert",
+        "D):   Ocean"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>An aquarium is human-made, whereas forests, deserts, and oceans occur naturally.</div>"
+    },
+    {
+      "id": "cg1-mcq-3",
+      "question": "<div style='text-align: justify;'>The solid crust or the hard top layer of the Earth is called the:</div>",
+      "options": [
+        "A):   Atmosphere",
+        "B):   Hydrosphere",
+        "C):   Lithosphere",
+        "D):   Biosphere"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Lithosphere is the solid top layer made of rocks and minerals.</div>"
+    },
+    {
+      "id": "cg1-mcq-4",
+      "question": "<div style='text-align: justify;'>Which gas protects us from the harmful rays of the sun?</div>",
+      "options": [
+        "A):   Oxygen",
+        "B):   Ozone",
+        "C):   Nitrogen",
+        "D):   Helium"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The ozone layer in the atmosphere filters out harmful ultraviolet (UV) solar rays.</div>"
+    },
+    {
+      "id": "cg1-mcq-5",
+      "question": "<div style='text-align: justify;'>The domain of water is referred to as:</div>",
+      "options": [
+        "A):   Atmosphere",
+        "B):   Hydrosphere",
+        "C):   Biosphere",
+        "D):   Lithosphere"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Hydrosphere is the water domain of the Earth, including oceans, rivers, and lakes.</div>"
+    },
+    {
+      "id": "cg1-mcq-6",
+      "question": "<div style='text-align: justify;'>The thin blanket of air that surrounds the Earth is the:</div>",
+      "options": [
+        "A):   Biosphere",
+        "B):   Atmosphere",
+        "C):   Lithosphere",
+        "D):   Hydrosphere"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The atmosphere is the protective layer of air held by the Earth's gravity.</div>"
+    },
+    {
+      "id": "cg1-mcq-7",
+      "question": "<div style='text-align: justify;'>The narrow zone where land, water, and air interact to support life is:</div>",
+      "options": [
+        "A):   Troposphere",
+        "B):   Stratosphere",
+        "C):   Biosphere",
+        "D):   Mesosphere"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Biosphere is the zone of life where biotic and abiotic components interact.</div>"
+    },
+    {
+      "id": "cg1-mcq-8",
+      "question": "<div style='text-align: justify;'>Which of these is a human-made environment?</div>",
+      "options": [
+        "A):   Mountain",
+        "B):   Sea",
+        "C):   Road",
+        "D):   Forest"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Roads are built by humans, while mountains, seas, and forests are natural.</div>"
+    },
+    {
+      "id": "cg1-mcq-9",
+      "question": "<div style='text-align: justify;'>When is World Environment Day celebrated every year?</div>",
+      "options": [
+        "A):   5th June",
+        "B):   15th August",
+        "C):   26th January",
+        "D):   2nd October"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>World Environment Day is celebrated all over the world on 5th June to raise awareness about the environment.</div>"
+    },
+    {
+      "id": "cg1-mcq-10",
+      "question": "<div style='text-align: justify;'>Which of the following is a threat to our environment?</div>",
+      "options": [
+        "A):   Growing plants",
+        "B):   Growing population",
+        "C):   Growing crops",
+        "D):   Rainfall"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Rapidly growing human population increases pressure on natural resources.</div>"
+    }
+  ],
+  "summary": []
 };
