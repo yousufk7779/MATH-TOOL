@@ -1,265 +1,292 @@
-// Class 11 English (Writing & Grammar) - Module 5: Article, Speech, Report & Debate Writing
-// Standardized for JKBOSE & CBSE / NCERT Curriculum
-// Gold Standard 3-Tab Architecture & Master Skills Toolkit
-// Theme Color: #FF8A65 (Sunset Coral / Terracotta Theme)
+import { ChapterContent } from "../types";
 
-const themeColor = "#FF8A65";
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 1: REFERENCE OVERVIEW                         */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngW5HtmlOverview = "\n<style>\n  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {\n    text-align: justify !important;\n  }\n  h1, h2, h3, h4, h5, h6 { text-align: left; }\n  .text-center { text-align: center !important; }\n  .text-left { text-align: left !important; }\n</style>\n\n<div style=\"padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;\">\n\n  <!-- QUICK GLOSSARY & EXAM BLUEPRINT CARD -->\n  <div style=\"background: rgba(255, 138, 101, 0.06); border: 1.5px solid #FF8A65; border-radius: 12px; padding: 18px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);\">\n    <h2 class=\"text-center\" style=\"color: #FF8A65; font-weight: bold; margin: 0 0 6px 0; font-size: 20px;\">📰 Article, Speech, Report &amp; Debate Writing &mdash; Master Exam Blueprint</h2>\n    <p class=\"text-center\" style=\"color: #FFCCBC; margin: 0 0 16px 0; font-size: 14.5px;\">Long Composition Hub &bull; Section B &bull; 8 Marks Guaranteed Board Strategy</p>\n\n    <div style=\"display: flex; flex-direction: column; gap: 12px;\">\n      <div style=\"background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FF8A65; border-radius: 6px;\">\n        <b style=\"color: #FF8A65; font-size: 16px; display: block; margin-bottom: 4px;\">1. Official Board Marking Scheme (8 Marks Total):</b>\n        <span style=\"color: #FFFFFF; font-size: 15px; line-height: 1.6;\">\n          &bull; <b>Format (1 Mark):</b> Heading &amp; Byline (Article); Salutation &amp; Formal Close (Speech); Headline, Byline &amp; Dateline (Report); Salutation, Motion Declaration &amp; Sign-off (Debate).<br/>\n          &bull; <b>Content (4 Marks):</b> Analytical depth, strong factual backing, logical argumentation, sequential progression, practical solutions.<br/>\n          &bull; <b>Expression &amp; Accuracy (3 Marks):</b> Grammatical correctness, lexical diversity, rhetorical finesse, cohesion, and adherence to 120&ndash;150 words (JKBOSE) / 150&ndash;200 words (CBSE).\n        </span>\n      </div>\n      <div style=\"background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FF8A65; border-radius: 6px;\">\n        <b style=\"color: #FF8A65; font-size: 16px; display: block; margin-bottom: 4px;\">2. Register &amp; Voice Differentiators:</b>\n        <span style=\"color: #FFFFFF; font-size: 15px; line-height: 1.6;\">\n          &bull; <b>Article:</b> Objective, thought-provoking, journalistic, formal analytical prose.<br/>\n          &bull; <b>Speech:</b> Rhetorical, persuasive, direct audience address, oral cadence, rhetorical questions.<br/>\n          &bull; <b>Report:</b> Past tense, passive voice, strictly factual, zero personal bias, chronological events.<br/>\n          &bull; <b>Debate:</b> Passionate, argumentative, counter-rebuttals, explicit stance (strictly FOR or AGAINST).\n        </span>\n      </div>\n    </div>\n  </div>\n\n  <!-- SECTION 1: ARTICLE WRITING -->\n  <h2 style=\"color: #FF8A65; font-weight: bold; border-bottom: 2px solid #FF8A65; padding-bottom: 6px; margin-top: 30px;\">1. Article Writing Masterclass</h2>\n  <p>An article is an expressive piece of journalistic prose designed to analyze contemporary social issues, scientific dilemmas, cultural trends, or environmental challenges. It aims to persuade, inform, and stimulate critical contemplation among readers.</p>\n\n  <div style=\"display: flex; flex-direction: column; gap: 14px; margin: 18px 0;\">\n    <div style=\"background: rgba(255, 138, 101, 0.08); border-left: 4px solid #FF8A65; padding: 12px 16px; border-radius: 4px;\">\n      <b style=\"color: #FF8A65; font-size: 16px;\">(i) Title &amp; Byline:</b>\n      <p style=\"margin: 6px 0 0 0; color: #FFFFFF;\">The title must be catchy, relevant, and concise (under 6 words). Capitalize major words. Below the title, write <i>&ldquo;By [Name / Designation]&rdquo;</i> left-aligned or centered.</p>\n    </div>\n    <div style=\"background: rgba(255, 138, 101, 0.08); border-left: 4px solid #FF8A65; padding: 12px 16px; border-radius: 4px;\">\n      <b style=\"color: #FF8A65; font-size: 16px;\">(ii) The 4-Paragraph Article Blueprint:</b>\n      <p style=\"margin: 6px 0 0 0; color: #FFFFFF;\">\n        <b>Para 1 (Introduction):</b> Hook the reader with a stark fact, quote, or rhetorical question. Define the scope of the problem.<br/>\n        <b>Para 2 (Causes &amp; Drivers):</b> Analyze why this phenomenon is happening (economic, sociological, or technological drivers).<br/>\n        <b>Para 3 (Impact &amp; Consequences):</b> Detail real-life repercussions on individuals, communities, or the environment.<br/>\n        <b>Para 4 (Remedies &amp; Vision):</b> Propose pragmatic, visionary solutions followed by a memorable concluding takeaway.\n      </p>\n    </div>\n  </div>\n\n  <!-- SECTION 2: SPEECH WRITING -->\n  <h2 style=\"color: #FF8A65; font-weight: bold; border-bottom: 2px solid #FF8A65; padding-bottom: 6px; margin-top: 35px;\">2. Speech Writing Masterclass</h2>\n  <p>A speech is a live oral presentation delivered to a specific audience (school assembly, conference, public symposium). It relies on verbal energy, emotional empathy, rhythm, and persuasive rhetorical devices.</p>\n\n  <div style=\"display: flex; flex-direction: column; gap: 14px; margin: 18px 0;\">\n    <div style=\"background: rgba(255, 138, 101, 0.08); border-left: 4px solid #FF8A65; padding: 12px 16px; border-radius: 4px;\">\n      <b style=\"color: #FF8A65; font-size: 16px;\">(i) Formal Salutation &amp; Self-Introduction:</b>\n      <p style=\"margin: 6px 0 0 0; color: #FFFFFF;\">Begin by acknowledging the audience in order of hierarchy: <i>&ldquo;Respected Principal, esteemed teachers, and my dear friends, a very inspiring good morning to one and all. I, [Name], stand before you today to share my perspectives on...&rdquo;</i>.</p>\n    </div>\n    <div style=\"background: rgba(255, 138, 101, 0.08); border-left: 4px solid #FF8A65; padding: 12px 16px; border-radius: 4px;\">\n      <b style=\"color: #FF8A65; font-size: 16px;\">(ii) Rhetorical Devices for Maximum Marks:</b>\n      <p style=\"margin: 6px 0 0 0; color: #FFFFFF;\">\n        &bull; <b>Rhetorical Questions:</b> <i>&ldquo;Can we truly call ourselves educated if our streets remain choked with plastic?&rdquo;</i><br/>\n        &bull; <b>Rule of Three (Tricolon):</b> <i>&ldquo;Together, we must resist, reform, and rebuild.&rdquo;</i><br/>\n        &bull; <b>Direct Audience Inclusivity:</b> Use pronouns like <i>&lsquo;we&rsquo;</i>, <i>&lsquo;our&rsquo;</i>, and <i>&lsquo;us&rsquo;</i> to build collective ownership.\n      </p>\n    </div>\n    <div style=\"background: rgba(255, 138, 101, 0.08); border-left: 4px solid #FF8A65; padding: 12px 16px; border-radius: 4px;\">\n      <b style=\"color: #FF8A65; font-size: 16px;\">(iii) Formal Vote of Thanks:</b>\n      <p style=\"margin: 6px 0 0 0; color: #FFFFFF;\">Always conclude with: <i>&ldquo;Thank you for your patient listening, and have a wonderful day ahead!&rdquo;</i>.</p>\n    </div>\n  </div>\n\n  <!-- SECTION 3: REPORT WRITING -->\n  <h2 style=\"color: #FF8A65; font-weight: bold; border-bottom: 2px solid #FF8A65; padding-bottom: 6px; margin-top: 35px;\">3. Report Writing Masterclass (Event &amp; Accident Reports)</h2>\n  <p>A report is an objective, factual record of an event that has already occurred (such as a school annual function, science exhibition, sports meet, or a fire/flood disaster). It is published in a school magazine or a newspaper.</p>\n\n  <div style=\"display: flex; flex-direction: column; gap: 14px; margin: 18px 0;\">\n    <div style=\"background: rgba(255, 138, 101, 0.08); border-left: 4px solid #FF8A65; padding: 12px 16px; border-radius: 4px;\">\n      <b style=\"color: #FF8A65; font-size: 16px;\">(i) Format Blueprint:</b>\n      <p style=\"margin: 6px 0 0 0; color: #FFFFFF;\">\n        1. <b>Headline:</b> Bold, eye-catching, written in present tense (e.g. <i>&ldquo;ANNUAL ATHLETIC MEET CONCLUDES WITH POMP &amp; GLORY&rdquo;</i>).<br/>\n        2. <b>Byline:</b> <i>By [Name], Student Reporter / Staff Correspondent</i>.<br/>\n        3. <b>Dateline (for Newspaper Reports):</b> <i>SRINAGAR, 15th October</i>.\n      </p>\n    </div>\n    <div style=\"background: rgba(255, 138, 101, 0.08); border-left: 4px solid #FF8A65; padding: 12px 16px; border-radius: 4px;\">\n      <b style=\"color: #FF8A65; font-size: 16px;\">(ii) The Past Tense &amp; Passive Voice Imperative:</b>\n      <p style=\"margin: 6px 0 0 0; color: #FFFFFF;\">Since the event has already concluded, the report must strictly be composed in the <b>Past Tense</b> (<i>was inaugurated, were presented, witnessed</i>). Use the passive voice to maintain objective impartiality.</p>\n    </div>\n  </div>\n\n  <!-- SECTION 4: DEBATE WRITING -->\n  <h2 style=\"color: #FF8A65; font-weight: bold; border-bottom: 2px solid #FF8A65; padding-bottom: 6px; margin-top: 35px;\">4. Debate Writing Masterclass (For or Against the Motion)</h2>\n  <p>A debate is a structured verbal duel where the speaker takes an unequivocal stand either completely <b>FOR</b> or completely <b>AGAINST</b> a controversial motion. Fence-sitting (being neutral) is strictly prohibited.</p>\n\n  <div style=\"display: flex; flex-direction: column; gap: 14px; margin: 18px 0;\">\n    <div style=\"background: rgba(255, 138, 101, 0.08); border-left: 4px solid #FF8A65; padding: 12px 16px; border-radius: 4px;\">\n      <b style=\"color: #FF8A65; font-size: 16px;\">(i) Formal Opening &amp; Explicit Stance Declaration:</b>\n      <p style=\"margin: 6px 0 0 0; color: #FFFFFF;\"><i>&ldquo;Honourable Chairperson, esteemed members of the jury, worthy opponents, and dear audience. I, [Name], stand before you today to firmly support / strongly oppose the motion: &lsquo;[Motion Title]&rsquo;.&rdquo;</i></p>\n    </div>\n    <div style=\"background: rgba(255, 138, 101, 0.08); border-left: 4px solid #FF8A65; padding: 12px 16px; border-radius: 4px;\">\n      <b style=\"color: #FF8A65; font-size: 16px;\">(ii) Rebuttal Strategy:</b>\n      <p style=\"margin: 6px 0 0 0; color: #FFFFFF;\">Anticipate and debunk the opposite camp&rsquo;s arguments: <i>&ldquo;My worthy opponents would have you believe that... however, they fail to recognize that...&rdquo;</i>.</p>\n    </div>\n  </div>\n\n  <!-- SECTION 5: MASTER COMPARATIVE CHECKLIST -->\n  <h2 style=\"color: #FF8A65; font-weight: bold; border-bottom: 2px solid #FF8A65; padding-bottom: 6px; margin-top: 35px;\">5. Master Comparative Checklist: Article vs. Speech vs. Report vs. Debate</h2>\n  <div style=\"overflow-x: auto; margin: 18px 0;\">\n    <table style=\"width: 100%; border-collapse: collapse; background: rgba(0,0,0,0.35); font-size: 14px;\">\n      <thead>\n        <tr style=\"background: rgba(255, 138, 101, 0.2); color: #FF8A65;\">\n          <th style=\"border: 1px solid rgba(255, 138, 101, 0.4); padding: 10px; text-align: left;\">Element</th>\n          <th style=\"border: 1px solid rgba(255, 138, 101, 0.4); padding: 10px; text-align: left;\">Article</th>\n          <th style=\"border: 1px solid rgba(255, 138, 101, 0.4); padding: 10px; text-align: left;\">Speech</th>\n          <th style=\"border: 1px solid rgba(255, 138, 101, 0.4); padding: 10px; text-align: left;\">Report</th>\n          <th style=\"border: 1px solid rgba(255, 138, 101, 0.4); padding: 10px; text-align: left;\">Debate</th>\n        </tr>\n      </thead>\n      <tbody>\n        <tr>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; font-weight: bold; color: #FFCCBC;\">Primary Header</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">Catchy Title + Byline</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">Topic Title (Optional)</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">Headline + Byline + Dateline</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">Motion Title + Stance</td>\n        </tr>\n        <tr>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; font-weight: bold; color: #FFCCBC;\">Salutation</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #FF5252;\">NONE (Omitted)</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #00E676;\">MANDATORY</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #FF5252;\">NONE (Omitted)</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #00E676;\">MANDATORY (Judges &amp; Opponents)</td>\n        </tr>\n        <tr>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; font-weight: bold; color: #FFCCBC;\">Dominant Tense</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">Present &amp; Future</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">Present &amp; Imperative</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #FFD54F;\">PAST TENSE (Mandatory)</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">Present &amp; Conditional</td>\n        </tr>\n        <tr>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; font-weight: bold; color: #FFCCBC;\">Conclusion</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">Remedies &amp; Hope</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">Vote of Thanks</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">Summary &amp; Outcome</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">Final Verdict &amp; Thanks</td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n\n  <!-- SECTION 6: CRITICAL EXAM PITFALLS -->\n  <div style=\"background: rgba(255, 82, 82, 0.08); border-left: 4px solid #FF5252; padding: 16px; border-radius: 6px; margin: 24px 0;\">\n    <h3 style=\"color: #FF5252; margin: 0 0 8px 0; font-size: 17px; font-weight: bold;\">⚠️ Critical Long Composition Pitfalls to Avoid:</h3>\n    <ul style=\"margin: 0; padding-left: 20px; color: #FFFFFF; font-size: 15px; line-height: 1.7;\">\n      <li><b>Writing Salutations in an Article or Report:</b> Saying <i>&ldquo;Good morning everyone&rdquo;</i> in an article or report leads to an instant 1-mark format deduction.</li>\n      <li><b>Taking a Middle Ground in Debates:</b> Saying <i>&ldquo;I agree with some parts and disagree with other parts&rdquo;</i> ruins your debate score. You must be 100% FOR or 100% AGAINST.</li>\n      <li><b>Writing Reports in Present Tense:</b> Reports document events that have already happened; writing them in present continuous tense is a serious grammatical error.</li>\n      <li><b>Forgetting the Byline:</b> Omitting <i>&ldquo;By [Name]&rdquo;</i> in articles and reports results in loss of format marks.</li>\n    </ul>\n  </div>\n\n</div>\n";
-
-/* -------------------------------------------------------------------------- */
-/*                     TAB 2: SOLUTIONS & MODEL EXEMPLARS                     */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngW5HtmlSolutions = "\n<style>\n  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {\n    text-align: justify !important;\n  }\n  h1, h2, h3, h4, h5, h6 { text-align: left; }\n  .text-center { text-align: center !important; }\n  .text-left { text-align: left !important; }\n</style>\n\n<div style=\"padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;\">\n\n  <div style=\"background: rgba(255, 138, 101, 0.06); border: 1.5px solid #FF8A65; border-radius: 12px; padding: 16px; margin-bottom: 25px;\">\n    <h2 class=\"text-center\" style=\"color: #FF8A65; margin: 0 0 6px 0; font-size: 20px; font-weight: bold;\">📚 High-Scoring Board Exemplars &amp; Model Solutions</h2>\n    <p class=\"text-center\" style=\"color: #FFCCBC; margin: 0; font-size: 14.5px;\">8 Master Solved Compositions &bull; Articles, Speeches, Reports &amp; Debates &bull; Full Marking Standards</p>\n  </div>\n\n  <!-- ARTICLE 1: FAST FASHION -->\n  <div style=\"margin: 22px 0;\">\n    <h3 style=\"color: #FF8A65; margin-bottom: 8px;\">Sample 1: Article &mdash; Fast Fashion &amp; The Ecological Catastrophe</h3>\n    <p style=\"color: #CBD5E1; font-size: 14.5px; margin-bottom: 10px;\">\n      <b>Question:</b> The global addiction to ultra-cheap &lsquo;fast fashion&rsquo; is leading to colossal water depletion, toxic textile dyeing, and synthetic waste accumulation in landfills. Write an article in 120&ndash;150 words for a national magazine examining this crisis and advocating sustainable consumption. You are Karan/Kavita.\n    </p>\n    <div style=\"background: #181216; border: 1.5px solid #FF8A65; border-radius: 8px; padding: 18px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\">\n      <div style=\"text-align: center; font-weight: bold; font-size: 18px; color: #FF8A65; margin-bottom: 4px;\">THE HIDDEN COST OF CHEAP THREADS: FAST FASHION&rsquo;S TOLL</div>\n      <div style=\"text-align: center; color: #FFCCBC; font-size: 13.5px; margin-bottom: 14px;\">By Kavita Sharma, Environmental Fellow</div>\n      \n      <p style=\"color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin-bottom: 12px;\">\n        In an era dominated by hyper-accelerated digital trends, our wardrobes are expanding while the planet is suffocating. Behind the dazzling retail discounts and seasonal hauls lies the grim reality of &lsquo;fast fashion&rsquo; &mdash; the world&rsquo;s second-largest industrial polluter.\n      </p>\n      <p style=\"color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin-bottom: 12px;\">\n        Producing a single cotton t-shirt consumes nearly 2,700 liters of freshwater, while toxic chemical dyes poison agricultural river basins across developing nations. Furthermore, the reliance on petroleum-derived synthetics like polyester means millions of microplastics leach into marine ecosystems with every domestic wash cycle, entering the human food chain. Garments designed to be worn barely three times end up clogging landfills in the Global South.\n      </p>\n      <p style=\"color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin-bottom: 12px;\">\n        To arrest this ecological haemorrhage, consumers must embrace mindful minimalism: purchasing durable, organic fibers, supporting thrift markets, and rejecting viral throwaway trends. Governments must mandate circular recycling audits for multinational apparel brands. True elegance lies not in endless novelty, but in preserving the living earth.\n      </p>\n    </div>\n  </div>\n\n  <!-- SPEECH 1: STEM FOR GIRLS -->\n  <div style=\"margin: 22px 0;\">\n    <h3 style=\"color: #FF8A65; margin-bottom: 8px;\">Sample 2: Speech &mdash; Empowering Girls in STEM (Morning Assembly)</h3>\n    <p style=\"color: #CBD5E1; font-size: 14.5px; margin-bottom: 10px;\">\n      <b>Question:</b> You are Aarush/Aarohi, Head Girl of Modern Senior Secondary School, Srinagar. Deliver a speech in 120&ndash;150 words in the morning assembly on &lsquo;Dismantling Stereotypes: Empowering Girls in STEM Education&rsquo;.\n    </p>\n    <div style=\"background: #181216; border: 1.5px solid #FF8A65; border-radius: 8px; padding: 18px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\">\n      <p style=\"color: #FFCCBC; font-size: 14.5px; line-height: 1.65; margin-bottom: 10px;\">\n        Respected Principal, esteemed teachers, and my dear fellow students, a very inspiring morning to one and all!\n      </p>\n      <p style=\"color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin-bottom: 12px;\">\n        I stand before you today to shatter an archaic myth &mdash; the absurd notion that scientific rigour, coding brilliance, and engineering calculations are exclusively male domains. For decades, cultural conditioning has subtly steered bright young girls away from laboratories and mathematical frontiers into conventional societal moulds.\n      </p>\n      <p style=\"color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin-bottom: 12px;\">\n        Yet history and contemporary triumphs tell a radically different story. From the legendary space trajectories calculated by Katherine Johnson to the aerospace marvels engineered by India&rsquo;s &lsquo;Rocket Women&rsquo; of ISRO, women have repeatedly proven that scientific intellect knows no gender. When we deny girls equal access to robotics laboratories and coding camps, we handicap half of humanity&rsquo;s creative problem-solving potential.\n      </p>\n      <p style=\"color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin-bottom: 12px;\">\n        Let us build classrooms free of bias, celebrate our female innovators, and encourage every young girl to dream of stars, algorithms, and quantum leaps.\n      </p>\n      <p style=\"color: #FFCCBC; font-size: 14px; margin-top: 10px;\">\n        Thank you, and let curiosity guide your journey!\n      </p>\n    </div>\n  </div>\n\n  <!-- REPORT 1: ANNUAL SPORTS MEET -->\n  <div style=\"margin: 22px 0;\">\n    <h3 style=\"color: #FF8A65; margin-bottom: 8px;\">Sample 3: School Magazine Report &mdash; Annual Sports &amp; Athletic Meet</h3>\n    <p style=\"color: #CBD5E1; font-size: 14.5px; margin-bottom: 10px;\">\n      <b>Question:</b> You are Rohan/Roshni, Sports Editor of Army Public School, Jammu. Write a report in 120&ndash;150 words for your school annual magazine covering &lsquo;SPARDHA 2026&rsquo;, the 25th Annual Athletic Meet.\n    </p>\n    <div style=\"background: #181216; border: 1.5px solid #FF8A65; border-radius: 8px; padding: 18px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\">\n      <div style=\"text-align: center; font-weight: bold; font-size: 18px; color: #FF8A65; margin-bottom: 4px;\">SPARDHA 2026: 25TH ANNUAL ATHLETIC MEET CONCLUDES WITH POMP</div>\n      <div style=\"text-align: center; color: #FFCCBC; font-size: 13.5px; margin-bottom: 14px;\">By Roshni Jamwal, Student Sports Editor</div>\n\n      <p style=\"color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin-bottom: 12px;\">\n        Army Public School, Jammu celebrated its Silver Jubilee Annual Athletic Meet, &lsquo;SPARDHA 2026&rsquo;, with immense zeal and athletic splendour on 22nd October 2026 at the Cantonment Stadium. Major General V.K. Narula, GOC 26 Infantry Division, graced the occasion as the Chief Guest.\n      </p>\n      <p style=\"color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin-bottom: 12px;\">\n        The event commenced with an impressive march-past by all four school houses, followed by the lighting of the sports torch and the athletes&rsquo; solemn oath. Over five hundred track-and-field enthusiasts competed fervently across track events, high jump, shot put, and obstacle relays. The highlight of the day was the nail-biting 4x100m inter-house relay, which drew thunderous cheers from the packed pavilions.\n      </p>\n      <p style=\"color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin-bottom: 12px;\">\n        Shivaji House lifted the coveted Overall Championship Trophy, while Aryan Raina of Class XII-B was declared the Best Athlete of the Year. Addressing the gathering, the Chief Guest lauded the school&rsquo;s athletic infrastructure and emphasized that sportsmanship builds unyielding moral fortitude. The event concluded with the National Anthem.\n      </p>\n    </div>\n  </div>\n\n  <!-- DEBATE 1: AI & HUMAN CREATIVITY -->\n  <div style=\"margin: 22px 0;\">\n    <h3 style=\"color: #FF8A65; margin-bottom: 8px;\">Sample 4: Debate &mdash; &lsquo;AI Will Diminish Human Creativity&rsquo; (FOR The Motion)</h3>\n    <p style=\"color: #CBD5E1; font-size: 14.5px; margin-bottom: 10px;\">\n      <b>Question:</b> You are participating in an Inter-School Debate. Speak FOR the motion: &lsquo;The Proliferation of Generative AI Will Erode Authentic Human Creativity&rsquo;. Write your debate speech in 120&ndash;150 words.\n    </p>\n    <div style=\"background: #181216; border: 1.5px solid #FF8A65; border-radius: 8px; padding: 18px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\">\n      <p style=\"color: #FFCCBC; font-size: 14px; line-height: 1.6; margin-bottom: 10px;\">\n        Honourable Chairperson, distinguished judges, worthy opponents, and dear audience. I, Tanya Mehra, stand firmly FOR the motion: <i>&lsquo;Generative AI Will Erode Authentic Human Creativity&rsquo;</i>.\n      </p>\n      <p style=\"color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin-bottom: 12px;\">\n        My worthy opponents passionately praise AI as a creative partner. But let us unmask reality: genuine creativity is born out of human suffering, emotional vulnerability, lived heartbreak, and spiritual contemplation. Can mathematical statistical probabilities running on silicon chips ever feel the agony of Shakespeare or the sublime ecstasy of Van Gogh? Absolutely not!\n      </p>\n      <p style=\"color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin-bottom: 12px;\">\n        By outsourcing prose, poetry, and painting to instant prompt generators, we are cultivating an intellectual atrophy among our youth. Why struggle through hours of deep philosophical contemplation when an algorithm spits out a mediocre pastiche in three seconds? We are trading the sacred soul of artistic expression for synthetic convenience.\n      </p>\n      <p style=\"color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin-bottom: 12px;\">\n        I urge you to reject this algorithmic illusion and preserve humanity&rsquo;s creative fire.\n      </p>\n      <p style=\"color: #FFCCBC; font-size: 14px; margin-top: 10px;\">\n        Thank you!\n      </p>\n    </div>\n  </div>\n\n  <!-- DEBATE 2: BOARD EXAMS (AGAINST THE MOTION) -->\n  <div style=\"margin: 22px 0;\">\n    <h3 style=\"color: #FF8A65; margin-bottom: 8px;\">Sample 5: Debate &mdash; &lsquo;Traditional Board Exams Are Outdated&rsquo; (AGAINST The Motion)</h3>\n    <p style=\"color: #CBD5E1; font-size: 14.5px; margin-bottom: 10px;\">\n      <b>Question:</b> Speak AGAINST the motion: &lsquo;Standardized Board Examinations are an Obsolete Relic and Should be Abolished&rsquo;. Draft your debate speech in 120&ndash;150 words.\n    </p>\n    <div style=\"background: #181216; border: 1.5px solid #FF8A65; border-radius: 8px; padding: 18px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\">\n      <p style=\"color: #FFCCBC; font-size: 14px; line-height: 1.6; margin-bottom: 10px;\">\n        Honourable Chairperson, esteemed jury members, and my worthy adversaries. I, Dhruv Saxena, stand resolutely AGAINST the motion to abolish standardized board examinations.\n      </p>\n      <p style=\"color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin-bottom: 12px;\">\n        It has become fashionable to demonize board examinations as factory tests of rote memory. But my opponents conveniently ignore the immense meritocratic levelling power that standardized national boards guarantee. In a vast nation rife with socio-economic disparities, board examinations provide an anonymous, objective, and transparent benchmark where the child of an impoverished daily-wager and the scion of a corporate tycoon are judged on identical standards.\n      </p>\n      <p style=\"color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin-bottom: 12px;\">\n        Abolishing them will only usher in chaotic subjective school ratings, nepotism, and unchecked corruption in higher university admissions. Rather than abolishing this vital nationwide equalizer, we must reform curriculum questions to test analytical application and critical reasoning.\n      </p>\n      <p style=\"color: #FFCCBC; font-size: 14px; margin-top: 10px;\">\n        Retain merit; retain transparency. Thank you!\n      </p>\n    </div>\n  </div>\n\n  <!-- PART D: STEP-BY-STEP BOARD EXAM PRACTICE PROMPTS -->\n  <h2 style=\"color: #FF8A65; font-weight: bold; border-bottom: 2px solid #FF8A65; padding-bottom: 6px; margin-top: 35px;\">Part D: Step-by-Step Board Exam Practice Prompts</h2>\n\n  <div style=\"display: flex; flex-direction: column; gap: 18px; margin: 18px 0;\">\n    <div style=\"background: rgba(0,0,0,0.25); border-left: 4px solid #FF8A65; padding: 14px 16px; border-radius: 6px;\">\n      <b style=\"color: #FF8A65; font-size: 15.5px;\">Practice Q1 (Article &mdash; AI &amp; Youth Employment):</b>\n      <p style=\"margin: 6px 0; color: #FFFFFF;\">Write an article in 120&ndash;150 words examining how generative AI and automation are redefining the future job market for Indian school and college graduates, emphasizing upskilling and creative literacy.</p>\n      <span style=\"color: #FFCCBC; font-size: 14px;\"><b>Examiner Key:</b> Must analyze: Routine jobs automation, rise of prompt engineering, human-AI synergy, and NEP 2020 vocational initiatives.</span>\n    </div>\n\n    <div style=\"background: rgba(0,0,0,0.25); border-left: 4px solid #FF8A65; padding: 14px 16px; border-radius: 6px;\">\n      <b style=\"color: #FF8A65; font-size: 15.5px;\">Practice Q2 (Speech &mdash; Climate Action &amp; Citizen Responsibility):</b>\n      <p style=\"margin: 6px 0; color: #FFFFFF;\">On the occasion of Earth Day, prepare a speech in 120&ndash;150 words urging your school peers to adopt zero-waste lifestyles, conserve water, and plant native trees in their neighborhoods.</p>\n      <span style=\"color: #FFCCBC; font-size: 14px;\"><b>Examiner Key:</b> Use vivid rhetorical devices (tricolon, rhetorical questions) and actionable student habits.</span>\n    </div>\n  </div>\n\n</div>\n";
-
-/* -------------------------------------------------------------------------- */
-/*                           TAB 3: INTERACTIVE MCQS                          */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngW5Mcqs = [
-  {
-    "id": "c11-eng-w5-mcq-1",
-    "question": "What is the official board weightage and word limit for long compositions (Article/Speech/Report/Debate) in Class 11?",
-    "options": [
-      "A):   8 Marks with a word limit of 120 to 150 words (JKBOSE) / 150 to 200 words (CBSE)",
-      "B):   4 Marks with a strict word limit of 50 words",
-      "C):   10 Marks with a word limit of 400 to 500 words",
-      "D):   2 Marks with a word limit of 20 to 30 words"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Long compositions carry a total of 8 Marks in the Senior Secondary English curriculum, evaluated under a prescribed word limit of 120 to 150 words (JKBOSE) or 150 to 200 words (CBSE)."
+export const c11EngW5: ChapterContent = {
+  "id": "c11-eng-w5",
+  "number": 5,
+  "title": "Article, Speech, Report & Debate Writing",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 138, 101, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF8A65; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF8A65; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFD9CC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFD9CC; font-weight: 700; }\n  .hl { color: #FF8A65; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF8A65; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF8A65; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 138, 101, 0.10); border: 1.5px dashed #FF8A65; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF8A65; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 138, 101, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 138, 101, 0.18); border: 1px solid #FF8A65; color: #FFD9CC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 138, 101, 0.2); color: #FFD9CC; }\n  .q-card .q-text, .q-card .sub-q { color: #FF8A65 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 138, 101, 0.35) !important; } .q-card .q-title { color: #FF8A65 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFD9CC !important; } .q-card .sol-box { border-left-color: #FF8A65 !important; } .q-card .ext { background: rgba(255, 138, 101, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Section</td><td>Writing Skills</td></tr><tr><td style=\"white-space:nowrap\">Marks</td><td>8</td></tr><tr><td style=\"white-space:nowrap\">Word limit</td><td>120–150 words (JKBOSE); 150–200 words (CBSE)</td></tr><tr><td style=\"white-space:nowrap\">Forms</td><td>Article, speech, report, debate</td></tr><tr><td style=\"white-space:nowrap\">Paragraphs</td><td>Three or four</td></tr><tr><td style=\"white-space:nowrap\">Golden rule</td><td>Know the format of each form; do not mix them</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Marking Scheme</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Part</th><th>Marks and what is expected</th></tr><tr><td style=\"white-space:nowrap\">Format</td><td>1 mark: title and name, or salutation and thanks, as required</td></tr><tr><td style=\"white-space:nowrap\">Content</td><td>4 marks: ideas, facts, causes, effects, solutions</td></tr><tr><td style=\"white-space:nowrap\">Expression</td><td>3 marks: grammar, vocabulary, linking, word limit</td></tr></table></div><div class=\"rev\" style=\"text-align:left!important\"><b>Total: 8 marks.</b></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. Article Writing</div><div class=\"sol-step\"><div class=\"rev\">An article is written for a <b>newspaper or magazine</b>. It gives information and opinion on a social, scientific or environmental subject and makes readers think.</div><div class=\"sec\">(i) Title and byline</div><div class=\"rev\">Write a catchy title of <b>not more than six words</b>. Below it write <b>By (name)</b>. There is no salutation.</div><div class=\"sec\">(ii) Plan</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">1. <b>Introduction:</b> a fact, a question or a saying that catches attention</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">2. <b>Causes:</b> why it is happening</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">3. <b>Effects:</b> on people, society or nature</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">4. <b>Remedies and conclusion:</b> practical solutions and hope</div><div class=\"sec\">(iii) Style</div><div class=\"rev\" style=\"text-align:left!important\">Formal, thoughtful and mostly in the third person, in the present tense.</div><div class=\"sec\">(iv) Format</div><div style=\"border:1.5px solid #FF8A65;border-radius:8px;padding:12px 12px;background:rgba(255, 138, 101,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#FFD9CC\">CATCHY TITLE</div><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#FFD9CC\">By (Name)</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Introduction</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Causes</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Effects</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Remedies and conclusion</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. Speech Writing</div><div class=\"sol-step\"><div class=\"rev\">A speech is <b>spoken</b> before an audience. It must sound natural, lively and persuasive.</div><div class=\"sec\">(i) Opening</div><div class=\"rev\">“Respected Principal, teachers and my dear friends, good morning to all. I, (name), stand before you to speak on…”</div><div class=\"sec\">(ii) Make it effective</div><div class=\"pt\"><b>Rhetorical question:</b> “Can we call ourselves educated if our streets are full of plastic?”</div><div class=\"pt\"><b>Rule of three:</b> “We must resist, reform and rebuild.”</div><div class=\"pt\"><b>Use <i>we, our, us</i></b> to make the audience feel a part of it.</div><div class=\"sec\">(iii) Ending</div><div class=\"rev\" style=\"text-align:left!important\">End with an appeal, and then: “<b>Thank you</b> for your patient listening.”</div><div class=\"sec\">(iv) Format</div><div style=\"border:1.5px solid #FF8A65;border-radius:8px;padding:12px 12px;background:rgba(255, 138, 101,0.05)\"><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Salutation and greeting</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Introduction of yourself and the topic</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Main points with examples</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Appeal</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Thank you!</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Report Writing</div><div class=\"sol-step\"><div class=\"rev\">A report is a <b>true account of an event</b> that has already taken place, such as a sports day, a seminar or an accident.</div><div class=\"sec\">(i) Format</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">1. <b>Headline:</b> short, in the present tense (ANNUAL DAY CELEBRATED WITH GREAT JOY)</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">2. <b>Byline:</b> By (name), Student Reporter</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">3. <b>Place and date</b> (dateline) for a newspaper report: SRINAGAR, 15th October</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">4. <b>First paragraph:</b> what, when, where, who, why</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">5. <b>Middle:</b> details in order of time; prize, loss, remarks of guests or witnesses</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">6. <b>End:</b> result or close of the event</div><div class=\"sec\">(ii) Style</div><div class=\"rev\"><b>Past tense</b>, third person, mostly <b>passive voice</b>. Only facts; no personal opinion.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Debate Writing</div><div class=\"sol-step\"><div class=\"rev\">A debate is an <b>argument</b> on a motion. The speaker must be completely <b>for</b> or completely <b>against</b> it. There is no middle path.</div><div class=\"sec\">(i) Opening</div><div class=\"rev\">“Honourable Chairperson, respected judges, worthy opponents and dear friends. I, (name), stand before you to speak for / against the motion…”</div><div class=\"sec\">(ii) Arguments</div><div class=\"rev\" style=\"text-align:left!important\">Give two or three strong points with reasons or examples.</div><div class=\"sec\">(iii) Rebuttal</div><div class=\"rev\">Answer the other side: “My worthy opponents say that… But they forget that…”</div><div class=\"sec\">(iv) Ending</div><div class=\"rev\" style=\"text-align:left!important\">Repeat your stand firmly and say <b>Thank you</b>. Do not apologise.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. The Four Forms Compared</div><div class=\"sol-step\"><div class=\"sec\">Article</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Top</td><td>Title and byline</td></tr><tr><td style=\"white-space:nowrap\">Salutation</td><td>None</td></tr><tr><td style=\"white-space:nowrap\">Tense</td><td>Mostly present</td></tr><tr><td style=\"white-space:nowrap\">End</td><td>Remedies and hope</td></tr></table></div><div class=\"sec\">Speech</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Top</td><td>Greeting to the audience</td></tr><tr><td style=\"white-space:nowrap\">Salutation</td><td>Must</td></tr><tr><td style=\"white-space:nowrap\">Tense</td><td>Present</td></tr><tr><td style=\"white-space:nowrap\">End</td><td>Appeal and thanks</td></tr></table></div><div class=\"sec\">Report</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Top</td><td>Headline, byline, dateline</td></tr><tr><td style=\"white-space:nowrap\">Salutation</td><td>None</td></tr><tr><td style=\"white-space:nowrap\">Tense</td><td>Past</td></tr><tr><td style=\"white-space:nowrap\">End</td><td>Result</td></tr></table></div><div class=\"sec\">Debate</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Top</td><td>Address to judges and opponents; stand on the motion</td></tr><tr><td style=\"white-space:nowrap\">Salutation</td><td>Must</td></tr><tr><td style=\"white-space:nowrap\">Tense</td><td>Present</td></tr><tr><td style=\"white-space:nowrap\">End</td><td>Firm conclusion and thanks</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Useful Expressions</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">For</th><th>Expression</th></tr><tr><td style=\"white-space:nowrap\">Article</td><td>It is a matter of great concern that…; The main reason is…; As a result…; The need of the hour is…</td></tr><tr><td style=\"white-space:nowrap\">Speech</td><td>I stand before you to…; Let us ask ourselves…; Let us pledge to…</td></tr><tr><td style=\"white-space:nowrap\">Report</td><td>was inaugurated by…; was held in…; The Chief Guest praised…; The function came to an end with…</td></tr><tr><td style=\"white-space:nowrap\">Debate</td><td>I firmly believe that…; My worthy opponents may argue that…; The truth, however, is…</td></tr><tr><td style=\"white-space:nowrap\">Linking</td><td>First of all, moreover, however, therefore, in conclusion</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. How to Plan in Five Minutes</div><div class=\"sol-step\"><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 356\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"356\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#FF8A65\" text-anchor=\"middle\" font-weight=\"700\">From question to answer</text><text x=\"160\" y=\"38\" font-size=\"11\" fill=\"#CBD5E1\" text-anchor=\"middle\">Five quick steps</text><rect x=\"14\" y=\"50\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"70\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Read the question;</text><text x=\"160\" y=\"86\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">underline the form and the topic</text><line x1=\"160\" y1=\"98\" x2=\"160\" y2=\"105\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 111 L164 104 L156 104 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"112\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"132\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Write 5 or 6 points</text><text x=\"160\" y=\"148\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">in the margin</text><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"167\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 173 L164 166 L156 166 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"174\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"194\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Arrange: introduction, causes,</text><text x=\"160\" y=\"210\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">effects, solutions</text><line x1=\"160\" y1=\"222\" x2=\"160\" y2=\"229\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 235 L164 228 L156 228 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"236\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"256\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Write in short, correct sentences</text><text x=\"160\" y=\"272\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">with linking words</text><line x1=\"160\" y1=\"284\" x2=\"160\" y2=\"291\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 297 L164 290 L156 290 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"298\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"318\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Check format, spelling</text><text x=\"160\" y=\"334\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and number of words</text></svg></div><div class=\"diagram-caption\">A little planning saves time</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Common Mistakes and How to Avoid Them</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th>Mistake</th><th>Correct way</th></tr><tr><td>“Good morning” in an article or report</td><td>Leave it out</td></tr><tr><td>No byline</td><td>Write By (name)</td></tr><tr><td>Report in the present tense</td><td>Use the past tense</td></tr><tr><td>Both sides in a debate</td><td>Take one side only</td></tr><tr><td>Sorry at the end of a debate</td><td>End with confidence</td></tr><tr><td>One long paragraph</td><td>Make 3 or 4</td></tr><tr><td>Very long answer</td><td>Keep to the limit</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Last-Minute Checklist</div><div class=\"sol-step\"><div class=\"pt\">Right format for the form</div><div class=\"pt\">All parts of the question covered</div><div class=\"pt\">Facts or examples given</div><div class=\"pt\">Solutions or appeal at the end</div><div class=\"pt\">Linking words used</div><div class=\"pt\">Word limit kept</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">byline</td><td>the line that gives the writer’s name</td></tr><tr><td style=\"white-space:nowrap\">dateline</td><td>place and date of a report</td></tr><tr><td style=\"white-space:nowrap\">rhetorical</td><td>said for effect</td></tr><tr><td style=\"white-space:nowrap\">motion</td><td>the statement to be debated</td></tr><tr><td style=\"white-space:nowrap\">rebuttal</td><td>an answer that proves the other side wrong</td></tr><tr><td style=\"white-space:nowrap\">persuade</td><td>to make someone agree</td></tr><tr><td style=\"white-space:nowrap\">objective</td><td>based on facts</td></tr><tr><td style=\"white-space:nowrap\">sustainable</td><td>that can go on without harm</td></tr><tr><td style=\"white-space:nowrap\">stereotype</td><td>a fixed idea about a group</td></tr><tr><td style=\"white-space:nowrap\">obsolete</td><td>out of date</td></tr></table></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c11-eng-w5-art": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 138, 101, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF8A65; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF8A65; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFD9CC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFD9CC; font-weight: 700; }\n  .hl { color: #FF8A65; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF8A65; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF8A65; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 138, 101, 0.10); border: 1.5px dashed #FF8A65; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF8A65; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 138, 101, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 138, 101, 0.18); border: 1px solid #FF8A65; color: #FFD9CC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 138, 101, 0.2); color: #FFD9CC; }\n  .q-card .q-text, .q-card .sub-q { color: #FF8A65 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 138, 101, 0.35) !important; } .q-card .q-title { color: #FF8A65 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFD9CC !important; } .q-card .sol-box { border-left-color: #FF8A65 !important; } .q-card .ext { background: rgba(255, 138, 101, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Article</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 1. Fast Fashion and Nature</div>\n    <div class=\"q-text\">The global addiction to ultra-cheap ‘fast fashion’ is leading to colossal water depletion, toxic textile dyeing, and synthetic waste accumulation in landfills. Write an article in 120–150 words for a national magazine examining this crisis and advocating sustainable consumption. You are Karan/Kavita.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #FF8A65;border-radius:8px;padding:12px 12px;background:rgba(255, 138, 101,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#FFD9CC\">THE REAL PRICE OF CHEAP CLOTHES</div><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#FFD9CC\">By Kavita</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Our cupboards are full, but our planet is suffering. Behind the bright shops and big discounts of ‘fast fashion’ lies a sad truth: it is one of the most polluting industries in the world.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">To make a single cotton T-shirt, about 2,700 litres of water is used. Poisonous dyes flow into rivers and spoil fields. Synthetic cloth such as polyester releases tiny plastic particles in every wash. They reach the sea and finally our food. Clothes worn only a few times are thrown away and fill huge landfills, mostly in poor countries.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">The remedy lies with us. We should buy fewer but better clothes, reuse and exchange them, and choose natural cloth. Companies must recycle old clothes, and governments must punish those who pollute. True beauty is not in wearing something new every day. It is in keeping the earth beautiful.</div></div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-w5-speech": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 138, 101, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF8A65; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF8A65; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFD9CC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFD9CC; font-weight: 700; }\n  .hl { color: #FF8A65; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF8A65; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF8A65; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 138, 101, 0.10); border: 1.5px dashed #FF8A65; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF8A65; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 138, 101, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 138, 101, 0.18); border: 1px solid #FF8A65; color: #FFD9CC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 138, 101, 0.2); color: #FFD9CC; }\n  .q-card .q-text, .q-card .sub-q { color: #FF8A65 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 138, 101, 0.35) !important; } .q-card .q-title { color: #FF8A65 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFD9CC !important; } .q-card .sol-box { border-left-color: #FF8A65 !important; } .q-card .ext { background: rgba(255, 138, 101, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Speech</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 2. Empowering Girls in STEM</div>\n    <div class=\"q-text\">You are Aarush/Aarohi, Head Girl of Modern Senior Secondary School, Srinagar. Deliver a speech in 120–150 words in the morning assembly on ‘Dismantling Stereotypes: Empowering Girls in STEM Education’.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #FF8A65;border-radius:8px;padding:12px 12px;background:rgba(255, 138, 101,0.05)\"><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Respected Principal, teachers and my dear friends, good morning to all. I, Aarohi, your Head Girl, stand before you to speak on ‘Dismantling Stereotypes: Empowering Girls in STEM Education’.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">For many years, people have believed that science, technology, engineering and mathematics are meant only for boys. Many bright girls have been kept away from laboratories because of this wrong idea.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">But is talent a matter of gender? Katherine Johnson calculated the paths of spacecraft for NASA. The women scientists of ISRO helped to send India to Mars and the Moon. They have proved that the mind has no gender. If we keep girls back, we waste half the talent of the nation.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">So let us give every girl equal chances, equal respect and equal encouragement. Let us teach her to question, to create and to reach for the stars.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Thank you for your patient listening!</div></div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-w5-report": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 138, 101, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF8A65; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF8A65; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFD9CC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFD9CC; font-weight: 700; }\n  .hl { color: #FF8A65; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF8A65; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF8A65; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 138, 101, 0.10); border: 1.5px dashed #FF8A65; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF8A65; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 138, 101, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 138, 101, 0.18); border: 1px solid #FF8A65; color: #FFD9CC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 138, 101, 0.2); color: #FFD9CC; }\n  .q-card .q-text, .q-card .sub-q { color: #FF8A65 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 138, 101, 0.35) !important; } .q-card .q-title { color: #FF8A65 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFD9CC !important; } .q-card .sol-box { border-left-color: #FF8A65 !important; } .q-card .ext { background: rgba(255, 138, 101, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Report</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 3. Annual Athletic Meet</div>\n    <div class=\"q-text\">You are Rohan/Roshni, Sports Editor of Army Public School, Jammu. Write a report in 120–150 words for your school annual magazine covering ‘SPARDHA 2026’, the 25th Annual Athletic Meet.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #FF8A65;border-radius:8px;padding:12px 12px;background:rgba(255, 138, 101,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#FFD9CC\">SPARDHA 2026: ATHLETIC MEET HELD WITH GREAT JOY</div><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#FFD9CC\">By Roshni, Sports Editor</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Army Public School, Jammu, celebrated its 25th Annual Athletic Meet, ‘SPARDHA 2026’, on 22nd October 2026 at the Cantonment Stadium. Major General V.K. Narula was the Chief Guest.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">The meet was declared open by the Chief Guest. It began with a march-past by the four houses. The torch was lit and the oath was taken by the athletes. More than five hundred students took part in races, high jump, shot put and relays. The 4×100 m inter-house relay was the most exciting event of the day, and it was cheered loudly by the spectators.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">The Overall Championship Trophy was won by Shivaji House. Aryan Raina of Class XII-B was declared the Best Athlete. Prizes were given away by the Chief Guest, who praised the discipline of the students and said that sports build character. The meet came to an end with the National Anthem.</div></div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-w5-debate": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 138, 101, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF8A65; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF8A65; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFD9CC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFD9CC; font-weight: 700; }\n  .hl { color: #FF8A65; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF8A65; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF8A65; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 138, 101, 0.10); border: 1.5px dashed #FF8A65; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF8A65; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 138, 101, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 138, 101, 0.18); border: 1px solid #FF8A65; color: #FFD9CC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 138, 101, 0.2); color: #FFD9CC; }\n  .q-card .q-text, .q-card .sub-q { color: #FF8A65 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 138, 101, 0.35) !important; } .q-card .q-title { color: #FF8A65 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFD9CC !important; } .q-card .sol-box { border-left-color: #FF8A65 !important; } .q-card .ext { background: rgba(255, 138, 101, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Debate</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 4. For the Motion: AI and Creativity</div>\n    <div class=\"q-text\">You are participating in an Inter-School Debate. Speak FOR the motion: ‘The Proliferation of Generative AI Will Erode Authentic Human Creativity’. Write your debate speech in 120–150 words.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #FF8A65;border-radius:8px;padding:12px 12px;background:rgba(255, 138, 101,0.05)\"><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Honourable Chairperson, respected judges, worthy opponents and dear friends. I, Tanya Mehra, stand before you to speak for the motion, ‘The Proliferation of Generative AI Will Erode Authentic Human Creativity’.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">True creativity is born of joy, pain, love and experience. A machine only joins words and pictures that others have made. Can it feel what Shakespeare felt, or see the stars as Van Gogh saw them? Certainly not.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">My worthy opponents call AI a helpful partner. But they forget that a mind which is not used becomes weak. If a machine writes our poems and stories in three seconds, why will young people think, imagine and struggle? Slowly we shall become buyers of ready-made ideas.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Friends, let machines do our routine work, but let us not give them our imagination. I strongly support the motion. Thank you!</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 5. Against the Motion: Board Examinations</div>\n    <div class=\"q-text\">Speak AGAINST the motion: ‘Standardized Board Examinations are an Obsolete Relic and Should be Abolished’. Draft your debate speech in 120–150 words.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #FF8A65;border-radius:8px;padding:12px 12px;background:rgba(255, 138, 101,0.05)\"><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Honourable Chairperson, respected judges, worthy opponents and dear friends. I, Dhruv Saxena, stand before you to speak against the motion, ‘Standardized Board Examinations are an Obsolete Relic and Should be Abolished’.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Board examinations give every student an equal chance. The child of a labourer and the child of a rich businessman write the same paper, and it is checked without knowing their names. Can there be a fairer system in a country with so many differences?</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">My worthy opponents say that these examinations test only memory. But the remedy is to improve the questions, not to end the examination. If it is abolished, schools will give marks as they like, and favouritism and corruption will grow in admissions.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">We should reform the examination so that it tests thinking and understanding. I strongly oppose the motion. Thank you!</div></div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-w5-prac": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 138, 101, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF8A65; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF8A65; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFD9CC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFD9CC; font-weight: 700; }\n  .hl { color: #FF8A65; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF8A65; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF8A65; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 138, 101, 0.10); border: 1.5px dashed #FF8A65; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF8A65; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 138, 101, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 138, 101, 0.18); border: 1px solid #FF8A65; color: #FFD9CC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 138, 101, 0.2); color: #FFD9CC; }\n  .q-card .q-text, .q-card .sub-q { color: #FF8A65 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 138, 101, 0.35) !important; } .q-card .q-title { color: #FF8A65 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFD9CC !important; } .q-card .sol-box { border-left-color: #FF8A65 !important; } .q-card .ext { background: rgba(255, 138, 101, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Practice Questions</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q1. Article — AI &amp; Youth Employment</div>\n    <div class=\"q-text\">Write an article in 120–150 words examining how generative AI and automation are redefining the future job market for Indian school and college graduates, emphasising upskilling and creative literacy.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\">Routine jobs done by machines; new kinds of jobs</div><div class=\"pt\">Human beings and AI working together</div><div class=\"pt\">Need for new skills and creative thinking</div><div class=\"pt\">Vocational education under NEP 2020</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q2. Speech — Climate Action &amp; Citizen Responsibility</div>\n    <div class=\"q-text\">On the occasion of Earth Day, prepare a speech in 120–150 words urging your school peers to adopt zero-waste lifestyles, conserve water, and plant native trees in their neighbourhoods.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\">Greeting and introduction</div><div class=\"pt\">Rhetorical questions and the rule of three</div><div class=\"pt\">Actions: less waste, saving water, planting native trees</div><div class=\"pt\">Pledge and thanks</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c11-eng-w5-mcq-2",
-    "question": "In report writing, which grammatical tense and voice are strictly mandatory?",
-    "options": [
-      "A):   Present Continuous tense in active voice",
-      "B):   Past tense and predominantly passive voice",
-      "C):   Future Perfect tense in informal conversational style",
-      "D):   Imperative command mood with exclamation marks"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Since a report documents an event or incident that has already concluded, it must strictly be composed in the past tense, using the passive voice to maintain journalistic objectivity."
-  },
-  {
-    "id": "c11-eng-w5-mcq-3",
-    "question": "Why is a neutral or balanced stance strictly penalized in a formal competitive debate composition?",
-    "options": [
-      "A):   Because judges dislike long answers",
-      "B):   Because neutral stances require too many vocabulary words",
-      "C):   Because a debate requires the speaker to take an unequivocal stand strictly FOR or strictly AGAINST the motion",
-      "D):   Because the dictionary prohibits using the word 'neutral'"
-    ],
-    "correctAnswer": "c",
-    "explanation": "A debate is an adversarial rhetorical exercise. A candidate must clearly choose one side (either completely FOR or completely AGAINST the motion) and passionately defend it while refuting the opposite view. Fence-sitting loses content marks."
-  },
-  {
-    "id": "c11-eng-w5-mcq-4",
-    "question": "Which of the following elements is strictly OMITTED from an Article composition?",
-    "options": [
-      "A):   An eye-catching title",
-      "B):   The writer's byline",
-      "C):   Paragraph division into causes and remedies",
-      "D):   A formal oral salutation such as 'Good morning respected Principal and teachers'"
-    ],
-    "correctAnswer": "d",
-    "explanation": "An article is written for printed publication (magazines, journals, newspapers), not for oral delivery. Including oral salutations like 'Good morning everyone' is a major format blunder."
-  },
-  {
-    "id": "c11-eng-w5-mcq-5",
-    "question": "How should a formal speech composition conclude to secure full format credits?",
-    "options": [
-      "A):   With a courteous formal vote of thanks: 'Thank you and have a wonderful day ahead!'",
-      "B):   With a signature and examination roll number in the center",
-      "C):   With 'Yours faithfully' followed by an email address",
-      "D):   By leaving the last page blank without any closing remarks"
-    ],
-    "correctAnswer": "a",
-    "explanation": "A speech is delivered aloud to an audience; hence, it must conclude naturally and courteously with a formal expression of gratitude to the listeners (e.g., 'Thank you for your patient hearing!')."
-  },
-  {
-    "id": "c11-eng-w5-mcq-6",
-    "question": "What is the 'Rule of Three' (Tricolon) commonly utilized in high-scoring speeches?",
-    "options": [
-      "A):   Writing exactly three words per paragraph",
-      "B):   Combining three parallel rhythmic words or phrases for rhetorical impact (e.g., 'We must resist, reform, and rebuild')",
-      "C):   Delivering the speech three times in a single day",
-      "D):   Speaking in three different languages simultaneously"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The 'Rule of Three' (Tricolon) is a powerful classical rhetorical device where three parallel words or phrases are grouped together (e.g., 'government of the people, by the people, for the people') to create rhythmic emphasis and memorability."
-  },
-  {
-    "id": "c11-eng-w5-mcq-7",
-    "question": "In the 8-mark board marking rubric for long compositions, how are the marks distributed?",
-    "options": [
-      "A):   Format: 4 Marks, Content: 2 Marks, Expression: 2 Marks",
-      "B):   Format: 2 Marks, Content: 3 Marks, Expression: 3 Marks",
-      "C):   Format: 1 Mark, Content: 4 Marks, Expression: 3 Marks",
-      "D):   Format: 0 Marks, Content: 8 Marks, Expression: 0 Marks"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The standardized Senior Secondary marking scheme allocates 1 Mark for Format, 4 Marks for Content (ideas, relevance, logic), and 3 Marks for Expression (grammatical accuracy, vocabulary, cohesion)."
-  },
-  {
-    "id": "c11-eng-w5-mcq-8",
-    "question": "What is the function of the 'Lead Paragraph' in an objective newspaper or event report?",
-    "options": [
-      "A):   To list all advertisements published on the back page",
-      "B):   To provide a fictional romance story before stating the facts",
-      "C):   To complain about the government's economic policies",
-      "D):   To answer the fundamental '5 Ws' (What, When, Where, Who, and Why) in a single concise opening summary"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The lead paragraph of a journalistic report encapsulates the core factual essence by answering the five Ws (What happened, When, Where, Who was involved, and Why/How), allowing readers to grasp the entire event immediately."
-  },
-  {
-    "id": "c11-eng-w5-mcq-9",
-    "question": "Which of the following represents the most powerful opening hook for a debate speaking FOR the motion 'AI will diminish human jobs'?",
-    "options": [
-      "A):   'Can human workers truly compete with algorithms that never sleep, never fatigue, and never demand medical insurance?'",
-      "B):   'Hello guys, I am here today because my teacher forced me to speak on AI.'",
-      "C):   'Computers are very fast machines made out of metal and glass.'",
-      "D):   'I would like to tell you a story about my grandfather who bought a computer in 1995.'"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Option A utilizes a sharp, provocative rhetorical question that immediately captures the audience's intellect and establishes the critical premise of algorithmic displacement."
-  },
-  {
-    "id": "c11-eng-w5-mcq-10",
-    "question": "Where should the 'Byline' appear in an article written for a school magazine?",
-    "options": [
-      "A):   Scribbled in the left margin at the bottom of the page",
-      "B):   Directly below the title, written as 'By [Name / Designation]'",
-      "C):   In the first footnote after paragraph three",
-      "D):   In a postscript after the conclusion"
-    ],
-    "correctAnswer": "b",
-    "explanation": "In formal article formatting, the byline (e.g., 'By Rohit Verma, Class XI-A') must always appear immediately beneath the title, either centered or left-aligned."
-  },
-  {
-    "id": "c11-eng-w5-mcq-11",
-    "question": "What distinguishes a 'Speech' from an 'Article' in terms of stylistic pronouns?",
-    "options": [
-      "A):   Speeches only use German pronouns",
-      "B):   Articles never use nouns",
-      "C):   Speeches use direct interactive pronouns ('I', 'we', 'you', 'our') to engage listeners, whereas articles favor objective third-person analysis",
-      "D):   Articles must be written backwards"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Speeches rely on interpersonal oral communion, actively employing 'you', 'we', and 'our' to connect with listeners. Articles adopt an objective, journalistic, third-person stance."
-  },
-  {
-    "id": "c11-eng-w5-mcq-12",
-    "question": "Why must personal bias and subjective emotional outpourings be avoided in an official event report?",
-    "options": [
-      "A):   Because emotions are banned by school rules",
-      "B):   Because reporters are robots without feelings",
-      "C):   Because reports are read exclusively by foreign ambassadors",
-      "D):   Because a report is an objective historical record that must narrate factual happenings impartially"
-    ],
-    "correctAnswer": "d",
-    "explanation": "A report is an authentic record of reality. Presenting personal biases, subjective grievances, or emotional outbursts violates the fundamental tenet of journalistic impartiality."
-  },
-  {
-    "id": "c11-eng-w5-mcq-13",
-    "question": "What is a 'Rebuttal' in a debate composition?",
-    "options": [
-      "A):   The deliberate logical counter-argument that disproves and dismantles the opponent's assertions",
-      "B):   An apology offered to the judges for mispronouncing a word",
-      "C):   A physical handshake between opposing speakers",
-      "D):   A musical interlude played during the debate"
-    ],
-    "correctAnswer": "a",
-    "explanation": "A rebuttal is the strategic core of debating. It directly anticipates and systematically refutes the counter-arguments advanced by the opposition, proving why their thesis is flawed."
-  },
-  {
-    "id": "c11-eng-w5-mcq-14",
-    "question": "Which cohesive transitional phrase is most appropriate for introducing remedies in the final paragraph of an article?",
-    "options": [
-      "A):   'Once upon a time long ago...'",
-      "B):   'To mitigate this escalating crisis, a multifaceted remedial framework is imperative...'",
-      "C):   'Anyway, that is all I have to say today...'",
-      "D):   'Let us now forget about this problem completely...'"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Option B provides formal, mature, and sophisticated transitional cohesion ('To mitigate this escalating crisis, a multifaceted remedial framework is imperative...') which elevates the expression score."
-  },
-  {
-    "id": "c11-eng-w5-mcq-15",
-    "question": "In report writing, how should eyewitness testimonies or Chief Guest remarks be incorporated?",
-    "options": [
-      "A):   Inventing fake Sanskrit chants",
-      "B):   Copying the entire dictionary definition of speech",
-      "C):   Using indirect reported speech or concise direct quotations within quotation marks",
-      "D):   Omitting all mentions of people attending the event"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Witness accounts or speeches by VIP guests add authenticity and credibility to reports. They should be integrated smoothly using indirect speech (e.g., 'The Chief Guest lauded...') or crisp direct quotes."
-  },
-  {
-    "id": "c11-eng-w5-mcq-16",
-    "question": "What is the optimal paragraph length and count for an 8-mark article or speech in board exams?",
-    "options": [
-      "A):   One colossal unbroken block of text spanning two pages",
-      "B):   Twenty tiny one-line sentences with bullet points",
-      "C):   Zero paragraphs; only headings",
-      "D):   Three to four well-balanced paragraphs separating Introduction, Core Analysis/Causes, Consequences, and Conclusion"
-    ],
-    "correctAnswer": "d",
-    "explanation": "A well-structured long composition flows through 3 to 4 coherent paragraphs: 1. Introduction/Hook, 2. Root causes and background, 3. Real-world impact, and 4. Solutions and inspiring conclusion."
-  },
-  {
-    "id": "c11-eng-w5-mcq-17",
-    "question": "Which of the following headlines follows the standard active style for a school accident or fire report?",
-    "options": [
-      "A):   FIRE GUTS CHEMISTRY LAB AT ST. XAVIER&rsquo;S; NO CASUALTIES REPORTED",
-      "B):   Yesterday there was a very bad fire that happened in our school lab",
-      "C):   Fire Fire everywhere and water nowhere",
-      "D):   A sad report written by student about an unfortunate incident"
-    ],
-    "correctAnswer": "a",
-    "explanation": "A journalistic headline must be concise, crisp, and telegraphic, using strong active verbs and omitting auxiliary words (e.g., 'FIRE GUTS CHEMISTRY LAB AT ST. XAVIER’S; NO CASUALTIES REPORTED')."
-  },
-  {
-    "id": "c11-eng-w5-mcq-18",
-    "question": "Why should a candidate avoid ending a debate on an apologetic note like 'Sorry if I offended anyone'?",
-    "options": [
-      "A):   Because apologies are illegal in courts",
-      "B):   Because debating requires intellectual conviction and confidence; an apology dilutes the persuasive strength of the argument",
-      "C):   Because the opponent will physically attack the speaker",
-      "D):   Because judges only award marks to angry speakers"
-    ],
-    "correctAnswer": "b",
-    "explanation": "A debater must project unwavering confidence in their stated position. Apologizing implies weakness or self-doubt, diminishing the persuasive force of the argumentation."
-  },
-  {
-    "id": "c11-eng-w5-mcq-19",
-    "question": "Which rhetorical device is exemplified by: 'Are we ready to trade our clean Himalayan air for toxic smog?'",
-    "options": [
-      "A):   Hyperbole",
-      "B):   Alliteration",
-      "C):   Rhetorical Question",
-      "D):   Onomatopoeia"
-    ],
-    "correctAnswer": "c",
-    "explanation": "A rhetorical question is asked to make a point or provoke profound thought rather than to elicit a direct physical answer. It creates high psychological impact in speeches and debates."
-  },
-  {
-    "id": "c11-eng-w5-mcq-20",
-    "question": "What is the primary danger of exceeding 220 words in an 8-mark composition?",
-    "options": [
-      "A):   The examiner will disqualify the school from the board",
-      "B):   The ink on the sheet will evaporate",
-      "C):   There is zero danger; more words always guarantee 100% marks",
-      "D):   It wastes critical examination time needed for reading comprehension, invites expression penalties, and increases syntax errors"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Writing excessively long compositions burns through valuable exam minutes needed for unseen passages and literature sections, while increasing the probability of grammatical errors and repetition, leading to penalties."
-  }
-];
+  "introduction": "Article, Speech, Report & Debate Writing",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c11-eng-w5-mcq-1",
+      "question": "<div style='text-align: justify;'>What is the official board weightage and word limit for long compositions (Article/Speech/Report/Debate) in Class 11?</div>",
+      "options": [
+        "A):   4 marks; not more than 50 words in both the boards",
+        "B):   8 marks; 120–150 (JKBOSE) or 150–200 (CBSE) words",
+        "C):   10 marks; 400–500 words in both the boards",
+        "D):   2 marks; 20–30 words"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>These are the marks and limits for long compositions.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-2",
+      "question": "<div style='text-align: justify;'>In report writing, which grammatical tense and voice are strictly mandatory?</div>",
+      "options": [
+        "A):   Present continuous, active voice",
+        "B):   Past tense, mostly passive voice",
+        "C):   Future perfect, informal style",
+        "D):   Imperative mood with exclamations"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A report tells of an event that is already over.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-3",
+      "question": "<div style='text-align: justify;'>Why is a neutral or balanced stance strictly penalized in a formal competitive debate composition?</div>",
+      "options": [
+        "A):   Judges do not like long answers",
+        "B):   It needs too many difficult words",
+        "C):   A speaker must be fully for or against",
+        "D):   The dictionary does not allow ‘neutral’"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A debate needs a clear stand.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-4",
+      "question": "<div style='text-align: justify;'>Which of the following elements is strictly OMITTED from an Article composition?</div>",
+      "options": [
+        "A):   A greeting such as ‘Good morning’",
+        "B):   A catchy title",
+        "C):   The writer’s byline",
+        "D):   Paragraphs on causes and remedies"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>An article is read, not spoken.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-5",
+      "question": "<div style='text-align: justify;'>How should a formal speech composition conclude to secure full format credits?</div>",
+      "options": [
+        "A):   With a signature and a roll number",
+        "B):   With ‘Yours faithfully’ and an e-mail address",
+        "C):   By leaving the last page blank",
+        "D):   With thanks to the audience"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A speech ends with ‘Thank you’.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-6",
+      "question": "<div style='text-align: justify;'>What is the ‘Rule of Three’ (Tricolon) commonly utilized in high-scoring speeches?</div>",
+      "options": [
+        "A):   Three parallel words or phrases for effect",
+        "B):   Exactly three words in each paragraph",
+        "C):   Giving the speech three times a day",
+        "D):   Speaking in three languages at once"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘We must resist, reform and rebuild’ is an example.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-7",
+      "question": "<div style='text-align: justify;'>In the 8-mark board marking rubric for long compositions, how are the marks distributed?</div>",
+      "options": [
+        "A):   Format 1, Content 4, Expression 3",
+        "B):   Format 4, Content 2, Expression 2",
+        "C):   Format 2, Content 3, Expression 3",
+        "D):   Format 0, Content 8, Expression 0"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The total is 8 marks.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-8",
+      "question": "<div style='text-align: justify;'>What is the function of the ‘Lead Paragraph’ in an objective newspaper or event report?</div>",
+      "options": [
+        "A):   To list the advertisements",
+        "B):   To tell a love story before the facts",
+        "C):   To complain about the government",
+        "D):   To answer the five Ws"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It tells what, when, where, who and why.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-9",
+      "question": "<div style='text-align: justify;'>Which of the following represents the most powerful opening hook for a debate speaking FOR the motion ‘AI will diminish human jobs’?</div>",
+      "options": [
+        "A):   Hello guys, my teacher forced me to speak on AI today.",
+        "B):   Computers are fast machines of metal and glass.",
+        "C):   My grandfather bought a computer in 1995.",
+        "D):   Can we compete with machines that never sleep?"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The question catches the attention of the audience at once.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-10",
+      "question": "<div style='text-align: justify;'>Where should the ‘Byline’ appear in an article written for a school magazine?</div>",
+      "options": [
+        "A):   In the left margin at the bottom",
+        "B):   After the third paragraph",
+        "C):   Just below the title",
+        "D):   After the conclusion"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It is written as ‘By (name)’.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-11",
+      "question": "<div style='text-align: justify;'>What distinguishes a ‘Speech’ from an ‘Article’ in terms of stylistic pronouns?</div>",
+      "options": [
+        "A):   A speech uses only German pronouns",
+        "B):   An article never uses nouns",
+        "C):   An article is written backwards",
+        "D):   A speech uses ‘I, we, you’; an article is mostly in third person"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A speaker talks directly to the listeners.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-12",
+      "question": "<div style='text-align: justify;'>Why must personal bias and subjective emotional outpourings be avoided in an official event report?</div>",
+      "options": [
+        "A):   Feelings are banned in schools",
+        "B):   A report must give only facts",
+        "C):   Reporters have no feelings",
+        "D):   Only ambassadors read reports"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A report is an impartial record of an event.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-13",
+      "question": "<div style='text-align: justify;'>What is a ‘Rebuttal’ in a debate composition?</div>",
+      "options": [
+        "A):   An apology to the judges for a mistake",
+        "B):   An answer that proves the other side wrong",
+        "C):   A handshake between the speakers",
+        "D):   Music played during the debate"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>It removes the arguments of the opponents.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-14",
+      "question": "<div style='text-align: justify;'>Which cohesive transitional phrase is most appropriate for introducing remedies in the final paragraph of an article?</div>",
+      "options": [
+        "A):   ‘To solve this problem, we must…’",
+        "B):   ‘Once upon a time, long ago…’",
+        "C):   ‘Anyway, that is all I have to say today…’",
+        "D):   ‘Let us now forget this problem…’"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>It leads the reader to the remedies.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-15",
+      "question": "<div style='text-align: justify;'>In report writing, how should eyewitness testimonies or Chief Guest remarks be incorporated?</div>",
+      "options": [
+        "A):   As invented chants",
+        "B):   As a full definition from a dictionary",
+        "C):   In reported speech or short quotations",
+        "D):   They should never be mentioned"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>They make a report more reliable.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-16",
+      "question": "<div style='text-align: justify;'>What is the optimal paragraph length and count for an 8-mark article or speech in board exams?</div>",
+      "options": [
+        "A):   One very long paragraph",
+        "B):   Twenty one-line sentences",
+        "C):   Three to four balanced paragraphs",
+        "D):   Only headings and no paragraphs"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>They give introduction, causes, effects and conclusion.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-17",
+      "question": "<div style='text-align: justify;'>Which of the following headlines follows the standard active style for a school accident or fire report?</div>",
+      "options": [
+        "A):   Yesterday there was a very bad fire in our school lab",
+        "B):   Fire, fire everywhere and water nowhere to be seen",
+        "C):   FIRE GUTS CHEMISTRY LAB; NO CASUALTIES",
+        "D):   A sad report by a student"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A headline is short and has a strong verb.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-18",
+      "question": "<div style='text-align: justify;'>Why should a candidate avoid ending a debate on an apologetic note like ‘Sorry if I offended anyone’?</div>",
+      "options": [
+        "A):   It is against the law",
+        "B):   It makes the argument look weak",
+        "C):   The opponent may attack",
+        "D):   Judges give marks only for anger"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A debater must sound confident.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-19",
+      "question": "<div style='text-align: justify;'>Which rhetorical device is exemplified by: ‘Are we ready to trade our clean Himalayan air for toxic smog?’</div>",
+      "options": [
+        "A):   Hyperbole",
+        "B):   Alliteration",
+        "C):   Onomatopoeia",
+        "D):   Rhetorical question"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The question is asked for effect and not for an answer.</div>"
+    },
+    {
+      "id": "c11-eng-w5-mcq-20",
+      "question": "<div style='text-align: justify;'>What is the primary danger of exceeding 220 words in an 8-mark composition?</div>",
+      "options": [
+        "A):   It wastes time and leads to more mistakes",
+        "B):   The school will be disqualified",
+        "C):   The ink will disappear",
+        "D):   There is no danger; more words mean full marks"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Keep to the word limit.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c11-eng-w5-art",
+      "name": "Article",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-w5-speech",
+      "name": "Speech",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-w5-report",
+      "name": "Report",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-w5-debate",
+      "name": "Debate",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-w5-prac",
+      "name": "Practice",
+      "questions": []
+    }
+  ],
+  "examples": []
+};
