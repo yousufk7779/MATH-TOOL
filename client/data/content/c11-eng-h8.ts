@@ -1,737 +1,286 @@
-// Class 11 English (Hornbill) - Chapter 8: Childhood by Markus Natten
-// Standardized for JKBOSE & CBSE / NCERT Curriculum
-// Gold Standard 3-Tab Architecture & Deep Poetry Reference Guide
-// Theme Color: #E040FB (Neon Magenta / Nostalgia & Memory Theme)
-
-const themeColor = "#E040FB";
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 1: REFERENCE OVERVIEW                         */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH8HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- QUICK GLOSSARY & POETIC SNAPSHOT CARD -->
-  <div style="background: rgba(224, 64, 251, 0.07); border: 1.5px solid #E040FB; border-radius: 12px; padding: 18px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-    <h2 class="text-center" style="color: #E040FB; font-weight: bold; margin: 0 0 6px 0; font-size: 20px;">📖 Quick Glossary &amp; Essential Poetic Snapshot</h2>
-    <p class="text-center" style="color: #EA80FC; margin: 0 0 16px 0; font-size: 14.5px;">Hornbill Poetry &bull; Chapter 8: Childhood &bull; Markus Natten</p>
-
-    <div style="display: flex; flex-direction: column; gap: 12px;">
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #E040FB; border-radius: 6px;">
-        <b style="color: #E040FB; font-size: 16px; display: block; margin-bottom: 4px;">1. Form &amp; Genre:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Reflective Lyric &amp; Philosophical Monologue. An introspective four-stanza meditation exploring the poignant transition from the bliss of childhood innocence to the analytical, hypocritical, and individualized reality of adulthood.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #E040FB; border-radius: 6px;">
-        <b style="color: #E040FB; font-size: 16px; display: block; margin-bottom: 4px;">2. The Structural Evolution:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Stanzas 1, 2, and 3 open with the chronological inquiry: <i>"When did my childhood go?"</i>, investigating specific historical moments of maturation. Stanza 4 transitions dramatically to a spatial and metaphysical inquiry: <i>"Where did my childhood go?"</i>, resolving the quest with serene acceptance.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #E040FB; border-radius: 6px;">
-        <b style="color: #E040FB; font-size: 16px; display: block; margin-bottom: 4px;">3. The Three Psychological Milestones:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;"><b>Rationalism</b> (Age 11 &mdash; realizing Hell and Heaven lack geographic reality) &bull; <b>Disillusionment with Adult Hypocrisy</b> (adults preaching love while practicing hostility) &bull; <b>Individuation</b> (discovering one's mind is uniquely one's own, generating autonomous thoughts).</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #E040FB; border-radius: 6px;">
-        <b style="color: #E040FB; font-size: 16px; display: block; margin-bottom: 4px;">4. The Sanctuary of Innocence:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Childhood does not vanish into total annihilation; it retreats into a <i>"forgotten place"</i> preserved eternally in an <b>infant's face</b>, symbolizing that pristine innocence survives as an eternal, recurring human archetype.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION 2.1: ABOUT THE POET -->
-  <h2 style="color: #E040FB; font-weight: bold; border-bottom: 2px solid #E040FB; padding-bottom: 6px; margin-top: 30px;">2.1 About the Poet &mdash; Markus Natten</h2>
-  <div style="background: rgba(255,255,255,0.03); border-radius: 8px; padding: 16px; margin: 16px 0; border: 1px solid rgba(255,255,255,0.1);">
-    <p><b>Markus Natten</b> is a celebrated Norwegian poet whose contemplative, minimalist verse interrogates the fragile boundary separating innocence from experience. His poetry often examines the existential and psychological rites of passage through which human beings forfeit the unblemished wonder of infancy and acquire the armor of social conditioning.</p>
-    <p style="margin-top: 10px;">In <i>Childhood</i>, Natten captures the universal human nostalgia for a vanished golden age of purity. With clinical introspection and delicate lyricism, he explores whether maturity is a triumphant ascension to rational autonomy or a tragic surrender of genuine emotional authenticity. The poem resonates across cultures and age groups because every adult carries the unspoken wound of having outgrown the paradise of their earliest years.</p>
-  </div>
-
-  <!-- SECTION 2.2: STANZA-BY-STANZA DEEP EXEGESIS -->
-  <h2 style="color: #E040FB; font-weight: bold; border-bottom: 2px solid #E040FB; padding-bottom: 6px; margin-top: 30px;">2.2 Stanza-by-Stanza Deep Philosophical Exegesis</h2>
-
-  <h3 style="color: #E040FB; margin-top: 20px;">(i) Stanza 1: The Threshold of Rationalism &amp; Scientific Logic</h3>
-  <div style="background: rgba(0,0,0,0.2); padding: 14px 16px; border-left: 3px solid #E040FB; border-radius: 4px; margin-bottom: 14px; font-style: italic; color: #F3E5F5;">
-    &ldquo;When did my childhood go?<br/>
-    Was it the day I ceased to be eleven,<br/>
-    Was it the time I realised that Hell and Heaven,<br/>
-    Could not be found in Geography,<br/>
-    And therefore could not be,<br/>
-    Was that the day!?&rdquo;
-  </div>
-  <p>The poem opens with the agonizing, existential refrain: <i>"When did my childhood go?"</i> The poet does not treat the end of childhood as an abrupt physical event, but as a gradual intellectual awakening. He hypothesizes his first potential departure point: <b>ceasing to be eleven years old</b>.</p>
-  <p style="margin-top: 10px;">In developmental psychology (particularly Jean Piaget's stages of cognitive development), the age of eleven or twelve represents the critical leap from the <i>concrete operational stage</i> to the <i>formal operational stage</i>. A child of eleven begins to think abstractly, empirically, and scientifically. The poet recalls the dramatic realization that <b>"Hell and Heaven"</b> &mdash; supernatural realms instilled in his tender imagination through theological stories and adult folklore &mdash; could not be located on any geographical globe, atlas, or map.</p>
-  <p style="margin-top: 10px;">Through deductive rationalism, the child arrives at a revolutionary philosophical syllogism: since Hell and Heaven possess no physical geographical coordinates, they cannot have real, tangible existence. Thus, the birth of <b>rationalism and scientific skepticism</b> shatters the fairy-tale cosmology of early childhood. The child gains empirical clarity, but pays the tragic price of losing a universe filled with mythical wonder and magical possibilities.</p>
-
-  <h3 style="color: #E040FB; margin-top: 20px;">(ii) Stanza 2: The Fall of Adult Idols &amp; Awareness of Hypocrisy</h3>
-  <div style="background: rgba(0,0,0,0.2); padding: 14px 16px; border-left: 3px solid #E040FB; border-radius: 4px; margin-bottom: 14px; font-style: italic; color: #F3E5F5;">
-    &ldquo;When did my childhood go?<br/>
-    Was it the time I realised that adults were not<br/>
-    All they seemed to be,<br/>
-    They talked of love and preached of love,<br/>
-    But did not act so lovingly,<br/>
-    Was that the day!?&rdquo;
-  </div>
-  <p>In the second stanza, the inquiry shifts from intellectual logic to <b>moral and psychological disillusionment</b>. To a young child, parents, teachers, and elders appear as infallible, omniscient, and godlike protectors. A child uncritically trusts that the virtues championed by adults reflect their true inner nature.</p>
-  <p style="margin-top: 10px;">However, as observation sharpens, the developing youth penetrates the superficial facade of the adult world. The poet discovers the pervasive presence of <b>adult hypocrisy and moral duplicity</b>. Elders constantly <i>"talked of love and preached of love"</i> &mdash; commanding children to be compassionate, forgiving, and gentle &mdash; yet their own daily conduct was characterized by petty bickering, selfishness, prejudice, and rancor. They did not <i>"act so lovingly"</i>.</p>
-  <p style="margin-top: 10px;">This jarring realization marks the traumatic collapse of the child's moral universe. The innocent faith in adult integrity dissolves. By recognizing that adults wear masks and embody double standards, the child loses their innocence and steps uncomfortably closer into the compromised territory of adult cynicism.</p>
-
-  <h3 style="color: #E040FB; margin-top: 20px;">(iii) Stanza 3: Individuation &amp; The Discovery of the Autonomous Mind</h3>
-  <div style="background: rgba(0,0,0,0.2); padding: 14px 16px; border-left: 3px solid #E040FB; border-radius: 4px; margin-bottom: 14px; font-style: italic; color: #F3E5F5;">
-    &ldquo;When did my childhood go?<br/>
-    Was it when I found my mind was really mine,<br/>
-    To use whichever way I choose,<br/>
-    Producing thoughts that were not those of other people<br/>
-    But my own, and mine alone<br/>
-    Was that the day!?&rdquo;
-  </div>
-  <p>The third stanza celebrates the crowning psychological milestone of human maturity: <b>individuation and autonomous self-consciousness</b>. In early childhood, an individual's thoughts, beliefs, opinions, and values are entirely mimetic &mdash; they are borrowed, echoed, or mechanically absorbed from parents, teachers, and social surroundings.</p>
-  <p style="margin-top: 10px;">The poet identifies the exhilaration of discovering that his intellect was genuinely his own: <i>"my mind was really mine, / To use whichever way I choose"</i>. This represents the birth of <b>independent critical thinking</b>. The adolescent realizes that they are not obliged to conform to the dictates, prejudices, or dogmas of the herd. They possess the sovereign capacity to formulate unique insights, evaluate evidence, and assert an individual identity: <i>"thoughts that were not those of other people / But my own, and mine alone"</i>.</p>
-  <p style="margin-top: 10px;">While this intellectual emancipation fosters self-reliance, confidence, and individuality, it fundamentally severs the protective umbilical cord of childhood. An autonomous mind is burdened with personal responsibility, existential isolation, and the weight of moral choice.</p>
-
-  <h3 style="color: #E040FB; margin-top: 20px;">(iv) Stanza 4: The Spatial Shift &amp; The Sanctuary of the Infant's Face</h3>
-  <div style="background: rgba(0,0,0,0.2); padding: 14px 16px; border-left: 3px solid #E040FB; border-radius: 4px; margin-bottom: 14px; font-style: italic; color: #F3E5F5;">
-    &ldquo;Where did my childhood go?<br/>
-    It went to some forgotten place,<br/>
-    That’s hidden in an infant’s face,<br/>
-    That’s all I know.&rdquo;
-  </div>
-  <p>The concluding stanza executes a breathtaking structural and philosophical reversal. The poet ceases to interrogate time (<i>"When"</i>) and begins to interrogate space and metaphysics: <b>"Where did my childhood go?"</b> He realizes that childhood cannot be pinpointed to a single calendar date on an analytical timeline; rather, it is a transient spiritual state that has migrated away.</p>
-  <p style="margin-top: 10px;">The poet resolves his quest with profound simplicity. Childhood has retreated into <i>"some forgotten place"</i> &mdash; a pristine, timeless sanctuary that is <b>"hidden in an infant's face"</b>. When an adult gazes upon a newborn infant, they witness the pure, unconditioned dawn of human consciousness: unmarred by rational skepticism, untainted by social hypocrisy, and devoid of egoistic individuality.</p>
-  <p style="margin-top: 10px;">The poem concludes with the tranquil, humble resignation: <i>"That's all I know."</i> The poet acknowledges that while individual childhood can never be reclaimed by an adult, it is never permanently extinguished from the cosmos. It is perpetually reborn in the innocent gaze, blissful smile, and pure wonder of every new baby born into the world.</p>
-
-  <!-- SECTION 2.3: MASTER COMPARISON MATRIX -->
-  <h2 style="color: #E040FB; font-weight: bold; border-bottom: 2px solid #E040FB; padding-bottom: 6px; margin-top: 35px;">2.3 Master Comparison Matrix: The Three Milestones of Maturation</h2>
-  <p>The poet's evolutionary journey through the three stanzas represents three distinct developmental milestones in human growth:</p>
-
-  <div style="overflow-x: auto; margin: 20px 0;" class="table-container">
-    <table style="width: 100%; border-collapse: collapse; border: 1.5px solid #E040FB; font-size: 15px;">
-      <thead>
-        <tr style="background: rgba(224, 64, 251, 0.25); color: #E040FB;">
-          <th style="border: 1px solid #E040FB; padding: 12px; text-align: left; width: 22%;">Milestone</th>
-          <th style="border: 1px solid #E040FB; padding: 12px; text-align: left; width: 26%;">Psychological Awakening</th>
-          <th style="border: 1px solid #E040FB; padding: 12px; text-align: left; width: 26%;">Loss Incurred (Childhood Innocence)</th>
-          <th style="border: 1px solid #E040FB; padding: 12px; text-align: left; width: 26%;">Gain Acquired (Adult Maturity)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;"><b style="color: #E040FB;">1. Rationalism (Stanza 1)</b></td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">Discovering empirical science; realizing Hell and Heaven lack physical geography.</td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">Loss of uncritical belief in mythical folklore, divine fables, and supernatural magic.</td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">Deductive reasoning, analytical thinking, and scientific discernment.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;"><b style="color: #E040FB;">2. Hypocrisy Awareness (Stanza 2)</b></td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">Recognizing that adults preach love and virtue but act selfishly and unlovingly.</td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">Loss of blind trust in adult perfection, moral idols, and absolute parental infallibility.</td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">Psychological discernment, understanding social masks and human fallibility.</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;"><b style="color: #E040FB;">3. Individuation (Stanza 3)</b></td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">Realizing one's mind is autonomous, capable of independent, self-generated thoughts.</td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">Loss of comfortable conformity, shared innocence, and reliance on collective opinion.</td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">Intellectual agency, distinct personal identity, and sovereign self-determination.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 2.4: MASTER POETIC & LITERARY DEVICES TABLE -->
-  <h2 style="color: #E040FB; font-weight: bold; border-bottom: 2px solid #E040FB; padding-bottom: 6px; margin-top: 35px;">2.4 Master Poetic &amp; Literary Devices Table</h2>
-  <p>Markus Natten employs deliberate rhetorical craftsmanship, blending rhythmic refrains, striking antitheses, and symbolic imagery to evoke existential nostalgia:</p>
-
-  <div style="overflow-x: auto; margin: 20px 0;" class="table-container">
-    <table style="width: 100%; border-collapse: collapse; border: 1.5px solid #E040FB; font-size: 15px;">
-      <thead>
-        <tr style="background: rgba(224, 64, 251, 0.25); color: #E040FB;">
-          <th style="border: 1px solid #E040FB; padding: 12px; text-align: left; width: 22%;">Literary Device</th>
-          <th style="border: 1px solid #E040FB; padding: 12px; text-align: left; width: 38%;">Textual Illustration</th>
-          <th style="border: 1px solid #E040FB; padding: 12px; text-align: left; width: 40%;">Poetic Purpose &amp; Critical Effect</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;"><b style="color: #E040FB;">Refrain</b></td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px; font-style: italic; color: #F3E5F5;">"When did my childhood go?... Was that the day!?"</td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">Establishes a musical, rhythmic cadence while reinforcing the speaker's relentless, melancholic interrogation of his lost youth.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;"><b style="color: #E040FB;">Antithesis</b></td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px; font-style: italic; color: #F3E5F5;">"Hell and Heaven" / "talked of love and preached of love, / But did not act so lovingly"</td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">Juxtaposes starkly conflicting concepts to expose theological dichotomies and the painful chasm between adult rhetoric and actual adult conduct.</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;"><b style="color: #E040FB;">Alliteration</b></td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px; font-style: italic; color: #F3E5F5;">"<u>H</u>ell and <u>H</u>eaven" / "<u>m</u>y <u>m</u>ind was really <u>m</u>ine" / "<u>wh</u>ichever <u>w</u>ay"</td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">Enhances acoustic melody and underscores thematic intensity, particularly the emphatic repetition of 'm' signifying newly discovered selfhood.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;"><b style="color: #E040FB;">Rhetorical Question</b></td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px; font-style: italic; color: #F3E5F5;">"Was that the day!?"</td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">Concludes stanzas with open-ended speculative inquiry, drawing the reader into active introspection regarding their own lost innocence.</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;"><b style="color: #E040FB;">Symbolism</b></td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px; font-style: italic; color: #F3E5F5;">"an infant’s face" / "Geography"</td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">The infant's face symbolizes pristine, incorruptible innocence and divine purity; Geography symbolizes empirical reality and secular scientific knowledge.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;"><b style="color: #E040FB;">Enjambment</b></td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px; font-style: italic; color: #F3E5F5;">"Producing thoughts that were not those of other people / But my own, and mine alone"</td>
-          <td style="border: 1px solid #E040FB; padding: 10px 12px;">Permits the thought to flow seamlessly across line breaks, mirroring the free, uninhibited expansion of an independent intellect.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 2.5: COMPREHENSIVE VOCABULARY GLOSSARY -->
-  <h2 style="color: #E040FB; font-weight: bold; border-bottom: 2px solid #E040FB; padding-bottom: 6px; margin-top: 35px;">2.5 High-Frequency Board Vocabulary &amp; Terminology</h2>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 20px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #E040FB; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #E040FB;">1. Ceased:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">Came to an end; stopped. In the poem, <i>"ceased to be eleven"</i> marks crossing the chronological threshold into twelve.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #E040FB; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #E040FB;">2. Rationalism:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">The philosophical doctrine that opinions and actions should be based on reason, empirical logic, and knowledge rather than superstition.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #E040FB; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #E040FB;">3. Hypocrisy:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">The practice of claiming to possess moral standards or beliefs to which one's own actual conduct does not conform; pretense.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #E040FB; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #E040FB;">4. Individuation:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">The psychological process through which a person develops a unique, autonomous personality separate from parental and social conditioning.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #E040FB; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #E040FB;">5. Infant:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">A baby or very young child in the earliest period of life, representing absolute purity, unblemished trust, and absence of deceit.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #E040FB; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #E040FB;">6. Forgotten Place:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">A metaphysical or temporal realm of innocence that adults can no longer consciously access once they have acquired worldly awareness.</span>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 2: BOARD SOLUTIONS                           */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH8HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- SECTION A: EXTRACT-BASED QUESTIONS -->
-  <h2 style="color: #E040FB; font-weight: bold; border-bottom: 2px solid #E040FB; padding-bottom: 6px;">Section A: Extract-Based Comprehension Questions (16 Marks &bull; 1 Mark Each)</h2>
-  <p style="margin-bottom: 20px; color: #EA80FC; font-size: 14.5px;">Read the following poetic stanzas by Markus Natten and answer the accompanying questions with analytical precision.</p>
-
-  <!-- EXTRACT 1 -->
-  <div style="background: rgba(224, 64, 251, 0.06); border: 1.5px solid #E040FB; border-radius: 8px; padding: 16px; margin: 16px 0;">
-    <b style="color: #E040FB; font-size: 16px;">Poetic Stanza 1:</b>
-    <p style="font-style: italic; color: #F3E5F5; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;When did my childhood go?<br/>
-      Was it the day I ceased to be eleven,<br/>
-      Was it the time I realised that Hell and Heaven,<br/>
-      Could not be found in Geography,<br/>
-      And therefore could not be,<br/>
-      Was that the day!?&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #E040FB; margin: 10px 0 4px 0; font-size: 15.5px;">Question 1.1:</h3>
-      <p><b>What specific chronological age does the poet identify in this stanza?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> The poet identifies the age of <b>eleven</b> (specifically the day he <i>"ceased to be eleven"</i> and entered his twelfth year) as a major transitional turning point.</p>
-
-      <h3 style="color: #E040FB; margin: 14px 0 4px 0; font-size: 15.5px;">Question 1.2:</h3>
-      <p><b>What logical conclusion does the child reach regarding Hell and Heaven?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> The child realizes that since Hell and Heaven cannot be located anywhere on geographical maps, globes, or charts, they have no empirical existence and are merely mythological constructs.</p>
-
-      <h3 style="color: #E040FB; margin: 14px 0 4px 0; font-size: 15.5px;">Question 1.3:</h3>
-      <p><b>Which psychological milestone of human development is showcased in this stanza?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> This stanza showcases the milestone of <b>rationalism</b> &mdash; the development of logical, scientific, and empirical reasoning over uncritical supernatural belief.</p>
-
-      <h3 style="color: #E040FB; margin: 14px 0 4px 0; font-size: 15.5px;">Question 1.4:</h3>
-      <p><b>Identify the poetic device in the phrase 'Hell and Heaven'.</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> It features both <b>antithesis</b> (juxtaposing contradictory spiritual realms) and <b>alliteration</b> (repetition of the consonant sound /h/).</p>
-    </div>
-  </div>
-
-  <!-- EXTRACT 2 -->
-  <div style="background: rgba(224, 64, 251, 0.06); border: 1.5px solid #E040FB; border-radius: 8px; padding: 16px; margin: 24px 0;">
-    <b style="color: #E040FB; font-size: 16px;">Poetic Stanza 2:</b>
-    <p style="font-style: italic; color: #F3E5F5; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;When did my childhood go?<br/>
-      Was it the time I realised that adults were not<br/>
-      All they seemed to be,<br/>
-      They talked of love and preached of love,<br/>
-      But did not act so lovingly,<br/>
-      Was that the day!?&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #E040FB; margin: 10px 0 4px 0; font-size: 15.5px;">Question 2.1:</h3>
-      <p><b>What startling realization regarding adults does the speaker articulate here?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> The speaker realizes that adults are not the paragons of virtue, perfection, and honesty that they initially appeared to be to a trusting child.</p>
-
-      <h3 style="color: #E040FB; margin: 14px 0 4px 0; font-size: 15.5px;">Question 2.2:</h3>
-      <p><b>What glaring discrepancy between adult speech and adult behavior is exposed?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> Adults constantly talk of love and preach the virtue of universal compassion, yet their personal conduct is characterized by hostility, conflict, and a failure to act lovingly.</p>
-
-      <h3 style="color: #E040FB; margin: 14px 0 4px 0; font-size: 15.5px;">Question 2.3:</h3>
-      <p><b>Which negative adult trait is unmasked in this stanza?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> The trait of <b>hypocrisy and moral double standards</b> &mdash; saying one thing while practicing the exact opposite.</p>
-
-      <h3 style="color: #E040FB; margin: 14px 0 4px 0; font-size: 15.5px;">Question 2.4:</h3>
-      <p><b>Why does the loss of faith in adult integrity signal the end of childhood?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> Childlike innocence is anchored in total, unquestioning trust in parental and adult authority; when that trust is shattered by adult deceit, innocence is permanently lost.</p>
-    </div>
-  </div>
-
-  <!-- EXTRACT 3 -->
-  <div style="background: rgba(224, 64, 251, 0.06); border: 1.5px solid #E040FB; border-radius: 8px; padding: 16px; margin: 24px 0;">
-    <b style="color: #E040FB; font-size: 16px;">Poetic Stanza 3:</b>
-    <p style="font-style: italic; color: #F3E5F5; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;When did my childhood go?<br/>
-      Was it when I found my mind was really mine,<br/>
-      To use whichever way I choose,<br/>
-      Producing thoughts that were not those of other people<br/>
-      But my own, and mine alone<br/>
-      Was that the day!?&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #E040FB; margin: 10px 0 4px 0; font-size: 15.5px;">Question 3.1:</h3>
-      <p><b>What empowering discovery does the poet make concerning his own mind?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> The poet discovers that his mind belongs entirely to himself, endowed with the sovereign agency to think, evaluate, and choose independently.</p>
-
-      <h3 style="color: #E040FB; margin: 14px 0 4px 0; font-size: 15.5px;">Question 3.2:</h3>
-      <p><b>What does the phrase 'Producing thoughts that were not those of other people' signify?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> It signifies the emergence of original, critical thinking rather than passive mimicry or blind conformity to the beliefs and commands of parents or society.</p>
-
-      <h3 style="color: #E040FB; margin: 14px 0 4px 0; font-size: 15.5px;">Question 3.3:</h3>
-      <p><b>Which psychological milestone of maturity does this stanza illustrate?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> It illustrates <b>individuality and individuation</b> &mdash; the formation of an autonomous self-concept and distinct intellectual identity.</p>
-
-      <h3 style="color: #E040FB; margin: 14px 0 4px 0; font-size: 15.5px;">Question 3.4:</h3>
-      <p><b>Identify the literary device prominent in the phrase 'my own, and mine alone'.</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> It utilizes <b>alliteration</b> (repetition of the /m/ sound) and <b>emphatic repetition</b> to vigorously assert personal autonomy.</p>
-    </div>
-  </div>
-
-  <!-- EXTRACT 4 -->
-  <div style="background: rgba(224, 64, 251, 0.06); border: 1.5px solid #E040FB; border-radius: 8px; padding: 16px; margin: 24px 0;">
-    <b style="color: #E040FB; font-size: 16px;">Poetic Stanza 4:</b>
-    <p style="font-style: italic; color: #F3E5F5; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;Where did my childhood go?<br/>
-      It went to some forgotten place,<br/>
-      That’s hidden in an infant’s face,<br/>
-      That’s all I know.&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #E040FB; margin: 10px 0 4px 0; font-size: 15.5px;">Question 4.1:</h3>
-      <p><b>How does the opening question of this stanza differ from the preceding stanzas?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> The question shifts from a chronological inquiry about time (<i>"When did my childhood go?"</i>) to a spatial and metaphysical inquiry about location (<i>"Where did my childhood go?"</i>).</p>
-
-      <h3 style="color: #E040FB; margin: 14px 0 4px 0; font-size: 15.5px;">Question 4.2:</h3>
-      <p><b>According to the speaker, where has his childhood retreated?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> It has retreated to <i>"some forgotten place"</i> that is now visibly embodied and preserved in <b>an infant's face</b>.</p>
-
-      <h3 style="color: #E040FB; margin: 14px 0 4px 0; font-size: 15.5px;">Question 4.3:</h3>
-      <p><b>Why does an infant's face symbolize the eternal sanctuary of childhood?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> An infant's face radiates pure, uncorrupted innocence, divine trust, and total freedom from adult hypocrisy, calculating reason, or social pretension.</p>
-
-      <h3 style="color: #E040FB; margin: 14px 0 4px 0; font-size: 15.5px;">Question 4.4:</h3>
-      <p><b>What tone is conveyed by the concluding line 'That's all I know'?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> It conveys a tone of serene acceptance, philosophical humility, and quiet reconciliation with the immutable laws of human growth.</p>
-    </div>
-  </div>
-
-  <!-- SECTION B: SHORT ANSWER QUESTIONS -->
-  <h2 style="color: #E040FB; font-weight: bold; border-bottom: 2px solid #E040FB; padding-bottom: 6px; margin-top: 35px;">Section B: Short Answer Conceptual Questions (36 Marks &bull; 3 Marks Each &bull; 40&ndash;50 Words)</h2>
-
-  <div style="margin-top: 16px;">
-    <h3 style="color: #E040FB; font-size: 16px;">Question 1: Why did the poet identify the age of eleven as a decisive turning point in his life?</h3>
-    <p><b style="color: #E040FB;">Answer:</b> Ceasing to be eleven marked the threshold of adolescence and logical reasoning. At this age, the poet outgrew the magical fairy-tale worldview of early childhood, beginning to question myths and apply empirical scrutiny to theological ideas taught by elders.</p>
-
-    <h3 style="color: #E040FB; font-size: 16px; margin-top: 18px;">Question 2: How did the study of geography challenge the child's belief in Hell and Heaven?</h3>
-    <p><b style="color: #E040FB;">Answer:</b> As the child studied geography, he observed that globes, atlases, and maps charted every physical location on Earth. Discovering that 'Hell and Heaven' possessed no geographical location, he logically deduced that these realms did not physically exist, shattering religious fables.</p>
-
-    <h3 style="color: #E040FB; font-size: 16px; margin-top: 18px;">Question 3: What glaring contradiction between adult preaching and adult practice did the poet discover?</h3>
-    <p><b style="color: #E040FB;">Answer:</b> The poet was disillusioned to discover that adults who constantly preached the virtues of love, harmony, and gentleness to children were themselves petty, argumentative, and intolerant in daily conduct. Their professed morality was a facade masking selfish, unloving actions.</p>
-
-    <h3 style="color: #E040FB; font-size: 16px; margin-top: 18px;">Question 4: What does the poet mean by discovering that his mind was 'really mine'?</h3>
-    <p><b style="color: #E040FB;">Answer:</b> It signifies the exhilarating birth of intellectual autonomy and individuation. The poet realized he was no longer a passive vessel echoing adult ideas, but possessed the sovereign freedom to formulate his own unique thoughts, opinions, and decisions independent of social conformity.</p>
-
-    <h3 style="color: #E040FB; font-size: 16px; margin-top: 18px;">Question 5: How does the questioning tone in the poem shift in the final stanza?</h3>
-    <p><b style="color: #E040FB;">Answer:</b> The first three stanzas employ temporal questions (<i>"When did my childhood go?"</i>), analyzing specific developmental milestones. The fourth stanza shifts to a spatial question (<i>"Where did my childhood go?"</i>), seeking the physical or spiritual destination where departed innocence permanently resides.</p>
-
-    <h3 style="color: #E040FB; font-size: 16px; margin-top: 18px;">Question 6: Why does the poet believe that childhood has gone to 'some forgotten place'?</h3>
-    <p><b style="color: #E040FB;">Answer:</b> The 'forgotten place' symbolizes the inaccessible realm of pristine innocence that adults can no longer mentally or emotionally re-enter once the self-consciousness, worldly ambition, and cynicism of adult life have permanently taken hold.</p>
-
-    <h3 style="color: #E040FB; font-size: 16px; margin-top: 18px;">Question 7: What is the significance of the image of 'an infant's face' in the concluding stanza?</h3>
-    <p><b style="color: #E040FB;">Answer:</b> An infant's face embodies the living archetype of unadulterated purity, divine wonder, and trust. While an individual's childhood inevitably dies, childhood as a universal human quality is eternally preserved and continually reborn in every new infant.</p>
-
-    <h3 style="color: #E040FB; font-size: 16px; margin-top: 18px;">Question 8: How does Markus Natten demonstrate that growing up is both an intellectual gain and an emotional loss?</h3>
-    <p><b style="color: #E040FB;">Answer:</b> Growing up brings substantial cognitive gains: empirical rationalism, moral discernment, and independent individuality. However, these intellectual acquisitions require the tragic sacrifice of simple faith, instinctive wonder, uncritical trust in loved ones, and innocent spiritual peace.</p>
-
-    <h3 style="color: #E040FB; font-size: 16px; margin-top: 18px;">Question 9: Identify the poetic device in 'Hell and Heaven' and explain its thematic effect.</h3>
-    <p><b style="color: #E040FB;">Answer:</b> It employs antithesis and alliteration. Juxtaposing these extreme polarities highlights the supernatural dogma taught to children, contrasting starkly with the empirical, scientific reality of geography that ultimately dismantled the child's belief in them.</p>
-
-    <h3 style="color: #E040FB; font-size: 16px; margin-top: 18px;">Question 10: Explain the significance of the refrain 'Was that the day!?' repeated across stanzas.</h3>
-    <p><b style="color: #E040FB;">Answer:</b> The exclamatory refrain reinforces the speaker's relentless, baffled introspection. It highlights the impossibility of isolating the exact psychological moment when childhood slipped away, emphasizing that maturity is an insidious evolutionary process rather than a sudden event.</p>
-
-    <h3 style="color: #E040FB; font-size: 16px; margin-top: 18px;">Question 11: In what way does the poem reflect the universal psychological process of individuation?</h3>
-    <p><b style="color: #E040FB;">Answer:</b> In Stanza 3, the poet describes discovering his mind to be sovereign, generating original thoughts distinct from others. This accurately reflects Carl Jung's concept of individuation &mdash; shedding collective social mimicry to forge a distinctive, self-reliant, autonomous identity.</p>
-
-    <h3 style="color: #E040FB; font-size: 16px; margin-top: 18px;">Question 12: Why can adults never truly regain their lost childhood once hypocrisy and self-consciousness set in?</h3>
-    <p><b style="color: #E040FB;">Answer:</b> Once the mind has tasted rational skepticism, witnessed adult deception, and developed an egoistic individuality, the pristine, uncalculated simplicity of childhood is irreversibly broken. Knowledge and experience permanently extinguish the unconscious bliss of early innocence.</p>
-  </div>
-
-  <!-- SECTION C: LONG ANSWER QUESTIONS -->
-  <h2 style="color: #E040FB; font-weight: bold; border-bottom: 2px solid #E040FB; padding-bottom: 6px; margin-top: 35px;">Section C: Long Answer Thematic / Analytical Questions (30 Marks &bull; 6 Marks Each &bull; 120&ndash;150 Words)</h2>
-
-  <div style="margin-top: 16px;">
-    <!-- LA 1 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #E040FB; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #E040FB; font-size: 16.5px; margin: 0 0 8px 0;">Question 13: Trace the three progressive psychological stages in the poet's journey toward maturity. How does each milestone erode childlike innocence while establishing adult consciousness?</h3>
-      <p><b style="color: #E040FB;">1. Thematic Introduction:</b> In his deeply reflective lyric <i>Childhood</i>, Markus Natten maps the universal human pilgrimage from the unthinking bliss of early youth to the complex reality of adulthood across three distinct cognitive and moral milestones.</p>
-      <p style="margin-top: 8px;"><b style="color: #E040FB;">2. Comprehensive Core Analysis:</b> The first stage is <b>Rationalism</b>, triggered when the child ceased to be eleven. Studying geography exposed that Hell and Heaven lacked geographical coordinates, leading the child to discard theological myths in favor of empirical logic. The second stage is <b>Moral Disillusionment</b>, where the child unmasked adult hypocrisy. Elders who passionately preached love and compassion exhibited bitterness, prejudice, and deceit in real life, destroying the child's idolization of adult integrity. The third stage is <b>Individuation</b>, where the speaker discovered the sovereignty of his intellect. Realizing his mind was his own, capable of generating autonomous thoughts free from peer or parental dictate, he forged a distinct personal identity.</p>
-      <p style="margin-top: 8px;"><b style="color: #E040FB;">3. Global Conclusion:</b> While these three milestones endow the individual with scientific clarity, social discernment, and intellectual freedom, they inexorably extinguish the magical, trusting innocence that defines the golden paradise of childhood.</p>
-    </div>
-
-    <!-- LA 2 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #E040FB; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #E040FB; font-size: 16.5px; margin: 0 0 8px 0;">Question 14: Critically analyze Markus Natten's depiction of adult hypocrisy. Why is the disillusionment with parental and adult figures one of the most painful rites of passage in human development?</h3>
-      <p><b style="color: #E040FB;">1. Thematic Introduction:</b> In the second stanza of the poem, Markus Natten confronts one of the most destabilizing emotional crises of growing up: the unmasking of adult hypocrisy and the painful realization that adult society operates through double standards.</p>
-      <p style="margin-top: 8px;"><b style="color: #E040FB;">2. Comprehensive Core Analysis:</b> To a young child, adults &mdash; especially parents and mentors &mdash; represent divine moral arbiters who are infallible and pure. The child unhesitatingly accepts their homilies on virtue, generosity, and peace. However, as maturity dawns, the youth observes a yawning chasm between adult rhetoric and adult practice. Adults who eloquently <i>"talked of love and preached of love"</i> regularly indulge in spiteful gossip, bitter marital warfare, ethnic hostility, and selfish exploitation. They do not <i>"act so lovingly"</i>. This exposure of moral duplicity delivers a profound psychological shock. The idols crumble, plunging the child into existential bewilderment and cynicism.</p>
-      <p style="margin-top: 8px;"><b style="color: #E040FB;">3. Global Conclusion:</b> Shattering the illusion of adult perfection forces the child to realize that morality is complex and compromised. While this fosters critical discernment, it marks the permanent death of unblemished childhood faith.</p>
-    </div>
-
-    <!-- LA 3 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #E040FB; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #E040FB; font-size: 16.5px; margin: 0 0 8px 0;">Question 15: Discuss the themes of intellectual independence and individuality as articulated in Stanza 3. How does finding one's autonomous voice mark the culmination of childhood?</h3>
-      <p><b style="color: #E040FB;">1. Thematic Introduction:</b> The third stanza represents the apex of the speaker's developmental evolution, celebrating the realization of cognitive self-ownership, intellectual agency, and the psychological process of individuation.</p>
-      <p style="margin-top: 8px;"><b style="color: #E040FB;">2. Comprehensive Core Analysis:</b> Throughout infancy and early childhood, a person's thoughts are essentially borrowed. Children reflect the values, prejudices, tastes, and fears of their parents and societal culture like a mirror. However, true maturity begins when the individual experiences the exhilarating revelation: <i>"my mind was really mine, / To use whichever way I choose"</i>. The speaker realizes he possesses the creative power to generate original thoughts that are <i>"not those of other people / But my own, and mine alone"</i>. This marks the transition from sheep-like herd conformity to independent judgment. The individual becomes an autonomous entity capable of dissenting, inventing, and taking moral ownership of his existence.</p>
-      <p style="margin-top: 8px;"><b style="color: #E040FB;">3. Global Conclusion:</b> Achieving intellectual sovereignty is the hallmark of adulthood. Yet, this crowning triumph of individuality permanently severs the shared, dependent simplicity of childhood, burdening the soul with existential responsibility.</p>
-    </div>
-
-    <!-- LA 4 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #E040FB; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #E040FB; font-size: 16.5px; margin: 0 0 8px 0;">Question 16: Analyze the structural transition from the temporal question 'When did my childhood go?' to the spatial question 'Where did my childhood go?'. What philosophical resolution does the poet arrive at?</h3>
-      <p><b style="color: #E040FB;">1. Thematic Introduction:</b> Markus Natten crafts a masterful philosophical resolution in the final stanza by executing a profound structural shift: pivoting from an inquiry of chronological time (<i>When</i>) to an inquiry of physical and metaphysical space (<i>Where</i>).</p>
-      <p style="margin-top: 8px;"><b style="color: #E040FB;">2. Comprehensive Core Analysis:</b> For three stanzas, the poet fruitlessly attempts to pin down the precise calendar date or developmental hour when his childhood vanished (turning twelve, seeing adult deceit, discovering his own mind). He eventually realizes that childhood is not a discrete historical point that can be charted on a calendar. In Stanza 4, he asks: <i>"Where did my childhood go?"</i> The answer is both poignant and comforting: it has retreated to <i>"some forgotten place, / That's hidden in an infant's face"</i>. Childhood has not been annihilated; rather, it has migrated to its natural biological sanctuary. In an infant's face, pure wonder, unconditioned trust, and divine innocence shine forth perpetually, untainted by adult artifice.</p>
-      <p style="margin-top: 8px;"><b style="color: #E040FB;">3. Global Conclusion:</b> The poet ends with the serene humility of <i>"That's all I know"</i>. He accepts that while an adult can never re-enter the lost Eden of personal childhood, the essence of innocence remains eternal, constantly renewed in every newborn child.</p>
-    </div>
-
-    <!-- LA 5 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #E040FB; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #E040FB; font-size: 16.5px; margin: 0 0 8px 0;">Question 17: 'Childhood is a state of innocent perception that is inevitably sacrificed at the altar of rationality and social conditioning.' Evaluate the poem *Childhood* in light of this statement.</h3>
-      <p><b style="color: #E040FB;">1. Thematic Introduction:</b> Markus Natten's lyric <i>Childhood</i> serves as a poignant poetic treatise validating the philosophical reality that human growth involves an unavoidable Faustian bargain: exchanging idyllic innocence for worldly rationality.</p>
-      <p style="margin-top: 8px;"><b style="color: #E040FB;">2. Comprehensive Core Analysis:</b> Childhood is not merely a chronological phase, but a sacred perceptual prism through which reality appears unified, benevolent, and magical. However, civilization demands that this idyllic prism be systematically dismantled. Education introduces scientific geography, dissolving mythical heavens into cold physical matter. Social interaction unmasks the hypocrisy of adults, replacing unconditional trust with wary defense mechanisms. Finally, the pressures of society demand individuation and competitive self-assertion, replacing communal innocence with an isolated ego. Each intellectual achievement &mdash; reason, discernment, individuality &mdash; acts as a chisel chipping away at the pristine stone of childlike innocence.</p>
-      <p style="margin-top: 8px;"><b style="color: #E040FB;">3. Global Conclusion:</b> The poem demonstrates that becoming an adult is an inescapable rite of passage. We gain the intellect to navigate the complex world, but forever look back with bittersweet longing at the innocent heaven left behind in an infant's face.</p>
-    </div>
-  </div>
-
-  <!-- SECTION D: NCERT OFFICIAL TEXTBOOK EXERCISE SOLUTIONS -->
-  <h2 style="color: #E040FB; font-weight: bold; border-bottom: 2px solid #E040FB; padding-bottom: 6px; margin-top: 35px;">Section D: Complete Official NCERT Textbook Exercise Solutions (Think It Out)</h2>
-
-  <div style="margin-top: 16px;">
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #E040FB; border-radius: 4px;">
-      <p><b>Q1: Identify the stanza that talks of each of the following:</b><br/>
-      (i) Individuality &bull; (ii) Rationalism &bull; (iii) Hypocrisy.</p>
-      <p><b style="color: #E040FB;">Answer:</b><br/>
-      &bull; <b style="color: #E040FB;">(i) Individuality:</b> <b>Stanza 3</b> (<i>"Was it when I found my mind was really mine / To use whichever way I choose / Producing thoughts that were not those of other people / But my own, and mine alone..."</i>).<br/>
-      &bull; <b style="color: #E040FB;">(ii) Rationalism:</b> <b>Stanza 1</b> (<i>"Was it the day I ceased to be eleven, / Was it the time I realised that Hell and Heaven, / Could not be found in Geography..."</i>).<br/>
-      &bull; <b style="color: #E040FB;">(iii) Hypocrisy:</b> <b>Stanza 2</b> (<i>"Was it the time I realised that adults were not / All they seemed to be, / They talked of love and preached of love, / But did not act so lovingly..."</i>).</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #E040FB; border-radius: 4px;">
-      <p><b>Q2: What according to the poem is involved in the process of growing up?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> According to Markus Natten, growing up is a multi-dimensional psychological and intellectual transition that involves:
-      <br/>1. <b>Acquiring Rationalism:</b> Developing the capacity to differentiate between empirical, scientific facts and superstitious, mythological folklore (such as realizing Hell and Heaven are not real physical places).
-      <br/>2. <b>Discerning Adult Hypocrisy:</b> Developing critical moral insight to recognize that adult behavior often contradicts professed ideals of love and virtue.
-      <br/>3. <b>Attaining Individuation:</b> Realizing that one's mind is sovereign, independent, and capable of generating original thoughts rather than blindly mimicking authority.
-      <br/>4. <b>Forfeiting Innocence:</b> Sacrificing the unblemished faith, unconditional trust, and pure simplicity of early childhood in exchange for adult worldly knowledge.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #E040FB; border-radius: 4px;">
-      <p><b>Q3: What is the poet's feeling towards childhood?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> The poet regards childhood with deep nostalgia, reverence, and poignant longing. He views childhood not merely as an immature stage of physical life, but as a sacred, blissful state of pure innocence, simplicity, and truth. He mourns its departure and the inability of adults to consciously re-enter its paradise. However, he also feels a sense of quiet comfort knowing that childhood never completely vanishes from the world, as its divine radiance remains eternally alive and visible in an infant's face.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #E040FB; border-radius: 4px;">
-      <p><b>Q4: Which do you think are the most poetic lines? Why?</b></p>
-      <p><b style="color: #E040FB;">Answer:</b> The most poetic and evocative lines in the poem are the concluding lines of Stanza 4:
-      <br/><i style="color: #F3E5F5;">"It went to some forgotten place,<br/>That’s hidden in an infant’s face,<br/>That’s all I know."</i><br/>
-      These lines are profoundly beautiful because they resolve the agonizing intellectual questions of the first three stanzas with tender, serene imagery. The transition from the rational quest of 'When' to the metaphysical sanctuary of 'Where' encapsulates the universal truth that pure innocence is never permanently destroyed &mdash; it merely retreats to find its eternal home in the untainted, joyful face of a newborn child.</p>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 3: INTERACTIVE MCQS                           */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH8Mcqs = [
-  {
-    "id": "c11-eng-h8-m1",
-    "question": "Who is the poet of the poem 'Childhood'?",
-    "options": [
-      "A):   Markus Natten",
-      "B):   Walt Whitman",
-      "C):   Ted Hughes",
-      "D):   Shirley Toulson"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Biographical Fact: 'Childhood' is an introspective lyric written by the Norwegian poet Markus Natten."
+import { ChapterContent } from "../types";
+
+export const c11EngH8: ChapterContent = {
+  "id": "c11-eng-h8",
+  "number": 8,
+  "title": "Childhood",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(224, 64, 251, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #E040FB; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #E040FB; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #F5C6FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #F5C6FF; font-weight: 700; }\n  .hl { color: #E040FB; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #E040FB; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #E040FB; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(224, 64, 251, 0.10); border: 1.5px dashed #E040FB; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #E040FB; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(224, 64, 251, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(224, 64, 251, 0.18); border: 1px solid #E040FB; color: #F5C6FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(224, 64, 251, 0.2); color: #F5C6FF; }\n  .q-card .q-text, .q-card .sub-q { color: #E040FB !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(224, 64, 251, 0.35) !important; } .q-card .q-title { color: #E040FB !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #F5C6FF !important; } .q-card .sol-box { border-left-color: #E040FB !important; } .q-card .ext { background: rgba(224, 64, 251, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Title</td><td>Childhood</td></tr><tr><td style=\"white-space:nowrap\">Poet</td><td>Markus Natten</td></tr><tr><td style=\"white-space:nowrap\">Book</td><td>Hornbill (Poetry)</td></tr><tr><td style=\"white-space:nowrap\">Form</td><td>Lyric poem of four stanzas, in the form of questions</td></tr><tr><td style=\"white-space:nowrap\">Speaker</td><td>A grown-up person thinking of childhood</td></tr><tr><td style=\"white-space:nowrap\">Tone</td><td>Wondering, nostalgic, and calm at the end</td></tr><tr><td style=\"white-space:nowrap\">Main question</td><td>When and where did my childhood go?</td></tr><tr><td style=\"white-space:nowrap\">Central idea</td><td>We lose the innocence of childhood as we gain reason and independence</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Key Ideas at a Glance</div><div class=\"sol-step\"><div class=\"sec\">(a) Form</div><div class=\"rev\">It is a <b>reflective lyric</b>. The speaker talks to himself and asks questions. The first three stanzas have six lines each, and the last has only four.</div><div class=\"sec\">(b) From “when” to “where”</div><div class=\"rev\">Stanzas 1 to 3 ask, “<b>When</b> did my childhood go?” The last asks, “<b>Where</b> did my childhood go?” The search moves from time to place.</div><div class=\"sec\">(c) Three signs of growing up</div><div class=\"rev\"><b>Rationalism</b> (thinking by reason), <b>awareness of hypocrisy</b> (seeing that people do not practise what they preach) and <b>individuality</b> (having a mind of one’s own).</div><div class=\"sec\">(d) Where innocence lives</div><div class=\"rev\">Childhood is hidden in <b>an infant’s face</b>. Innocence does not die. It is born again with every child.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. About the Poet</div><div class=\"sol-step\"><div class=\"rev\"><b>Markus Natten</b> is known as a Norwegian poet. His best-known poem in our country is this one.</div><div class=\"rev\">The poem uses very simple words to ask a deep question. Almost every reader has felt it: at what moment did I stop being a child? The poet looks at the <b>mind</b> of a growing child, not at the body.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. The Meaning of the Title</div><div class=\"sol-step\"><div class=\"rev\">“Childhood” here does not mean only the years from birth to the teens. It means a <b>state of mind</b>: innocence, trust, simple faith and wonder. A person may remember the years, but this state of mind goes away silently. The poem is a search for it.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Explanation, Stanza by Stanza</div><div class=\"sol-step\"><div class=\"sec\">Stanza 1: The coming of reason</div><div class=\"rev\"><b>In simple words:</b> The poet asks when his childhood went. Was it on the day when he ceased to be eleven? Or was it when he understood that <b>Hell and Heaven</b> could not be found in geography, and so could not be real places?</div><div class=\"pt\"><b>“Ceased to be eleven”:</b> At twelve a child enters a new stage. The mind starts asking for reasons.</div><div class=\"pt\"><b>“Geography”:</b> It stands for facts that can be proved. No map shows Hell or Heaven.</div><div class=\"pt\"><b>“And therefore could not be”:</b> This is the language of logic. The child has stopped simply believing and started <b>thinking</b>.</div><div class=\"pt\"><b>Loss and gain:</b> He gains reason but loses simple faith and wonder.</div><div class=\"sec\">Stanza 2: Seeing through the adults</div><div class=\"rev\"><b>In simple words:</b> Was it when he realised that grown-ups were not what they seemed to be? They <b>talked of love and preached of love</b>, but did not behave lovingly.</div><div class=\"pt\"><b>“All they seemed to be”:</b> To a small child, elders are perfect. Now he sees their faults.</div><div class=\"pt\"><b>Hypocrisy:</b> saying one thing and doing another.</div><div class=\"pt\"><b>Loss and gain:</b> He learns to judge people but loses his <b>trust</b> in them.</div><div class=\"sec\">Stanza 3: A mind of his own</div><div class=\"rev\"><b>In simple words:</b> Was it when he found that his mind was really his own? He could use it as he liked. It could produce thoughts that were not other people’s but his alone.</div><div class=\"pt\"><b>“My mind was really mine”:</b> He is no longer an echo of his parents and teachers.</div><div class=\"pt\"><b>“My own, and mine alone”:</b> The repetition shows joy and pride.</div><div class=\"pt\"><b>Loss and gain:</b> He gains <b>individuality</b> but leaves the safe dependence of childhood.</div><div class=\"sec\">Stanza 4: The lost place</div><div class=\"rev\"><b>In simple words:</b> Where did his childhood go? It went to some forgotten place, hidden in <b>an infant’s face</b>. That is all he knows.</div><div class=\"pt\"><b>“Forgotten place”:</b> Adults cannot find their way back to it.</div><div class=\"pt\"><b>“An infant’s face”:</b> A baby’s face has no doubt, deceit or pride. Childhood can still be seen there.</div><div class=\"pt\"><b>“That’s all I know”:</b> He accepts the mystery. The anxious questions end in peace.</div><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 206\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"206\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#E040FB\" text-anchor=\"middle\" font-weight=\"700\">Steps of growing up</text><path d=\"M14 172 V132 H110 V172 Z\" fill=\"none\" stroke=\"#4FC3F7\" stroke-width=\"1.8\"/><text x=\"62\" y=\"152\" font-size=\"11\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">Reason</text><text x=\"62\" y=\"168\" font-size=\"10.5\" fill=\"#CBD5E1\" text-anchor=\"middle\">Stanza 1</text><path d=\"M112 172 V98 H208 V172 Z\" fill=\"none\" stroke=\"#FFB74D\" stroke-width=\"1.8\"/><text x=\"160\" y=\"118\" font-size=\"11\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">Hypocrisy seen</text><text x=\"160\" y=\"134\" font-size=\"10.5\" fill=\"#CBD5E1\" text-anchor=\"middle\">Stanza 2</text><path d=\"M210 172 V64 H306 V172 Z\" fill=\"none\" stroke=\"#81C784\" stroke-width=\"1.8\"/><text x=\"258\" y=\"84\" font-size=\"11\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">Own mind</text><text x=\"258\" y=\"100\" font-size=\"10.5\" fill=\"#CBD5E1\" text-anchor=\"middle\">Stanza 3</text><text x=\"62\" y=\"192\" font-size=\"11\" fill=\"#F5C6FF\" text-anchor=\"middle\">innocence</text><path d=\"M92 188 H226\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/><path d=\"M234 188 l-9 -4 v8 Z\" fill=\"#94A3B8\"/><text x=\"266\" y=\"192\" font-size=\"11\" fill=\"#F5C6FF\" text-anchor=\"middle\">maturity</text></svg></div><div class=\"diagram-caption\">Each step brings knowledge and takes away a little innocence.</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. The Three Milestones Compared</div><div class=\"sol-step\"><div class=\"sec\">Rationalism (Stanza 1)</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Discovery</td><td>Hell and Heaven are not on any map</td></tr><tr><td style=\"white-space:nowrap\">Lost</td><td>Simple faith and wonder</td></tr><tr><td style=\"white-space:nowrap\">Gained</td><td>Reason and scientific thinking</td></tr></table></div><div class=\"sec\">Hypocrisy (Stanza 2)</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Discovery</td><td>Adults do not practise what they preach</td></tr><tr><td style=\"white-space:nowrap\">Lost</td><td>Full trust in elders</td></tr><tr><td style=\"white-space:nowrap\">Gained</td><td>Power to judge people</td></tr></table></div><div class=\"sec\">Individuality (Stanza 3)</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Discovery</td><td>“My mind was really mine”</td></tr><tr><td style=\"white-space:nowrap\">Lost</td><td>Dependence on others’ ideas</td></tr><tr><td style=\"white-space:nowrap\">Gained</td><td>Independent thought and identity</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Themes Explained</div><div class=\"sol-step\"><div class=\"sec\">(i) Loss of innocence</div><div class=\"rev\">Childhood does not end on one date. It slips away little by little as the mind grows. We notice it <b>only when it has gone</b>.</div><div class=\"sec\">(ii) Reason against faith</div><div class=\"rev\">A child believes what is told. A growing person asks for proof. Reason is useful, but it takes away some of the magic of the world.</div><div class=\"sec\">(iii) The hypocrisy of adults</div><div class=\"rev\">The poet gently criticises grown-ups. Children learn more from what we <b>do</b> than from what we <b>say</b>.</div><div class=\"sec\">(iv) Discovery of the self</div><div class=\"rev\">To think for oneself is the highest point of growing up. It brings freedom and also <b>responsibility</b>.</div><div class=\"sec\">(v) Innocence never dies</div><div class=\"rev\">One person loses childhood, but the world does not. It lives in <b>every new baby</b>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Symbols and What They Mean</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Symbol</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">Eleven</td><td>The border between childhood and the teens</td></tr><tr><td style=\"white-space:nowrap\">Geography</td><td>Facts, science and proof</td></tr><tr><td style=\"white-space:nowrap\">Hell and Heaven</td><td>Childhood beliefs</td></tr><tr><td style=\"white-space:nowrap\">Adults</td><td>The imperfect grown-up world</td></tr><tr><td style=\"white-space:nowrap\">Infant’s face</td><td>Pure innocence</td></tr><tr><td style=\"white-space:nowrap\">Forgotten place</td><td>The lost world of childhood</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. Poetic Devices</div><div class=\"sol-step\"><div class=\"sec\">Refrain</div><div class=\"rev\"><i>“When did my childhood go?”</i> and <i>“Was that the day!?”</i> are repeated. They show how the question keeps coming back to the poet’s mind.</div><div class=\"sec\">Rhetorical question</div><div class=\"rev\">The questions do not expect an answer from anyone. They make both poet and reader think.</div><div class=\"sec\">Antithesis</div><div class=\"rev\"><i>“Hell and Heaven”</i> are opposites. <i>“preached of love, / But did not act so lovingly”</i> sets words against actions.</div><div class=\"sec\">Alliteration</div><div class=\"rev\"><i>“Hell and Heaven”</i> (h-sound), <i>“my mind was really mine”</i> (m-sound), <i>“whichever way”</i> (w-sound).</div><div class=\"sec\">Repetition</div><div class=\"rev\"><i>“talked of love and preached of love”</i> and <i>“my own, and mine alone”</i>: the first shows how much adults talk, the second how strongly he feels his freedom.</div><div class=\"sec\">Symbolism</div><div class=\"rev\" style=\"text-align:left!important\">The <i>infant’s face</i> stands for innocence, and <i>Geography</i> for facts.</div><div class=\"sec\">Enjambment</div><div class=\"rev\">In <i>“not those of other people / But my own”</i> the thought runs on to the next line, free like an independent mind.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Structure and Style</div><div class=\"sol-step\"><div class=\"pt\"><b>Four stanzas:</b> three long ones that ask, and one short one that answers.</div><div class=\"pt\"><b>Pattern:</b> Each of the first three begins and ends with the same words. Between them comes a possible answer.</div><div class=\"pt\"><b>Rhyme:</b> It is irregular, with some rhyming pairs such as “eleven” and “Heaven”, “place” and “face”.</div><div class=\"pt\"><b>Punctuation:</b> “!?” joins a question with surprise.</div><div class=\"pt\"><b>Tone:</b> First puzzled and a little sad, at the end quiet and accepting.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Critical Appreciation</div><div class=\"sol-step\"><div class=\"rev\"><b>A universal subject:</b> Everyone has been a child and has lost childhood. So the poem speaks to all.</div><div class=\"rev\"><b>Order of ideas:</b> The stanzas follow the growth of the mind. First the child thinks about the <b>world</b>, then about <b>other people</b>, and then about <b>himself</b>.</div><div class=\"rev\"><b>Change of question:</b> The change from “when” to “where” is the finest stroke in the poem. Time cannot give the answer, but the face of a baby can.</div><div class=\"rev\"><b>Plain words:</b> Simple language suits the subject, because a child’s world is simple.</div><div class=\"rev\"><b>Message:</b> Growing up is necessary and useful. Yet we should try to keep some of the honesty, trust and wonder of a child.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Key Lines Explained</div><div class=\"sol-step\"><div class=\"sec\">“And therefore could not be”</div><div class=\"rev\">The word “therefore” shows that the child now reasons step by step. It is the moment when <b>belief gives way to logic</b>.</div><div class=\"sec\">“But did not act so lovingly”</div><div class=\"rev\">The word “But” divides speech from action. It is a gentle but sharp criticism of the adult world.</div><div class=\"sec\">“my mind was really mine”</div><div class=\"rev\" style=\"text-align:left!important\">This is the proudest line. The speaker has found his own <b>identity</b>.</div><div class=\"sec\">“That’s hidden in an infant’s face”</div><div class=\"rev\">“Hidden” means that innocence is still there, but we must look for it. It comforts the poet.</div><div class=\"sec\">“That’s all I know”</div><div class=\"rev\">After so much reasoning, he admits that reason has its limits. It is a humble and peaceful ending.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 12. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">ceased</td><td>stopped, came to an end</td></tr><tr><td style=\"white-space:nowrap\">realised</td><td>understood clearly</td></tr><tr><td style=\"white-space:nowrap\">therefore</td><td>for that reason</td></tr><tr><td style=\"white-space:nowrap\">preached</td><td>gave moral advice</td></tr><tr><td style=\"white-space:nowrap\">rationalism</td><td>belief in reason and proof</td></tr><tr><td style=\"white-space:nowrap\">hypocrisy</td><td>pretending to be better than one really is</td></tr><tr><td style=\"white-space:nowrap\">individuality</td><td>the qualities that make a person different from others</td></tr><tr><td style=\"white-space:nowrap\">infant</td><td>a very young child, a baby</td></tr><tr><td style=\"white-space:nowrap\">forgotten place</td><td>here, the lost world of innocence</td></tr></table></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c11-eng-h8-ext": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(224, 64, 251, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #E040FB; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #E040FB; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #F5C6FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #F5C6FF; font-weight: 700; }\n  .hl { color: #E040FB; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #E040FB; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #E040FB; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(224, 64, 251, 0.10); border: 1.5px dashed #E040FB; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #E040FB; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(224, 64, 251, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(224, 64, 251, 0.18); border: 1px solid #E040FB; color: #F5C6FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(224, 64, 251, 0.2); color: #F5C6FF; }\n  .q-card .q-text, .q-card .sub-q { color: #E040FB !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(224, 64, 251, 0.35) !important; } .q-card .q-title { color: #E040FB !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #F5C6FF !important; } .q-card .sol-box { border-left-color: #E040FB !important; } .q-card .ext { background: rgba(224, 64, 251, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Stanza Extract Questions (1 Mark Each)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 1</div>\n    <div class=\"ext poem\">“When did my childhood go?<br>Was it the day I ceased to be eleven,<br>Was it the time I realised that Hell and Heaven,<br>Could not be found in Geography,<br>And therefore could not be,<br>Was that the day!?”</div>\n    <div class=\"sub-q\">Q1 (i): What specific chronological age does the poet identify in this stanza?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The age of <b>eleven</b>, the day when he ‘ceased to be eleven’.</div></div></div>\n    <div class=\"sub-q\">Q1 (ii): What logical conclusion does the child reach regarding Hell and Heaven?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Hell and Heaven cannot be found in geography. So the child concludes that they are not real places.</div></div></div>\n    <div class=\"sub-q\">Q1 (iii): Which psychological milestone of human development is showcased in this stanza?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>Rationalism</b>, that is, thinking with reason and asking for proof.</div></div></div>\n    <div class=\"sub-q\">Q1 (iv): Identify the poetic device in the phrase ‘Hell and Heaven’.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>Antithesis</b> (opposite ideas) and <b>alliteration</b> (repeated h-sound).</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 2</div>\n    <div class=\"ext poem\">“When did my childhood go?<br>Was it the time I realised that adults were not<br>All they seemed to be,<br>They talked of love and preached of love,<br>But did not act so lovingly,<br>Was that the day!?”</div>\n    <div class=\"sub-q\">Q2 (i): What startling realisation regarding adults does the speaker articulate here?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He realises that adults are not all they seemed to be.</div></div></div>\n    <div class=\"sub-q\">Q2 (ii): What glaring discrepancy between adult speech and adult behaviour is exposed?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">Adults talk of love and preach of love, but they do not act lovingly.</div></div></div>\n    <div class=\"sub-q\">Q2 (iii): Which negative adult trait is unmasked in this stanza?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>Hypocrisy</b>, saying one thing and doing another.</div></div></div>\n    <div class=\"sub-q\">Q2 (iv): Why does the loss of faith in adult integrity signal the end of childhood?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">A child trusts adults completely. When this trust is broken, the innocence of childhood is lost.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 3</div>\n    <div class=\"ext poem\">“When did my childhood go?<br>Was it when I found my mind was really mine,<br>To use whichever way I choose,<br>Producing thoughts that were not those of other people<br>But my own, and mine alone<br>Was that the day!?”</div>\n    <div class=\"sub-q\">Q3 (i): What empowering discovery does the poet make concerning his own mind?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">He discovers that his mind is really his own and he can use it as he chooses.</div></div></div>\n    <div class=\"sub-q\">Q3 (ii): What does the phrase ‘Producing thoughts that were not those of other people’ signify?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It signifies independent thinking. He does not just repeat the ideas of others.</div></div></div>\n    <div class=\"sub-q\">Q3 (iii): Which psychological milestone of maturity does this stanza illustrate?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>Individuality</b>, the discovery of one’s own identity.</div></div></div>\n    <div class=\"sub-q\">Q3 (iv): Identify the literary device prominent in the phrase ‘my own, and mine alone’.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>Repetition</b> for emphasis, and <b>alliteration</b> (m-sound).</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 4</div>\n    <div class=\"ext poem\">“Where did my childhood go?<br>It went to some forgotten place,<br>That’s hidden in an infant’s face,<br>That’s all I know.”</div>\n    <div class=\"sub-q\">Q4 (i): How does the opening question of this stanza differ from the preceding stanzas?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The earlier stanzas ask <b>‘When’</b> did childhood go. This stanza asks <b>‘Where’</b> it went.</div></div></div>\n    <div class=\"sub-q\">Q4 (ii): According to the speaker, where has his childhood retreated?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">It has gone to some forgotten place that is hidden in an infant’s face.</div></div></div>\n    <div class=\"sub-q\">Q4 (iii): Why does an infant’s face symbolise the eternal sanctuary of childhood?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">An infant is pure and innocent. Its face shows no doubt, deceit or pride.</div></div></div>\n    <div class=\"sub-q\">Q4 (iv): What tone is conveyed by the concluding line ‘That’s all I know’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">A tone of quiet acceptance. The poet humbly admits that he knows no more.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h8-short": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(224, 64, 251, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #E040FB; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #E040FB; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #F5C6FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #F5C6FF; font-weight: 700; }\n  .hl { color: #E040FB; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #E040FB; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #E040FB; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(224, 64, 251, 0.10); border: 1.5px dashed #E040FB; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #E040FB; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(224, 64, 251, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(224, 64, 251, 0.18); border: 1px solid #E040FB; color: #F5C6FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(224, 64, 251, 0.2); color: #F5C6FF; }\n  .q-card .q-text, .q-card .sub-q { color: #E040FB !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(224, 64, 251, 0.35) !important; } .q-card .q-title { color: #E040FB !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #F5C6FF !important; } .q-card .sol-box { border-left-color: #E040FB !important; } .q-card .ext { background: rgba(224, 64, 251, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Short Answer Questions (3 Marks, 40–50 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Why did the poet identify the age of eleven as a decisive turning point in his life?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">When he “ceased to be eleven”, the poet stood on the border between childhood and the teenage years. His mind began to <b>think and ask questions</b>. He no longer accepted everything he was told. So he feels that his childhood may have gone on that day.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">How did the study of geography challenge the child’s belief in Hell and Heaven?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Geography teaches about real places, which are shown on maps and globes. The child found that <b>Hell and Heaven</b> were nowhere on them. So he reasoned that they could not be real places. Thus a school subject ended his childhood belief in them.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">What glaring contradiction between adult preaching and adult practice did the poet discover?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The poet found that adults <b>talked of love and preached of love</b>, but did not act lovingly. They told children to be kind, yet were themselves unkind and selfish. This difference between words and deeds is hypocrisy. It broke his trust in them.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">What does the poet mean by discovering that his mind was ‘really mine’?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">He means that he could <b>think for himself</b>. Earlier his thoughts came from parents and teachers. Now he could use his mind in whatever way he chose and produce ideas of his own. It shows that he had become an independent person.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">How does the questioning tone in the poem shift in the final stanza?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">In the first three stanzas the poet asks, “<b>When</b> did my childhood go?” and looks for the time. In the last he asks, “<b>Where</b> did my childhood go?” and looks for a place. The puzzled tone also changes into calm acceptance.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q6.</div>\n    <div class=\"q-text\">Why does the poet believe that childhood has gone to ‘some forgotten place’?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Childhood is a state of innocence, trust and simple joy. Once people grow up and become worldly, they <b>cannot feel it again</b> and slowly forget what it was like. So the poet says that it has gone to “some forgotten place” which adults cannot reach.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q7.</div>\n    <div class=\"q-text\">What is the significance of the image of ‘an infant’s face’ in the concluding stanza?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">An infant’s face is full of <b>innocence, trust and purity</b>. There is no deceit or pride in it. The poet feels that his lost childhood is hidden there. The image tells us that innocence never dies, but is born again in every child.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q8.</div>\n    <div class=\"q-text\">How does Markus Natten demonstrate that growing up is both an intellectual gain and an emotional loss?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Growing up gives us <b>reason</b>, the power to judge people, and a <b>mind of our own</b>. These are gains. But we lose simple faith, trust in elders and the joy of innocence. The poem shows both sides, so its tone is proud and sad.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q9.</div>\n    <div class=\"q-text\">Identify the poetic device in ‘Hell and Heaven’ and explain its thematic effect.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">“Hell and Heaven” has <b>antithesis</b>, because the two are opposites, and <b>alliteration</b>, because the h-sound is repeated. The phrase stands for the beliefs taught to children. It is set against geography, which stands for facts, and brings out the clash of faith and reason.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q10.</div>\n    <div class=\"q-text\">Explain the significance of the refrain ‘Was that the day!?’ repeated across stanzas.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">“Was that the day!?” is a <b>refrain</b>. It shows that the poet goes on searching for the day when his childhood ended, but cannot be sure. It tells us that childhood does not end suddenly. It goes away slowly and silently.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q11.</div>\n    <div class=\"q-text\">In what way does the poem reflect the universal psychological process of individuation?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Individuation means <b>becoming a separate person</b> with one’s own identity. In the third stanza the poet finds that his mind is really his. He produces thoughts that are not other people’s but his own. This is how every young person grows independent.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q12.</div>\n    <div class=\"q-text\">Why can adults never truly regain their lost childhood once hypocrisy and self-consciousness set in?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Adults have learnt to doubt, have seen <b>hypocrisy</b> and have become conscious of themselves. They cannot forget this knowledge. Childhood depends on simple trust and innocence, and once these are broken they do not return. So lost childhood can never be fully regained.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h8-long": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(224, 64, 251, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #E040FB; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #E040FB; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #F5C6FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #F5C6FF; font-weight: 700; }\n  .hl { color: #E040FB; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #E040FB; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #E040FB; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(224, 64, 251, 0.10); border: 1.5px dashed #E040FB; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #E040FB; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(224, 64, 251, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(224, 64, 251, 0.18); border: 1px solid #E040FB; color: #F5C6FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(224, 64, 251, 0.2); color: #F5C6FF; }\n  .q-card .q-text, .q-card .sub-q { color: #E040FB !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(224, 64, 251, 0.35) !important; } .q-card .q-title { color: #E040FB !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #F5C6FF !important; } .q-card .sol-box { border-left-color: #E040FB !important; } .q-card .ext { background: rgba(224, 64, 251, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Long Answer Questions (6 Marks, 120–150 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Trace the three progressive psychological stages in the poet’s journey toward maturity. How does each milestone erode childlike innocence while establishing adult consciousness?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> In <i>Childhood</i>, Markus Natten describes three stages through which a child becomes an adult.</div><div class=\"pt\"><b>Rationalism:</b> When he ceased to be eleven, he found that Hell and Heaven were not in geography, and “therefore could not be”. He gained reason but lost his simple faith.</div><div class=\"pt\"><b>Awareness of hypocrisy:</b> He saw that adults talked of love and preached of love, but did not act lovingly. He learnt to judge people but lost his trust in them.</div><div class=\"pt\"><b>Individuality:</b> He found that his mind was really his own. It could produce thoughts that were not those of other people. He gained independence but left the safe dependence of childhood.</div><div class=\"rev\"><b>Conclusion:</b> With each stage the child becomes wiser and less innocent. Growing up is a gain for the mind and a loss for the heart. So the poet looks back at his childhood with love and longing.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Critically analyse Markus Natten’s depiction of adult hypocrisy. Why is the disillusionment with parental and adult figures one of the most painful rites of passage in human development?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> In the second stanza the poet speaks of the hypocrisy of adults, which a growing child discovers with pain.</div><div class=\"pt\"><b>The child’s trust:</b> A small child thinks that parents, teachers and other elders are perfect. He believes whatever they say.</div><div class=\"pt\"><b>The discovery:</b> As he grows, he sees that adults are not all they seemed to be. They “talked of love and preached of love, but did not act so lovingly”. Their words and deeds are different.</div><div class=\"pt\"><b>Why it hurts:</b> The people he admired most fall in his eyes. He feels cheated and alone. He does not know whom to trust.</div><div class=\"pt\"><b>What he learns:</b> He understands that human beings have weaknesses, and he begins to judge for himself.</div><div class=\"rev\"><b>Conclusion:</b> The disillusionment is painful because it breaks the child’s faith, the very heart of innocence. The stanza is also a lesson to adults: they should practise what they preach.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Discuss the themes of intellectual independence and individuality as articulated in Stanza 3. How does finding one’s autonomous voice mark the culmination of childhood?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The third stanza is about individuality, the discovery of one’s own mind.</div><div class=\"pt\"><b>Before:</b> A child’s thoughts are mostly borrowed from parents, teachers and friends. He likes and believes what they like and believe.</div><div class=\"pt\"><b>The discovery:</b> One day he finds that “my mind was really mine, to use whichever way I choose”. He feels free.</div><div class=\"pt\"><b>Independent thought:</b> His mind produces thoughts that are “not those of other people but my own, and mine alone”. The repetition shows his pride.</div><div class=\"pt\"><b>New responsibility:</b> A person who thinks for himself must also decide and answer for himself.</div><div class=\"rev\"><b>Conclusion:</b> To find one’s own voice is the last step of growing up. It gives identity and confidence. But the protection and simplicity of childhood are left behind, and so childhood comes to its end.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">Analyse the structural transition from the temporal question ‘When did my childhood go?’ to the spatial question ‘Where did my childhood go?’. What philosophical resolution does the poet arrive at?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The poem has a meaningful change of question. It moves from “When” to “Where”.</div><div class=\"pt\"><b>The question of time:</b> In three stanzas the poet asks, “When did my childhood go?” He thinks of three possible times: when he ceased to be eleven, when he saw the hypocrisy of adults, and when he found his own mind. But he is not sure. Each time he asks, “Was that the day!?”</div><div class=\"pt\"><b>The question of place:</b> In the last stanza he asks, “Where did my childhood go?” He understands that childhood did not end on any one day.</div><div class=\"pt\"><b>The answer:</b> It went to some forgotten place that is hidden in an infant’s face.</div><div class=\"rev\"><b>Conclusion:</b> The poet finds peace. He cannot get back his own childhood, but innocence is not lost to the world. It lives in every baby. “That’s all I know” shows his humble acceptance.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">‘Childhood is a state of innocent perception that is inevitably sacrificed at the altar of rationality and social conditioning.’ Evaluate the poem <i>Childhood</i> in light of this statement.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The statement is largely true of Natten’s poem. Childhood in it is not an age but a way of seeing the world, with innocence and trust. Growing up takes it away.</div><div class=\"pt\"><b>Rationality:</b> Geography teaches the child that Hell and Heaven cannot be found. Reason takes the place of wonder.</div><div class=\"pt\"><b>Society:</b> He sees that adults preach love but do not act lovingly. He learns that people pretend. Trust gives way to doubt.</div><div class=\"pt\"><b>The self:</b> He discovers that his mind is his own. He becomes independent, but also separate from others.</div><div class=\"pt\"><b>Inevitable:</b> These changes come to everyone. No one can remain a child for ever.</div><div class=\"rev\"><b>Conclusion:</b> Yet the poem does not say that everything is lost. Reason and individuality are valuable gains, and innocence still shines in an infant’s face. So the poet accepts the change with calm sadness.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h8-ncert": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(224, 64, 251, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #E040FB; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #E040FB; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #F5C6FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #F5C6FF; font-weight: 700; }\n  .hl { color: #E040FB; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #E040FB; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #E040FB; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(224, 64, 251, 0.10); border: 1.5px dashed #E040FB; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #E040FB; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(224, 64, 251, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(224, 64, 251, 0.18); border: 1px solid #E040FB; color: #F5C6FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(224, 64, 251, 0.2); color: #F5C6FF; }\n  .q-card .q-text, .q-card .sub-q { color: #E040FB !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(224, 64, 251, 0.35) !important; } .q-card .q-title { color: #E040FB !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #F5C6FF !important; } .q-card .sol-box { border-left-color: #E040FB !important; } .q-card .ext { background: rgba(224, 64, 251, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Think It Out</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Identify the stanza that talks of each of the following:<br>(i) Individuality<br>(ii) Rationalism<br>(iii) Hypocrisy</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>(i) Individuality:</b> Stanza 3. The poet finds that his mind is really his own and produces thoughts of his own.</div><div class=\"rev\"><b>(ii) Rationalism:</b> Stanza 1. He reasons that Hell and Heaven could not be found in geography and so could not be.</div><div class=\"rev\"><b>(iii) Hypocrisy:</b> Stanza 2. Adults talked of love and preached of love, but did not act lovingly.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">What according to the poem is involved in the process of growing up?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">According to the poem, growing up involves:</div><div class=\"pt\"><b>Reasoning:</b> learning to tell facts from beliefs, as with Hell and Heaven.</div><div class=\"pt\"><b>Seeing hypocrisy:</b> finding that adults do not always practise what they preach.</div><div class=\"pt\"><b>Individuality:</b> discovering that one’s mind is one’s own and thinking independently.</div><div class=\"pt\"><b>Losing innocence:</b> leaving behind the simple faith and trust of childhood.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">What is the poet’s feeling towards childhood?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The poet has a feeling of <b>love and longing</b> for childhood. He thinks of it as a time of innocence, trust and simple joy. He is sad that it has gone and cannot come back. But he is comforted by the thought that it is still hidden in an infant’s face.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">Which do you think are the most poetic lines? Why?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Model answer:</b> I think the last stanza has the most poetic lines, in which the poet says that childhood has gone to some forgotten place, hidden in an infant’s face.</div><div class=\"rev\">These lines answer all the earlier questions with one beautiful picture. They change sadness into peace. They tell us that innocence is never lost for ever, because it lives in the face of every baby. The simple words and the rhyme of “place” and “face” make them musical.</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c11-eng-h8-m2",
-    "question": "What specific age does the poet mention in the opening stanza of the poem?",
-    "options": [
-      "A):   Ten years old",
-      "B):   Eleven years old",
-      "C):   Twelve years old",
-      "D):   Fourteen years old"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Textual Fact: In Stanza 1, the poet asks: 'Was it the day I ceased to be eleven,' pinpointing the eleventh year."
-  },
-  {
-    "id": "c11-eng-h8-m3",
-    "question": "Which two mythological or theological places could not be found in Geography?",
-    "options": [
-      "A):   Olympus and Valhalla",
-      "B):   Atlantis and El Dorado",
-      "C):   Hell and Heaven",
-      "D):   Eden and Purgatory"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Textual Fact: The poet realized that 'Hell and Heaven / Could not be found in Geography / And therefore could not be'."
-  },
-  {
-    "id": "c11-eng-h8-m4",
-    "question": "What does the poet realize about adults in the second stanza?",
-    "options": [
-      "A):   They were exceptionally wise philosophers who possessed all cosmic answers",
-      "B):   They were immortal guardians protecting children from all worldly sorrow",
-      "C):   They were physical giants who could conquer any physical obstacle",
-      "D):   They were not all they seemed to be and were hypocritical in their actions"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Textual Truth: Stanza 2 reveals adult hypocrisy: 'adults were not / All they seemed to be / They talked of love and preached of love / But did not act so lovingly'."
-  },
-  {
-    "id": "c11-eng-h8-m5",
-    "question": "What developmental milestone is celebrated in the third stanza of the poem?",
-    "options": [
-      "A):   Individuation and intellectual independence",
-      "B):   Physical growth and athletic prowess",
-      "C):   Acquisition of legal voting rights",
-      "D):   Mastery of geographical cartography"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Core Theme: Stanza 3 describes discovering that 'my mind was really mine... Producing thoughts that were not those of other people', signifying individuation."
-  },
-  {
-    "id": "c11-eng-h8-m6",
-    "question": "How does the opening question change in the fourth and final stanza?",
-    "options": [
-      "A):   'Why did my childhood go?'",
-      "B):   'Where did my childhood go?'",
-      "C):   'Who stole my childhood away?'",
-      "D):   'How did my childhood vanish?'"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Structural Shift: In Stanza 4, the inquiry pivots from the chronological 'When did my childhood go?' to the spatial 'Where did my childhood go?'."
-  },
-  {
-    "id": "c11-eng-h8-m7",
-    "question": "Where, according to the concluding stanza, has childhood ultimately retreated?",
-    "options": [
-      "A):   To an old abandoned attic filled with forgotten toys",
-      "B):   Into deep ancient historical archives and school textbooks",
-      "C):   To some forgotten place hidden in an infant's face",
-      "D):   Beneath the autumn leaves of the whispering laburnum tree"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Textual Conclusion: The poet concludes: 'It went to some forgotten place, / That’s hidden in an infant’s face, / That’s all I know.'"
-  },
-  {
-    "id": "c11-eng-h8-m8",
-    "question": "What refrain is repeated at the end of Stanzas 1, 2, and 3?",
-    "options": [
-      "A):   'Could that be true!?'",
-      "B):   'Where has it fled!?'",
-      "C):   'Is there no hope!?'",
-      "D):   'Was that the day!?'"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Poetic Refrain: The first three stanzas conclude emphatically with the introspective rhetorical question: 'Was that the day!?''"
-  },
-  {
-    "id": "c11-eng-h8-m9",
-    "question": "What poetic device is prominent in the phrase 'Hell and Heaven'?",
-    "options": [
-      "A):   Antithesis and Alliteration",
-      "B):   Metaphor and Hyperbole",
-      "C):   Personification and Simile",
-      "D):   Onomatopoeia and Transferred Epithet"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Literary Analysis: 'Hell and Heaven' pairs contrasting spiritual extremes (antithesis) with repeated initial /h/ consonant sounds (alliteration)."
-  },
-  {
-    "id": "c11-eng-h8-m10",
-    "question": "Why did the realization that Hell and Heaven could not be found in Geography shatter the child's belief?",
-    "options": [
-      "A):   The geography teacher told the students that maps only show physical fantasy realms",
-      "B):   The child developed empirical rationalism, concluding that whatever lacks physical geography cannot exist",
-      "C):   The child discovered that Heaven was located beyond the planetary solar system",
-      "D):   The government banned theological textbooks from elementary classroom curricula"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Deductive Rationalism: The child deduced that since geography maps the physical world and contains no Hell or Heaven, those realms do not exist in reality."
-  },
-  {
-    "id": "c11-eng-h8-m11",
-    "question": "What does the poet mean by stating that adults 'talked of love and preached of love, / But did not act so lovingly'?",
-    "options": [
-      "A):   Adults are incapable of verbal communication in domestic households",
-      "B):   Adults strictly prefer theoretical romance literature over classical philosophy",
-      "C):   Adults love their own children but display animosity towards stray animals",
-      "D):   Adults exhibit glaring hypocrisy by preaching compassion while practicing hostility and selfishness"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Moral Disillusionment: Adults display double standards by commanding children to be loving while engaging in bitter, unloving behavior themselves."
-  },
-  {
-    "id": "c11-eng-h8-m12",
-    "question": "What psychological state is underscored by the emphatic phrase 'my own, and mine alone'?",
-    "options": [
-      "A):   Sovereign intellectual autonomy and individual identity",
-      "B):   Selfish greed and refusal to share material toys with siblings",
-      "C):   Severe anti-social paranoia and fear of speaking in public",
-      "D):   Arrogant rejection of all academic education and schooling"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Psychological Concept: The phrase highlights individuation &mdash; realizing that one possesses an independent mind capable of original thought free from herd conformity."
-  },
-  {
-    "id": "c11-eng-h8-m13",
-    "question": "What poetic device is used in the line 'my mind was really mine'?",
-    "options": [
-      "A):   Oxymoron",
-      "B):   Simile",
-      "C):   Hyperbole",
-      "D):   Alliteration"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Acoustic Device: 'my mind was really mine' features alliteration through the rhythmic repetition of the /m/ consonant sound."
-  },
-  {
-    "id": "c11-eng-h8-m14",
-    "question": "Why does the poet characterize the destination of childhood as 'some forgotten place'?",
-    "options": [
-      "A):   He has suffered complete memory loss due to an adolescent neurological illness",
-      "B):   Adults deliberately erase their childhood memories from private diary logs",
-      "C):   The state of pure innocence becomes emotionally inaccessible to adults once worldly cynicism sets in",
-      "D):   The childhood playground was demolished to construct commercial skyscrapers"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Philosophical Meaning: The 'forgotten place' represents the lost paradise of pristine innocence that adults cannot consciously re-experience."
-  },
-  {
-    "id": "c11-eng-h8-m15",
-    "question": "What does 'an infant's face' symbolize in the poem?",
-    "options": [
-      "A):   Fragile physical vulnerability and the necessity of medical vaccines",
-      "B):   Financial dependence on parental earnings for food and clothing",
-      "C):   Childish ignorance that must be quickly eliminated through strict discipline",
-      "D):   Uncorrupted purity, divine wonder, and the eternal recurrence of innocence"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Universal Symbolism: An infant's face symbolizes pristine, incorruptible innocence, free from social deceit, rational skepticism, or egoistic pretension."
-  },
-  {
-    "id": "c11-eng-h8-m16",
-    "question": "What fundamental paradox about the process of human growing up does the poem expose?",
-    "options": [
-      "A):   Maturation brings intellectual autonomy and reason, but costs the tragic loss of pristine innocence and trust",
-      "B):   Children become physically taller while their mental intelligence progressively deteriorates",
-      "C):   Adults become more spiritual as they learn advanced scientific chemistry and mathematics",
-      "D):   Gaining legal independence forces individuals to abandon all personal opinions"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Existential Paradox: Growing up is a bittersweet Faustian bargain: one gains logical clarity, discernment, and individuality, but forfeits the blissful Eden of childlike purity."
-  },
-  {
-    "id": "c11-eng-h8-m17",
-    "question": "How does the tone of the final stanza differ from the preceding three stanzas?",
-    "options": [
-      "A):   It shifts from sarcastic anger to violent condemnation of the educational system",
-      "B):   It shifts from perplexed analytical questioning to serene, humble acceptance and philosophical peace",
-      "C):   It shifts from joyful celebration to desolate suicidal despair",
-      "D):   It shifts from religious preaching to militant political propaganda"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Tonal Evolution: While Stanzas 1-3 are fraught with anxious, analytical questioning (When?), Stanza 4 achieves quiet peace and humble reconciliation ('That's all I know')."
-  },
-  {
-    "id": "c11-eng-h8-m18",
-    "question": "Which sequence accurately traces the poet's psychological progression across the four stanzas?",
-    "options": [
-      "A):   Hypocrisy -> Rationalism -> Physical Growth -> Reincarnation",
-      "B):   Social Rebellion -> Academic Success -> Financial Wealth -> Isolation",
-      "C):   Rationalism -> Awareness of Hypocrisy -> Individuation -> Metaphysical Sanctuary",
-      "D):   Religious Faith -> Atheism -> Nihilism -> Cynical Resignation"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Thematic Trajectory: Stanza 1 explores Rationalism (Hell/Heaven); Stanza 2 explores Hypocrisy (Adults); Stanza 3 explores Individuation (Mind of my own); Stanza 4 explores the Metaphysical Sanctuary (Infant's face)."
-  },
-  {
-    "id": "c11-eng-h8-m19",
-    "question": "What philosophical implication is embedded in the poet's final line: 'That's all I know'?",
-    "options": [
-      "A):   The poet failed his secondary school graduation examinations",
-      "B):   The poet refuses to communicate further with literary critics and biographers",
-      "C):   Human intellect has ultimate limits and must humbly accept the mystery of lost innocence",
-      "D):   Human memory is entirely erased upon reaching the age of twenty-one"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Epistemological Humility: After exhaustive intellectual inquiry, the poet recognizes that some existential mysteries &mdash; such as the flight of childhood &mdash; transcend rational comprehension."
-  },
-  {
-    "id": "c11-eng-h8-m20",
-    "question": "Why can the loss of childhood be described as both an inevitable tragedy and a necessary triumph?",
-    "options": [
-      "A):   It forces individuals to pay national taxes while granting them free healthcare",
-      "B):   It is a tragedy because unblemished joy is lost, but a triumph because an independent, rational human self is born",
-      "C):   It is a tragedy because bodies age, but a triumph because adults never have to attend school again",
-      "D):   It is a tragedy because infants sleep constantly, but a triumph because adults need zero rest"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Philosophical Synthesis: The loss of innocence is tragic because pure joy disappears, yet triumphant because it enables human beings to attain reason, discernment, and sovereign self-hood."
-  }
-];
+  "introduction": "Childhood",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c11-eng-h8-mcq-1",
+      "question": "<div style='text-align: justify;'>Who is the poet of the poem ‘Childhood’?</div>",
+      "options": [
+        "A):   Walt Whitman",
+        "B):   Ted Hughes",
+        "C):   Markus Natten",
+        "D):   Shirley Toulson"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The poem ‘Childhood’ is by Markus Natten.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-2",
+      "question": "<div style='text-align: justify;'>What specific age does the poet mention in the opening stanza of the poem?</div>",
+      "options": [
+        "A):   Ten years old",
+        "B):   Eleven years old",
+        "C):   Twelve years old",
+        "D):   Fourteen years old"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He asks, ‘Was it the day I ceased to be eleven?’</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-3",
+      "question": "<div style='text-align: justify;'>Which two mythological or theological places could not be found in Geography?</div>",
+      "options": [
+        "A):   Hell and Heaven",
+        "B):   Olympus and Valhalla",
+        "C):   Atlantis and El Dorado",
+        "D):   Eden and Purgatory"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He realised that they could not be found in geography.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-4",
+      "question": "<div style='text-align: justify;'>What does the poet realise about adults in the second stanza?</div>",
+      "options": [
+        "A):   They were wise and knew all the answers",
+        "B):   They protected children from all sorrow",
+        "C):   They did not act as they preached",
+        "D):   They were strong and could do anything"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Adults talked and preached of love but did not act lovingly.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-5",
+      "question": "<div style='text-align: justify;'>What developmental milestone is celebrated in the third stanza of the poem?</div>",
+      "options": [
+        "A):   Physical growth and great success in games",
+        "B):   The legal right to vote in elections",
+        "C):   Skill in drawing maps",
+        "D):   Individuality and independent thought"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He finds that his mind is really his own.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-6",
+      "question": "<div style='text-align: justify;'>How does the opening question change in the fourth and final stanza?</div>",
+      "options": [
+        "A):   Where did my childhood go?",
+        "B):   Why did my childhood go?",
+        "C):   Who stole my childhood away?",
+        "D):   How did my childhood vanish?"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The question changes from ‘When’ to ‘Where’.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-7",
+      "question": "<div style='text-align: justify;'>Where, according to the concluding stanza, has childhood ultimately retreated?</div>",
+      "options": [
+        "A):   To an old attic full of forgotten toys",
+        "B):   Into history books and old records",
+        "C):   Under the autumn leaves of a laburnum",
+        "D):   To a forgotten place, hidden in an infant’s face"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The poet says it is hidden in an infant’s face.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-8",
+      "question": "<div style='text-align: justify;'>What refrain is repeated at the end of Stanzas 1, 2, and 3?</div>",
+      "options": [
+        "A):   Could that be true!?",
+        "B):   Was that the day!?",
+        "C):   Where has it fled!?",
+        "D):   Is there no hope!?"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The first three stanzas end with ‘Was that the day!?’</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-9",
+      "question": "<div style='text-align: justify;'>What poetic device is prominent in the phrase ‘Hell and Heaven’?</div>",
+      "options": [
+        "A):   Antithesis and alliteration",
+        "B):   Metaphor and hyperbole",
+        "C):   Personification and simile",
+        "D):   Onomatopoeia and transferred epithet"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Hell and Heaven are opposites, and the h-sound is repeated.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-10",
+      "question": "<div style='text-align: justify;'>Why did the realisation that Hell and Heaven could not be found in Geography shatter the child’s belief?</div>",
+      "options": [
+        "A):   He reasoned that what is not on a map is not real",
+        "B):   His teacher said that maps show only imaginary places",
+        "C):   He learnt that Heaven was beyond the planets",
+        "D):   The school had stopped teaching religion"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He used logic: they could not be found, ‘and therefore could not be’.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-11",
+      "question": "<div style='text-align: justify;'>What does the poet mean by stating that adults ‘talked of love and preached of love, / But did not act so lovingly’?</div>",
+      "options": [
+        "A):   They cannot talk to one another in their homes",
+        "B):   They preach love but do not practise it",
+        "C):   They like love stories more than philosophy",
+        "D):   They love children but dislike animals"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Their words and their deeds are different. This is hypocrisy.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-12",
+      "question": "<div style='text-align: justify;'>What psychological state is underscored by the emphatic phrase ‘my own, and mine alone’?</div>",
+      "options": [
+        "A):   Selfishness and not sharing toys with others",
+        "B):   Freedom of thought and individual identity",
+        "C):   Fear of speaking before other people",
+        "D):   Dislike of schools and of education"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He is proud that his thoughts are really his own.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-13",
+      "question": "<div style='text-align: justify;'>What poetic device is used in the line ‘my mind was really mine’?</div>",
+      "options": [
+        "A):   Oxymoron",
+        "B):   Simile",
+        "C):   Hyperbole",
+        "D):   Alliteration"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The m-sound is repeated in ‘my mind was really mine’.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-14",
+      "question": "<div style='text-align: justify;'>Why does the poet characterize the destination of childhood as ‘some forgotten place’?</div>",
+      "options": [
+        "A):   Adults can no longer feel that innocence",
+        "B):   He lost his memory because of an illness",
+        "C):   Adults remove childhood from their diaries",
+        "D):   The playground of his childhood was pulled down"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Once people become worldly, the innocence of childhood cannot be felt again.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-15",
+      "question": "<div style='text-align: justify;'>What does ‘an infant’s face’ symbolise in the poem?</div>",
+      "options": [
+        "A):   Weakness and the need of medicines",
+        "B):   Dependence on the money of parents",
+        "C):   Ignorance that must be removed by discipline",
+        "D):   Pure innocence, born again and again"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>An infant’s face has no deceit, doubt or pride.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-16",
+      "question": "<div style='text-align: justify;'>What fundamental paradox about the process of human growing up does the poem expose?</div>",
+      "options": [
+        "A):   Children grow taller but become less intelligent",
+        "B):   Adults become religious by learning science",
+        "C):   We gain reason and independence but lose innocence",
+        "D):   Freedom makes people give up their opinions"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Growing up is both a gain and a loss.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-17",
+      "question": "<div style='text-align: justify;'>How does the tone of the final stanza differ from the preceding three stanzas?</div>",
+      "options": [
+        "A):   From anger to blame of the schools",
+        "B):   From joyful celebration to deep despair",
+        "C):   From religious preaching to politics",
+        "D):   From puzzled questions to calm acceptance"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The last line, ‘That’s all I know’, is quiet and humble.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-18",
+      "question": "<div style='text-align: justify;'>Which sequence accurately traces the poet’s psychological progression across the four stanzas?</div>",
+      "options": [
+        "A):   Hypocrisy, reason, growth, rebirth",
+        "B):   Reason, hypocrisy, individuality, infant’s face",
+        "C):   Revolt, success, wealth, loneliness",
+        "D):   Faith, doubt, despair, anger"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>These are the subjects of stanzas 1, 2, 3 and 4.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-19",
+      "question": "<div style='text-align: justify;'>What philosophical implication is embedded in the poet’s final line: ‘That’s all I know’?</div>",
+      "options": [
+        "A):   The poet failed in his school examinations",
+        "B):   The poet will not talk to critics any more",
+        "C):   The mind has limits and must accept some mystery",
+        "D):   Memory is lost at the age of twenty-one"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>After so many questions, he humbly accepts what cannot be explained.</div>"
+    },
+    {
+      "id": "c11-eng-h8-mcq-20",
+      "question": "<div style='text-align: justify;'>Why can the loss of childhood be described as both an inevitable tragedy and a necessary triumph?</div>",
+      "options": [
+        "A):   People pay taxes but get free medicines",
+        "B):   Bodies grow old, but there is no more school",
+        "C):   Innocence is lost, but a free mind is gained",
+        "D):   Infants sleep a lot, but adults need no rest"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The loss is sad, but reason and individuality are valuable gains.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c11-eng-h8-ext",
+      "name": "Extracts",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h8-short",
+      "name": "Short Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h8-long",
+      "name": "Long Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h8-ncert",
+      "name": "NCERT",
+      "questions": []
+    }
+  ],
+  "examples": []
+};
