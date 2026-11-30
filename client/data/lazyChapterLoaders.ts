@@ -2696,6 +2696,8 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c7-eng-m2p": () => require("./content/c7-eng-m2p").c7EngM2p,
   "c7-eng-m3": () => require("./content/c7-eng-m3").c7EngM3,
   "c7-eng-m3p": () => require("./content/c7-eng-m3p").c7EngM3p,
+  "c7-eng-m4": () => require("./content/c7-eng-m4").c7EngM4,
+  "c7-eng-m4p": () => require("./content/c7-eng-m4p").c7EngM4p,
   // Class 7 English (JKBOSE) — Book 2: Let's Read
   "c7-eng-r1": () => require("./content/c7-eng-r1").c7EngR1,
   "c7-eng-r2": () => require("./content/c7-eng-r2").c7EngR2,
