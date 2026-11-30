@@ -1,6 +1,6 @@
 /**
  * Chapter quizzes, built offline from the MCQs already inside every chapter:
- * English and Urdu (Class 8, 9 & 10) and Social Science (Class 7 & 8).
+ * English (Class 7–10), Urdu (Class 8–10) and Social Science (Class 7 & 8).
  * Class 8 English units have no MCQs of their own: their quiz MCQs are in data/c8EnglishQuiz.
  *
  * Each quiz takes one random MCQ from each of `count` randomly chosen chapters, so every start or replay
@@ -10,6 +10,7 @@
 import { lazyChapterLoaders } from "@/data/lazyChapterLoaders";
 import { C9_ENGLISH } from "@/data/c9English";
 import { C10_ENGLISH } from "@/data/c10English";
+import { C7_ENGLISH } from "@/data/c7English";
 import { C8_ENGLISH } from "@/data/c8English";
 import { c8EnglishQuizMcqs } from "@/data/c8EnglishQuiz";
 import { C8_URDU } from "@/data/c8Urdu";
@@ -29,7 +30,7 @@ const sstChapters = (key: string): ChapterRef[] =>
     .map((c) => ({ id: c.id, name: c.name }));
 
 const CHAPTER_LISTS: Record<string, Record<string, ChapterRef[]>> = {
-  "Class 7": { "Social Science": sstChapters("Class 7 Social Science") },
+  "Class 7": { English: C7_ENGLISH, "Social Science": sstChapters("Class 7 Social Science") },
   "Class 8": { English: C8_ENGLISH, Urdu: C8_URDU, "Social Science": sstChapters("Class 8 Social Science") },
   "Class 9": { English: C9_ENGLISH, Urdu: C9_URDU },
   "Class 10": { English: C10_ENGLISH, Urdu: C10_URDU },

@@ -1,0 +1,37 @@
+// Class 7 English (JKBOSE): two books — Melody (textbook) and Let's Read (supplementary reader)
+// Single source of truth for both books' chapter buttons: book, number, title and colour.
+// Numbers follow each book's contents page; a poem carries the number of the unit it belongs to.
+// Only finished chapters are listed.
+
+import type { Chapter } from "./chapters";
+
+export type C7EnglishBook = "Melody" | "Let's Read";
+
+export interface C7EnglishEntry {
+  id: string;
+  number: number;
+  name: string;
+  book: C7EnglishBook;
+  /** Two-stop gradient in the Class Selector button style; [0] is also the chapter accent colour. */
+  gradient: [string, string];
+}
+
+export const C7_ENGLISH: C7EnglishEntry[] = [
+  // Book 1: Melody
+  { id: "c7-eng-m1", number: 1, name: "Three Questions", book: "Melody", gradient: ["#FF4DB8", "#FC6767"] },
+  { id: "c7-eng-m1p", number: 1, name: "The Squirrel (Poem)", book: "Melody", gradient: ["#00C6FF", "#0072FF"] },
+  // Book 2: Let's Read
+];
+
+/** Chapter lists per book, in the shape ChapterListScreen expects (otherSubjectsData["Class 7 English"]). */
+export function c7EnglishTopics(): Record<string, Chapter[]> {
+  const topics: Record<string, Chapter[]> = {};
+  for (const e of C7_ENGLISH) {
+    (topics[e.book] ||= []).push({ id: e.id, number: e.number, name: e.name, color: e.gradient[0] });
+  }
+  return topics;
+}
+
+export const C7_ENGLISH_GRADIENTS: Record<string, string[]> = Object.fromEntries(
+  C7_ENGLISH.map((e) => [e.id, e.gradient]),
+);
