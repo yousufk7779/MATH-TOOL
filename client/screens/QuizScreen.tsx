@@ -658,6 +658,8 @@ export default function QuizScreen() {
     return (
       <Modal transparent visible={viewState === "result"} animationType="fade" onRequestClose={resetQuiz}>
         <View style={styles.modalOverlay}>
+          {/* scrolls only where the card is taller than the screen (small phones) */}
+          <ScrollView style={styles.resultScroll} contentContainerStyle={styles.resultScrollContent} bounces={false}>
           <LinearGradient
             colors={[tier.color, theme.colors[theme.colors.length - 1]] as any}
             start={{ x: 0, y: 0 }}
@@ -750,6 +752,7 @@ export default function QuizScreen() {
               </Pressable>
             </View>
           </LinearGradient>
+          </ScrollView>
           {perfect && <ConfettiRain />}
         </View>
       </Modal>
@@ -1097,6 +1100,10 @@ const styles = StyleSheet.create({
   modalOverlay: {
     flex: 1,
     backgroundColor: "rgba(0,0,0,0.8)",
+  },
+  resultScroll: { flex: 1 },
+  resultScrollContent: {
+    flexGrow: 1,
     justifyContent: "center",
     alignItems: "center",
     padding: Spacing.lg,
