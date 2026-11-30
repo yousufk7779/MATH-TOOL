@@ -2069,32 +2069,8 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c12-eng-f6": () => require("./content/c12-eng-f6").c12EngF6,
   "c12-eng-f7": () => require("./content/c12-eng-f7").c12EngF7,
   "c12-eng-f8": () => require("./content/c12-eng-f8").c12EngF8,
-  "c12-eng-f9": () => {
-    const mod = require("./content/c12-eng-f9");
-    return {
-      id: "c12-eng-f9",
-      number: 9,
-      title: "My Mother at Sixty-six",
-      htmlOverview: mod.c12EngF9HtmlOverview,
-      htmlExercises: { "ex-c12-eng": mod.c12EngF9HtmlSolutions },
-      mcqs: mod.c12EngF9Mcqs,
-      exercises: [{ id: "ex-c12-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
-  "c12-eng-f10": () => {
-    const mod = require("./content/c12-eng-f10");
-    return {
-      id: "c12-eng-f10",
-      number: 10,
-      title: "Keeping Quiet",
-      htmlOverview: mod.c12EngF10HtmlOverview,
-      htmlExercises: { "ex-c12-eng": mod.c12EngF10HtmlSolutions },
-      mcqs: mod.c12EngF10Mcqs,
-      exercises: [{ id: "ex-c12-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c12-eng-f9": () => require("./content/c12-eng-f9").c12EngF9,
+  "c12-eng-f10": () => require("./content/c12-eng-f10").c12EngF10,
   "c12-eng-f11": () => {
     const mod = require("./content/c12-eng-f11");
     return {
