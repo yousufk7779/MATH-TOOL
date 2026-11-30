@@ -2085,19 +2085,7 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c12-eng-w3": () => require("./content/c12-eng-w3").c12EngW3,
   "c12-eng-w4": () => require("./content/c12-eng-w4").c12EngW4,
   "c12-eng-w5": () => require("./content/c12-eng-w5").c12EngW5,
-  "c12-eng-w6": () => {
-    const mod = require("./content/c12-eng-w6");
-    return {
-      id: "c12-eng-w6",
-      number: 6,
-      title: "Grammar Editing Master Toolkit",
-      htmlOverview: mod.c12EngW6HtmlOverview,
-      htmlExercises: { "ex-c12-eng": mod.c12EngW6HtmlSolutions },
-      mcqs: mod.c12EngW6Mcqs,
-      exercises: [{ id: "ex-c12-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c12-eng-w6": () => require("./content/c12-eng-w6").c12EngW6,
 
   // Class 10 Urdu (JKBOSE بہارستانِ اردو، دسویں جماعت): placeholders until each chapter is written
   ...Object.fromEntries(
