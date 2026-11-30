@@ -186,8 +186,10 @@ export default function QuizScreen() {
   const navigation = useNavigation();
   const route = useRoute<RouteProp<RootStackParamList, "Quiz">>();
   const className = route.params?.className;
-  // English quiz with books (Class 7): "all" = book picker, or a book's name = its chapter picker
+  // English or Urdu quiz with books (Class 7): "all" = book picker, or a book's key = its chapter picker
   const quizBook = route.params?.quizBook;
+  const bookSubject = route.params?.quizSubject || "English";
+  const urduBooks = !!quizBook && bookSubject === "Urdu";
 
   const [viewState, setViewState] = useState<QuizState>("menu");
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
@@ -207,7 +209,7 @@ export default function QuizScreen() {
   const isUrdu = quizSubject === "Urdu";
   // quizzes built from chapter MCQs carry explanations: give the feedback line room for 3 lines
   const explanationQuiz = questions.some((q) => !!q.explanation);
-  useUrduFonts(isUrdu);
+  useUrduFonts(isUrdu || urduBooks);
   // question/options area: scrolls only if its content is taller than the space it has
   const midScrollRef = useRef<any>(null);
   const [midBoxH, setMidBoxH] = useState(0);
@@ -330,34 +332,41 @@ export default function QuizScreen() {
 
   const openQuizMenu = (subject: string) => {
     if (quizBooksFor(className || "Class 10", subject).length > 0)
-      (navigation as any).push("Quiz", { className, quizBook: "all" });
+      (navigation as any).push("Quiz", { className, quizBook: "all", quizSubject: subject });
     else startQuiz(subject);
   };
 
-  // Class 7 English: Mixed Quiz + one button per book, then one button per chapter or poem of the chosen book
+  // Class 7 English and Urdu: Mixed Quiz + one button per book, then one button per chapter or poem of the chosen book
   const renderBookMenu = () => {
-    const books = quizBooksFor(className || "Class 10", "English");
-    const book = books.find((b) => b.book === quizBook);
+    const books = quizBooksFor(className || "Class 10", bookSubject);
+    const book = books.find((b) => b.key === quizBook);
     const items: { key: string; label: string; colors: string[]; onPress: () => void }[] = book
       ? book.chapters.map((c) => ({
           key: c.id,
-          label: `${c.number}. ${c.name}`,
+          label: urduBooks ? `${toUrduDigits(c.number)}۔ ${c.name}` : `${c.number}. ${c.name}`,
           colors: c.gradient,
-          onPress: () => startQuiz("English", c.id),
+          onPress: () => startQuiz(bookSubject, c.id),
         }))
       : [
-          { key: "mixed", label: "Mixed Quiz", colors: SUBJECT_THEME.English.colors, onPress: () => startQuiz("English") },
+          {
+            key: "mixed",
+            label: urduBooks ? "تمام اسباق کا کوئز" : "Mixed Quiz",
+            colors: SUBJECT_THEME[bookSubject].colors,
+            onPress: () => startQuiz(bookSubject),
+          },
           ...books.map((b) => ({
-            key: b.book,
+            key: b.key,
             label: b.book,
-            colors: b.book === "Melody" ? ["#EC008C", "#FC6767"] : ["#00C6FF", "#0072FF"],
-            onPress: () => (navigation as any).push("Quiz", { className, quizBook: b.book }),
+            colors: b.key === books[0].key ? ["#EC008C", "#FC6767"] : urduBooks ? ["#F39C12", "#D35400"] : ["#00C6FF", "#0072FF"],
+            onPress: () => (navigation as any).push("Quiz", { className, quizBook: b.key, quizSubject: bookSubject }),
           })),
         ];
     return (
       <View style={styles.bookMenu}>
         <View style={styles.menuHeader}>
-          <ThemedText style={styles.subtitle}>{book ? `${book.book} Quiz` : "English Quiz"}</ThemedText>
+          <ThemedText style={[styles.subtitle, urduBooks && styles.urSubtitle]}>
+            {urduBooks ? (book ? `اُردو کوئز: ${book.book}` : "اُردو کوئز") : book ? `${book.book} Quiz` : "English Quiz"}
+          </ThemedText>
         </View>
         <View style={styles.subjectButtonsContainer}>
           {items.map((it) => (
@@ -366,9 +375,11 @@ export default function QuizScreen() {
                 colors={it.colors as any}
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 0 }}
-                style={styles.startButton}
+                style={[styles.startButton, urduBooks && styles.startButtonUr]}
               >
-                <ThemedText style={[styles.startButtonText, styles.bookButtonText]}>{it.label}</ThemedText>
+                <ThemedText style={[styles.startButtonText, styles.bookButtonText, urduBooks && styles.urBookButtonText]}>
+                  {it.label}
+                </ThemedText>
               </LinearGradient>
             </Pressable>
           ))}
@@ -726,7 +737,7 @@ export default function QuizScreen() {
                 onPress={resetQuiz}
               >
                 <ThemedText style={[styles.resultSecondaryText, isUrdu && styles.urButtonText]} numberOfLines={1}>
-                  {isUrdu ? "دوسرا مضمون منتخب کیجیے" : quizChapter ? "Choose Another Chapter" : quizBook ? "Back to English Quiz" : "Choose Another Subject"}
+                  {isUrdu ? (quizChapter ? "دوسرا سبق منتخب کیجیے" : quizBook ? "اُردو کوئز پر واپس" : "دوسرا مضمون منتخب کیجیے") : quizChapter ? "Choose Another Chapter" : quizBook ? "Back to English Quiz" : "Choose Another Subject"}
                 </ThemedText>
               </Pressable>
             </View>
@@ -831,6 +842,9 @@ const styles = StyleSheet.create({
   bookButtonText: {
     textAlign: "center",
   },
+  startButtonUr: { paddingVertical: 8 },
+  urSubtitle: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(17, 38) },
+  urBookButtonText: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(16, 36) },
   // Active quiz — one fixed, non-scrolling screen: top bar, progress, question/options, reserved bottom panel
   quizScreen: {
     flex: 1,
