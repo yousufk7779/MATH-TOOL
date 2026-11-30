@@ -1141,7 +1141,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c7-sci-7",
         number: 7,
         name: "Transportation in Animals and Plants",
-        color: "#E91E63",
+        color: "#F06292",
       },
       {
         id: "c7-sci-8",
@@ -1331,6 +1331,7 @@ const C7_SCI_GRADIENTS: Record<string, string[]> = {
   "c7-sci-4": ["#BA68C8", "#8E24AA"], // Litmus Purple (Acids, Bases and Salts)
   "c7-sci-5": ["#26C6DA", "#00838F"], // Crystal Cyan (Physical and Chemical Changes)
   "c7-sci-6": ["#64B5F6", "#1565C0"], // Breath Blue (Respiration in Organisms)
+  "c7-sci-7": ["#F06292", "#AD1457"], // Pulse Pink (Transportation in Animals and Plants)
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
