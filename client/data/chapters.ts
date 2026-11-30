@@ -1116,7 +1116,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c7-sci-2",
         number: 2,
         name: "Nutrition in Animals",
-        color: "#E91E63",
+        color: "#FF7043",
       },
       { id: "c7-sci-3", number: 3, name: "Heat", color: "#E91E63" },
       {
@@ -1326,6 +1326,7 @@ const C7_MATH_GRADIENTS: Record<string, string[]> = {
 // Class 7 Science: per-chapter gradients
 const C7_SCI_GRADIENTS: Record<string, string[]> = {
   "c7-sci-1": ["#66BB6A", "#2E7D32"], // Leaf Green (Nutrition in Plants)
+  "c7-sci-2": ["#FF7043", "#D84315"], // Coral Orange (Nutrition in Animals)
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
