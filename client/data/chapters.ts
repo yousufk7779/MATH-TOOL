@@ -229,7 +229,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c12-eng-f4", number: 4, name: "The Rattrap", color: "#B388FF" },
       { id: "c12-eng-f5", number: 5, name: "Indigo", color: "#FF8A65" },
       { id: "c12-eng-f6", number: 6, name: "Poets and Pancakes", color: "#FDC830" },
-      { id: "c12-eng-f7", number: 7, name: "The Interview (Part I & II)", color: "#FF007F" },
+      { id: "c12-eng-f7", number: 7, name: "The Interview (Part I & II)", color: "#FF4F9A" },
       { id: "c12-eng-f8", number: 8, name: "Going Places", color: "#29B6F6" },
       { id: "c12-eng-f9", number: 9, name: "My Mother at Sixty-six", color: "#E040FB" },
       { id: "c12-eng-f10", number: 10, name: "Keeping Quiet", color: "#00E5FF" },
@@ -1925,7 +1925,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
       "c12-eng-f4": ["#B388FF", "#7C4DFF"], // The Rattrap
       "c12-eng-f5": ["#FF8A65", "#FF3D00"], // Indigo
       "c12-eng-f6": ["#FDC830", "#F37335"], // Poets and Pancakes
-      "c12-eng-f7": ["#FF007F", "#7928CA"], // The Interview
+      "c12-eng-f7": ["#FF4F9A", "#7928CA"], // The Interview
       "c12-eng-f8": ["#29B6F6", "#0288D1"], // Going Places
       "c12-eng-f9": ["#E040FB", "#AA00FF"], // My Mother at Sixty-six
       "c12-eng-f10": ["#00E5FF", "#00B0FF"], // Keeping Quiet

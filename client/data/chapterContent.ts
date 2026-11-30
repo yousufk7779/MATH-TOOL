@@ -1229,7 +1229,7 @@ const c12EngFlamingo = [
   { id: "c12-eng-f4", number: 4, title: "The Rattrap", author: "Selma Lagerlöf", type: "Prose", color: "#B388FF" },
   { id: "c12-eng-f5", number: 5, title: "Indigo", author: "Louis Fischer", type: "Prose", color: "#FF8A65" },
   { id: "c12-eng-f6", number: 6, title: "Poets and Pancakes", author: "Asokamitran", type: "Prose", color: "#FDC830" },
-  { id: "c12-eng-f7", number: 7, title: "The Interview (Part I & II)", author: "Christopher Silvester", type: "Prose", color: "#FF007F" },
+  { id: "c12-eng-f7", number: 7, title: "The Interview (Part I & II)", author: "Christopher Silvester", type: "Prose", color: "#FF4F9A" },
   { id: "c12-eng-f8", number: 8, title: "Going Places", author: "A.R. Barton", type: "Prose", color: "#29B6F6" },
   { id: "c12-eng-f9", number: 9, title: "My Mother at Sixty-six", author: "Kamala Das", type: "Poem", color: "#E040FB" },
   { id: "c12-eng-f10", number: 10, title: "Keeping Quiet", author: "Pablo Neruda", type: "Poem", color: "#00E5FF" },

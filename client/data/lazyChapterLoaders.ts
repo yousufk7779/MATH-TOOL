@@ -2066,32 +2066,8 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c12-eng-f3": () => require("./content/c12-eng-f3").c12EngF3,
   "c12-eng-f4": () => require("./content/c12-eng-f4").c12EngF4,
   "c12-eng-f5": () => require("./content/c12-eng-f5").c12EngF5,
-  "c12-eng-f6": () => {
-    const mod = require("./content/c12-eng-f6");
-    return {
-      id: "c12-eng-f6",
-      number: 6,
-      title: "Poets and Pancakes",
-      htmlOverview: mod.c12EngF6HtmlOverview,
-      htmlExercises: { "ex-c12-eng": mod.c12EngF6HtmlSolutions },
-      mcqs: mod.c12EngF6Mcqs,
-      exercises: [{ id: "ex-c12-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
-  "c12-eng-f7": () => {
-    const mod = require("./content/c12-eng-f7");
-    return {
-      id: "c12-eng-f7",
-      number: 7,
-      title: "The Interview (Part I & II)",
-      htmlOverview: mod.c12EngF7HtmlOverview,
-      htmlExercises: { "ex-c12-eng": mod.c12EngF7HtmlSolutions },
-      mcqs: mod.c12EngF7Mcqs,
-      exercises: [{ id: "ex-c12-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c12-eng-f6": () => require("./content/c12-eng-f6").c12EngF6,
+  "c12-eng-f7": () => require("./content/c12-eng-f7").c12EngF7,
   "c12-eng-f8": () => {
     const mod = require("./content/c12-eng-f8");
     return {
