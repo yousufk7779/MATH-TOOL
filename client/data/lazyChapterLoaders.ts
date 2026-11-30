@@ -2080,32 +2080,8 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c12-eng-v4": () => require("./content/c12-eng-v4").c12EngV4,
   "c12-eng-v5": () => require("./content/c12-eng-v5").c12EngV5,
   "c12-eng-v6": () => require("./content/c12-eng-v6").c12EngV6,
-  "c12-eng-w1": () => {
-    const mod = require("./content/c12-eng-w1");
-    return {
-      id: "c12-eng-w1",
-      number: 1,
-      title: "Note-Making & Summarizing",
-      htmlOverview: mod.c12EngW1HtmlOverview,
-      htmlExercises: { "ex-c12-eng": mod.c12EngW1HtmlSolutions },
-      mcqs: mod.c12EngW1Mcqs,
-      exercises: [{ id: "ex-c12-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
-  "c12-eng-w2": () => {
-    const mod = require("./content/c12-eng-w2");
-    return {
-      id: "c12-eng-w2",
-      number: 2,
-      title: "Advertisements & Invitations/Replies",
-      htmlOverview: mod.c12EngW2HtmlOverview,
-      htmlExercises: { "ex-c12-eng": mod.c12EngW2HtmlSolutions },
-      mcqs: mod.c12EngW2Mcqs,
-      exercises: [{ id: "ex-c12-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c12-eng-w1": () => require("./content/c12-eng-w1").c12EngW1,
+  "c12-eng-w2": () => require("./content/c12-eng-w2").c12EngW2,
   "c12-eng-w3": () => {
     const mod = require("./content/c12-eng-w3");
     return {

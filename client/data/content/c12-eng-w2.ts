@@ -1,712 +1,280 @@
-// Class 12 English - Writing Module 2: Advertisements & Invitations/Replies
-// Theme Color: #00C6FF
-// Gold Standard Reference Standard & Full Board Exemplars Suite
+import { ChapterContent } from "../types";
 
-export const c12EngW2HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.75; color: #E2E8F0; max-width: 950px; margin: 0 auto; padding: 12px; font-size: 15.5px;">
-
-  <!-- Quick Blueprint & Marking Scheme Card -->
-  <div style="background: rgba(15, 23, 42, 0.92); border: 1.5px solid #00C6FF; border-radius: 12px; padding: 20px; margin-bottom: 25px; box-shadow: 0 4px 22px rgba(0, 198, 255, 0.15);">
-    <h2 class="text-center" style="color: #00C6FF; font-size: 20px; font-weight: 800; margin: 0 0 6px 0; display: flex; align-items: center; justify-content: center; gap: 8px;">
-      <span>📢</span> Advertisements &amp; Invitations/Replies &mdash; Master Exam Blueprint
-    </h2>
-    <p class="text-center" style="color: #80D8FF; margin: 0 0 16px 0; font-size: 14.5px; font-weight: 500;">
-      Short Writing Skills Hub &bull; Section B &bull; 4 Marks Complete Board Strategy
-    </p>
-
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; font-size: 14px; color: #CBD5E1;">
-      <div style="background: rgba(0, 198, 255, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #00C6FF;">
-        <b style="color: #00C6FF; font-size: 15px;">Total Marks: 4 Marks</b><br/>
-        Format: 1M | Content: 2M | Expression: 1M
-      </div>
-      <div style="background: rgba(0, 198, 255, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #00C6FF;">
-        <b style="color: #00C6FF; font-size: 15px;">Word Limit: 50 Words</b><br/>
-        Strict economy of words; zero verbal padding
-      </div>
-      <div style="background: rgba(0, 198, 255, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #00C6FF;">
-        <b style="color: #00C6FF; font-size: 15px;">Mandatory Outer Box</b><br/>
-        Every Ad &amp; Invitation MUST be inside a neat box
-      </div>
-      <div style="background: rgba(0, 198, 255, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #00C6FF;">
-        <b style="color: #00C6FF; font-size: 15px;">Formal Card vs Letter</b><br/>
-        Card format: 3rd person | Letter: 1st/2nd person
-      </div>
-    </div>
-  </div>
-
-  <!-- Section 1: Classified Advertisements Masterclass -->
-  <h2 style="color: #00C6FF; font-size: 20px; font-weight: 800; border-bottom: 2px solid #00C6FF; padding-bottom: 6px; margin: 30px 0 16px 0;">
-    1. Classified Advertisements: Golden Categories &amp; Telegraphic Mechanics
-  </h2>
-  <p>
-    Classified advertisements are brief, highly targeted announcements published in daily newspapers under designated columns. Because commercial publications charge advertisers per word or column centimeter, candidates must master the <b>telegraphic economy of language</b> &mdash; eliminating auxiliary verbs (is, are, were), personal pronouns, and articles (a, an, the) while delivering complete factual clarity.
-  </p>
-
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 18px 0;">
-    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(0, 198, 255, 0.3); border-radius: 8px; padding: 14px;">
-      <h4 style="color: #00C6FF; margin: 0 0 6px 0; font-size: 16px;">(a) SITUATION VACANT</h4>
-      <p style="font-size: 13.5px; color: #CBD5E1; margin: 0;">
-        Inserted by an employer looking for staff. Begins with <i>&ldquo;WANTED&rdquo;</i> or <i>&ldquo;REQUIRED&rdquo;</i>. State post, number of posts, minimum educational credentials, experience, age bracket, salary offered, mode of applying, and deadline.
-      </p>
-    </div>
-    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(0, 198, 255, 0.3); border-radius: 8px; padding: 14px;">
-      <h4 style="color: #00C6FF; margin: 0 0 6px 0; font-size: 16px;">(b) SITUATION WANTED</h4>
-      <p style="font-size: 13.5px; color: #CBD5E1; margin: 0;">
-        Inserted by a qualified professional seeking employment. Begins with <i>&ldquo;AVAILABLE&rdquo;</i>. Details candidate&rsquo;s degrees, technical proficiencies, past track record, preferred location, minimum expected salary, and mobile/email.
-      </p>
-    </div>
-    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(0, 198, 255, 0.3); border-radius: 8px; padding: 14px;">
-      <h4 style="color: #00C6FF; margin: 0 0 6px 0; font-size: 16px;">(c) TO-LET / ACCOMMODATION</h4>
-      <p style="font-size: 13.5px; color: #CBD5E1; margin: 0;">
-        Begins with <i>&ldquo;AVAILABLE ON RENT&rdquo;</i> or <i>&ldquo;TO-LET&rdquo;</i>. States type of property (commercial/residential), floor, square footage, fixtures (modular kitchen, 24/7 power backup, parking), preferred tenants (family/corporate), rent, contact.
-      </p>
-    </div>
-    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(0, 198, 255, 0.3); border-radius: 8px; padding: 14px;">
-      <h4 style="color: #00C6FF; margin: 0 0 6px 0; font-size: 16px;">(d) FOR SALE (VEHICLE / PROPERTY)</h4>
-      <p style="font-size: 13.5px; color: #CBD5E1; margin: 0;">
-        Begins with <i>&ldquo;FOR SALE&rdquo;</i>. For property: location, area, corner plot, clear titles. For vehicle: brand, model, year of mfg, mileage, single-owner, non-accidental, insurance validity, asking price (negotiable), inspection contact.
-      </p>
-    </div>
-    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(0, 198, 255, 0.3); border-radius: 8px; padding: 14px;">
-      <h4 style="color: #00C6FF; margin: 0 0 6px 0; font-size: 16px;">(e) LOST AND FOUND</h4>
-      <p style="font-size: 13.5px; color: #CBD5E1; margin: 0;">
-        Begins with <i>&ldquo;LOST&rdquo;</i> or <i>&ldquo;FOUND&rdquo;</i>. Details precise description of the article (color, make, distinctive scratches), where and when lost, vital papers enclosed, handsome reward promised, and return address/phone.
-      </p>
-    </div>
-    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(0, 198, 255, 0.3); border-radius: 8px; padding: 14px;">
-      <h4 style="color: #00C6FF; margin: 0 0 6px 0; font-size: 16px;">(f) TRAVEL &amp; TOURS</h4>
-      <p style="font-size: 13.5px; color: #CBD5E1; margin: 0;">
-        Offers holiday packages. Specifies destination, duration (e.g. 5 Nights / 6 Days), inclusions (airfare, 4-star lodging, sightseeing, meals), cost per person, early-bird discounts, and agency contact numbers.
-      </p>
-    </div>
-  </div>
-
-  <!-- Section 2: Invitations & Replies Masterclass -->
-  <h2 style="color: #00C6FF; font-size: 20px; font-weight: 800; border-bottom: 2px solid #00C6FF; padding-bottom: 6px; margin: 35px 0 16px 0;">
-    2. Formal &amp; Informal Invitations and Replies Masterclass
-  </h2>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin: 18px 0;">
-    <div style="background: rgba(0, 198, 255, 0.06); border-left: 4px solid #00C6FF; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #00C6FF; font-size: 16px;">(i) Formal Invitation (Card Format for Public &amp; Social Events):</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">
-        Single-sentence running layout aligned centrally. Written strictly in the <b>third person</b> (<i>&ldquo;The Principal, Staff and Students of... solicit the benign presence of...&rdquo;</i>). Clearly states the occasion, day, date, time, and venue. Mentions the Chief Guest prominently. Features <b>RSVP</b> (<i>Répondez s&rsquo;il vous plaît</i> = Please reply) on the bottom left corner with host&rsquo;s phone/address.
-      </p>
-    </div>
-
-    <div style="background: rgba(0, 198, 255, 0.06); border-left: 4px solid #00C6FF; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #00C6FF; font-size: 16px;">(ii) Formal Invitation (Letter Format for Dignitaries / Judges):</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">
-        Used when inviting a specific high-ranking dignitary, judge, or speaker individually. Follows standard left-aligned formal letter layout (Sender&rsquo;s address, date, receiver&rsquo;s address, subject, salutation, body stating event and requesting confirmation, complimentary close).
-      </p>
-    </div>
-
-    <div style="background: rgba(0, 198, 255, 0.06); border-left: 4px solid #00C6FF; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #00C6FF; font-size: 16px;">(iii) Formal Replies (Acceptance &amp; Regret):</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">
-        Written strictly in the <b>third person</b> (<i>&ldquo;Dr. A.K. Sen thanks the Principal... for the kind invitation... and has great pleasure in accepting / regrets his inability to attend due to a prior official commitment&rdquo;</i>). <b>Zero salutation and zero complimentary signature block.</b> Must be enclosed in a box.
-      </p>
-    </div>
-
-    <div style="background: rgba(0, 198, 255, 0.06); border-left: 4px solid #00C6FF; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #00C6FF; font-size: 16px;">(iv) Informal Invitations &amp; Replies (Personal Letters):</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">
-        Written in informal, warm first-person letter format (<i>&ldquo;Dear Amit&rdquo;</i>, <i>&ldquo;I am hosting a get-together...&rdquo;</i>, <i>&ldquo;Yours affectionately&rdquo;</i>). Replies express personal excitement or genuine regret with warm personal congratulations.
-      </p>
-    </div>
-  </div>
-
-  <!-- Section 3: Comparative Matrix -->
-  <h2 style="color: #00C6FF; font-size: 20px; font-weight: 800; border-bottom: 2px solid #00C6FF; padding-bottom: 6px; margin: 35px 0 16px 0;">
-    3. Master Comparative Checklist: Classified Ad vs Formal Invitation vs Reply
-  </h2>
-
-  <div style="overflow-x: auto; margin: 18px 0;">
-    <table style="width: 100%; border-collapse: collapse; background: rgba(0,0,0,0.35); font-size: 14.5px;">
-      <thead>
-        <tr style="background: rgba(0, 198, 255, 0.2); color: #00C6FF;">
-          <th style="border: 1px solid rgba(0, 198, 255, 0.4); padding: 10px; text-align: left;">Category</th>
-          <th style="border: 1px solid rgba(0, 198, 255, 0.4); padding: 10px; text-align: left;">Voice / Person</th>
-          <th style="border: 1px solid rgba(0, 198, 255, 0.4); padding: 10px; text-align: left;">Essential Coordinates</th>
-          <th style="border: 1px solid rgba(0, 198, 255, 0.4); padding: 10px; text-align: left;">Salutation / Sign-off</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px; font-weight: bold; color: #80D8FF;">Classified Ad</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">Telegraphic, impersonal</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">Category title, specs, terms, contact phone</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">None (Direct contact block)</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px; font-weight: bold; color: #80D8FF;">Formal Card</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">Strict 3rd Person</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">Host name, occasion, Chief Guest, RSVP</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">None (RSVP on bottom left)</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px; font-weight: bold; color: #80D8FF;">Formal Reply</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">Strict 3rd Person</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">Acknowledgment, event, acceptance/reason for regret</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">Strictly NO salutation or sign-off</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px; font-weight: bold; color: #80D8FF;">Informal Invite/Reply</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">1st Person (I / We)</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">Warm personal details, occasion, location</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">Dear [Name] / Yours affectionately</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- Section 4: Critical Pitfalls Box -->
-  <div style="background: rgba(255, 82, 82, 0.08); border-left: 4px solid #FF5252; padding: 16px; border-radius: 6px; margin: 30px 0;">
-    <h3 style="color: #FF5252; margin: 0 0 8px 0; font-size: 17px; font-weight: bold;">⚠️ Critical Board Exam Pitfalls to Avoid:</h3>
-    <ul style="margin: 0; padding-left: 20px; color: #FFFFFF; font-size: 14.5px; line-height: 1.7;">
-      <li><b>Forgetting the Outer Enclosing Box:</b> In short composition rubrics, omitting the border box attracts an immediate 0.5 to 1 mark deduction.</li>
-      <li><b>Using 1st Person in Formal Invitations:</b> Writing <i>"I invite you to our school function"</i> on a formal invitation card is an automatic format failure. It must read: <i>"The Principal, Staff and Students cordially invite..."</i>.</li>
-      <li><b>Adding "Dear Sir" or Signatures to Formal Replies:</b> A formal reply is a third-person note, not a business letter. Do not include salutations or closing signatures.</li>
-      <li><b>Exceeding the 50-Word Limit:</b> Extra padding reduces clarity and results in negative marking under Expression.</li>
-    </ul>
-  </div>
-
-</div>
-`;
-
-export const c12EngW2HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.75; color: #E2E8F0; max-width: 950px; margin: 0 auto; padding: 12px; font-size: 15.5px;">
-
-  <div style="background: rgba(0, 198, 255, 0.06); border: 1.5px solid #00C6FF; border-radius: 12px; padding: 18px; margin-bottom: 25px; text-align: center;">
-    <h2 style="color: #00C6FF; margin: 0 0 6px 0; font-size: 20px; font-weight: bold;">📚 High-Scoring Board Exemplars &amp; Model Solutions</h2>
-    <p style="color: #80D8FF; margin: 0; font-size: 14.5px;">12 Exhaustive Board Solved Exemplars (Classified Ads + Formal Cards + Letters + Replies) + Practice Bank</p>
-  </div>
-
-  <!-- PART A: CLASSIFIED ADVERTISEMENTS -->
-  <h2 style="color: #00C6FF; font-weight: bold; border-bottom: 2px solid #00C6FF; padding-bottom: 6px; margin-top: 25px;">
-    Part A: Classified Advertisements Solved Exemplars (100% Board Standard)
-  </h2>
-
-  <!-- SAMPLE 1: SITUATION VACANT (TEACHER) -->
-  <div style="margin: 22px 0;">
-    <h3 style="color: #00C6FF; margin-bottom: 8px;">Sample 1: Situation Vacant &mdash; PGT English &amp; Computer Science</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are the Principal of St. Mark&rsquo;s Senior Secondary School, Srinagar. You require experienced and dynamic teachers for PGT English and PGT Computer Science. Draft a classified advertisement for the &lsquo;Situation Vacant&rsquo; column in not more than 50 words.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #00C6FF; border-radius: 8px; padding: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
-      <div style="text-align: center; font-weight: 800; font-size: 16px; color: #FFD54F; text-decoration: underline; margin-bottom: 8px;">
-        SITUATION VACANT
-      </div>
-      <p style="color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin: 0;">
-        WANTED dynamic, highly competent PGT English and PGT Computer Science for senior secondary classes. Candidates must hold Master&rsquo;s degree with B.Ed./MCA, minimum 4 years&rsquo; CBSE teaching experience, and exceptional English fluency. Age below 45 years. Salary commensurate with 7th Pay Commission norms. Send comprehensive resume with recent photograph within 7 days to Principal, St. Mark&rsquo;s Sr. Sec. School, Rajbagh, Srinagar, or email: <i>careers@stmarkssgr.edu.in</i>. Ph: 0194-2456789.
-      </p>
-    </div>
-  </div>
-
-  <!-- SAMPLE 2: SITUATION WANTED (CA) -->
-  <div style="margin: 22px 0;">
-    <h3 style="color: #00C6FF; margin-bottom: 8px;">Sample 2: Situation Wanted &mdash; Senior Chartered Accountant</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are a qualified Chartered Accountant with 6 years of corporate auditing experience seeking a senior financial consulting or full-time position in Jammu. Draft an ad for &lsquo;Situation Wanted&rsquo; in 50 words.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #00C6FF; border-radius: 8px; padding: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
-      <div style="text-align: center; font-weight: 800; font-size: 16px; color: #FFD54F; text-decoration: underline; margin-bottom: 8px;">
-        SITUATION WANTED
-      </div>
-      <p style="color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin: 0;">
-        AVAILABLE an experienced, ICAI-certified Chartered Accountant with 6 years of expertise in statutory corporate audit, GST compliance, direct taxation, and ERP/SAP accounting. Seeks full-time or flexible consulting position with reputed corporate firms or industrial units in Jammu or Samba. Reasonable and negotiable terms. Contact: CA Vivek Sharma, Mobile: 98140-55667, Email: <i>vivek.ca.tax@gmail.com</i>.
-      </p>
-    </div>
-  </div>
-
-  <!-- SAMPLE 3: TO LET (COMMERCIAL SHOWROOM) -->
-  <div style="margin: 22px 0;">
-    <h3 style="color: #00C6FF; margin-bottom: 8px;">Sample 3: To Let &mdash; Prime Commercial Showroom Space</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You have a newly constructed ground-floor showroom measuring 1,500 sq. ft. in the main commercial hub of Connaught Place, New Delhi. Draft a classified ad under &lsquo;To Let&rsquo; in 50 words.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #00C6FF; border-radius: 8px; padding: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
-      <div style="text-align: center; font-weight: 800; font-size: 16px; color: #FFD54F; text-decoration: underline; margin-bottom: 8px;">
-        TO LET
-      </div>
-      <p style="color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin: 0;">
-        AVAILABLE on long-term lease, a newly built commercial showroom (1,500 sq. ft.) on ground floor, Inner Circle, Connaught Place, New Delhi. Features 45-foot glass frontage, 100% power backup, central air-conditioning, attached washrooms, and dedicated basement parking. Ideal for nationalized banks, branded jewelry, or multinational corporate outlets. Expected rent ₹2.8 Lakhs/month (negotiable). Inspection by appointment. Contact: M/s Khanna Realtors, Mobile: 98111-22334.
-      </p>
-    </div>
-  </div>
-
-  <!-- SAMPLE 4: FOR SALE (LUXURY FLAT) -->
-  <div style="margin: 22px 0;">
-    <h3 style="color: #00C6FF; margin-bottom: 8px;">Sample 4: For Sale &mdash; 3-BHK Luxury Apartment in Gurugram</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are relocating to Canada and wish to sell your fully furnished 3-BHK luxury apartment in DLF Phase-V, Gurugram. Draft an ad for the &lsquo;For Sale&rsquo; column in 50 words.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #00C6FF; border-radius: 8px; padding: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
-      <div style="text-align: center; font-weight: 800; font-size: 16px; color: #FFD54F; text-decoration: underline; margin-bottom: 8px;">
-        FOR SALE
-      </div>
-      <p style="color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin: 0;">
-        AVAILABLE for immediate sale, a prime 3-BHK luxury apartment (2,100 sq. ft.) on 8th floor, DLF Phase-V, Gurugram. Park-facing, Italian marble flooring, modular kitchen, wooden wardrobes, complete air-conditioning. 24-hour security, club membership, covered parking. Clear freehold documents. Price ₹2.4 Crores (negotiable for prompt settlement). Owner relocating overseas. Contact: Mr. S.P. Singhania, Mobile: 98765-43210.
-      </p>
-    </div>
-  </div>
-
-  <!-- SAMPLE 5: FOR SALE (CAR) -->
-  <div style="margin: 22px 0;">
-    <h3 style="color: #00C6FF; margin-bottom: 8px;">Sample 5: For Sale &mdash; Hyundai Creta (Single Owner)</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You want to sell your metallic white Hyundai Creta SX (Petrol, 2023 model). Draft an advertisement for the &lsquo;For Sale&rsquo; column in 50 words stating running condition and price.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #00C6FF; border-radius: 8px; padding: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
-      <div style="text-align: center; font-weight: 800; font-size: 16px; color: #FFD54F; text-decoration: underline; margin-bottom: 8px;">
-        FOR SALE (VEHICLE)
-      </div>
-      <p style="color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin: 0;">
-        FOR SALE Hyundai Creta SX (1.5L Petrol, Manual, 2023 model, Polar White). Driven only 18,000 km, single-hand driven, zero-depreciation insurance valid till Dec 2026. Scratchless showroom condition, company-fitted touchscreen infotainment, leather seats. Certified service records available. Asking price ₹13.2 Lakhs (negotiable). Genuine buyers contact: Dr. R.K. Mehta, Mobile: 99100-33445.
-      </p>
-    </div>
-  </div>
-
-  <!-- SAMPLE 6: LOST & FOUND -->
-  <div style="margin: 22px 0;">
-    <h3 style="color: #00C6FF; margin-bottom: 8px;">Sample 6: Lost &amp; Found &mdash; Briefcase with Original Degrees</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You lost a brown executive leather briefcase containing your original university degrees in a bus traveling from Lal Chowk to Batwara, Srinagar. Draft a classified ad in 50 words offering a reward.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #00C6FF; border-radius: 8px; padding: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
-      <div style="text-align: center; font-weight: 800; font-size: 16px; color: #FFD54F; text-decoration: underline; margin-bottom: 8px;">
-        LOST &amp; FOUND
-      </div>
-      <p style="color: #FFFFFF; font-size: 14.5px; line-height: 1.65; margin: 0;">
-        LOST a dark brown genuine leather executive briefcase in local bus (Route: Lal Chowk to Batwara) on 14th October 2026 around 4:30 PM. Contains original Class X, XII marksheets and B.Tech degree certificates in the name of &lsquo;Tariq Ahmad&rsquo;. Finder is earnestly requested to contact Tariq Ahmad, Mobile: 94190-11223. A handsome cash reward of ₹5,000 promised.
-      </p>
-    </div>
-  </div>
-
-  <!-- PART B: INVITATIONS & REPLIES -->
-  <h2 style="color: #00C6FF; font-weight: bold; border-bottom: 2px solid #00C6FF; padding-bottom: 6px; margin-top: 35px;">
-    Part B: Formal &amp; Informal Invitations &amp; Replies Solved Exemplars
-  </h2>
-
-  <!-- SAMPLE 7: FORMAL CARD INVITATION -->
-  <div style="margin: 22px 0;">
-    <h3 style="color: #00C6FF; margin-bottom: 8px;">Sample 7: Formal Invitation Card &mdash; School Golden Jubilee Annual Function</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are the Principal of Army Public School, Jammu. Your school is celebrating its Golden Jubilee Annual Day &lsquo;PRATIBHA 2026&rsquo;. Draft a formal invitation card in not more than 50 words.
-    </p>
-    <div style="background: #0B192C; border: 2px solid #00C6FF; border-radius: 10px; padding: 18px; text-align: center; box-shadow: 0 4px 20px rgba(0, 198, 255, 0.2);">
-      <div style="font-size: 13px; letter-spacing: 2px; color: #80D8FF; font-weight: bold;">[FORMAL INVITATION CARD]</div>
-      <div style="font-size: 15px; color: #E2E8F0; margin-top: 8px;">The Management, Principal, Staff and Students of</div>
-      <div style="font-size: 18px; font-weight: 900; color: #FFFFFF; letter-spacing: 1px; margin: 6px 0;">ARMY PUBLIC SCHOOL, JAMMU</div>
-      <div style="font-size: 14.5px; color: #CBD5E1; font-style: italic;">cordially solicit your esteemed presence on the auspicious occasion of their</div>
-      <div style="font-size: 18px; font-weight: 800; color: #FFD54F; margin: 8px 0; letter-spacing: 1.5px;">GOLDEN JUBILEE ANNUAL DAY CELEBRATION &lsquo;PRATIBHA 2026&rsquo;</div>
-      <div style="font-size: 14.5px; color: #FFFFFF; line-height: 1.7;">
-        on <b>Saturday, 25th October 2026 at 5:00 P.M.</b><br/>
-        in the <b>General Zorawar Singh Auditorium, Jammu University</b><br/>
-        <b>Lieutenant General R.S. Hooda, PVSM, AVSM</b><br/>
-        GOC-in-C, Northern Command, has kindly consented to preside as the Chief Guest.
-      </div>
-      <div style="display: flex; justify-content: space-between; border-top: 1px dashed rgba(0, 198, 255, 0.4); padding-top: 10px; margin-top: 12px; font-size: 13px; color: #CBD5E1; text-align: left;">
-        <div>
-          <b style="color: #00C6FF;">RSVP:</b><br/>
-          Principal, APS Jammu<br/>
-          Ph: 0191-2433556
-        </div>
-        <div style="text-align: right;">
-          <b style="color: #FF8A65;">Special Instructions:</b><br/>
-          Please be seated by 4:30 P.M.<br/>
-          Entry strictly by this card
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- SAMPLE 8: FORMAL LETTER INVITATION -->
-  <div style="margin: 22px 0;">
-    <h3 style="color: #00C6FF; margin-bottom: 8px;">Sample 8: Formal Letter of Invitation &mdash; Inviting a Dignitary as Chief Guest</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Dr. Shalini Verma, President of the Science Society, Modern School, Barakhamba Road, New Delhi. Write a formal letter in 50 words inviting renowned astrophysicist Dr. Jayant Narlikar to inaugurate the Inter-School Science Fair.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #00C6FF; border-radius: 8px; padding: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      Modern School, Barakhamba Road, New Delhi<br/>
-      10th October 2026<br/><br/>
-      Dr. Jayant Narlikar, Emeritus Professor, IUCAA, Pune<br/><br/>
-      <b>Subject:</b> Invitation to inaugurate Inter-School Science Fair &lsquo;COSMOS 2026&rsquo;<br/><br/>
-      Respected Sir,<br/>
-      The Science Society takes immense pride in inviting your esteemed self as the Chief Guest to inaugurate our Annual Inter-School Science Fair on 2nd November 2026 at 9:30 AM in the School Auditorium. Over 40 schools are showcasing working models on renewable energy. Your presence will deeply inspire our young innovators. Kindly confirm your availability.<br/><br/>
-      Yours sincerely,<br/>
-      Sd/-<br/>
-      <b>(DR. SHALINI VERMA)</b><br/>
-      President, Science Society
-    </div>
-  </div>
-
-  <!-- SAMPLE 9: FORMAL REPLY OF ACCEPTANCE -->
-  <div style="margin: 22px 0;">
-    <h3 style="color: #00C6FF; margin-bottom: 8px;">Sample 9: Formal Reply &mdash; Acceptance of Invitation</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Dr. Jayant Narlikar. Draft a formal reply in not more than 50 words accepting the invitation sent by Dr. Shalini Verma of Modern School, New Delhi.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #00C6FF; border-radius: 8px; padding: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); font-size: 14.5px; color: #FFFFFF; line-height: 1.65;">
-      <div style="margin-bottom: 8px; font-weight: bold; color: #00C6FF;">18th October 2026</div>
-      Dr. Jayant Narlikar expresses his sincere gratitude to Dr. Shalini Verma and the Science Society of Modern School, Barakhamba Road, New Delhi, for their kind invitation to inaugurate the Inter-School Science Fair &lsquo;COSMOS 2026&rsquo; on 2nd November 2026 at 9:30 AM.<br/><br/>
-      He has great pleasure in accepting the invitation and looks forward to interacting with the enterprising young innovators.
-    </div>
-  </div>
-
-  <!-- SAMPLE 10: FORMAL REPLY OF REGRET -->
-  <div style="margin: 22px 0;">
-    <h3 style="color: #00C6FF; margin-bottom: 8px;">Sample 10: Formal Reply &mdash; Expression of Regret (Prior Engagement)</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Dr. Manoj Kumar, eminent surgeon. You have received an invitation from the Rotary Club, Shimla, to judge a science competition on 15th November 2026. Write a formal reply in 50 words expressing your inability to attend due to prior official commitment.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #00C6FF; border-radius: 8px; padding: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); font-size: 14.5px; color: #FFFFFF; line-height: 1.65;">
-      <div style="margin-bottom: 8px; font-weight: bold; color: #00C6FF;">1st November 2026</div>
-      Dr. Manoj Kumar sincerely thanks the President and Members of the Rotary Club, Shimla, for their courteous invitation to preside as judge at the Inter-School Science Exhibition on 15th November 2026.<br/><br/>
-      However, he deeply regrets his inability to attend the function owing to a pre-scheduled international surgical symposium in New Delhi on the same date.<br/><br/>
-      He extends his warmest felicitations and wishes the exhibition resplendent success.
-    </div>
-  </div>
-
-  <!-- SAMPLE 11: INFORMAL INVITATION -->
-  <div style="margin: 22px 0;">
-    <h3 style="color: #00C6FF; margin-bottom: 8px;">Sample 11: Informal Invitation &mdash; Housewarming Party</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Rohit/Rohan, residing at 14, Rose Villa, Sector 15, Chandigarh. You have purchased a new bungalow and are organizing a housewarming party. Write an informal invitation in 50 words to your childhood friend Kunal.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #00C6FF; border-radius: 8px; padding: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      14, Rose Villa, Sector 15, Chandigarh<br/>
-      5th October 2026<br/><br/>
-      Dear Kunal,<br/>
-      You will be thrilled to know that we have finally shifted into our new home! To celebrate this momentous milestone, we are hosting a housewarming get-together on Sunday, 12th October 2026, at 7:00 PM at our new residence. Please join us for an evening of music, nostalgia, and a barbecue dinner. Your presence is mandatory!<br/><br/>
-      Yours affectionately,<br/>
-      <b>Rohit</b>
-    </div>
-  </div>
-
-  <!-- SAMPLE 12: INFORMAL REPLY (ACCEPTANCE) -->
-  <div style="margin: 22px 0;">
-    <h3 style="color: #00C6FF; margin-bottom: 8px;">Sample 12: Informal Reply &mdash; Accepting Friend's Invitation</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Kunal. Write an informal reply in not more than 50 words to your friend Rohit accepting his housewarming party invitation.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #00C6FF; border-radius: 8px; padding: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      Flat 402, Green Enclave, Mohali<br/>
-      7th October 2026<br/><br/>
-      Dear Rohit,<br/>
-      Heartiest congratulations to you and uncle-aunty on moving into your dream home! I was delighted to receive your invitation to the housewarming party on 12th October. I would not miss this joyous celebration for the world. I will surely reach by 6:30 PM to lend a hand with the setup. Looking forward to an unforgettable evening!<br/><br/>
-      Yours affectionately,<br/>
-      <b>Kunal</b>
-    </div>
-  </div>
-
-  <!-- PART C: BOARD PRACTICE BANK -->
-  <h2 style="color: #00C6FF; font-weight: bold; border-bottom: 2px solid #00C6FF; padding-bottom: 6px; margin-top: 35px;">
-    Part C: Board Exam Practice Bank with Examiner Keys
-  </h2>
-
-  <div style="display: flex; flex-direction: column; gap: 18px; margin: 18px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #00C6FF; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #00C6FF; font-size: 16px;">Practice Q1 (Classified Ad &mdash; Missing Pet Dog):</b>
-      <p style="margin: 6px 0; color: #FFFFFF;">
-        Your pet Golden Retriever, answering to &lsquo;Leo&rsquo;, wearing a red nylon collar, went missing from Gandhi Nagar Park, Jammu. Draft a classified advertisement in 50 words for the &lsquo;Missing Pets&rsquo; column offering a suitable reward.
-      </p>
-      <span style="color: #80D8FF; font-size: 14px;">
-        <b>Examiner Evaluation Key:</b> Look for distinctive identification marks, date/place missing, collar description, cash reward, and contact phone.
-      </span>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #00C6FF; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #00C6FF; font-size: 16px;">Practice Q2 (Formal Card &mdash; Daughter's Wedding):</b>
-      <p style="margin: 6px 0; color: #FFFFFF;">
-        Mr. &amp; Mrs. Rajinder Gupta request the pleasure of your company on the auspicious wedding of their daughter Sunaina with Ankit. Draft a formal wedding invitation card in 50 words with RSVP.
-      </p>
-      <span style="color: #80D8FF; font-size: 14px;">
-        <b>Examiner Evaluation Key:</b> Center alignment, third-person syntax, bride and groom parentage, auspicious date, venue details, and RSVP on bottom left.
-      </span>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #00C6FF; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #00C6FF; font-size: 16px;">Practice Q3 (Formal Reply &mdash; Regret due to Examination):</b>
-      <p style="margin: 6px 0; color: #FFFFFF;">
-        You have received an invitation to attend the Silver Jubilee celebration of your alma mater, St. Joseph&rsquo;s Academy, Dehradun. As a senior medical student busy with final MBBS exams, write a formal reply of regret in 50 words.
-      </p>
-      <span style="color: #80D8FF; font-size: 14px;">
-        <b>Examiner Evaluation Key:</b> Third person, acknowledgment, warm congratulations, polite regret stating final professional MBBS examinations, zero signature block.
-      </span>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #00C6FF; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #00C6FF; font-size: 16px;">Practice Q4 (Classified Ad &mdash; Accommodation Wanted):</b>
-      <p style="margin: 6px 0; color: #FFFFFF;">
-        A senior executive of a multinational bank requires a 2-BHK or 3-BHK well-furnished apartment on rent in a posh residential locality of South Delhi. Draft an ad under &lsquo;Accommodation Wanted&rsquo; in 50 words.
-      </p>
-      <span style="color: #80D8FF; font-size: 14px;">
-        <b>Examiner Evaluation Key:</b> Begins with WANTED ON RENT, mentions executive profile, preferred localities (Greater Kailash, Saket), budget flexibility, contact details.
-      </span>
-    </div>
-  </div>
-
-</div>
-`;
-
-export const c12EngW2Mcqs = [
-  {
-    "id": "c12-eng-w2-m1",
-    "question": "What is the mandatory board word limit for Advertisements and Invitations?",
-    "options": [
-      "A):   Strictly 50 words",
-      "B):   100 to 120 words",
-      "C):   150 words",
-      "D):   25 words"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Under CBSE and JKBOSE examination guidelines, short writing tasks must be strictly within 50 words."
+export const c12EngW2: ChapterContent = {
+  "id": "c12-eng-w2",
+  "number": 2,
+  "title": "Advertisements & Invitations/Replies",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 198, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00C6FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00C6FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B3EEFF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #B3EEFF; font-weight: 700; }\n  .hl { color: #00C6FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #00C6FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #00C6FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(0, 198, 255, 0.10); border: 1.5px dashed #00C6FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #00C6FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(0, 198, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(0, 198, 255, 0.18); border: 1px solid #00C6FF; color: #B3EEFF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(0, 198, 255, 0.2); color: #B3EEFF; }\n  .q-card .q-text, .q-card .sub-q { color: #00C6FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(0, 198, 255, 0.35) !important; } .q-card .q-title { color: #00C6FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #B3EEFF !important; } .q-card .sol-box { border-left-color: #00C6FF !important; } .q-card .ext { background: rgba(0, 198, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Section</td><td>Creative Writing Skills</td></tr><tr><td style=\"white-space:nowrap\">Marks</td><td>4</td></tr><tr><td style=\"white-space:nowrap\">Word limit</td><td>50 words</td></tr><tr><td style=\"white-space:nowrap\">Forms</td><td>Classified advertisements, invitations and replies</td></tr><tr><td style=\"white-space:nowrap\">Must do</td><td>Draw a neat box round the answer</td></tr><tr><td style=\"white-space:nowrap\">Language</td><td>Short and clear; third person in formal cards and replies</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Marking Scheme</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Part</th><th>Marks and what is expected</th></tr><tr><td style=\"white-space:nowrap\">Format</td><td>1 mark: box, heading and layout</td></tr><tr><td style=\"white-space:nowrap\">Content</td><td>2 marks: all necessary details</td></tr><tr><td style=\"white-space:nowrap\">Expression</td><td>1 mark: correct grammar, right style, 50 words</td></tr></table></div><div class=\"rev\" style=\"text-align:left!important\"><b>Total: 4 marks.</b></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. What is a Classified Advertisement?</div><div class=\"sol-step\"><div class=\"rev\">It is a <b>short notice in a newspaper</b>, printed in a column according to its subject. Newspapers charge for every word or line. So it must give <b>all the facts in the fewest words</b>.</div><div class=\"pt\">Leave out articles (<i>a, an, the</i>), helping verbs and pronouns.</div><div class=\"pt\">Use phrases such as ‘newly built’, ‘well furnished’, ‘price negotiable’.</div><div class=\"pt\">Give a <b>heading</b> in capital letters and a <b>contact</b> name and number.</div><div class=\"pt\">Put everything in a <b>box</b>. No pictures or fancy borders are needed.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. Types of Classified Advertisements</div><div class=\"sol-step\"><div class=\"sec\">(a) Situation Vacant</div><div class=\"rev\">Given by an <b>employer</b>. Begins with ‘WANTED’ or ‘REQUIRED’. Mention the post, number of posts, qualification, experience, age, salary, how to apply and the last date.</div><div class=\"sec\">(b) Situation Wanted</div><div class=\"rev\">Given by a <b>person who needs a job</b>. Begins with ‘AVAILABLE’. Mention qualification, skills, experience, place preferred, expected salary and contact.</div><div class=\"sec\">(c) To Let / Accommodation</div><div class=\"rev\">Begins with ‘AVAILABLE ON RENT’ or ‘TO LET’. Mention type of property, floor, size, fittings, parking, preferred tenant, rent and contact. If a person <b>needs</b> a house, it begins with ‘WANTED ON RENT’.</div><div class=\"sec\">(d) For Sale</div><div class=\"rev\">Begins with ‘FOR SALE’. <b>Property:</b> place, area, floor, papers, price. <b>Vehicle:</b> make, model, year, distance covered, condition, insurance, price.</div><div class=\"sec\">(e) Lost and Found</div><div class=\"rev\">Begins with ‘LOST’ or ‘FOUND’. Mention the article, colour, marks, contents, place, date and time, reward and contact.</div><div class=\"sec\">(f) Travel and Tours</div><div class=\"rev\">Mention place, number of days and nights, what is included (fare, stay, meals, sightseeing), cost for each person, discount and contact.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Formats of Advertisements</div><div class=\"sol-step\"><div class=\"sec\">Situation Vacant</div><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">SITUATION VACANT</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">WANTED (post) for (organisation). Qualification..., experience..., age... Attractive salary. Apply with resume within (days) to (name, address, email, phone).</div></div><div class=\"sec\">For Sale</div><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">FOR SALE</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">FOR SALE (article), (model, year, colour). (Condition and features). Price ... (negotiable). Contact: (name, phone).</div></div><div class=\"sec\">Lost and Found</div><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">LOST</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">LOST (article) on (date) at (place). (Colour, marks, contents). Finder rewarded. Contact: (name, phone).</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Invitations</div><div class=\"sol-step\"><div class=\"sec\">(i) Formal invitation card</div><div class=\"pt\">Used for public functions, weddings and other ceremonies.</div><div class=\"pt\">Written in the <b>third person</b> and as <b>one sentence</b>, in the centre of the card, in separate lines.</div><div class=\"pt\">Gives the <b>name of the host, occasion, date, time and place</b>, and the name of the chief guest.</div><div class=\"pt\"><b>RSVP</b> is written at the bottom on the left. It is French for <i>Répondez s’il vous plaît</i>, ‘please reply’.</div><div class=\"pt\">No signature is needed.</div><div class=\"sec\">(ii) Formal letter of invitation</div><div class=\"pt\">Used to invite <b>one special person</b>, such as a chief guest, judge or speaker.</div><div class=\"pt\">It has the form of a formal letter: address, date, receiver’s address, subject, salutation, body and close.</div><div class=\"sec\">(iii) Informal invitation</div><div class=\"pt\">A short <b>personal letter</b> to a friend or relative in the first person.</div><div class=\"pt\">Begins with ‘Dear ...’ and ends with ‘Yours affectionately’ or ‘Yours lovingly’.</div><div class=\"sec\">Format of a formal card</div><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">(Name of the host or organisation)</div><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">requests the pleasure of your company</div><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">on the occasion of (event)</div><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">on (day, date) at (time)</div><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">at (venue)</div><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">(Chief guest’s name) will be the Chief Guest</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">RSVP</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">(name and phone)</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Replies</div><div class=\"sol-step\"><div class=\"sec\">(i) Formal reply</div><div class=\"pt\">Written in the <b>third person</b>, in a box.</div><div class=\"pt\"><b>No salutation and no signature.</b></div><div class=\"pt\">Thanks for the invitation, names the event and date, then <b>accepts</b> or <b>regrets</b>.</div><div class=\"pt\">If it regrets, it gives a <b>reason</b> and sends <b>good wishes</b>.</div><div class=\"sec\">(ii) Informal reply</div><div class=\"pt\">A short personal letter. It thanks the friend, accepts with joy or regrets with a reason, and congratulates.</div><div class=\"sec\">Format of a formal reply</div><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">(Date)</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">(Name) thanks (host) for the kind invitation to (event) on (date) at (place). He/She has great pleasure in accepting the invitation. OR He/She regrets his/her inability to attend because (reason) and sends best wishes.</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. All Forms Compared</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Form</th><th>Person</th><th>Opening and close</th></tr><tr><td style=\"white-space:nowrap\">Classified ad</td><td>No person; phrases</td><td>Heading; contact</td></tr><tr><td style=\"white-space:nowrap\">Formal card</td><td>Third</td><td>No salutation; RSVP</td></tr><tr><td style=\"white-space:nowrap\">Formal letter</td><td>First</td><td>Respected Sir; Yours sincerely</td></tr><tr><td style=\"white-space:nowrap\">Formal reply</td><td>Third</td><td>No salutation or signature</td></tr><tr><td style=\"white-space:nowrap\">Informal letter</td><td>First</td><td>Dear ...; Yours affectionately</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. Method, Step by Step</div><div class=\"sol-step\"><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 356\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"356\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#00C6FF\" text-anchor=\"middle\" font-weight=\"700\">From question to answer</text><text x=\"160\" y=\"38\" font-size=\"11\" fill=\"#CBD5E1\" text-anchor=\"middle\">Five steps for a short composition</text><rect x=\"14\" y=\"50\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"70\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Read the question and find</text><text x=\"160\" y=\"86\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">the type of writing</text><line x1=\"160\" y1=\"98\" x2=\"160\" y2=\"105\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 111 L164 104 L156 104 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"112\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"132\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">List the facts: who, what,</text><text x=\"160\" y=\"148\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">when, where, contact</text><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"167\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 173 L164 166 L156 166 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"174\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"194\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Choose the right format</text><text x=\"160\" y=\"210\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and person</text><line x1=\"160\" y1=\"222\" x2=\"160\" y2=\"229\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 235 L164 228 L156 228 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"236\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"263\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Write in about 50 words</text><line x1=\"160\" y1=\"284\" x2=\"160\" y2=\"291\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 297 L164 290 L156 290 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"298\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"318\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Draw the box and check</text><text x=\"160\" y=\"334\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">dates and spelling</text></svg></div><div class=\"diagram-caption\">The same steps work for every form</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Useful Expressions</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">For</th><th>Expressions</th></tr><tr><td style=\"white-space:nowrap\">Jobs</td><td>salary no bar; experience preferred; apply within seven days</td></tr><tr><td style=\"white-space:nowrap\">Houses</td><td>well ventilated; park-facing; power backup; rent negotiable</td></tr><tr><td style=\"white-space:nowrap\">Vehicles</td><td>single-hand driven; excellent condition; price negotiable</td></tr><tr><td style=\"white-space:nowrap\">Cards</td><td>request the pleasure of your company; cordially invite; on the auspicious occasion</td></tr><tr><td style=\"white-space:nowrap\">Replies</td><td>thanks for the kind invitation; has great pleasure in accepting; regrets the inability</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Common Mistakes and How to Avoid Them</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><colgroup><col style=\"width:46%%\"><col style=\"width:54%%\"></colgroup><tr><th>Mistake</th><th>Correct way</th></tr><tr><td>No box</td><td>Enclose every answer in a box</td></tr><tr><td>‘I invite you’ in a formal card</td><td>Use the third person</td></tr><tr><td>‘Dear Sir’ in a formal reply</td><td>No salutation, no signature</td></tr><tr><td>Full sentences in an ad</td><td>Use short phrases</td></tr><tr><td>Wrong day for a date</td><td>Check the day, or leave it out</td></tr><tr><td>Too many words</td><td>Keep to 50 words</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">classified</td><td>arranged in groups</td></tr><tr><td style=\"white-space:nowrap\">vacant</td><td>not filled</td></tr><tr><td style=\"white-space:nowrap\">tenant</td><td>one who pays rent</td></tr><tr><td style=\"white-space:nowrap\">negotiable</td><td>open to discussion</td></tr><tr><td style=\"white-space:nowrap\">freehold</td><td>fully owned for ever</td></tr><tr><td style=\"white-space:nowrap\">cordially</td><td>warmly</td></tr><tr><td style=\"white-space:nowrap\">auspicious</td><td>bringing good luck</td></tr><tr><td style=\"white-space:nowrap\">regret</td><td>feel sorry</td></tr><tr><td style=\"white-space:nowrap\">felicitations</td><td>good wishes</td></tr><tr><td style=\"white-space:nowrap\">jubilee</td><td>a special anniversary</td></tr></table></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c12-eng-w2-ads": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 198, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00C6FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00C6FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B3EEFF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #B3EEFF; font-weight: 700; }\n  .hl { color: #00C6FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #00C6FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #00C6FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(0, 198, 255, 0.10); border: 1.5px dashed #00C6FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #00C6FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(0, 198, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(0, 198, 255, 0.18); border: 1px solid #00C6FF; color: #B3EEFF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(0, 198, 255, 0.2); color: #B3EEFF; }\n  .q-card .q-text, .q-card .sub-q { color: #00C6FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(0, 198, 255, 0.35) !important; } .q-card .q-title { color: #00C6FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #B3EEFF !important; } .q-card .sol-box { border-left-color: #00C6FF !important; } .q-card .ext { background: rgba(0, 198, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Solved Samples: Advertisements</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 1: Situation Vacant: PGT English &amp; Computer Science</div>\n    <div class=\"q-text\">You are the Principal of St. Mark’s Senior Secondary School, Srinagar. You require experienced and dynamic teachers for PGT English and PGT Computer Science. Draft a classified advertisement for the ‘Situation Vacant’ column in not more than 50 words.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">SITUATION VACANT</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">WANTED PGT English and PGT Computer Science for a senior secondary school. Master’s degree with B.Ed./MCA, minimum four years’ experience, fluency in English. Age below 45. Attractive salary. Send resume with photograph within seven days to Principal, St. Mark’s Sr. Sec. School, Srinagar. Email: careers@stmarkssgr.edu.in</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 2: Situation Wanted: Senior Chartered Accountant</div>\n    <div class=\"q-text\">You are a qualified Chartered Accountant with 6 years of corporate auditing experience seeking a senior financial consulting or full-time position in Jammu. Draft an ad for ‘Situation Wanted’ in 50 words.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">SITUATION WANTED</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">AVAILABLE qualified Chartered Accountant with six years’ experience in corporate audit, GST and taxation. Good knowledge of SAP. Seeks consulting or full-time position in a reputed firm in Jammu. Salary negotiable. Can join at once. Contact: CA Vivek Sharma, Mobile: 98140-55XXX, Email: vivek.ca@xyz.com</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 3: To Let: Prime Commercial Showroom Space</div>\n    <div class=\"q-text\">You have a newly constructed ground-floor showroom measuring 1,500 sq. ft. in the main commercial hub of Connaught Place, New Delhi. Draft a classified ad under ‘To Let’ in 50 words.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">TO LET</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">AVAILABLE on rent newly constructed showroom, 1,500 sq. ft., ground floor, Connaught Place, New Delhi. Glass front, power backup, central air-conditioning, washrooms, basement parking. Suitable for banks and branded showrooms. Rent ₹2.8 lakh per month (negotiable). Contact: M/s Khanna Realtors, Mobile: 98111-22XXX</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 4: For Sale: 3-BHK Luxury Apartment in Gurugram</div>\n    <div class=\"q-text\">You are relocating to Canada and wish to sell your fully furnished 3-BHK luxury apartment in DLF Phase-V, Gurugram. Draft an ad for the ‘For Sale’ column in 50 words.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">FOR SALE</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">FOR SALE fully furnished 3-BHK luxury apartment, 2,100 sq. ft., eighth floor, DLF Phase-V, Gurugram. Park-facing, marble flooring, modular kitchen, covered parking, 24-hour security. Clear papers. Price ₹2.4 crore (negotiable). Owner moving to Canada. Contact: S.P. Singhania, Mobile: 98765-43XXX</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 5: For Sale: Hyundai Creta (Single Owner)</div>\n    <div class=\"q-text\">You want to sell your metallic white Hyundai Creta SX (Petrol, 2023 model). Draft an advertisement for the ‘For Sale’ column in 50 words stating running condition and price.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">FOR SALE</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">FOR SALE Hyundai Creta SX, petrol, 2023 model, metallic white. Run 18,000 km, single-hand driven, insured. Excellent running condition, no scratches, leather seats, touchscreen music system. Service record available. Price ₹13.2 lakh (negotiable). Contact: Dr. R.K. Mehta, Mobile: 99100-33XXX</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 6: Lost &amp; Found: Briefcase with Original Degrees</div>\n    <div class=\"q-text\">You lost a brown executive leather briefcase containing your original university degrees in a bus traveling from Lal Chowk to Batwara, Srinagar. Draft a classified ad in 50 words offering a reward.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">LOST</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">LOST brown leather executive briefcase in a bus from Lal Chowk to Batwara, Srinagar, on 14 October 2026 at about 4:30 p.m. Contains original university degrees in the name of Tariq Ahmad. Finder will get a reward of ₹5,000. Contact: Tariq Ahmad, Mobile: 94190-11XXX</div></div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w2-inv": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 198, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00C6FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00C6FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B3EEFF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #B3EEFF; font-weight: 700; }\n  .hl { color: #00C6FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #00C6FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #00C6FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(0, 198, 255, 0.10); border: 1.5px dashed #00C6FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #00C6FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(0, 198, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(0, 198, 255, 0.18); border: 1px solid #00C6FF; color: #B3EEFF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(0, 198, 255, 0.2); color: #B3EEFF; }\n  .q-card .q-text, .q-card .sub-q { color: #00C6FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(0, 198, 255, 0.35) !important; } .q-card .q-title { color: #00C6FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #B3EEFF !important; } .q-card .sol-box { border-left-color: #00C6FF !important; } .q-card .ext { background: rgba(0, 198, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Solved Samples: Invitations and Replies</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 7: Formal Invitation Card: School Golden Jubilee Annual Function</div>\n    <div class=\"q-text\">You are the Principal of Army Public School, Jammu. Your school is celebrating its Golden Jubilee Annual Day ‘PRATIBHA 2026’. Draft a formal invitation card in not more than 50 words.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">The Principal, Staff and Students of</div><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">ARMY PUBLIC SCHOOL, JAMMU</div><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">cordially invite you to their</div><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">GOLDEN JUBILEE ANNUAL DAY ‘PRATIBHA 2026’</div><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">on Saturday, 24 October 2026 at 5:00 p.m.</div><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">in the Zorawar Singh Auditorium, Jammu University</div><div class=\"c\" style=\"text-align:center!important;font-weight:700;line-height:1.6;margin:3px 0!important;color:#B3EEFF\">Lieutenant General R.S. Hooda will be the Chief Guest</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">RSVP</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Principal, Ph: 0191-2433XXX</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 8: Formal Letter of Invitation: Inviting a Dignitary as Chief Guest</div>\n    <div class=\"q-text\">You are Dr. Shalini Verma, President of the Science Society, Modern School, Barakhamba Road, New Delhi. Write a formal letter in 50 words inviting renowned astrophysicist Dr. Jayant Narlikar to inaugurate the Inter-School Science Fair.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Modern School</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Barakhamba Road, New Delhi</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">10 October 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Dr. Jayant Narlikar</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">IUCAA, Pune</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: Invitation to inaugurate the Science Fair</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Respected Sir</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">The Science Society of our school is organising an Inter-School Science Fair on 2 November 2026 at 9:30 a.m. in the school auditorium. Students of forty schools will show their working models. We request you to inaugurate the fair as Chief Guest. Your presence will inspire the young scientists. Kindly send your consent.</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours sincerely</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Dr. Shalini Verma</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">President, Science Society</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 9: Formal Reply: Acceptance of Invitation</div>\n    <div class=\"q-text\">You are Dr. Jayant Narlikar. Draft a formal reply in not more than 50 words accepting the invitation sent by Dr. Shalini Verma of Modern School, New Delhi.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">18 October 2026</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Dr. Jayant Narlikar thanks Dr. Shalini Verma and the Science Society of Modern School, New Delhi, for the kind invitation to inaugurate the Inter-School Science Fair on 2 November 2026 at 9:30 a.m. He has great pleasure in accepting the invitation and looks forward to the event.</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 10: Formal Reply: Expression of Regret (Prior Engagement)</div>\n    <div class=\"q-text\">You are Dr. Manoj Kumar, eminent surgeon. You have received an invitation from the Rotary Club, Shimla, to judge a science competition on 15th November 2026. Write a formal reply in 50 words expressing your inability to attend due to prior official commitment.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">1 November 2026</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Dr. Manoj Kumar thanks the President and members of the Rotary Club, Shimla, for the kind invitation to judge the science competition on 15 November 2026. He regrets his inability to attend it because of a prior official engagement in New Delhi. He wishes the competition great success.</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 11: Informal Invitation: Housewarming Party</div>\n    <div class=\"q-text\">You are Rohit/Rohan, residing at 14, Rose Villa, Sector 15, Chandigarh. You have purchased a new bungalow and are organising a housewarming party. Write an informal invitation in 50 words to your childhood friend Kunal.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">14, Rose Villa</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sector 15, Chandigarh</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">5 October 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Dear Kunal</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">You will be happy to know that we have bought a new bungalow. We are having a housewarming party on Sunday, 11 October, at 7 p.m. at the above address. There will be music, games and dinner. All our old friends are coming. Please join us and make it special.</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours affectionately</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Rohit</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Sample 12: Informal Reply: Accepting Friend's Invitation</div>\n    <div class=\"q-text\">You are Kunal. Write an informal reply in not more than 50 words to your friend Rohit accepting his housewarming party invitation.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #00C6FF;border-radius:8px;padding:12px 12px;background:rgba(0, 198, 255,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">402, Green Enclave, Mohali</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">7 October 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Dear Rohit</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Congratulations on your new home! Thank you for inviting me to the housewarming party on 11 October. I am delighted to accept it. I shall come by 6:30 p.m. to help you with the arrangements. I am eager to meet all our old friends. My regards to your parents.</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours affectionately</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Kunal</div></div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w2-prac": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 198, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00C6FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00C6FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #B3EEFF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #B3EEFF; font-weight: 700; }\n  .hl { color: #00C6FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #00C6FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #00C6FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(0, 198, 255, 0.10); border: 1.5px dashed #00C6FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #00C6FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(0, 198, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(0, 198, 255, 0.18); border: 1px solid #00C6FF; color: #B3EEFF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(0, 198, 255, 0.2); color: #B3EEFF; }\n  .q-card .q-text, .q-card .sub-q { color: #00C6FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(0, 198, 255, 0.35) !important; } .q-card .q-title { color: #00C6FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #B3EEFF !important; } .q-card .sol-box { border-left-color: #00C6FF !important; } .q-card .ext { background: rgba(0, 198, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Practice Questions</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q1. Classified Ad — Missing Pet Dog</div>\n    <div class=\"q-text\">Your pet Golden Retriever, answering to ‘Leo’, wearing a red nylon collar, went missing from Gandhi Nagar Park, Jammu. Draft a classified advertisement in 50 words for the ‘Missing Pets’ column offering a suitable reward.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\">Heading: <b>MISSING</b></div><div class=\"pt\">Breed, name, age, colour and the <b>red nylon collar</b></div><div class=\"pt\">Date and place (Gandhi Nagar Park, Jammu)</div><div class=\"pt\">Reward, name and phone number</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q2. Formal Card — Daughter’s Wedding</div>\n    <div class=\"q-text\">Mr. &amp; Mrs. Rajinder Gupta request the pleasure of your company on the auspicious wedding of their daughter Sunaina with Ankit. Draft a formal wedding invitation card in 50 words with RSVP.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\">Text in the <b>centre</b>, in the <b>third person</b></div><div class=\"pt\">Names of the bride and groom and of both parents</div><div class=\"pt\">Day, date, time and place</div><div class=\"pt\"><b>RSVP</b> at the bottom on the left</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q3. Formal Reply — Regret due to Examination</div>\n    <div class=\"q-text\">You have received an invitation to attend the Silver Jubilee celebration of your alma mater, St. Joseph’s Academy, Dehradun. As a senior medical student busy with final MBBS exams, write a formal reply of regret in 50 words.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\"><b>Third person</b>, with date, in a box</div><div class=\"pt\">Thanks and congratulations on the <b>Silver Jubilee</b></div><div class=\"pt\">Polite regret because of the <b>final MBBS examinations</b></div><div class=\"pt\">Good wishes; no salutation or signature</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q4. Classified Ad — Accommodation Wanted</div>\n    <div class=\"q-text\">A senior executive of a multinational bank requires a 2-BHK or 3-BHK well-furnished apartment on rent in a posh residential locality of South Delhi. Draft an ad under ‘Accommodation Wanted’ in 50 words.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\">Begins with <b>WANTED ON RENT</b></div><div class=\"pt\">2-BHK or 3-BHK, well furnished</div><div class=\"pt\">For a senior bank executive; areas such as Greater Kailash or Saket</div><div class=\"pt\">Rent offered and contact number</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c12-eng-w2-m2",
-    "question": "What essential presentation element is required for both Advertisements and Formal Invitations?",
-    "options": [
-      "A):   Pastel colored sketches",
-      "B):   Enclosing the entire content within a neat rectangular box",
-      "C):   Using rhyming poetry",
-      "D):   Attaching photograph prints"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Both advertisements and invitations must always be neatly enclosed within a rectangular border/box."
-  },
-  {
-    "id": "c12-eng-w2-m3",
-    "question": "Which person/voice must be strictly utilized when drafting a Formal Invitation Card?",
-    "options": [
-      "A):   First person ('I' and 'We')",
-      "B):   Second person ('You')",
-      "C):   Third person ('The Principal, Staff and Students')",
-      "D):   Passive subjunctive voice"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Formal invitations are always drafted in the third person; personal pronouns like 'I' or 'We' are not permitted."
-  },
-  {
-    "id": "c12-eng-w2-m4",
-    "question": "What does the abbreviation 'RSVP' printed on formal invitation cards stand for?",
-    "options": [
-      "A):   Return Soon Very Promptly",
-      "B):   Royal Special Visitor Pass",
-      "C):   Reception Stage Venue Protocol",
-      "D):   Répondez s'il vous plaît (Please reply)"
-    ],
-    "correctAnswer": "d",
-    "explanation": "RSVP is an abbreviation of the French phrase 'Répondez s'il vous plaît', meaning 'Please reply'."
-  },
-  {
-    "id": "c12-eng-w2-m5",
-    "question": "Under which classified advertisement column does a job-seeker advertise their qualifications?",
-    "options": [
-      "A):   SITUATION WANTED",
-      "B):   SITUATION VACANT",
-      "C):   TO-LET",
-      "D):   BUSINESS PROPOSALS"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Job-seekers advertise their services under 'Situation Wanted', while employers use 'Situation Vacant'."
-  },
-  {
-    "id": "c12-eng-w2-m6",
-    "question": "Which of the following elements is strictly excluded from a Formal Reply expressing regret?",
-    "options": [
-      "A):   Thanking the host for the invitation",
-      "B):   Informal salutations like 'Dear Friend' and sign-offs like 'Yours lovingly'",
-      "C):   Reason for inability to attend",
-      "D):   Good wishes for the success of the function"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Formal replies are written in the third person without informal salutations or informal sign-offs."
-  },
-  {
-    "id": "c12-eng-w2-m7",
-    "question": "What style register is appropriate for Classified Advertisements?",
-    "options": [
-      "A):   Elaborate, flowery descriptions with metaphors",
-      "B):   Dialogue exchange between buyer and seller",
-      "C):   Crisp, concise, telegraphic phrases focused on factual details",
-      "D):   Narrative storytelling"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Classified ads demand crisp, telegraphic, economical language to minimize word count and cost."
-  },
-  {
-    "id": "c12-eng-w2-m8",
-    "question": "Where is the 'RSVP' section positioned on a standard formal invitation card?",
-    "options": [
-      "A):   At the very top above the school name",
-      "B):   In the exact center of the page",
-      "C):   Across the top right corner",
-      "D):   On the bottom left corner"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The RSVP section along with contact details is traditionally placed at the bottom left."
-  },
-  {
-    "id": "c12-eng-w2-m9",
-    "question": "What information is essential in a 'To-Let' classified advertisement?",
-    "options": [
-      "A):   Location, accommodation size (BHK), amenities, expected rent, and contact number",
-      "B):   Architectural history of the building",
-      "C):   Political opinions of the neighborhood",
-      "D):   Names of all past tenants"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Crucial points are property type/size, location, fixtures, water/power backup, rent, and contact number."
-  },
-  {
-    "id": "c12-eng-w2-m10",
-    "question": "What is the primary difference between a Formal Invitation and an Informal Invitation?",
-    "options": [
-      "A):   Formal is handwritten while informal is typed",
-      "B):   Formal uses 3rd person and formal layout; informal is written like a personal letter using 1st person",
-      "C):   Informal invitations never specify date and time",
-      "D):   Formal invitations are only sent via email"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Formal invitations use 3rd person objective structure, while informal ones use 1st person personal letter style."
-  },
-  {
-    "id": "c12-eng-w2-m11",
-    "question": "How many marks are allocated to 'Format' in the 4-mark short writing skills marking rubric?",
-    "options": [
-      "A):   2 Marks",
-      "B):   0 Marks",
-      "C):   1 Mark (Box, heading, and structural layout)",
-      "D):   3 Marks"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The 4 marks are allocated as: Format (1 Mark), Content (2 Marks), Expression (1 Mark)."
-  },
-  {
-    "id": "c12-eng-w2-m12",
-    "question": "What heading is used when advertising a second-hand car or household furniture for sale?",
-    "options": [
-      "A):   LOST AND FOUND",
-      "B):   MISSING",
-      "C):   SITUATION VACANT",
-      "D):   FOR SALE"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Items being sold by owners are classified under the heading 'FOR SALE'."
-  },
-  {
-    "id": "c12-eng-w2-m13",
-    "question": "In a formal reply accepting an invitation, what key sentiment must be expressed?",
-    "options": [
-      "A):   Gratitude for the invitation and clear confirmation of acceptance",
-      "B):   Demanding a travel allowance",
-      "C):   Criticizing the choice of venue",
-      "D):   Asking for a guest list"
-    ],
-    "correctAnswer": "a",
-    "explanation": "An acceptance must politely thank the host and confirm attendance with pleasure."
-  },
-  {
-    "id": "c12-eng-w2-m14",
-    "question": "Why should full complete sentences with articles and auxiliary verbs be avoided in classified ads?",
-    "options": [
-      "A):   Because they are grammatically prohibited",
-      "B):   To keep within the 50-word limit and maintain economical telegraphic conciseness",
-      "C):   Because newspapers refuse full sentences",
-      "D):   Because examiners prefer slang"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Telegraphic language conserves words, respects board word limits, and mirrors real newspaper ads."
-  },
-  {
-    "id": "c12-eng-w2-m15",
-    "question": "What should be stated if the price or rent in a classified ad is open to discussion?",
-    "options": [
-      "A):   'Non-negotiable'",
-      "B):   'Free of charge'",
-      "C):   'Price / Rent negotiable'",
-      "D):   'Auction basis'"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The standard phrase 'negotiable' indicates willingness to bargain over price or rent."
-  },
-  {
-    "id": "c12-eng-w2-m16",
-    "question": "What format is adopted when inviting an individual Chief Guest or VIP dignitary?",
-    "options": [
-      "A):   Classified ad column",
-      "B):   A SMS text message",
-      "C):   A newspaper editorial",
-      "D):   A formal official letter format"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Inviting a single VIP or Chief Guest is done via a formal letter format rather than a generic printed card."
-  },
-  {
-    "id": "c12-eng-w2-m17",
-    "question": "Which of the following is a vital requirement in a 'Lost & Found' advertisement?",
-    "options": [
-      "A):   Detailed description of the article, location where lost/found, and a contact phone number",
-      "B):   The market value of the object in dollars",
-      "C):   A warning to police",
-      "D):   The owner's bank account number"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Accurate physical description, time/place of loss, and contact coordinates are essential."
-  },
-  {
-    "id": "c12-eng-w2-m18",
-    "question": "In an informal invitation, what complimentary close is most appropriate?",
-    "options": [
-      "A):   'Yours faithfully'",
-      "B):   'Yours affectionately' or 'Warmly'",
-      "C):   'Yours obediently'",
-      "D):   'Yours truly, Director'"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Informal personal invitations conclude warmly with 'Yours affectionately' or 'With warm regards'."
-  },
-  {
-    "id": "c12-eng-w2-m19",
-    "question": "Can an advertisement contain fictitious contact numbers like '9811XXXXXX' in board exams?",
-    "options": [
-      "A):   No, real personal numbers must be disclosed",
-      "B):   Fictitious emails are banned",
-      "C):   Yes, fictitious numbers are recommended to protect student privacy",
-      "D):   Only landline numbers are allowed"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Exam guidelines encourage using placeholder numbers (e.g., 98XXXXXXXX) to maintain confidentiality."
-  },
-  {
-    "id": "c12-eng-w2-m20",
-    "question": "In the 4-mark rubric, what is assessed under 'Expression'?",
-    "options": [
-      "A):   Handwriting style only",
-      "B):   Number of words written above 100",
-      "C):   Color of ink used",
-      "D):   Grammatical accuracy, appropriate formal register, and cohesive presentation"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Expression assesses grammatical precision, appropriate vocabulary, style register, and overall flow."
-  }
-];
+  "introduction": "Advertisements & Invitations/Replies",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c12-eng-w2-mcq-1",
+      "question": "<div style='text-align: justify;'>What is the mandatory board word limit for Advertisements and Invitations?</div>",
+      "options": [
+        "A):   25 words",
+        "B):   50 words",
+        "C):   100 to 120 words",
+        "D):   150 words"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Both are written in about 50 words.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-2",
+      "question": "<div style='text-align: justify;'>What essential presentation element is required for both Advertisements and Formal Invitations?</div>",
+      "options": [
+        "A):   Coloured pictures beside the words",
+        "B):   A neat box round the whole answer",
+        "C):   Lines of poetry that rhyme well",
+        "D):   Photographs pasted on the sheet"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The box is a part of the format.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-3",
+      "question": "<div style='text-align: justify;'>Which person/voice must be strictly utilized when drafting a Formal Invitation Card?</div>",
+      "options": [
+        "A):   First person",
+        "B):   Third person",
+        "C):   Second person",
+        "D):   Passive subjunctive"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>For example, ‘The Principal, Staff and Students’.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-4",
+      "question": "<div style='text-align: justify;'>What does the abbreviation ‘RSVP’ printed on formal invitation cards stand for?</div>",
+      "options": [
+        "A):   Return Soon Very Promptly (come quickly)",
+        "B):   Répondez s’il vous plaît (please reply)",
+        "C):   Royal Special Visitor Pass (entry card)",
+        "D):   Reception Stage Venue Protocol (rules)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>It is a French expression.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-5",
+      "question": "<div style='text-align: justify;'>Under which classified advertisement column does a job-seeker advertise their qualifications?</div>",
+      "options": [
+        "A):   SITUATION WANTED",
+        "B):   SITUATION VACANT",
+        "C):   TO LET",
+        "D):   BUSINESS PROPOSALS"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The person who needs a job uses this column.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-6",
+      "question": "<div style='text-align: justify;'>Which of the following elements is strictly excluded from a Formal Reply expressing regret?</div>",
+      "options": [
+        "A):   Thanks to the host for the invitation",
+        "B):   ‘Dear Friend’ and ‘Yours lovingly’",
+        "C):   The reason for not being able to attend",
+        "D):   Good wishes for the success of the event"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A formal reply has no salutation or signature.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-7",
+      "question": "<div style='text-align: justify;'>What style register is appropriate for Classified Advertisements?</div>",
+      "options": [
+        "A):   Long descriptions with metaphors",
+        "B):   A talk between buyer and seller",
+        "C):   Short phrases with facts",
+        "D):   A story with a beginning and end"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Every word costs money, so the style is brief.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-8",
+      "question": "<div style='text-align: justify;'>Where is the ‘RSVP’ section positioned on a standard formal invitation card?</div>",
+      "options": [
+        "A):   At the very top of the card",
+        "B):   In the centre of the card",
+        "C):   In the top right corner",
+        "D):   At the bottom on the left"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>RSVP is written on the bottom left side.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-9",
+      "question": "<div style='text-align: justify;'>What information is essential in a ‘To-Let’ classified advertisement?</div>",
+      "options": [
+        "A):   Place, size, facilities, rent and contact number",
+        "B):   The history of the building and its architect",
+        "C):   The political opinions of all the neighbours",
+        "D):   The names of all the tenants of past years"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>These are the facts that a tenant needs.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-10",
+      "question": "<div style='text-align: justify;'>What is the primary difference between a Formal Invitation and an Informal Invitation?</div>",
+      "options": [
+        "A):   A formal one is written by hand; an informal one is always typed out",
+        "B):   A formal one gives the date; an informal one never gives date or time",
+        "C):   A formal one is sent by email; an informal one is sent only by post",
+        "D):   A formal one is in the third person; an informal one is a personal letter"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The person and the layout are different.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-11",
+      "question": "<div style='text-align: justify;'>How many marks are allocated to ‘Format’ in the 4-mark short writing skills marking rubric?</div>",
+      "options": [
+        "A):   No marks",
+        "B):   2 marks",
+        "C):   1 mark",
+        "D):   3 marks"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Format carries 1 mark out of 4.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-12",
+      "question": "<div style='text-align: justify;'>What heading is used when advertising a second-hand car or household furniture for sale?</div>",
+      "options": [
+        "A):   FOR SALE",
+        "B):   LOST AND FOUND",
+        "C):   MISSING",
+        "D):   SITUATION VACANT"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A second-hand car or furniture is advertised under FOR SALE.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-13",
+      "question": "<div style='text-align: justify;'>In a formal reply accepting an invitation, what key sentiment must be expressed?</div>",
+      "options": [
+        "A):   A demand for the cost of travelling to the place",
+        "B):   A complaint about the choice of the venue",
+        "C):   Thanks for the invitation and clear acceptance",
+        "D):   A request for the full list of the other guests"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The host must know that the guest will come.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-14",
+      "question": "<div style='text-align: justify;'>Why should full complete sentences with articles and auxiliary verbs be avoided in classified ads?</div>",
+      "options": [
+        "A):   To keep to 50 words and be brief",
+        "B):   To break the rules of grammar",
+        "C):   To obey a rule of newspapers",
+        "D):   To please examiners with slang"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Phrases give the same facts in fewer words.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-15",
+      "question": "<div style='text-align: justify;'>What should be stated if the price or rent in a classified ad is open to discussion?</div>",
+      "options": [
+        "A):   ‘Price / Rent not to be discussed’",
+        "B):   ‘Free of charge for everyone’",
+        "C):   ‘Sale by public auction only’",
+        "D):   ‘Price / Rent negotiable’"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Negotiable’ means open to discussion.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-16",
+      "question": "<div style='text-align: justify;'>What format is adopted when inviting an individual Chief Guest or VIP dignitary?</div>",
+      "options": [
+        "A):   A classified column",
+        "B):   A text message",
+        "C):   A newspaper editorial",
+        "D):   A formal letter"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A special guest is invited by a letter.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-17",
+      "question": "<div style='text-align: justify;'>Which of the following is a vital requirement in a ‘Lost & Found’ advertisement?</div>",
+      "options": [
+        "A):   The price of the article in the currency of America",
+        "B):   A strong warning to the police of the whole district",
+        "C):   Description of the article, the place and a phone number",
+        "D):   The number of the owner’s account in the local bank"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>These help the finder to return it.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-18",
+      "question": "<div style='text-align: justify;'>In an informal invitation, what complimentary close is most appropriate?</div>",
+      "options": [
+        "A):   ‘Yours faithfully’",
+        "B):   ‘Yours obediently’",
+        "C):   ‘Yours affectionately’",
+        "D):   ‘Yours truly, Director’"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It is a personal letter.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-19",
+      "question": "<div style='text-align: justify;'>Can an advertisement contain fictitious contact numbers like ‘9811XXXXXX’ in board exams?</div>",
+      "options": [
+        "A):   No, a real number must be given",
+        "B):   Yes, but only for an email address",
+        "C):   No, only landline numbers are allowed",
+        "D):   Yes, to protect one’s privacy"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Numbers such as 9811XXXXXX are used.</div>"
+    },
+    {
+      "id": "c12-eng-w2-mcq-20",
+      "question": "<div style='text-align: justify;'>In the 4-mark rubric, what is assessed under ‘Expression’?</div>",
+      "options": [
+        "A):   Grammar, proper style and good order",
+        "B):   Only the beauty of the handwriting",
+        "C):   The number of words above one hundred",
+        "D):   The colour of the ink that is used"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Expression carries 1 mark.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c12-eng-w2-ads",
+      "name": "Ads",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w2-inv",
+      "name": "Invites & Replies",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w2-prac",
+      "name": "Practice",
+      "questions": []
+    }
+  ],
+  "examples": []
+};

@@ -1,736 +1,298 @@
-// Class 12 English - Writing Module 1: Note-Making & Summarizing
-// Theme Color: #FF512F
-// Gold Standard Reference Standard & Full Board Exemplars Suite
+import { ChapterContent } from "../types";
 
-export const c12EngW1HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.75; color: #E2E8F0; max-width: 950px; margin: 0 auto; padding: 12px; font-size: 15.5px;">
-
-  <!-- Quick Blueprint & Marking Scheme Card -->
-  <div style="background: rgba(15, 23, 42, 0.92); border: 1.5px solid #FF512F; border-radius: 12px; padding: 20px; margin-bottom: 25px; box-shadow: 0 4px 22px rgba(255, 81, 47, 0.15);">
-    <h2 class="text-center" style="color: #FF512F; font-size: 20px; font-weight: 800; margin: 0 0 6px 0; display: flex; align-items: center; justify-content: center; gap: 8px;">
-      <span>📝</span> Note-Making &amp; Summarizing &mdash; Master Exam Blueprint
-    </h2>
-    <p class="text-center" style="color: #FFA07A; margin: 0 0 16px 0; font-size: 14.5px; font-weight: 500;">
-      Reading Skills &bull; Section A &bull; Total 8 Marks Comprehensive Strategy
-    </p>
-
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; font-size: 14px; color: #CBD5E1;">
-      <div style="background: rgba(255, 81, 47, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #FF512F;">
-        <b style="color: #FF512F; font-size: 15px;">Total Marks: 8 Marks</b><br/>
-        Notes: 5 Marks | Summary: 3 Marks
-      </div>
-      <div style="background: rgba(255, 81, 47, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #FF512F;">
-        <b style="color: #FF512F; font-size: 15px;">Title: 1 Mark</b><br/>
-        Captivating, relevant, centered at the top
-      </div>
-      <div style="background: rgba(255, 81, 47, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #FF512F;">
-        <b style="color: #FF512F; font-size: 15px;">Numbering &amp; Indenting: 1 Mark</b><br/>
-        Logical decimal hierarchy (1., 1.1, 1.2)
-      </div>
-      <div style="background: rgba(255, 81, 47, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #FF512F;">
-        <b style="color: #FF512F; font-size: 15px;">Key to Abbreviations: 1 Mark</b><br/>
-        Min. 4&ndash;6 standard symbols in a box
-      </div>
-      <div style="background: rgba(255, 81, 47, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #FF512F;">
-        <b style="color: #FF512F; font-size: 15px;">Notes Content: 2 Marks</b><br/>
-        Phrases and keywords only; NO full sentences
-      </div>
-      <div style="background: rgba(255, 81, 47, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #FF512F;">
-        <b style="color: #FF512F; font-size: 15px;">Summary: 3 Marks</b><br/>
-        Content: 2M | Expression: 1M (Strict ~50 words)
-      </div>
-    </div>
-  </div>
-
-  <!-- Section 1: The Golden Mechanics of Note-Making -->
-  <h2 style="color: #FF512F; font-size: 20px; font-weight: 800; border-bottom: 2px solid #FF512F; padding-bottom: 6px; margin: 30px 0 16px 0;">
-    1. The Golden Mechanics of Note-Making
-  </h2>
-  <p>
-    Note-making is an indispensable cognitive skill designed to extract, condense, and organize essential data from complex textual passages into a compact, logically structured format. It trains the human mind to filter out verbal padding and isolate primary principles, underlying mechanisms, and supporting evidence.
-  </p>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin: 18px 0;">
-    <div style="background: rgba(255, 81, 47, 0.06); border-left: 4px solid #FF512F; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #FF512F; font-size: 16px;">(i) Strict Prohibition of Full Sentences:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">
-        Notes must strictly consist of brief phrases, keywords, and fragmented clauses. <b>Never write subject-verb-predicate complete sentences.</b> If an examiner detects full grammatically complete sentences in your notes, marks under &lsquo;Content&rsquo; and &lsquo;Format&rsquo; are severely docked. Eliminate auxiliary verbs, articles (a, an, the), and filler conjunctions.
-      </p>
-    </div>
-
-    <div style="background: rgba(255, 81, 47, 0.06); border-left: 4px solid #FF512F; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #FF512F; font-size: 16px;">(ii) Logical Indentation &amp; Numbering Hierarchy:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">
-        Visual indentation must clearly establish subordinate relationships between ideas. A main topic sits flush against the left boundary, while sub-points are indented inward by 4&ndash;5 character spaces. Sub-sub points are indented even deeper. The decimal system (1., 1.1, 1.2, 1.2.1) is universally preferred by board evaluators.
-      </p>
-    </div>
-
-    <div style="background: rgba(255, 81, 47, 0.06); border-left: 4px solid #FF512F; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #FF512F; font-size: 16px;">(iii) Mandatory Key to Abbreviations (Inside a Box):</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">
-        You must employ a minimum of 4 to 6 abbreviations, contractions, and mathematical/graphical symbols across your notes. At the end of the notes, you must draw a distinct rectangular box titled <b>&lsquo;Key to Abbreviations&rsquo;</b> listing every abbreviation alongside its complete expansion. Missing this box guarantees a loss of 1 full mark.
-      </p>
-    </div>
-
-    <div style="background: rgba(255, 81, 47, 0.06); border-left: 4px solid #FF512F; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #FF512F; font-size: 16px;">(iv) Title Precision &amp; Chunking:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">
-        Always read the first and last paragraphs carefully to extract the central theme for your Title. Divide the passage into 3 to 4 logical thematic chunks. Each chunk receives a crisp Main Heading (3&ndash;5 words), followed by 2 to 4 informative sub-points.
-      </p>
-    </div>
-  </div>
-
-  <!-- Section 2: Universal Architecture Templates -->
-  <h2 style="color: #FF512F; font-size: 20px; font-weight: 800; border-bottom: 2px solid #FF512F; padding-bottom: 6px; margin: 35px 0 16px 0;">
-    2. Universal Structural Architecture Templates
-  </h2>
-
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin: 18px 0;">
-    <!-- Decimal System -->
-    <div style="background: #111B27; border: 1.5px solid #FF512F; border-radius: 10px; padding: 18px; font-family: 'Courier New', Courier, monospace; font-size: 13.5px; line-height: 1.6;">
-      <div style="color: #FF512F; font-weight: bold; font-size: 15px; margin-bottom: 8px; text-align: center;">
-        STANDARD DECIMAL SYSTEM (RECOMMENDED)
-      </div>
-      <div style="text-align: center; color: #FFD54F; font-weight: bold; margin-bottom: 12px;">
-        [TITLE: SUITABLE CENTRAL HEADING]
-      </div>
-      <b>1. First Main Heading</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.1 First sub-point with abbrev.<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.2 Second sub-point (factual data)<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.1 Sub-sub point (cause/detail)<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.3 Third sub-point<br/><br/>
-      <b>2. Second Main Heading</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.1 Primary driving factor (&amp;, &rarr;)<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.2 Secondary manifestation<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.3 Observed statistical trend (% / &uarr;)<br/><br/>
-      <b>3. Third Main Heading</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.1 Proposed remediation protocol<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.2 Community &amp; govt. action<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.3 Long-term projection
-    </div>
-
-    <!-- Alphanumeric System -->
-    <div style="background: #111B27; border: 1.5px dashed rgba(255, 81, 47, 0.6); border-radius: 10px; padding: 18px; font-family: 'Courier New', Courier, monospace; font-size: 13.5px; line-height: 1.6;">
-      <div style="color: #FFA07A; font-weight: bold; font-size: 15px; margin-bottom: 8px; text-align: center;">
-        ALPHANUMERIC SYSTEM (ALTERNATIVE)
-      </div>
-      <div style="text-align: center; color: #FFD54F; font-weight: bold; margin-bottom: 12px;">
-        [TITLE: SUITABLE CENTRAL HEADING]
-      </div>
-      <b>I. First Main Heading</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;A. Key characteristic trait<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;B. Underlying biological/social base<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i. Intrinsic mechanism<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;C. Associated outcome<br/><br/>
-      <b>II. Second Main Heading</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;A. Empirical consequences noted<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;B. Economic &amp; behavioral impacts<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;C. Vulnerable demographic groups<br/><br/>
-      <b>III. Third Main Heading</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;A. Preventative guidelines<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;B. Structural legislative policy<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;C. Future roadmap
-    </div>
-  </div>
-
-  <!-- Section 3: Master Abbreviation & Symbols Table -->
-  <h2 style="color: #FF512F; font-size: 20px; font-weight: 800; border-bottom: 2px solid #FF512F; padding-bottom: 6px; margin: 35px 0 16px 0;">
-    3. Master Abbreviations &amp; Symbols Reference Matrix
-  </h2>
-  <p>
-    Abbreviations must be genuine, readily recognizable contractions or universally acknowledged symbols. Never truncate words so radically that they turn into unintelligible gibberish.
-  </p>
-
-  <div style="overflow-x: auto; margin: 18px 0;">
-    <table style="width: 100%; border-collapse: collapse; background: rgba(0,0,0,0.35); font-size: 14.5px;">
-      <thead>
-        <tr style="background: rgba(255, 81, 47, 0.2); color: #FF512F;">
-          <th style="border: 1px solid rgba(255, 81, 47, 0.4); padding: 10px; text-align: left;">Category</th>
-          <th style="border: 1px solid rgba(255, 81, 47, 0.4); padding: 10px; text-align: left;">Method / Rule</th>
-          <th style="border: 1px solid rgba(255, 81, 47, 0.4); padding: 10px; text-align: left;">Approved Exam Examples</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px; font-weight: bold; color: #FFA07A;">Contraction</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">First few and last letters of word</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">govt. (government), dept. (department), devpt. (development), mfg. (manufacturing)</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px; font-weight: bold; color: #FFA07A;">Truncation</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">First 3 to 4 letters with period</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">info. (information), educ. (education), pop. (population), max. (maximum), min. (minimum)</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px; font-weight: bold; color: #FFA07A;">Acronyms</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">Capitalized first letters of compound terms</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">UNESCO, WHO, AI, NEP, NCERT, NASA, GDP, GHG (greenhouse gases)</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px; font-weight: bold; color: #FFA07A;">Universal Symbols</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">Mathematical &amp; directional shorthand</td>
-          <td style="border: 1px solid rgba(255,255,255,0.1); padding: 9px;">&amp; (and), % (percentage), &rarr; (leads to / causes), &uarr; (increases / rises), &darr; (decreases / falls), = (equals / stands for)</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- Section 4: The Art of Summarizing -->
-  <h2 style="color: #FF512F; font-size: 20px; font-weight: 800; border-bottom: 2px solid #FF512F; padding-bottom: 6px; margin: 35px 0 16px 0;">
-    4. The Art of Summarizing (The Strict 50-Word Rule)
-  </h2>
-  <p>
-    The Summary is an elegant, highly synthesized distillation of the passage constructed <b>exclusively from your prepared notes</b>. It carries 3 marks (Content: 2 Marks, Expression: 1 Mark).
-  </p>
-
-  <div style="background: rgba(15, 23, 42, 0.85); border-left: 4px solid #FF512F; border-radius: 6px; padding: 14px 18px; margin: 18px 0;">
-    <h4 style="color: #FF512F; margin: 0 0 8px 0; font-size: 16px;">The 4 Cardinal Rules of Summary Writing:</h4>
-    <ul style="margin: 0; padding-left: 20px; color: #CBD5E1; line-height: 1.75;">
-      <li><b style="color: #FF512F;">Never Refer Back to the Original Passage:</b> Do not look at the passage when drafting your summary. Look only at your notes. Combine your main headings and sub-points into connected sentences.</li>
-      <li><b style="color: #FF512F;">Zero Abbreviations in Summary:</b> While notes strictly require abbreviations, the summary must be written in grammatically flawless, complete formal English sentences.</li>
-      <li><b style="color: #FF512F;">Single Unified Paragraph:</b> Never split the summary into bullet points or multiple paragraphs. Write exactly one dense, continuous prose paragraph.</li>
-      <li><b style="color: #FF512F;">Strict Word Limit (~50 Words):</b> The ideal length is 45 to 55 words. Breaching 60 words risks penalties under the board rubric for expression.</li>
-    </ul>
-  </div>
-
-  <!-- Section 5: Common Pitfalls Box -->
-  <div style="background: rgba(255, 82, 82, 0.08); border-left: 4px solid #FF5252; padding: 16px; border-radius: 6px; margin: 30px 0;">
-    <h3 style="color: #FF5252; margin: 0 0 8px 0; font-size: 17px; font-weight: bold;">⚠️ Critical Board Exam Pitfalls &amp; Penalties:</h3>
-    <ul style="margin: 0; padding-left: 20px; color: #FFFFFF; font-size: 14.5px; line-height: 1.7;">
-      <li><b>Forgetting to Box the Key to Abbreviations:</b> Evaluators strictly look for the enclosed box. Drawing the box takes 10 seconds; omitting it loses 1 full mark.</li>
-      <li><b>Writing Vague, One-Word Headings:</b> Headings like <i>"Introduction"</i>, <i>"Information"</i>, or <i>"Conclusion"</i> are too generic and receive zero marks. Use descriptive topic phrases like <i>"Causes of Glacial Retreat"</i> or <i>"Cognitive Hazards of Screen Addiction"</i>.</li>
-      <li><b>Copying Whole Sentences into Notes:</b> If your notes contain sentences ending with full stops and verbs like <i>"is"</i>, <i>"was"</i>, or <i>"have been"</i>, you lose marks immediately.</li>
-      <li><b>Using Slang / SMS Shorthand:</b> Never write chat abbreviations like <i>"u"</i>, <i>"plz"</i>, <i>"thx"</i>, or <i>"bcoz"</i>. Use standardized academic contractions only.</li>
-    </ul>
-  </div>
-
-</div>
-`;
-
-export const c12EngW1HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.75; color: #E2E8F0; max-width: 950px; margin: 0 auto; padding: 12px; font-size: 15.5px;">
-
-  <div style="background: rgba(255, 81, 47, 0.06); border: 1.5px solid #FF512F; border-radius: 12px; padding: 18px; margin-bottom: 25px; text-align: center;">
-    <h2 style="color: #FF512F; margin: 0 0 6px 0; font-size: 20px; font-weight: bold;">📚 High-Scoring Board Exemplars &amp; Model Notes</h2>
-    <p style="color: #FFA07A; margin: 0; font-size: 14.5px;">5 Comprehensive Board Solved Passages (Notes + Key Box + 50-Word Summary) + Practice Bank</p>
-  </div>
-
-  <!-- EXEMPLAR 1 -->
-  <div style="margin: 25px 0;">
-    <h3 style="color: #FF512F; margin-bottom: 8px;">Exemplar 1: Global Freshwater Crisis &amp; Glacial Depletion</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 12px;">
-      <b>Passage Context:</b> Anthropogenic carbon emissions and industrial urbanization have accelerated polar and Himalayan glacial retreat, depleting global freshwater reservoirs and threatening food security for over two billion people worldwide.
-    </p>
-
-    <div style="background: #111B27; border: 1.5px solid #FF512F; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-family: 'Courier New', Courier, monospace; font-size: 14px;">
-      <div style="text-align: center; font-weight: 800; font-size: 16px; color: #FFD54F; margin-bottom: 12px;">
-        Title: Global Freshwater Crisis &amp; Glacial Depletion
-      </div>
-      <b>1. Primary Drivers of Water Scarcity</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.1 Indiscrim. indust. urbanization &amp; effluent dumping<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.2 Rampant GHG emissions &rarr; global temp. rise (&uarr; 1.5&deg;C)<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.3 Over-extraction of underground aquifers<br/><br/>
-
-      <b>2. Glacial Retreat &amp; Planetary Consequences</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.1 Accelerated melting of polar ice sheets<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.2 Depletion of perennial river basins (Ganges, Indus, Mekong)<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.3 Disruption of agr. irrigation cycles &rarr; food insecurity<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.4 Rising sea levels inundating coastal ecosystems<br/><br/>
-
-      <b>3. Strategic Remediation Protocols</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.1 Mandatory rainwater harvesting in urban zones<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.2 Rapid transition to clean renew. energy sources<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.3 Strict govt. environmental norms &amp; effluent audits<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.4 Community water stewardship &amp; drip irrigation<br/><br/>
-
-      <div style="border: 1.5px solid #FF512F; border-radius: 6px; padding: 10px; margin-top: 10px; background: rgba(15, 23, 42, 0.85);">
-        <b style="color: #FF512F;">Key to Abbreviations:</b><br/>
-        &bull; indiscrim. = indiscriminate &nbsp;&bull; indust. = industrial<br/>
-        &bull; GHG = greenhouse gases &nbsp;&nbsp;&nbsp;&nbsp;&bull; temp. = temperature<br/>
-        &bull; &uarr; = rising / exceeding &nbsp;&nbsp;&nbsp;&bull; agr. = agricultural<br/>
-        &bull; renew. = renewable &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull; govt. = government<br/>
-        &bull; &rarr; = leads to &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull; &amp; = and
-      </div>
-    </div>
-
-    <div style="background: rgba(255, 81, 47, 0.08); border-left: 4px solid #FF512F; padding: 12px 16px; border-radius: 6px; margin-top: 14px;">
-      <b style="color: #FF512F; font-size: 15px;">Summary (Strictly 50 Words):</b><br/>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF; font-size: 14.5px; line-height: 1.65;">
-        Rampant industrial urbanization and rising greenhouse gas emissions are accelerating polar glacial retreat and depleting vital subterranean aquifers. This freshwater crisis disrupts river basins and agricultural food production worldwide. Averting planetary catastrophe requires widespread urban rainwater harvesting, transitioning to renewable energy, enforcing stringent government effluent laws, and adopting modern drip irrigation.
-      </p>
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 2 -->
-  <div style="margin: 30px 0;">
-    <h3 style="color: #FF512F; margin-bottom: 8px;">Exemplar 2: Digital Screen Addiction &amp; Adolescent Cognitive Distraction</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 12px;">
-      <b>Passage Context:</b> Pervasive smartphone usage, continuous notification pings, and algorithmic social media feeds cause profound cognitive fragmentation, attention span erosion, and adolescent anxiety disorders.
-    </p>
-
-    <div style="background: #111B27; border: 1.5px solid #FF512F; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-family: 'Courier New', Courier, monospace; font-size: 14px;">
-      <div style="text-align: center; font-weight: 800; font-size: 16px; color: #FFD54F; margin-bottom: 12px;">
-        Title: Digital Screen Addiction &amp; Cognitive Fragmentation
-      </div>
-      <b>1. Causes of Compulsive Smartphone Dependency</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.1 Algorithmic social media dopamine feedback loops<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.2 Continuous digital notifs. &amp; FOMO psychological pressure<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.3 Unsupervised teenage device access &amp; screen immersion<br/><br/>
-
-      <b>2. Neuro-Cognitive &amp; Psychological Fallouts</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.1 Severe attentn. span erosion (&darr; to 8 seconds)<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.2 Impaired deep reading comprehension &amp; memory retentn.<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.3 Disrupted sleep cycles caused by blue-light emission<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.4 Spiking adolescent anxiety, depression &amp; social isolation<br/><br/>
-
-      <b>3. Restorative Interventions &amp; Digital Hygiene</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.1 Scheduled digital detox weekends &amp; screen-free zones<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.2 Cultivating focused offline book-reading habits<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.3 Engaging in outdoor sports &amp; face-to-face social bonds<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.4 Parental modeling of disciplined technology habits<br/><br/>
-
-      <div style="border: 1.5px solid #FF512F; border-radius: 6px; padding: 10px; margin-top: 10px; background: rgba(15, 23, 42, 0.85);">
-        <b style="color: #FF512F;">Key to Abbreviations:</b><br/>
-        &bull; notifs. = notifications &nbsp;&bull; FOMO = fear of missing out<br/>
-        &bull; attentn. = attention &nbsp;&nbsp;&bull; &darr; = reduced / diminished<br/>
-        &bull; retentn. = retention &nbsp;&nbsp;&bull; &amp; = and<br/>
-        &bull; tech. = technology
-      </div>
-    </div>
-
-    <div style="background: rgba(255, 81, 47, 0.08); border-left: 4px solid #FF512F; padding: 12px 16px; border-radius: 6px; margin-top: 14px;">
-      <b style="color: #FF512F; font-size: 15px;">Summary (Strictly 50 Words):</b><br/>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF; font-size: 14.5px; line-height: 1.65;">
-        Algorithmic social media feeds and incessant notifications trigger acute smartphone dependency among adolescents. This digital immersion drastically reduces attention spans, impedes memory retention, disrupts sleep rhythms, and fuels psychological distress. Reclaiming cognitive well-being necessitates structured digital detoxes, reviving offline reading routines, actively participating in physical sports, and fostering genuine personal interactions.
-      </p>
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 3 -->
-  <div style="margin: 30px 0;">
-    <h3 style="color: #FF512F; margin-bottom: 8px;">Exemplar 3: Artificial Intelligence in Modern Healthcare Diagnostics</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 12px;">
-      <b>Passage Context:</b> Advanced machine learning algorithms and neural networks are transforming radiological diagnostics, genomics, and personalized drug discovery while raising ethical dilemmas regarding patient data privacy.
-    </p>
-
-    <div style="background: #111B27; border: 1.5px solid #FF512F; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-family: 'Courier New', Courier, monospace; font-size: 14px;">
-      <div style="text-align: center; font-weight: 800; font-size: 16px; color: #FFD54F; margin-bottom: 12px;">
-        Title: Artificial Intelligence in Clinical Healthcare &amp; Diagnostics
-      </div>
-      <b>1. Diagnostic Breakthroughs via AI Integration</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.1 Deep-learning scans detecting early-stage malignancies<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.2 Real-time automated ECG &amp; radiological image analysis<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.3 Genomic sequencing &amp; personalized oncology therapies<br/><br/>
-
-      <b>2. Operational &amp; Clinical Benefits</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.1 Dramatic reduction in diagnostic error rates (&darr; by 40%)<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.2 Faster drug discov. &amp; protein-folding simulations<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.3 Telemedicine access for remote &amp; rural populations<br/><br/>
-
-      <b>3. Critical Ethical &amp; Regulatory Challenges</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.1 Vulnerability of confidential patient electronic health data<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.2 Algorithmic bias resulting from non-representative datasets<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.3 Legal liability dilemmas in autonomous clinical decisions<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.4 Need for rigorous internat. regulatory frameworks<br/><br/>
-
-      <div style="border: 1.5px solid #FF512F; border-radius: 6px; padding: 10px; margin-top: 10px; background: rgba(15, 23, 42, 0.85);">
-        <b style="color: #FF512F;">Key to Abbreviations:</b><br/>
-        &bull; AI = Artificial Intelligence &bull; ECG = electrocardiogram<br/>
-        &bull; discov. = discovery &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull; &darr; = reduced / decreased<br/>
-        &bull; internat. = international &nbsp;&nbsp;&bull; &amp; = and
-      </div>
-    </div>
-
-    <div style="background: rgba(255, 81, 47, 0.08); border-left: 4px solid #FF512F; padding: 12px 16px; border-radius: 6px; margin-top: 14px;">
-      <b style="color: #FF512F; font-size: 15px;">Summary (Strictly 50 Words):</b><br/>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF; font-size: 14.5px; line-height: 1.65;">
-        Artificial intelligence is revolutionizing healthcare diagnostics by detecting early malignancies, analyzing complex medical scans, and accelerating personalized genomic therapies. While significantly slashing clinical error rates and expanding remote healthcare accessibility, AI deployment presents serious ethical hurdles regarding data privacy and algorithmic bias. Safeguarding patient welfare requires robust international regulatory oversight and accountability.
-      </p>
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 4 -->
-  <div style="margin: 30px 0;">
-    <h3 style="color: #FF512F; margin-bottom: 8px;">Exemplar 4: Traditional Ayurveda &amp; The Holistic Health Revolution</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 12px;">
-      <b>Passage Context:</b> Ancient Indian Ayurveda, focusing on Tridosha equilibrium, natural botanical remedies, and preventive wellness, is witnessing a massive scientific resurgence across global healthcare systems.
-    </p>
-
-    <div style="background: #111B27; border: 1.5px solid #FF512F; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-family: 'Courier New', Courier, monospace; font-size: 14px;">
-      <div style="text-align: center; font-weight: 800; font-size: 16px; color: #FFD54F; margin-bottom: 12px;">
-        Title: Ayurveda &amp; The Global Holistic Health Resurgence
-      </div>
-      <b>1. Core Philosophical Foundations</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.1 Harmonization of body, mind &amp; spirit<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.2 Tridosha equilibrium (Vata, Pitta, Kapha)<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.3 Preventive lifestyle wellness over reactive cure<br/><br/>
-
-      <b>2. Therapeutic Potency of Indigenous Herbs</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.1 Tulsi: adaptogenic immunity booster &amp; respiratory tonic<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.2 Neem: natural antibacterial &amp; blood-purifying agent<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.3 Turmeric: anti-inflamm. curcumin properties<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.4 Ashwagandha: neuro-protective &amp; stress-reducing herb<br/><br/>
-
-      <b>3. Scientific Validation &amp; Worldwide Integration</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.1 Clinical trials validating botanical pharmacology<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.2 Booming internat. market for organic herbal remedies<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.3 Synergistic blend of traditional wisdom &amp; modern medicine<br/><br/>
-
-      <div style="border: 1.5px solid #FF512F; border-radius: 6px; padding: 10px; margin-top: 10px; background: rgba(15, 23, 42, 0.85);">
-        <b style="color: #FF512F;">Key to Abbreviations:</b><br/>
-        &bull; anti-inflamm. = anti-inflammatory<br/>
-        &bull; internat. = international &bull; &amp; = and<br/>
-        &bull; scientif. = scientific &nbsp;&nbsp;&bull; herbs = herbal extracts
-      </div>
-    </div>
-
-    <div style="background: rgba(255, 81, 47, 0.08); border-left: 4px solid #FF512F; padding: 12px 16px; border-radius: 6px; margin-top: 14px;">
-      <b style="color: #FF512F; font-size: 15px;">Summary (Strictly 50 Words):</b><br/>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF; font-size: 14.5px; line-height: 1.65;">
-        Ayurveda prioritizes holistic mental and physical equilibrium through balanced lifestyle practices and constitutional harmony. Potent indigenous herbs like Tulsi, Neem, Turmeric, and Ashwagandha offer proven anti-inflammatory and stress-alleviating therapeutics without adverse side effects. Supported by modern pharmacological validation, Ayurvedic medicine is gaining worldwide acceptance as an indispensable complement to conventional preventive healthcare.
-      </p>
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 5 -->
-  <div style="margin: 30px 0;">
-    <h3 style="color: #FF512F; margin-bottom: 8px;">Exemplar 5: Preserving Endangered Indigenous Languages &amp; Tribal Lore</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 12px;">
-      <b>Passage Context:</b> Globalization and linguistic homogenization threaten thousands of indigenous oral languages, erasing irreplaceable ecological knowledge, folklore, and cultural biodiversity.
-    </p>
-
-    <div style="background: #111B27; border: 1.5px solid #FF512F; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-family: 'Courier New', Courier, monospace; font-size: 14px;">
-      <div style="text-align: center; font-weight: 800; font-size: 16px; color: #FFD54F; margin-bottom: 12px;">
-        Title: Preserving Endangered Indigenous Languages &amp; Oral Lore
-      </div>
-      <b>1. Crisis of Vanishing Indigenous Tongues</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.1 Extinction of an indigenous dialect every 14 days<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.2 Dominance of global commercial languages in schooling<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;1.3 Youth migration to urban centers &rarr; linguistic erosion<br/><br/>
-
-      <b>2. Irreplaceable Value of Tribal Knowledge</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.1 Unwritten botanical &amp; pharmacolog. biodiversity records<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.2 Rich oral folklore, ancestral mythologies &amp; proverbs<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;2.3 Unique cultural worldviews &amp; sustainable ecological practices<br/><br/>
-
-      <b>3. Conservation &amp; Revitalization Strategies</b><br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.1 Digital audio-visual archiving of tribal storytellers<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.2 Mother-tongue bilingual instruction in primary schools<br/>
-      &nbsp;&nbsp;&nbsp;&nbsp;3.3 Community cultural centers &amp; institutional grants<br/><br/>
-
-      <div style="border: 1.5px solid #FF512F; border-radius: 6px; padding: 10px; margin-top: 10px; background: rgba(15, 23, 42, 0.85);">
-        <b style="color: #FF512F;">Key to Abbreviations:</b><br/>
-        &bull; dialect = dialectal speech &bull; pharmacolog. = pharmacological<br/>
-        &bull; &rarr; = causes / leads to &nbsp;&bull; &amp; = and<br/>
-        &bull; doc. = documentation &nbsp;&nbsp;&nbsp;&bull; educ. = educational
-      </div>
-    </div>
-
-    <div style="background: rgba(255, 81, 47, 0.08); border-left: 4px solid #FF512F; padding: 12px 16px; border-radius: 6px; margin-top: 14px;">
-      <b style="color: #FF512F; font-size: 15px;">Summary (Strictly 50 Words):</b><br/>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF; font-size: 14.5px; line-height: 1.65;">
-        Rapid globalization and urban migration are accelerating the extinction of vulnerable indigenous languages. Their disappearance obliterates priceless oral folklores, traditional ecological wisdom, and botanical remedies preserved over centuries. Reversing this cultural loss requires comprehensive digital audio-visual documentation of tribal elders, community-led cultural revival, and integrating native languages into early childhood primary education.
-      </p>
-    </div>
-  </div>
-
-  <!-- PART B: BOARD EXAM PRACTICE BANK -->
-  <h2 style="color: #FF512F; font-size: 20px; font-weight: 800; border-bottom: 2px solid #FF512F; padding-bottom: 6px; margin: 35px 0 16px 0;">
-    Part B: Board Exam Practice Bank with Examiner Keys
-  </h2>
-
-  <div style="display: flex; flex-direction: column; gap: 18px; margin: 18px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FF512F; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #FF512F; font-size: 16px;">Practice Passage 1 (Renewable Solar Energy Revolution):</b>
-      <p style="margin: 6px 0; color: #FFFFFF;">
-        Read a 400-word passage detailing the international shift from fossil fuels to photovoltaic solar energy, decentralized rooftop micro-grids, battery storage bottlenecks, and governmental subsidies in developing countries. Prepare notes using abbreviations and draft a 50-word summary.
-      </p>
-      <span style="color: #FFA07A; font-size: 14px;">
-        <b>Examiner Evaluation Key:</b> Look for clear headings: (1) Impetus for Solar Transition, (2) Technological &amp; Storage Innovations, (3) Policy Incentives &amp; Economic Hurdles. Mandatory abbreviations: PV (photovoltaic), renew. (renewable), GW (gigawatt), batt. (battery), govt. (government).
-      </span>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FF512F; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #FF512F; font-size: 16px;">Practice Passage 2 (The Psychology of Procrastination &amp; Time Management):</b>
-      <p style="margin: 6px 0; color: #FFFFFF;">
-        Read a passage on the emotional root causes of chronic academic procrastination, fear of failure, the Pomodoro technique, and structured micro-deadlines for competitive exam aspirants. Prepare notes with indentation and write a concise summary.
-      </p>
-      <span style="color: #FFA07A; font-size: 14px;">
-        <b>Examiner Evaluation Key:</b> Notes must clearly avoid full sentences. Headings: (1) Psychological Triggers, (2) Detrimental Cognitive Effects, (3) Tactical Anti-Procrastination Methods. Abbreviations: psych. (psychological), acad. (academic), tech. (technique), min. (minutes).
-      </span>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #FF512F; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #FF512F; font-size: 16px;">Practice Passage 3 (Urban Micro-Forests &amp; The Miyawaki Method):</b>
-      <p style="margin: 6px 0; color: #FFFFFF;">
-        Read a passage explaining the Miyawaki method of dense native urban afforestation, multi-layered biodiversity restoration, heat island mitigation, and carbon sequestration in congested modern metropolises. Prepare notes and a summary.
-      </p>
-      <span style="color: #FFA07A; font-size: 14px;">
-        <b>Examiner Evaluation Key:</b> Headings: (1) Miyawaki Afforestation Principles, (2) Environmental &amp; Climate Benefits, (3) Scalability in Urban Governance. Abbreviations: nat. (native), co2 (carbon dioxide), bio. (biodiversity), devpt. (development).
-      </span>
-    </div>
-  </div>
-
-</div>
-`;
-
-export const c12EngW1Mcqs = [
-  {
-    "id": "c12-eng-w1-m1",
-    "question": "What is the total board marks weightage assigned to the Note-Making & Summarizing question?",
-    "options": [
-      "A):   8 Marks (Notes 5 Marks + Summary 3 Marks)",
-      "B):   5 Marks total",
-      "C):   10 Marks total",
-      "D):   12 Marks total"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Under CBSE and JKBOSE guidelines, Note-Making carries 5 marks and Summarizing carries 3 marks, totaling 8 marks."
+export const c12EngW1: ChapterContent = {
+  "id": "c12-eng-w1",
+  "number": 1,
+  "title": "Note-Making & Summarizing",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 81, 47, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF512F; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF512F; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC9BD; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC9BD; font-weight: 700; }\n  .hl { color: #FF512F; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF512F; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF512F; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 81, 47, 0.10); border: 1.5px dashed #FF512F; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF512F; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 81, 47, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 81, 47, 0.18); border: 1px solid #FF512F; color: #FFC9BD; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 81, 47, 0.2); color: #FFC9BD; }\n  .q-card .q-text, .q-card .sub-q { color: #FF512F !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 81, 47, 0.35) !important; } .q-card .q-title { color: #FF512F !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC9BD !important; } .q-card .sol-box { border-left-color: #FF512F !important; } .q-card .ext { background: rgba(255, 81, 47, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Section</td><td>Reading Skills</td></tr><tr><td style=\"white-space:nowrap\">Marks</td><td>8</td></tr><tr><td style=\"white-space:nowrap\">Part (a)</td><td>Notes with title and key: 5 marks</td></tr><tr><td style=\"white-space:nowrap\">Part (b)</td><td>Summary: 3 marks</td></tr><tr><td style=\"white-space:nowrap\">Summary length</td><td>About 50 words</td></tr><tr><td style=\"white-space:nowrap\">Abbreviations</td><td>At least 4 to 6</td></tr><tr><td style=\"white-space:nowrap\">Golden rule</td><td>No full sentences in notes; full sentences in the summary</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Marking Scheme</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th>Part</th><th>Marks and what is expected</th></tr><tr><td>Title</td><td>1 mark: suitable, at the top centre</td></tr><tr><td>Numbering and indenting</td><td>1 mark: 1, 1.1, 1.2 in clear order</td></tr><tr><td>Key to abbreviations</td><td>1 mark: 4 to 6 short forms in a box</td></tr><tr><td>Notes</td><td>2 marks: phrases and key words only</td></tr><tr><td>Summary</td><td>3 marks: content 2, expression 1</td></tr></table></div><div class=\"rev\" style=\"text-align:left!important\"><b>Total: 8 marks.</b></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. What is Note-Making?</div><div class=\"sol-step\"><div class=\"rev\">Note-making is the skill of picking out the <b>important points</b> of a long passage and writing them in a <b>short, well-arranged form</b>. We leave out what is not necessary and keep the main ideas, reasons and facts.</div><div class=\"rev\">A student who can make good notes can also <b>understand, remember and revise</b> better. The skill is useful in college and in office work too.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. Rules of Good Notes</div><div class=\"sol-step\"><div class=\"sec\">(i) No full sentences</div><div class=\"rev\">Write only <b>phrases and key words</b>. Leave out helping verbs (<i>is, are, was, have been</i>), articles (<i>a, an, the</i>) and joining words. Full sentences lose marks for both content and format.</div><div class=\"sec\">(ii) Numbering and indentation</div><div class=\"rev\">The main heading begins at the left margin. Sub-points are moved <b>4 to 5 letters inside</b>, and sub-sub-points still further. This shows which point belongs to which. The <b>decimal system</b> (1, 1.1, 1.2, 1.2.1) is the most common.</div><div class=\"sec\">(iii) Key to abbreviations</div><div class=\"rev\">Use at least <b>4 to 6</b> short forms and symbols. At the end draw a <b>box</b> with the heading ‘Key to Abbreviations’ and give the full form of each. Every short form in the key must be used in the notes.</div><div class=\"sec\">(iv) Title and headings</div><div class=\"rev\">Read the <b>first and last paragraphs</b> carefully to find the central idea for the title. Divide the passage into <b>3 or 4 parts</b>. Give each part a heading of <b>3 to 5 words</b> with 2 to 4 sub-points.</div><div class=\"sec\">(v) Clear headings</div><div class=\"rev\">Do not write headings like ‘Introduction’ or ‘Conclusion’. They say nothing. Write ‘Causes of Glacial Retreat’ or ‘Dangers of Screen Addiction’.</div><div class=\"tbl-wrap\"><table class=\"dt\"><colgroup><col style=\"width:56%%\"><col style=\"width:44%%\"></colgroup><tr><th>Sentence in the passage (wrong in notes)</th><th>Note (right)</th></tr><tr><td>The government has made strict laws to save the environment.</td><td>Strict govt. laws for envt.</td></tr><tr><td>Sea levels are rising and so many coastal areas may be flooded.</td><td>↑ sea levels → coastal floods</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Two Layouts</div><div class=\"sol-step\"><div class=\"sec\">Decimal system (recommended)</div><div style=\"border:1.5px solid rgba(255, 81, 47,0.4);border-radius:8px;padding:10px 12px\"><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">TITLE</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">1. First main heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.1 First sub-point with abbrev.</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.2 Second sub-point (fact)</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:66px;text-indent:-34px\">1.2.1 Sub-sub-point (cause or detail)</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.3 Third sub-point</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">2. Second main heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.1 Main cause (&amp;, →)</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.2 Second result</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.3 Trend in figures (%, ↑)</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">3. Third main heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.1 Suggested solution</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.2 Community &amp; govt. action</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.3 Future outlook</div></div><div class=\"sec\">Letters and numbers (second choice)</div><div style=\"border:1.5px solid rgba(255, 81, 47,0.4);border-radius:8px;padding:10px 12px\"><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">TITLE</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">I. First main heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">A. Key feature</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">B. Reason</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:66px;text-indent:-34px\">i. Detail</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">C. Result</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">II. Second main heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">A. Results seen</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">B. Effects on money &amp; behaviour</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">C. Groups in danger</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">III. Third main heading</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">A. Preventive steps</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">B. Laws &amp; policy</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">C. Future plan</div></div><div class=\"rev\" style=\"text-align:left!important\">Choose <b>one</b> layout and use it from beginning to end.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Abbreviations and Symbols</div><div class=\"sol-step\"><div class=\"rev\">A short form should be <b>easy to recognise</b>. Do not cut a word so much that nobody can understand it.</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Type</th><th>How and examples</th></tr><tr><td style=\"white-space:nowrap\">Contraction</td><td>First and last letters: govt., dept., devpt., mfg.</td></tr><tr><td style=\"white-space:nowrap\">Truncation</td><td>First few letters: info., educ., pop., max., min.</td></tr><tr><td style=\"white-space:nowrap\">Acronym</td><td>First letters: WHO, UNESCO, AI, NEP, NCERT, GDP, GHG</td></tr><tr><td style=\"white-space:nowrap\">Symbol</td><td>&amp; (and), % (per cent), → (leads to), ↑ (rises), ↓ (falls), = (equals)</td></tr></table></div><div class=\"rev\" style=\"text-align:left!important\">Never use chat language such as <i>u, plz, thx, bcoz</i>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Rules of a Good Summary</div><div class=\"sol-step\"><div class=\"sec\">Rule 1: Use only your notes</div><div class=\"rev\">Do not go back to the passage. Join the headings and sub-points of your notes into sentences.</div><div class=\"sec\">Rule 2: No abbreviations</div><div class=\"rev\" style=\"text-align:left!important\">Write all words in full, in correct and complete sentences.</div><div class=\"sec\">Rule 3: One paragraph</div><div class=\"rev\" style=\"text-align:left!important\">Do not use points or more than one paragraph.</div><div class=\"sec\">Rule 4: About 50 words</div><div class=\"rev\" style=\"text-align:left!important\">Aim at 45 to 55 words. More than 60 words may lose marks.</div><div class=\"sec\">Rule 5: No opinion</div><div class=\"rev\" style=\"text-align:left!important\">Do not add your own examples, views or stories.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Notes and Summary Compared</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Notes</th><th>Summary</th></tr><tr><td style=\"white-space:nowrap\">Form</td><td>Numbered points</td><td>One paragraph</td></tr><tr><td style=\"white-space:nowrap\">Language</td><td>Phrases</td><td>Full sentences</td></tr><tr><td style=\"white-space:nowrap\">Short forms</td><td>Needed, with a key</td><td>Not allowed</td></tr><tr><td style=\"white-space:nowrap\">Title</td><td>Needed</td><td>Not needed</td></tr><tr><td style=\"white-space:nowrap\">Length</td><td>Short, as needed</td><td>About 50 words</td></tr><tr><td style=\"white-space:nowrap\">Marks</td><td>5</td><td>3</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. Method, Step by Step</div><div class=\"sol-step\"><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 418\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"418\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#FF512F\" text-anchor=\"middle\" font-weight=\"700\">Note-making in six steps</text><text x=\"160\" y=\"38\" font-size=\"11\" fill=\"#CBD5E1\" text-anchor=\"middle\">From passage to summary</text><rect x=\"14\" y=\"50\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"70\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Read the passage twice and find</text><text x=\"160\" y=\"86\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">the central idea</text><line x1=\"160\" y1=\"98\" x2=\"160\" y2=\"105\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 111 L164 104 L156 104 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"112\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"139\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Divide it into 3 or 4 parts</text><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"167\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 173 L164 166 L156 166 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"174\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"194\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Give each part a clear heading</text><text x=\"160\" y=\"210\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and 2 to 4 sub-points</text><line x1=\"160\" y1=\"222\" x2=\"160\" y2=\"229\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 235 L164 228 L156 228 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"236\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"256\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Add numbers, indentation</text><text x=\"160\" y=\"272\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and abbreviations</text><line x1=\"160\" y1=\"284\" x2=\"160\" y2=\"291\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 297 L164 290 L156 290 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"298\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"318\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Write the title and the key</text><text x=\"160\" y=\"334\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">in a box</text><line x1=\"160\" y1=\"346\" x2=\"160\" y2=\"353\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 359 L164 352 L156 352 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"360\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"380\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Write the summary from the notes</text><text x=\"160\" y=\"396\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">in about 50 words</text></svg></div><div class=\"diagram-caption\">Follow the same order in the examination</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Common Mistakes and How to Avoid Them</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><colgroup><col style=\"width:46%%\"><col style=\"width:54%%\"></colgroup><tr><th>Mistake</th><th>Correct way</th></tr><tr><td>Key not given in a box</td><td>Draw the box; it carries 1 mark</td></tr><tr><td>One-word headings</td><td>Write 3 to 5 clear words</td></tr><tr><td>Whole sentences copied</td><td>Use phrases only</td></tr><tr><td>Chat language</td><td>Use standard short forms</td></tr><tr><td>Short forms in the summary</td><td>Write full words</td></tr><tr><td>Very long summary</td><td>Stop near 50 words</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">abbreviation</td><td>short form of a word</td></tr><tr><td style=\"white-space:nowrap\">acronym</td><td>word made from first letters</td></tr><tr><td style=\"white-space:nowrap\">contraction</td><td>a word made shorter from inside</td></tr><tr><td style=\"white-space:nowrap\">truncation</td><td>cutting off the end of a word</td></tr><tr><td style=\"white-space:nowrap\">indentation</td><td>moving a line to the right</td></tr><tr><td style=\"white-space:nowrap\">hierarchy</td><td>order of importance</td></tr><tr><td style=\"white-space:nowrap\">concise</td><td>short and clear</td></tr><tr><td style=\"white-space:nowrap\">synthesis</td><td>joining ideas into one</td></tr></table></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c12-eng-w1-s1": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 81, 47, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF512F; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF512F; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC9BD; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC9BD; font-weight: 700; }\n  .hl { color: #FF512F; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF512F; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF512F; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 81, 47, 0.10); border: 1.5px dashed #FF512F; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF512F; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 81, 47, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 81, 47, 0.18); border: 1px solid #FF512F; color: #FFC9BD; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 81, 47, 0.2); color: #FFC9BD; }\n  .q-card .q-text, .q-card .sub-q { color: #FF512F !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 81, 47, 0.35) !important; } .q-card .q-title { color: #FF512F !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC9BD !important; } .q-card .sol-box { border-left-color: #FF512F !important; } .q-card .ext { background: rgba(255, 81, 47, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Solved Sample 1</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Global Freshwater Crisis &amp; Glacial Depletion</div>\n    <div class=\"sec\" style=\"margin:0 0 8px!important\">Main idea of the passage</div>\n    <div class=\"ext\" style=\"font-style:normal;text-align:left!important\">Anthropogenic carbon emissions and industrial urbanization have accelerated polar and Himalayan glacial retreat, depleting global freshwater reservoirs and threatening food security for over two billion people worldwide.</div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(a) Notes</div>\n    \n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid rgba(255, 81, 47,0.4);border-radius:8px;padding:10px 12px\"><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">TITLE: Global Freshwater Crisis</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">1. Main causes of water scarcity</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.1 Unplanned indust. growth &amp; dumping of waste</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.2 GHG emissions → global temp. ↑ 1.5°C</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.3 Overuse of underground water</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">2. Glacial retreat &amp; its effects</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.1 Fast melting of polar ice sheets</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.2 Less water in Ganga, Indus &amp; Mekong</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.3 Agr. irrigation disturbed → food insecurity</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.4 ↑ sea levels → coasts flooded</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">3. Steps to save water</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.1 Rainwater harvesting in cities</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.2 Quick shift to renew. energy</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.3 Strict govt. rules on waste</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.4 Community care &amp; drip irrigation</div></div><div class=\"sec\">Key to Abbreviations</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Short form</th><th>Full form</th></tr><tr><td style=\"white-space:nowrap\">indust.</td><td>industrial</td></tr><tr><td style=\"white-space:nowrap\">GHG</td><td>greenhouse gases</td></tr><tr><td style=\"white-space:nowrap\">temp.</td><td>temperature</td></tr><tr><td style=\"white-space:nowrap\">Agr.</td><td>agriculture, agricultural</td></tr><tr><td style=\"white-space:nowrap\">renew.</td><td>renewable</td></tr><tr><td style=\"white-space:nowrap\">govt.</td><td>government</td></tr><tr><td style=\"white-space:nowrap\">↑</td><td>rising</td></tr><tr><td style=\"white-space:nowrap\">→</td><td>leads to</td></tr><tr><td style=\"white-space:nowrap\">&amp;</td><td>and</td></tr></table></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(b) Summary (48 words)</div>\n    \n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Unplanned industrial growth, greenhouse gases and overuse of underground water have caused a freshwater crisis. Glaciers are melting, great rivers are losing water, farming suffers and coasts are flooded. The remedies are rainwater harvesting, renewable energy, strict government rules on waste, care by the community and drip irrigation.</div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w1-s2": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 81, 47, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF512F; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF512F; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC9BD; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC9BD; font-weight: 700; }\n  .hl { color: #FF512F; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF512F; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF512F; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 81, 47, 0.10); border: 1.5px dashed #FF512F; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF512F; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 81, 47, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 81, 47, 0.18); border: 1px solid #FF512F; color: #FFC9BD; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 81, 47, 0.2); color: #FFC9BD; }\n  .q-card .q-text, .q-card .sub-q { color: #FF512F !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 81, 47, 0.35) !important; } .q-card .q-title { color: #FF512F !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC9BD !important; } .q-card .sol-box { border-left-color: #FF512F !important; } .q-card .ext { background: rgba(255, 81, 47, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Solved Sample 2</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Digital Screen Addiction &amp; Adolescent Cognitive Distraction</div>\n    <div class=\"sec\" style=\"margin:0 0 8px!important\">Main idea of the passage</div>\n    <div class=\"ext\" style=\"font-style:normal;text-align:left!important\">Pervasive smartphone usage, continuous notification pings, and algorithmic social media feeds cause profound cognitive fragmentation, attention span erosion, and adolescent anxiety disorders.</div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(a) Notes</div>\n    \n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid rgba(255, 81, 47,0.4);border-radius:8px;padding:10px 12px\"><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">TITLE: Digital Screen Addiction &amp; Loss of Attention</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">1. Causes of smartphone addiction</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.1 Social media feeds made by tech. cos.</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.2 Constant notifs. &amp; FOMO</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.3 Unsupervised use by teenagers</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">2. Harm to brain &amp; mind</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.1 Attn. span ↓ to 8 seconds</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.2 Weak deep reading &amp; memory</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.3 Blue light → sleep disturbed</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.4 ↑ anxiety, depression &amp; loneliness</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">3. Remedies: digital hygiene</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.1 Digital detox weekends &amp; screen-free zones</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.2 Habit of reading books offline</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.3 Outdoor sports &amp; face-to-face talk</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.4 Parents as examples of good tech. habits</div></div><div class=\"sec\">Key to Abbreviations</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Short form</th><th>Full form</th></tr><tr><td style=\"white-space:nowrap\">tech.</td><td>technology</td></tr><tr><td style=\"white-space:nowrap\">cos.</td><td>companies</td></tr><tr><td style=\"white-space:nowrap\">notifs.</td><td>notifications</td></tr><tr><td style=\"white-space:nowrap\">FOMO</td><td>fear of missing out</td></tr><tr><td style=\"white-space:nowrap\">Attn.</td><td>attention</td></tr><tr><td style=\"white-space:nowrap\">↓</td><td>reduced</td></tr><tr><td style=\"white-space:nowrap\">↑</td><td>increased</td></tr><tr><td style=\"white-space:nowrap\">→</td><td>leads to</td></tr><tr><td style=\"white-space:nowrap\">&amp;</td><td>and</td></tr></table></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(b) Summary (47 words)</div>\n    \n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Social media feeds, constant notifications and unsupervised use make teenagers addicted to smartphones. Their attention, reading, memory and sleep suffer, and anxiety and loneliness increase. They can recover through digital detox, screen-free zones, reading of books, outdoor sports, real conversation and the good example of their parents.</div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w1-s3": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 81, 47, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF512F; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF512F; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC9BD; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC9BD; font-weight: 700; }\n  .hl { color: #FF512F; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF512F; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF512F; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 81, 47, 0.10); border: 1.5px dashed #FF512F; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF512F; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 81, 47, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 81, 47, 0.18); border: 1px solid #FF512F; color: #FFC9BD; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 81, 47, 0.2); color: #FFC9BD; }\n  .q-card .q-text, .q-card .sub-q { color: #FF512F !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 81, 47, 0.35) !important; } .q-card .q-title { color: #FF512F !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC9BD !important; } .q-card .sol-box { border-left-color: #FF512F !important; } .q-card .ext { background: rgba(255, 81, 47, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Solved Sample 3</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Artificial Intelligence in Modern Healthcare Diagnostics</div>\n    <div class=\"sec\" style=\"margin:0 0 8px!important\">Main idea of the passage</div>\n    <div class=\"ext\" style=\"font-style:normal;text-align:left!important\">Advanced machine learning algorithms and neural networks are transforming radiological diagnostics, genomics, and personalized drug discovery while raising ethical dilemmas regarding patient data privacy.</div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(a) Notes</div>\n    \n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid rgba(255, 81, 47,0.4);border-radius:8px;padding:10px 12px\"><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">TITLE: Artificial Intelligence in Healthcare</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">1. Better diagnosis through AI</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.1 Early detection of cancer by scans</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.2 Quick reading of ECG &amp; X-ray images</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.3 Gene study → personal treatment</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">2. Benefits to hospitals &amp; patients</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.1 Errors in diagnosis ↓ by 40%</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.2 Faster discov. of drugs</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.3 Telemedicine for rural pop.</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">3. Ethical &amp; legal problems</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.1 Danger to privacy of patients’ data</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.2 Bias due to incomplete data</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.3 Who is responsible for wrong decisions?</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.4 Need for strict internat. rules</div></div><div class=\"sec\">Key to Abbreviations</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Short form</th><th>Full form</th></tr><tr><td style=\"white-space:nowrap\">AI</td><td>Artificial Intelligence</td></tr><tr><td style=\"white-space:nowrap\">ECG</td><td>electrocardiogram</td></tr><tr><td style=\"white-space:nowrap\">discov.</td><td>discovery</td></tr><tr><td style=\"white-space:nowrap\">pop.</td><td>population</td></tr><tr><td style=\"white-space:nowrap\">internat.</td><td>international</td></tr><tr><td style=\"white-space:nowrap\">%</td><td>per cent</td></tr><tr><td style=\"white-space:nowrap\">↓</td><td>reduced</td></tr><tr><td style=\"white-space:nowrap\">→</td><td>leads to</td></tr><tr><td style=\"white-space:nowrap\">&amp;</td><td>and</td></tr></table></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(b) Summary (48 words)</div>\n    \n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Artificial Intelligence helps doctors to detect diseases early, read scans quickly and plan personal treatment. It reduces errors, speeds up the discovery of drugs and serves rural people through telemedicine. However, it raises problems of privacy, bias and responsibility. So strict international rules are needed to protect patients.</div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w1-s4": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 81, 47, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF512F; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF512F; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC9BD; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC9BD; font-weight: 700; }\n  .hl { color: #FF512F; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF512F; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF512F; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 81, 47, 0.10); border: 1.5px dashed #FF512F; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF512F; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 81, 47, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 81, 47, 0.18); border: 1px solid #FF512F; color: #FFC9BD; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 81, 47, 0.2); color: #FFC9BD; }\n  .q-card .q-text, .q-card .sub-q { color: #FF512F !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 81, 47, 0.35) !important; } .q-card .q-title { color: #FF512F !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC9BD !important; } .q-card .sol-box { border-left-color: #FF512F !important; } .q-card .ext { background: rgba(255, 81, 47, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Solved Sample 4</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Traditional Ayurveda &amp; The Holistic Health Revolution</div>\n    <div class=\"sec\" style=\"margin:0 0 8px!important\">Main idea of the passage</div>\n    <div class=\"ext\" style=\"font-style:normal;text-align:left!important\">Ancient Indian Ayurveda, focusing on Tridosha equilibrium, natural botanical remedies, and preventive wellness, is witnessing a massive scientific resurgence across global healthcare systems.</div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(a) Notes</div>\n    \n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid rgba(255, 81, 47,0.4);border-radius:8px;padding:10px 12px\"><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">TITLE: Ayurveda &amp; Holistic Health</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">1. Basic ideas of Ayurveda</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.1 Harmony of body, mind &amp; spirit</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.2 Balance of three doshas: Vata, Pitta, Kapha</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.3 Preventn. better than cure</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">2. Healing power of Indian herbs</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.1 Tulsi: immun. booster &amp; respiratory tonic</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.2 Neem: antibact. &amp; blood purifier</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.3 Turmeric: anti-inflamm. (curcumin)</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.4 Ashwagandha: stress ↓, nerves protected</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">3. Scientific proof &amp; world acceptance</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.1 Clinical trials of herbs</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.2 ↑ internat. market for herbal remedies</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.3 Blend of old wisdom &amp; modern medicine</div></div><div class=\"sec\">Key to Abbreviations</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Short form</th><th>Full form</th></tr><tr><td style=\"white-space:nowrap\">Preventn.</td><td>prevention</td></tr><tr><td style=\"white-space:nowrap\">immun.</td><td>immunity</td></tr><tr><td style=\"white-space:nowrap\">antibact.</td><td>antibacterial</td></tr><tr><td style=\"white-space:nowrap\">anti-inflamm.</td><td>anti-inflammatory</td></tr><tr><td style=\"white-space:nowrap\">internat.</td><td>international</td></tr><tr><td style=\"white-space:nowrap\">↓</td><td>reduced</td></tr><tr><td style=\"white-space:nowrap\">↑</td><td>growing</td></tr><tr><td style=\"white-space:nowrap\">&amp;</td><td>and</td></tr></table></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(b) Summary (46 words)</div>\n    \n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Ayurveda aims at the harmony of body, mind and spirit and believes in prevention. Its herbs, such as Tulsi, Neem, Turmeric and Ashwagandha, build immunity, fight infection and reduce stress. Supported by clinical trials, it is now gaining acceptance throughout the world along with modern medicine.</div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w1-s5": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 81, 47, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF512F; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF512F; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC9BD; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC9BD; font-weight: 700; }\n  .hl { color: #FF512F; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF512F; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF512F; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 81, 47, 0.10); border: 1.5px dashed #FF512F; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF512F; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 81, 47, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 81, 47, 0.18); border: 1px solid #FF512F; color: #FFC9BD; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 81, 47, 0.2); color: #FFC9BD; }\n  .q-card .q-text, .q-card .sub-q { color: #FF512F !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 81, 47, 0.35) !important; } .q-card .q-title { color: #FF512F !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC9BD !important; } .q-card .sol-box { border-left-color: #FF512F !important; } .q-card .ext { background: rgba(255, 81, 47, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Solved Sample 5</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Preserving Endangered Indigenous Languages &amp; Tribal Lore</div>\n    <div class=\"sec\" style=\"margin:0 0 8px!important\">Main idea of the passage</div>\n    <div class=\"ext\" style=\"font-style:normal;text-align:left!important\">Globalization and linguistic homogenization threaten thousands of indigenous oral languages, erasing irreplaceable ecological knowledge, folklore, and cultural biodiversity.</div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(a) Notes</div>\n    \n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid rgba(255, 81, 47,0.4);border-radius:8px;padding:10px 12px\"><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">TITLE: Saving Endangered Tribal Languages</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">1. Crisis of dying languages</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.1 One lang. lost every 14 days</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.2 Global langs. dominant in educ.</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">1.3 Youth migration to cities → loss of mother tongue</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">2. Value of tribal knowledge</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.1 Unwritten info. on plants &amp; medicines</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.2 Rich folk tales, myths &amp; proverbs</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">2.3 Unique culture &amp; care of nature</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:34px;text-indent:-34px;font-weight:700\">3. Ways to save languages</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.1 Audio-visual doc. of tribal storytellers</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.2 Mother tongue in primary educ.</div><div class=\"rev\" style=\"text-align:left!important;margin:3px 0!important;line-height:1.65;padding-left:50px;text-indent:-34px\">3.3 Cultural centres &amp; govt. grants</div></div><div class=\"sec\">Key to Abbreviations</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Short form</th><th>Full form</th></tr><tr><td style=\"white-space:nowrap\">lang.</td><td>language</td></tr><tr><td style=\"white-space:nowrap\">educ.</td><td>education</td></tr><tr><td style=\"white-space:nowrap\">info.</td><td>information</td></tr><tr><td style=\"white-space:nowrap\">doc.</td><td>documentation</td></tr><tr><td style=\"white-space:nowrap\">govt.</td><td>government</td></tr><tr><td style=\"white-space:nowrap\">→</td><td>leads to</td></tr><tr><td style=\"white-space:nowrap\">&amp;</td><td>and</td></tr><tr><td style=\"white-space:nowrap\">langs.</td><td>languages</td></tr></table></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">(b) Summary (49 words)</div>\n    \n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Tribal languages are dying quickly because of global languages and the migration of young people to cities. With them we lose knowledge of plants and medicines, folk tales and a unique culture. They can be saved by recording storytellers, teaching children in the mother tongue and supporting cultural centres.</div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w1-prac": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 81, 47, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF512F; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF512F; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFC9BD; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFC9BD; font-weight: 700; }\n  .hl { color: #FF512F; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF512F; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF512F; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 81, 47, 0.10); border: 1.5px dashed #FF512F; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF512F; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 81, 47, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 81, 47, 0.18); border: 1px solid #FF512F; color: #FFC9BD; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 81, 47, 0.2); color: #FFC9BD; }\n  .q-card .q-text, .q-card .sub-q { color: #FF512F !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 81, 47, 0.35) !important; } .q-card .q-title { color: #FF512F !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFC9BD !important; } .q-card .sol-box { border-left-color: #FF512F !important; } .q-card .ext { background: rgba(255, 81, 47, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Practice Questions</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q1. Renewable Solar Energy Revolution</div>\n    <div class=\"q-text\">Read a 400-word passage detailing the international shift from fossil fuels to photovoltaic solar energy, decentralized rooftop micro-grids, battery storage bottlenecks, and governmental subsidies in developing countries. Prepare notes using abbreviations and draft a 50-word summary.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\"><b>Headings:</b> (1) Reasons for the Shift to Solar Energy, (2) New Technology and Storage, (3) Government Policy and Cost Problems</div><div class=\"pt\"><b>Abbreviations:</b> PV (photovoltaic), renew. (renewable), GW (gigawatt), batt. (battery), govt. (government)</div><div class=\"pt\"><b>Summary:</b> about 50 words, in one paragraph</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q2. The Psychology of Procrastination &amp; Time Management</div>\n    <div class=\"q-text\">Read a passage on the emotional root causes of chronic academic procrastination, fear of failure, the Pomodoro technique, and structured micro-deadlines for competitive exam aspirants. Prepare notes with indentation and write a concise summary.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\"><b>Headings:</b> (1) Psychological Causes, (2) Harmful Effects on the Mind, (3) Methods to Stop Procrastination</div><div class=\"pt\"><b>Abbreviations:</b> psych. (psychological), acad. (academic), tech. (technique), min. (minutes)</div><div class=\"pt\"><b>Remember:</b> no full sentences in the notes</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q3. Urban Micro-Forests &amp; The Miyawaki Method</div>\n    <div class=\"q-text\">Read a passage explaining the Miyawaki method of dense native urban afforestation, multi-layered biodiversity restoration, heat island mitigation, and carbon sequestration in congested modern metropolises. Prepare notes and a summary.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\"><b>Headings:</b> (1) Principles of the Miyawaki Method, (2) Benefits to Environment and Climate, (3) Use in City Planning</div><div class=\"pt\"><b>Abbreviations:</b> nat. (native), CO<sub>2</sub> (carbon dioxide), bio. (biodiversity), devpt. (development)</div><div class=\"pt\"><b>Summary:</b> about 50 words, from the notes only</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c12-eng-w1-m2",
-    "question": "Which of the following is strictly prohibited when framing notes?",
-    "options": [
-      "A):   Using abbreviations and symbols",
-      "B):   Writing complete, grammatically full sentences",
-      "C):   Using decimal numbering such as 1.1 and 1.2",
-      "D):   Providing a central Title"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Full sentences are strictly forbidden in note-making; notes must consist solely of keywords and brief phrases."
-  },
-  {
-    "id": "c12-eng-w1-m3",
-    "question": "What is the minimum recommended number of abbreviations to be used in Note-Making?",
-    "options": [
-      "A):   At least ten to twelve",
-      "B):   Only one single abbreviation",
-      "C):   At least 4 to 5 abbreviations",
-      "D):   Zero abbreviations"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Board rubrics mandate using a minimum of 4 to 5 abbreviations enclosed in a Key box."
-  },
-  {
-    "id": "c12-eng-w1-m4",
-    "question": "Where should the 'Key to Abbreviations' box be positioned?",
-    "options": [
-      "A):   Before the Title at the very top",
-      "B):   Inside the Summary paragraph",
-      "C):   In the margins of the question paper",
-      "D):   At the end of the notes, enclosed neatly in a box"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The Key to Abbreviations must be placed neatly at the end of the notes in an enclosed box."
-  },
-  {
-    "id": "c12-eng-w1-m5",
-    "question": "What is the recommended word limit for the Summary in board examinations?",
-    "options": [
-      "A):   Approximately 50 words (or 1/3 of the original text)",
-      "B):   150 to 200 words",
-      "C):   Exactly 10 words",
-      "D):   100 to 120 words"
-    ],
-    "correctAnswer": "a",
-    "explanation": "The standard board requirement for summary writing is approximately 50 words."
-  },
-  {
-    "id": "c12-eng-w1-m6",
-    "question": "How should abbreviations be handled when writing the final Summary?",
-    "options": [
-      "A):   The summary should use even more abbreviations than the notes",
-      "B):   Abbreviations must be expanded into complete words with proper grammar",
-      "C):   Only mathematical symbols are permitted",
-      "D):   Words should be abbreviated using SMS slang"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The summary must be written in full, continuous grammatical sentences without abbreviations."
-  },
-  {
-    "id": "c12-eng-w1-m7",
-    "question": "What is the primary source of material when constructing the Summary?",
-    "options": [
-      "A):   External encyclopedic knowledge",
-      "B):   Personal opinions of the student",
-      "C):   Directly synthesized from the prepared notes",
-      "D):   The first two lines of every paragraph in the original passage"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The summary must be built directly and exclusively from the points organized in the notes."
-  },
-  {
-    "id": "c12-eng-w1-m8",
-    "question": "What does the numbering scheme 1.1, 1.2, 1.2.1 represent in note-making?",
-    "options": [
-      "A):   A mathematical formula",
-      "B):   Total marks scored",
-      "C):   Page numbers from the textbook",
-      "D):   Sub-points and sub-sub-points showing logical indentation hierarchy"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Decimal numbering shows indentation hierarchy, organizing sub-points under main headings."
-  },
-  {
-    "id": "c12-eng-w1-m9",
-    "question": "Which of the following represents an acceptable standard abbreviation in note-making?",
-    "options": [
-      "A):   'devpt.' for development and '&' for and",
-      "B):   Slang words like 'u' for you",
-      "C):   Invented random symbols without explanation",
-      "D):   Omitting vowels randomly making words unrecognizable"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Standard contractions (devpt.) and recognized symbols (&) are universally accepted."
-  },
-  {
-    "id": "c12-eng-w1-m10",
-    "question": "How many paragraphs should the final Summary consist of?",
-    "options": [
-      "A):   Three distinct paragraphs",
-      "B):   Five short paragraphs",
-      "C):   Bullet points rather than a paragraph",
-      "D):   Exactly one unified, cohesive paragraph"
-    ],
-    "correctAnswer": "d",
-    "explanation": "A summary must always be formatted as a single, coherent, unified paragraph."
-  },
-  {
-    "id": "c12-eng-w1-m11",
-    "question": "What mark penalty is incurred if a student omits the Title in Note-Making?",
-    "options": [
-      "A):   No penalty at all",
-      "B):   Deduction of the 1 mark allocated specifically for the Title",
-      "C):   Zero marks for the entire section",
-      "D):   Deduction of 4 marks"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Under the marking scheme, exactly 1 mark is dedicated to an appropriate, relevant Title."
-  },
-  {
-    "id": "c12-eng-w1-m12",
-    "question": "Why are articles (a, an, the) and auxiliary verbs generally omitted in notes?",
-    "options": [
-      "A):   Because they are grammatically incorrect",
-      "B):   Because notes must be written in French",
-      "C):   To save space and keep notes concise, compact, and point-based",
-      "D):   Because teachers dislike small words"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Omitting auxiliary words keeps notes compact, focused purely on core conceptual keywords."
-  },
-  {
-    "id": "c12-eng-w1-m13",
-    "question": "Which abbreviation technique uses the beginning and end of a word (e.g., 'govt.', 'dept.')?",
-    "options": [
-      "A):   Contraction / Truncation",
-      "B):   Metaphor",
-      "C):   Alliteration",
-      "D):   Onomatopoeia"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Contraction and truncation are standard techniques for creating recognizable abbreviations."
-  },
-  {
-    "id": "c12-eng-w1-m14",
-    "question": "What happens if a student exceeds 100 words in the Summary?",
-    "options": [
-      "A):   Bonus marks are awarded for length",
-      "B):   Marks are deducted for breaching the word limit and lack of conciseness",
-      "C):   The examiner ignores the word limit",
-      "D):   The student is disqualified"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Exceeding the word limit violates conciseness and results in penalty deductions under Expression."
-  },
-  {
-    "id": "c12-eng-w1-m15",
-    "question": "What font or case is ideal for the Title of a note-making passage?",
-    "options": [
-      "A):   Lowercase letters only",
-      "B):   Random capitalization",
-      "C):   Title Case or Block Capital Letters, centered at the top",
-      "D):   Italics in parenthesis"
-    ],
-    "correctAnswer": "c",
-    "explanation": "A bold, centered Title in Title Case or Capitals ensures immediate visual clarity."
-  },
-  {
-    "id": "c12-eng-w1-m16",
-    "question": "Which of the following is a symbol commonly used to denote 'leads to' or 'causes' in notes?",
-    "options": [
-      "A):   &",
-      "B):   %",
-      "C):   #",
-      "D):   &rarr; (arrow symbol)"
-    ],
-    "correctAnswer": "d",
-    "explanation": "An arrow symbol (&rarr;) is standard shorthand denoting causality or consequence."
-  },
-  {
-    "id": "c12-eng-w1-m17",
-    "question": "Can personal examples or external anecdotes be introduced into the Summary?",
-    "options": [
-      "A):   No, the summary must be strictly confined to the ideas present in the text and notes",
-      "B):   Yes, to demonstrate personal creativity",
-      "C):   Yes, if the passage is too short",
-      "D):   Only if the student disagrees with the author"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Summaries must remain strictly objective and confined to the factual contents of the text."
-  },
-  {
-    "id": "c12-eng-w1-m18",
-    "question": "How many main headings should an ideal note-making passage typically be divided into?",
-    "options": [
-      "A):   Only one single heading",
-      "B):   3 to 4 well-defined main headings",
-      "C):   Twenty distinct headings",
-      "D):   No headings are required"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Dividing notes into 3 to 4 logical main headings provides balanced structure and coverage."
-  },
-  {
-    "id": "c12-eng-w1-m19",
-    "question": "What is the primary cognitive benefit of practicing note-making for senior secondary students?",
-    "options": [
-      "A):   Memorizing long passages verbatim",
-      "B):   Improving handwriting speed",
-      "C):   Developing critical analysis, information filtering, and concise structural synthesis",
-      "D):   Learning how to write poetry"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Note-making sharpens analytical thinking, information filtering, and rapid conceptual synthesis."
-  },
-  {
-    "id": "c12-eng-w1-m20",
-    "question": "In the marking scheme, how many marks are allocated to 'Content' in the Summary?",
-    "options": [
-      "A):   1 Mark",
-      "B):   3 Marks",
-      "C):   0 Marks",
-      "D):   2 Marks"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The 3 marks for Summary are split as: Content (2 Marks) and Expression (1 Mark)."
-  }
-];
+  "introduction": "Note-Making & Summarizing",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c12-eng-w1-mcq-1",
+      "question": "<div style='text-align: justify;'>What is the total board marks weightage assigned to the Note-Making & Summarizing question?</div>",
+      "options": [
+        "A):   5 marks (notes 3 and summary 2)",
+        "B):   10 marks (notes 5 and summary 5)",
+        "C):   8 marks (notes 5 and summary 3)",
+        "D):   12 marks (notes 8 and summary 4)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Notes carry 5 marks, and the summary carries 3.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-2",
+      "question": "<div style='text-align: justify;'>Which of the following is strictly prohibited when framing notes?</div>",
+      "options": [
+        "A):   Using symbols and short forms",
+        "B):   Writing complete sentences",
+        "C):   Using numbers such as 1.1 and 1.2",
+        "D):   Giving a title at the top"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Notes must have phrases and key words only.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-3",
+      "question": "<div style='text-align: justify;'>What is the minimum recommended number of abbreviations to be used in Note-Making?</div>",
+      "options": [
+        "A):   Only one",
+        "B):   At least 10 to 12",
+        "C):   None at all",
+        "D):   At least 4 to 5"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>At least four to five abbreviations should be used.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-4",
+      "question": "<div style='text-align: justify;'>Where should the ‘Key to Abbreviations’ box be positioned?</div>",
+      "options": [
+        "A):   Before the title, at the very top",
+        "B):   Inside the paragraph of the summary",
+        "C):   At the end of the notes, in a box",
+        "D):   In the margin of the question paper"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The key is written in a neat box after the notes.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-5",
+      "question": "<div style='text-align: justify;'>What is the recommended word limit for the Summary in board examinations?</div>",
+      "options": [
+        "A):   About 50 words",
+        "B):   Exactly 10 words",
+        "C):   100 to 120 words",
+        "D):   150 to 200 words"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The summary should have about 50 words.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-6",
+      "question": "<div style='text-align: justify;'>How should abbreviations be handled when writing the final Summary?</div>",
+      "options": [
+        "A):   They must be used more than in the notes",
+        "B):   They must be changed into symbols",
+        "C):   They must be written in chat language",
+        "D):   They must be written in full words"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A summary is written in complete, correct sentences.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-7",
+      "question": "<div style='text-align: justify;'>What is the primary source of material when constructing the Summary?</div>",
+      "options": [
+        "A):   The prepared notes",
+        "B):   Books and encyclopaedias",
+        "C):   The student’s own opinions",
+        "D):   The first lines of each paragraph"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The summary is made by joining the points of the notes.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-8",
+      "question": "<div style='text-align: justify;'>What does the numbering scheme 1.1, 1.2, 1.2.1 represent in note-making?</div>",
+      "options": [
+        "A):   A formula of mathematics",
+        "B):   Sub-points and sub-sub-points",
+        "C):   The total marks of the answer",
+        "D):   The page numbers of the book"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The numbers show the order of the points.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-9",
+      "question": "<div style='text-align: justify;'>Which of the following represents an acceptable standard abbreviation in note-making?</div>",
+      "options": [
+        "A):   ‘u’ for you and ‘plz’ for the word please",
+        "B):   ‘devpt.’ for development and ‘&’ for and",
+        "C):   Signs of one’s own without any explanation",
+        "D):   Words without vowels that no one can read"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Only standard short forms should be used.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-10",
+      "question": "<div style='text-align: justify;'>How many paragraphs should the final Summary consist of?</div>",
+      "options": [
+        "A):   One paragraph",
+        "B):   Two paragraphs",
+        "C):   Three paragraphs",
+        "D):   Points, not a paragraph"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The summary is a single paragraph.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-11",
+      "question": "<div style='text-align: justify;'>What mark penalty is incurred if a student omits the Title in Note-Making?</div>",
+      "options": [
+        "A):   The 1 mark for the title is lost",
+        "B):   Nothing is lost by the student",
+        "C):   The whole section gets zero marks",
+        "D):   Four marks are lost at once"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The title carries 1 mark.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-12",
+      "question": "<div style='text-align: justify;'>Why are articles (a, an, the) and auxiliary verbs generally omitted in notes?</div>",
+      "options": [
+        "A):   To follow a rule of French",
+        "B):   To keep the notes short",
+        "C):   To please the examiners",
+        "D):   To correct the grammar"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Articles and helping verbs take space and add little meaning.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-13",
+      "question": "<div style='text-align: justify;'>Which abbreviation technique uses the beginning and end of a word (e.g., ‘govt.’, ‘dept.’)?</div>",
+      "options": [
+        "A):   Truncation",
+        "B):   Metaphor",
+        "C):   Contraction",
+        "D):   Alliteration"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘govt.’ keeps the beginning and the end of the word.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-14",
+      "question": "<div style='text-align: justify;'>What happens if a student exceeds 100 words in the Summary?</div>",
+      "options": [
+        "A):   Extra marks are given for a long answer",
+        "B):   Marks are cut for crossing the word limit",
+        "C):   The examiner does not look at the length",
+        "D):   The student is not allowed to pass at all"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A summary must be short.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-15",
+      "question": "<div style='text-align: justify;'>What font or case is ideal for the Title of a note-making passage?</div>",
+      "options": [
+        "A):   Title case or capital letters, at the top centre",
+        "B):   Small letters only, at the end of the notes",
+        "C):   Capital letters in any place that one likes",
+        "D):   Italic letters in brackets, in the margin"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The title should be clear and centred.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-16",
+      "question": "<div style='text-align: justify;'>Which of the following is a symbol commonly used to denote ‘leads to’ or ‘causes’ in notes?</div>",
+      "options": [
+        "A):   &",
+        "B):   %",
+        "C):   #",
+        "D):   →"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The arrow shows ‘leads to’ or ‘causes’.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-17",
+      "question": "<div style='text-align: justify;'>Can personal examples or external anecdotes be introduced into the Summary?</div>",
+      "options": [
+        "A):   Yes, to show one’s own creative power",
+        "B):   Yes, when the passage is a very short one",
+        "C):   No, it must keep to the ideas of the passage",
+        "D):   Only when the student does not agree with it"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Personal views are not allowed in a summary.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-18",
+      "question": "<div style='text-align: justify;'>How many main headings should an ideal note-making passage typically be divided into?</div>",
+      "options": [
+        "A):   Only 1",
+        "B):   About 20",
+        "C):   3 to 4",
+        "D):   None"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Three or four main headings are enough.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-19",
+      "question": "<div style='text-align: justify;'>What is the primary cognitive benefit of practicing note-making for senior secondary students?</div>",
+      "options": [
+        "A):   It helps us to learn long passages by heart",
+        "B):   It makes our handwriting faster and better",
+        "C):   It teaches us to write poems that rhyme",
+        "D):   It trains us to pick and arrange the main ideas"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Note-making develops clear and orderly thinking.</div>"
+    },
+    {
+      "id": "c12-eng-w1-mcq-20",
+      "question": "<div style='text-align: justify;'>In the marking scheme, how many marks are allocated to ‘Content’ in the Summary?</div>",
+      "options": [
+        "A):   1 mark",
+        "B):   3 marks",
+        "C):   No marks",
+        "D):   2 marks"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Content carries 2 marks, and expression carries 1.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c12-eng-w1-s1",
+      "name": "Sample 1",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w1-s2",
+      "name": "Sample 2",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w1-s3",
+      "name": "Sample 3",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w1-s4",
+      "name": "Sample 4",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w1-s5",
+      "name": "Sample 5",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w1-prac",
+      "name": "Practice",
+      "questions": []
+    }
+  ],
+  "examples": []
+};
