@@ -1,710 +1,286 @@
-// Class 11 English (Snapshots) - Chapter 4: Birth by A.J. Cronin
-// Standardized for JKBOSE & CBSE / NCERT Curriculum
-// Gold Standard 3-Tab Architecture & Deep Literature Reference Guide
-// Theme Color: #00E676 (Vital Spring Green / Medical Miracle & Life Theme)
-
-const themeColor = "#00E676";
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 1: REFERENCE OVERVIEW                         */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngS4HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- QUICK GLOSSARY & KEY LITERARY SNAPSHOT CARD -->
-  <div style="background: rgba(0, 230, 118, 0.06); border: 1.5px solid #00E676; border-radius: 12px; padding: 18px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-    <h2 class="text-center" style="color: #00E676; font-weight: bold; margin: 0 0 6px 0; font-size: 20px;">🩺 Quick Glossary &amp; Essential Medical Narrative Snapshot</h2>
-    <p class="text-center" style="color: #69F0AE; margin: 0 0 16px 0; font-size: 14.5px;">Snapshots &bull; Chapter 4: Birth &bull; A.J. Cronin</p>
-
-    <div style="display: flex; flex-direction: column; gap: 12px;">
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #00E676; border-radius: 6px;">
-        <b style="color: #00E676; font-size: 16px; display: block; margin-bottom: 4px;">1. Genre &amp; Literary Source:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Realistic Medical Fiction / Excerpt from A.J. Cronin's renowned novel <i>'The Citadel'</i> (1937). Set in the gritty, impoverished Welsh mining settlement of Blaenelly.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #00E676; border-radius: 6px;">
-        <b style="color: #00E676; font-size: 16px; display: block; margin-bottom: 4px;">2. Central Conflict:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">A desperate midnight battle against double mortality &mdash; resuscitating a sinking mother suffering severe cardiac collapse and reviving a stillborn infant afflicted with <i>asphyxia pallida</i> after twenty childless years of marriage.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #00E676; border-radius: 6px;">
-        <b style="color: #00E676; font-size: 16px; display: block; margin-bottom: 4px;">3. The Spiritual &amp; Professional Epiphany:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">The sublimation of personal romantic dejection into selfless medical devotion, culminating in Dr. Andrew Manson's joyous dawn realization: <i>'I've done something; oh, God! I've done something real at last.'</i></span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #00E676; border-radius: 6px;">
-        <b style="color: #00E676; font-size: 16px; display: block; margin-bottom: 4px;">4. Key Motifs &amp; Symbols:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;"><b>The Basins of Hot and Cold Water</b> (the shock therapy of life vs. death), <b>Sodden Newspapers Under the Bed</b> (human despair and premature resignation), <b>The First Mucus Bubble &amp; Convulsive Heave</b> (the miraculous breath of life), <b>The Grey Dawn of Blaenelly</b> (rebirth of professional purpose).</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION 1.1: ABOUT THE AUTHOR -->
-  <h2 style="color: #00E676; font-weight: bold; border-bottom: 2px solid #00E676; padding-bottom: 6px; margin-top: 30px;">1.1 About the Author &mdash; Dr. A.J. Cronin (1896&ndash;1981)</h2>
-  <p><b>Archibald Joseph Cronin</b> was a distinguished Scottish novelist, physician, and social essayist. Born in Cardross, Dunbartonshire, Cronin trained in medicine at the University of Glasgow, graduating with high honors before serving as a Royal Navy surgeon in World War I. He later worked as a medical inspector of mines and practiced extensively in the harsh, dust-choked coal-mining communities of the South Wales Valleys. These formative clinical experiences provided the authentic backdrop, profound social compassion, and gritty realism for his literary career.</p>
-  
-  <p>Cronin's 1937 masterpiece, <i>'The Citadel'</i>, chronicled the struggles of young Dr. Andrew Manson against medical corruption, complacency, and socio-economic deprivation. The novel became an international sensation, profoundly swaying British public opinion and serving as a historical catalyst for the creation of the <b>National Health Service (NHS)</b> in 1948. In <b>'Birth'</b> (an iconic chapter from <i>'The Citadel'</i>), Cronin showcases the raw tension, clinical ingenuity, and emotional majesty of medical practice when human determination wrestles life from the jaws of seemingly inevitable death.</p>
-
-  <!-- SECTION 1.2: CORE THEMATIC DIMENSIONS -->
-  <h2 style="color: #00E676; font-weight: bold; border-bottom: 2px solid #00E676; padding-bottom: 6px; margin-top: 30px;">1.2 Core Thematic Dimensions &amp; Clinical Insights</h2>
-  <p>Cronin explores the harrowing ethical, psychological, and physical demands placed upon a dedicated healer:</p>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin: 18px 0;">
-    <div style="background: rgba(0, 230, 118, 0.08); border-left: 4px solid #00E676; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #00E676; font-size: 16px;">(i) Sublimation of Personal Despair into Sacred Duty:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">When Andrew arrives at Bryngower around midnight, he is tormented by personal disillusionment following a bitter, disappointed quarrel with Christine, the woman he loves. He broods over the cynical failures of marriage among his colleagues &mdash; Bramwell, Edward Page, and Denny. Yet, the moment Joe Morgan appeals for his help, Andrew suppresses his private anguish and channels his entire emotional and intellectual energy into his professional calling.</p>
-    </div>
-
-    <div style="background: rgba(0, 230, 118, 0.08); border-left: 4px solid #00E676; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #00E676; font-size: 16px;">(ii) The Agony of the Dual Medical Crisis:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">The delivery presents an agonizing dilemma. The baby is born completely lifeless, while the mother lies in mortal peril, her pulse failing rapidly under the strain of exhaustion and anesthetic collapse. In this split-second crisis, Andrew must decide whom to save first. He swiftly prioritizes the mother &mdash; injecting hypodermic ether, massaging her heart, and stabilizing her breathing &mdash; before turning his full, desperate attention to the lifeless newborn.</p>
-    </div>
-
-    <div style="background: rgba(0, 230, 118, 0.08); border-left: 4px solid #00E676; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #00E676; font-size: 16px;">(iii) Scientific Ingenuity vs. Passive Resignation:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">The experienced midwife gives up hope immediately, shoving the lifeless child under the bed amidst sodden newspapers as a hopeless stillbirth. Andrew refuses to surrender. Diagnosing the condition as <i>asphyxia pallida</i> (pale suffocation caused by lack of oxygen in the blood), he recalls an obscure clinical treatment observed in a Samaritan hospital. He subjects the limp infant to alternating hot and cold water shocks, vigorous towel friction, and rhythmic bellows-like chest compressions until the spark of life is rekindled.</p>
-    </div>
-
-    <div style="background: rgba(0, 230, 118, 0.08); border-left: 4px solid #00E676; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #00E676; font-size: 16px;">(iv) The Spiritual Rebirth of the Healer:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">The story is as much about the rebirth of Andrew's spirit as it is about the revival of the child. Young doctors often suffer from feelings of theoretical inadequacy and routine monotony. By performing this medical miracle through sheer physical exhaustion and unwavering determination, Andrew transcends dry textbook theory and achieves true professional maturation.</p>
-    </div>
-  </div>
-
-  <!-- SECTION 1.3: DETAILED CHRONOLOGICAL STORYLINE -->
-  <h2 style="color: #00E676; font-weight: bold; border-bottom: 2px solid #00E676; padding-bottom: 6px; margin-top: 30px;">1.3 Detailed Chronological Storyline &amp; Narrative Milestones</h2>
-  
-  <p><b style="color: #00E676;">1. Midnight Encounter at Bryngower:</b> It is nearly midnight when Dr. Andrew Manson walks home to his lodging at Bryngower in the Welsh mining town of Blaenelly. He is emotionally drained and brooding over an unhappy evening with Christine. As he reaches his gate, he finds <b>Joe Morgan</b> &mdash; a burly, anxious coal-miner &mdash; pacing nervously under the street lamp. Joe's wife, Susan, is in labor with their first child after twenty years of marriage, and Joe desperately begs Andrew to come immediately to <b>Number 12, Blaina Terrace</b>.</p>
-
-  <p><b style="color: #00E676;">2. The Vigil at Blaina Terrace:</b> Entering the small, dimly lit bedroom, Andrew finds Susan lying on the bed, assisted by an elderly, experienced midwife and Susan's seventy-year-old mother. Realizing that the delivery will take several hours, Andrew decides not to return home. Squeezing into the warm, narrow kitchen, he accepts a cup of strong tea offered by Susan's mother, who watches him with wise, searching black eyes, fearing the young doctor might abandon them during the long wait.</p>
-
-  <p><b style="color: #00E676;">3. The Agonizing Labor &amp; Delivery:</b> At dawn, after hours of grueling contractions, the labor reaches its climax. Andrew administers carefully dosed ether to relieve Susan's excruciating agony. At half-past three in the morning, a baby boy is delivered. But the triumph turns instantly to horror: the child is completely lifeless, limp, and white.</p>
-
-  <p><b style="color: #00E676;">4. The Immediate Double Crisis:</b> Andrew faces a terrifying crossroads. Susan's pulse is thready, fading rapidly, and her face is gray with terminal collapse. Without hesitation, Andrew hands the lifeless infant to the midwife and throws himself into saving the mother. He injects a hypodermic stimulant of ether into her arm and furiously massages her heart until her pulse steadies and her breathing becomes regular. Having pulled Susan back from the edge of death, Andrew turns to ask: <i>'Where's the child?'</i></p>
-
-  <p><b style="color: #00E676;">5. The Discovery Under the Bed:</b> The frightened midwife gestures toward the bed: assuming the infant was stillborn, she had wrapped it in a coarse cloth and thrust it under the bed among sodden newspapers. Andrew drops to his knees, snatches the baby out, and places it on the table. The child's skin is white and warm; the limbs are flaccid like boneless dough, the head lolling helplessly on a thin neck.</p>
-
-  <p><b style="color: #00E676;">6. Diagnosis of Asphyxia Pallida:</b> Andrew instantly diagnoses the condition as <b>asphyxia pallida</b> &mdash; a severe form of asphyxiation where oxygen deprivation causes total collapse of the autonomic respiratory reflexes. Desperately recalling a clinical technique he had once observed at the Samaritan hospital, Andrew orders the midwife to fetch two large basins &mdash; one filled with cold water and the other with water as hot as his hand can bear.</p>
-
-  <p><b style="color: #00E676;">7. The Hot and Cold Resuscitation Ordeal:</b> When the basins are brought, Andrew plunges the limp child alternately: first into the freezing cold water, then into the steaming hot basin, splashing and shock-treating the child's fragile body. Over and over, he repeats the cycle for fifteen grueling minutes, his shirt soaked with sweat and water, yet the baby remains stubbornly lifeless. The midwife watches with pity and disgust, whispering that it is a hopeless stillbirth, while the grandmother stands motionless against the wall, murmuring silent prayers.</p>
-
-  <p><b style="color: #00E676;">8. The Manual Compression of the Chest:</b> Refusing to quit, Andrew grabs a rough towel and rubs the infant vigorously. Placing the child on the table, he cups his hands around its tiny chest and presses gently, rhythmically releasing and compressing the ribs like a miniature pair of bellows. He continues this exhausting manual resuscitation, trying to force air into the unexpanded lungs.</p>
-
-  <p><b style="color: #00E676;">9. The Miraculous Breath of Life:</b> Just as total physical and emotional defeat seems inevitable, Andrew feels a slight, miraculous twitch beneath his palms. A tiny convulsion heaves the infant's chest. Then another. A small bubble of mucus appears at the nostril. The pale, waxen skin flushes with warm pink blood. The limbs contract, the chest heaves deeply, and suddenly a vibrant, lusty cry tears through the room. The child is alive.</p>
-
-  <p><b style="color: #00E676;">10. Triumphant Dawn:</b> Andrew collapses into a chair, weak, trembling, and utterly drenched in sweat. He hands the crying baby to the nurse; the grandmother weeps silently with her hands clasped in profound thanksgiving. Grabbing his bag, jacket, and hat, Andrew walks downstairs, drinks a cup of water, and reassures the anxious Joe Morgan outside: <i>'Both all right, Joe. A boy.'</i> As Andrew walks down the cobbled streets of Blaenelly in the damp morning mist, his heart overflows with divine ecstasy: <i>'I've done something; oh, God! I've done something real at last.'</i></p>
-
-  <!-- SECTION 1.4: COMPREHENSIVE CHARACTER SKETCHES -->
-  <h2 style="color: #00E676; font-weight: bold; border-bottom: 2px solid #00E676; padding-bottom: 6px; margin-top: 30px;">1.4 Comprehensive Character Sketches &amp; Clinical Profiles</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 15px;">
-    <!-- ANDREW MANSON -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(0, 230, 118, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #00E676; margin: 0 0 8px 0; font-size: 18px;">1. Dr. Andrew Manson &mdash; The Dedicated, Tenacious Healer</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        Andrew Manson is a young, newly qualified Scottish doctor serving as assistant to Dr. Edward Page in Blaenelly. Highly sensitive, conscientious, and idealistic, he arrives at the Morgan household burdened by romantic heartbreak and exhaustion. Yet, the crisis calls forth his highest professional reserves. When faced with twin tragedies &mdash; a collapsing mother and a stillborn baby &mdash; Andrew displays exceptional clinical judgment, decisive triage, and superhuman tenacity. Refusing to concede defeat to textbook finality or the midwife's resignation, he battles for thirty agonizing minutes until life is restored. His victory represents the sacred essence of medicine: relentless human commitment prevailing against overwhelming odds.
-      </p>
-    </div>
-
-    <!-- JOE MORGAN -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(0, 230, 118, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #00E676; margin: 0 0 8px 0; font-size: 18px;">2. Joe Morgan &mdash; The Devoted, Anxious Welsh Miner</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        Joe Morgan is a big, strong, burly coal-miner who works hard in the Blaenelly pits. Married to Susan for twenty years without children, this pregnancy is the supreme hope and prayer of his life. His immense anxiety prevents him from entering the bedroom; instead, he waits outside on the cold pavement, pacing back and forth in silent agony. His relief and tearful gratitude at the doctor's final news capture the deep emotional stakes of working-class parenthood.
-      </p>
-    </div>
-
-    <!-- SUSAN MORGAN -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(0, 230, 118, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #00E676; margin: 0 0 8px 0; font-size: 18px;">3. Susan Morgan &mdash; The Courageous, Middle-Aged Mother</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        Susan is nearly forty years old, undergoing her first delivery after two decades of longing. She endures hours of intense physical pain with remarkable fortitude, placing total trust in young Dr. Manson. Her profound motherly yearning is so fierce that before undergoing anesthesia, she instructs her mother to ensure that the doctor does not give her anything that might harm the unborn child. Her survival after severe circulatory collapse is a testament to both medical intervention and maternal endurance.
-      </p>
-    </div>
-
-    <!-- SUSAN'S MOTHER -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(0, 230, 118, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #00E676; margin: 0 0 8px 0; font-size: 18px;">4. Susan's Mother &mdash; The Wise, Venerable Matriarch</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        The seventy-year-old grandmother is a tall, gray-haired woman with gentle, searching black eyes that reflect decades of life's hardships. Perceptive and intuitive, she senses Andrew's fatigue and serves him tea to ensure he remains at the house. During the harrowing resuscitation struggle, she stands frozen against the wall, whispering prayers with lips that barely move. Her silent tears of thanksgiving when the baby cries provide one of the story's most moving spiritual moments.
-      </p>
-    </div>
-
-    <!-- THE MIDWIFE -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(0, 230, 118, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #00E676; margin: 0 0 8px 0; font-size: 18px;">5. The Midwife / Nurse &mdash; The Jaded, Resigned Pragmatist</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        The stout, elderly midwife represents traditional, fatalistic clinical resignation. Having witnessed countless stillbirths in the mining settlement, she quickly assumes the lifeless infant is doomed, unceremoniously depositing it under the bed. She views Andrew's frenzied hot-and-cold water resuscitation with skepticism and pity, considering it a futile desecration of a corpse. Her astonishment when the baby heaves its first breath underscores the triumph of visionary medical perseverance over cynical routine.
-      </p>
-    </div>
-  </div>
-
-  <!-- SECTION 1.5: MASTER LITERARY & DRAMATIC DEVICES TABLE -->
-  <h2 style="color: #00E676; font-weight: bold; border-bottom: 2px solid #00E676; padding-bottom: 6px; margin-top: 30px;">1.5 Master Table of Literary Devices &amp; Narrative Techniques</h2>
-
-  <div class="table-responsive" style="overflow-x: auto; margin-top: 15px;">
-    <table style="width: 100%; border-collapse: collapse; border: 1.5px solid #00E676; font-size: 14.5px;">
-      <thead>
-        <tr style="background: rgba(0, 230, 118, 0.2); color: #00E676;">
-          <th style="padding: 10px; border: 1px solid #00E676; text-align: left;">Literary Device</th>
-          <th style="padding: 10px; border: 1px solid #00E676; text-align: left;">Textual Line / Illustrative Incident</th>
-          <th style="padding: 10px; border: 1px solid #00E676; text-align: left;">Artistic &amp; Thematic Significance</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3); font-weight: bold; color: #00E676;">1. High-Tension Suspense</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3);">The ticking minutes of hot and cold water immersion while the child stays limp.</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3);">Builds an unbearable, visceral race against time where every passing second represents irreversible brain death.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3); font-weight: bold; color: #00E676;">2. Clinical Realism</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3);">Hypodermic injection of ether, diagnosis of <i>asphyxia pallida</i>, mucus clearance.</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3);">Rooted in Cronin's authentic medical training, lending authoritative credibility and dramatic weight to the narrative.</td>
-        </tr>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3); font-weight: bold; color: #00E676;">3. Character Foil</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3);">The fatalistic midwife shoving the baby under the bed vs. Andrew fighting till exhaustion.</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3);">Contrasts cynical resignation with heroic, passionate medical commitment.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3); font-weight: bold; color: #00E676;">4. Symbolism</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3);">The grey morning mist giving way to daylight as Andrew walks down the cobbled street.</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3);">Symbolizes the transition from deathly shadow and personal despair into the clear light of spiritual purpose.</td>
-        </tr>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3); font-weight: bold; color: #00E676;">5. Simile &amp; Tactile Imagery</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3);"><i>'The limp head lolling back... the limbs like boneless dough... pressing like a bellows.'</i></td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3);">Evokes tactile vulnerability, making the lifelessness of the infant palpable to the reader.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3); font-weight: bold; color: #00E676;">6. Spiritual Epiphany</td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3);"><i>'I've done something; oh, God! I've done something real at last.'</i></td>
-          <td style="padding: 10px; border: 1px solid rgba(0, 230, 118, 0.3);">Marks Andrew's profound realization that true living is achieved through selfless, life-saving human service.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 1.6: VOCABULARY & GLOSSARY -->
-  <h2 style="color: #00E676; font-weight: bold; border-bottom: 2px solid #00E676; padding-bottom: 6px; margin-top: 30px;">1.6 High-Yield Clinical &amp; Contextual Vocabulary</h2>
-
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 15px;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #00E676; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #00E676;">Asphyxia Pallida:</b> <span style="color: #CBD5E1;">A dangerous form of newborn asphyxiation characterized by pale, waxen skin, limp flaccid muscles, and absence of breathing reflexes due to severe oxygen starvation.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #00E676; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #00E676;">Flaccid:</b> <span style="color: #CBD5E1;">Soft and hanging limply or loosely, especially so as to look or feel unpleasant; boneless.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #00E676; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #00E676;">Hypodermic:</b> <span style="color: #CBD5E1;">Relating to the region immediately beneath the skin; an injection administered with a syringe into subcutaneous tissue.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #00E676; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #00E676;">Sodden:</b> <span style="color: #CBD5E1;">Saturated with liquid, especially water or moisture; soaking wet.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #00E676; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #00E676;">Bellows:</b> <span style="color: #CBD5E1;">A mechanical device constructed to pump a strong blast of air, used metaphorically to describe manual compression of the infant's ribs.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #00E676; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #00E676;">Convulsive:</b> <span style="color: #CBD5E1;">Producing or consisting of sudden, violent, irregular movements of the body caused by involuntary muscle contraction.</span>
-    </div>
-  </div>
-
-  <!-- SECTION 1.7: CHRONOLOGICAL PLOT FLOW -->
-  <h2 style="color: #00E676; font-weight: bold; border-bottom: 2px solid #00E676; padding-bottom: 6px; margin-top: 30px;">1.7 Chronological Plot Flowchart</h2>
-
-  <div style="background: rgba(0, 230, 118, 0.05); border: 1.5px dashed #00E676; border-radius: 8px; padding: 16px; margin-top: 15px;">
-    <div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #E0E0E0;">
-      <div><b style="color: #00E676;">Step 1:</b> Midnight encounter at Bryngower &mdash; Joe Morgan pleads with Andrew to attend Susan's delivery.</div>
-      <div><b style="color: #00E676;">Step 2:</b> Kitchen vigil &mdash; Andrew broods over Christine while Susan's mother watches him over hot tea.</div>
-      <div><b style="color: #00E676;">Step 3:</b> The Delivery &mdash; Anesthetic administered; lifeless, limp baby boy born at 3:30 AM.</div>
-      <div><b style="color: #00E676;">Step 4:</b> Dual Crisis &mdash; Mother in collapse; Andrew injects ether and revives Susan before seeking the child.</div>
-      <div><b style="color: #00E676;">Step 5:</b> Discovery &mdash; Lifeless baby found shoved under the bed in sodden newspapers; diagnosed with <i>asphyxia pallida</i>.</div>
-      <div><b style="color: #00E676;">Step 6:</b> Resuscitation Ordeal &mdash; Alternating hot and cold water plunge shocks, rough towel friction, and bellows compressions.</div>
-      <div><b style="color: #00E676;">Step 7:</b> The Miracle &mdash; Mucus cleared, chest heaves convulsively, skin flushes pink, lusty cry erupts.</div>
-      <div><b style="color: #00E676;">Step 8:</b> Rebirth &mdash; Andrew walks into the Blaenelly mist rejoicing: <i>'I've done something real at last.'</i></div>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 2: BOARD SOLUTIONS                            */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngS4HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- SECTION A: EXTRACT-BASED QUESTIONS -->
-  <h2 style="color: #00E676; font-weight: bold; border-bottom: 2px solid #00E676; padding-bottom: 6px;">Section A: Extract-Based Objective Questions (1 Mark Each)</h2>
-
-  <!-- EXTRACT 1 -->
-  <div style="background: rgba(0, 230, 118, 0.05); border-left: 4px solid #00E676; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #69F0AE; font-weight: bold; font-size: 15px;">EXTRACT 1</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "Though it was nearly midnight when Andrew reached Bryngower, he found Joe Morgan waiting for him, walking up and down with short steps between the closed surgery and the entrance to the house. At the sight of him the burly driller's face expressed relief. 'Doctor, I'm glad to see you. I've been back and forward here this last hour. The missus wants ye &mdash; before time, too.'"
-    </p>
-    <p><b style="color: #00E676;">(i) Who was waiting for Dr. Andrew Manson at midnight?</b><br/>
-    <b>Answer:</b> Joe Morgan, a burly coal-miner and driller.</p>
-    <p><b style="color: #00E676;">(ii) Why was Joe Morgan pacing back and forth with anxiety?</b><br/>
-    <b>Answer:</b> His wife Susan was in labor with their first child ahead of her expected delivery date.</p>
-    <p><b style="color: #00E676;">(iii) For how long had Joe Morgan and his wife been married?</b><br/>
-    <b>Answer:</b> Nearly twenty years without children.</p>
-    <p><b style="color: #00E676;">(iv) What personal emotional state was Andrew experiencing before meeting Joe?</b><br/>
-    <b>Answer:</b> He was dejected, mentally exhausted, and brooding over a disappointed evening with Christine.</p>
-  </div>
-
-  <!-- EXTRACT 2 -->
-  <div style="background: rgba(0, 230, 118, 0.05); border-left: 4px solid #00E676; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #69F0AE; font-weight: bold; font-size: 15px;">EXTRACT 2</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "As he gazed at the still form a shiver of horror passed over Andrew. After all that he had promised! His face, heated with his previous exertions, chilled suddenly. He hesitated between his desire to resuscitate the child and his obligation to the mother, who was herself in a desperate state. The dilemma was so urgent he did not solve it consciously; and on impulse, he turned to the mother."
-    </p>
-    <p><b style="color: #00E676;">(i) What sight caused a 'shiver of horror' to pass over Andrew?</b><br/>
-    <b>Answer:</b> The lifeless, limp, and apparently stillborn body of the newborn baby boy.</p>
-    <p><b style="color: #00E676;">(ii) What desperate condition was the mother in at that moment?</b><br/>
-    <b>Answer:</b> She was in a state of severe collapse, her pulse fading and her heartbeat dangerously weak.</p>
-    <p><b style="color: #00E676;">(iii) How did Andrew resolve the agonizing medical dilemma?</b><br/>
-    <b>Answer:</b> By acting on clinical impulse to save the mother first before attempting to revive the infant.</p>
-    <p><b style="color: #00E676;">(iv) What medication did Andrew inject to revive the mother's collapsing heart?</b><br/>
-    <b>Answer:</b> A hypodermic injection of ether.</p>
-  </div>
-
-  <!-- EXTRACT 3 -->
-  <div style="background: rgba(0, 230, 118, 0.05); border-left: 4px solid #00E676; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #69F0AE; font-weight: bold; font-size: 15px;">EXTRACT 3</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "The child was not stillborn, but resuscitated from a condition of asphyxia pallida. The white skin was warm, the limp head rolled on the thin neck. The limbs seemed boneless. The whiteness meant only one thing: suffocation, lack of oxygen in the blood. Instantly, his mind clicked back to a case he had once seen in the Samaritan, to the treatment that had been used."
-    </p>
-    <p><b style="color: #00E676;">(i) What clinical diagnosis did Andrew formulate for the child's condition?</b><br/>
-    <b>Answer:</b> <i>Asphyxia pallida</i> (pale suffocation caused by acute oxygen deficiency).</p>
-    <p><b style="color: #00E676;">(ii) What physical symptoms indicated this specific condition?</b><br/>
-    <b>Answer:</b> Warm white skin, boneless limp limbs, and a completely flaccid, lolling head.</p>
-    <p><b style="color: #00E676;">(iii) Where had Andrew previously observed a similar case and its treatment?</b><br/>
-    <b>Answer:</b> At the Samaritan hospital during his medical training.</p>
-    <p><b style="color: #00E676;">(iv) What two items did Andrew immediately order the nurse to bring?</b><br/>
-    <b>Answer:</b> Two large basins &mdash; one filled with cold water, and the other with hot water.</p>
-  </div>
-
-  <!-- EXTRACT 4 -->
-  <div style="background: rgba(0, 230, 118, 0.05); border-left: 4px solid #00E676; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #69F0AE; font-weight: bold; font-size: 15px;">EXTRACT 4</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "As he pressed his hands upon the small chest, suddenly, under his palms, the chest gave a short, convulsive heave, another... and another... Andrew turned giddy. The sense of life, springing beneath his fingers after all that unavailing striving, was so exquisite it almost made him faint. Then, expanding in a burst, the child began to cry."
-    </p>
-    <p><b style="color: #00E676;">(i) What physical sensation under his hands caused Andrew to turn giddy?</b><br/>
-    <b>Answer:</b> The small, convulsive heaves of the baby's chest as spontaneous breathing commenced.</p>
-    <p><b style="color: #00E676;">(ii) How had Andrew been pressing the child's ribs prior to this miracle?</b><br/>
-    <b>Answer:</b> Rhythmically compressing and releasing the chest like a miniature bellows.</p>
-    <p><b style="color: #00E676;">(iii) What sound confirmed beyond doubt that the child was saved?</b><br/>
-    <b>Answer:</b> A burst of healthy, lusty crying from the newborn infant.</p>
-    <p><b style="color: #00E676;">(iv) What exclamation did Andrew murmur as he walked into the morning mist?</b><br/>
-    <b>Answer:</b> <i>'I've done something; oh, God! I've done something real at last.'</i></p>
-  </div>
-
-  <!-- SECTION B: SHORT ANSWER QUESTIONS -->
-  <h2 style="color: #00E676; font-weight: bold; border-bottom: 2px solid #00E676; padding-bottom: 6px; margin-top: 30px;">Section B: Short Answer Questions (3 Marks | 40-50 Words)</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 15px;">
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 4px 0; font-size: 16px;">Q1: Why was Joe Morgan pacing nervously outside Andrew's house at midnight?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Joe Morgan had been married to Susan for twenty years without children, making this pregnancy their supreme prayer. When Susan went into premature labor, Joe's intense anxiety drove him to wait outside the doctor's house to bring him immediately to Blaina Terrace.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 4px 0; font-size: 16px;">Q2: What troubled Andrew Manson's thoughts as he waited in the kitchen?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Andrew was tormented by thoughts of Christine, the girl he loved, following a bitter quarrel. He brooded cynically over the failed marriages of his colleagues &mdash; Bramwell, Page, and Denny &mdash; questioning whether harmonious romantic union was an unattainable illusion.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 4px 0; font-size: 16px;">Q3: Why did Susan's mother offer Andrew a cup of tea during the midnight vigil?</h3>
-      <p style="margin: 0;"><b>Answer:</b> The wise seventy-year-old grandmother sensed Andrew's fatigue and underlying restlessness. Fearing that the young doctor might become impatient during the long labor and leave the house, she served him hot tea to ensure he stayed by Susan's side.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 4px 0; font-size: 16px;">Q4: What was Susan Morgan's primary concern before receiving anesthesia?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Susan's mother revealed that Susan was terrified that the anesthetic chloroform/ether might harm her unborn child. She had pleaded that she would rather endure agonizing labor pain than endanger the precious baby she had waited twenty years to bear.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 4px 0; font-size: 16px;">Q5: Describe the critical condition of the mother immediately after the delivery.</h3>
-      <p style="margin: 0;"><b>Answer:</b> Susan lay in a state of perilous cardiovascular collapse. Her pulse was thready and fading rapidly, her breathing grew shallow, and her face turned deathly gray, requiring instantaneous medical intervention before she succumbed to fatal shock.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 4px 0; font-size: 16px;">Q6: How did Andrew revive Susan Morgan from her cardiovascular collapse?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Acting decisively, Andrew smashed an ampoule, filled a syringe, and administered a hypodermic injection of ether into her arm. He then vigorously massaged her heart until her pulse strengthened and regular respiration was restored.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 4px 0; font-size: 16px;">Q7: Where did Andrew find the newborn baby, and what was its appearance?</h3>
-      <p style="margin: 0;"><b>Answer:</b> He found the baby shoved under the bed in sodden newspapers, where the fatalistic midwife had discarded it. The infant's body was warm but completely white, with boneless limp limbs and a flaccid head lolling on a thin neck.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 4px 0; font-size: 16px;">Q8: What is asphyxia pallida, and how did Andrew diagnose it?</h3>
-      <p style="margin: 0;"><b>Answer:</b> <i>Asphyxia pallida</i> is a severe form of neonatal suffocation caused by acute oxygen deficiency in the blood. Andrew diagnosed it from the child's waxy pallor, flaccid musculature, and absence of breathing reflexes, recognizing it from his Samaritan hospital training.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 4px 0; font-size: 16px;">Q9: Explain the hot-and-cold water treatment Andrew administered to the child.</h3>
-      <p style="margin: 0;"><b>Answer:</b> Andrew had the nurse bring two basins &mdash; one freezing cold, the other steaming hot. He plunged the limp child alternately from the cold into the hot basin, using the intense thermal shock to stimulate the dormant respiratory nervous reflex.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 4px 0; font-size: 16px;">Q10: What manual resuscitation method did Andrew apply after the water basins?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Wrapping the infant in a rough towel, Andrew rubbed its skin vigorously to promote circulation. He then placed his hands around its ribs and rhythmically pressed and relaxed the tiny chest, functioning like a human bellows to expand the lungs.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 4px 0; font-size: 16px;">Q11: How did the room react when the child finally drew breath and cried?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Andrew turned dizzy with joy; the pessimistic nurse crossed herself in holy terror and sobbed; while the old grandmother stood motionless against the wall, weeping tears of silent gratitude with her hands clasped in profound prayer.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 4px 0; font-size: 16px;">Q12: Why did Andrew exclaim, 'I've done something real at last!' at the end?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Andrew realized that by snatching two human lives from certain death through sheer dedication and medical tenacity, he had transcended theoretical mediocrity and achieved a profound, life-affirming triumph that validated his entire medical vocation.</p>
-    </div>
-  </div>
-
-  <!-- SECTION C: LONG ANSWER QUESTIONS -->
-  <h2 style="color: #00E676; font-weight: bold; border-bottom: 2px solid #00E676; padding-bottom: 6px; margin-top: 30px;">Section C: Long Answer Questions (5-6 Marks | 120-150 Words)</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 18px; margin-top: 15px;">
-    <!-- LA 1 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(0, 230, 118, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #00E676; margin: 0 0 8px 0; font-size: 17px;">Q1: Describe the dual crisis faced by Dr. Andrew Manson at Number 12, Blaina Terrace. How did he resolve it?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #00E676;">Introduction:</b> In 'Birth', A.J. Cronin portrays a harrowing medical ordeal where a young doctor is simultaneously confronted with maternal collapse and neonatal asphyxiation.<br/><br/>
-        <b style="color: #00E676;">Core Thematic Analysis:</b> After hours of grueling labor, Susan Morgan delivers a lifeless, limp baby boy at 3:30 AM. Instantly, Andrew is paralyzed by a terrifying dilemma: Susan's pulse is fading under terminal shock, while her long-awaited newborn appears stillborn. Acting on instinctive clinical triage, Andrew prioritizes the mother. He injects hypodermic ether and furiously massages her heart until regular breathing resumes. Only then does he retrieve the child from beneath the bed, where the nurse had abandoned it among sodden newspapers. Diagnosing <i>asphyxia pallida</i>, Andrew subjects the baby to alternating hot and cold water shocks, followed by rhythmic bellows-like chest compressions, refusing to surrender to exhaustion.<br/><br/>
-        <b style="color: #00E676;">Concluding Takeaway:</b> Andrew's presence of mind, decisive prioritization, and relentless clinical perseverance save both mother and child, demonstrating the supreme nobility of medical practice.</p>
-    </div>
-
-    <!-- LA 2 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(0, 230, 118, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #00E676; margin: 0 0 8px 0; font-size: 17px;">Q2: Analyze the character of Dr. Andrew Manson. How does this experience transform him personally and professionally?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #00E676;">Introduction:</b> Dr. Andrew Manson begins the narrative as a fatigued, disillusioned assistant doctor, but emerges as a mature, fulfilled physician through the crucible of clinical trial.<br/><br/>
-        <b style="color: #00E676;">Core Thematic Analysis:</b> When Andrew arrives at Blaina Terrace, he is weighed down by romantic cynicism following a quarrel with Christine, viewing marriage as a hollow trap. However, confronting the raw, desperate stakes of the Morgan family &mdash; waiting twenty years for a child &mdash; purges his petty gloom. During the resuscitation struggle, Andrew pushes himself beyond physical and nervous exhaustion, defying the midwife's fatalism. When the infant's chest finally heaves and cries, Andrew experiences an ecstatic spiritual epiphany. He realizes that saving human life is the ultimate sacred reality of his existence.<br/><br/>
-        <b style="color: #00E676;">Concluding Takeaway:</b> By conquering death through selfless dedication, Andrew achieves a personal and professional rebirth, stepping into the dawn of Blaenelly with newfound maturity and profound faith in his vocation.</p>
-    </div>
-
-    <!-- LA 3 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(0, 230, 118, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #00E676; margin: 0 0 8px 0; font-size: 17px;">Q3: Contrast the attitudes of Dr. Andrew Manson and the midwife toward the stillborn infant. What does this contrast signify?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #00E676;">Introduction:</b> A.J. Cronin creates a striking contrast between the jaded fatalism of the experienced midwife and the fierce, scientific tenacity of young Dr. Andrew Manson.<br/><br/>
-        <b style="color: #00E676;">Core Thematic Analysis:</b> The elderly midwife represents institutional resignation conditioned by frequent tragedies in impoverished mining settlements. Seeing the baby limp, white, and unbreathing, she declares it dead without hesitation and unceremoniously shoves it beneath the bed among sodden newspapers. She watches Andrew's frantic resuscitation efforts with pity and skepticism, viewing it as an undignified desecration of a corpse. Conversely, Andrew combines medical curiosity with profound empathy. Recognizing <i>asphyxia pallida</i>, he refuses to surrender to textbook defeat, battling for fifteen grueling minutes with hot and cold water and manual compressions until life bursts forth.<br/><br/>
-        <b style="color: #00E676;">Concluding Takeaway:</b> This contrast emphasizes that true medical progress and human triumph require passionate commitment and visionary determination, rather than complacent routine and cynical resignation.</p>
-    </div>
-
-    <!-- LA 4 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(0, 230, 118, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #00E676; margin: 0 0 8px 0; font-size: 17px;">Q4: Discuss the significance of the title 'Birth'. In what multiple ways is the concept of birth explored in the story?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #00E676;">Introduction:</b> The title 'Birth' operates on physical, emotional, and spiritual dimensions, symbolizing multiple renewals of life and purpose.<br/><br/>
-        <b style="color: #00E676;">Core Thematic Analysis:</b> On the primary physical level, the story chronicles the agonizing, miraculous birth of Susan and Joe Morgan's first child after twenty years of barren longing. Second, it signifies the miraculous resurrection of the infant from the suffocating clutches of <i>asphyxia pallida</i>, effectively being born twice in one morning. Third, it represents the emotional rebirth of Susan Morgan, pulled back from fatal cardiovascular shock. Most significantly, it marks the spiritual and professional rebirth of Dr. Andrew Manson: he sheds his youthful cynicism, personal dejection, and theoretical doubt, walking into the dawn with an unshakeable sense of accomplishment and calling.<br/><br/>
-        <b style="color: #00E676;">Concluding Takeaway:</b> Cronin's title brilliantly encapsulates the triumph of life over death, celebrating the perpetual renewal of the human spirit through dedication, love, and professional excellence.</p>
-    </div>
-
-    <!-- LA 5 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(0, 230, 118, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #00E676; margin: 0 0 8px 0; font-size: 17px;">Q5: How does Cronin establish atmosphere, suspense, and emotional resonance in 'Birth'?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #00E676;">Introduction:</b> A.J. Cronin masterfully combines atmospheric Welsh mining realism, relentless suspense, and profound emotional stakes to create an unforgettable narrative.<br/><br/>
-        <b style="color: #00E676;">Core Thematic Analysis:</b> The story opens in the oppressive midnight gloom of Blaenelly, with Joe Morgan pacing under a dim street lamp, immediately establishing high emotional stakes. Inside the cramped, stuffy kitchen of Blaina Terrace, the ticking clock, the grandmother's searching black eyes, and the mother's moans heighten tension. Cronin uses tactile sensory details &mdash; the smell of ether, the scald of hot water, the chill of cold basins, the limp, dough-like infant limbs, and the sweat-soaked doctor. The climax builds agonizingly as seconds tick away, culminating in the visceral explosion of the infant's first cry, followed by the quiet majesty of dawn mist.<br/><br/>
-        <b style="color: #00E676;">Concluding Takeaway:</b> Cronin's precise pacing and authentic clinical atmosphere elevate a routine obstetrical case into a timeless, pulse-pounding drama of human resilience and triumphant love.</p>
-    </div>
-  </div>
-
-  <!-- SECTION D: NCERT OFFICIAL TEXTBOOK EXERCISE SOLUTIONS -->
-  <h2 style="color: #00E676; font-weight: bold; border-bottom: 2px solid #00E676; padding-bottom: 6px; margin-top: 30px;">Section D: NCERT Official Textbook Exercise Solutions (Reading with Insight)</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 15px;">
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 6px 0; font-size: 16px;">Q1: 'I have done something; oh, God! I've done something real at last.' Why does Andrew say this? What does it mean?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Andrew says this in a state of profound emotional and spiritual ecstasy as he walks out into the dawn mist of Blaenelly. Throughout his young medical career, he had often felt that medicine was a routine series of mundane remedies, textbook prescriptions, and uncertain outcomes. Moreover, his recent quarrel with Christine had left him cynical and empty. However, on this night, through superhuman tenacity and refusing to accept the defeat of death, he snatched two human lives &mdash; reviving a mother on the brink of cardiac collapse and restoring breath to an apparently stillborn child. The exclamation signifies his profound realization that he has transcended theoretical mediocrity and performed a genuine, life-affirming miracle that validates his entire existence as a true healer.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 6px 0; font-size: 16px;">Q2: 'There lies a great difference between textbook medicine and the world of a practising physician.' Discuss.</h3>
-      <p style="margin: 0;"><b>Answer:</b> Textbook medicine provides structured scientific theories, anatomical classifications, and generalized therapeutic guidelines under ideal, sterile laboratory conditions. However, the world of a practicing physician is messy, unpredictable, and charged with intense emotional pressure. In the field, a doctor must deal with desperate families, agonizing time constraints, inadequate equipment, and split-second life-and-death crises. While textbooks declared a limp, white infant unbreathing for several minutes as biologically stillborn, Andrew's clinical intuition, tenacity, and memory of an obscure resuscitation technique enabled him to improvise with basins of hot and cold water and rough towels. A real physician must combine scientific knowledge with emotional courage, moral determination, and relentless grit &mdash; qualities that no textbook can teach.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 6px 0; font-size: 16px;">Q3: How was Andrew's personal life conflicting with his professional duties in the story?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Andrew arrived at the Morgan household in a state of severe mental depression and emotional turmoil following an unhappy quarrel with Christine, the woman he deeply loved. As he sat by the kitchen fire waiting for Susan's labor to progress, his mind was overwhelmed by cynical thoughts about marriage. He reflected on the miserable domestic failures of his colleagues &mdash; Bramwell trapped by an unfaithful wife, Edward Page bound to a shrewish woman, and Denny living in cynical bachelorhood. These negative reflections threatened to cloud his judgment and drain his energy. However, the acute crisis of the delivery demanded total professional commitment, forcing Andrew to suppress his personal despair and sublimate his sorrow into heroic medical action.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #00E676; margin: 0 0 6px 0; font-size: 16px;">Q4: What role did Susan's mother play during the critical delivery?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Susan's mother, a wise and venerable seventy-year-old woman, served as an anchor of quiet strength and emotional perception throughout the night. Recognizing Andrew's fatigue and restlessness, she intuitively realized that he might leave during the prolonged labor, and tactfully offered him tea to keep him in the house. She conveyed Susan's deep anxiety about the baby's safety under anesthesia, impressing upon Andrew the immense sacredness of this delivery. During the desperate struggle to revive the child, she stood motionless against the wall, murmuring silent prayers with profound spiritual faith. Her presence provided a steadying, reverent atmosphere that dignified Andrew's clinical battle.</p>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 3: INTERACTIVE MCQS                           */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngS4Mcqs = [
-  {
-    "id": "c11-eng-s4-m1",
-    "question": "What was the name of the mining town where Dr. Andrew Manson was practicing?",
-    "options": [
-      "A):   Blaenelly",
-      "B):   Cardross",
-      "C):   Edinburgh",
-      "D):   Aberdeen"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Andrew Manson was working as an assistant physician in the Welsh mining town of Blaenelly."
+import { ChapterContent } from "../types";
+
+export const c11EngS4: ChapterContent = {
+  "id": "c11-eng-s4",
+  "number": 4,
+  "title": "Birth",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 230, 118, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00E676; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00E676; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #C8FFDE; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #C8FFDE; font-weight: 700; }\n  .hl { color: #00E676; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #00E676; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #00E676; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(0, 230, 118, 0.10); border: 1.5px dashed #00E676; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #00E676; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(0, 230, 118, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(0, 230, 118, 0.18); border: 1px solid #00E676; color: #C8FFDE; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(0, 230, 118, 0.2); color: #C8FFDE; }\n  .q-card .q-text, .q-card .sub-q { color: #00E676 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(0, 230, 118, 0.35) !important; } .q-card .q-title { color: #00E676 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #C8FFDE !important; } .q-card .sol-box { border-left-color: #00E676 !important; } .q-card .ext { background: rgba(0, 230, 118, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Title</td><td>Birth</td></tr><tr><td style=\"white-space:nowrap\">Author</td><td>A.J. Cronin (1896–1981)</td></tr><tr><td style=\"white-space:nowrap\">Book</td><td>Snapshots (Supplementary Reader)</td></tr><tr><td style=\"white-space:nowrap\">Source</td><td>The novel <i>The Citadel</i> (1937)</td></tr><tr><td style=\"white-space:nowrap\">Main character</td><td>Dr. Andrew Manson, a young doctor</td></tr><tr><td style=\"white-space:nowrap\">Other characters</td><td>Joe and Susan Morgan, Susan’s mother, the midwife</td></tr><tr><td style=\"white-space:nowrap\">Setting</td><td>Blaenelly, a mining town in Wales; from midnight to dawn</td></tr><tr><td style=\"white-space:nowrap\">Central idea</td><td>Courage and devotion to duty can bring life out of death</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Key Ideas at a Glance</div><div class=\"sol-step\"><div class=\"sec\">(a) Genre and source</div><div class=\"rev\">It is a <b>realistic story</b> about a doctor’s work, taken from the novel <i>The Citadel</i>. Cronin was himself a doctor, so every detail is true to life.</div><div class=\"sec\">(b) Central conflict</div><div class=\"rev\">A young doctor has to save <b>two lives at the same time</b>: a mother whose strength is sinking and a child who is born without any sign of life.</div><div class=\"sec\">(c) The change in Andrew</div><div class=\"rev\">He begins the night <b>unhappy</b> about his own life. By dawn he is full of joy, because he has “done something real at last”.</div><div class=\"sec\">(d) Key symbols</div><div class=\"rev\">The <b>basins of hot and cold water</b> (the fight for life), the <b>wet newspapers</b> (giving up hope), the <b>first breath</b> (victory) and the <b>dawn</b> (a new beginning).</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. About the Author</div><div class=\"sol-step\"><div class=\"rev\"><b>Archibald Joseph Cronin</b> (1896–1981) was a Scottish doctor and novelist. He was born in <b>Cardross</b> and studied medicine at the University of <b>Glasgow</b>. He served as a surgeon in the Royal Navy during the First World War.</div><div class=\"rev\">He then worked in the <b>mining towns of South Wales</b>, where he saw poverty, illness and brave people. These experiences went into his novels.</div><div class=\"rev\"><b><i>The Citadel</i></b> (1937) showed the faults of the medical system of his time. It made people think about better health care for all and is said to have helped the idea of the National Health Service in Britain.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. The Meaning of the Title</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">“Birth” has more than one meaning in the story:</div><div class=\"pt\">the birth of the Morgans’ <b>child</b> after nearly twenty years;</div><div class=\"pt\">the <b>second birth</b> of the child, who is brought back to life;</div><div class=\"pt\">a new life for the <b>mother</b>, who is saved from death;</div><div class=\"pt\">the birth of a <b>real doctor</b> in Andrew, who gains faith in himself.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Themes Explained</div><div class=\"sol-step\"><div class=\"sec\">(i) Duty above personal sorrow</div><div class=\"rev\">Andrew is upset about Christine. But when Joe asks for help, he goes at once. In work he <b>forgets his own trouble</b>.</div><div class=\"sec\">(ii) Never giving up</div><div class=\"rev\">The midwife thinks the child is dead. Andrew goes on trying, even when it seems hopeless. His <b>perseverance</b> wins.</div><div class=\"sec\">(iii) Textbook and real life</div><div class=\"rev\">Books give knowledge. A real crisis needs <b>quick thinking, courage and feeling</b> as well.</div><div class=\"sec\">(iv) Love of parents</div><div class=\"rev\">Joe’s worry, Susan’s fear for the baby and the grandmother’s prayer show how precious a child is.</div><div class=\"sec\">(v) Joy of service</div><div class=\"rev\">Andrew earns no prize. Yet he feels a happiness greater than any reward, because he has <b>saved lives</b>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Summary of the Story</div><div class=\"sol-step\"><div class=\"sec\">(a) Joe Morgan is waiting</div><div class=\"rev\">It is nearly midnight when <b>Andrew Manson</b> reaches Bryngower. He has spent a disappointing evening with <b>Christine</b>, whom he loves. <b>Joe Morgan</b>, a burly driller, is waiting for him. His wife Susan is going to have her baby, before time. They have been married nearly <b>twenty years</b>, and it is their first child. Andrew takes his bag and goes with him to <b>Number 12, Blaina Terrace</b>. Joe stays outside, because he is too anxious to go in.</div><div class=\"sec\">(b) The long wait</div><div class=\"rev\">In the small bedroom are the midwife and Susan’s mother, a tall, grey-haired woman of nearly <b>seventy</b>. Andrew sees that the birth will take some time. The old lady fears that he may leave, and offers him <b>tea</b>. He says that he will not go. She tells him that Susan does not want any medicine that may harm the baby.</div><div class=\"rev\">Sitting in the kitchen, he thinks about Christine and about <b>marriage</b>. He loves her, but the marriages of his friends and colleagues have been unhappy: <b>Bramwell</b>, <b>Edward Page</b> and <b>Denny</b>. He is confused and sad.</div><div class=\"sec\">(c) The birth</div><div class=\"rev\">It is a hard struggle. At last a boy is born, <b>lifeless</b>. A shiver of horror passes over Andrew. He had promised so much!</div><div class=\"sec\">(d) The mother is saved</div><div class=\"rev\">The mother is also in great danger. She is almost without a pulse. He must choose. He hands the child to the nurse and turns to the mother. He gives her an <b>injection of ether</b> and works hard to strengthen her heart. After a few minutes she is safe.</div><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 178\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"178\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#00E676\" text-anchor=\"middle\" font-weight=\"700\">Two lives in danger at once</text><rect x=\"95\" y=\"36\" width=\"130\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.6\"/><text x=\"160\" y=\"57\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\" font-weight=\"700\">Andrew</text><text x=\"160\" y=\"74\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">must choose</text><path d=\"M130 88 L84 112\" stroke=\"#FFB74D\" stroke-width=\"1.8\"/><path d=\"M190 88 L236 112\" stroke=\"#4FC3F7\" stroke-width=\"1.8\"/><rect x=\"12\" y=\"114\" width=\"140\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#FFB74D\" stroke-width=\"1.6\"/><text x=\"82\" y=\"135\" font-size=\"11.5\" fill=\"#FFB74D\" text-anchor=\"middle\" font-weight=\"700\">1. Mother first</text><text x=\"82\" y=\"152\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">ether injection, heart</text><rect x=\"168\" y=\"114\" width=\"140\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#4FC3F7\" stroke-width=\"1.6\"/><text x=\"238\" y=\"135\" font-size=\"11.5\" fill=\"#4FC3F7\" text-anchor=\"middle\" font-weight=\"700\">2. Then the child</text><text x=\"238\" y=\"152\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">water, towel, pressing</text></svg></div><div class=\"diagram-caption\">He saves the mother, and then turns to the child.</div></div><div class=\"sec\">(e) Where is the child?</div><div class=\"rev\">He turns and asks for the child. The frightened midwife has put it <b>under the bed</b>, among wet newspapers, thinking that it was stillborn. Andrew pulls it out. The body is limp and white. He understands that it is <b>asphyxia pallida</b>, a kind of suffocation from lack of oxygen. He remembers a case he once saw at the <b>Samaritan</b> hospital.</div><div class=\"sec\">(f) The fight for life</div><div class=\"rev\">He calls for <b>hot and cold water</b> and two basins. He plunges the child first into one and then into the other. Fifteen minutes pass, and nothing happens. The midwife tells him that it is stillborn. He rubs the child with a <b>rough towel</b> and presses and releases its little chest with both hands.</div><div class=\"sec\">(g) The miracle</div><div class=\"rev\">Suddenly the small chest gives a short, <b>convulsive heave</b>, then another and another. A bubble of mucus comes from the tiny nostril. The limbs are no longer boneless, the white skin slowly turns <b>pink</b>, and the child <b>cries</b>. The nurse sobs, and the old woman stands by the wall, praying.</div><div class=\"sec\">(h) Dawn</div><div class=\"rev\">Andrew, weak and wet, gives the child to the nurse. He goes out and tells Joe, “<b>All right, Joe. Both all right.</b>” It is nearly five o’clock. The miners are going to work. He walks on, thinking of nothing but the night’s work: “I’ve done something; oh, God! I’ve done <b>something real at last</b>.”</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Character Sketches</div><div class=\"sol-step\"><div class=\"sec\">1. Dr. Andrew Manson</div><div class=\"pt\"><span class=\"lbl\">Sensitive:</span> He thinks deeply about love and marriage and is easily hurt.</div><div class=\"pt\"><span class=\"lbl\">Devoted to duty:</span> He puts his sorrow aside and stays the whole night.</div><div class=\"pt\"><span class=\"lbl\">Quick and skilful:</span> He decides to save the mother first and remembers the right treatment for the child.</div><div class=\"pt\"><span class=\"lbl\">Determined:</span> He does not stop, though everyone thinks it is hopeless.</div><div class=\"sec\">2. Joe Morgan</div><div class=\"pt\"><span class=\"lbl\">Loving husband:</span> A strong man, but so anxious that he walks up and down outside all night.</div><div class=\"sec\">3. Susan Morgan</div><div class=\"pt\"><span class=\"lbl\">Brave mother:</span> She bears great pain and thinks first of the baby’s safety.</div><div class=\"sec\">4. Susan’s mother</div><div class=\"pt\"><span class=\"lbl\">Wise and calm:</span> She keeps the doctor there with a cup of tea and prays silently.</div><div class=\"sec\">5. The midwife</div><div class=\"pt\"><span class=\"lbl\">Experienced but hopeless:</span> She has seen many dead babies and gives up too soon. At the end she sobs with joy.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Andrew and the Midwife Compared</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Andrew</th><th>Midwife</th></tr><tr><td style=\"white-space:nowrap\">Age</td><td>Young, little experience</td><td>Stout, long experience</td></tr><tr><td style=\"white-space:nowrap\">View</td><td>The child can be saved</td><td>The child is dead</td></tr><tr><td style=\"white-space:nowrap\">Action</td><td>Fights to the end</td><td>Puts it under the bed</td></tr><tr><td style=\"white-space:nowrap\">Lesson</td><td>Hope and effort</td><td>Habit and despair</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. The Treatment, Step by Step</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">1. <b>Mother:</b> injection of ether to strengthen the failing heart, till the pulse is steady.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">2. <b>Child, diagnosis:</b> limp, white, not breathing: asphyxia pallida.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">3. <b>Hot and cold water:</b> the sudden change shocks the body into breathing.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">4. <b>Rough towel:</b> rubbing brings back the flow of blood.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">5. <b>Pressing the chest:</b> works like a pair of bellows and draws air into the lungs.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">6. <b>Result:</b> a heave, a bubble of mucus, pink skin and a cry.</div><div class=\"rev\">These methods belong to the time of the story. Doctors today use oxygen and modern equipment.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Literary Devices</div><div class=\"sol-step\"><div class=\"sec\">Suspense</div><div class=\"rev\">Minute after minute passes and the child does not breathe. We wait anxiously with Andrew.</div><div class=\"sec\">Realism</div><div class=\"rev\">Medical details such as <i>ether</i>, <i>asphyxia pallida</i> and the basins make it seem real.</div><div class=\"sec\">Contrast</div><div class=\"rev\">Andrew’s hope is set against the midwife’s despair, darkness against dawn, and death against life.</div><div class=\"sec\">Symbolism</div><div class=\"rev\" style=\"text-align:left!important\">The <b>dawn</b> stands for new life and new faith.</div><div class=\"sec\">Imagery and simile</div><div class=\"rev\">The <i>“limp head”</i> and <i>“boneless”</i> limbs let us feel the lifeless body. The pressing of the chest is like the working of <b>bellows</b>.</div><div class=\"sec\">Epiphany (sudden understanding)</div><div class=\"rev\"><i>“I’ve done something real at last”</i>: in a flash Andrew sees the meaning of his life’s work.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Critical Notes</div><div class=\"sol-step\"><div class=\"sec\">(a) Why are Andrew’s thoughts of marriage included?</div><div class=\"rev\">They show his state of mind. He is doubtful and unhappy. The birth that follows shows him the <b>other side of marriage</b>: love, waiting and the joy of a child.</div><div class=\"sec\">(b) Was it right to save the mother first?</div><div class=\"rev\">Yes. She was alive and could be saved at once. The child showed no sign of life. A doctor must first save the one who has the <b>best chance</b>.</div><div class=\"sec\">(c) Andrew’s success: knowledge or luck?</div><div class=\"rev\">Both knowledge and will. He knew the treatment, but many would have stopped after a few minutes. His <b>refusal to stop</b> made the difference.</div><div class=\"sec\">(d) The grandmother’s silent prayer</div><div class=\"rev\" style=\"text-align:left!important\">It adds a feeling of holiness. Human effort and faith stand side by side.</div><div class=\"sec\">(e) The ending</div><div class=\"rev\">Andrew does not think of money or praise. The quiet walk at dawn is a fitting close to a night of struggle.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Key Lines Explained</div><div class=\"sol-step\"><div class=\"sec\">“After all that he had promised!”</div><div class=\"rev\">Andrew had given hope to the family. The lifeless child seems to make his promise false. This increases his pain and his effort.</div><div class=\"sec\">“on impulse, he turned to the mother”</div><div class=\"rev\" style=\"text-align:left!important\">There was no time to think. His training and instinct decided for him.</div><div class=\"sec\">“The sense of life, springing beneath his fingers”</div><div class=\"rev\" style=\"text-align:left!important\">This is the <b>climax</b>. The word “springing” is full of joy.</div><div class=\"sec\">“I’ve done something real at last”</div><div class=\"rev\">Till now his work had seemed small and ordinary. Now he knows that he is a true doctor.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 12. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">burly</td><td>big and strong</td></tr><tr><td style=\"white-space:nowrap\">driller</td><td>a miner who bores holes in rock</td></tr><tr><td style=\"white-space:nowrap\">midwife</td><td>a woman who helps at childbirth</td></tr><tr><td style=\"white-space:nowrap\">stillborn</td><td>born dead</td></tr><tr><td style=\"white-space:nowrap\">asphyxia</td><td>suffocation, lack of oxygen</td></tr><tr><td style=\"white-space:nowrap\">pallida</td><td>pale</td></tr><tr><td style=\"white-space:nowrap\">resuscitate</td><td>to bring back to life</td></tr><tr><td style=\"white-space:nowrap\">exertions</td><td>great efforts</td></tr><tr><td style=\"white-space:nowrap\">flaccid</td><td>soft and limp</td></tr><tr><td style=\"white-space:nowrap\">sodden</td><td>soaked, very wet</td></tr><tr><td style=\"white-space:nowrap\">hypodermic</td><td>under the skin (of an injection)</td></tr><tr><td style=\"white-space:nowrap\">bellows</td><td>an instrument for blowing air</td></tr><tr><td style=\"white-space:nowrap\">convulsive</td><td>sudden and jerky</td></tr><tr><td style=\"white-space:nowrap\">heave</td><td>a strong rising movement</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 13. Story Milestones</div><div class=\"sol-step\"><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 356\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"356\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#00E676\" text-anchor=\"middle\" font-weight=\"700\">Birth</text><text x=\"160\" y=\"38\" font-size=\"11\" fill=\"#CBD5E1\" text-anchor=\"middle\">From midnight to dawn</text><rect x=\"14\" y=\"50\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"70\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Midnight: Joe Morgan waits</text><text x=\"160\" y=\"86\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">for Dr. Andrew Manson</text><line x1=\"160\" y1=\"98\" x2=\"160\" y2=\"105\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 111 L164 104 L156 104 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"112\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"132\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">The long wait; thoughts of</text><text x=\"160\" y=\"148\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Christine and marriage</text><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"167\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 173 L164 166 L156 166 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"174\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"194\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">A lifeless child is born;</text><text x=\"160\" y=\"210\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Andrew saves the mother first</text><line x1=\"160\" y1=\"222\" x2=\"160\" y2=\"229\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 235 L164 228 L156 228 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"236\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"256\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Child found under the bed;</text><text x=\"160\" y=\"272\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">water, towel, pressing the chest</text><line x1=\"160\" y1=\"284\" x2=\"160\" y2=\"291\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 297 L164 290 L156 290 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"298\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"318\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">The child cries; Andrew has done</text><text x=\"160\" y=\"334\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">“something real at last”</text></svg></div><div class=\"diagram-caption\">The story in five steps</div></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c11-eng-s4-ext": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 230, 118, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00E676; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00E676; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #C8FFDE; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #C8FFDE; font-weight: 700; }\n  .hl { color: #00E676; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #00E676; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #00E676; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(0, 230, 118, 0.10); border: 1.5px dashed #00E676; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #00E676; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(0, 230, 118, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(0, 230, 118, 0.18); border: 1px solid #00E676; color: #C8FFDE; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(0, 230, 118, 0.2); color: #C8FFDE; }\n  .q-card .q-text, .q-card .sub-q { color: #00E676 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(0, 230, 118, 0.35) !important; } .q-card .q-title { color: #00E676 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #C8FFDE !important; } .q-card .sol-box { border-left-color: #00E676 !important; } .q-card .ext { background: rgba(0, 230, 118, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Extract-Based Questions (1 Mark Each)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 1</div>\n    <div class=\"ext\">“Though it was nearly midnight when Andrew reached Bryngower, he found Joe Morgan waiting for him, walking up and down with short steps between the closed surgery and the entrance to the house. At the sight of him the burly driller’s face expressed relief. ‘Doctor, I’m glad to see you. I’ve been back and forward here this last hour. The missus wants ye — before time, too.’”</div>\n    <div class=\"sub-q\">Q1 (i): Who was waiting for Dr. Andrew Manson at midnight?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>Joe Morgan</b>, a burly driller.</div></div></div>\n    <div class=\"sub-q\">Q1 (ii): Why was Joe Morgan pacing back and forth with anxiety?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">His wife was going to have a baby before time, and he wanted the doctor at once.</div></div></div>\n    <div class=\"sub-q\">Q1 (iii): For how long had Joe Morgan and his wife been married?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">For nearly <b>twenty years</b>.</div></div></div>\n    <div class=\"sub-q\">Q1 (iv): What personal emotional state was Andrew experiencing before meeting Joe?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He was sad and disappointed after his evening with Christine.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 2</div>\n    <div class=\"ext\">“As he gazed at the still form a shiver of horror passed over Andrew. After all that he had promised! His face, heated with his previous exertions, chilled suddenly. He hesitated between his desire to resuscitate the child and his obligation to the mother, who was herself in a desperate state. The dilemma was so urgent he did not solve it consciously; and on impulse, he turned to the mother.”</div>\n    <div class=\"sub-q\">Q2 (i): What sight caused a ‘shiver of horror’ to pass over Andrew?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The still form of the newborn child, which showed no sign of life.</div></div></div>\n    <div class=\"sub-q\">Q2 (ii): What desperate condition was the mother in at that moment?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">She was in a desperate state. Her strength was failing and her pulse was very weak.</div></div></div>\n    <div class=\"sub-q\">Q2 (iii): How did Andrew resolve the agonizing medical dilemma?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He acted on impulse and turned to the mother first.</div></div></div>\n    <div class=\"sub-q\">Q2 (iv): What medication did Andrew inject to revive the mother’s collapsing heart?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">An injection of <b>ether</b>.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 3</div>\n    <div class=\"ext\">“The child was not stillborn, but resuscitated from a condition of asphyxia pallida. The white skin was warm, the limp head rolled on the thin neck. The limbs seemed boneless. The whiteness meant only one thing: suffocation, lack of oxygen in the blood. Instantly, his mind clicked back to a case he had once seen in the Samaritan, to the treatment that had been used.”</div>\n    <div class=\"sub-q\">Q3 (i): What clinical diagnosis did Andrew formulate for the child’s condition?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>Asphyxia pallida</b>, suffocation from lack of oxygen in the blood.</div></div></div>\n    <div class=\"sub-q\">Q3 (ii): What physical symptoms indicated this specific condition?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The white skin, the limp head and the limbs that seemed boneless.</div></div></div>\n    <div class=\"sub-q\">Q3 (iii): Where had Andrew previously observed a similar case and its treatment?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">At the <b>Samaritan</b> hospital.</div></div></div>\n    <div class=\"sub-q\">Q3 (iv): What two items did Andrew immediately order the nurse to bring?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">Hot water and cold water, with two basins.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 4</div>\n    <div class=\"ext\">“As he pressed his hands upon the small chest, suddenly, under his palms, the chest gave a short, convulsive heave, another... and another... Andrew turned giddy. The sense of life, springing beneath his fingers after all that unavailing striving, was so exquisite it almost made him faint. Then, expanding in a burst, the child began to cry.”</div>\n    <div class=\"sub-q\">Q4 (i): What physical sensation under his hands caused Andrew to turn giddy?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The short, convulsive heave of the child’s chest under his hands.</div></div></div>\n    <div class=\"sub-q\">Q4 (ii): How had Andrew been pressing the child’s ribs prior to this miracle?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He pressed and released the little chest again and again, like bellows.</div></div></div>\n    <div class=\"sub-q\">Q4 (iii): What sound confirmed beyond doubt that the child was saved?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The child’s cry.</div></div></div>\n    <div class=\"sub-q\">Q4 (iv): What exclamation did Andrew murmur as he walked into the morning mist?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">‘I’ve done something; oh, God! I’ve done something real at last.’</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-s4-short": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 230, 118, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00E676; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00E676; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #C8FFDE; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #C8FFDE; font-weight: 700; }\n  .hl { color: #00E676; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #00E676; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #00E676; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(0, 230, 118, 0.10); border: 1.5px dashed #00E676; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #00E676; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(0, 230, 118, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(0, 230, 118, 0.18); border: 1px solid #00E676; color: #C8FFDE; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(0, 230, 118, 0.2); color: #C8FFDE; }\n  .q-card .q-text, .q-card .sub-q { color: #00E676 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(0, 230, 118, 0.35) !important; } .q-card .q-title { color: #00E676 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #C8FFDE !important; } .q-card .sol-box { border-left-color: #00E676 !important; } .q-card .ext { background: rgba(0, 230, 118, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Short Answer Questions (3 Marks, 40–50 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Why was Joe Morgan pacing nervously outside Andrew’s house at midnight?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Joe’s wife Susan was about to have their <b>first child</b> after nearly twenty years of marriage, and it was coming before time. He was very anxious about her and the baby. So he walked up and down near the surgery, waiting for Andrew to come.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">What troubled Andrew Manson’s thoughts as he waited in the kitchen?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Andrew was thinking about <b>Christine</b>, the girl he loved. He had had a disappointing evening with her. He also thought about the unhappy marriages of Bramwell, Edward Page and Denny. He wondered if marriage could ever bring happiness, and so he felt sad and confused.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Why did Susan’s mother offer Andrew a cup of tea during the midnight vigil?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Susan’s mother was wise and experienced. She saw that the young doctor was tired, and she was afraid that he might <b>go away</b> during the long wait. So she offered him a cup of tea to make him comfortable and keep him in the house.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">What was Susan Morgan’s primary concern before receiving anesthesia?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Susan was worried that the anaesthetic might <b>harm her baby</b>. She had waited for a child for nearly twenty years. She was ready to bear the pain and did not want the doctor to give her anything that could be dangerous to the child.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">Describe the critical condition of the mother immediately after the delivery.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Just after the birth, the mother was in a <b>desperate condition</b>. Her strength was almost gone, and her pulse was very weak. Her face had turned grey and she could hardly breathe. She needed help at once, otherwise she would have died.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q6.</div>\n    <div class=\"q-text\">How did Andrew revive Susan Morgan from her cardiovascular collapse?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Andrew broke a glass ampoule and gave her an <b>injection of ether</b>. Then he worked hard to strengthen her failing heart. After a few minutes of great effort, her pulse grew steady and her breathing became regular. She was out of danger.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q7.</div>\n    <div class=\"q-text\">Where did Andrew find the newborn baby, and what was its appearance?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The midwife had put the baby <b>under the bed</b>, among wet newspapers, because she thought that it was dead. Andrew pulled it out. Its skin was white but warm. Its head was limp on the thin neck, and its limbs seemed to have no bones.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q8.</div>\n    <div class=\"q-text\">What is asphyxia pallida, and how did Andrew diagnose it?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Asphyxia pallida is a kind of <b>suffocation</b> in a newborn child, caused by lack of oxygen in the blood. Andrew saw the white skin and the limp body, and the child was not breathing. He remembered a similar case that he had seen at the Samaritan hospital.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q9.</div>\n    <div class=\"q-text\">Explain the hot-and-cold water treatment Andrew administered to the child.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Andrew asked for <b>hot and cold water</b> and two basins. He plunged the child first into the cold water and then into the hot. He did this again and again, like a juggler, to shock the body and make the child breathe. He continued for fifteen minutes.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q10.</div>\n    <div class=\"q-text\">What manual resuscitation method did Andrew apply after the water basins?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Andrew took a <b>rough towel</b> and rubbed the child with it. Then he placed both his hands on the little chest. He <b>pressed and released</b> it again and again, trying to draw air into the lungs. He went on until the chest moved by itself.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q11.</div>\n    <div class=\"q-text\">How did the room react when the child finally drew breath and cried?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Andrew turned giddy with joy, and felt almost faint. The midwife, who had lost all hope, called on God and <b>sobbed</b>. The old woman, Susan’s mother, stood by the wall with her lips moving in a silent <b>prayer</b> of thanks. Everyone felt that a miracle had happened.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q12.</div>\n    <div class=\"q-text\">Why did Andrew exclaim, ‘I’ve done something real at last!’ at the end?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Till then Andrew had felt that his work was ordinary. That night he saved <b>two lives</b>, when everything seemed lost, by his skill and determination. He felt that he had proved himself a real doctor. So he said that he had done something real at last.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-s4-long": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 230, 118, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00E676; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00E676; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #C8FFDE; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #C8FFDE; font-weight: 700; }\n  .hl { color: #00E676; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #00E676; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #00E676; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(0, 230, 118, 0.10); border: 1.5px dashed #00E676; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #00E676; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(0, 230, 118, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(0, 230, 118, 0.18); border: 1px solid #00E676; color: #C8FFDE; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(0, 230, 118, 0.2); color: #C8FFDE; }\n  .q-card .q-text, .q-card .sub-q { color: #00E676 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(0, 230, 118, 0.35) !important; } .q-card .q-title { color: #00E676 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #C8FFDE !important; } .q-card .sol-box { border-left-color: #00E676 !important; } .q-card .ext { background: rgba(0, 230, 118, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Long Answer Questions (5–6 Marks, 120–150 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Describe the dual crisis faced by Dr. Andrew Manson at Number 12, Blaina Terrace. How did he resolve it?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> At Number 12, Blaina Terrace, Andrew faced two emergencies at the same moment.</div><div class=\"pt\"><b>The crisis:</b> After a long labour Susan gave birth to a boy who showed no sign of life. At the same time the mother’s pulse was failing. Andrew had to choose whom to save first.</div><div class=\"pt\"><b>Saving the mother:</b> He gave the child to the nurse and turned to the mother. He gave her an injection of ether and worked till her heart grew stronger.</div><div class=\"pt\"><b>Saving the child:</b> The midwife had put it under the bed. He recognised asphyxia pallida. He plunged it into cold and hot water in turn, rubbed it with a towel and pressed its chest.</div><div class=\"pt\"><b>Success:</b> After a long struggle the child breathed and cried.</div><div class=\"rev\"><b>Conclusion:</b> Andrew saved both lives through quick decision, knowledge and determination. He shows what a true doctor can do.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Analyse the character of Dr. Andrew Manson. How does this experience transform him personally and professionally?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Dr. Andrew Manson is the young doctor who is the hero of the story.</div><div class=\"pt\"><b>At the beginning:</b> He is tired and unhappy. He has had a disappointing evening with Christine. He doubts whether marriage can be happy.</div><div class=\"pt\"><b>Sense of duty:</b> In spite of this, he goes with Joe at once and stays all night.</div><div class=\"pt\"><b>Presence of mind:</b> In the crisis he thinks quickly. He saves the mother first and then remembers the treatment for the child.</div><div class=\"pt\"><b>Determination:</b> For a long time nothing happens, and the midwife thinks it useless. He does not stop.</div><div class=\"pt\"><b>The change:</b> When the child cries, he is filled with joy. He forgets his own sorrow.</div><div class=\"rev\"><b>Conclusion:</b> The night changes him. Personally, he moves from gloom to happiness. Professionally, he gains faith in himself. He knows that he has done something real at last.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Contrast the attitudes of Dr. Andrew Manson and the midwife toward the stillborn infant. What does this contrast signify?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The story contrasts two attitudes towards the child who seemed to be born dead.</div><div class=\"pt\"><b>The midwife:</b> She is old and experienced. She has seen many such cases in poor homes. She decides at once that the child is stillborn and puts it under the bed among wet newspapers. She feels that the doctor is wasting his time.</div><div class=\"pt\"><b>Andrew:</b> He is young, but he refuses to accept defeat. He finds the cause, asphyxia pallida, and remembers a treatment. He uses hot and cold water, a rough towel and pressure on the chest. He continues even when there is no sign of success.</div><div class=\"rev\"><b>Conclusion:</b> The contrast signifies that experience without hope can become mere habit. Knowledge joined with courage and hope can do wonders. At the end, even the midwife sobs with joy, and her despair gives way to faith.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">Discuss the significance of the title ‘Birth’. In what multiple ways is the concept of birth explored in the story?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The title “Birth” is short, but it has several meanings in the story.</div><div class=\"pt\"><b>Birth of the child:</b> Joe and Susan Morgan get their first child after nearly twenty years of marriage.</div><div class=\"pt\"><b>Second birth:</b> The child is born without life. Andrew’s efforts bring it back, so it is born again.</div><div class=\"pt\"><b>New life for the mother:</b> Susan is close to death, but she is saved. She too gets a new life, and with it the joy of a mother.</div><div class=\"pt\"><b>Birth of hope in Andrew:</b> He had been sad and doubtful about love and his work. The struggle gives him new faith.</div><div class=\"pt\"><b>Birth of a real doctor:</b> He says that he has done something real at last.</div><div class=\"rev\"><b>Conclusion:</b> Thus the title covers the physical, emotional and professional sides of the story. It celebrates the victory of life over death and of hope over despair.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">How does Cronin establish atmosphere, suspense, and emotional resonance in ‘Birth’?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Cronin, who was a doctor himself, makes the story exciting and touching by his skilful method.</div><div class=\"pt\"><b>Atmosphere:</b> The story begins at midnight in a Welsh mining town. The small hot rooms, the waiting, the worried husband and the old mother create a tense mood.</div><div class=\"pt\"><b>Suspense:</b> Will the mother live? Will the child breathe? The minutes pass and nothing happens. The reader feels Andrew’s anxiety.</div><div class=\"pt\"><b>Realistic details:</b> The ether, the basins of water, the rough towel and the limp body of the child make the scene real.</div><div class=\"pt\"><b>Emotion:</b> We share Joe’s anxiety, Susan’s fear for her baby and the grandmother’s silent prayer.</div><div class=\"rev\"><b>Conclusion:</b> When the child cries, our relief is as great as Andrew’s. The calm dawn after the dark night completes the effect. So an ordinary case becomes an unforgettable story.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-s4-ncert": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(0, 230, 118, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #00E676; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #00E676; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #C8FFDE; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #C8FFDE; font-weight: 700; }\n  .hl { color: #00E676; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #00E676; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #00E676; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(0, 230, 118, 0.10); border: 1.5px dashed #00E676; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #00E676; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(0, 230, 118, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(0, 230, 118, 0.18); border: 1px solid #00E676; color: #C8FFDE; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(0, 230, 118, 0.2); color: #C8FFDE; }\n  .q-card .q-text, .q-card .sub-q { color: #00E676 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(0, 230, 118, 0.35) !important; } .q-card .q-title { color: #00E676 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #C8FFDE !important; } .q-card .sol-box { border-left-color: #00E676 !important; } .q-card .ext { background: rgba(0, 230, 118, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Reading with Insight</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">‘I have done something; oh, God! I’ve done something real at last.’ Why does Andrew say this? What does it mean?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Andrew says this because he has saved two lives, that of the mother and that of the child. The child had seemed <b>dead</b>, and the midwife had given up all hope. He brought it back to life by his knowledge and hard effort. It means that he now feels he is a <b>true doctor</b> who has done something useful and real. It fills him with deep joy and satisfaction.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">‘There lies a great difference between textbook medicine and the world of a practising physician.’ Discuss.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Textbooks give a doctor <b>knowledge</b> of diseases and their treatment. But real life is different. A practising physician meets sudden dangers, worried families, small dark rooms and lack of equipment. He must decide quickly and has to handle feelings too.</div><div class=\"rev\">In this story Andrew has to choose between mother and child in a moment. He uses basins of water and a towel, and goes on even when there is no hope. Such <b>courage, presence of mind and patience</b> cannot be learnt from books alone.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">How was Andrew’s personal life conflicting with his professional duties in the story?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Andrew was unhappy that night. He had just come from a disappointing evening with <b>Christine</b>. He wanted to marry her, but the unhappy marriages of Bramwell, Edward Page and Denny made him doubtful. These thoughts troubled him while he waited. But when the crisis came, he put them aside and gave himself fully to his <b>duty</b>.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">What role did Susan’s mother play during the critical delivery?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Susan’s mother was a wise and calm old lady of nearly seventy. She feared that the doctor might leave, and so gave him <b>tea</b>. She told him of Susan’s wish that nothing should harm the baby. During the struggle she stood by the wall, <b>praying</b> silently. Her patience and faith supported everyone.</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c11-eng-s4-m2",
-    "question": "How long had Joe and Susan Morgan been married before expecting their first child?",
-    "options": [
-      "A):   Five years",
-      "B):   Twenty years",
-      "C):   Ten years",
-      "D):   Fifteen years"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Joe and Susan Morgan had been married for twenty years without children, making this child exceptionally precious."
-  },
-  {
-    "id": "c11-eng-s4-m3",
-    "question": "What was the exact address of Joe Morgan's house in Blaenelly?",
-    "options": [
-      "A):   Number 46, Marconi Street",
-      "B):   Number 8, Walnut Avenue",
-      "C):   Number 12, Blaina Terrace",
-      "D):   Number 24, High Street"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Joe Morgan lived at Number 12, Blaina Terrace in Blaenelly."
-  },
-  {
-    "id": "c11-eng-s4-m4",
-    "question": "What was the name of the girl Andrew was brooding over following an unhappy evening?",
-    "options": [
-      "A):   Doris",
-      "B):   Susan",
-      "C):   Marga",
-      "D):   Christine"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Andrew had spent an unhappy, disappointed evening with Christine, the woman he loved."
-  },
-  {
-    "id": "c11-eng-s4-m5",
-    "question": "What did Andrew administer hypodermically to revive Susan Morgan from cardiovascular collapse?",
-    "options": [
-      "A):   A dose of ether",
-      "B):   A shot of morphine",
-      "C):   A dose of penicillin",
-      "D):   A saline solution"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Andrew injected hypodermic ether into her arm to stimulate her failing heart and restore her pulse."
-  },
-  {
-    "id": "c11-eng-s4-m6",
-    "question": "Where did the midwife hide the stillborn infant immediately after delivery?",
-    "options": [
-      "A):   In the kitchen oven",
-      "B):   In a laundry basket outside",
-      "C):   Under the wooden dining table",
-      "D):   Under the bed among sodden newspapers"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Assuming the lifeless child was doomed, the nurse placed it under the bed among damp, sodden newspapers."
-  },
-  {
-    "id": "c11-eng-s4-m7",
-    "question": "What clinical condition was the newborn infant suffering from?",
-    "options": [
-      "A):   Congenital jaundice",
-      "B):   Severe pneumonia",
-      "C):   Asphyxia pallida",
-      "D):   Infantile paralysis"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The child's white, limp, and unbreathing state was diagnosed as asphyxia pallida (pale suffocation)."
-  },
-  {
-    "id": "c11-eng-s4-m8",
-    "question": "What time was it in the morning when the baby boy was delivered?",
-    "options": [
-      "A):   Midnight",
-      "B):   Five o'clock",
-      "C):   Six o'clock",
-      "D):   Half-past three"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The story states that at half-past three in the morning, the child was delivered."
-  },
-  {
-    "id": "c11-eng-s4-m9",
-    "question": "Why did Susan's mother offer Andrew a cup of tea while he waited in the kitchen?",
-    "options": [
-      "A):   She feared the young doctor might get impatient and leave before the delivery",
-      "B):   She wanted him to examine her own chronic rheumatoid arthritis",
-      "C):   It was a Welsh midnight custom for all village medical visitors",
-      "D):   She had prepared a special herbal potion to cure his headache"
-    ],
-    "correctAnswer": "a",
-    "explanation": "The wise grandmother feared that Andrew might leave during the long wait, so she kept him comfortable with tea."
-  },
-  {
-    "id": "c11-eng-s4-m10",
-    "question": "What method of resuscitation did Andrew initiate first after diagnosing asphyxia pallida?",
-    "options": [
-      "A):   Plunging the child into a warm milk bath",
-      "B):   Applying an electric shock to the chest",
-      "C):   Alternately immersing the child in basins of cold and hot water",
-      "D):   Hanging the child upside down for fifteen minutes"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Andrew ordered two basins &mdash; one cold, one hot &mdash; and plunged the child alternately between them to shock the reflexes."
-  },
-  {
-    "id": "c11-eng-s4-m11",
-    "question": "What physical image does Cronin use to describe Andrew compressing the infant's ribs?",
-    "options": [
-      "A):   Like playing a small accordion",
-      "B):   Like kneading bread dough",
-      "C):   Like operating a miniature pair of bellows",
-      "D):   Like squeezing a sponge dry"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Cronin writes that Andrew's hands pressed and relaxed the tiny chest rhythmically like a pair of bellows."
-  },
-  {
-    "id": "c11-eng-s4-m12",
-    "question": "What was the first physical sign that the child had started breathing?",
-    "options": [
-      "A):   A tiny convulsive heave under Andrew's palms and a mucus bubble at the nostril",
-      "B):   A sudden opening of the infant's blue eyes",
-      "C):   A violent kick of the child's left foot",
-      "D):   A sneeze that shook the child's entire body"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Andrew felt a short, convulsive heave beneath his hands, followed by a bubble of mucus appearing at the nostril."
-  },
-  {
-    "id": "c11-eng-s4-m13",
-    "question": "How did the grandmother react when the baby finally gave its loud, healthy cry?",
-    "options": [
-      "A):   She danced around the room and opened all the windows",
-      "B):   She stood motionless against the wall weeping tears of silent prayer",
-      "C):   She scolded the midwife for shoving the baby under the bed",
-      "D):   She ran into the street to wake up all the neighbors"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The seventy-year-old grandmother stood against the wall, weeping in silent gratitude with hands clasped in prayer."
-  },
-  {
-    "id": "c11-eng-s4-m14",
-    "question": "What was Joe Morgan doing while the medical battle was being waged upstairs?",
-    "options": [
-      "A):   Sleeping soundly in the coal-miner's dormitory",
-      "B):   Drinking whiskey in the village pub",
-      "C):   Pacing anxiously up and down the pavement outside the house",
-      "D):   Repairing his mining tools in the backyard shed"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Overwhelmed by nervous dread, Joe Morgan waited outside, pacing up and down Blaina Terrace."
-  },
-  {
-    "id": "c11-eng-s4-m15",
-    "question": "What famous British novel by A.J. Cronin is this excerpt taken from?",
-    "options": [
-      "A):   The Citadel",
-      "B):   The Stars Look Down",
-      "C):   The Keys of the Kingdom",
-      "D):   Hatter's Castle"
-    ],
-    "correctAnswer": "a",
-    "explanation": "'Birth' is an iconic chapter taken from A.J. Cronin's celebrated 1937 medical novel 'The Citadel'."
-  },
-  {
-    "id": "c11-eng-s4-m16",
-    "question": "What philosophical conflict regarding marriage troubled Andrew before arriving at the Morgan home?",
-    "options": [
-      "A):   He believed marriage was legally prohibited for assistant doctors in Wales",
-      "B):   He viewed marriage as an idyllic union, yet saw all his colleagues' marriages as bitter failures",
-      "C):   He thought doctors should only marry wealthy aristocratic heiresses",
-      "D):   He believed that having children ruined a physician's clinical concentration"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Andrew desired an idyllic bond with Christine, yet observed that Bramwell, Page, and Denny had miserable marriages."
-  },
-  {
-    "id": "c11-eng-s4-m17",
-    "question": "Why was Andrew's split-second decision to treat the mother first clinically sound?",
-    "options": [
-      "A):   Because the grandmother threatened to report him to the Medical Council",
-      "B):   Because medical protocol dictates saving the living patient in collapse before a lifeless child",
-      "C):   Because the midwife had already completed the birth certificate for the baby",
-      "D):   Because he had exhausted his entire supply of pediatric syringes"
-    ],
-    "correctAnswer": "b",
-    "explanation": "A physician must prioritize the immediate survival of the collapsing mother before undertaking risky neonatal resuscitation."
-  },
-  {
-    "id": "c11-eng-s4-m18",
-    "question": "What does the midwife's action of placing the infant under the bed reveal about her character?",
-    "options": [
-      "A):   She was malicious and wanted the Morgan family to suffer",
-      "B):   She was following strict twentieth-century British obstetrical laws",
-      "C):   She had mistranslated Dr. Manson's instructions due to a language barrier",
-      "D):   She had developed fatalistic cynicism from seeing high infant mortality in mining settlements"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The midwife was jaded and resigned to death, assuming that any unbreathing child was an unrecoverable stillbirth."
-  },
-  {
-    "id": "c11-eng-s4-m19",
-    "question": "What is the deeper significance of Andrew's exclamation, 'I've done something real at last!'?",
-    "options": [
-      "A):   He had earned enough money to buy his own private medical practice",
-      "B):   He had successfully completed his British Royal Navy entrance exam",
-      "C):   He had proved that all older doctors in Blaenelly were incompetent",
-      "D):   He had finally conquered his doubts and validated his existence as a true, life-saving healer"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The triumph over death gave Andrew profound spiritual purpose, proving that his life had genuine, lasting meaning."
-  },
-  {
-    "id": "c11-eng-s4-m20",
-    "question": "How does the author use the transition from midnight darkness to morning mist symbolically?",
-    "options": [
-      "A):   It reflects the arrival of the morning coal-train to Blaenelly",
-      "B):   It mirrors the transition from death, despair, and doubt to life, hope, and professional rebirth",
-      "C):   It indicates that the medical surgery hours were officially open for the day",
-      "D):   It warns that another severe storm was about to strike the South Wales valleys"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The dawn mist breaking into daylight symbolizes the triumphant emergence of life from the darkness of death."
-  }
-];
+  "introduction": "Birth",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c11-eng-s4-mcq-1",
+      "question": "<div style='text-align: justify;'>What was the name of the mining town where Dr. Andrew Manson was practicing?</div>",
+      "options": [
+        "A):   Cardross",
+        "B):   Edinburgh",
+        "C):   Aberdeen",
+        "D):   Blaenelly"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Andrew worked in Blaenelly, a mining town in Wales.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-2",
+      "question": "<div style='text-align: justify;'>How long had Joe and Susan Morgan been married before expecting their first child?</div>",
+      "options": [
+        "A):   Five years",
+        "B):   Ten years",
+        "C):   Fifteen years",
+        "D):   Twenty years"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>They had been married for nearly twenty years.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-3",
+      "question": "<div style='text-align: justify;'>What was the exact address of Joe Morgan’s house in Blaenelly?</div>",
+      "options": [
+        "A):   Number 46, Marconi Street",
+        "B):   Number 12, Blaina Terrace",
+        "C):   Number 8, Walnut Avenue",
+        "D):   Number 24, High Street"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Joe Morgan’s house was Number 12, Blaina Terrace.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-4",
+      "question": "<div style='text-align: justify;'>What was the name of the girl Andrew was brooding over following an unhappy evening?</div>",
+      "options": [
+        "A):   Doris",
+        "B):   Susan",
+        "C):   Marga",
+        "D):   Christine"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He had had a disappointing evening with Christine.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-5",
+      "question": "<div style='text-align: justify;'>What did Andrew administer hypodermically to revive Susan Morgan from cardiovascular collapse?</div>",
+      "options": [
+        "A):   Ether",
+        "B):   Morphine",
+        "C):   Penicillin",
+        "D):   Saline solution"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He gave her an injection of ether to strengthen her heart.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-6",
+      "question": "<div style='text-align: justify;'>Where did the midwife hide the stillborn infant immediately after delivery?</div>",
+      "options": [
+        "A):   In the oven of the kitchen",
+        "B):   Under the bed, among wet newspapers",
+        "C):   In a laundry basket kept outside the house",
+        "D):   Under the dining table"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She thought that the child was dead.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-7",
+      "question": "<div style='text-align: justify;'>What clinical condition was the newborn infant suffering from?</div>",
+      "options": [
+        "A):   Asphyxia pallida",
+        "B):   Jaundice",
+        "C):   Pneumonia",
+        "D):   Paralysis"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The child was limp and white from lack of oxygen.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-8",
+      "question": "<div style='text-align: justify;'>What time was it in the morning when the baby boy was delivered?</div>",
+      "options": [
+        "A):   Half-past three",
+        "B):   Midnight",
+        "C):   Five o’clock",
+        "D):   Six o’clock"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The time given in the lesson is half-past three in the morning.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-9",
+      "question": "<div style='text-align: justify;'>Why did Susan’s mother offer Andrew a cup of tea while he waited in the kitchen?</div>",
+      "options": [
+        "A):   She wanted him to treat her pain",
+        "B):   It was a custom in Wales to do so",
+        "C):   She feared that he might leave",
+        "D):   She had made a drink for his headache"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>She wanted him to stay till the baby was born.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-10",
+      "question": "<div style='text-align: justify;'>What method of resuscitation did Andrew initiate first after diagnosing asphyxia pallida?</div>",
+      "options": [
+        "A):   Giving the child a long bath in warm milk",
+        "B):   Giving an electric shock to its chest",
+        "C):   Putting it in cold and hot water in turn",
+        "D):   Hanging the child upside down for some time"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The sudden change was meant to make the child breathe.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-11",
+      "question": "<div style='text-align: justify;'>What physical image does Cronin use to describe Andrew compressing the infant’s ribs?</div>",
+      "options": [
+        "A):   Playing a small accordion",
+        "B):   Kneading the dough of bread",
+        "C):   Squeezing a sponge dry",
+        "D):   Working a pair of bellows"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He pressed and released the little chest again and again.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-12",
+      "question": "<div style='text-align: justify;'>What was the first physical sign that the child had started breathing?</div>",
+      "options": [
+        "A):   A heave of the chest and a bubble of mucus",
+        "B):   A sudden opening of its blue eyes",
+        "C):   A violent kick of its left foot",
+        "D):   A sneeze that shook its whole body"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The small chest gave a short, convulsive heave.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-13",
+      "question": "<div style='text-align: justify;'>How did the grandmother react when the baby finally gave its loud, healthy cry?</div>",
+      "options": [
+        "A):   She danced about and opened all the windows",
+        "B):   She scolded the midwife for her mistake",
+        "C):   She stood by the wall and prayed silently",
+        "D):   She ran out to wake the neighbours"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>She gave thanks in silent prayer.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-14",
+      "question": "<div style='text-align: justify;'>What was Joe Morgan doing while the medical battle was being waged upstairs?</div>",
+      "options": [
+        "A):   Walking up and down outside the house",
+        "B):   Sleeping soundly with other miners",
+        "C):   Drinking in the village inn",
+        "D):   Repairing his tools in the yard"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He was too anxious to go in.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-15",
+      "question": "<div style='text-align: justify;'>What famous British novel by A.J. Cronin is this excerpt taken from?</div>",
+      "options": [
+        "A):   The Stars Look Down",
+        "B):   The Keys of the Kingdom",
+        "C):   The Citadel",
+        "D):   Hatter’s Castle"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Birth’ is taken from The Citadel (1937).</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-16",
+      "question": "<div style='text-align: justify;'>What philosophical conflict regarding marriage troubled Andrew before arriving at the Morgan home?</div>",
+      "options": [
+        "A):   He thought that doctors were not allowed to marry at all",
+        "B):   He wished for a happy marriage but saw unhappy ones",
+        "C):   He believed that doctors should marry rich ladies",
+        "D):   He felt that children disturb a doctor’s work"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The marriages of Bramwell, Page and Denny were unhappy.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-17",
+      "question": "<div style='text-align: justify;'>Why was Andrew’s split-second decision to treat the mother first clinically sound?</div>",
+      "options": [
+        "A):   The grandmother had threatened to report him",
+        "B):   She was alive and could be saved at once",
+        "C):   The midwife had already sent away the child",
+        "D):   He had no small syringes left in his bag"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The child showed no sign of life, but the mother could be saved.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-18",
+      "question": "<div style='text-align: justify;'>What does the midwife’s action of placing the infant under the bed reveal about her character?</div>",
+      "options": [
+        "A):   She was cruel and hated the family",
+        "B):   She had lost hope after seeing many such deaths",
+        "C):   She was following the law of that time",
+        "D):   She did not understand the doctor’s language"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She thought at once that the child was stillborn.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-19",
+      "question": "<div style='text-align: justify;'>What is the deeper significance of Andrew’s exclamation, ‘I’ve done something real at last!’?</div>",
+      "options": [
+        "A):   He had earned enough money for a practice",
+        "B):   He had passed the navy examination",
+        "C):   He had proved that older doctors were useless",
+        "D):   He felt that he was a true doctor"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Saving two lives gave meaning to his work.</div>"
+    },
+    {
+      "id": "c11-eng-s4-mcq-20",
+      "question": "<div style='text-align: justify;'>How does the author use the transition from midnight darkness to morning mist symbolically?</div>",
+      "options": [
+        "A):   The coming of the morning coal train",
+        "B):   The opening of the surgery for patients",
+        "C):   From death and doubt to life and hope",
+        "D):   A warning of another storm in the valley"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The dawn stands for new life and new faith.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c11-eng-s4-ext",
+      "name": "Extracts",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-s4-short",
+      "name": "Short Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-s4-long",
+      "name": "Long Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-s4-ncert",
+      "name": "NCERT",
+      "questions": []
+    }
+  ],
+  "examples": []
+};
