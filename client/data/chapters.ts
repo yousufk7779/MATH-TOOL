@@ -299,7 +299,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c11-math-6", number: 6, name: "Permutations and Combinations", color: "#FF55A8" },
       { id: "c11-math-7", number: 7, name: "Binomial Theorem", color: "#5C9DFF" },
       { id: "c11-math-8", number: 8, name: "Sequences and Series", color: "#FDC830" },
-      { id: "c11-math-9", number: 9, name: "Straight Lines", color: "#E040FB" },
+      { id: "c11-math-9", number: 9, name: "Straight Lines", color: "#E879F9" },
       { id: "c11-math-10", number: 10, name: "Conic Sections", color: "#00E5FF" },
       { id: "c11-math-11", number: 11, name: "Introduction to Three Dimensional Geometry", color: "#FF3D00" },
       { id: "c11-math-12", number: 12, name: "Limits and Derivatives", color: "#00B0FF" },
@@ -1690,7 +1690,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c11-math-6") return ["#FF55A8", "#E91E63"]; // Permutations and Combinations
   if (chapterId === "c11-math-7") return ["#5C9DFF", "#2979FF"]; // Binomial Theorem
   if (chapterId === "c11-math-8") return ["#FDC830", "#F37335"]; // Sequences and Series
-  if (chapterId === "c11-math-9") return ["#E040FB", "#8E24AA"]; // Straight Lines
+  if (chapterId === "c11-math-9") return ["#E879F9", "#C026D3"]; // Straight Lines
   if (chapterId === "c11-math-10") return ["#00E5FF", "#00838F"]; // Conic Sections
   if (chapterId === "c11-math-11") return ["#FF3D00", "#DD2476"]; // Introduction to Three Dimensional Geometry
   if (chapterId === "c11-math-12") return ["#00B0FF", "#0072FF"]; // Limits and Derivatives
