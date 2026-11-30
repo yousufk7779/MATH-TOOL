@@ -2074,19 +2074,7 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c12-eng-f11": () => require("./content/c12-eng-f11").c12EngF11,
   "c12-eng-f12": () => require("./content/c12-eng-f12").c12EngF12,
   "c12-eng-f13": () => require("./content/c12-eng-f13").c12EngF13,
-  "c12-eng-v1": () => {
-    const mod = require("./content/c12-eng-v1");
-    return {
-      id: "c12-eng-v1",
-      number: 1,
-      title: "The Third Level",
-      htmlOverview: mod.c12EngV1HtmlOverview,
-      htmlExercises: { "ex-c12-eng": mod.c12EngV1HtmlSolutions },
-      mcqs: mod.c12EngV1Mcqs,
-      exercises: [{ id: "ex-c12-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c12-eng-v1": () => require("./content/c12-eng-v1").c12EngV1,
   "c12-eng-v2": () => {
     const mod = require("./content/c12-eng-v2");
     return {
