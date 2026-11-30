@@ -1183,7 +1183,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c7-hist-2",
         number: 2,
         name: "New Kings And Kingdoms",
-        color: "#FF5722",
+        color: "#42A5F5",
       },
       {
         id: "c7-hist-3",
@@ -1343,6 +1343,7 @@ const C7_SCI_GRADIENTS: Record<string, string[]> = {
 // Class 7 Social Science: per-chapter gradients
 const C7_SST_GRADIENTS: Record<string, string[]> = {
   "c7-hist-1": ["#FF7043", "#D84315"], // Sunset Coral (Tracing Changes Through A Thousand Years)
+  "c7-hist-2": ["#42A5F5", "#1565C0"], // Royal Blue (New Kings And Kingdoms)
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
