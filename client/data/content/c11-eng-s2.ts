@@ -1,706 +1,286 @@
-// Class 11 English (Snapshots) - Chapter 2: The Address by Marga Minco
-// Standardized for JKBOSE & CBSE / NCERT Curriculum
-// Gold Standard 3-Tab Architecture & Deep Literature Reference Guide
-// Theme Color: #7C4DFF (Deep Purple / Holocaust Memory & Post-War Trauma Theme)
-
-const themeColor = "#7C4DFF";
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 1: REFERENCE OVERVIEW                         */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngS2HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- QUICK GLOSSARY & KEY LITERARY CONCEPTS CARD -->
-  <div style="background: rgba(124, 77, 255, 0.06); border: 1.5px solid #7C4DFF; border-radius: 12px; padding: 18px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-    <h2 class="text-center" style="color: #7C4DFF; font-weight: bold; margin: 0 0 6px 0; font-size: 20px;">📖 Quick Glossary &amp; Essential Literary Snapshot</h2>
-    <p class="text-center" style="color: #B388FF; margin: 0 0 16px 0; font-size: 14.5px;">Snapshots &bull; Chapter 2: The Address &bull; Marga Minco</p>
-
-    <div style="display: flex; flex-direction: column; gap: 12px;">
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #7C4DFF; border-radius: 6px;">
-        <b style="color: #7C4DFF; font-size: 16px; display: block; margin-bottom: 4px;">1. Genre &amp; Historical Context:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Post-Holocaust Psychological Memoir / Short Story. Set in the Netherlands immediately following World War II and the liberation from Nazi occupation.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #7C4DFF; border-radius: 6px;">
-        <b style="color: #7C4DFF; font-size: 16px; display: block; margin-bottom: 4px;">2. Central Conflict:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">The painful psychological confrontation between a solitary Jewish survivor and the material remnants of her annihilated family, currently possessed by a callous wartime opportunist.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #7C4DFF; border-radius: 6px;">
-        <b style="color: #7C4DFF; font-size: 16px; display: block; margin-bottom: 4px;">3. The Epiphanic Core:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">The realization that inanimate domestic objects derive their life and sanctity solely from the human love that surrounded them. Severed from their original context, they become oppressive, alien relics that must be renounced to achieve emotional freedom.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #7C4DFF; border-radius: 6px;">
-        <b style="color: #7C4DFF; font-size: 16px; display: block; margin-bottom: 4px;">4. Key Motifs &amp; Symbols:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;"><b>Number 46, Marconi Street</b> (the physical repository of betrayal), <b>The Green Knitted Cardigan</b> (brazen appropriation of dead identity), <b>The Burnt Mark on the Woollen Cloth</b> (the indelible, unhealed scar of war), <b>The Silver Cutlery</b> (sacred domestic ritual reduced to tasteless utility).</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION 1.1: ABOUT THE AUTHOR -->
-  <h2 style="color: #7C4DFF; font-weight: bold; border-bottom: 2px solid #7C4DFF; padding-bottom: 6px; margin-top: 30px;">1.1 About the Author &mdash; Marga Minco (1920&ndash;2023)</h2>
-  <p><b>Marga Minco</b> (the pen name of Sara Voeten-Menco) was a renowned Dutch journalist, novelist, and short story writer of Jewish descent, widely regarded as one of Europe's foremost literary voices on the Holocaust and its lingering psychological aftermath. Born in Ginneken, near Breda in the Netherlands, into an Orthodox Jewish family, Minco witnessed the terrifying horrors of the Nazi occupation beginning in May 1940. While her parents, brother, and sister were captured by the Gestapo and murdered in the extermination camps of Sobibor and Auschwitz, Marga miraculously survived by bleaching her hair, acquiring forged identity papers, and living underground in constant hiding.</p>
-  
-  <p>In 1957, Minco published her debut autobiographical novella <i>'Het bittere kruid'</i> (The Bitter Herb), which achieved worldwide acclaim for its spare, understated, and intensely moving portrayal of a Jewish girl evading deportation. In <b>'The Address'</b>, Minco examines the agonizing, anti-climactic reality of the post-war survivor. Rather than celebrating liberation with exuberant triumph, Minco captures the deep melancholy, emotional detachment, and profound disorientation of returning to a world where all loved ones have perished and former neighbors have grown wealthy off the plunder of the dead.</p>
-
-  <!-- SECTION 1.2: CORE THEMATIC DIMENSIONS -->
-  <h2 style="color: #7C4DFF; font-weight: bold; border-bottom: 2px solid #7C4DFF; padding-bottom: 6px; margin-top: 30px;">1.2 Core Thematic Dimensions &amp; Conceptual Insights</h2>
-  <p>Beneath the deceptively quiet surface of Minco's prose lie intense psychological and philosophical tensions:</p>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin: 18px 0;">
-    <div style="background: rgba(124, 77, 255, 0.08); border-left: 4px solid #7C4DFF; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #7C4DFF; font-size: 16px;">(i) The Tragedy of Survival &mdash; Post-War Disillusionment:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">Society often imagines that the conclusion of war brings immediate joy; Minco exposes the bitter psychological vacuum of survival. The narrator notes that bread was once again light-colored, one could sleep in a bed without fear of midnight raids, and daylight was no longer terrifying. Yet, this physical security only underscores the devastating absence of her murdered family. Surviving war is not the end of suffering; it is the beginning of solitary grief.</p>
-    </div>
-
-    <div style="background: rgba(124, 77, 255, 0.08); border-left: 4px solid #7C4DFF; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #7C4DFF; font-size: 16px;">(ii) Objects vs. Souls &mdash; The Devaluation of Displaced Belongings:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">Heirlooms, antiques, silver spoons, and porcelain teapots possess beauty only through the living spirit, memories, and familial love of the persons who owned them. When transplanted into Mrs. Dorling's dark, tasteless, and musty home, these sacred relics are stripped of their dignity. Surrounding a callous stranger and her naive daughter, the objects become grotesque, suffocating caricatures of a slaughtered past.</p>
-    </div>
-
-    <div style="background: rgba(124, 77, 255, 0.08); border-left: 4px solid #7C4DFF; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #7C4DFF; font-size: 16px;">(iii) Wartime Opportunism &mdash; The Treachery of Mrs. Dorling:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">Mrs. Dorling exemplifies the morally bankrupt wartime profiteer. Masquerading as a benevolent 'old acquaintance' concerned for the preservation of Jewish treasures during imminent deportations, she systematically looted Mrs. S's household with suitcase after suitcase. Her cold response upon seeing the survivor &mdash; <i>'Have you come back? I thought that no one had come back'</i> &mdash; reveals her hidden expectation that the rightful owners would perish in gas chambers, leaving her the permanent possessor of their riches.</p>
-    </div>
-
-    <div style="background: rgba(124, 77, 255, 0.08); border-left: 4px solid #7C4DFF; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #7C4DFF; font-size: 16px;">(iv) The Catharsis of Forgetting &mdash; Renunciation as Liberation:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">The climax of the story is an act of spiritual self-emancipation. In her tiny rented post-war room with black-out paper still hanging in strips over the windows, the narrator has no space for heavy mahogany tables or bulky pewter plates. Clinging to them would only chain her to an agonizing graveyard of memory. By resolving to forget Number 46, Marconi Street, she severs the toxic link to her trauma and chooses the present over an irrecoverable past.</p>
-    </div>
-  </div>
-
-  <!-- SECTION 1.3: DETAILED CHRONOLOGICAL STORYLINE -->
-  <h2 style="color: #7C4DFF; font-weight: bold; border-bottom: 2px solid #7C4DFF; padding-bottom: 6px; margin-top: 30px;">1.3 Detailed Chronological Storyline &amp; Plot Milestones</h2>
-  
-  <p><b style="color: #7C4DFF;">1. The First Visit to Marconi Street:</b> In the liberated post-war era, the narrator travels to the town where her mother had once lived. She walks to <b>Number 46, Marconi Street</b> and rings the doorbell. A middle-aged woman opens the door a cautious chink, peering out coldly. When the narrator introduces herself as Mrs. S's daughter, the woman exhibits zero warmth or recognition. She deliberately keeps her hand on the door, ready to slam it shut.</p>
-
-  <p><b style="color: #7C4DFF;">2. The Unmistakable Green Cardigan:</b> Disconcerted by the woman's hostile denial, the narrator wonders if she has mistakenly rung the wrong bell. But as she looks down, her heart leaps with painful recognition: the woman is wearing the narrator's mother's <b>green knitted woollen cardigan</b>. The wooden buttons have grown pale from repeated washings. Realizing that her theft has been exposed, the woman half-hides herself behind the door again and utters the chilling confession: <i>'Have you come back? I thought that no one had come back.'</i> The narrator quietly replies: <i>'Only me.'</i> Refusing even a brief conversation, the woman shuts the door firmly, claiming she has no time today.</p>
-
-  <p><b style="color: #7C4DFF;">3. Flashback to the Pre-War Evacuations:</b> Walking back to the train station, the narrator recalls the vivid circumstances surrounding that address. Years earlier, during the first half of the war, she had returned home from hiding for a few days. She noticed immediately that various antique plates, silver items, and vases were missing from the rooms. Her mother, <b>Mrs. S</b>, revealed that an old acquaintance named <b>Mrs. Dorling</b>, whom they had not seen for years, had suddenly re-entered their lives. Mrs. Dorling insisted on taking away heavy suitcases filled with silver cutlery, antique pewter, table linen, and porcelain every time she visited, claiming she wanted to save their precious things from German confiscation.</p>
-
-  <p><b style="color: #7C4DFF;">4. The Mother's Naivety &amp; The Morning Sight:</b> The narrator had felt uneasy about Mrs. Dorling's motives, asking her mother if Mrs. Dorling truly intended to keep the things safe or claim them. Mrs. S had reprimanded her daughter for questioning Mrs. Dorling's generous kindness, arguing that the poor woman was risking her neck carrying heavy suitcases down the stairs and through the streets during wartime raids. The following morning, as the narrator came downstairs, she saw Mrs. Dorling for the first time &mdash; a woman with a broad back, wearing a brown shapeless coat and a moss-colored hat, lugging a heavy suitcase into the street. Her mother instructed her firmly: <i>'Number 46, Marconi Street. Remember that.'</i></p>
-
-  <p><b style="color: #7C4DFF;">5. Post-War Hesitation &amp; The Urge to Visit:</b> For a long time after the liberation, the narrator felt completely indifferent to those stored possessions. Her immediate struggle was basic survival; moreover, she dreaded confronting objects that had belonged to persons who no longer existed. But gradually, as everyday life became normalized &mdash; bread was light again, beds were safe &mdash; curiosity and nostalgic longing took over. She felt an irresistible urge to see, touch, and remember the things that were stored at Marconi Street.</p>
-
-  <p><b style="color: #7C4DFF;">6. The Second Visit &mdash; Entrance into the Living Room of Ghosts:</b> Following her first humiliating rejection, the narrator decides to visit Marconi Street a second time. This time, Mrs. Dorling is away from home, and her fifteen-year-old daughter opens the door. The girl politely invites the visitor inside. Walking down a dark hallway smelling of damp and stale air, the narrator is ushered into the living room. Suddenly, she finds herself in a room she knows and yet does not know &mdash; she is physically surrounded by the familiar treasures of her childhood, but they are arranged in an alien, tasteless, and repulsive environment.</p>
-
-  <p><b style="color: #7C4DFF;">7. The Sensory Assault of Displaced Heirlooms:</b> The room overwhelms the narrator with suffocating nausea. In the center sits an ugly box-like table and poorly chosen furniture. Next to the mirror hangs the heavy iron <b>Hanukkah menorah</b> (candle-holder) that her family had rarely used because it was too heavy compared to ordinary candles. On the corner table stands an antique pewter plate. The girl pours boiling tea from a familiar white teapot with a delicate gold border on the lid, taking spoons out of a box.</p>
-
-  <p><b style="color: #7C4DFF;">8. The Burnt Mark &amp; The Silver Cutlery:</b> The narrator sits at the table and runs her fingers over the woollen tablecloth. Her fingers trace the fabric until she finds what she is seeking: the familiar <b>burnt mark</b> near the edge that had never been repaired after a candle accident. The girl serves tea into cups and boasts that they have many antique plates and cutlery, entirely unaware that the woman sitting across from her is the rightful heir. The narrator recalls the day her mother asked her to clean the silver cutlery, and how astonished she was as a schoolgirl to discover that the ordinary spoons, forks, and knives they ate with every single day were made of solid sterling silver.</p>
-
-  <p><b style="color: #7C4DFF;">9. The Epiphany &amp; The Decisive Exit:</b> As the girl innocently laughs and chatters while using the sacred heirlooms, an intense revulsion grips the narrator. She looks at the objects and realizes with startling clarity: these things have lost their soul. Divorced from the loving hands of her murdered mother and family, and crammed into this tasteless room alongside callous usurpers, they only serve to torture her spirit. Furthermore, in her tiny rented room with narrow walls, she has no room for bulky antique furniture. Standing up abruptly, she tells the girl she must catch her train. She walks out of the house into the street, listening to the clinking of spoons behind her.</p>
-
-  <p><b style="color: #7C4DFF;">10. The Resolution to Forget:</b> Reaching the railway platform, the narrator looks back at the street sign: Marconi Street. She resolves firmly that she will never return to Number 46. She resolves to forget the address permanently &mdash; concluding with quiet, poignant finality that of all the painful memories of the war and the lost loved ones she had to leave behind, forgetting that address would be the easiest.</p>
-
-  <!-- SECTION 1.4: COMPREHENSIVE CHARACTER SKETCHES -->
-  <h2 style="color: #7C4DFF; font-weight: bold; border-bottom: 2px solid #7C4DFF; padding-bottom: 6px; margin-top: 30px;">1.4 Comprehensive Character Sketches &amp; Psychological Profiles</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 15px;">
-    <!-- THE NARRATOR -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(124, 77, 255, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #7C4DFF; margin: 0 0 8px 0; font-size: 18px;">1. The Narrator (Daughter of Mrs. S) &mdash; The Solitary Survivor of Holocaust Grief</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        The nameless narrator is a deeply reflective, sensitive Jewish woman who has survived the Holocaust while her entire family was annihilated. Emotionally wounded yet remarkably clear-sighted, she endures the complex trauma of post-war existence in a small, solitary rented room. Her initial post-liberation indifference to material things gives way to a natural human longing to reconnect with the tangible relics of her youth. However, upon encountering her family's treasures in Mrs. Dorling's vulgar, tasteless house, she experiences an acute moral and emotional epiphany. She refuses to allow inanimate objects to become instruments of perpetual psychological torment. By choosing to walk away and consciously forget the address, she demonstrates profound emotional maturity, moral superiority, and the courage to embrace life over paralyzing grief.
-      </p>
-    </div>
-
-    <!-- MRS. DORLING -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(124, 77, 255, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #7C4DFF; margin: 0 0 8px 0; font-size: 18px;">2. Mrs. Dorling &mdash; The Callous Wartime Opportunist</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        Mrs. Dorling is an unscrupulous, cold-hearted non-Jewish woman with a broad back, a shapeless brown coat, and a cunning eye for self-enrichment. She feigns compassionate concern for her 'old acquaintance' Mrs. S during the Nazi occupation, manipulating the desperate Jewish family into entrusting their most valuable heirlooms to her care. In reality, her motives are purely predatory: she relies on the grim certainty of the extermination camps to ensure that no owner will ever return to demand their property. When the narrator unexpectedly survives and knocks at her door, Mrs. Dorling displays unmasked hostility, shameless denial, and callous self-preservation, refusing the traumatized daughter even a glass of water or a step inside her door.
-      </p>
-    </div>
-
-    <!-- MRS. S -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(124, 77, 255, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #7C4DFF; margin: 0 0 8px 0; font-size: 18px;">3. Mrs. S &mdash; The Noble, Trusting Aristocratic Mother</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        Mrs. S is the narrator's deceased mother, portrayed through the prism of loving memory. Refined, cultured, and possessing an aristocratic domestic aesthetic, she lived in a spacious home filled with exquisite silver cutlery, antique Dutch pewter, and fine porcelain. However, her greatest flaw was her naive, innocent faith in human benevolence. Living in the shadow of impending persecution, she could not fathom the mercenary wickedness of Mrs. Dorling, reprimanding her observant daughter for harboring suspicions. Her tragic death in the camps leaves her treasures orphaned in the hands of the very woman who exploited her innocence.
-      </p>
-    </div>
-
-    <!-- MRS. DORLING'S DAUGHTER -->
-    <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(124, 77, 255, 0.4); border-radius: 8px; padding: 16px;">
-      <h3 style="color: #7C4DFF; margin: 0 0 8px 0; font-size: 18px;">4. The Fifteen-Year-Old Girl &mdash; The Innocent Vehicle of Unconscious Cruelty</h3>
-      <p style="margin: 0; color: #E2E8F0; font-size: 15px;">
-        Mrs. Dorling's adolescent daughter is physically her mother's mirror &mdash; possessing the same broad back and heavy movements &mdash; but emotionally unschooled in her mother's deceit. Polite, hospitable, and naive, she welcomes the narrator inside in her mother's absence. She serves tea with conventional middle-class courtesy, cheerfully displaying the stolen antique plates and silver cutlery as if they were prestigious family heirlooms. Her innocent pride in using these objects amplifies the heartbreaking irony of the scene, highlighting how comfortably stolen property becomes normalized in the lives of the usurpers.
-      </p>
-    </div>
-  </div>
-
-  <!-- SECTION 1.5: MASTER LITERARY DEVICES TABLE -->
-  <h2 style="color: #7C4DFF; font-weight: bold; border-bottom: 2px solid #7C4DFF; padding-bottom: 6px; margin-top: 30px;">1.5 Master Table of Literary Devices &amp; Narrative Techniques</h2>
-
-  <div class="table-responsive" style="overflow-x: auto; margin-top: 15px;">
-    <table style="width: 100%; border-collapse: collapse; border: 1.5px solid #7C4DFF; font-size: 14.5px;">
-      <thead>
-        <tr style="background: rgba(124, 77, 255, 0.2); color: #7C4DFF;">
-          <th style="padding: 10px; border: 1px solid #7C4DFF; text-align: left;">Literary Device</th>
-          <th style="padding: 10px; border: 1px solid #7C4DFF; text-align: left;">Textual Line / Illustrative Example</th>
-          <th style="padding: 10px; border: 1px solid #7C4DFF; text-align: left;">Artistic &amp; Psychological Significance</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3); font-weight: bold; color: #7C4DFF;">1. Situational Irony</td>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3);">Mrs. Dorling wearing the mother's green cardigan while denying knowing the family.</td>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3);">The very garment stolen to 'save' it becomes the visual proof of her deceit and moral guilt.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3); font-weight: bold; color: #7C4DFF;">2. Symbolism</td>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3);">The Burnt Mark on the Woollen Tablecloth.</td>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3);">Represents the permanent, unhealed trauma of the Holocaust; like the burnt fabric, war-damaged lives cannot be restored to pristine wholeness.</td>
-        </tr>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3); font-weight: bold; color: #7C4DFF;">3. Flashback &amp; Juxtaposition</td>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3);">Moving from post-war Marconi Street to wartime days in her mother's home.</td>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3);">Contrasts the warmth and cultured dignity of the pre-war past with the bleak, hollow reality of the post-war survivor.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3); font-weight: bold; color: #7C4DFF;">4. Dramatic Irony</td>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3);">The daughter bragging about eating off antique silver spoons to the rightful owner.</td>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3);">The reader and narrator know the dark, blood-stained provenance of the cutlery, while the innocent girl remains oblivious.</td>
-        </tr>
-        <tr style="background: rgba(0,0,0,0.2);">
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3); font-weight: bold; color: #7C4DFF;">5. Understatement (Litotes)</td>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3);"><i>'I thought that no one had come back.' &mdash; 'Only me.'</i></td>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3);">Conveys the monstrous murder of an entire family and community in two terse, chilling syllables.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3); font-weight: bold; color: #7C4DFF;">6. Motif of Light vs. Dark</td>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3);">Light-colored post-war bread contrasted with the dark, suffocating hallway of Marconi Street.</td>
-          <td style="padding: 10px; border: 1px solid rgba(124, 77, 255, 0.3);">Highlights the survivor's journey from wartime shadow into the fragile daylight of personal recovery.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 1.6: VOCABULARY & GLOSSARY -->
-  <h2 style="color: #7C4DFF; font-weight: bold; border-bottom: 2px solid #7C4DFF; padding-bottom: 6px; margin-top: 30px;">1.6 High-Yield Vocabulary &amp; Contextual Glossary</h2>
-
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 15px;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #7C4DFF; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #7C4DFF;">Chink:</b> <span style="color: #CBD5E1;">A narrow opening or slit, through which Mrs. Dorling suspiciously peered out.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #7C4DFF; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #7C4DFF;">Hanukkah:</b> <span style="color: #CBD5E1;">The eight-day Jewish festival of lights; the iron candle-holder (menorah) was kept for this sacred observance.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #7C4DFF; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #7C4DFF;">Pewter:</b> <span style="color: #CBD5E1;">A gray malleable metal alloy consisting mainly of tin, traditionally used for fine antique kitchenware and decorative plates.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #7C4DFF; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #7C4DFF;">Tasteless:</b> <span style="color: #CBD5E1;">Lacking aesthetic refinement, beauty, or harmony; crude, vulgar in arrangement.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #7C4DFF; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #7C4DFF;">Lumbered:</b> <span style="color: #CBD5E1;">Moved clumsily, heavily, and slowly, as Mrs. Dorling did when carrying the heavy suitcases.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #7C4DFF; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #7C4DFF;">Severed:</b> <span style="color: #CBD5E1;">Cut off or disconnected; describing how objects lose their sanctity when ripped from their human emotional context.</span>
-    </div>
-  </div>
-
-  <!-- SECTION 1.7: CHRONOLOGICAL PLOT FLOW -->
-  <h2 style="color: #7C4DFF; font-weight: bold; border-bottom: 2px solid #7C4DFF; padding-bottom: 6px; margin-top: 30px;">1.7 Chronological Plot Flowchart</h2>
-
-  <div style="background: rgba(124, 77, 255, 0.05); border: 1.5px dashed #7C4DFF; border-radius: 8px; padding: 16px; margin-top: 15px;">
-    <div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #E0E0E0;">
-      <div><b style="color: #7C4DFF;">Step 1:</b> Post-war arrival at Number 46, Marconi Street &mdash; Mrs. Dorling refuses entry, opening the door a chink.</div>
-      <div><b style="color: #7C4DFF;">Step 2:</b> Shock of recognition &mdash; Mrs. Dorling wears Mrs. S's green cardigan and utters: <i>'I thought no one had come back.'</i></div>
-      <div><b style="color: #7C4DFF;">Step 3:</b> Wartime recollection &mdash; Flashback to mother entrusting heirlooms to Mrs. Dorling; memorizing the address.</div>
-      <div><b style="color: #7C4DFF;">Step 4:</b> Second visit &mdash; Mrs. Dorling's 15-year-old daughter admits the narrator into the tasteless, stuffy living room.</div>
-      <div><b style="color: #7C4DFF;">Step 5:</b> Tactile confrontation &mdash; The unhealed burnt mark on the tablecloth and tea served from the family's gold-bordered pot.</div>
-      <div><b style="color: #7C4DFF;">Step 6:</b> The Epiphany &mdash; Realization that dead objects severed from dead loved ones only torture the soul.</div>
-      <div><b style="color: #7C4DFF;">Step 7:</b> Liberating renunciation &mdash; Walking to the station and resolving to permanently forget Marconi Street.</div>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 2: BOARD SOLUTIONS                            */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngS2HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- SECTION A: EXTRACT-BASED QUESTIONS -->
-  <h2 style="color: #7C4DFF; font-weight: bold; border-bottom: 2px solid #7C4DFF; padding-bottom: 6px;">Section A: Extract-Based Objective Questions (1 Mark Each)</h2>
-
-  <!-- EXTRACT 1 -->
-  <div style="background: rgba(124, 77, 255, 0.05); border-left: 4px solid #7C4DFF; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #B388FF; font-weight: bold; font-size: 15px;">EXTRACT 1</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "'Do you still know me?' I asked. The woman looked at me searchingly. She had opened the door a chink. I came closer and stood on the step. 'No, I don't know you.' 'I am Mrs. S's daughter.' She held her hand on the door as though she wished to prevent it opening any further. Her face gave absolutely no sign of recognition. She kept staring at me in silence."
-    </p>
-    <p><b style="color: #7C4DFF;">(i) Who is the woman answering the door?</b><br/>
-    <b>Answer:</b> Mrs. Dorling, the former acquaintance who took away Mrs. S's household possessions during the war.</p>
-    <p><b style="color: #7C4DFF;">(ii) Why did the woman open the door only 'a chink'?</b><br/>
-    <b>Answer:</b> She was extremely cautious, suspicious, and eager to prevent the visitor from entering or seeing inside her home.</p>
-    <p><b style="color: #7C4DFF;">(iii) How did the narrator introduce herself?</b><br/>
-    <b>Answer:</b> As the daughter of Mrs. S.</p>
-    <p><b style="color: #7C4DFF;">(iv) What did the woman's deliberate cold silence reveal about her intentions?</b><br/>
-    <b>Answer:</b> It revealed her hostility, bad conscience, and intention to deny any past association or claim to the stored property.</p>
-  </div>
-
-  <!-- EXTRACT 2 -->
-  <div style="background: rgba(124, 77, 255, 0.05); border-left: 4px solid #7C4DFF; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #B388FF; font-weight: bold; font-size: 15px;">EXTRACT 2</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "The woman looked at my coat, then at her own cardigan. She was wearing my mother's green knitted cardigan. The wooden buttons were rather pale from washing. She saw that I was looking at it and half hid herself again behind the door. But I knew now that I was right. 'Well, you knew my mother?' I asked. 'Have you come back?' said the woman. 'I thought that no one had come back.' 'Only me.'"
-    </p>
-    <p><b style="color: #7C4DFF;">(i) What specific item confirmed to the narrator that she had reached the right house?</b><br/>
-    <b>Answer:</b> Her mother's green knitted cardigan with pale wooden buttons worn brazenly by Mrs. Dorling.</p>
-    <p><b style="color: #7C4DFF;">(ii) How did the woman react when she saw the narrator looking at the garment?</b><br/>
-    <b>Answer:</b> She felt caught, embarrassed, and quickly half-hid herself behind the door.</p>
-    <p><b style="color: #7C4DFF;">(iii) What chilling belief did the woman reveal when she said, 'I thought that no one had come back'?</b><br/>
-    <b>Answer:</b> She had assumed that the entire Jewish family had been murdered in the Nazi concentration camps.</p>
-    <p><b style="color: #7C4DFF;">(iv) What is the emotional impact of the narrator's reply, 'Only me'?</b><br/>
-    <b>Answer:</b> It delivers an agonizing, poignant reminder of total bereavement &mdash; she is the sole survivor of an entire exterminated family.</p>
-  </div>
-
-  <!-- EXTRACT 3 -->
-  <div style="background: rgba(124, 77, 255, 0.05); border-left: 4px solid #7C4DFF; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #B388FF; font-weight: bold; font-size: 15px;">EXTRACT 3</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "I stopped, horrified. I was in a room I knew and did not know. I found myself in the midst of things which I did want to see again, but which oppressed me in the strange atmosphere. Or because of the tasteless way everything was arranged, because of the ugly furniture or the muggy smell that hung there, I don't know; but I scarcely dared to look around me."
-    </p>
-    <p><b style="color: #7C4DFF;">(i) Why does the narrator state that she was in a room she 'knew and did not know'?</b><br/>
-    <b>Answer:</b> She recognized all the precious heirlooms from her childhood home, but the alien, tasteless house was completely unfamiliar.</p>
-    <p><b style="color: #7C4DFF;">(ii) Why did the familiar things 'oppress' the narrator?</b><br/>
-    <b>Answer:</b> Because seeing them crammed into a vulgar, musty environment without the love of her dead family caused immense mental anguish.</p>
-    <p><b style="color: #7C4DFF;">(iii) What contributed to the unpleasant physical atmosphere of the room?</b><br/>
-    <b>Answer:</b> The tasteless arrangement, ugly furniture, and the stale, muggy damp smell hanging in the air.</p>
-    <p><b style="color: #7C4DFF;">(iv) Who had admitted the narrator into this room during her second visit?</b><br/>
-    <b>Answer:</b> Mrs. Dorling's fifteen-year-old daughter.</p>
-  </div>
-
-  <!-- EXTRACT 4 -->
-  <div style="background: rgba(124, 77, 255, 0.05); border-left: 4px solid #7C4DFF; padding: 14px 16px; margin: 18px 0; border-radius: 4px;">
-    <p style="margin: 0 0 10px 0; color: #B388FF; font-weight: bold; font-size: 15px;">EXTRACT 4</p>
-    <p style="font-style: italic; margin: 0 0 12px 0; color: #FFFFFF;">
-      "I looked up. The girl put cups ready on the tea-table. She had a broad back, just like her mother. She poured tea from a white pot. All it had was a gold border on the lid, I remembered. She took some spoons out of a box. 'My mother says it's antique,' the girl pointed out. 'We've got lots more. Look around, you can see for yourself.'"
-    </p>
-    <p><b style="color: #7C4DFF;">(i) What physical trait did the girl share with her mother?</b><br/>
-    <b>Answer:</b> She had a broad back, exactly like Mrs. Dorling.</p>
-    <p><b style="color: #7C4DFF;">(ii) What distinctive feature on the teapot lid did the narrator remember?</b><br/>
-    <b>Answer:</b> A delicate golden border painted around the lid.</p>
-    <p><b style="color: #7C4DFF;">(iii) What profound dramatic irony is contained in the girl's invitation to 'Look around'?</b><br/>
-    <b>Answer:</b> The girl believes she is proudly showcasing her family's wealth, unaware that the visitor is the rightful owner whose mother purchased them.</p>
-    <p><b style="color: #7C4DFF;">(iv) How did this encounter alter the narrator's emotional connection to these items?</b><br/>
-    <b>Answer:</b> It broke the spell completely, convincing her that these desecrated items no longer belonged to her life and should be abandoned.</p>
-  </div>
-
-  <!-- SECTION B: SHORT ANSWER QUESTIONS -->
-  <h2 style="color: #7C4DFF; font-weight: bold; border-bottom: 2px solid #7C4DFF; padding-bottom: 6px; margin-top: 30px;">Section B: Short Answer Questions (3 Marks | 40-50 Words)</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 15px;">
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 4px 0; font-size: 16px;">Q1: Why did the narrator decide to visit Number 46, Marconi Street after the war?</h3>
-      <p style="margin: 0;"><b>Answer:</b> After the liberation, when normalcy gradually returned to everyday life, the narrator felt an irresistible emotional urge to see, touch, and remember the cherished domestic possessions of her dead mother that had been stored at Marconi Street for safekeeping.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 4px 0; font-size: 16px;">Q2: How did Mrs. Dorling behave during the narrator's first visit?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Mrs. Dorling was cold, hostile, and suspicious. She opened the door only a chink, pretended not to recognize the narrator, kept her hand firmly on the door to bar entry, and dismissively claimed she had no time to speak, shutting the door in her face.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 4px 0; font-size: 16px;">Q3: How did Mrs. S justify Mrs. Dorling's frequent wartime visits with heavy suitcases?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Mrs. S genuinely believed that Mrs. Dorling was performing a noble, selfless act of friendship. She argued that Mrs. Dorling was risking her physical safety during wartime raids by carrying heavy suitcases of their silver and antiques down the stairs to save them from confiscation.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 4px 0; font-size: 16px;">Q4: What initial doubts did the narrator harbor about Mrs. Dorling during the war?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Even as a young girl, the narrator was skeptical of Mrs. Dorling's sudden reappearance and excessive generosity. She questioned whether Mrs. Dorling truly planned to return their valuable belongings after the war or intended to quietly appropriate them permanently.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 4px 0; font-size: 16px;">Q5: How does the narrator describe her life and living conditions after the war?</h3>
-      <p style="margin: 0;"><b>Answer:</b> The narrator lived in modest, solitary post-war accommodation &mdash; a small rented room where black-out paper still hung in shreds over the window. She had barely enough space for a small table and had to rebuild her life completely alone amidst lingering trauma.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 4px 0; font-size: 16px;">Q6: What did the narrator observe about Mrs. Dorling's daughter during the second visit?</h3>
-      <p style="margin: 0;"><b>Answer:</b> The fifteen-year-old girl shared her mother's broad back and physical heavy frame. However, she was polite and naive, cheerfully inviting the narrator inside, serving tea from the stolen pot, and proudly boasting about the antique plates without understanding their tragic past.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 4px 0; font-size: 16px;">Q7: Describe the narrator's emotional reaction upon entering Mrs. Dorling's living room.</h3>
-      <p style="margin: 0;"><b>Answer:</b> The narrator felt deeply oppressed and horrified. Although she recognized all her mother's cherished treasures, seeing them arranged in a tasteless, cluttered room filled with ugly furniture and a stale, muggy odor caused intense psychological revulsion and grief.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 4px 0; font-size: 16px;">Q8: What was the significance of the burnt mark on the woollen tablecloth?</h3>
-      <p style="margin: 0;"><b>Answer:</b> The unhealed burnt mark near the fabric's edge was the definitive tactile proof of the narrator's childhood memory. Symbolically, it represented the irreparable, scarred nature of their lives, reminding her that what has been burned by war can never be restored.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 4px 0; font-size: 16px;">Q9: What realization did the narrator have about her family's everyday cutlery in the past?</h3>
-      <p style="margin: 0;"><b>Answer:</b> She recalled how, as a schoolgirl, her mother had asked her to polish their household cutlery. She was astounded when her mother laughed and revealed that the ordinary spoons, knives, and forks they ate with every day were made of solid sterling silver.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 4px 0; font-size: 16px;">Q10: Why did the narrator abruptly leave Mrs. Dorling's house without taking anything?</h3>
-      <p style="margin: 0;"><b>Answer:</b> She realized that divorced from her mother's loving spirit and crowded into an alien, vulgar house, the objects had lost their emotional value. In her small rented room, they had no place, and taking them back would only prolong her agonizing grief.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 4px 0; font-size: 16px;">Q11: What philosophical insight does the story offer about material possessions?</h3>
-      <p style="margin: 0;"><b>Answer:</b> The story demonstrates that inanimate objects derive their beauty and worth solely from the human love and memories invested in them. Once severed from their true owners and living context, they become dead, burdensome relics that cannot resurrect lost lives.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 4px 0; font-size: 16px;">Q12: Why did the narrator resolve that forgetting Number 46, Marconi Street would be the easiest?</h3>
-      <p style="margin: 0;"><b>Answer:</b> While forgetting her murdered family was an impossible agony that would haunt her forever, the address merely held cold, tainted material objects. Severing ties with a physical location of betrayal was simple compared to letting go of profound personal bereavement.</p>
-    </div>
-  </div>
-
-  <!-- SECTION C: LONG ANSWER QUESTIONS -->
-  <h2 style="color: #7C4DFF; font-weight: bold; border-bottom: 2px solid #7C4DFF; padding-bottom: 6px; margin-top: 30px;">Section C: Long Answer Questions (5-6 Marks | 120-150 Words)</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 18px; margin-top: 15px;">
-    <!-- LA 1 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(124, 77, 255, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #7C4DFF; margin: 0 0 8px 0; font-size: 17px;">Q1: 'The Address' is a story of human predicament that follows war. Elaborate with reference to the narrator's emotional journey.</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #7C4DFF;">Introduction:</b> Marga Minco's 'The Address' strips away heroic wartime illusions to explore the profound psychological dislocation, survivor's grief, and existential alienation experienced by post-Holocaust survivors.<br/><br/>
-        <b style="color: #7C4DFF;">Core Thematic Analysis:</b> After the liberation, physical normalcy returns &mdash; bread is light-colored and beds are safe &mdash; yet the narrator remains emotionally destitute. Her entire family has been wiped out. Her visit to Number 46, Marconi Street is a poignant attempt to recover tangible links to her lost youth. Instead of comfort, she encounters moral betrayal: Mrs. Dorling, who masqueraded as a protective friend, turns out to be a predatory war-profiteer wearing the dead mother's cardigan. During her second visit, seeing her family's sacred relics crammed into Mrs. Dorling's tasteless, muggy parlor causes suffocating anguish. She realizes that possessions cannot resurrect dead souls, and that clinging to desecrated relics in a tiny rented room will only perpetuate her trauma.<br/><br/>
-        <b style="color: #7C4DFF;">Concluding Takeaway:</b> The narrator's deliberate decision to walk away and forget the address marks the ultimate victory of spiritual self-emancipation over material obsession, proving that true survival requires releasing the painful past.
-      </p>
-    </div>
-
-    <!-- LA 2 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(124, 77, 255, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #7C4DFF; margin: 0 0 8px 0; font-size: 17px;">Q2: Compare and contrast the characters of Mrs. S and Mrs. Dorling. How do they represent opposing human values during wartime?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #7C4DFF;">Introduction:</b> Through Mrs. S and Mrs. Dorling, Marga Minco constructs a stark moral antithesis between aristocratic innocence and mercenary wartime opportunism.<br/><br/>
-        <b style="color: #7C4DFF;">Core Thematic Analysis:</b> Mrs. S embodies cultured refinement, domestic dignity, and unshakeable trust in human decency. Facing the dark terror of Nazi persecution, her gentle nature prevents her from suspecting foul play; she views Mrs. Dorling's offers as noble, perilous acts of friendship and scolds her daughter for expressing doubts. In sharp contrast, Mrs. Dorling is cold, calculating, and predatory. Recognizing the vulnerability of doomed Jewish families, she exploits Mrs. S's faith to loot the house of valuable silver, pewter, and linen. Her hostility toward the surviving daughter &mdash; accompanied by the shocking confession, <i>'I thought that no one had come back'</i> &mdash; confirms that her 'friendship' was predicated entirely on the death of the owners.<br/><br/>
-        <b style="color: #7C4DFF;">Concluding Takeaway:</b> While Mrs. S represents the tragic vulnerability of naive goodness during catastrophe, Mrs. Dorling epitomizes the moral depravity of those who capitalize on the annihilation of their neighbors.
-      </p>
-    </div>
-
-    <!-- LA 3 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(124, 77, 255, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #7C4DFF; margin: 0 0 8px 0; font-size: 17px;">Q3: Analyze the role of inanimate objects in 'The Address'. How does their meaning transform across time and space?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #7C4DFF;">Introduction:</b> In 'The Address', physical heirlooms serve as primary emotional barometers, tracing the tragic transition from familial intimacy to desecrated alienation.<br/><br/>
-        <b style="color: #7C4DFF;">Core Thematic Analysis:</b> In the pre-war world of Mrs. S's home, the silver spoons, pewter plates, Hanukkah candle-holder, and gold-rimmed teapot were imbued with life, cultural heritage, and love. They were extensions of a vibrant, cultured Jewish household. However, when transplanted into Mrs. Dorling's stuffy, tasteless parlor, these objects undergo a grotesque metamorphosis. Severed from their original emotional ecosystem and handled with casual indifference by a usurper's daughter, they become oppressive reminders of death. When the narrator touches the burnt mark on the tablecloth, she realizes that inanimate things cannot replace living relationships. The objects have been corrupted by their context; to repossess them would be to hoard tombstones in her narrow rented room.<br/><br/>
-        <b style="color: #7C4DFF;">Concluding Takeaway:</b> Minco brilliantly demonstrates that material objects possess no intrinsic soul; their sanctity exists only in the living love of human beings, and severed from that love, they are merely hollow burdens.
-      </p>
-    </div>
-
-    <!-- LA 4 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(124, 77, 255, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #7C4DFF; margin: 0 0 8px 0; font-size: 17px;">Q4: Discuss the narrative significance of the title 'The Address'. Why is forgetting it the ultimate act of liberation?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #7C4DFF;">Introduction:</b> The title 'The Address' &mdash; Number 46, Marconi Street &mdash; functions as the central motif of hope, disillusionment, and eventual psychological release throughout the story.<br/><br/>
-        <b style="color: #7C4DFF;">Core Thematic Analysis:</b> For years, the address existed in the narrator's mind as a sacred memory, memorized at her mother's urgent behest. It represented the singular physical bridge connecting her devastated post-war present to her lost pre-war identity. However, when she finally visits Marconi Street, the address transforms into an emblem of vulgar greed, cold denial, and moral bankruptcy. The physical encounter strips the address of its mythical sanctity. The narrator recognizes that her mother and youth are gone forever; Number 46 holds only dead matter presided over by thieving strangers. Forgetting the address is therefore not an admission of defeat or amnesia, but a profound declaration of emotional autonomy.<br/><br/>
-        <b style="color: #7C4DFF;">Concluding Takeaway:</b> By severing the mental hold of Marconi Street, the narrator liberates herself from the prison of unresolved trauma, choosing to face the future unencumbered by the dead weight of stolen relics.
-      </p>
-    </div>
-
-    <!-- LA 5 -->
-    <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(124, 77, 255, 0.3); border-radius: 6px; padding: 16px;">
-      <h3 style="color: #7C4DFF; margin: 0 0 8px 0; font-size: 17px;">Q5: How does Marga Minco employ understatement, irony, and sensory imagery to convey post-war grief?</h3>
-      <p style="margin: 0; color: #FFFFFF;">
-        <b style="color: #7C4DFF;">Introduction:</b> Marga Minco's stylistic mastery relies on intense restraint, avoiding melodrama and using precise sensory imagery to create an indelible portrait of post-war grief.<br/><br/>
-        <b style="color: #7C4DFF;">Core Thematic Analysis:</b> Rather than depicting the graphic horrors of gas chambers, Minco conveys total annihilation through chilling understatement: when Mrs. Dorling gasps, <i>'I thought that no one had come back,'</i> the narrator simply replies, <i>'Only me.'</i> Dramatic and situational irony permeate the narrative: Mrs. Dorling wears the mother's green cardigan with faded buttons while claiming she does not know the daughter, and the young girl proudly offers tea from stolen silver cutlery. Sensory imagery heightens the alienation &mdash; the smell of stale, muggy damp, the dull clink of silver spoons, and the tactile feel of the burnt tablecloth. These understated details evoke a profound melancholy far more powerful than violent descriptions.<br/><br/>
-        <b style="color: #7C4DFF;">Concluding Takeaway:</b> Minco's restrained aesthetic transforms private, solitary grief into universal art, making the quiet tragedy of survival resonate deeply within the human conscience.
-      </p>
-    </div>
-  </div>
-
-  <!-- SECTION D: NCERT OFFICIAL TEXTBOOK EXERCISE SOLUTIONS -->
-  <h2 style="color: #7C4DFF; font-weight: bold; border-bottom: 2px solid #7C4DFF; padding-bottom: 6px; margin-top: 30px;">Section D: NCERT Official Textbook Exercise Solutions (Reading with Insight)</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 15px;">
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 6px 0; font-size: 16px;">Q1: 'Have you come back?' said the woman. 'I thought that no one had come back.' Does this statement give some clue about the story? If yes, what is it?</h3>
-      <p style="margin: 0;"><b>Answer:</b> Yes, this statement is the central psychological pivot of the entire story. It immediately reveals the dark wartime background and the true nature of Mrs. Dorling. During the Nazi occupation of the Netherlands, Jewish families were systematically rounded up, deported, and murdered in extermination camps. Mrs. Dorling had taken away Mrs. S's valuable household treasures under the pretext of 'safekeeping'. Her involuntary exclamation reveals her suppressed assumption that the rightful owners would perish in the camps, leaving her in undisputed possession of their wealth. Her disappointment and fear upon seeing the surviving daughter expose her predatory opportunism and moral guilt.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 6px 0; font-size: 16px;">Q2: The story is divided into pre-War and post-War times. What hardships do you think the girl underwent during these times?</h3>
-      <p style="margin: 0;"><b>Answer:</b> During pre-war and wartime years, the girl experienced the terrifying disintegration of her secure, cultured world under Nazi anti-Jewish persecutions. She had to witness her family's precious heirlooms being lugged away suitcase by suitcase, live in hiding under forged identities in constant terror of betrayal, and endure the agonizing separation from her family. Post-war times brought no joyful triumph, but the bitter desolation of survivor's trauma. She lost her mother, home, and community, finding herself utterly alone in a small, bare rented room with black-out paper still covering the windows. She faced poverty, social alienation, and the painful confrontation with neighbors who had comfortably enriched themselves off the spoils of her murdered loved ones.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 6px 0; font-size: 16px;">Q3: Why did the narrator of the story want to forget the address?</h3>
-      <p style="margin: 0;"><b>Answer:</b> The narrator wanted to forget Number 46, Marconi Street because it had ceased to be a link to her loving past and had become an instrument of emotional torment. When she entered the house, she found her mother's cherished treasures arranged in a tasteless, cluttered, and muggy atmosphere, surrounded by callous strangers. She realized that these inanimate objects had lost their soul and sanctity once severed from the living love of her deceased family. Moreover, living in a small, solitary post-war room, she had neither the space nor the desire to keep relics that merely evoked unbearable grief and betrayal. Forgetting the address was her conscious act of emotional closure, enabling her to sever ties with a traumatic past and seek spiritual freedom.</p>
-    </div>
-
-    <div>
-      <h3 style="color: #7C4DFF; margin: 0 0 6px 0; font-size: 16px;">Q4: 'The Address' is a story of human predicament that follows war. Comment.</h3>
-      <p style="margin: 0;"><b>Answer:</b> 'The Address' poignantly depicts the tragic aftermath of war, demonstrating that military victories do not heal fractured human souls. While warfare physically destroys cities, its aftermath unleashes profound psychological crises: survivor's guilt, solitary bereavement, and moral disillusionment. The narrator survives the genocide, but finds herself marooned in an empty world where material objects have outlived their rightful owners. Furthermore, war corrodes human morality, creating opportunistic vultures like Mrs. Dorling who shamelessly profit from the extermination of their fellow citizens. The story encapsulates the tragic human dilemma of whether to cling to the agonizing relics of an annihilated past or to let them go in order to endure the solitary present.</p>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 3: INTERACTIVE MCQS                           */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngS2Mcqs = [
-  {
-    "id": "c11-eng-s2-m1",
-    "question": "What was the exact address given to the narrator by her mother?",
-    "options": [
-      "A):   Number 46, Marconi Street",
-      "B):   Number 24, Rembrandt Avenue",
-      "C):   Number 56, Amsterdam Boulevard",
-      "D):   Number 32, Utrecht Road"
-    ],
-    "correctAnswer": "a",
-    "explanation": "The mother specifically instructed the narrator to remember Number 46, Marconi Street."
+import { ChapterContent } from "../types";
+
+export const c11EngS2: ChapterContent = {
+  "id": "c11-eng-s2",
+  "number": 2,
+  "title": "The Address",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(165, 148, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #A594FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #A594FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E0DAFF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #E0DAFF; font-weight: 700; }\n  .hl { color: #A594FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #A594FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #A594FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(165, 148, 255, 0.10); border: 1.5px dashed #A594FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #A594FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(165, 148, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(165, 148, 255, 0.18); border: 1px solid #A594FF; color: #E0DAFF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(165, 148, 255, 0.2); color: #E0DAFF; }\n  .q-card .q-text, .q-card .sub-q { color: #A594FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(165, 148, 255, 0.35) !important; } .q-card .q-title { color: #A594FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #E0DAFF !important; } .q-card .sol-box { border-left-color: #A594FF !important; } .q-card .ext { background: rgba(165, 148, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Title</td><td>The Address</td></tr><tr><td style=\"white-space:nowrap\">Author</td><td>Marga Minco (1920–2023)</td></tr><tr><td style=\"white-space:nowrap\">Book</td><td>Snapshots (Supplementary Reader)</td></tr><tr><td style=\"white-space:nowrap\">Genre</td><td>Short story of war and loss</td></tr><tr><td style=\"white-space:nowrap\">Narrator</td><td>A Jewish girl, the only one of her family who survived</td></tr><tr><td style=\"white-space:nowrap\">Main characters</td><td>The narrator, Mrs. S, Mrs. Dorling and her daughter</td></tr><tr><td style=\"white-space:nowrap\">Setting</td><td>Holland, during and after the Second World War</td></tr><tr><td style=\"white-space:nowrap\">Central idea</td><td>Things have no value without the people to whom they belonged</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Key Ideas at a Glance</div><div class=\"sol-step\"><div class=\"sec\">(a) Genre and background</div><div class=\"rev\">It is a <b>psychological short story</b>. It is set in Holland after the <b>Second World War</b>, when the Nazis had killed a great number of Jews. This mass killing is called the <b>Holocaust</b>.</div><div class=\"sec\">(b) Central conflict</div><div class=\"rev\">A girl who has lost her whole family meets the woman who has kept their things. Should she claim them, or let them go?</div><div class=\"sec\">(c) The main realisation</div><div class=\"rev\">The things were dear because of the <b>love</b> around them. Without her mother and family they only give pain.</div><div class=\"sec\">(d) Key symbols</div><div class=\"rev\"><b>Number 46, Marconi Street</b> (the past and betrayal), the <b>green cardigan</b> (shameless greed), the <b>burn mark</b> (a wound that does not heal) and the <b>silver cutlery</b> (the happy home that is gone).</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. About the Author</div><div class=\"sol-step\"><div class=\"rev\"><b>Marga Minco</b> (1920–2023) was the pen name of a Dutch Jewish journalist and writer. She was born in <b>Ginneken</b>, near Breda in Holland.</div><div class=\"rev\">When the Nazis occupied Holland, her parents, brother and sister were arrested and killed. She escaped, changed her looks, used false papers and lived <b>in hiding</b>.</div><div class=\"rev\">Her first book, <b><i>Bitter Herbs</i></b> (1957), made her famous. She writes about terrible things in a quiet voice. “The Address” comes from her own experience of returning to a world where <b>nobody had come back</b>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. The Meaning of the Title</div><div class=\"sol-step\"><div class=\"rev\">The address, <b>Number 46, Marconi Street</b>, is at first a hope. The mother asks her daughter to remember it, because their things are there. After the visit, it becomes a place of <b>greed and pain</b>. At the end the narrator decides to forget it. So the whole story lies between <b>remembering and forgetting</b> an address.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Themes Explained</div><div class=\"sol-step\"><div class=\"sec\">(i) War does not end with peace</div><div class=\"rev\">There is light-coloured bread again, and one can sleep without fear. But the narrator’s family is dead. For her the <b>suffering goes on</b>.</div><div class=\"sec\">(ii) Things and people</div><div class=\"rev\">Silver, plates and tablecloths were part of a loving home. In a strange house they look dead and ugly. <b>People give value to things.</b></div><div class=\"sec\">(iii) Greed and betrayal</div><div class=\"rev\">Mrs. Dorling pretended to save the things. In fact, she hoped that the owners would <b>never return</b>.</div><div class=\"sec\">(iv) Letting go</div><div class=\"rev\">The narrator gives up her claim. It is not defeat. It is the way to <b>free herself</b> and to live in the present.</div><div class=\"sec\">(v) The trust of the innocent</div><div class=\"rev\">Mrs. S is good, so she thinks that others are good. War makes it easy to deceive such people.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Summary of the Story</div><div class=\"sol-step\"><div class=\"sec\">(a) The first visit</div><div class=\"rev\">After the war the narrator rings the bell at <b>Number 46, Marconi Street</b>. A woman opens the door only a <b>chink</b>. She says that she does not know the girl, though the girl tells her that she is Mrs. S’s daughter. Then the narrator sees that the woman is wearing <b>her mother’s green knitted cardigan</b>, with its pale wooden buttons. The woman half hides behind the door and says, “Have you come back? I thought that no one had come back.” “<b>Only me</b>,” the narrator replies. The woman, <b>Mrs. Dorling</b>, says that she has no time, and shuts the door.</div><div class=\"sec\">(b) The memory of the war</div><div class=\"rev\">Going back to the station, the narrator remembers. In the first half of the war she had come home for a few days and noticed that many things were missing. Her mother told her about <b>Mrs. Dorling</b>, an old acquaintance whom she had not seen for years. She had come and begun to take away their <b>nice things</b> every time, the silver, the plates, the vases. She said she wanted to save them.</div><div class=\"rev\">The girl had doubts, but her mother felt that it was rude to ask when Mrs. Dorling was taking such a <b>risk</b>. Next morning the girl saw Mrs. Dorling, a woman with a <b>broad back</b>, in a brown coat and a shapeless hat, leaving with a heavy suitcase. Her mother said, “<b>Number 46, Marconi Street. Remember that.</b>”</div><div class=\"sec\">(c) Waiting after the war</div><div class=\"rev\">After the Liberation she did not go there for a long time. She was afraid of seeing things that had belonged to people who were <b>no longer there</b>. Slowly life became normal. Bread was getting to be a lighter colour. There was a bed in which one could sleep without fear. One day she felt that she must <b>see, touch and remember</b> those things. So she went, and was turned away.</div><div class=\"sec\">(d) The second visit</div><div class=\"rev\">She goes a second time. Mrs. Dorling is out. Her daughter, a girl of about <b>fifteen</b> with a broad back like her mother’s, invites her in. In the passage hangs an old-fashioned iron <b>Hanukkah candle-holder</b>, which the family never used because it was too heavy.</div><div class=\"rev\">The living room fills her with horror. It is a room she “<b>knew and did not know</b>”. Her family’s things are all there, but in a <b>tasteless</b> arrangement, with ugly furniture and a muggy smell. The girl pours tea from the white pot with a <b>gold border on the lid</b>. The narrator looks for the <b>burn mark</b> on the woollen tablecloth and finds it.</div><div class=\"sec\">(e) The silver and the decision</div><div class=\"rev\">The girl says that the cutlery is <b>silver</b> and shows it with pride. The narrator remembers how surprised she herself had been, as a child, to learn that the spoons and forks they used every day were silver. She gets up to go. Walking away, she hears the clink of spoons.</div><div class=\"rev\">She knows the address and need not forget it. But she does not want those things any more. <b>In a strange house they had lost their value.</b> In her small rented room, where shreds of black-out paper still hang along the windows, there is no place for them. She decides to forget the address. “Of all the things I had to forget, <b>that would be the easiest</b>.”</div><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 114\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"114\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#A594FF\" text-anchor=\"middle\" font-weight=\"700\">How the story moves in time</text><rect x=\"10\" y=\"46\" width=\"94\" height=\"52\" rx=\"8\" fill=\"none\" stroke=\"#FFB74D\" stroke-width=\"1.6\"/><text x=\"57\" y=\"68\" font-size=\"12\" fill=\"#FFB74D\" text-anchor=\"middle\" font-weight=\"700\">First visit</text><text x=\"57\" y=\"86\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">after the war</text><path d=\"M105 72 h5\" stroke=\"#B0BEC5\" stroke-width=\"1.5\"/><rect x=\"113\" y=\"46\" width=\"94\" height=\"52\" rx=\"8\" fill=\"none\" stroke=\"#4FC3F7\" stroke-width=\"1.6\"/><text x=\"160\" y=\"68\" font-size=\"12\" fill=\"#4FC3F7\" text-anchor=\"middle\" font-weight=\"700\">Memory</text><text x=\"160\" y=\"86\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">during the war</text><path d=\"M208 72 h5\" stroke=\"#B0BEC5\" stroke-width=\"1.5\"/><rect x=\"216\" y=\"46\" width=\"94\" height=\"52\" rx=\"8\" fill=\"none\" stroke=\"#81C784\" stroke-width=\"1.6\"/><text x=\"263\" y=\"68\" font-size=\"12\" fill=\"#81C784\" text-anchor=\"middle\" font-weight=\"700\">Second visit</text><text x=\"263\" y=\"86\" font-size=\"10.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">after the war</text></svg></div><div class=\"diagram-caption\">The middle part is a flashback.</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Character Sketches</div><div class=\"sol-step\"><div class=\"sec\">1. The narrator</div><div class=\"pt\"><span class=\"lbl\">Lonely survivor:</span> She alone is left of her family. Her grief is deep but quiet.</div><div class=\"pt\"><span class=\"lbl\">Observant:</span> Even as a girl she doubted Mrs. Dorling. She notices the cardigan, the burn mark and the smell of the room.</div><div class=\"pt\"><span class=\"lbl\">Wise and strong:</span> She could have claimed the things. She chooses peace of mind instead.</div><div class=\"sec\">2. Mrs. Dorling</div><div class=\"pt\"><span class=\"lbl\">Greedy:</span> She carried away a suitcase on every visit.</div><div class=\"pt\"><span class=\"lbl\">Cold and cruel:</span> She refuses to know the girl and shuts the door.</div><div class=\"pt\"><span class=\"lbl\">Dishonest:</span> She uses the stolen things as her own and tells her daughter that they are antiques.</div><div class=\"sec\">3. Mrs. S (the mother)</div><div class=\"pt\"><span class=\"lbl\">Refined and loving:</span> She kept a beautiful home.</div><div class=\"pt\"><span class=\"lbl\">Trusting:</span> She believed that Mrs. Dorling was helping them and did not like her daughter’s doubts.</div><div class=\"sec\">4. Mrs. Dorling’s daughter</div><div class=\"pt\"><span class=\"lbl\">Polite and innocent:</span> She welcomes the guest, gives her tea and shows the things proudly. She does not know the truth.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Mrs. S and Mrs. Dorling Compared</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Mrs. S</th><th>Mrs. Dorling</th></tr><tr><td style=\"white-space:nowrap\">Nature</td><td>Kind, trusting</td><td>Cold, greedy</td></tr><tr><td style=\"white-space:nowrap\">Home</td><td>Tasteful, loving</td><td>Tasteless, stuffy</td></tr><tr><td style=\"white-space:nowrap\">Things</td><td>Used with love</td><td>Taken by deceit</td></tr><tr><td style=\"white-space:nowrap\">In war</td><td>Suffers and dies</td><td>Profits from others</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. The Objects and Their Meaning</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Object</th><th>What it suggests</th></tr><tr><td style=\"white-space:nowrap\">Green cardigan</td><td>Mrs. Dorling’s shameless use of what is not hers</td></tr><tr><td style=\"white-space:nowrap\">Candle-holder</td><td>The family’s Jewish faith</td></tr><tr><td style=\"white-space:nowrap\">Tablecloth</td><td>The burn mark: a hurt that stays</td></tr><tr><td style=\"white-space:nowrap\">Teapot</td><td>Family life and care</td></tr><tr><td style=\"white-space:nowrap\">Silver cutlery</td><td>Quiet wealth of the old home</td></tr><tr><td style=\"white-space:nowrap\">Black-out paper</td><td>War that has not left the mind</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Literary Devices</div><div class=\"sol-step\"><div class=\"sec\">Situational irony</div><div class=\"rev\">Mrs. Dorling says she does not know the girl, while she is <b>wearing her mother’s cardigan</b>.</div><div class=\"sec\">Dramatic irony</div><div class=\"rev\">The daughter proudly shows the antiques to their <b>real owner</b>. We know it, she does not.</div><div class=\"sec\">Flashback</div><div class=\"rev\">The story goes back to the war days. The warm home of the past is set against the cold house of the present.</div><div class=\"sec\">Symbolism</div><div class=\"rev\" style=\"text-align:left!important\">The <b>burn mark</b> stands for lives that can never be made whole again.</div><div class=\"sec\">Understatement</div><div class=\"rev\"><i>“Only me.”</i> These two words tell us that a whole family has died. The author does not say it openly.</div><div class=\"sec\">Imagery</div><div class=\"rev\">The <i>“muggy smell”</i>, the ugly furniture and the clink of spoons make us feel the narrator’s discomfort.</div><div class=\"sec\">Light and dark</div><div class=\"rev\">The lighter bread suggests hope, and the dark passage and black-out paper suggest the shadow of war.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Style</div><div class=\"sol-step\"><div class=\"pt\"><b>First-person narration</b> in a calm and controlled voice.</div><div class=\"pt\"><b>No direct description of killing.</b> The horror is felt in what is missing.</div><div class=\"pt\"><b>Small details</b> of objects carry great meaning.</div><div class=\"pt\"><b>Short dialogues</b> reveal character.</div><div class=\"pt\"><b>A quiet ending</b> that leaves the reader thinking.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Critical Notes</div><div class=\"sol-step\"><div class=\"sec\">(a) Why did Mrs. Dorling say that?</div><div class=\"rev\">“I thought that no one had come back” shows what was in her mind. She <b>expected</b> the family to die. Her words are a confession.</div><div class=\"sec\">(b) Why did the narrator go a second time?</div><div class=\"rev\">The first time she was refused. But her wish to see the things was not yet satisfied. She had to see them once in order to be <b>free of them</b>.</div><div class=\"sec\">(c) Why did she not claim them?</div><div class=\"rev\">She could have proved that they were hers. But they would only remind her, every day, of what she had lost. And Mrs. Dorling’s house had spoiled their memory.</div><div class=\"sec\">(d) Is forgetting right?</div><div class=\"rev\">She does not forget her mother. She forgets only the <b>address</b>, that is, the place where the past has turned ugly. This helps her to keep the good memories clean.</div><div class=\"sec\">(e) Message</div><div class=\"rev\">War takes away people, homes and trust. Those who survive must find the courage to begin again.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 12. Key Lines Explained</div><div class=\"sol-step\"><div class=\"sec\">“I thought that no one had come back”</div><div class=\"rev\">It is a shocking sentence. It shows Mrs. Dorling’s hope and the fate of the Jews in a few words.</div><div class=\"sec\">“I was in a room I knew and did not know”</div><div class=\"rev\">She knew the things but not the room. The paradox shows her confusion and pain.</div><div class=\"sec\">The things had lost their value in strange surroundings</div><div class=\"rev\">This is the <b>central idea</b>. The worth of things lies in our relation with the people around them.</div><div class=\"sec\">“that would be the easiest”</div><div class=\"rev\">She has to forget much harder things: deaths, fear, loneliness. Compared with them, an address is nothing.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 13. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">chink</td><td>a narrow opening</td></tr><tr><td style=\"white-space:nowrap\">searchingly</td><td>in a way that tries to find out something</td></tr><tr><td style=\"white-space:nowrap\">cardigan</td><td>a knitted woollen jacket</td></tr><tr><td style=\"white-space:nowrap\">Hanukkah</td><td>the Jewish Festival of Lights</td></tr><tr><td style=\"white-space:nowrap\">pewter</td><td>a grey metal made of tin and lead</td></tr><tr><td style=\"white-space:nowrap\">antique</td><td>old and valuable</td></tr><tr><td style=\"white-space:nowrap\">muggy</td><td>warm and damp in an unpleasant way</td></tr><tr><td style=\"white-space:nowrap\">tasteless</td><td>showing no sense of beauty</td></tr><tr><td style=\"white-space:nowrap\">lugged</td><td>carried with effort</td></tr><tr><td style=\"white-space:nowrap\">oppressed</td><td>made one feel heavy and uneasy</td></tr><tr><td style=\"white-space:nowrap\">severed</td><td>cut off</td></tr><tr><td style=\"white-space:nowrap\">black-out paper</td><td>paper put on windows in war to hide the light</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 14. Story Milestones</div><div class=\"sol-step\"><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 356\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"356\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#A594FF\" text-anchor=\"middle\" font-weight=\"700\">The Address</text><text x=\"160\" y=\"38\" font-size=\"11\" fill=\"#CBD5E1\" text-anchor=\"middle\">From remembering to forgetting</text><rect x=\"14\" y=\"50\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"70\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">First visit: the green cardigan</text><text x=\"160\" y=\"86\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and the closed door</text><line x1=\"160\" y1=\"98\" x2=\"160\" y2=\"105\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 111 L164 104 L156 104 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"112\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"132\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Memory: Mrs. Dorling takes away</text><text x=\"160\" y=\"148\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">the family’s nice things</text><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"167\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 173 L164 166 L156 166 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"174\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"194\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">After the war: the wish to see</text><text x=\"160\" y=\"210\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and touch the things</text><line x1=\"160\" y1=\"222\" x2=\"160\" y2=\"229\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 235 L164 228 L156 228 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"236\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"256\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Second visit: tea, the burn mark</text><text x=\"160\" y=\"272\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and the silver</text><line x1=\"160\" y1=\"284\" x2=\"160\" y2=\"291\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 297 L164 290 L156 290 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"298\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"318\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">She leaves everything and</text><text x=\"160\" y=\"334\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">decides to forget the address</text></svg></div><div class=\"diagram-caption\">The story in five steps</div></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c11-eng-s2-ext": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(165, 148, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #A594FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #A594FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E0DAFF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #E0DAFF; font-weight: 700; }\n  .hl { color: #A594FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #A594FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #A594FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(165, 148, 255, 0.10); border: 1.5px dashed #A594FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #A594FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(165, 148, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(165, 148, 255, 0.18); border: 1px solid #A594FF; color: #E0DAFF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(165, 148, 255, 0.2); color: #E0DAFF; }\n  .q-card .q-text, .q-card .sub-q { color: #A594FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(165, 148, 255, 0.35) !important; } .q-card .q-title { color: #A594FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #E0DAFF !important; } .q-card .sol-box { border-left-color: #A594FF !important; } .q-card .ext { background: rgba(165, 148, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Extract-Based Questions (1 Mark Each)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 1</div>\n    <div class=\"ext\">“‘Do you still know me?’ I asked. The woman looked at me searchingly. She had opened the door a chink. I came closer and stood on the step. ‘No, I don’t know you.’ ‘I am Mrs. S’s daughter.’ She held her hand on the door as though she wished to prevent it opening any further. Her face gave absolutely no sign of recognition. She kept staring at me in silence.”</div>\n    <div class=\"sub-q\">Q1 (i): Who is the woman answering the door?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">She is <b>Mrs. Dorling</b>, who had taken away Mrs. S’s things during the war.</div></div></div>\n    <div class=\"sub-q\">Q1 (ii): Why did the woman open the door only ‘a chink’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">She was suspicious and did not want the visitor to come in or see the things inside.</div></div></div>\n    <div class=\"sub-q\">Q1 (iii): How did the narrator introduce herself?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">She said that she was Mrs. S’s daughter.</div></div></div>\n    <div class=\"sub-q\">Q1 (iv): What did the woman’s deliberate cold silence reveal about her intentions?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It showed that she was unfriendly and guilty, and wanted to deny that she knew the family.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 2</div>\n    <div class=\"ext\">“The woman looked at my coat, then at her own cardigan. She was wearing my mother’s green knitted cardigan. The wooden buttons were rather pale from washing. She saw that I was looking at it and half hid herself again behind the door. But I knew now that I was right. ‘Well, you knew my mother?’ I asked. ‘Have you come back?’ said the woman. ‘I thought that no one had come back.’ ‘Only me.’”</div>\n    <div class=\"sub-q\">Q2 (i): What specific item confirmed to the narrator that she had reached the right house?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">Her mother’s <b>green knitted cardigan</b>, which the woman was wearing.</div></div></div>\n    <div class=\"sub-q\">Q2 (ii): How did the woman react when she saw the narrator looking at the garment?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">She half hid herself again behind the door.</div></div></div>\n    <div class=\"sub-q\">Q2 (iii): What chilling belief did the woman reveal when she said, ‘I thought that no one had come back’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">She had believed that the whole family had been killed in the war.</div></div></div>\n    <div class=\"sub-q\">Q2 (iv): What is the emotional impact of the narrator’s reply, ‘Only me’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It makes us sad, because it tells us that she is the only survivor of her family.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 3</div>\n    <div class=\"ext\">“I stopped, horrified. I was in a room I knew and did not know. I found myself in the midst of things which I did want to see again, but which oppressed me in the strange atmosphere. Or because of the tasteless way everything was arranged, because of the ugly furniture or the muggy smell that hung there, I don’t know; but I scarcely dared to look around me.”</div>\n    <div class=\"sub-q\">Q3 (i): Why does the narrator state that she was in a room she ‘knew and did not know’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The things in the room belonged to her own home, so she knew them. But the room and the way they were kept were strange to her.</div></div></div>\n    <div class=\"sub-q\">Q3 (ii): Why did the familiar things ‘oppress’ the narrator?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">They reminded her of her dead family, and they were kept without taste in a strange house.</div></div></div>\n    <div class=\"sub-q\">Q3 (iii): What contributed to the unpleasant physical atmosphere of the room?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The tasteless arrangement, the ugly furniture and the muggy smell.</div></div></div>\n    <div class=\"sub-q\">Q3 (iv): Who had admitted the narrator into this room during her second visit?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">Mrs. Dorling’s daughter, a girl of about fifteen.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 4</div>\n    <div class=\"ext\">“I looked up. The girl put cups ready on the tea-table. She had a broad back, just like her mother. She poured tea from a white pot. All it had was a gold border on the lid, I remembered. She took some spoons out of a box. ‘My mother says it’s antique,’ the girl pointed out. ‘We’ve got lots more. Look around, you can see for yourself.’”</div>\n    <div class=\"sub-q\">Q4 (i): What physical trait did the girl share with her mother?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">She had a <b>broad back</b>, just like her mother.</div></div></div>\n    <div class=\"sub-q\">Q4 (ii): What distinctive feature on the teapot lid did the narrator remember?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">A <b>gold border</b> on the lid.</div></div></div>\n    <div class=\"sub-q\">Q4 (iii): What profound dramatic irony is contained in the girl’s invitation to ‘Look around’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The girl proudly shows the things as her own, but she is showing them to their real owner.</div></div></div>\n    <div class=\"sub-q\">Q4 (iv): How did this encounter alter the narrator’s emotional connection to these items?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">She felt that the things had lost their meaning, and she no longer wanted them.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-s2-short": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(165, 148, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #A594FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #A594FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E0DAFF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #E0DAFF; font-weight: 700; }\n  .hl { color: #A594FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #A594FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #A594FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(165, 148, 255, 0.10); border: 1.5px dashed #A594FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #A594FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(165, 148, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(165, 148, 255, 0.18); border: 1px solid #A594FF; color: #E0DAFF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(165, 148, 255, 0.2); color: #E0DAFF; }\n  .q-card .q-text, .q-card .sub-q { color: #A594FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(165, 148, 255, 0.35) !important; } .q-card .q-title { color: #A594FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #E0DAFF !important; } .q-card .sol-box { border-left-color: #A594FF !important; } .q-card .ext { background: rgba(165, 148, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Short Answer Questions (3 Marks, 40–50 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Why did the narrator decide to visit Number 46, Marconi Street after the war?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Before the war was over, her mother’s valuable things had been taken to this house. After the Liberation, when life became normal, the narrator felt a strong wish to <b>see, touch and remember</b> them. They were the only things left of her lost home and family.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">How did Mrs. Dorling behave during the narrator’s first visit?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Mrs. Dorling was <b>cold and unfriendly</b>. She opened the door only a chink and said that she did not know the narrator. She kept her hand on the door so that it would not open further. She did not let her in and said that she had no time.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">How did Mrs. S justify Mrs. Dorling’s frequent wartime visits with heavy suitcases?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Mrs. S believed that Mrs. Dorling was <b>helping them</b>. She said that Mrs. Dorling wanted to save their nice things, since they would lose everything if they had to leave. She was taking a risk by carrying such heavy suitcases through the streets in wartime.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">What initial doubts did the narrator harbor about Mrs. Dorling during the war?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The narrator did not fully trust Mrs. Dorling. She found it strange that an acquaintance had come after many years and was taking away their valuable things. She wondered if Mrs. Dorling would ever <b>return</b> them or meant to <b>keep</b> them for herself.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">How does the narrator describe her life and living conditions after the war?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">After the war the narrator lived <b>alone in a small rented room</b>. Shreds of black-out paper still hung along the windows. There was very little space. Bread was better and she could sleep without fear, but she had lost all her people and felt lonely.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q6.</div>\n    <div class=\"q-text\">What did the narrator observe about Mrs. Dorling’s daughter during the second visit?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The daughter was about fifteen and had a <b>broad back</b> like her mother. But she was polite and friendly. She invited the narrator in and gave her tea. She showed her the antique things proudly, because she did not know whose they were.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q7.</div>\n    <div class=\"q-text\">Describe the narrator’s emotional reaction upon entering Mrs. Dorling’s living room.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">She was <b>horrified and uneasy</b>. All around her were the things of her childhood home. She had wanted to see them, but here they oppressed her. They were arranged without taste among ugly furniture, and there was a muggy smell. She hardly dared to look around.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q8.</div>\n    <div class=\"q-text\">What was the significance of the burnt mark on the woollen tablecloth?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The burn mark on the woollen tablecloth was an old one that had never been repaired. When she found it, she was <b>sure that the cloth was her mother’s</b>. It also stands for the hurt of the war, which can never be fully healed.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q9.</div>\n    <div class=\"q-text\">What realisation did the narrator have about her family’s everyday cutlery in the past?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">As a schoolgirl she was surprised to learn that the spoons, forks and knives they used every day were made of <b>silver</b>. Her mother laughed at her surprise. The memory shows how naturally they lived with beautiful things in their happy home.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q10.</div>\n    <div class=\"q-text\">Why did the narrator abruptly leave Mrs. Dorling’s house without taking anything?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">She realised that the things had <b>lost their value</b>. In a strange house, without her mother and family, they gave her only pain. Her small room also had no place for them. So she did not want them any more and left without taking anything.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q11.</div>\n    <div class=\"q-text\">What philosophical insight does the story offer about material possessions?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The story tells us that things are dear to us because of the <b>people and memories</b> connected with them. When those people are gone, the things become lifeless. They cannot bring back the dead, and to hold on to them only increases our sorrow.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q12.</div>\n    <div class=\"q-text\">Why did the narrator resolve that forgetting Number 46, Marconi Street would be the easiest?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">She had to forget many painful things: the war, the fear and the loss of her family. These were almost <b>impossible to forget</b>. Compared with them, the address was only a place where some things were kept. So it would be the easiest to forget.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-s2-long": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(165, 148, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #A594FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #A594FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E0DAFF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #E0DAFF; font-weight: 700; }\n  .hl { color: #A594FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #A594FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #A594FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(165, 148, 255, 0.10); border: 1.5px dashed #A594FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #A594FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(165, 148, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(165, 148, 255, 0.18); border: 1px solid #A594FF; color: #E0DAFF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(165, 148, 255, 0.2); color: #E0DAFF; }\n  .q-card .q-text, .q-card .sub-q { color: #A594FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(165, 148, 255, 0.35) !important; } .q-card .q-title { color: #A594FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #E0DAFF !important; } .q-card .sol-box { border-left-color: #A594FF !important; } .q-card .ext { background: rgba(165, 148, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Long Answer Questions (5–6 Marks, 120–150 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">‘The Address’ is a story of human predicament that follows war. Elaborate with reference to the narrator’s emotional journey.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> “The Address” is not about battles. It is about what war does to people after it is over.</div><div class=\"pt\"><b>Loss:</b> The narrator’s whole family has been killed. When Mrs. Dorling says that she thought no one had come back, she answers, “Only me”.</div><div class=\"pt\"><b>Betrayal:</b> Mrs. Dorling had promised to save their things. Now she wears the mother’s cardigan and shuts the door.</div><div class=\"pt\"><b>Disappointment:</b> On her second visit she sees her mother’s things in a tasteless, muggy room. They do not comfort her. They oppress her.</div><div class=\"pt\"><b>Loneliness:</b> She lives in a small room where black-out paper still hangs along the windows.</div><div class=\"rev\"><b>Conclusion:</b> Her predicament is whether to hold on to the past or let it go. She decides to forget the address. By doing so she finds the strength to live. The story shows that the real wounds of war are in the mind.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Compare and contrast the characters of Mrs. S and Mrs. Dorling. How do they represent opposing human values during wartime?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Mrs. S and Mrs. Dorling are opposite characters. One shows goodness and the other greed.</div><div class=\"pt\"><b>Mrs. S:</b> She is the narrator’s mother, a refined and loving lady with a beautiful home. She is simple and trusting. She thinks that Mrs. Dorling is taking a risk to save their things, and does not like her daughter’s doubts.</div><div class=\"pt\"><b>Mrs. Dorling:</b> She comes after many years, only when the family is in danger. She takes away heavy suitcases on every visit. After the war she refuses to know the daughter and uses the things as her own.</div><div class=\"pt\"><b>Their houses:</b> Mrs. S’s home was full of taste and love. Mrs. Dorling’s room is ugly and stuffy.</div><div class=\"rev\"><b>Conclusion:</b> In war some people remain good and suffer, while others use the misfortune of their neighbours to become rich. Mrs. S represents trust, and Mrs. Dorling represents betrayal.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Analyse the role of inanimate objects in ‘The Address’. How does their meaning transform across time and space?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Objects such as the cardigan, the tablecloth, the teapot and the silver play an important part in the story.</div><div class=\"pt\"><b>In the past:</b> In Mrs. S’s house these things were part of family life. They were used with love and care, and the narrator did not even know that the spoons were silver.</div><div class=\"pt\"><b>During the war:</b> They become a burden. Mrs. Dorling carries them away in suitcases.</div><div class=\"pt\"><b>After the war:</b> In Mrs. Dorling’s room they look strange and dead, because they are arranged without taste and the people who loved them are gone. Even the burn mark gives pain.</div><div class=\"pt\"><b>The decision:</b> The narrator understands that they have lost their value, and leaves them.</div><div class=\"rev\"><b>Conclusion:</b> The meaning of objects changes with place and people. They are precious only when they are joined with love and memory. Without these they are only things.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">Discuss the narrative significance of the title ‘The Address’. Why is forgetting it the ultimate act of liberation?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The title “The Address” refers to Number 46, Marconi Street, the house of Mrs. Dorling. The whole story turns on it.</div><div class=\"pt\"><b>A hope:</b> The mother tells her daughter to remember the address, because their things are kept there. For the narrator it is the only link with her lost home.</div><div class=\"pt\"><b>A disappointment:</b> When she goes there, the door is shut in her face by a woman who is wearing her mother’s cardigan.</div><div class=\"pt\"><b>A truth:</b> On the second visit she sees that the things have no life without her family.</div><div class=\"pt\"><b>A release:</b> She decides to forget the address. It means that she will not be tied to pain and to lifeless things.</div><div class=\"rev\"><b>Conclusion:</b> Forgetting the address is an act of freedom. She does not forget her mother’s love. She only leaves behind a place of greed and sorrow and turns to the present.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">How does Marga Minco employ understatement, irony, and sensory imagery to convey post-war grief?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Marga Minco tells a story of great sorrow in a calm and simple manner.</div><div class=\"pt\"><b>Understatement:</b> She does not describe the killing of the Jews. Mrs. Dorling says, “I thought that no one had come back”, and the narrator replies, “Only me”. These few words say everything.</div><div class=\"pt\"><b>Irony:</b> Mrs. Dorling denies knowing the girl but wears her mother’s cardigan. Her daughter proudly shows the stolen things to the real owner.</div><div class=\"pt\"><b>Sensory imagery:</b> We feel the burn mark under the fingers, smell the muggy air and hear the clink of spoons. These details bring back the lost home and show how strange the new place is.</div><div class=\"rev\"><b>Conclusion:</b> Because the author is so restrained, the grief seems deeper. The reader has to feel what is not said. This makes the story quiet, powerful and hard to forget.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-s2-ncert": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(165, 148, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #A594FF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #A594FF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #E0DAFF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #E0DAFF; font-weight: 700; }\n  .hl { color: #A594FF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #A594FF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #A594FF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(165, 148, 255, 0.10); border: 1.5px dashed #A594FF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #A594FF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(165, 148, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(165, 148, 255, 0.18); border: 1px solid #A594FF; color: #E0DAFF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(165, 148, 255, 0.2); color: #E0DAFF; }\n  .q-card .q-text, .q-card .sub-q { color: #A594FF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(165, 148, 255, 0.35) !important; } .q-card .q-title { color: #A594FF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #E0DAFF !important; } .q-card .sol-box { border-left-color: #A594FF !important; } .q-card .ext { background: rgba(165, 148, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Reading with Insight</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">‘Have you come back?’ said the woman. ‘I thought that no one had come back.’ Does this statement give some clue about the story? If yes, what is it?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Yes, this statement gives an important clue. It tells us that the story is about the <b>war</b> in which many Jews were taken away and killed. Mrs. Dorling had kept the belongings of Mrs. S. She believed that the whole family was dead and that no one would come to claim them. Her words show her <b>greed and guilt</b>.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">The story is divided into pre-War and post-War times. What hardships do you think the girl underwent during these times?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Before and during the war:</b> The girl’s peaceful life was disturbed. Her family lived in fear. Their valuable things were taken away. She had to stay away from home and was separated from her people, who were killed.</div><div class=\"rev\"><b>After the war:</b> She was left all alone. She lived in a small rented room with black-out paper on the windows. She suffered from loneliness and painful memories, and she was treated coldly by Mrs. Dorling, who had taken their things.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Why did the narrator of the story want to forget the address?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">She wanted to forget the address because it now gave her only pain. At Mrs. Dorling’s house she saw her mother’s things in a <b>strange and tasteless</b> room. Without her family they had lost their value and reminded her only of the dead. Her small room had no place for them. So she wished to leave the past and live in the present.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">‘The Address’ is a story of human predicament that follows war. Comment.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The story shows the troubles that remain even after a war is over. The narrator has lost her mother, her family and her home. She lives alone with sad memories. War has also spoiled human nature. Mrs. Dorling has become rich by deceiving a helpless family. The narrator must choose between holding on to the past and letting it go. She lets it go, because <b>lost people cannot be replaced by things</b>.</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c11-eng-s2-m2",
-    "question": "What distinctive piece of clothing was Mrs. Dorling wearing during the narrator's first visit?",
-    "options": [
-      "A):   A blue silk evening gown",
-      "B):   Her mother's green knitted cardigan",
-      "C):   A red cashmere shawl",
-      "D):   A white embroidered apron"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Mrs. Dorling was wearing the mother's green knitted woollen cardigan with wooden buttons faded from washing."
-  },
-  {
-    "id": "c11-eng-s2-m3",
-    "question": "How did Mrs. Dorling first react when the narrator introduced herself as Mrs. S's daughter?",
-    "options": [
-      "A):   She hugged her and wept with joy",
-      "B):   She invited her in for a hot lunch",
-      "C):   She claimed not to know her and kept the door a chink",
-      "D):   She asked her to show identity documents"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Mrs. Dorling held the door a chink, showed no recognition, and falsely stated she did not know her."
-  },
-  {
-    "id": "c11-eng-s2-m4",
-    "question": "What physical feature did Mrs. Dorling have that the narrator clearly remembered from the war?",
-    "options": [
-      "A):   A severe facial scar",
-      "B):   A wooden walking cane",
-      "C):   A tall, thin frame with blonde hair",
-      "D):   A broad back"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The narrator noted that Mrs. Dorling was a woman with a broad back, which her daughter also inherited."
-  },
-  {
-    "id": "c11-eng-s2-m5",
-    "question": "What pre-war religious object hung next to the mirror in Mrs. Dorling's living room?",
-    "options": [
-      "A):   The heavy iron Hanukkah menorah",
-      "B):   An ancient Hebrew parchment scroll",
-      "C):   A painted porcelain crucifix",
-      "D):   A brass church incense burner"
-    ],
-    "correctAnswer": "a",
-    "explanation": "The Hanukkah candle-holder was an unwieldy, heavy iron piece that the family had rarely used."
-  },
-  {
-    "id": "c11-eng-s2-m6",
-    "question": "How old was Mrs. Dorling's daughter who opened the door during the second visit?",
-    "options": [
-      "A):   Ten years old",
-      "B):   Fifteen years old",
-      "C):   Twenty years old",
-      "D):   Eighteen years old"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The girl who welcomed the narrator inside during Mrs. Dorling's absence was about fifteen years old."
-  },
-  {
-    "id": "c11-eng-s2-m7",
-    "question": "What distinctive decoration was on the lid of the teapot used to pour tea for the narrator?",
-    "options": [
-      "A):   A silver floral engraving",
-      "B):   A blue ceramic bird figure",
-      "C):   A delicate gold border",
-      "D):   A painted red rose wreath"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The narrator instantly recognized the white teapot from her home by the fine gold border painted on its lid."
-  },
-  {
-    "id": "c11-eng-s2-m8",
-    "question": "What indelible mark did the narrator seek and find on the woollen tablecloth?",
-    "options": [
-      "A):   A dark wine spill",
-      "B):   An ink stain near the center",
-      "C):   A torn thread at the corner",
-      "D):   An unhealed burn mark"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The narrator felt the tablecloth and found the unhealed burn mark that had never been repaired."
-  },
-  {
-    "id": "c11-eng-s2-m9",
-    "question": "What shocking exclamation did Mrs. Dorling make upon realizing the visitor was indeed Mrs. S's daughter?",
-    "options": [
-      "A):   'Have you come back? I thought that no one had come back.'",
-      "B):   'Where have you been hiding all these difficult years?'",
-      "C):   'Thank God you are alive to reclaim your inheritance!'",
-      "D):   'You must have brought your mother's legal authorization!'"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Mrs. Dorling involuntarily blurted out: 'I thought that no one had come back,' assuming the family had died."
-  },
-  {
-    "id": "c11-eng-s2-m10",
-    "question": "What metal were the family's everyday spoons, forks, and knives surprisingly made of?",
-    "options": [
-      "A):   Polished copper alloy",
-      "B):   Imported stainless steel",
-      "C):   Solid sterling silver",
-      "D):   Carved pewter and tin"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The narrator recalled being amazed as a schoolgirl to discover that their daily cutlery was real silver."
-  },
-  {
-    "id": "c11-eng-s2-m11",
-    "question": "What pretext did Mrs. Dorling use during the war to take away Mrs. S's possessions?",
-    "options": [
-      "A):   She claimed she was buying them for cash to support the war effort",
-      "B):   She warned that the municipal government was auctioning antique items",
-      "C):   She wanted to rent them out to wealthy Dutch merchant families",
-      "D):   She claimed she wanted to save their nice things from German confiscation"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Mrs. Dorling insisted on taking items away to 'save' them, arguing they would lose everything if deported."
-  },
-  {
-    "id": "c11-eng-s2-m12",
-    "question": "Which literary device is illustrated when Mrs. Dorling wears Mrs. S's cardigan while denying any connection to her?",
-    "options": [
-      "A):   Situational Irony",
-      "B):   Metaphor",
-      "C):   Alliteration",
-      "D):   Personification"
-    ],
-    "correctAnswer": "a",
-    "explanation": "It is situational irony because the stolen object meant to conceal theft becomes the undeniable evidence of it."
-  },
-  {
-    "id": "c11-eng-s2-m13",
-    "question": "How did Mrs. S react when her daughter expressed doubts regarding Mrs. Dorling's honesty?",
-    "options": [
-      "A):   She agreed and locked the remaining silverware in the cellar",
-      "B):   She reprimanded her daughter for lacking gratitude and trust",
-      "C):   She demanded that Mrs. Dorling sign formal legal receipts",
-      "D):   She broke down in tears and canceled all further visits"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Mrs. S was pained by her daughter's skepticism, insisting Mrs. Dorling was risking her life carrying heavy suitcases."
-  },
-  {
-    "id": "c11-eng-s2-m14",
-    "question": "How did the post-war bread symbolize the return of superficial peace?",
-    "options": [
-      "A):   It was baked with imported rye seeds",
-      "B):   It was given free to returning refugees",
-      "C):   It was getting to be a lighter color again",
-      "D):   It was sweeter and made in traditional French bakeries"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The narrator notes that post-war bread was getting to be a lighter color, unlike dark, rationed wartime bread."
-  },
-  {
-    "id": "c11-eng-s2-m15",
-    "question": "What was hanging in shreds over the window of the narrator's tiny post-war rented room?",
-    "options": [
-      "A):   Tattered lace curtains",
-      "B):   Heavy winter blankets",
-      "C):   Dutch patriotic banners",
-      "D):   Old black-out paper"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Black-out paper from wartime air-raid restrictions still hung in strips across her narrow window."
-  },
-  {
-    "id": "c11-eng-s2-m16",
-    "question": "Why did the familiar objects 'oppress' the narrator in Mrs. Dorling's living room?",
-    "options": [
-      "A):   Because they were covered in heavy dust and broken fragments",
-      "B):   Because they were arranged without taste in an alien, musty setting without loved ones",
-      "C):   Because the daughter demanded excessive money to give them back",
-      "D):   Because the German police were waiting outside to seize them"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The sacred relics felt grotesque and oppressive because they were arranged tastelessly in a strange, unloving house."
-  },
-  {
-    "id": "c11-eng-s2-m17",
-    "question": "What philosophical realization caused the narrator to suddenly leave Mrs. Dorling's house?",
-    "options": [
-      "A):   She realized she had no money to pay the return train ticket",
-      "B):   She feared Mrs. Dorling would return with armed police officers",
-      "C):   She realized objects lose their value when disconnected from the lives of their owners",
-      "D):   She remembered an urgent appointment with a municipal housing official"
-    ],
-    "correctAnswer": "c",
-    "explanation": "She realized inanimate possessions have no soul without the people who owned them, and keeping them would only torture her."
-  },
-  {
-    "id": "c11-eng-s2-m18",
-    "question": "Why would taking back the heavy antique furniture be impractical for the narrator?",
-    "options": [
-      "A):   She had no money to hire movers or train transport",
-      "B):   Her landlord strictly forbade antique furniture in the boarding house",
-      "C):   The items had deteriorated and suffered severe termite damage",
-      "D):   She lived in a tiny rented room where bulky antiques had no place"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The narrator lived in a tiny room with narrow walls where heavy mahogany furniture and bulky pewter could not fit."
-  },
-  {
-    "id": "c11-eng-s2-m19",
-    "question": "What makes Mrs. Dorling's fifteen-year-old daughter a tragic figure of dramatic irony?",
-    "options": [
-      "A):   She suffered from severe wartime amnesia and could not recognize relatives",
-      "B):   She is innocently proud of using stolen heirlooms whose owners were exterminated",
-      "C):   She was forced by the municipal court to surrender all her personal clothes",
-      "D):   She secretly wanted to escape her mother and move to an orphanage"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The girl cheerfully pours tea and brags about the antiques, completely unaware they were stolen from murdered neighbors."
-  },
-  {
-    "id": "c11-eng-s2-m20",
-    "question": "Why did the narrator conclude that forgetting Number 46, Marconi Street would be 'the easiest'?",
-    "options": [
-      "A):   Because forgetting material objects was far simpler than forgetting the profound grief of her lost family",
-      "B):   Because she had never written the address down in any personal diary",
-      "C):   Because the street was scheduled for total demolition by the post-war city council",
-      "D):   Because Mrs. Dorling had promised to mail all the silver spoons to her boarding house"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Forgetting her lost family was an impossible agony, so letting go of an address containing cold stolen goods was easy."
-  }
-];
+  "introduction": "The Address",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c11-eng-s2-mcq-1",
+      "question": "<div style='text-align: justify;'>What was the exact address given to the narrator by her mother?</div>",
+      "options": [
+        "A):   Number 24, Rembrandt Avenue",
+        "B):   Number 56, Amsterdam Road",
+        "C):   Number 32, Utrecht Road",
+        "D):   Number 46, Marconi Street"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Her mother said, ‘Number 46, Marconi Street. Remember that.’</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-2",
+      "question": "<div style='text-align: justify;'>What distinctive piece of clothing was Mrs. Dorling wearing during the narrator’s first visit?</div>",
+      "options": [
+        "A):   A long blue evening gown made of fine silk",
+        "B):   Her mother’s green knitted cardigan",
+        "C):   A red woollen shawl",
+        "D):   A white embroidered apron"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>It had pale wooden buttons.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-3",
+      "question": "<div style='text-align: justify;'>How did Mrs. Dorling first react when the narrator introduced herself as Mrs. S’s daughter?</div>",
+      "options": [
+        "A):   She hugged her and wept with joy",
+        "B):   She invited her in for lunch",
+        "C):   She said she did not know her",
+        "D):   She asked for her identity papers"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>She opened the door only a chink and denied knowing her.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-4",
+      "question": "<div style='text-align: justify;'>What physical feature did Mrs. Dorling have that the narrator clearly remembered from the war?</div>",
+      "options": [
+        "A):   A scar on her face",
+        "B):   A broad back",
+        "C):   A wooden walking stick",
+        "D):   A thin body and fair hair"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Her daughter had the same broad back.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-5",
+      "question": "<div style='text-align: justify;'>What pre-war religious object hung next to the mirror in Mrs. Dorling’s living room?</div>",
+      "options": [
+        "A):   An old Hebrew scroll",
+        "B):   A painted porcelain cross",
+        "C):   An iron Hanukkah candle-holder",
+        "D):   A brass burner for incense"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The heavy iron candle-holder was used for the Jewish festival of Hanukkah.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-6",
+      "question": "<div style='text-align: justify;'>How old was Mrs. Dorling’s daughter who opened the door during the second visit?</div>",
+      "options": [
+        "A):   Ten years old",
+        "B):   Eighteen years old",
+        "C):   Twenty years old",
+        "D):   Fifteen years old"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Mrs. Dorling’s daughter was about fifteen.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-7",
+      "question": "<div style='text-align: justify;'>What distinctive decoration was on the lid of the teapot used to pour tea for the narrator?</div>",
+      "options": [
+        "A):   A gold border",
+        "B):   A silver flower",
+        "C):   A blue ceramic bird",
+        "D):   A wreath of red roses"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The white pot had a gold border on the lid.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-8",
+      "question": "<div style='text-align: justify;'>What indelible mark did the narrator seek and find on the woollen tablecloth?</div>",
+      "options": [
+        "A):   A wine stain",
+        "B):   A burn mark",
+        "C):   An ink stain",
+        "D):   A torn thread"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The burn mark had never been repaired.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-9",
+      "question": "<div style='text-align: justify;'>What shocking exclamation did Mrs. Dorling make upon realising the visitor was indeed Mrs. S’s daughter?</div>",
+      "options": [
+        "A):   I thought that no one had come back",
+        "B):   Where have you been all these years?",
+        "C):   Thank God that you are alive and safe",
+        "D):   You must bring your mother’s papers"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>She had believed that the whole family was dead.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-10",
+      "question": "<div style='text-align: justify;'>What metal were the family’s everyday spoons, forks, and knives surprisingly made of?</div>",
+      "options": [
+        "A):   Copper",
+        "B):   Silver",
+        "C):   Steel",
+        "D):   Pewter"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She was surprised to learn that the cutlery used every day was silver.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-11",
+      "question": "<div style='text-align: justify;'>What pretext did Mrs. Dorling use during the war to take away Mrs. S’s possessions?</div>",
+      "options": [
+        "A):   She said she would buy them for cash",
+        "B):   She said the government would sell them",
+        "C):   She wanted to rent them out to rich families",
+        "D):   She said she wanted to save their nice things"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>She said that they would lose everything if they had to leave.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-12",
+      "question": "<div style='text-align: justify;'>Which literary device is illustrated when Mrs. Dorling wears Mrs. S’s cardigan while denying any connection to her?</div>",
+      "options": [
+        "A):   Metaphor",
+        "B):   Alliteration",
+        "C):   Situational irony",
+        "D):   Personification"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The cardigan proves what she is trying to deny.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-13",
+      "question": "<div style='text-align: justify;'>How did Mrs. S react when her daughter expressed doubts regarding Mrs. Dorling’s honesty?</div>",
+      "options": [
+        "A):   She was displeased with her doubts",
+        "B):   She locked the silver in the cellar",
+        "C):   She asked Mrs. Dorling for receipts",
+        "D):   She wept and stopped all visits"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>She felt that Mrs. Dorling was taking a great risk for them.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-14",
+      "question": "<div style='text-align: justify;'>How did the post-war bread symbolise the return of superficial peace?</div>",
+      "options": [
+        "A):   It was made from foreign seeds",
+        "B):   It was given free to people who returned",
+        "C):   It was sweet and made in French bakeries",
+        "D):   It was getting to be a lighter colour"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The bread of wartime had been dark.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-15",
+      "question": "<div style='text-align: justify;'>What was hanging in shreds over the window of the narrator’s tiny post-war rented room?</div>",
+      "options": [
+        "A):   Black-out paper",
+        "B):   Lace curtains",
+        "C):   Winter blankets",
+        "D):   Dutch flags"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Shreds of black-out paper still hung along the windows.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-16",
+      "question": "<div style='text-align: justify;'>Why did the familiar objects ‘oppress’ the narrator in Mrs. Dorling’s living room?</div>",
+      "options": [
+        "A):   They were kept without taste in a strange house",
+        "B):   They were covered with dust and were broken",
+        "C):   The girl asked for money to return them",
+        "D):   The police were waiting outside to take them"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Without her family and in strange surroundings, they gave her pain.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-17",
+      "question": "<div style='text-align: justify;'>What philosophical realisation caused the narrator to suddenly leave Mrs. Dorling’s house?</div>",
+      "options": [
+        "A):   She had no money for her return ticket",
+        "B):   Mrs. Dorling might come back with the police",
+        "C):   Things lose their value without their owners",
+        "D):   She had to meet an officer about a house"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The things only reminded her of the people she had lost.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-18",
+      "question": "<div style='text-align: justify;'>Why would taking back the heavy antique furniture be impractical for the narrator?</div>",
+      "options": [
+        "A):   She could not pay for moving them",
+        "B):   Her landlord did not allow antiques",
+        "C):   Her small room had no place for them",
+        "D):   The things were damaged by insects"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>She lived in a small rented room.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-19",
+      "question": "<div style='text-align: justify;'>What makes Mrs. Dorling’s fifteen-year-old daughter a tragic figure of dramatic irony?</div>",
+      "options": [
+        "A):   She has lost her memory because of the war",
+        "B):   She is proud of things that belong to the visitor",
+        "C):   The court has taken away all her clothes",
+        "D):   She wants to run away from her mother"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She does not know that the things belong to the visitor.</div>"
+    },
+    {
+      "id": "c11-eng-s2-mcq-20",
+      "question": "<div style='text-align: justify;'>Why did the narrator conclude that forgetting Number 46, Marconi Street would be ‘the easiest’?</div>",
+      "options": [
+        "A):   She had never written it down",
+        "B):   The street was going to be pulled down",
+        "C):   Mrs. Dorling would send her the spoons",
+        "D):   It was harder to forget her lost family"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Compared with her great loss, an address was easy to forget.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c11-eng-s2-ext",
+      "name": "Extracts",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-s2-short",
+      "name": "Short Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-s2-long",
+      "name": "Long Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-s2-ncert",
+      "name": "NCERT",
+      "questions": []
+    }
+  ],
+  "examples": []
+};

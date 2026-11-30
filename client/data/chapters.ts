@@ -175,7 +175,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
     ],
     Snapshots: [
       { id: "c11-eng-s1", number: 1, name: "The Summer of the Beautiful White Horse", color: "#00B0FF", marks: "Story", section: "Supplementary" },
-      { id: "c11-eng-s2", number: 2, name: "The Address", color: "#7C4DFF", marks: "Story", section: "Supplementary" },
+      { id: "c11-eng-s2", number: 2, name: "The Address", color: "#A594FF", marks: "Story", section: "Supplementary" },
       { id: "c11-eng-s3", number: 3, name: "Mother's Day", color: "#FF4081", marks: "Play", section: "Play" },
       { id: "c11-eng-s4", number: 4, name: "Birth", color: "#00E676", marks: "Story", section: "Supplementary" },
       { id: "c11-eng-s5", number: 5, name: "The Tale of Melon City", color: "#FFAB00", marks: "Poetic Story", section: "Poetic Narrative" },
@@ -1902,7 +1902,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
       "c11-eng-h10": ["#D7A98C", "#8D6E63"], // Mountain Silk (Silk Road)
       "c11-eng-h11": ["#FF5722", "#E64A19"], // Deep Sunset (Father to Son)
       "c11-eng-s1": ["#00B0FF", "#0091EA"], // Electric Azure (Summer of Beautiful White Horse)
-      "c11-eng-s2": ["#7C4DFF", "#651FFF"], // Deep Violet (The Address)
+      "c11-eng-s2": ["#A594FF", "#651FFF"], // Deep Violet (The Address)
       "c11-eng-s3": ["#FF4081", "#F50057"], // Playful Pink (Mother's Day)
       "c11-eng-s4": ["#00E676", "#00C853"], // Medical Life Green (Birth)
       "c11-eng-s5": ["#FFAB00", "#FF6D00"], // Satirical Amber (The Tale of Melon City)

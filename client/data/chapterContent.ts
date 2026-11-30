@@ -1096,7 +1096,7 @@ c11EngHornbill.forEach((item) => {
 
 const c11EngSnapshots = [
   { id: "c11-eng-s1", number: 1, title: "The Summer of the Beautiful White Horse", author: "William Saroyan", type: "Story", color: "#00B0FF" },
-  { id: "c11-eng-s2", number: 2, title: "The Address", author: "Marga Minco", type: "Story", color: "#7C4DFF" },
+  { id: "c11-eng-s2", number: 2, title: "The Address", author: "Marga Minco", type: "Story", color: "#A594FF" },
   { id: "c11-eng-s3", number: 3, title: "Mother's Day", author: "J.B. Priestley", type: "Play", color: "#FF4081" },
   { id: "c11-eng-s4", number: 4, title: "Birth", author: "A.J. Cronin", type: "Story", color: "#00E676" },
   { id: "c11-eng-s5", number: 5, title: "The Tale of Melon City", author: "Vikram Seth", type: "Poetic Narrative", color: "#FFAB00" },
