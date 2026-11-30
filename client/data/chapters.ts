@@ -293,7 +293,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
     Mathematics: [
       { id: "c11-math-1", number: 1, name: "Sets", color: "#FF512F" },
       { id: "c11-math-2", number: 2, name: "Relations and Functions", color: "#00C6FF" },
-      { id: "c11-math-3", number: 3, name: "Trigonometric Functions", color: "#7C4DFF" },
+      { id: "c11-math-3", number: 3, name: "Trigonometric Functions", color: "#9D7BFF" },
       { id: "c11-math-4", number: 4, name: "Complex Numbers and Quadratic Equations", color: "#FF9100" },
       { id: "c11-math-5", number: 5, name: "Linear Inequalities", color: "#00E676" },
       { id: "c11-math-6", number: 6, name: "Permutations and Combinations", color: "#FF007F" },
@@ -1684,7 +1684,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   // Class 11 Mathematics (14 Chapters - Curated High Contrast Two-Stop Gradients)
   if (chapterId === "c11-math-1") return ["#FF512F", "#DD2476"]; // Sets
   if (chapterId === "c11-math-2") return ["#00C6FF", "#0072FF"]; // Relations and Functions
-  if (chapterId === "c11-math-3") return ["#7C4DFF", "#536DFE"]; // Trigonometric Functions
+  if (chapterId === "c11-math-3") return ["#9D7BFF", "#6C63FF"]; // Trigonometric Functions
   if (chapterId === "c11-math-4") return ["#FF9100", "#FF3D00"]; // Complex Numbers and Quadratic Equations
   if (chapterId === "c11-math-5") return ["#00E676", "#00B0FF"]; // Linear Inequalities
   if (chapterId === "c11-math-6") return ["#FF007F", "#E91E63"]; // Permutations and Combinations
