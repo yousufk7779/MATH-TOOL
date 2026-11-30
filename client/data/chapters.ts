@@ -1110,7 +1110,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c7-sci-1",
         number: 1,
         name: "Nutrition in Plants",
-        color: "#E91E63",
+        color: "#66BB6A",
       },
       {
         id: "c7-sci-2",
@@ -1323,11 +1323,18 @@ const C7_MATH_GRADIENTS: Record<string, string[]> = {
   "c7-math-13": ["#E040FB", "#8E24AA"], // Magenta (Visualising Solid Shapes)
 };
 
+// Class 7 Science: per-chapter gradients
+const C7_SCI_GRADIENTS: Record<string, string[]> = {
+  "c7-sci-1": ["#66BB6A", "#2E7D32"], // Leaf Green (Nutrition in Plants)
+};
+
 export function getChapterGradient(chapter: Chapter | string): string[] {
   const chapterId = typeof chapter === "string" ? chapter : chapter.id;
 
   // Class 7 Maths: per-chapter gradients
   if (C7_MATH_GRADIENTS[chapterId]) return C7_MATH_GRADIENTS[chapterId];
+  // Class 7 Science: per-chapter gradients
+  if (C7_SCI_GRADIENTS[chapterId]) return C7_SCI_GRADIENTS[chapterId];
   // Class 10 English: every chapter/module has its own bright two-stop gradient (Class Selector style)
   if (C10_ENGLISH_GRADIENTS[chapterId]) return C10_ENGLISH_GRADIENTS[chapterId];
   // Class 9 English: same per-button gradients as Class 10 English
