@@ -162,7 +162,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
   "Class 11 English": {
     Hornbill: [
       { id: "c11-eng-h1", number: 1, name: "The Portrait of a Lady", color: "#FF4F8B", marks: "Prose", section: "Prose" },
-      { id: "c11-eng-h2", number: 2, name: "A Photograph", color: "#9C27B0", marks: "Poem", section: "Poetry" },
+      { id: "c11-eng-h2", number: 2, name: "A Photograph", color: "#C77DFF", marks: "Poem", section: "Poetry" },
       { id: "c11-eng-h3", number: 3, name: "We're Not Afraid to Die... If We Can All Be Together", color: "#2196F3", marks: "Prose", section: "Prose" },
       { id: "c11-eng-h4", number: 4, name: "Discovering Tut: The Saga Continues", color: "#FF9800", marks: "Prose", section: "Prose" },
       { id: "c11-eng-h5", number: 5, name: "The Laburnum Top", color: "#FBC02D", marks: "Poem", section: "Poetry" },
@@ -1891,7 +1891,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId.startsWith("c11-eng-")) {
     const engGradients: Record<string, string[]> = {
       "c11-eng-h1": ["#FF4F8B", "#D81B60"], // Deep Rose (The Portrait of a Lady)
-      "c11-eng-h2": ["#9C27B0", "#7B1FA2"], // Purple (A Photograph)
+      "c11-eng-h2": ["#C77DFF", "#8E24AA"], // Purple (A Photograph)
       "c11-eng-h3": ["#2196F3", "#1976D2"], // Ocean Blue (We're Not Afraid to Die)
       "c11-eng-h4": ["#FF9800", "#F57C00"], // Egyptian Gold (Discovering Tut)
       "c11-eng-h5": ["#FBC02D", "#F57F17"], // Yellow/Gold (The Laburnum Top)

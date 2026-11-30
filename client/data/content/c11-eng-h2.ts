@@ -1,896 +1,286 @@
-// Class 11 English (Hornbill) - Chapter 2: A Photograph by Shirley Toulson
-// Standardized for JKBOSE & CBSE / NCERT Curriculum
-// Gold Standard 3-Tab Architecture & Deep Poetry Reference Guide
-// Theme Color: #9C27B0 (Amethyst / Deep Purple)
+import { ChapterContent } from "../types";
 
-const themeColor = "#9C27B0";
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 1: REFERENCE OVERVIEW                         */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH2HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- QUICK GLOSSARY & POETIC SNAPSHOT CARD -->
-  <div style="background: rgba(156, 39, 176, 0.06); border: 1.5px solid #9C27B0; border-radius: 12px; padding: 18px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-    <h2 class="text-center" style="color: #9C27B0; font-weight: bold; margin: 0 0 6px 0; font-size: 20px;">📖 Quick Glossary &amp; Essential Poetic Snapshot</h2>
-    <p class="text-center" style="color: #CE93D8; margin: 0 0 16px 0; font-size: 14.5px;">Hornbill Poetry &bull; Chapter 2: A Photograph &bull; Shirley Toulson</p>
-
-    <div style="display: flex; flex-direction: column; gap: 12px;">
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #9C27B0; border-radius: 6px;">
-        <b style="color: #9C27B0; font-size: 16px; display: block; margin-bottom: 4px;">1. Form &amp; Genre:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Lyrical Elegy / Philosophical Monologue. A tender, restrained, and poignant tribute written in free verse contemplating the three distinct stages of time and the finality of death.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #9C27B0; border-radius: 6px;">
-        <b style="color: #9C27B0; font-size: 16px; display: block; margin-bottom: 4px;">2. Central Philosophical Antithesis:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">The eternal, changeless permanence of nature (represented by the sea) contrasted against the fragile, transient mortality of human beings (<i>'terribly transient feet'</i>).</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #9C27B0; border-radius: 6px;">
-        <b style="color: #9C27B0; font-size: 16px; display: block; margin-bottom: 4px;">3. The Three Temporal Epochs:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">(i) <b>Girlhood:</b> Mother aged 12 on a sea beach holiday. (ii) <b>Adulthood:</b> 20-30 years later, laughing nostalgically at the photograph. (iii) <b>Present Loss:</b> Mother deceased for 12 years; absolute silence reigns.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #9C27B0; border-radius: 6px;">
-        <b style="color: #9C27B0; font-size: 16px; display: block; margin-bottom: 4px;">4. Master Poetic Devices:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;"><b>Transferred Epithet:</b> <i>'terribly transient feet'</i> &bull; <b>Oxymoron:</b> <i>'laboured ease of loss'</i> &bull; <b>Alliteration:</b> <i>'stood still to smile'</i>, <i>'silence silences'</i> &bull; <b>Personification:</b> <i>'Its silence silences'</i>.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION 2.1: ABOUT THE POET -->
-  <h2 style="color: #9C27B0; font-weight: bold; border-bottom: 2px solid #9C27B0; padding-bottom: 6px; margin-top: 30px;">2.1 About the Poet &mdash; Shirley Toulson (1924&ndash;2018)</h2>
-  <p><b>Shirley Toulson</b> was an eminent English writer, poet, editor, and journalist born in Henley-on-Thames, Oxfordshire, United Kingdom. Educated at Prior's Field School and Birkbeck College, London, her literary output spans evocative poetry, local folklore, social history, and rural walking guides. Deeply influenced by Celtic topography and personal reflections, her poetry is distinguished by its understated emotional economy, precise diction, and reflective melancholy.</p>
-  
-  <p>In <b>'A Photograph'</b>, Toulson creates a haunting, deeply personal elegy in honor of her deceased mother. Instead of indulging in loud rhetorical lamentation, she channels grief through a framed visual artifact &mdash; a fragile piece of cardboard. Through sparse, evocative lines, she captures the universal ache of loss, the erosion of time, and the helpless silence that overtakes human beings when confronting the irrevocability of death.</p>
-
-  <!-- SECTION 2.2: STANZA-BY-STANZA ANALYSIS -->
-  <h2 style="color: #9C27B0; font-weight: bold; border-bottom: 2px solid #9C27B0; padding-bottom: 6px; margin-top: 30px;">2.2 Stanza-by-Stanza Deep Exegesis &amp; Line-by-Line Paraphrase</h2>
-
-  <!-- STANZA 1 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1.5px solid #9C27B0; border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <h3 style="color: #9C27B0; margin-top: 0; font-size: 18px;">Stanza 1: The Childhood Sea Holiday (The Frozen Past)</h3>
-    <div style="background: rgba(156, 39, 176, 0.1); border-left: 3px solid #9C27B0; padding: 10px 14px; margin-bottom: 12px; font-style: italic; color: #F3E5F5;">
-      "The cardboard shows me how it was<br>
-      When the two girl cousins went paddling,<br>
-      Each one holding one of my mother's hands,<br>
-      And she the big girl &mdash; some twelve years or so.<br>
-      All three stood still to smile through their hair<br>
-      At the uncle with the camera. A sweet face,<br>
-      My mother's, that was before I was born.<br>
-      And the sea, which appears to have changed less,<br>
-      Washed their terribly transient feet."
-    </div>
-    <div style="color: #FFFFFF; font-size: 15px; line-height: 1.7;">
-      <p><b style="color: #9C27B0;">Explanatory Commentary:</b> The poet gazes upon an old, unglazed photograph mounted on cardboard. The image captures a joyful summer seaside holiday from decades earlier. The poet's mother, then a cheerful girl of around twelve, is accompanied by her two younger cousins, Betty and Dolly. In typical childhood security, each cousin holds one of the elder sister's hands as they paddle in the shallow sea water.</p>
-      <p><b style="color: #9C27B0;">Smile Through Their Hair:</b> When the uncle called out to take the snapshot, all three girls froze playfully in place, their hair blowing across their faces in the coastal breeze as they beamed into the lens. The poet observes the pristine, innocent beauty of her mother's 'sweet face' &mdash; an era long before the poet was even born.</p>
-      <p><b style="color: #9C27B0;">The Cosmic Contrast:</b> The stanza concludes with a profound philosophical realization: while the vast sea has remained practically unaltered by time, it once washed the <i>'terribly transient feet'</i> of the children. The sea endures unchanged for centuries; human youth, beauty, and life itself are fleeting, frail, and ephemeral.</p>
-    </div>
-  </div>
-
-  <!-- STANZA 2 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1.5px solid #9C27B0; border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <h3 style="color: #9C27B0; margin-top: 0; font-size: 18px;">Stanza 2: The Adult Nostalgia &amp; The Layered Loss</h3>
-    <div style="background: rgba(156, 39, 176, 0.1); border-left: 3px solid #9C27B0; padding: 10px 14px; margin-bottom: 12px; font-style: italic; color: #F3E5F5;">
-      "Some twenty &mdash; thirty &mdash; years later<br>
-      She'd laugh at the snapshot. 'See Betty<br>
-      And Dolly,' she'd say, 'and look how they<br>
-      Dressed us for the beach.' The sea holiday<br>
-      Was her past, mine is her laughter. Both wry<br>
-      With the laboured ease of loss."
-    </div>
-    <div style="color: #FFFFFF; font-size: 15px; line-height: 1.7;">
-      <p><b style="color: #9C27B0;">Explanatory Commentary:</b> Two or three decades later, the mother would look back at the old snapshot with her daughter. She would laugh fondly and self-consciously at the quirky vintage beach costumes her parents had made them wear ('look how they dressed us for the beach').</p>
-      <p><b style="color: #9C27B0;">The Intertwined Past:</b> The poet identifies a poignant double layer of nostalgic time: the childhood sea holiday had become the mother's distant past; now, after the mother's passing, the mother's joyous laughter has become the poet's irretrievable past.</p>
-      <p><b style="color: #9C27B0;">The Laboured Ease of Loss:</b> Both mother and daughter struggled with their respective losses. The mother grieved her lost childhood; the daughter grieves her lost mother. Both have tried to adapt with a 'wry' (twisted, ironic) smile, attempting to achieve an artificial 'ease' that has only been won through immense, 'laboured' emotional suffering.</p>
-    </div>
-  </div>
-
-  <!-- STANZA 3 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1.5px solid #9C27B0; border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <h3 style="color: #9C27B0; margin-top: 0; font-size: 18px;">Stanza 3: The Void of Death &amp; The Final Silence</h3>
-    <div style="background: rgba(156, 39, 176, 0.1); border-left: 3px solid #9C27B0; padding: 10px 14px; margin-bottom: 12px; font-style: italic; color: #F3E5F5;">
-      "Now she's been dead nearly as many years<br>
-      As that girl lived. And of this circumstance<br>
-      There is nothing to say at all.<br>
-      Its silence silences."
-    </div>
-    <div style="color: #FFFFFF; font-size: 15px; line-height: 1.7;">
-      <p><b style="color: #9C27B0;">Explanatory Commentary:</b> The poem shifts to the grim reality of the present. The mother has been dead for nearly twelve years &mdash; approximately the exact span of time that the young girl in the photograph had lived. The chronological symmetry (12 years of childhood captured in the photo versus 12 years of death) heightens the sense of life's tragic brevity.</p>
-      <p><b style="color: #9C27B0;">The Ultimate Circumstance:</b> 'This circumstance' refers to the overwhelming state of death, bereavement, and perpetual absence. Confronted with the absolute finality of mortality, human language dissolves into utter inadequacy ('there is nothing to say at all').</p>
-      <p><b style="color: #9C27B0;">Its Silence Silences:</b> The poem closes with a haunting masterstroke of alliteration and personification. The cold silence of the grave and the silent photograph engulf the living poet, extinguishing all words, songs, and laments. Grief transcends expression into profound, absolute silence.</p>
-    </div>
-  </div>
-
-  <!-- SECTION 2.3: THE THREE STAGES -->
-  <h2 style="color: #9C27B0; font-weight: bold; border-bottom: 2px solid #9C27B0; padding-bottom: 6px; margin-top: 30px;">2.3 Comparative Matrix: The Three Temporal Stages</h2>
-  
-  <div class="table-container" style="overflow-x: auto; margin: 18px 0;">
-    <table style="width: 100%; border-collapse: collapse; background: rgba(0,0,0,0.35); font-size: 14.5px; border: 1px solid rgba(156, 39, 176, 0.4);">
-      <thead>
-        <tr style="background: #9C27B0; color: #FFFFFF;">
-          <th style="padding: 10px; border: 1px solid #7B1FA2; text-align: left; width: 20%;">Dimension</th>
-          <th style="padding: 10px; border: 1px solid #7B1FA2; text-align: left; width: 26%;">Stage 1: Girlhood (The Photo)</th>
-          <th style="padding: 10px; border: 1px solid #7B1FA2; text-align: left; width: 27%;">Stage 2: Middle Age (Reminiscence)</th>
-          <th style="padding: 10px; border: 1px solid #7B1FA2; text-align: left; width: 27%;">Stage 3: Present Day (Bereavement)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #9C27B0;">Time &amp; Age</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Mother was around 12 years old; pre-birth of poet.</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">20 to 30 years after the beach holiday.</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Mother has been dead for ~12 years.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #9C27B0;">Central Action</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Paddling in the sea, holding hands, smiling through hair.</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Looking at snapshot, laughing at eccentric beach dresses.</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Silent contemplation of the photograph and grief.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #9C27B0;">Dominant Mood</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Carefree joy, innocence, sunshine, seaside vitality.</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Nostalgic amusement mixed with wistful longing.</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Somber silence, desolation, numbness, quiet acceptance.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #9C27B0;">Nature of Loss</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Loss unperceived; youth feels limitless and eternal.</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Irretrievable loss of carefree childhood.</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Permanent, devastating loss of the mother itself.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 2.4: CORE THEMES -->
-  <h2 style="color: #9C27B0; font-weight: bold; border-bottom: 2px solid #9C27B0; padding-bottom: 6px; margin-top: 30px;">2.4 Core Philosophical Themes</h2>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin: 18px 0;">
-    <div style="background: rgba(156, 39, 176, 0.08); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">(i) Human Transience vs. Nature's Immortality:</b>
-      <span style="display: block; color: #FFFFFF; margin-top: 4px;">The central philosophical axis of the poem rests on the stark disparity between the eternal sea and ephemeral humans. While the sea endures across eons without discernible decay, the lively young girls who stepped into its waves age, decay, and vanish into the grave.</span>
-    </div>
-    <div style="background: rgba(156, 39, 176, 0.08); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">(ii) The Bittersweet Paradox of Memory:</b>
-      <span style="display: block; color: #FFFFFF; margin-top: 4px;">Photographs possess the unique power to immortalize a fleeting slice of time, preserving smiles and laughter forever. Yet, this static preservation transforms memory into a double-edged sword: it offers temporary emotional solace while simultaneously magnifying the painful reality of permanent absence.</span>
-    </div>
-    <div style="background: rgba(156, 39, 176, 0.08); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">(iii) The Numbing Finality of Death:</b>
-      <span style="display: block; color: #FFFFFF; margin-top: 4px;">True, catastrophic grief cannot be alleviated by tears or eloquent oratory. When faced with the absolute vacuum created by a parent's demise, the psyche is plunged into wordless stillness where all commentary ceases and silence itself assumes an overpowering, active presence.</span>
-    </div>
-  </div>
-
-  <!-- SECTION 2.5: POETIC & LITERARY DEVICES TABLE -->
-  <h2 style="color: #9C27B0; font-weight: bold; border-bottom: 2px solid #9C27B0; padding-bottom: 6px; margin-top: 30px;">2.5 Poetic &amp; Literary Devices Master Table</h2>
-  <p>Board exams heavily emphasize identifying and explaining the poetic devices embedded in Toulson's lines:</p>
-
-  <div class="table-container" style="overflow-x: auto; margin: 18px 0;">
-    <table style="width: 100%; border-collapse: collapse; background: rgba(0,0,0,0.35); font-size: 14.5px; border: 1px solid rgba(156, 39, 176, 0.4);">
-      <thead>
-        <tr style="background: #9C27B0; color: #FFFFFF;">
-          <th style="padding: 10px; border: 1px solid #7B1FA2; text-align: left; width: 22%;">Literary Device</th>
-          <th style="padding: 10px; border: 1px solid #7B1FA2; text-align: left; width: 38%;">Quote / Line from Poem</th>
-          <th style="padding: 10px; border: 1px solid #7B1FA2; text-align: left; width: 40%;">Literary Function &amp; Significance</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #9C27B0;">Transferred Epithet</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"Washed their terribly transient feet."</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">The adjective 'transient' (short-lived, fleeting) is transferred from the mortal life of the girls onto their physical 'feet', emphasizing how humans rapidly pass away while the sea endures.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #9C27B0;">Oxymoron</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"Both wry / With the laboured ease of loss."</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Pairs contradictory terms ('laboured' meaning difficult struggle and 'ease' meaning natural calm) to illustrate how coping with profound loss requires excruciating mental effort yet appears calm externally.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #9C27B0;">Alliteration</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"stood still to smile" / "terribly transient" / "silence silences"</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Repetition of initial consonant sounds ('s' and 't') enhances the musical rhythm, creates auditory stillness, and mirrors the hushed solemnity of grief.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #9C27B0;">Personification</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"Its silence silences."</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Endows 'silence' with the active agency of an oppressor that forcefully mutes all human speech, conveying the insurmountable weight of death.</td>
-        </tr>
-        <tr>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #9C27B0;">Symbolism (Cardboard)</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"The cardboard shows me how it was..."</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">The cheap, fragile cardboard symbolizes how mortal human memories and existence are preserved only on frail, perishable paper substrates.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);"><b style="color: #9C27B0;">Antithesis / Contrast</b></td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1); font-style: italic;">"The sea... changed less" vs. "terribly transient feet"</td>
-          <td style="padding: 10px; border: 1px solid rgba(255,255,255,0.1);">Juxtaposes the permanence of the natural world against the fleeting, momentary passage of human youth and bodily existence.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 2.6: VOCABULARY GLOSSARY -->
-  <h2 style="color: #9C27B0; font-weight: bold; border-bottom: 2px solid #9C27B0; padding-bottom: 6px; margin-top: 30px;">2.6 Vocabulary &amp; Contextual Board Glossary</h2>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin: 16px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #9C27B0; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #9C27B0;">Cardboard:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">Stiff, thick paper mount upon which the vintage photographic print was pasted.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #9C27B0; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #9C27B0;">Paddling:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">Wading barefoot through shallow seaside water with splashing movements.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #9C27B0; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #9C27B0;">Transient:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">Lasting only for a short time; impermanent, fleeting, temporary.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #9C27B0; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #9C27B0;">Wry:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">Expressing dry, especially mocking or grim, irony and mixed amusement.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #9C27B0; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #9C27B0;">Circumstance:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">The state of affairs, specifically the solemn reality of the mother's permanent demise.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #9C27B0; padding: 10px 14px; border-radius: 4px;">
-      <b style="color: #9C27B0;">Silences:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block;">Renders completely quiet; snuffs out words and speech in the face of death.</span>
-    </div>
-  </div>
-
-  <!-- SECTION 2.7: POETIC STRUCTURE & TONE -->
-  <h2 style="color: #9C27B0; font-weight: bold; border-bottom: 2px solid #9C27B0; padding-bottom: 6px; margin-top: 30px;">2.7 Poetic Structure &amp; Tone Progression</h2>
-  <div style="background: rgba(156, 39, 176, 0.05); border: 1px dashed #9C27B0; border-radius: 10px; padding: 16px; margin: 16px 0;">
-    <div style="display: flex; flex-direction: column; gap: 10px;">
-      <div style="color: #FFFFFF;"><b style="color: #9C27B0;">Movement 1 (Lines 1–9):</b> Carefree, visual, vibrant &bull; Setting the beach scene, wind-blown smiles, youthful vitality, and cosmic contrast of the sea.</div>
-      <div style="color: #FFFFFF;"><b style="color: #9C27B0;">Movement 2 (Lines 10–15):</b> Nostalgic, ironic, conversational &bull; Mother's warm laughter over childhood beach clothes, shifting into the bitter realization of double loss.</div>
-      <div style="color: #FFFFFF;"><b style="color: #9C27B0;">Movement 3 (Lines 16–19):</b> Somber, desolate, meditative &bull; Twelve years of death, the loss of words, and the ultimate, inescapable silence of bereavement.</div>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 2: BOARD EXAM SOLUTIONS                       */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH2HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- SECTION HEADER -->
-  <div style="background: rgba(156, 39, 176, 0.12); border-left: 5px solid #9C27B0; padding: 12px 18px; border-radius: 4px; margin-bottom: 24px;">
-    <h2 style="color: #9C27B0; font-weight: bold; margin: 0; font-size: 20px;">
-      BOARD EXAMINATION QUESTIONS &amp; ANSWERS &bull; A PHOTOGRAPH
-    </h2>
-    <span style="color: #CE93D8; font-size: 14px;">Section A: Stanza Extracts (1M) &bull; Section B: Short Answers (3M) &bull; Section C: Long Answers (6M) &bull; Section D: NCERT Official Solutions</span>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- SECTION A: EXTRACT-BASED QUESTIONS (1 MARK EACH)                           -->
-  <!-- ========================================================================= -->
-  <h2 style="color: #9C27B0; font-weight: bold; border-bottom: 2px solid #9C27B0; padding-bottom: 6px; margin-top: 25px;">
-    SECTION A: Stanza Extract Objective Questions (1 Mark Each)
-  </h2>
-
-  <!-- EXTRACT 1 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(156, 39, 176, 0.35); border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <p style="font-style: italic; color: #F8FAFC; margin-top: 0; line-height: 1.6;">
-      <b>Extract 1:</b><br>
-      "The cardboard shows me how it was<br>
-      When the two girl cousins went paddling,<br>
-      Each one holding one of my mother's hands,<br>
-      And she the big girl &mdash; some twelve years or so."
-    </p>
-    
-    <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px;">
-      <div>
-        <b style="color: #9C27B0;">Q1 (i): What does the word 'cardboard' denote in the poem?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> 'Cardboard' denotes the thick paper mount upon which the vintage photograph of the poet's mother and her cousins was mounted.</span>
-      </div>
-      <div>
-        <b style="color: #9C27B0;">Q1 (ii): Who were the 'two girl cousins' holding the mother's hands?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> The two girl cousins were Betty and Dolly, the younger cousins of the poet's mother.</span>
-      </div>
-      <div>
-        <b style="color: #9C27B0;">Q1 (iii): How old was the poet's mother when the photograph was captured?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> She was approximately twelve years old ('some twelve years or so') and was the eldest of the three girls.</span>
-      </div>
-      <div>
-        <b style="color: #9C27B0;">Q1 (iv): What activity were the three girls engaged in?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> They were 'paddling' &mdash; wading barefoot through the shallow water along the seashore during their holiday.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- EXTRACT 2 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(156, 39, 176, 0.35); border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <p style="font-style: italic; color: #F8FAFC; margin-top: 0; line-height: 1.6;">
-      <b>Extract 2:</b><br>
-      "All three stood still to smile through their hair<br>
-      At the uncle with the camera. A sweet face,<br>
-      My mother's, that was before I was born.<br>
-      And the sea, which appears to have changed less,<br>
-      Washed their terribly transient feet."
-    </p>
-    
-    <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px;">
-      <div>
-        <b style="color: #9C27B0;">Q2 (i): Why did the girls 'smile through their hair'?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> The coastal wind blew strands of hair across their faces as they stood stationary, smiling brightly at the uncle taking their photograph.</span>
-      </div>
-      <div>
-        <b style="color: #9C27B0;">Q2 (ii): Identify the poetic device in 'terribly transient feet'.</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Transferred Epithet (as well as Alliteration). The human feet are transient because human life is brief and ephemeral, contrasted with the enduring sea.</span>
-      </div>
-      <div>
-        <b style="color: #9C27B0;">Q2 (iii): What contrast does the poet establish between the sea and the girls?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> The sea represents permanent, timeless nature that has changed very little, whereas the girls represent mortal human beings subject to inevitable aging and death.</span>
-      </div>
-      <div>
-        <b style="color: #9C27B0;">Q2 (iv): When was the 'sweet face' photographed in relation to the poet's life?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> It was photographed years before the poet was born.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- EXTRACT 3 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(156, 39, 176, 0.35); border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <p style="font-style: italic; color: #F8FAFC; margin-top: 0; line-height: 1.6;">
-      <b>Extract 3:</b><br>
-      "Some twenty &mdash; thirty &mdash; years later<br>
-      She'd laugh at the snapshot. 'See Betty<br>
-      And Dolly,' she'd say, 'and look how they<br>
-      Dressed us for the beach.' The sea holiday<br>
-      Was her past, mine is her laughter. Both wry<br>
-      With the laboured ease of loss."
-    </p>
-    
-    <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px;">
-      <div>
-        <b style="color: #9C27B0;">Q3 (i): Why did the mother laugh at the snapshot years later?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> She laughed with affectionate amusement at the nostalgic, quirky beach outfits their parents had dressed them in for the holiday.</span>
-      </div>
-      <div>
-        <b style="color: #9C27B0;">Q3 (ii): Explain the phrase 'The sea holiday / Was her past, mine is her laughter.'</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> The childhood beach vacation was an irretrievable memory of the mother's past; similarly, the deceased mother's laughter has now become a cherished, lost memory of the poet's past.</span>
-      </div>
-      <div>
-        <b style="color: #9C27B0;">Q3 (iii): Identify and explain the figure of speech in 'laboured ease of loss'.</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Oxymoron. 'Laboured' (painstaking, hard-earned) and 'ease' (effortless acceptance) are juxtaposed to show that accepting grief requires agonizing emotional struggle before becoming peaceful.</span>
-      </div>
-      <div>
-        <b style="color: #9C27B0;">Q3 (iv): What does 'wry' mean in this context?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Disappointed yet amused; an ironic, twisted expression born from acknowledging an irreversible loss.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- EXTRACT 4 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(156, 39, 176, 0.35); border-radius: 8px; padding: 16px; margin: 18px 0;">
-    <p style="font-style: italic; color: #F8FAFC; margin-top: 0; line-height: 1.6;">
-      <b>Extract 4:</b><br>
-      "Now she's been dead nearly as many years<br>
-      As that girl lived. And of this circumstance<br>
-      There is nothing to say at all.<br>
-      Its silence silences."
-    </p>
-    
-    <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px;">
-      <div>
-        <b style="color: #9C27B0;">Q4 (i): How many years has the poet's mother been dead?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Nearly twelve years &mdash; as many years as the young girl in the photograph had lived.</span>
-      </div>
-      <div>
-        <b style="color: #9C27B0;">Q4 (ii): What does 'this circumstance' refer to?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> It refers to the death of the poet's mother and the painful loneliness and void left behind by her absence.</span>
-      </div>
-      <div>
-        <b style="color: #9C27B0;">Q4 (iii): Why is there 'nothing to say at all'?</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> The grief caused by the mother's permanent demise is so devastating that human words are inadequate to express it; grief leaves the poet entirely speechless.</span>
-      </div>
-      <div>
-        <b style="color: #9C27B0;">Q4 (iv): Identify the poetic device in 'Its silence silences'.</b><br>
-        <span style="color: #FFFFFF;"><b>Answer:</b> Personification and Alliteration. The abstract silence of death is personified as a force possessing the power to suppress human voice and feeling.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- SECTION B: SHORT ANSWER QUESTIONS (3 MARKS | 40-50 WORDS)                  -->
-  <!-- ========================================================================= -->
-  <h2 style="color: #9C27B0; font-weight: bold; border-bottom: 2px solid #9C27B0; padding-bottom: 6px; margin-top: 30px;">
-    SECTION B: Short Answer Questions (3 Marks | 40&ndash;50 Words)
-  </h2>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin: 18px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q1: What does the cardboard photograph reveal about the mother's childhood?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">The cardboard photograph depicts the poet's mother as a happy twelve-year-old girl enjoying a sea beach holiday. Flanked by her two younger cousins, Betty and Dolly, she holds their hands affectionately while paddling in the shallow waters, smiling happily through windblown hair.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q2: Why does the poet mention that the photograph was taken by the 'uncle with the camera'?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">Mentioning the uncle with the camera provides realistic domestic context to the seaside snapshot. It captures the authentic family holiday dynamic, where the three young girls paused their playful wading to pose obediently and smile through their hair at the photographer.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q3: Explain the significance of the phrase 'terribly transient feet'.</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">The phrase employs a transferred epithet to emphasize human mortality. The feet symbolize mortal human life, which rapidly changes, ages, and passes away. This transient human existence is sharply juxtaposed against the vast sea that remains virtually eternal and unchanged.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q4: How did the mother react to the photograph twenty to thirty years later?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">Decades later, the mother would laugh with affectionate amusement when looking at the snapshot. She would point out her cousins Betty and Dolly, fondly mocking the unusual beach costumes their parents had chosen for them, enjoying a sweet moment of nostalgia.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q5: What are the two distinct 'pasts' mentioned in the second stanza?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">The two pasts represent two generations of memories: the sea holiday was the mother's past, which she remembered through the photograph; after the mother's death, the mother's joyous laughter has become the poet's treasured, lost past.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q6: Unpack the oxymoron 'the laboured ease of loss'.</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">The oxymoron fuses two opposites: 'laboured' indicates the painful, exhausting mental struggle required to endure grief, while 'ease' indicates the eventual calm acceptance that must be adopted. Both mother and daughter struggled intensely to accept the permanence of what was lost.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q7: What is the significance of the number twelve in the poem?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">The number twelve forms a poignant symmetry in the poem: the mother was about twelve years old when the beach snapshot was taken, and she has been dead for nearly twelve years in the present day. This creates a balanced, mournful link between girlhood and death.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q8: Why does the poet say 'And of this circumstance / There is nothing to say at all'?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">'This circumstance' refers to the irrevocable reality of her mother's death. The poet finds herself completely silenced by grief because words cannot capture the magnitude of maternal loss, nor can language alter the permanent finality of the grave.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q9: Explain the concluding line: 'Its silence silences.'</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">The poem concludes with a powerful, hushed statement. The profound, empty silence left by the mother's death envelops the poet, overpowering all thoughts and speech. Silence acts as a suffocating presence that extinguishes expression and demands silent mourning.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q10: How does Shirley Toulson pay tribute to her mother through this poem?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">Toulson avoids sentimental weeping and instead creates an understated, dignified memorial. By capturing her mother's youthful innocence, her infectious adult laughter, and the quiet void left by her passing, she immortalizes her mother's spirit with artistic restraint.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q11: How does the photograph act as a catalyst for memory and sorrow?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">The photograph serves as a tangible portal into the past. While it temporarily resurrects the mother's radiant youth and joyous smile, it immediately accentuates her permanent physical absence, transforming a visual souvenir into an instrument of acute melancholy.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q12: What role does the sea play in developing the central theme of the poem?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">The sea serves as a silent, eternal background. By washing the transient feet of the girls and remaining unchanged over decades, it emphasizes nature's timeless endurance, highlighting how swiftly human life blooms, ages, and dissolves into oblivion.</p>
-    </div>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- SECTION C: LONG ANSWER / THEMATIC QUESTIONS (5-6 MARKS | 120-150 WORDS)    -->
-  <!-- ========================================================================= -->
-  <h2 style="color: #9C27B0; font-weight: bold; border-bottom: 2px solid #9C27B0; padding-bottom: 6px; margin-top: 30px;">
-    SECTION C: Long Answer / Thematic Questions (5&ndash;6 Marks | 120&ndash;150 Words)
-  </h2>
-
-  <!-- LONG QUESTION 1 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(156, 39, 176, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #9C27B0; margin-top: 0; font-size: 17px;">
-      Q1: Discuss the three distinct stages depicted in Shirley Toulson's poem 'A Photograph'. How does the tone evolve across these stages?
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> Shirley Toulson's lyric masterpiece <i>'A Photograph'</i> is structured around three chronological stages of human experience, tracking the relentless march of time from the joyous innocence of childhood to the absolute silence of bereavement.</p>
-      
-      <p><b>2. Core Thematic Evolution:</b>
-      <br>&bull; <b style="color: #9C27B0;">The First Stage (Childhood Vitality):</b> The opening stanza transports the reader to a sunlit seaside where the poet's twelve-year-old mother paddles with cousins Betty and Dolly. The tone is cheerful, vibrant, and nostalgic, capturing radiant smiles through windblown hair. Yet a subtle note of transience is introduced as the eternal sea washes their <i>'terribly transient feet'</i>.
-      <br>&bull; <b style="color: #9C27B0;">The Second Stage (Middle-Aged Reminiscence):</b> Set twenty to thirty years later, the mother laughs fondly at the snapshot, amused by their awkward beach dresses. The tone shifts into warm, conversational nostalgia, tinged with wry sadness as the lost sea holiday contrasts with the poet's lost mother.
-      <br>&bull; <b style="color: #9C27B0;">The Third Stage (Death and Desolation):</b> In the present, the mother has been deceased for nearly twelve years. The tone becomes deeply somber, quiet, and desolate. Language proves futile before the finality of the grave, culminating in the chilling refrain: <i>'Its silence silences'</i>.</p>
-      
-      <p><b>3. Conclusion / Takeaway:</b> Toulson masterfully shifts the emotional atmosphere from sunny childhood mirth to nostalgic laughter, and ultimately to the hushed, reverent stillness that accompanies profound maternal loss.</p>
-    </div>
-  </div>
-
-  <!-- LONG QUESTION 2 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(156, 39, 176, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #9C27B0; margin-top: 0; font-size: 17px;">
-      Q2: Examine the philosophical contrast between the permanence of nature and the transience of human life as portrayed in the poem.
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> At the heart of <i>'A Photograph'</i> lies a profound meditation on the cosmic dichotomy between the enduring continuity of the natural world and the brief, fragile flicker of human existence.</p>
-      
-      <p><b>2. Detailed Analytical Dimensions:</b>
-      <br>&bull; <b style="color: #9C27B0;">The Changeless Sea:</b> Toulson introduces the sea as an emblem of cosmic permanence: <i>'And the sea, which appears to have changed less'</i>. Decades roll by, generations are born and buried, yet the ocean's waves lap against the shore with the same rhythmic, indifferent cadence.
-      <br>&bull; <b style="color: #9C27B0;">The Fragility of 'Transient Feet':</b> By juxtaposing the immortal sea with the <i>'terribly transient feet'</i> of the children, the poet highlights the vulnerability of mortal flesh. The child's footstep leaves a temporary impression in the wet sand that is erased in seconds by the tide &mdash; a metaphor for how time erases human youth, vitality, and life itself.
-      <br>&bull; <b style="color: #9C27B0;">The Irony of the Cardboard:</b> Even the fragile cardboard snapshot outlives the living, breathing human being captured upon it. The paper preserves the mother's twelve-year-old smile long after her physical body has decomposed into dust.</p>
-      
-      <p><b>3. Conclusion / Takeaway:</b> The poem reminds readers that human pride and joyful moments are fleeting episodes in an indifferent, immortal universe where only nature and silence truly endure.</p>
-    </div>
-  </div>
-
-  <!-- LONG QUESTION 3 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(156, 39, 176, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #9C27B0; margin-top: 0; font-size: 17px;">
-      Q3: Analyze the poetic significance of the oxymoron 'the laboured ease of loss'. How does it encapsulate the psychological process of grieving?
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> The phrase <i>'Both wry / With the laboured ease of loss'</i> represents one of the most celebrated and psychologically astute oxymorons in modern English poetry, summarizing the complex agony of coming to terms with irreversible absence.</p>
-      
-      <p><b>2. Psychological Anatomy of the Phrase:</b>
-      <br>&bull; <b style="color: #9C27B0;">The Weight of 'Laboured':</b> 'Laboured' conveys the immense, exhausting emotional toll of mourning. Grieving is not passive; it requires deliberate, painful mental effort to suppress tears, rebuild shattered routines, and endure the gaping void left by a loved one.
-      <br>&bull; <b style="color: #9C27B0;">The Facade of 'Ease':</b> 'Ease' signifies the external composure, resignation, and natural calm that one must eventually project. Over years, the acute shock of bereavement settles into an uneasy truce with reality, where the survivor appears normal and composed.
-      <br>&bull; <b style="color: #9C27B0;">The Dual Application:</b> This oxymoron applies equally to both mother and daughter: the mother laboured to accept the loss of her carefree youth, masking it with a laugh; the daughter labours to bear the death of her mother, masking her sorrow behind quiet resignation.</p>
-      
-      <p><b>3. Conclusion / Takeaway:</b> Toulson captures the paradox of human grief: we strive with great labour to appear at ease with losses that never truly cease to hurt.</p>
-    </div>
-  </div>
-
-  <!-- LONG QUESTION 4 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(156, 39, 176, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #9C27B0; margin-top: 0; font-size: 17px;">
-      Q4: How does the photograph operate as both a preserver of joy and a reminder of mortality in Shirley Toulson's poem?
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> In <i>'A Photograph'</i>, the static visual image acts as a paradoxical emotional catalyst &mdash; simultaneously functioning as a sanctuary of joyful memories and a haunting monument to death.</p>
-      
-      <p><b>2. Dual Function of the Photograph:</b>
-      <br>&bull; <b style="color: #9C27B0;">Preserver of Vitality and Love:</b> The snapshot freezes a radiant, golden afternoon in time. It preserves the innocent, windblown faces of three young girls and rescues the mother's childhood from the oblivion of forgotten history. For decades, it provided genuine happiness and triggered warm shared laughter between mother and daughter.
-      <br>&bull; <b style="color: #9C27B0;">Harbinger of Inescapable Decay:</b> Conversely, the photograph highlights the cruelty of temporal passage. By displaying the mother full of life, youth, and optimism, it brutally accentuates the current reality: the little girl is dead, her laughter is silenced, and her body is buried.
-      <br>&bull; <b style="color: #9C27B0;">A Silent Relic:</b> The physical object &mdash; mere cardboard and chemicals &mdash; mocks human mortality by outlasting the very heartbeat it was created to commemorate.</p>
-      
-      <p><b>3. Conclusion / Takeaway:</b> The photograph is an emotional artifact whose beauty lies in its poignant duality: it gifts us the illusion of immortality while cementing the permanence of loss.</p>
-    </div>
-  </div>
-
-  <!-- LONG QUESTION 5 -->
-  <div style="background: rgba(0,0,0,0.25); border: 1px solid rgba(156, 39, 176, 0.35); border-radius: 8px; padding: 18px; margin: 18px 0;">
-    <h3 style="color: #9C27B0; margin-top: 0; font-size: 17px;">
-      Q5: Comment on the evocative conclusion of the poem: 'And of this circumstance / There is nothing to say at all. / Its silence silences.'
-    </h3>
-    <div style="color: #FFFFFF; line-height: 1.75; font-size: 15.5px;">
-      <p><b>1. Introduction:</b> The concluding tercet of <i>'A Photograph'</i> provides one of the most powerful and chilling endings in modern elegiac verse, confronting the absolute inadequacy of human language when standing before the abyss of death.</p>
-      
-      <p><b>2. Critical Exploration of the Conclusion:</b>
-      <br>&bull; <b style="color: #9C27B0;">The Futility of Language:</b> 'This circumstance' &mdash; the total, irreversible absence of the mother &mdash; leaves the poet with 'nothing to say at all'. Conventional words of condolence, religious platitudes, and poetic metaphors collapse under the stark weight of bereavement. True sorrow renders the human soul completely speechless.
-      <br>&bull; <b style="color: #9C27B0;">The Active Power of Silence:</b> In the final line, <i>'Its silence silences'</i>, silence is personified. Rather than being a mere absence of sound, death's silence becomes an active, crushing presence that envelops the poet, extinguishing all complaints, questions, and songs.
-      <br>&bull; <b style="color: #9C27B0;">Acoustic Stillness:</b> The sibilant alliteration ('silence silences') creates a whisper-quiet, fading sound that forces the reader into reverent contemplation, mimicking the quiet finality of the grave.</p>
-      
-      <p><b>3. Conclusion / Takeaway:</b> Toulson demonstrates that the highest form of poetic expression in the face of ultimate tragedy is the dignified surrender into silence.</p>
-    </div>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- SECTION D: NCERT OFFICIAL TEXTBOOK EXERCISE SOLUTIONS                      -->
-  <!-- ========================================================================= -->
-  <h2 style="color: #9C27B0; font-weight: bold; border-bottom: 2px solid #9C27B0; padding-bottom: 6px; margin-top: 30px;">
-    SECTION D: NCERT Official Textbook Exercise Solutions
-  </h2>
-
-  <h3 style="color: #9C27B0; font-weight: bold; margin-top: 20px;">Infer the Meanings of the Following Words from the Context</h3>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin: 16px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 10px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0;">1. Paddling:</b>
-      <span style="color: #FFFFFF; display: block; margin-top: 2px;">Wading with bare feet in shallow water, particularly on a seaside beach.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 10px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0;">2. Transient:</b>
-      <span style="color: #FFFFFF; display: block; margin-top: 2px;">Temporary, fleeting, short-lived; lasting only for a brief period before changing or vanishing.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 10px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0;">3. Wry:</b>
-      <span style="color: #FFFFFF; display: block; margin-top: 2px;">Distorted, ironic, expressing dry and somewhat sorrowful amusement in the face of adversity.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 10px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0;">4. Laboured:</b>
-      <span style="color: #FFFFFF; display: block; margin-top: 2px;">Done with immense difficulty and strenuous effort; unnatural or heavily strained.</span>
-    </div>
-  </div>
-
-  <h3 style="color: #9C27B0; font-weight: bold; margin-top: 24px;">Think It Out</h3>
-
-  <div style="display: flex; flex-direction: column; gap: 16px; margin: 16px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q1: What does the word 'cardboard' denote in the poem? Why has this word been used?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The word 'cardboard' denotes the stiff paper mount on which the vintage photograph was pasted. It has been deliberately chosen to highlight the fragility and impermanence of human life. While human flesh and joy fade, this cheap, fragile piece of cardboard outlives the person whose memories it preserves.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q2: What has the camera captured?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The camera has captured a happy, carefree moment of three young girls on a sea holiday: the poet's twelve-year-old mother and her two younger cousins, Betty and Dolly. They are standing barefoot in shallow water, holding hands, smiling brightly through their windblown hair at the uncle who photographed them.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q3: What has not changed over the years? Does this suggest something to you?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The sea has not changed over the years; it continues to ebb and flow exactly as it did decades ago. This suggests the timeless permanence of nature in stark contrast to the mortal, ephemeral lifespan of human beings whose youth and lives quickly vanish.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q4: The poet's mother laughed at the snapshot. What did this laugh indicate?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The laugh indicated fond nostalgia and gentle amusement. Looking back twenty or thirty years later, the mother was amused by the quirky beach dresses their parents had dressed them in. It also carried a wistful realization that her carefree childhood was forever lost.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q5: What is the meaning of the line 'Both wry with the laboured ease of loss'?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> The line means that both mother and daughter suffered profound, irreversible losses: the mother lost her innocent childhood sea holiday, while the poet has lost her mother's vibrant presence and laughter. Both tried to come to terms with this grief with a wry smile, finding an outward 'ease' that was only achieved through 'laboured', painful emotional struggle.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q6: What does 'this circumstance' refer to?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b> 'This circumstance' refers to the state of bereavement caused by the death of the poet's mother. It captures the loneliness, emptiness, and permanent absence that shadows the poet's life.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #9C27B0; padding: 12px 16px; border-radius: 4px;">
-      <b style="color: #9C27B0; font-size: 16px;">Q7: The three stanzas depict three different phases. What are they?</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;"><b>Answer:</b><br>
-      <b>First Phase (Girlhood):</b> The mother at age twelve paddling in the sea with her cousins during a summer vacation.<br>
-      <b>Second Phase (Middle Age):</b> Twenty to thirty years later, the mother fondly laughing at the snapshot and reminiscing about the beach trip with her daughter.<br>
-      <b>Third Phase (Death &amp; Silence):</b> The present period in which the mother has been dead for nearly twelve years, leaving the poet wrapped in heartbreaking, speech-robbing silence.</p>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 3: INTERACTIVE SMART QUIZ                     */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH2Mcqs = [
-  {
-    "id": "c11-eng-h2-mcq-1",
-    "question": "Who is the poet of the elegiac poem 'A Photograph'?",
-    "options": [
-      "A):   Shirley Toulson",
-      "B):   Walt Whitman",
-      "C):   Ted Hughes",
-      "D):   Elizabeth Jennings"
-    ],
-    "correctAnswer": "a",
-    "explanation": "The poem 'A Photograph' is written by the English poet, editor, and journalist Shirley Toulson."
+export const c11EngH2: ChapterContent = {
+  "id": "c11-eng-h2",
+  "number": 2,
+  "title": "A Photograph",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(199, 125, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #C77DFF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #C77DFF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #EBD3FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #EBD3FF; font-weight: 700; }\n  .hl { color: #C77DFF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #C77DFF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #C77DFF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(199, 125, 255, 0.10); border: 1.5px dashed #C77DFF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #C77DFF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(199, 125, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(199, 125, 255, 0.18); border: 1px solid #C77DFF; color: #EBD3FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(199, 125, 255, 0.2); color: #EBD3FF; }\n  .q-card .q-text, .q-card .sub-q { color: #C77DFF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(199, 125, 255, 0.35) !important; } .q-card .q-title { color: #C77DFF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #EBD3FF !important; } .q-card .sol-box { border-left-color: #C77DFF !important; } .q-card .ext { background: rgba(199, 125, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Title</td><td>A Photograph</td></tr><tr><td style=\"white-space:nowrap\">Poet</td><td>Shirley Toulson (1924–2018)</td></tr><tr><td style=\"white-space:nowrap\">Book</td><td>Hornbill (Poetry)</td></tr><tr><td style=\"white-space:nowrap\">Form</td><td>Short lyric elegy in free verse</td></tr><tr><td style=\"white-space:nowrap\">Speaker</td><td>The poet, looking at an old photograph</td></tr><tr><td style=\"white-space:nowrap\">People</td><td>The poet’s mother and her cousins Betty and Dolly</td></tr><tr><td style=\"white-space:nowrap\">Tone</td><td>Cheerful, then nostalgic, then silent and sad</td></tr><tr><td style=\"white-space:nowrap\">Central idea</td><td>Nature lasts, human life is short, and deep grief has no words</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Key Ideas at a Glance</div><div class=\"sol-step\"><div class=\"sec\">(a) Form and genre</div><div class=\"rev\">The poem is a <b>lyrical elegy</b>. A lyric expresses personal feeling, and an elegy mourns someone who has died. It is written in <b>free verse</b>, with no regular rhyme, so it sounds like quiet thinking.</div><div class=\"sec\">(b) Central contrast</div><div class=\"rev\">The <b>sea</b> hardly changes, but <b>human life</b> is short. The poet calls the children’s feet “terribly transient”.</div><div class=\"sec\">(c) Three points in time</div><div class=\"rev\"><b>Girlhood:</b> the mother, aged about twelve, at the beach. <b>Middle age:</b> twenty or thirty years later, laughing at the photograph. <b>The present:</b> the mother has been dead for about twelve years.</div><div class=\"sec\">(d) Main devices</div><div class=\"rev\"><b>Transferred epithet</b> (“terribly transient feet”), <b>oxymoron</b> (“laboured ease of loss”), <b>alliteration</b> (“stood still to smile”) and <b>personification</b> (“Its silence silences”).</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. About the Poet</div><div class=\"sol-step\"><div class=\"rev\"><b>Shirley Toulson</b> (1924–2018) was an English writer, poet, editor and journalist. She was born in <b>Henley-on-Thames</b>, Oxfordshire. She studied at Prior’s Field School and Birkbeck College, London.</div><div class=\"rev\">She wrote poems and also books on folklore, history and country walks. Her interest in old Celtic places and paths shows in her work. Her poetry uses <b>few, exact words</b> and holds strong feeling back.</div><div class=\"rev\">In this poem she mourns her mother. There is no loud weeping. A small piece of cardboard, the old photograph, brings back joy, love and loss.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. The Meaning of the Title</div><div class=\"sol-step\"><div class=\"rev\">The title is plain, just as the photograph is plain. But this simple object does two opposite things:</div><div class=\"pt\">It <b>saves a moment</b>. The twelve-year-old girl will smile in it for ever.</div><div class=\"pt\">It <b>shows what is gone</b>. The real girl, her laughter and her life are no more.</div><div class=\"rev\" style=\"text-align:left!important\">The whole poem grows out of looking at this one picture.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Explanation, Stanza by Stanza</div><div class=\"sol-step\"><div class=\"sec\">Stanza 1 (lines 1–9): The sea holiday</div><div class=\"rev\"><b>In simple words:</b> The poet looks at an old photograph pasted on cardboard. Two girl cousins went <b>paddling</b> (walking barefoot in shallow water). Each held one hand of the poet’s mother, the “big girl” of about twelve. All three stood still and smiled through their wind-blown hair at the uncle with the camera.</div><div class=\"pt\"><b>“The cardboard”:</b> The poet names the cheap, stiff material. It is lifeless, yet it has lasted longer than the happy girl it shows.</div><div class=\"pt\"><b>“Smile through their hair”:</b> The sea breeze blew hair over their faces. This small detail makes the picture feel alive.</div><div class=\"pt\"><b>“A sweet face, / My mother’s”:</b> The poet looks with love at a face from a time before she herself was born.</div><div class=\"pt\"><b>The sea and the feet:</b> The sea seems to have “changed less”. It washed the girls’ “terribly transient feet”. Nature lives on, but the girls grew up, grew old and passed away. This is the main thought of the poem.</div><div class=\"sec\">Stanza 2 (lines 10–15): The mother’s laughter</div><div class=\"rev\"><b>In simple words:</b> Twenty or thirty years later, the mother would look at the snapshot and laugh. She pointed to Betty and Dolly and to the funny clothes in which the elders had dressed them for the beach.</div><div class=\"pt\"><b>Two pasts:</b> The sea holiday was the <b>mother’s</b> past. The mother’s laughter is now the <b>poet’s</b> past. Both are gone for ever.</div><div class=\"pt\"><b>“Both wry”:</b> Wry means amused and sad at the same time, like a twisted smile. Both felt this mixture.</div><div class=\"pt\"><b>“Laboured ease of loss”:</b> They seem at ease with their loss, but this calm has come only after a hard struggle (labour). The mother accepted the loss of her childhood. The daughter has to accept the loss of her mother.</div><div class=\"sec\">Stanza 3 (lines 16–19): Death and silence</div><div class=\"rev\"><b>In simple words:</b> Now the mother has been dead for nearly as many years as that girl had lived, that is, about twelve. About this there is nothing to say.</div><div class=\"pt\"><b>Twelve and twelve:</b> Twelve years of life in the photograph, about twelve years of death now. The equal numbers make life look very short.</div><div class=\"pt\"><b>“This circumstance”:</b> the mother’s death and the emptiness it has left.</div><div class=\"pt\"><b>“Its silence silences”:</b> The silence of death leaves the poet silent too. The poem itself stops here, because words cannot go further.</div><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"190\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#C77DFF\" text-anchor=\"middle\" font-weight=\"700\">Three stages of time</text><line x1=\"20\" y1=\"62\" x2=\"300\" y2=\"62\" stroke=\"#94A3B8\" stroke-width=\"1.6\"/><circle cx=\"62\" cy=\"62\" r=\"7\" fill=\"#FFD54F\"/><text x=\"62\" y=\"90\" font-size=\"12\" fill=\"#EBD3FF\" text-anchor=\"middle\" font-weight=\"700\">Girlhood</text><text x=\"62\" y=\"107\" font-size=\"11\" fill=\"#FFFFFF\" text-anchor=\"middle\">12 years old,</text><text x=\"62\" y=\"122\" font-size=\"11\" fill=\"#FFFFFF\" text-anchor=\"middle\">at the sea</text><circle cx=\"160\" cy=\"62\" r=\"7\" fill=\"#4FC3F7\"/><text x=\"160\" y=\"90\" font-size=\"12\" fill=\"#EBD3FF\" text-anchor=\"middle\" font-weight=\"700\">Middle age</text><text x=\"160\" y=\"107\" font-size=\"11\" fill=\"#FFFFFF\" text-anchor=\"middle\">20–30 years</text><text x=\"160\" y=\"122\" font-size=\"11\" fill=\"#FFFFFF\" text-anchor=\"middle\">later, laughing</text><circle cx=\"258\" cy=\"62\" r=\"7\" fill=\"#B0BEC5\"/><text x=\"258\" y=\"90\" font-size=\"12\" fill=\"#EBD3FF\" text-anchor=\"middle\" font-weight=\"700\">Now</text><text x=\"258\" y=\"107\" font-size=\"11\" fill=\"#FFFFFF\" text-anchor=\"middle\">dead for about</text><text x=\"258\" y=\"122\" font-size=\"11\" fill=\"#FFFFFF\" text-anchor=\"middle\">12 years</text><path d=\"M14 150 Q40 138 66 150 T118 150 T170 150 T222 150 T274 150 T306 150\" fill=\"none\" stroke=\"#26C6DA\" stroke-width=\"2\"/><text x=\"160\" y=\"176\" font-size=\"11.5\" fill=\"#80DEEA\" text-anchor=\"middle\">The sea: hardly changed</text></svg></div><div class=\"diagram-caption\">People pass from joy to silence, but the sea stays almost the same.</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. The Three Stages Compared</div><div class=\"sol-step\"><div class=\"sec\">Stage 1: Girlhood (the photograph)</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Time and age</td><td>Mother about 12, before the poet was born</td></tr><tr><td style=\"white-space:nowrap\">Action</td><td>Paddling, holding hands, smiling through the hair</td></tr><tr><td style=\"white-space:nowrap\">Mood</td><td>Carefree joy and innocence</td></tr><tr><td style=\"white-space:nowrap\">Loss</td><td>Not felt yet; childhood seems endless</td></tr></table></div><div class=\"sec\">Stage 2: Middle age (remembering)</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Time and age</td><td>20 to 30 years after the holiday</td></tr><tr><td style=\"white-space:nowrap\">Action</td><td>Laughing at the snapshot and the beach dresses</td></tr><tr><td style=\"white-space:nowrap\">Mood</td><td>Amusement mixed with gentle longing</td></tr><tr><td style=\"white-space:nowrap\">Loss</td><td>Childhood that cannot come back</td></tr></table></div><div class=\"sec\">Stage 3: The present (bereavement)</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Time and age</td><td>Mother dead for about 12 years</td></tr><tr><td style=\"white-space:nowrap\">Action</td><td>Looking at the photograph in silence</td></tr><tr><td style=\"white-space:nowrap\">Mood</td><td>Sadness, numbness, quiet acceptance</td></tr><tr><td style=\"white-space:nowrap\">Loss</td><td>The mother herself, for ever</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Themes Explained</div><div class=\"sol-step\"><div class=\"sec\">(i) Short human life and lasting nature</div><div class=\"rev\">The sea goes on as before, while the girls who stood in it grow old and die. The adjective “transient” (short-lived) is placed on their <b>feet</b>, the part that touched the lasting water.</div><div class=\"sec\">(ii) Memory is both sweet and painful</div><div class=\"rev\">A photograph keeps a smile alive. But it also reminds us that the person is no longer here. The same picture that made the mother <b>laugh</b> makes the daughter <b>grieve</b>.</div><div class=\"sec\">(iii) Death leaves us without words</div><div class=\"rev\">The poet does not explain death or complain against it. She accepts that there is “nothing to say at all”. <b>Silence</b> becomes the truest expression of grief.</div><div class=\"sec\">(iv) Love between mother and daughter</div><div class=\"rev\">Love is never stated openly, yet it fills the poem: in “a sweet face”, in the remembered laughter, and in the silence at the end.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Symbols and What They Mean</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Symbol</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">Cardboard</td><td>Frail, lifeless memory that still outlives the person</td></tr><tr><td style=\"white-space:nowrap\">Sea</td><td>Nature, which changes very little</td></tr><tr><td style=\"white-space:nowrap\">Feet</td><td>Human life, which is short</td></tr><tr><td style=\"white-space:nowrap\">Laughter</td><td>The mother’s warmth, now only a memory</td></tr><tr><td style=\"white-space:nowrap\">Silence</td><td>Death, and grief too deep for words</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. Poetic Devices</div><div class=\"sol-step\"><div class=\"sec\">Transferred epithet</div><div class=\"rev\"><i>“terribly transient feet”</i>: the girls’ lives are transient, but the adjective is moved to their feet. It stresses how quickly people pass away.</div><div class=\"sec\">Oxymoron</div><div class=\"rev\"><i>“laboured ease of loss”</i>: “laboured” (with hard effort) and “ease” (comfort) are opposites. Acceptance looks easy but is won with pain.</div><div class=\"sec\">Alliteration</div><div class=\"rev\"><i>“stood still to smile”</i>, <i>“terribly transient”</i>, <i>“silence silences”</i>: the repeated s- and t-sounds slow the lines. The soft s-sounds suit the hush of grief.</div><div class=\"sec\">Personification</div><div class=\"rev\" style=\"text-align:left!important\"><i>“Its silence silences”</i>: silence acts like a person who stops all speech.</div><div class=\"sec\">Symbolism</div><div class=\"rev\"><i>“The cardboard shows me how it was”</i>: the frail cardboard stands for memory, which keeps the past but cannot bring it back.</div><div class=\"sec\">Antithesis (contrast)</div><div class=\"rev\">The sea that has <i>“changed less”</i> is set against <i>“transient feet”</i>: permanence against change.</div><div class=\"sec\">Enjambment</div><div class=\"rev\">Many lines run on to the next without a stop, as in <i>“A sweet face, / My mother’s”</i>. The poem moves like natural thought. The last line, in contrast, is short and complete.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Structure and Change of Tone</div><div class=\"sol-step\"><div class=\"rev\">The poem has <b>19 lines in three stanzas</b> (9, 6 and 4 lines). The stanzas become shorter as joy fades into silence.</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Lines</th><th>Tone and content</th></tr><tr><td style=\"white-space:nowrap\">1–9</td><td>Cheerful and visual: the beach, the smiles, then the thought of the unchanging sea</td></tr><tr><td style=\"white-space:nowrap\">10–15</td><td>Nostalgic and conversational: the mother’s laughter, then the sense of double loss</td></tr><tr><td style=\"white-space:nowrap\">16–19</td><td>Sad and still: twelve years of death, no words, only silence</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Critical Appreciation</div><div class=\"sol-step\"><div class=\"rev\"><b>Subject:</b> The subject is very personal, a daughter’s memory of her dead mother. But every reader who has lost someone can feel it. The poem moves from one family photograph to a truth about all human life.</div><div class=\"rev\"><b>Pictures and sounds:</b> In the first stanza we mostly <b>see</b> (hands, hair, smiles, waves). In the second we mostly <b>hear</b> (the mother’s voice and laughter). In the third there is nothing to see or hear. The senses fade away just as life does.</div><div class=\"rev\"><b>The mother’s own words:</b> The poet lets us hear her mother speak: “See Betty / And Dolly”. For a moment the dead woman seems alive. This makes the next stanza more painful.</div><div class=\"rev\"><b>Simple language:</b> Except for a few words such as “transient” and “circumstance”, the words are plain and everyday. Plain words suit honest grief.</div><div class=\"rev\"><b>Restraint:</b> The poet never says “I am sad” or “I miss her”. What she leaves unsaid moves us more than tears could.</div><div class=\"rev\"><b>Message:</b> Happy moments and people we love do not stay for ever. We should value them while we have them, and learn to bear loss with quiet courage.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">cardboard</td><td>stiff thick paper on which the photograph is pasted</td></tr><tr><td style=\"white-space:nowrap\">paddling</td><td>walking barefoot in shallow water</td></tr><tr><td style=\"white-space:nowrap\">transient</td><td>lasting only a short time</td></tr><tr><td style=\"white-space:nowrap\">snapshot</td><td>a photograph taken quickly and informally</td></tr><tr><td style=\"white-space:nowrap\">wry</td><td>showing amusement and sadness or disappointment together</td></tr><tr><td style=\"white-space:nowrap\">laboured</td><td>done with great effort</td></tr><tr><td style=\"white-space:nowrap\">circumstance</td><td>situation; here, the mother’s death</td></tr><tr><td style=\"white-space:nowrap\">silences</td><td>makes silent</td></tr></table></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c11-eng-h2-ext": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(199, 125, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #C77DFF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #C77DFF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #EBD3FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #EBD3FF; font-weight: 700; }\n  .hl { color: #C77DFF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #C77DFF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #C77DFF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(199, 125, 255, 0.10); border: 1.5px dashed #C77DFF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #C77DFF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(199, 125, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(199, 125, 255, 0.18); border: 1px solid #C77DFF; color: #EBD3FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(199, 125, 255, 0.2); color: #EBD3FF; }\n  .q-card .q-text, .q-card .sub-q { color: #C77DFF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(199, 125, 255, 0.35) !important; } .q-card .q-title { color: #C77DFF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #EBD3FF !important; } .q-card .sol-box { border-left-color: #C77DFF !important; } .q-card .ext { background: rgba(199, 125, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Stanza Extract Questions (1 Mark Each)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 1</div>\n    <div class=\"ext poem\">“The cardboard shows me how it was<br>When the two girl cousins went paddling,<br>Each one holding one of my mother’s hands,<br>And she the big girl — some twelve years or so.”</div>\n    <div class=\"sub-q\">Q1 (i): What does the word ‘cardboard’ denote in the poem?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It means the thick, stiff paper on which the old photograph of the poet’s mother and her cousins is pasted.</div></div></div>\n    <div class=\"sub-q\">Q1 (ii): Who were the ‘two girl cousins’ holding the mother’s hands?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">They were <b>Betty and Dolly</b>, the cousins of the poet’s mother.</div></div></div>\n    <div class=\"sub-q\">Q1 (iii): How old was the poet’s mother when the photograph was captured?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">She was about <b>twelve years</b> old (“some twelve years or so”). She was the “big girl” among the three.</div></div></div>\n    <div class=\"sub-q\">Q1 (iv): What activity were the three girls engaged in?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">They were <b>paddling</b>, that is, walking barefoot in the shallow water of the sea.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 2</div>\n    <div class=\"ext poem\">“All three stood still to smile through their hair<br>At the uncle with the camera. A sweet face,<br>My mother’s, that was before I was born.<br>And the sea, which appears to have changed less,<br>Washed their terribly transient feet.”</div>\n    <div class=\"sub-q\">Q2 (i): Why did the girls ‘smile through their hair’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The sea wind blew their hair over their faces while they stood still and smiled at the uncle with the camera.</div></div></div>\n    <div class=\"sub-q\">Q2 (ii): Identify the poetic device in ‘terribly transient feet’.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Transferred epithet</b> (also alliteration). The girls’ lives are short, but the word ‘transient’ is used for their feet.</div></div></div>\n    <div class=\"sub-q\">Q2 (iii): What contrast does the poet establish between the sea and the girls?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The sea stands for nature, which has hardly changed. The girls stand for human beings, who grow old and die.</div></div></div>\n    <div class=\"sub-q\">Q2 (iv): When was the ‘sweet face’ photographed in relation to the poet’s life?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">It was photographed long <b>before the poet was born</b>.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 3</div>\n    <div class=\"ext poem\">“Some twenty — thirty — years later<br>She’d laugh at the snapshot. ‘See Betty<br>And Dolly,’ she’d say, ‘and look how they<br>Dressed us for the beach.’ The sea holiday<br>Was her past, mine is her laughter. Both wry<br>With the laboured ease of loss.”</div>\n    <div class=\"sub-q\">Q3 (i): Why did the mother laugh at the snapshot years later?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">She was amused by the funny beach clothes in which the elders had dressed them.</div></div></div>\n    <div class=\"sub-q\">Q3 (ii): Explain the phrase ‘The sea holiday / Was her past, mine is her laughter.’</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The seaside holiday was a lost memory for the mother. In the same way, the dead mother’s laughter is now a lost memory for the poet.</div></div></div>\n    <div class=\"sub-q\">Q3 (iii): Identify and explain the figure of speech in ‘laboured ease of loss’.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Oxymoron</b>. ‘Laboured’ (with effort) and ‘ease’ (comfort) are opposites. It means that loss is accepted calmly only after a hard struggle.</div></div></div>\n    <div class=\"sub-q\">Q3 (iv): What does ‘wry’ mean in this context?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">Showing amusement and sadness together, like a twisted smile.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 4</div>\n    <div class=\"ext poem\">“Now she’s been dead nearly as many years<br>As that girl lived. And of this circumstance<br>There is nothing to say at all.<br>Its silence silences.”</div>\n    <div class=\"sub-q\">Q4 (i): How many years has the poet’s mother been dead?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">For nearly <b>twelve years</b>, about as many years as the girl in the photograph had lived.</div></div></div>\n    <div class=\"sub-q\">Q4 (ii): What does ‘this circumstance’ refer to?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">It refers to the death of the poet’s mother and the emptiness it has left.</div></div></div>\n    <div class=\"sub-q\">Q4 (iii): Why is there ‘nothing to say at all’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The grief is too deep for words. Language cannot express the loss or change it.</div></div></div>\n    <div class=\"sub-q\">Q4 (iv): Identify the poetic device in ‘Its silence silences’.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Personification</b> and <b>alliteration</b>. Silence is shown as a power that stops all speech.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h2-short": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(199, 125, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #C77DFF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #C77DFF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #EBD3FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #EBD3FF; font-weight: 700; }\n  .hl { color: #C77DFF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #C77DFF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #C77DFF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(199, 125, 255, 0.10); border: 1.5px dashed #C77DFF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #C77DFF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(199, 125, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(199, 125, 255, 0.18); border: 1px solid #C77DFF; color: #EBD3FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(199, 125, 255, 0.2); color: #EBD3FF; }\n  .q-card .q-text, .q-card .sub-q { color: #C77DFF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(199, 125, 255, 0.35) !important; } .q-card .q-title { color: #C77DFF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #EBD3FF !important; } .q-card .sol-box { border-left-color: #C77DFF !important; } .q-card .ext { background: rgba(199, 125, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Short Answer Questions (3 Marks, 40–50 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">What does the cardboard photograph reveal about the mother’s childhood?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The photograph shows the poet’s mother as a happy girl of about <b>twelve</b> on a sea holiday. She is paddling with her younger cousins, <b>Betty and Dolly</b>, who hold her hands. All three stand still and smile through their wind-blown hair at the camera.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Why does the poet mention that the photograph was taken by the ‘uncle with the camera’?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The “uncle with the camera” makes the scene real and homely. It shows that this was a <b>family holiday</b>. The girls stopped paddling and smiled for someone they loved and trusted. The small detail gives the old picture warmth and life.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Explain the significance of the phrase ‘terribly transient feet’.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It is a <b>transferred epithet</b>. The girls’ lives are short-lived, but the word “transient” is used for their feet. The sea that washed those feet has hardly changed, while the girls grew up and passed away. The phrase shows how short human life is.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">How did the mother react to the photograph twenty to thirty years later?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Twenty or thirty years later, the mother <b>laughed</b> when she looked at the snapshot. She pointed out Betty and Dolly and made fun of the clothes they wore on the beach. Her laughter shows that she enjoyed remembering her carefree childhood, though it was gone.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">What are the two distinct ‘pasts’ mentioned in the second stanza?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The first past is the <b>mother’s</b>: the sea holiday of her childhood, which she remembered through the photograph. The second past is the <b>poet’s</b>: her mother’s laughter, which she can only remember now, because her mother is dead. Both pasts can never return.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q6.</div>\n    <div class=\"q-text\">Unpack the oxymoron ‘the laboured ease of loss’.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">“Laboured” means done with great effort, and “ease” means comfort. Together they form an <b>oxymoron</b>. Mother and daughter both lost something precious. They learnt to look calm about it, but this calm came only after a long and painful struggle.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q7.</div>\n    <div class=\"q-text\">What is the significance of the number twelve in the poem?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The mother was about <b>twelve</b> when the photograph was taken. Now she has been dead for nearly twelve years. The years of death equal the years of that happy girlhood. This balance makes life look very short and deepens the sadness of the poem.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q8.</div>\n    <div class=\"q-text\">Why does the poet say ‘And of this circumstance / There is nothing to say at all’?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">“This circumstance” is the <b>death of her mother</b>. The poet’s grief is so deep that no words can express it. Words cannot bring her mother back or make the loss smaller. So she feels that there is simply nothing to say.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q9.</div>\n    <div class=\"q-text\">Explain the concluding line: ‘Its silence silences.’</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The line means that the <b>silence of death makes the poet silent</b>. Her mother’s voice and laughter are gone, and this emptiness stops all speech. Silence is personified as a strong power. The poem ends here, because grief has gone beyond words.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q10.</div>\n    <div class=\"q-text\">How does Shirley Toulson pay tribute to her mother through this poem?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Toulson pays tribute in a <b>quiet and dignified</b> way. She does not weep aloud. She remembers her mother’s sweet face as a girl and her laughter as a woman, and then falls silent before her death. Her restraint shows how deep her love is.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q11.</div>\n    <div class=\"q-text\">How does the photograph act as a catalyst for memory and sorrow?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The photograph brings the past back to life. The poet sees her mother’s sweet face and remembers her laughter. But the same picture reminds her that her mother is <b>no more</b>. So it awakens <b>happy memories and sorrow</b> at the same time.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q12.</div>\n    <div class=\"q-text\">What role does the sea play in developing the central theme of the poem?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The sea stands for <b>nature, which changes very little</b>. It washed the feet of the three girls and remains the same after many years, while they grew old and died. It makes the poem’s main idea clear: nature lasts, but human life is short.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h2-long": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(199, 125, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #C77DFF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #C77DFF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #EBD3FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #EBD3FF; font-weight: 700; }\n  .hl { color: #C77DFF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #C77DFF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #C77DFF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(199, 125, 255, 0.10); border: 1.5px dashed #C77DFF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #C77DFF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(199, 125, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(199, 125, 255, 0.18); border: 1px solid #C77DFF; color: #EBD3FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(199, 125, 255, 0.2); color: #EBD3FF; }\n  .q-card .q-text, .q-card .sub-q { color: #C77DFF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(199, 125, 255, 0.35) !important; } .q-card .q-title { color: #C77DFF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #EBD3FF !important; } .q-card .sol-box { border-left-color: #C77DFF !important; } .q-card .ext { background: rgba(199, 125, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Long Answer Questions (5–6 Marks, 120–150 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Discuss the three distinct stages depicted in Shirley Toulson’s poem ‘A Photograph’. How does the tone evolve across these stages?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> In <i>A Photograph</i>, Shirley Toulson looks at one old picture and moves through three stages of time. The tone changes with each stage.</div><div class=\"pt\"><b>Childhood:</b> The mother, about twelve, paddles in the sea with Betty and Dolly. They smile through their hair at the uncle with the camera. The tone is <b>cheerful and bright</b>. Only the words “terribly transient feet” bring in a sad thought.</div><div class=\"pt\"><b>Middle age:</b> Twenty or thirty years later, the mother laughs at the snapshot and the funny beach clothes. The tone is <b>nostalgic</b>, warm on the surface but touched with loss.</div><div class=\"pt\"><b>The present:</b> The mother has been dead for about twelve years. The tone becomes <b>sad and silent</b>. There is “nothing to say at all”.</div><div class=\"rev\"><b>Conclusion:</b> The poem moves from smiles to laughter and then to silence. The change of tone lets us feel how time takes away those we love.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Examine the philosophical contrast between the permanence of nature and the transience of human life as portrayed in the poem.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The contrast between lasting nature and short human life is the main idea of the poem.</div><div class=\"pt\"><b>The sea:</b> The sea “appears to have changed less”. Many years have passed and people have come and gone, but it looks nearly the same. It stands for the permanence of nature.</div><div class=\"pt\"><b>The feet:</b> The same sea once washed the girls’ “terribly transient feet”. The girls were young and happy, but they grew up, grew old and, in the mother’s case, died. The feet stand for the shortness of life.</div><div class=\"pt\"><b>The cardboard:</b> Even a thin piece of cardboard has lasted longer than the girl it shows. Her smile is still there, but she is gone. This is a sad irony.</div><div class=\"rev\"><b>Conclusion:</b> The poet does not complain against nature. She quietly accepts that human joys are short while nature goes on. This acceptance makes the poem both sad and wise.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Analyse the poetic significance of the oxymoron ‘the laboured ease of loss’. How does it encapsulate the psychological process of grieving?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> “Laboured ease of loss” is an oxymoron, because effort and ease are opposites. It describes exactly how people live with grief.</div><div class=\"pt\"><b>“Laboured”:</b> Accepting a loss is hard work. A person has to control tears, go on with daily life and bear the empty place left behind.</div><div class=\"pt\"><b>“Ease”:</b> After some time, the person looks calm, and can even smile or laugh. But this calm is only on the outside.</div><div class=\"pt\"><b>The mother:</b> She had lost her happy childhood. She laughed at the snapshot, but her laugh hid a little sadness.</div><div class=\"pt\"><b>The daughter:</b> She has lost her mother and her mother’s laughter. She writes about it quietly, but the quietness has cost her much pain. So “both” were “wry”.</div><div class=\"rev\"><b>Conclusion:</b> The phrase shows the truth of grief in four words. We learn to live with our losses, but the hurt never goes away completely.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">How does the photograph operate as both a preserver of joy and a reminder of mortality in Shirley Toulson’s poem?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> In the poem the photograph is a source of joy and also a reminder of death.</div><div class=\"pt\"><b>It preserves joy:</b> It has kept alive a happy holiday, the sweet face of a twelve-year-old girl and three smiles through wind-blown hair. Years later it made the mother laugh and share her memories with her daughter.</div><div class=\"pt\"><b>It reminds of death:</b> The girl in the picture never grows old, but the real girl grew up and died. When the poet looks at the smiling face, she feels her mother’s absence more strongly.</div><div class=\"pt\"><b>It outlives the person:</b> A piece of cardboard still exists, while the living person has been dead for nearly twelve years. This irony shows how weak human life is.</div><div class=\"rev\"><b>Conclusion:</b> The photograph can save a moment, but not a life. It gives comfort and pain together, and from this mixture the poem gets its power.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">Comment on the evocative conclusion of the poem: ‘And of this circumstance / There is nothing to say at all. / Its silence silences.’</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The last lines of the poem are short and simple, but they have a very strong effect.</div><div class=\"pt\"><b>Words fail:</b> “This circumstance” is the mother’s death. The poet says that there is “nothing to say at all”. She does not use comforting words, because no words can lessen her loss.</div><div class=\"pt\"><b>The power of silence:</b> In “Its silence silences”, silence is personified. The silence of death is not just a lack of sound. It is a power that stops the poet’s own speech.</div><div class=\"pt\"><b>Sound:</b> The repeated s-sound is like a whisper that slowly fades. The poem becomes quiet, and the reader becomes quiet too.</div><div class=\"rev\"><b>Conclusion:</b> The ending suits the subject perfectly. The laughter of the second stanza has gone, and only silence is left. By saying so little, the poet makes us feel the depth of her love and grief.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h2-ncert": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(199, 125, 255, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #C77DFF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #C77DFF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #EBD3FF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #EBD3FF; font-weight: 700; }\n  .hl { color: #C77DFF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #C77DFF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #C77DFF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(199, 125, 255, 0.10); border: 1.5px dashed #C77DFF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #C77DFF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(199, 125, 255, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(199, 125, 255, 0.18); border: 1px solid #C77DFF; color: #EBD3FF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(199, 125, 255, 0.2); color: #EBD3FF; }\n  .q-card .q-text, .q-card .sub-q { color: #C77DFF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(199, 125, 255, 0.35) !important; } .q-card .q-title { color: #C77DFF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #EBD3FF !important; } .q-card .sol-box { border-left-color: #C77DFF !important; } .q-card .ext { background: rgba(199, 125, 255, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Infer the Meanings of the Following Words from the Context</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">1.</div>\n    <div class=\"q-text\">Paddling</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">Walking barefoot in shallow water, especially at the seaside.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">2.</div>\n    <div class=\"q-text\">Transient</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">Lasting only for a short time.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">3.</div>\n    <div class=\"q-text\">Wry</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">Showing amusement and sadness or disappointment together.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">4.</div>\n    <div class=\"q-text\">Laboured</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">Done with great effort and difficulty.</div></div></div>\n  </div>\n  <div class=\"q-card\"><div class=\"q-title\">✦ Think It Out</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">What does the word ‘cardboard’ denote in the poem? Why has this word been used?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">‘Cardboard’ means the stiff paper on which the photograph is pasted. The poet uses this plain word to show how <b>frail and lifeless</b> the picture is. Yet this cheap cardboard has lasted longer than the happy girl whose memory it keeps.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">What has the camera captured?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The camera has captured a happy moment of three girls on a sea holiday. They are the poet’s mother, about twelve years old, and her cousins Betty and Dolly. They stand in the shallow water, holding hands and smiling through their hair at the uncle.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">What has not changed over the years? Does this suggest something to you?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The <b>sea</b> has not changed much over the years. It suggests that nature is lasting, but human life is short. The girls who stood in the sea grew up and passed away.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">The poet’s mother laughed at the snapshot. What did this laugh indicate?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The laugh showed fond memory and amusement. She found the beach clothes funny and enjoyed remembering Betty and Dolly. It also had a touch of sadness, because her carefree childhood would never come back.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">What is the meaning of the line ‘Both wry with the laboured ease of loss’?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Both mother and daughter had lost something. The mother lost her childhood holiday, and the poet has lost her mother’s laughter. Both accepted the loss with a wry, half-sad smile. They look at ease, but this ease came after a <b>painful struggle</b>.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q6.</div>\n    <div class=\"q-text\">What does ‘this circumstance’ refer to?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It refers to the <b>death of the poet’s mother</b> and the emptiness and loneliness that it has brought into the poet’s life.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q7.</div>\n    <div class=\"q-text\">The three stanzas depict three different phases. What are they?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"pt\"><b>First phase (girlhood):</b> The mother, about twelve, paddles in the sea with her two cousins on a holiday.</div><div class=\"pt\"><b>Second phase (middle age):</b> Twenty or thirty years later, she laughs at the snapshot and remembers the beach holiday.</div><div class=\"pt\"><b>Third phase (death):</b> The mother has been dead for nearly twelve years, and the poet is left in silent grief.</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c11-eng-h2-mcq-2",
-    "question": "How old was the poet's mother in the cardboard photograph?",
-    "options": [
-      "A):   Around eight years old",
-      "B):   Some twelve years or so",
-      "C):   Sixteen years old",
-      "D):   Twenty years old"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The text clearly states: 'And she the big girl &mdash; some twelve years or so.'"
-  },
-  {
-    "id": "c11-eng-h2-mcq-3",
-    "question": "What were the names of the two cousins accompanying the mother on the beach?",
-    "options": [
-      "A):   Mary and Lucy",
-      "B):   Sarah and Clara",
-      "C):   Betty and Dolly",
-      "D):   Jane and Emma"
-    ],
-    "correctAnswer": "c",
-    "explanation": "In the second stanza, the mother says: 'See Betty and Dolly... and look how they dressed us for the beach.'"
-  },
-  {
-    "id": "c11-eng-h2-mcq-4",
-    "question": "Who took the photograph of the three young girls paddling in the sea?",
-    "options": [
-      "A):   The mother's father (the grandfather)",
-      "B):   The poet's father",
-      "C):   A professional seaside photographer",
-      "D):   The uncle with the camera"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The poem specifies: 'All three stood still to smile through their hair / At the uncle with the camera.'"
-  },
-  {
-    "id": "c11-eng-h2-mcq-5",
-    "question": "What physical movement were the three girls performing in the water?",
-    "options": [
-      "A):   Paddling barefoot in shallow water",
-      "B):   Swimming in deep water",
-      "C):   Sailing on a wooden boat",
-      "D):   Diving from coastal cliffs"
-    ],
-    "correctAnswer": "a",
-    "explanation": "The poem begins: 'When the two girl cousins went paddling / Each one holding one of my mother's hands.'"
-  },
-  {
-    "id": "c11-eng-h2-mcq-6",
-    "question": "Approximately how many years later did the mother laugh at the snapshot?",
-    "options": [
-      "A):   Five or ten years later",
-      "B):   Some twenty &mdash; thirty &mdash; years later",
-      "C):   Fifty years later",
-      "D):   Only two weeks later"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The second stanza opens: 'Some twenty &mdash; thirty &mdash; years later / She'd laugh at the snapshot.'"
-  },
-  {
-    "id": "c11-eng-h2-mcq-7",
-    "question": "For how many years has the poet's mother been dead in the final stanza?",
-    "options": [
-      "A):   Only three months",
-      "B):   Exactly twenty-five years",
-      "C):   Nearly as many years as that girl lived (around 12 years)",
-      "D):   Forty years"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The poet reflects: 'Now she's been dead nearly as many years / As that girl lived' &mdash; approximately twelve years."
-  },
-  {
-    "id": "c11-eng-h2-mcq-8",
-    "question": "What was the mother's past, and what was the poet's past respectively?",
-    "options": [
-      "A):   The mother's past was school; the poet's past was university",
-      "B):   The mother's past was marriage; the poet's past was childhood",
-      "C):   The mother's past was London; the poet's past was Paris",
-      "D):   The mother's past was the sea holiday; the poet's past is her mother's laughter"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The poem explicitly asserts: 'The sea holiday / Was her past, mine is her laughter.'"
-  },
-  {
-    "id": "c11-eng-h2-mcq-9",
-    "question": "Which poetic device is employed in the phrase 'terribly transient feet'?",
-    "options": [
-      "A):   Transferred Epithet and Alliteration",
-      "B):   Hyperbole",
-      "C):   Simile",
-      "D):   Onomatopoeia"
-    ],
-    "correctAnswer": "a",
-    "explanation": "'Transient' (temporary) transfers the impermanence of human life onto 'feet', and 'terribly transient' repeats the initial 't' consonant sound (Alliteration)."
-  },
-  {
-    "id": "c11-eng-h2-mcq-10",
-    "question": "Identify the figure of speech in 'the laboured ease of loss'.",
-    "options": [
-      "A):   Metaphor",
-      "B):   Oxymoron",
-      "C):   Personification",
-      "D):   Synecdoche"
-    ],
-    "correctAnswer": "b",
-    "explanation": "'Laboured' (requiring great effort) and 'ease' (natural relaxation) are contradictory concepts placed together (Oxymoron) to describe the struggle of grief."
-  },
-  {
-    "id": "c11-eng-h2-mcq-11",
-    "question": "What does the line 'Its silence silences' signify?",
-    "options": [
-      "A):   The camera ran out of battery and stopped making clicking sounds",
-      "B):   The sea waves retreated and caused absolute silence on the beach",
-      "C):   The overwhelming grief caused by death renders the poet completely speechless",
-      "D):   The family imposed strict quiet hours in the home"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Death's silence is personified as a suffocating presence that extinguishes speech and leaves the grieving poet with 'nothing to say at all'."
-  },
-  {
-    "id": "c11-eng-h2-mcq-12",
-    "question": "What poetic device is evident in the phrase 'stood still to smile'?",
-    "options": [
-      "A):   Euphemism",
-      "B):   Oxymoron",
-      "C):   Irony",
-      "D):   Alliteration"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The repetition of the initial consonant 's' in 'stood still to smile' is a clear instance of alliteration."
-  },
-  {
-    "id": "c11-eng-h2-mcq-13",
-    "question": "Why did the three girls 'smile through their hair'?",
-    "options": [
-      "A):   The seaside wind blew their hair across their faces as they posed for the snapshot",
-      "B):   They were playing hide and seek behind a screen",
-      "C):   They felt embarrassed and wanted to hide their faces from the camera",
-      "D):   Their hair was wet and tied into tight braids"
-    ],
-    "correctAnswer": "a",
-    "explanation": "The coastal breeze blew strands of their hair across their cheeks, framing their happy smiles as they posed."
-  },
-  {
-    "id": "c11-eng-h2-mcq-14",
-    "question": "In the poem, the word 'wry' most accurately means:",
-    "options": [
-      "A):   Extremely angry and violent",
-      "B):   Twisted with ironic, bittersweet amusement and disappointment",
-      "C):   Loudly weeping and inconsolable",
-      "D):   Completely indifferent and bored"
-    ],
-    "correctAnswer": "b",
-    "explanation": "'Wry' denotes an ironic, dry grimace where amusement and sorrowful acknowledgment of loss are tightly blended."
-  },
-  {
-    "id": "c11-eng-h2-mcq-15",
-    "question": "Why does the poet use the word 'cardboard' rather than 'photograph' or 'portrait' in the opening line?",
-    "options": [
-      "A):   Because cardboard was the cheapest material available in bookstores",
-      "B):   Because the photograph was destroyed in an accident",
-      "C):   To emphasize the fragile, stiff, and lifeless nature of the paper substrate preserving human memories",
-      "D):   Because the uncle manufactured cardboard boxes for a living"
-    ],
-    "correctAnswer": "c",
-    "explanation": "'Cardboard' underscores the fragile, perishable, and rigid nature of physical mementos compared to the vibrant human life they capture."
-  },
-  {
-    "id": "c11-eng-h2-mcq-16",
-    "question": "Assertion (A): The sea in the poem symbolizes permanence, while the human feet symbolize transience.\nReason (R): The sea has changed very little over decades, whereas the mother who stood in its waves aged and passed away.",
-    "options": [
-      "A):   (A) is false, but (R) is true",
-      "B):   Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
-      "C):   (A) is true, but (R) is false",
-      "D):   Both (A) and (R) are true, and (R) is the correct explanation of (A)"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The text deliberately contrasts the timeless, unchanging sea with the fragile, short-lived lifespan of mortal humans ('transient feet')."
-  },
-  {
-    "id": "c11-eng-h2-mcq-17",
-    "question": "What is the psychological significance of the chronological symmetry where the mother has been dead for 'nearly as many years as that girl lived'?",
-    "options": [
-      "A):   It balances the span of radiant childhood against the span of cold death, emphasizing how swiftly life comes full circle",
-      "B):   It proves that the poet kept an exact legal calendar of family events",
-      "C):   It indicates that the uncle with the camera lived for twenty-four years",
-      "D):   It proves that the cousins Betty and Dolly died at the same time"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Equating twelve years of vibrant childhood with twelve years of cold absence poignantly crystallizes the tragic brevity of mortal life."
-  },
-  {
-    "id": "c11-eng-h2-mcq-18",
-    "question": "How does the tone of the poem transform from the first stanza to the third stanza?",
-    "options": [
-      "A):   From sarcastic and mocking to wildly celebratory",
-      "B):   From sunny, nostalgic, and vivid to somber, desolate, and silent",
-      "C):   From terrified and angry to humorous and satirical",
-      "D):   From romantic and melodramatic to detached and journalistic"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The poem begins with warm, sunny beach laughter and gradually descends into the heavy, hollow, and silent void of death."
-  },
-  {
-    "id": "c11-eng-h2-mcq-19",
-    "question": "Why is there 'nothing to say at all' regarding 'this circumstance'?",
-    "options": [
-      "A):   Because the poet had an unresolved quarrel with her mother before her death",
-      "B):   Because the cardboard photograph was stolen from the living room",
-      "C):   Because death is an absolute, irreversible reality beyond the consoling power of language",
-      "D):   Because the cousins Betty and Dolly forbade the poet from writing poetry"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Before the finality of death, all words, laments, and rational explanations dissolve into inadequacy; sorrow transcends verbalization."
-  },
-  {
-    "id": "c11-eng-h2-mcq-20",
-    "question": "Which overarching philosophical truth does Shirley Toulson communicate through the photograph?",
-    "options": [
-      "A):   That photography should be replaced by digital video recordings",
-      "B):   That older siblings should always look after younger cousins",
-      "C):   That seaside holidays are harmful to young children's health",
-      "D):   That human love and joyful memories can freeze time emotionally, yet cannot prevent death's ultimate conquest"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The photograph captures joyful memories and defies time momentarily, but ultimately highlights our helplessness against the inevitability of loss."
-  }
-];
+  "introduction": "A Photograph",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c11-eng-h2-mcq-1",
+      "question": "<div style='text-align: justify;'>Who is the poet of the elegiac poem ‘A Photograph’?</div>",
+      "options": [
+        "A):   Walt Whitman",
+        "B):   Shirley Toulson",
+        "C):   Ted Hughes",
+        "D):   Elizabeth Jennings"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The poem is by the English poet, editor and journalist Shirley Toulson.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-2",
+      "question": "<div style='text-align: justify;'>How old was the poet’s mother in the cardboard photograph?</div>",
+      "options": [
+        "A):   Around eight years old",
+        "B):   Sixteen years old",
+        "C):   Twenty years old",
+        "D):   Some twelve years or so"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The poem calls her ‘the big girl — some twelve years or so’.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-3",
+      "question": "<div style='text-align: justify;'>What were the names of the two cousins accompanying the mother on the beach?</div>",
+      "options": [
+        "A):   Mary and Lucy",
+        "B):   Sarah and Clara",
+        "C):   Betty and Dolly",
+        "D):   Jane and Emma"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The mother says, ‘See Betty and Dolly’, when she looks at the snapshot.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-4",
+      "question": "<div style='text-align: justify;'>Who took the photograph of the three young girls paddling in the sea?</div>",
+      "options": [
+        "A):   The mother’s father",
+        "B):   The poet’s father",
+        "C):   The uncle with the camera",
+        "D):   A seaside photographer"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>All three smiled ‘at the uncle with the camera’.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-5",
+      "question": "<div style='text-align: justify;'>What physical movement were the three girls performing in the water?</div>",
+      "options": [
+        "A):   Sailing on a small wooden boat",
+        "B):   Swimming far out in the deep water",
+        "C):   Paddling barefoot in shallow water",
+        "D):   Diving from the cliffs"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The girls ‘went paddling’, holding hands.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-6",
+      "question": "<div style='text-align: justify;'>Approximately how many years later did the mother laugh at the snapshot?</div>",
+      "options": [
+        "A):   Five or ten years later",
+        "B):   Some twenty or thirty years later",
+        "C):   Fifty years later",
+        "D):   Only two weeks later"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The second stanza says ‘Some twenty — thirty — years later’.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-7",
+      "question": "<div style='text-align: justify;'>For how many years has the poet’s mother been dead in the final stanza?</div>",
+      "options": [
+        "A):   About three months",
+        "B):   About twelve years",
+        "C):   About twenty-five years",
+        "D):   About forty years"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She has been dead ‘nearly as many years / As that girl lived’, that is, about twelve years.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-8",
+      "question": "<div style='text-align: justify;'>What was the mother’s past, and what was the poet’s past respectively?</div>",
+      "options": [
+        "A):   Happy school days; her days at university",
+        "B):   Her marriage; the poet’s childhood",
+        "C):   The sea holiday; her mother’s laughter",
+        "D):   Life in London; a visit to Paris"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘The sea holiday / Was her past, mine is her laughter.’</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-9",
+      "question": "<div style='text-align: justify;'>Which poetic device is employed in the phrase ‘terribly transient feet’?</div>",
+      "options": [
+        "A):   Hyperbole",
+        "B):   Transferred epithet",
+        "C):   Simile",
+        "D):   Onomatopoeia"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The girls’ lives are transient, but the word is moved to ‘feet’. The repeated t-sound is also alliteration.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-10",
+      "question": "<div style='text-align: justify;'>Identify the figure of speech in ‘the laboured ease of loss’.</div>",
+      "options": [
+        "A):   Metaphor",
+        "B):   Personification",
+        "C):   Synecdoche",
+        "D):   Oxymoron"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Laboured’ (with effort) and ‘ease’ (comfort) are opposites placed together.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-11",
+      "question": "<div style='text-align: justify;'>What does the line ‘Its silence silences’ signify?</div>",
+      "options": [
+        "A):   Grief has left the poet speechless",
+        "B):   The camera has stopped making sounds",
+        "C):   The waves have gone back from the beach",
+        "D):   The family must keep quiet at home"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The silence of death is so strong that the poet has ‘nothing to say at all’.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-12",
+      "question": "<div style='text-align: justify;'>What poetic device is evident in the phrase ‘stood still to smile’?</div>",
+      "options": [
+        "A):   Euphemism",
+        "B):   Oxymoron",
+        "C):   Irony",
+        "D):   Alliteration"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The s-sound is repeated in ‘stood still to smile’.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-13",
+      "question": "<div style='text-align: justify;'>Why did the three girls ‘smile through their hair’?</div>",
+      "options": [
+        "A):   They were playing hide and seek with the uncle",
+        "B):   The sea wind blew hair over their faces",
+        "C):   They felt shy and hid their faces",
+        "D):   Their hair was wet and tied in braids"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The breeze blew their hair across their faces as they smiled.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-14",
+      "question": "<div style='text-align: justify;'>In the poem, the word ‘wry’ most accurately means:</div>",
+      "options": [
+        "A):   Amused and sad at the same time",
+        "B):   Extremely angry and violent",
+        "C):   Weeping loudly without stopping",
+        "D):   Completely bored and careless"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A wry smile mixes amusement with sadness or disappointment.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-15",
+      "question": "<div style='text-align: justify;'>Why does the poet use the word ‘cardboard’ rather than ‘photograph’ or ‘portrait’ in the opening line?</div>",
+      "options": [
+        "A):   To show how frail and lifeless the picture is",
+        "B):   Because cardboard was the cheapest thing in shops",
+        "C):   Because the first photograph had been destroyed",
+        "D):   Because the uncle made cardboard boxes"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The plain word shows how frail the object is that keeps such a precious memory.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-16",
+      "question": "<div style='text-align: left;'>Assertion (A): The sea in the poem symbolises permanence, while the human feet symbolise transience.<br>Reason (R): The sea has changed very little over decades, whereas the mother who stood in its waves aged and passed away.</div>",
+      "options": [
+        "A):   Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+        "B):   Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+        "C):   (A) is true, but (R) is false",
+        "D):   (A) is false, but (R) is true"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The sea stands for permanence because it has hardly changed. The feet stand for short life because the girl grew up and died.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-17",
+      "question": "<div style='text-align: justify;'>What is the psychological significance of the chronological symmetry where the mother has been dead for ‘nearly as many years as that girl lived’?</div>",
+      "options": [
+        "A):   It proves that the poet kept a family calendar",
+        "B):   It shows that the uncle lived for twenty-four years",
+        "C):   It proves that Betty and Dolly died together",
+        "D):   It shows how very short human life is"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Twelve years of girlhood are balanced against about twelve years of death.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-18",
+      "question": "<div style='text-align: justify;'>How does the tone of the poem transform from the first stanza to the third stanza?</div>",
+      "options": [
+        "A):   From mocking and bitter to wildly joyful",
+        "B):   From frightened and angry to comic",
+        "C):   From cheerful and bright to sad and silent",
+        "D):   From romantic to cold and matter-of-fact"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The poem begins with a happy beach scene and ends in the silence of grief.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-19",
+      "question": "<div style='text-align: justify;'>Why is there ‘nothing to say at all’ regarding ‘this circumstance’?</div>",
+      "options": [
+        "A):   Words cannot express or lessen death",
+        "B):   The poet had quarrelled with her old mother",
+        "C):   The photograph had been stolen from home",
+        "D):   Her cousins had forbidden her to write"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Death is final, and words cannot change it or express such grief.</div>"
+    },
+    {
+      "id": "c11-eng-h2-mcq-20",
+      "question": "<div style='text-align: justify;'>Which overarching philosophical truth does Shirley Toulson communicate through the photograph?</div>",
+      "options": [
+        "A):   Photographs should be replaced by videos",
+        "B):   Older children should always look after younger ones",
+        "C):   Seaside holidays are bad for children",
+        "D):   Memory saves moments but cannot stop death"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The photograph keeps the happy moment, but it cannot keep the person alive.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c11-eng-h2-ext",
+      "name": "Extracts",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h2-short",
+      "name": "Short Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h2-long",
+      "name": "Long Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h2-ncert",
+      "name": "NCERT",
+      "questions": []
+    }
+  ],
+  "examples": []
+};
