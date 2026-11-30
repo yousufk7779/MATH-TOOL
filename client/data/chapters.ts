@@ -1154,7 +1154,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c7-sci-10",
         number: 10,
         name: "Electric Current and its Effects",
-        color: "#E91E63",
+        color: "#8C9EFF",
       },
       { id: "c7-sci-11", number: 11, name: "Light", color: "#E91E63" },
       {
@@ -1334,6 +1334,7 @@ const C7_SCI_GRADIENTS: Record<string, string[]> = {
   "c7-sci-7": ["#F06292", "#AD1457"], // Pulse Pink (Transportation in Animals and Plants)
   "c7-sci-8": ["#FFCA28", "#FF8F00"], // Pollen Yellow (Reproduction in Plants)
   "c7-sci-9": ["#D4E157", "#9E9D24"], // Motion Lime (Motion and Time)
+  "c7-sci-10": ["#8C9EFF", "#3949AB"], // Electric Indigo (Electric Current and its Effects)
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
