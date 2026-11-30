@@ -1229,7 +1229,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c7-geo-3",
         number: 3,
         name: "Our Changing Earth",
-        color: "#4CAF50",
+        color: "#FFCA28",
       },
       { id: "c7-geo-4", number: 4, name: "Air", color: "#4CAF50" },
       { id: "c7-geo-5", number: 5, name: "Water", color: "#4CAF50" },
@@ -1352,6 +1352,7 @@ const C7_SST_GRADIENTS: Record<string, string[]> = {
   "c7-hist-8": ["#FF5C9A", "#C2185B"], // Neon Rose (Eighteenth-Century Political Formations)
   "c7-geo-1": ["#66BB6A", "#2E7D32"], // Nature Green (Environment)
   "c7-geo-2": ["#FF8A50", "#D84315"], // Lava Orange (Inside Our Earth)
+  "c7-geo-3": ["#FFCA28", "#F57F17"], // Desert Gold (Our Changing Earth)
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {

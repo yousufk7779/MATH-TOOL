@@ -3,280 +3,148 @@ import { ChapterContent } from "../types";
 const themeColor = "#FF8A65"; // Matches getChapterGradient for c7-geo-3 (Deep Orange)
 
 export const c7Geo3: ChapterContent = {
-  id: "c7-geo-3",
-  number: 3,
-  title: "Our Changing Earth",
-  isHtmlView: true,
-  htmlOverview: `
-        <div style="padding: 10px; color: #fff; text-align: justify; font-family: sans-serif;">
-            <p style="line-height: 1.6; font-size: 16px;">The Earth's crust is not static; it is constantly changing due to various forces acting upon it. This chapter introduces the concepts of Tectonic plate movements and explains how internal and external forces shape the landscapes we see today.</p>
-            
-            <h3 style="color: ${themeColor}; text-align: left; margin-top: 25px;">Endogenic vs Exogenic Forces</h3>
-            <p>The forces that shape the Earth are broadly classified into two categories based on their origin:</p>
-            <ul style="text-align: left; line-height: 1.6;">
-                <li><b style="color: ${themeColor};">Endogenic Forces:</b> Forces that act in the interior of the Earth. They can cause sudden movements like earthquakes and volcanic eruptions, or slow building movements.</li>
-                <li><b style="color: ${themeColor};">Exogenic Forces:</b> Forces that work on the surface of the Earth. They lead to wear and tear (weathering and erosion) and create new landforms through deposition.</li>
-            </ul>
-
-            <h3 style="color: ${themeColor}; text-align: left; margin-top: 25px;">Major Agents of Landscape Change</h3>
-            <p>Landscape changes occur continuously through the work of natural agents:</p>
-            <ul style="text-align: left; line-height: 1.6;">
-                <li><b style="color: ${themeColor};">Rivers:</b> Form waterfalls, meanders, ox-bow lakes, and fertile floodplains.</li>
-                <li><b style="color: ${themeColor};">Sea Waves:</b> Form sea caves, arches, stacks, sea cliffs, and deposit beaches.</li>
-                <li><b style="color: ${themeColor};">Glaciers:</b> Carve deep valleys and deposit moraines (rivers of ice).</li>
-                <li><b style="color: ${themeColor};">Wind:</b> Active in deserts, creating mushroom rocks, sand dunes, and loess deposits.</li>
-            </ul>
-        </div>
-    `,
-  htmlExercises: {
-    "c7g3-ex-all": `
-            <div style="padding: 10px; color: #fff; text-align: justify; font-family: sans-serif;">
-                
-                <!-- Q1 -->
-                <h3 style="color: ${themeColor}; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; margin-top: 20px;">1. Answer the following questions:</h3>
-                
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(i) Why do the plates move?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Tectonic plates move slowly because of the continuous circular movement of the molten magma inside the Earth.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(ii) What are exogenic and endogenic forces?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> 
-                        <ul style="margin: 5px 0 0 20px; padding: 0; text-align: left; color: #E0E0E0;">
-                            <li><b>Endogenic forces:</b> Forces acting in the interior of the Earth (e.g., Earthquakes, Volcanoes).</li>
-                            <li><b>Exogenic forces:</b> Forces acting on the surface of the Earth (e.g., Wind, Rivers, Glaciers).</li>
-                        </ul>
-                    </p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(iii) What is erosion?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Erosion is the wearing away of landscapes by natural agents like water, wind, and ice.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(iv) How are flood plains formed?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> When a river overflows, it deposits layers of fine soil and sediments along its banks, forming flat and highly fertile floodplains.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(v) What are sand dunes?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> In deserts, wind lifts and deposits sand in low, hill-like structures called sand dunes.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(vi) How are beaches formed?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Sea waves deposit sand, gravel, and sediments along the shores to form beaches.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(vii) What are ox-bow lakes?</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> A river forms large twists called meanders. Over time, erosion and deposition cut off the meander loop from the main river, forming a crescent-shaped ox-bow lake.</p>
-                </div>
-
-                <!-- Q2 -->
-                <h3 style="color: ${themeColor}; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; margin-top: 30px;">2. Tick the correct answer:</h3>
-                
-                <div style="margin-bottom: 20px; text-align: left; color: #E0E0E0; line-height: 1.5;">
-                    <p><b>(i) Which is not an erosional feature of sea waves?</b></p>
-                    <p style="margin-left: 15px;">(a) Cliff &nbsp;&nbsp;&nbsp;&nbsp; (b) Beach &nbsp;&nbsp;&nbsp;&nbsp; (c) Sea cave</p>
-                    <p style="margin-left: 15px; color: ${themeColor};"><b>✓ Answer: (b) Beach</b></p>
-                </div>
-
-                <div style="margin-bottom: 20px; text-align: left; color: #E0E0E0; line-height: 1.5;">
-                    <p><b>(ii) The depositional feature of a glacier is:</b></p>
-                    <p style="margin-left: 15px;">(a) Flood plain &nbsp;&nbsp;&nbsp;&nbsp; (b) Beach &nbsp;&nbsp;&nbsp;&nbsp; (c) Moraine</p>
-                    <p style="margin-left: 15px; color: ${themeColor};"><b>✓ Answer: (c) Moraine</b></p>
-                </div>
-
-                <div style="margin-bottom: 20px; text-align: left; color: #E0E0E0; line-height: 1.5;">
-                    <p><b>(iii) Which is caused by the sudden movements of the earth?</b></p>
-                    <p style="margin-left: 15px;">(a) Volcano &nbsp;&nbsp;&nbsp;&nbsp; (b) Folding &nbsp;&nbsp;&nbsp;&nbsp; (c) Flood plain</p>
-                    <p style="margin-left: 15px; color: ${themeColor};"><b>✓ Answer: (a) Volcano</b></p>
-                </div>
-
-                <div style="margin-bottom: 20px; text-align: left; color: #E0E0E0; line-height: 1.5;">
-                    <p><b>(iv) Mushroom rocks are found in:</b></p>
-                    <p style="margin-left: 15px;">(a) Deserts &nbsp;&nbsp;&nbsp;&nbsp; (b) River valleys &nbsp;&nbsp;&nbsp;&nbsp; (c) Glaciers</p>
-                    <p style="margin-left: 15px; color: ${themeColor};"><b>✓ Answer: (a) Deserts</b></p>
-                </div>
-
-                <div style="margin-bottom: 20px; text-align: left; color: #E0E0E0; line-height: 1.5;">
-                    <p><b>(v) Ox bow lakes are found in:</b></p>
-                    <p style="margin-left: 15px;">(a) Glaciers &nbsp;&nbsp;&nbsp;&nbsp; (b) River valleys &nbsp;&nbsp;&nbsp;&nbsp; (c) Deserts</p>
-                    <p style="margin-left: 15px; color: ${themeColor};"><b>✓ Answer: (b) River valleys</b></p>
-                </div>
-
-                <!-- Q3 -->
-                <h3 style="color: ${themeColor}; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; margin-top: 30px;">3. Match the following:</h3>
-                
-                <table style="width: 100%; border-collapse: collapse; margin-top: 10px; color: #E0E0E0; text-align: left; font-size: 14px; line-height: 1.5;">
-                    <thead>
-                        <tr style="border-bottom: 2px solid rgba(255,255,255,0.2);">
-                            <th style="padding: 8px;">Items</th>
-                            <th style="padding: 8px;">Correct Matches</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(i) Glacier</td>
-                            <td style="padding: 8px;">(c) River of ice</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(ii) Meanders</td>
-                            <td style="padding: 8px;">(d) Rivers</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(iii) Beach</td>
-                            <td style="padding: 8px;">(g) Sea shore</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(iv) Sand dunes</td>
-                            <td style="padding: 8px;">(h) Deserts</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(v) Waterfall</td>
-                            <td style="padding: 8px;">(f) Sea cliff</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-                            <td style="padding: 8px; font-weight: bold; color: ${themeColor};">(vi) Earthquake</td>
-                            <td style="padding: 8px;">(e) Vibrations of earth</td>
-                        </tr>
-                    </tbody>
-                </table>
-
-                <!-- Q4 -->
-                <h3 style="color: ${themeColor}; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; margin-top: 35px;">4. Give reasons:</h3>
-                
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(i) Some rocks have a shape of a mushroom:</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> In deserts, winds erode the lower part of a rock more than the upper part. This creates a rock with a narrow base and a wide top, looking like a mushroom.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(ii) Flood plains are very fertile:</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> When a river floods, it deposits a layer of fine soil and mineral-rich sediments along its banks, making the floodplains highly fertile for farming.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(iii) Sea caves are turned into stacks:</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Sea waves erode hollow caves in rocks. Over time, only the roof remains (sea arches). Finally, the roof collapses under wave action, leaving only vertical side walls called stacks.</p>
-                </div>
-
-                <div style="margin-bottom: 20px;">
-                    <p style="color: ${themeColor}; font-weight: bold; margin-bottom: 5px;">(iv) Buildings collapse due to earthquakes:</p>
-                    <p style="color: #E0E0E0;"><b style="color: ${themeColor};">Answer:</b> Earthquakes cause violent ground vibrations that shake building foundations. Weak structures cannot withstand these sudden shakes and collapse.</p>
-                </div>
-
-            </div>
-        `,
+  "id": "c7-geo-3",
+  "number": 3,
+  "title": "Our Changing Earth",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FFCA28; color: #FFECB3; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FFCA28; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FFCA28; padding-right: 9px; color: #FFECB3; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FFCA28; font-weight: 700; color: #FFECB3; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 202, 40, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FFCA28; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FFCA28 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 202, 40, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FFCA28 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFECB3; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFECB3 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FFCA28 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 202, 40, 0.15); border: 1px solid #FFCA28; color: #FFECB3; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 202, 40, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 202, 40, 0.2); color: #FFECB3; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFECB3; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #FFECB3; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FFCA28; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">✦ 1. Changing Earth</div><div class=\"pr s\">The Earth's crust is not static. It is constantly changing due to various forces acting upon it.</div><div class=\"pr s\">Tectonic plates move slowly because of the movement of molten magma inside the Earth.</div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 2. Forces that Shape the Earth</div><div class=\"li\"><span>•</span><span><span class=\"lb\">Endogenic forces:</span> Forces that act in the interior of the Earth. They can cause sudden movements like earthquakes and volcanic eruptions, or slow building movements.</span></div><div class=\"li\"><span>•</span><span><span class=\"lb\">Exogenic forces:</span> Forces that work on the surface of the Earth. They lead to weathering and erosion and create new landforms through deposition.</span></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 3. Volcano and Earthquake</div><div class=\"pr s\">A <span class=\"lb\">volcano</span> is an opening in the Earth's crust through which molten material erupts.</div><div class=\"pr s\"><span class=\"lb\">Focus</span> is the place in the crust where the vibrations of an earthquake begin. <span class=\"lb\">Epicentre</span> is the point on the surface directly above the focus.</div><div class=\"diagram-card\"><svg viewBox=\"0 0 310 190\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"14,62 296,62 296,180 14,180\" fill=\"#6D4C41\" stroke=\"#BCAAA4\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"14\" y1=\"62\" x2=\"296\" y2=\"62\" stroke=\"#81C784\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"130\" cy=\"132\" rx=\"22\" ry=\"16.5\" fill=\"none\" stroke=\"#FFD54F\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><ellipse cx=\"130\" cy=\"132\" rx=\"40\" ry=\"30\" fill=\"none\" stroke=\"#FFD54F\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><ellipse cx=\"130\" cy=\"132\" rx=\"58\" ry=\"43.5\" fill=\"none\" stroke=\"#FFD54F\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"130\" y1=\"132\" x2=\"130\" y2=\"62\" stroke=\"#FFFFFF\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><ellipse cx=\"130\" cy=\"132\" rx=\"6\" ry=\"6\" fill=\"#FF5252\" stroke=\"#FFFFFF\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><ellipse cx=\"130\" cy=\"62\" rx=\"6\" ry=\"6\" fill=\"#FFCA28\" stroke=\"#FFFFFF\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"134\" y1=\"57\" x2=\"170\" y2=\"30\" stroke=\"#FFFFFF\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"175\" y=\"35.3\" text-anchor=\"start\" font-size=\"15\" font-weight=\"700\" fill=\"#FFECB3\">Epicentre</text><line x1=\"137\" y1=\"133\" x2=\"214\" y2=\"133\" stroke=\"#FFFFFF\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"219\" y=\"138.3\" text-anchor=\"start\" font-size=\"15\" font-weight=\"700\" fill=\"#FFECB3\">Focus</text><text x=\"64\" y=\"34.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#FFFFFF\">Surface</text></svg><div class=\"diagram-caption\">Focus and epicentre of an earthquake</div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">✦ 4. Agents of Change</div><div class=\"tw\"><table class=\"dt l\" style=\"font-size:13.5px\"><tr><th>Agent</th><th>Landforms</th></tr><tr><td>Rivers</td><td>Waterfalls, meanders, ox-bow lakes, floodplains</td></tr><tr><td>Sea waves</td><td>Sea caves, arches, stacks, sea cliffs, beaches</td></tr><tr><td>Glaciers</td><td>Deep valleys, moraines</td></tr><tr><td>Wind</td><td>Mushroom rocks, sand dunes, loess deposits</td></tr></table></div></div>\n</div>",
+  "htmlExercises": {
+    "c7g3-ex-all": "<style>\n  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.95em; margin: 2px 6px; line-height: 1.25; }\n  .frac .num { border-bottom: 1.5px solid currentColor; padding: 1px 4px; }\n  .frac .den { padding: 1px 4px; }\n  .nb { white-space: nowrap; }\n  .ov { border-top: 1.5px solid currentColor; padding: 0 2px; }\n  .q-card sup { font-size: 0.72em; line-height: 1; }\n  .lad, .ldv { border-collapse: collapse; width: auto !important; margin: 8px 0 8px 6px !important; font-size: 15px; color: #FFFFFF; }\n  .lad td { padding: 2px 10px; line-height: 1.5; text-align: center !important; }\n  .lad td:first-child { border-right: 1.5px solid #FFCA28; color: #FFECB3; font-weight: 700; }\n  .lad tr + tr td:last-child { border-top: 1.2px solid #FFCA28; }\n  .ldv td { padding: 2px 4px; line-height: 1.55; text-align: right !important; white-space: nowrap; }\n  .ldv td:first-child { border-right: 1.5px solid #FFCA28; padding-right: 9px; color: #FFECB3; font-weight: 700; }\n  .ldv td:nth-child(2) { padding-left: 9px; }\n  .ldv .top td { border-bottom: 1.5px solid #FFCA28; font-weight: 700; color: #FFECB3; }\n  .ldv .top td:first-child { border-bottom: none; border-right: none; }\n  .ldv .ln td { border-top: 1.2px solid rgba(255, 255, 255, 0.6); }\n  .ldv .bar { border-top: 1.2px solid #FFFFFF; }\n  .q-card .frac { margin: 2px 2px !important; }\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 202, 40, 0.35) !important; border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FFCA28; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }\n  .q-text, .sub-q { font-size: 15.5px; line-height: 2.1; }\n  .q-card .q-text, .q-card .sub-q { color: #FFCA28 !important; font-weight: 600 !important; text-align: left !important; }\n  .q-card .sub-item { border-top: 1px dashed rgba(255, 202, 40, 0.3) !important; }\n  .q-card .sub-item.first { border-top: none !important; margin-top: 0 !important; padding-top: 0 !important; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FFCA28 !important; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFECB3; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 2.35; }\n  .sol-step .why { color: #FFECB3 !important; line-height: 1.75; }\n  .th { font-size: 15px; color: #FFFFFF; line-height: 1.9; margin: 6px 0; text-align: justify !important; }\n  .th.m { text-align: left !important; line-height: 2.2; }\n  .sec { color: #FFCA28 !important; font-weight: 700; font-size: 15.5px; margin: 14px 0 4px; }\n  .ans-box { background: rgba(76, 175, 80, 0.15); border: 1.5px solid #4CAF50; border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: inline-block; line-height: 1.8; }\n  .ans-label { color: #A5D6A7; font-weight: 700; font-size: 14px; }\n  .ans-val { color: #FFFFFF; font-weight: 700; font-size: 15px; }\n  .prop-chip { background: rgba(255, 202, 40, 0.15); border: 1px solid #FFCA28; color: #FFECB3; padding: 3px 8px; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; margin: 4px 6px 4px 0; line-height: 1.7; }\n  .diagram-card { border: 1.5px solid rgba(255, 202, 40, 0.4); border-radius: 10px; padding: 6px; margin: 14px 0 4px; text-align: center; background: #1E1E2E; }\n  .diagram-card svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto; }\n  .tw { margin: 10px 0; overflow-x: auto; }\n  .dt .frac, .q-card .dt .frac { margin: 1px 2px !important; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 14px; color: #FFFFFF; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.25); padding: 6px 5px; text-align: center !important; line-height: 1.6; word-break: normal !important; overflow-wrap: normal !important; }\n  .dt th { background: rgba(255, 202, 40, 0.2); color: #FFECB3; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center !important; margin: 4px 0; line-height: 1.9; }\n</style>\n<style>\n  .q-card .q-text, .q-card .sub-q { text-align: left !important; line-height: 1.85 !important; }\n  .q-card .pr { text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li { display: flex; gap: 8px; text-align: left !important; line-height: 1.8 !important; margin: 5px 0 !important; color: #E2E8F0; }\n  .q-card .li > span:first-child { flex: 0 0 auto; min-width: 24px; color: #FFECB3; font-weight: 700; }\n  .q-card .li > span:last-child { flex: 1 1 auto; text-align: left; }\n  .q-card .pr.s { text-align: left !important; }\n  .q-card .th .lb, .q-card .pr .lb, .q-card .li .lb, .q-card .dt .lb { color: #FFECB3; font-weight: 700; }\n  .q-card .opt { color: #FFFFFF; font-size: 15px; line-height: 1.8; margin: 2px 0 2px 6px; text-align: left !important; }\n  .q-card .blk { color: #FFCA28; font-size: 15.5px; font-weight: 600; line-height: 1.85; margin: 6px 0; text-align: left !important; }\n  .q-card .dt.l td { text-align: left !important; padding: 6px 8px !important; }\n  .q-card .dt.eq { table-layout: fixed; }\n  .q-card .dt.eq td { vertical-align: top; }\n  .q-card .th.li { font-size: 15px; color: #FFFFFF; }\n  .ans-val { line-height: 1.7; }\n</style>\n<div style=\"padding: 4px 2px;\">\n<div class=\"q-card\"><div class=\"q-title\">Question 1:</div><div class=\"q-text\">Answer the following questions:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Why do the plates move?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Tectonic plates move slowly because of the continuous circular movement of the molten magma inside the Earth.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Because of the circular movement of molten magma inside the Earth</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) What are exogenic and endogenic forces?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span><span class=\"lb\">Endogenic forces:</span> forces acting in the interior of the Earth. Examples: earthquakes, volcanoes</span></div><div class=\"li\"><span>2.</span><span><span class=\"lb\">Exogenic forces:</span> forces acting on the surface of the Earth. Examples: wind, rivers, glaciers</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Endogenic forces act in the interior of the Earth. Exogenic forces act on its surface.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) What is erosion?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Erosion is the wearing away of landscapes by natural agents like water, wind and ice.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">The wearing away of landscapes by water, wind and ice</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) How are flood plains formed?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>When a river overflows, it deposits layers of fine soil and sediments along its banks.</span></div><div class=\"li\"><span>2.</span><span>These layers form flat and highly fertile floodplains.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">A river overflows and deposits layers of fine soil and sediments along its banks.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) What are sand dunes?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">In deserts, wind lifts and deposits sand in low, hill-like structures. These are called sand dunes.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Low, hill-like structures of sand deposited by wind in deserts</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vi) How are beaches formed?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Sea waves deposit sand, gravel and sediments along the shores to form beaches.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Sea waves deposit sand, gravel and sediments along the shores.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(vii) What are ox-bow lakes?</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>A river forms large twists called meanders.</span></div><div class=\"li\"><span>2.</span><span>Over time, erosion and deposition cut off the meander loop from the main river.</span></div><div class=\"li\"><span>3.</span><span>This forms a crescent-shaped ox-bow lake.</span></div><div class=\"diagram-card\"><svg viewBox=\"0 0 310 170\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 128 C60 128 70 112 110 116 C150 120 170 126 200 116 C240 104 260 120 296 116\" fill=\"none\" stroke=\"#BBDEFB\" stroke-width=\"17\" stroke-linecap=\"round\"/><path d=\"M14 128 C60 128 70 112 110 116 C150 120 170 126 200 116 C240 104 260 120 296 116\" fill=\"none\" stroke=\"#1E88E5\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M110 88 C84 74 92 34 140 32 C188 30 198 72 172 88\" fill=\"none\" stroke=\"#BBDEFB\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M110 88 C84 74 92 34 140 32 C188 30 198 72 172 88\" fill=\"none\" stroke=\"#1E88E5\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"190\" y1=\"52\" x2=\"218\" y2=\"40\" stroke=\"#FFFFFF\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"223\" y=\"45.3\" text-anchor=\"start\" font-size=\"15\" font-weight=\"700\" fill=\"#FFECB3\">Ox-bow</text><text x=\"242\" y=\"63.3\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#FFECB3\">lake</text><line x1=\"70\" y1=\"122\" x2=\"84\" y2=\"150\" stroke=\"#FFFFFF\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"89\" y=\"155.3\" text-anchor=\"start\" font-size=\"15\" font-weight=\"700\" fill=\"#FFECB3\">River</text></svg><div class=\"diagram-caption\">Ox-bow lake cut off from the river</div></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">A crescent-shaped lake formed when a meander loop is cut off from the main river</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 2:</div><div class=\"q-text\">Tick the correct answer:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Which is not an erosional feature of sea waves?</div><div class=\"opt\">(a) Cliff</div><div class=\"opt\">(b) Beach</div><div class=\"opt\">(c) Sea cave</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">A beach is formed by deposition.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(b) Beach</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) The depositional feature of a glacier is:</div><div class=\"opt\">(a) Flood plain</div><div class=\"opt\">(b) Beach</div><div class=\"opt\">(c) Moraine</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Glaciers deposit rocks, sand and silt to form moraines.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(c) Moraine</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) Which is caused by the sudden movements of the earth?</div><div class=\"opt\">(a) Volcano</div><div class=\"opt\">(b) Folding</div><div class=\"opt\">(c) Flood plain</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">Volcanoes and earthquakes are caused by sudden movements.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(a) Volcano</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) Mushroom rocks are found in:</div><div class=\"opt\">(a) Deserts</div><div class=\"opt\">(b) River valleys</div><div class=\"opt\">(c) Glaciers</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">They are formed by the work of wind in deserts.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(a) Deserts</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(v) Ox bow lakes are found in:</div><div class=\"opt\">(a) Glaciers</div><div class=\"opt\">(b) River valleys</div><div class=\"opt\">(c) Deserts</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"pr s\">They are formed when a river loop is cut off.</div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(b) River valleys</span></div></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 3:</div><div class=\"q-text\">Match the following:</div><div class=\"tw\"><table class=\"dt l\" style=\"font-size:13.5px\"><tr><th>Column A</th><th>Column B</th></tr><tr><td><span class=\"nb\">(i) Glacier</span></td><td>(a) Sea shore</td></tr><tr><td><span class=\"nb\"><span class=\"nb\">(ii)</span> Meanders</span></td><td>(b) Hard bed rock</td></tr><tr><td><span class=\"nb\"><span class=\"nb\">(iii)</span> Beach</span></td><td>(c) River of ice</td></tr><tr><td><span class=\"nb\"><span class=\"nb\">(iv)</span> Sand dunes</span></td><td>(d) Rivers</td></tr><tr><td><span class=\"nb\">(v) Waterfall</span></td><td>(e) Vibrations of earth</td></tr><tr><td><span class=\"nb\"><span class=\"nb\">(vi)</span> Earthquake</span></td><td>(f) Deserts</td></tr></table></div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"tw\"><table class=\"dt l\" style=\"font-size:13.5px\"><tr><th>Column A</th><th>Answer</th></tr><tr><td><span class=\"nb\">(i) Glacier</span></td><td>(c) River of ice</td></tr><tr><td><span class=\"nb\"><span class=\"nb\">(ii)</span> Meanders</span></td><td>(d) Rivers</td></tr><tr><td><span class=\"nb\"><span class=\"nb\">(iii)</span> Beach</span></td><td>(a) Sea shore</td></tr><tr><td><span class=\"nb\"><span class=\"nb\">(iv)</span> Sand dunes</span></td><td>(f) Deserts</td></tr><tr><td><span class=\"nb\">(v) Waterfall</span></td><td>(b) Hard bed rock</td></tr><tr><td><span class=\"nb\"><span class=\"nb\">(vi)</span> Earthquake</span></td><td>(e) Vibrations of earth</td></tr></table></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">(i) – (c), <span class=\"nb\">(ii)</span> – (d), <span class=\"nb\">(iii)</span> – (a), <span class=\"nb\">(iv)</span> – (f), (v) – (b), <span class=\"nb\">(vi)</span> – (e)</span></div></div></div>\n<div class=\"q-card\"><div class=\"q-title\">Question 4:</div><div class=\"q-text\">Give reasons:</div><div class=\"sub-item first\"><div class=\"sub-q\">(i) Some rocks have a shape of a mushroom:</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>In deserts, winds erode the lower part of a rock more than the upper part.</span></div><div class=\"li\"><span>2.</span><span>This creates a rock with a narrow base and a wide top, which looks like a mushroom.</span></div><div class=\"diagram-card\"><svg viewBox=\"0 0 310 168\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 150 Q80 138 155 148 Q230 158 300 146 L300 160 L10 160 Z\" fill=\"#E0B96A\" stroke=\"#FFE0B2\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><path d=\"M136 150 C142 120 144 106 138 88 C112 90 92 78 96 58 C104 32 150 22 182 30 C214 36 224 66 206 80 C194 88 182 88 174 88 C168 106 170 122 178 150 Z\" fill=\"#A1887F\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"206\" y1=\"56\" x2=\"232\" y2=\"44\" stroke=\"#FFFFFF\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"237\" y=\"49.3\" text-anchor=\"start\" font-size=\"15\" font-weight=\"700\" fill=\"#FFECB3\">Wide top</text><line x1=\"172\" y1=\"116\" x2=\"206\" y2=\"112\" stroke=\"#FFFFFF\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"212\" y=\"117.3\" text-anchor=\"start\" font-size=\"15\" font-weight=\"700\" fill=\"#FFECB3\">Narrow base</text></svg><div class=\"diagram-caption\">Mushroom rock</div></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Winds erode the lower part of a rock more than the upper part.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(ii) Flood plains are very fertile:</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>When a river floods, it deposits a layer of fine soil and mineral-rich sediments along its banks.</span></div><div class=\"li\"><span>2.</span><span>This makes the floodplains highly fertile for farming.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Rivers deposit fine soil and mineral-rich sediments on them.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iii) Sea caves are turned into stacks:</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Sea waves erode hollow caves in rocks.</span></div><div class=\"li\"><span>2.</span><span>Over time, only the roof of the cave remains. This forms sea arches.</span></div><div class=\"li\"><span>3.</span><span>Finally, the roof collapses under wave action. Only vertical side walls called stacks are left.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Waves turn caves into arches. When the roof collapses, only the side walls <span class=\"nb\">(stacks)</span> are left.</span></div></div></div><div class=\"sub-item\"><div class=\"sub-q\">(iv) Buildings collapse due to earthquakes:</div><div class=\"sol-box\"><div class=\"sol-title\">💡 Solution:</div><div class=\"sol-step\"><div class=\"li\"><span>1.</span><span>Earthquakes cause violent ground vibrations that shake the foundations of buildings.</span></div><div class=\"li\"><span>2.</span><span>Weak structures cannot withstand these sudden shakes and collapse.</span></div></div><div class=\"ans-box\"><span class=\"ans-label\">✓ Final Answer: </span><span class=\"ans-val\">Violent ground vibrations shake the foundations, and weak structures collapse.</span></div></div></div></div>\n</div>"
   },
-  introduction:
-    "In this chapter, we explore tectonic movements, exogenic and endogenic forces, and natural landscape features.",
-  definitions: [],
-  keyPoints: [],
-  formulas: [],
-  crux: [],
-  exercises: [{ id: "c7g3-ex-all", name: "Chapter Solutions", questions: [] }],
-  examples: [],
-  mcqs: [
+  "introduction": "In this chapter, we explore tectonic movements, exogenic and endogenic forces, and natural landscape features.",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "exercises": [
     {
-      id: "cg3-mcq-1",
-      question: "Tectonic plates move because of the movement of:",
-      options: ["Air currents", "Molten magma", "River water", "Ocean waves"],
-      correctAnswer: "b",
-      explanation:
-        "Tectonic plates float on the semi-fluid mantle and move due to the circular flow of molten magma inside the Earth.",
-    },
-    {
-      id: "cg3-mcq-2",
-      question: "Forces acting in the interior of the Earth are called:",
-      options: [
-        "Exogenic forces",
-        "Endogenic forces",
-        "Surface forces",
-        "Atmospheric forces",
-      ],
-      correctAnswer: "b",
-      explanation:
-        "Endogenic forces originate deep inside the Earth and cause events like volcanoes and earthquakes.",
-    },
-    {
-      id: "cg3-mcq-3",
-      question:
-        "Sudden movements of the Earth like earthquakes and volcanoes are caused by:",
-      options: [
-        "Exogenic forces",
-        "Endogenic forces",
-        "Gravitational forces",
-        "Solar forces",
-      ],
-      correctAnswer: "b",
-      explanation:
-        "Internal endogenic forces can release sudden energy, leading to earthquakes.",
-    },
-    {
-      id: "cg3-mcq-4",
-      question:
-        "An opening in the Earth's crust through which molten material erupts is a:",
-      options: ["Meander", "Volcano", "Glacier", "Sand dune"],
-      correctAnswer: "b",
-      explanation:
-        "A volcano is a vent or opening in the crust from which lava, ash, and gases erupt.",
-    },
-    {
-      id: "cg3-mcq-5",
-      question:
-        "The place in the Earth's crust where earthquake vibrations begin is called the:",
-      options: ["Epicentre", "Focus", "Crater", "Cliff"],
-      correctAnswer: "b",
-      explanation:
-        "The focus is the exact point underground where the earthquake originates.",
-    },
-    {
-      id: "cg3-mcq-6",
-      question:
-        "The point on the Earth's surface directly above the focus is called the:",
-      options: ["Epicentre", "Vent", "Core", "Delta"],
-      correctAnswer: "a",
-      explanation:
-        "The epicentre is on the surface directly above the focus, experiencing the strongest shaking.",
-    },
-    {
-      id: "cg3-mcq-7",
-      question: "Mushroom rocks are typically found in:",
-      options: ["River valleys", "Glaciers", "Deserts", "Ocean beds"],
-      correctAnswer: "c",
-      explanation:
-        "In deserts, wind erodes the lower parts of rocks faster than the tops, forming a mushroom shape.",
-    },
-    {
-      id: "cg3-mcq-8",
-      question:
-        "A crescent-shaped lake cut off from a looping river is called an:",
-      options: ["Ox-bow lake", "Glacier lake", "Salt lake", "Lagoon"],
-      correctAnswer: "a",
-      explanation:
-        "Ox-bow lakes are formed when meander loops are cut off from the main river flow.",
-    },
-    {
-      id: "cg3-mcq-9",
-      question: "The depositional feature of a glacier is a:",
-      options: ["Flood plain", "Beach", "Moraine", "Sand dune"],
-      correctAnswer: "c",
-      explanation:
-        "Glaciers deposit rocks, sand, and silt to form ridges called moraines.",
-    },
-    {
-      id: "cg3-mcq-10",
-      question:
-        "Low, hill-like structures of sand deposited by wind in deserts are:",
-      options: ["Moraines", "Sand dunes", "Beaches", "Cliffs"],
-      correctAnswer: "b",
-      explanation:
-        "Sand dunes are depositional features created by wind in desert environments.",
-    },
+      "id": "c7g3-ex-all",
+      "name": "Chapter Solutions",
+      "questions": []
+    }
   ],
-  summary: [],
+  "examples": [],
+  "mcqs": [
+    {
+      "id": "cg3-mcq-1",
+      "question": "<div style='text-align: justify;'>Tectonic plates move because of the movement of:</div>",
+      "options": [
+        "A):   Air currents",
+        "B):   Molten magma",
+        "C):   River water",
+        "D):   Ocean waves"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Tectonic plates float on the semi-fluid mantle and move due to the circular flow of molten magma inside the Earth.</div>"
+    },
+    {
+      "id": "cg3-mcq-2",
+      "question": "<div style='text-align: justify;'>Forces acting in the interior of the Earth are called:</div>",
+      "options": [
+        "A):   Exogenic forces",
+        "B):   Endogenic forces",
+        "C):   Surface forces",
+        "D):   Atmospheric forces"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Endogenic forces originate deep inside the Earth and cause events like volcanoes and earthquakes.</div>"
+    },
+    {
+      "id": "cg3-mcq-3",
+      "question": "<div style='text-align: justify;'>Sudden movements of the Earth like earthquakes and volcanoes are caused by:</div>",
+      "options": [
+        "A):   Exogenic forces",
+        "B):   Endogenic forces",
+        "C):   Gravitational forces",
+        "D):   Solar forces"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Internal endogenic forces can release sudden energy, leading to earthquakes.</div>"
+    },
+    {
+      "id": "cg3-mcq-4",
+      "question": "<div style='text-align: justify;'>An opening in the Earth's crust through which molten material erupts is a:</div>",
+      "options": [
+        "A):   Meander",
+        "B):   Volcano",
+        "C):   Glacier",
+        "D):   Sand dune"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A volcano is a vent or opening in the crust from which lava, ash, and gases erupt.</div>"
+    },
+    {
+      "id": "cg3-mcq-5",
+      "question": "<div style='text-align: justify;'>The place in the Earth's crust where earthquake vibrations begin is called the:</div>",
+      "options": [
+        "A):   Epicentre",
+        "B):   Focus",
+        "C):   Crater",
+        "D):   Cliff"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The focus is the exact point underground where the earthquake originates.</div>"
+    },
+    {
+      "id": "cg3-mcq-6",
+      "question": "<div style='text-align: justify;'>The point on the Earth's surface directly above the focus is called the:</div>",
+      "options": [
+        "A):   Epicentre",
+        "B):   Vent",
+        "C):   Core",
+        "D):   Delta"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The epicentre is on the surface directly above the focus, experiencing the strongest shaking.</div>"
+    },
+    {
+      "id": "cg3-mcq-7",
+      "question": "<div style='text-align: justify;'>Mushroom rocks are typically found in:</div>",
+      "options": [
+        "A):   River valleys",
+        "B):   Glaciers",
+        "C):   Deserts",
+        "D):   Ocean beds"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>In deserts, wind erodes the lower parts of rocks faster than the tops, forming a mushroom shape.</div>"
+    },
+    {
+      "id": "cg3-mcq-8",
+      "question": "<div style='text-align: justify;'>A crescent-shaped lake cut off from a looping river is called an:</div>",
+      "options": [
+        "A):   Ox-bow lake",
+        "B):   Glacier lake",
+        "C):   Salt lake",
+        "D):   Lagoon"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Ox-bow lakes are formed when meander loops are cut off from the main river flow.</div>"
+    },
+    {
+      "id": "cg3-mcq-9",
+      "question": "<div style='text-align: justify;'>The depositional feature of a glacier is a:</div>",
+      "options": [
+        "A):   Flood plain",
+        "B):   Beach",
+        "C):   Moraine",
+        "D):   Sand dune"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Glaciers deposit rocks, sand, and silt to form ridges called moraines.</div>"
+    },
+    {
+      "id": "cg3-mcq-10",
+      "question": "<div style='text-align: justify;'>Low, hill-like structures of sand deposited by wind in deserts are:</div>",
+      "options": [
+        "A):   Moraines",
+        "B):   Sand dunes",
+        "C):   Beaches",
+        "D):   Cliffs"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Sand dunes are depositional features created by wind in desert environments.</div>"
+    }
+  ],
+  "summary": []
 };
