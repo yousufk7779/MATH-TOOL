@@ -2045,19 +2045,7 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c11-eng-h4": () => require("./content/c11-eng-h4").c11EngH4,
   "c11-eng-h5": () => require("./content/c11-eng-h5").c11EngH5,
   "c11-eng-h6": () => require("./content/c11-eng-h6").c11EngH6,
-  "c11-eng-h7": () => {
-    const mod = require("./content/c11-eng-h7");
-    return {
-      id: "c11-eng-h7",
-      number: 7,
-      title: "The Ailing Planet: The Green Movement's Role",
-      htmlOverview: mod.c11EngH7HtmlOverview,
-      htmlExercises: { "ex-c11-eng": mod.c11EngH7HtmlSolutions },
-      mcqs: mod.c11EngH7Mcqs,
-      exercises: [{ id: "ex-c11-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c11-eng-h7": () => require("./content/c11-eng-h7").c11EngH7,
   "c11-eng-h8": () => {
     const mod = require("./content/c11-eng-h8");
     return {
