@@ -1237,7 +1237,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
         id: "c7-geo-6",
         number: 6,
         name: "Human Environment Interactions - The Tropical and the Subtropical Region",
-        color: "#4CAF50",
+        color: "#D4E157",
       },
       {
         id: "c7-geo-7",
@@ -1355,6 +1355,7 @@ const C7_SST_GRADIENTS: Record<string, string[]> = {
   "c7-geo-3": ["#FFCA28", "#F57F17"], // Desert Gold (Our Changing Earth)
   "c7-geo-4": ["#4FC3F7", "#0277BD"], // Sky Blue (Air)
   "c7-geo-5": ["#2DD4BF", "#14B8A6"], // Bright Turquoise
+  "c7-geo-6": ["#D4E157", "#C0CA33"], // Bright Lime
 };
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
