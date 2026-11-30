@@ -1,743 +1,286 @@
-// Class 11 English (Hornbill) - Chapter 11: Father to Son by Elizabeth Jennings
-// Standardized for JKBOSE & CBSE / NCERT Curriculum
-// Gold Standard 3-Tab Architecture & Deep Poetry Reference Guide
-// Theme Color: #FF5722 (Deep Orange / Generation Gap & Paternal Grief Theme)
-
-const themeColor = "#FF5722";
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 1: REFERENCE OVERVIEW                         */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH11HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- QUICK GLOSSARY & POETIC SNAPSHOT CARD -->
-  <div style="background: rgba(255, 87, 34, 0.08); border: 1.5px solid #FF5722; border-radius: 12px; padding: 18px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-    <h2 class="text-center" style="color: #FF5722; font-weight: bold; margin: 0 0 6px 0; font-size: 20px;">📖 Quick Glossary &amp; Essential Poetic Snapshot</h2>
-    <p class="text-center" style="color: #FFAB91; margin: 0 0 16px 0; font-size: 14.5px;">Hornbill Poetry &bull; Chapter 11: Father to Son &bull; Elizabeth Jennings</p>
-
-    <div style="display: flex; flex-direction: column; gap: 12px;">
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FF5722; border-radius: 6px;">
-        <b style="color: #FF5722; font-size: 16px; display: block; margin-bottom: 4px;">1. Form &amp; Genre:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;">Dramatic Monologue &amp; Confessional Elegy. An intensely emotional, four-stanza paternal lament exploring the psychological agony of the generation gap, emotional estrangement, and the tragic failure of communication between an aging father and his adult son.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FF5722; border-radius: 6px;">
-        <b style="color: #FF5722; font-size: 16px; display: block; margin-bottom: 4px;">2. Central Conflict:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;"><b>Physical Cohabitation vs Emotional Alienation</b>. Living under the same roof for decades yet speaking as cold, formal strangers without mutual understanding or shared passions.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FF5722; border-radius: 6px;">
-        <b style="color: #FF5722; font-size: 16px; display: block; margin-bottom: 4px;">3. Master Biblical Allusion:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;"><b>The Parable of the Prodigal Son (Luke 15)</b>. The father longs for his son to return penitent and needy &mdash; even after squandering his inheritance &mdash; so the father can lovingly forgive him, rather than watching him build an independent, unreachable world.</span>
-      </div>
-      <div style="background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FF5722; border-radius: 6px;">
-        <b style="color: #FF5722; font-size: 16px; display: block; margin-bottom: 4px;">4. Concluding Symbolic Stalemate:</b>
-        <span style="color: #FFFFFF; font-size: 15px; line-height: 1.6;"><i>"We each put out an empty hand, / Longing for something to forgive."</i> A haunting image of mutual yearning paralyzed by psychological barriers, where grief defensively masks itself as anger.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION 2.1: ABOUT THE POET -->
-  <h2 style="color: #FF5722; font-weight: bold; border-bottom: 2px solid #FF5722; padding-bottom: 6px; margin-top: 30px;">2.1 About the Poet &mdash; Elizabeth Jennings (1926&ndash;2001)</h2>
-  <div style="background: rgba(255,255,255,0.03); border-radius: 8px; padding: 16px; margin: 16px 0; border: 1px solid rgba(255,255,255,0.1);">
-    <p><b>Elizabeth Jennings</b> was one of twentieth-century Britain's most respected lyrical poets and a prominent figure in <b>'The Movement'</b> &mdash; an influential group of post-war British poets that included Philip Larkin, Kingsley Amis, Thom Gunn, and Donald Davie. Awarded the Somerset Maugham Award and appointed Commander of the Order of the British Empire (CBE), Jennings was celebrated for her formal clarity, strict metrical control, and unflinching psychological honesty.</p>
-    <p style="margin-top: 10px;">In <i>Father to Son</i>, Jennings steps into the masculine persona of a grieving, baffled father. Eschewing sentimental melodrama, she captures the quiet, devastating tragedy of domestic isolation with surgical emotional precision. The poem remains a universal masterpiece on the generational divide, illustrating how pride, love, and incomprehension intertwine to create emotional chasms between parents and children.</p>
-  </div>
-
-  <!-- SECTION 2.2: STANZA-BY-STANZA DEEP EXEGESIS -->
-  <h2 style="color: #FF5722; font-weight: bold; border-bottom: 2px solid #FF5722; padding-bottom: 6px; margin-top: 30px;">2.2 Stanza-by-Stanza Deep Psychological Exegesis</h2>
-
-  <h3 style="color: #FF5722; margin-top: 20px;">(i) Stanza 1: Physical Proximity vs Spiritual Estrangement</h3>
-  <div style="background: rgba(0,0,0,0.2); padding: 14px 16px; border-left: 3px solid #FF5722; border-radius: 4px; margin-bottom: 14px; font-style: italic; color: #FBE9E7;">
-    &ldquo;I do not understand this child<br/>
-    Though we have lived together now<br/>
-    In the same house for years. I know<br/>
-    Nothing of him, so try to build<br/>
-    Up a relationship from how<br/>
-    He was when small. Yet have I killed...&rdquo;
-  </div>
-  <p>The poem opens with a blunt, agonizing confession of paternal failure: <i>"I do not understand this child"</i>. Notice the poignant irony in referring to a grown man as a <i>"child"</i> &mdash; to a father's heart, a son remains forever a child, even when that child has evolved into an unreachable, enigmatic adult.</p>
-  <p style="margin-top: 10px;">The core existential paradox of the poem is immediately established: <b>physical intimacy paired with total emotional alienation</b>. Father and son have occupied the same domestic space under the same roof for decades, sharing meals, corridors, and family routines. Yet, internally, the father laments: <i>"I know / Nothing of him"</i>. The son's dreams, aspirations, moral values, and emotional struggles are a closed book.</p>
-  <p style="margin-top: 10px;">Desperate to bridge this growing chasm, the father attempts to mentally resurrect their past connection by remembering how the boy was when he was small. However, this nostalgic retreat is fundamentally flawed: one cannot relate to a mature adult using the emotional vocabulary of toddlerhood. The stanza breaks off with an agonizing, introspective self-interrogation: <i>"Yet have I killed..."</i>, questioning whether the father's own parental upbringing inadvertently destroyed the very bond he cherished.</p>
-
-  <h3 style="color: #FF5722; margin-top: 20px;">(ii) Stanza 2: The Biological Paradox &amp; The Agricultural Metaphor</h3>
-  <div style="background: rgba(0,0,0,0.2); padding: 14px 16px; border-left: 3px solid #FF5722; border-radius: 4px; margin-bottom: 14px; font-style: italic; color: #FBE9E7;">
-    &ldquo;The seed I spent or sown it where<br/>
-    The land is his and none of mine?<br/>
-    We speak like strangers, there’s no sign<br/>
-    Of understanding in the air.<br/>
-    This child is built to my design<br/>
-    Yet what he loves I cannot share.&rdquo;
-  </div>
-  <p>Jennings employs a profound <b>agricultural metaphor</b> of genetic legacy and emotional cultivation: <i>"The seed I spent or sown it where / The land is his and none of mine?"</i> The father invested his genetic heritage, time, financial resources, and emotional care (the 'seed') into raising his son. But the soil in which the seed blossomed (the son's independent mind and worldview) belongs entirely to the son; the father has no title, control, or jurisdiction over that psychological territory.</p>
-  <p style="margin-top: 10px;">Their everyday interactions are stiff, sterile, and formal: <i>"We speak like strangers, there's no sign / Of understanding in the air."</i> There is no organic empathy, no warm filial shorthand.</p>
-  <p style="margin-top: 10px;">This leads to the central biological tragedy of parenthood: <b>"This child is built to my design / Yet what he loves I cannot share."</b> Physically and genetically, the son is a mirror image of the father &mdash; sharing his physical stature, facial bone structure, mannerisms, and bloodline. Yet intellectually and culturally, they inhabit mutually incompatible universes. The son's passions, artistic tastes, modern ambitions, and social values are completely alien and incomprehensible to the traditional father.</p>
-
-  <h3 style="color: #FF5722; margin-top: 20px;">(iii) Stanza 3: The Allusion to the Prodigal Son &amp; The Desire to Forgive</h3>
-  <div style="background: rgba(0,0,0,0.2); padding: 14px 16px; border-left: 3px solid #FF5722; border-radius: 4px; margin-bottom: 14px; font-style: italic; color: #FBE9E7;">
-    &ldquo;Silence surrounds us. I would have<br/>
-    Him prodigal, returning to<br/>
-    His father’s house, because he knew<br/>
-    Than see him make and move into<br/>
-    Another world. I would forgive<br/>
-    Him too, shaping from sorrow a new love.&rdquo;
-  </div>
-  <p>The third stanza opens with the suffocating atmosphere of their shared domestic prison: <b>"Silence surrounds us."</b> Silence is not merely the absence of sound; it is an oppressive, palpable presence &mdash; an icy emotional wall erected by unexpressed grievances and stubborn pride.</p>
-  <p style="margin-top: 10px;">Here, the father makes a startling psychological confession by invoking the biblical <b>Parable of the Prodigal Son</b> (Luke 15). In the parable, the younger son demands his inheritance, squanders it on reckless living in a distant land, and returns destitute, starving, and penitent to his father's house, where the father welcomes him with open arms, tears, and a celebratory feast.</p>
-  <p style="margin-top: 10px;">Shockingly, the father confesses: <i>"I would have / Him prodigal, returning to / His father's house... Than see him make and move into / Another world."</i> The father would rather have his son fail, suffer ruin, and return broken and dependent on paternal mercy, than see him succeed in creating an independent, self-contained life where the father is superfluous. This reveals the subtle, possessive selfishness embedded within paternal love: the father yearns for his son's dependency so he can play the noble role of the forgiving patriarch: <i>"shaping from sorrow a new love."</i></p>
-
-  <h3 style="color: #FF5722; margin-top: 20px;">(iv) Stanza 4: The Psychology of Grief and Anger &amp; The Empty Hand</h3>
-  <div style="background: rgba(0,0,0,0.2); padding: 14px 16px; border-left: 3px solid #FF5722; border-radius: 4px; margin-bottom: 14px; font-style: italic; color: #FBE9E7;">
-    &ldquo;Father and son, we both must live<br/>
-    On the same globe and the same land.<br/>
-    He speaks: I cannot understand<br/>
-    Myself, why anger grows from grief.<br/>
-    We each put out an empty hand,<br/>
-    Longing for something to forgive.&rdquo;
-  </div>
-  <p>The final stanza broadens the domestic drama into a universal condition of human coexistence: <i>"Father and son, we both must live / On the same globe and the same land."</i> Biological law and geographical reality tether them together as kindred beings inhabiting the same physical world, yet their psychological distance spans light-years.</p>
-  <p style="margin-top: 10px;">For the first time, the son's voice faintly emerges: <i>"He speaks: I cannot understand"</i>. The son too confesses his profound bewilderment, indicating that the emotional estrangement is not a one-sided paternal grievance, but a mutual generational trauma. The father then offers a stunning psychological insight into the mechanics of emotional hurt: <b>"why anger grows from grief"</b>. The father's harshness, cold aloofness, and critical temper are not rooted in genuine hostility, but in deeply repressed sorrow. Because he cannot bear the vulnerability of admitting that his heart is broken, his grief defensively metastasizes into bitter, irritable anger.</p>
-  <p style="margin-top: 10px;">The poem concludes with an unforgettable, poignant visual tableau: <b>"We each put out an empty hand, / Longing for something to forgive."</b> Both father and son reach out into the void with an extended, empty hand. The hand is 'empty' because neither possesses the humble gesture, the tender word, or the concrete compromise necessary to dissolve their pride. Yet beneath their rigid posture lies a shared, desperate hunger: they are both <i>"longing for something to forgive"</i> &mdash; searching for an excuse, a pretext, or an olive branch to dismantle their defensive armor and embrace once more.</p>
-
-  <!-- SECTION 2.3: MASTER COMPARISON MATRIX -->
-  <h2 style="color: #FF5722; font-weight: bold; border-bottom: 2px solid #FF5722; padding-bottom: 6px; margin-top: 35px;">2.3 Master Comparison Matrix: Father's Perspective vs Son's Reality</h2>
-
-  <div style="overflow-x: auto; margin: 20px 0;" class="table-container">
-    <table style="width: 100%; border-collapse: collapse; border: 1.5px solid #FF5722; font-size: 15px;">
-      <thead>
-        <tr style="background: rgba(255, 87, 34, 0.25); color: #FF5722;">
-          <th style="border: 1px solid #FF5722; padding: 12px; text-align: left; width: 22%;">Dimension</th>
-          <th style="border: 1px solid #FF5722; padding: 12px; text-align: left; width: 38%;">The Father's Perspective &amp; Agony</th>
-          <th style="border: 1px solid #FF5722; padding: 12px; text-align: left; width: 40%;">The Son's Stance &amp; Generational Reality</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;"><b style="color: #FF5722;">Perception of the Bond</b></td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;">Views son as his biological creation ("built to my design"); clings to memories of his obedient childhood.</td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;">Desires autonomy, individuality, and self-determination; refuses to remain an infant beholden to paternal authority.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;"><b style="color: #FF5722;">The Home Environment</b></td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;">Wants son to remain permanently in "his father's house", even as a repentant, humbled prodigal.</td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;">Yearns to "make and move into another world", building his own modern social and intellectual sphere.</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;"><b style="color: #FF5722;">Emotional Expression</b></td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;">Grief over lost intimacy masks itself as irritable, authoritarian anger ("why anger grows from grief").</td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;">Retreats into stubborn, defensive silence; feels misunderstood and judged by traditional standards.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;"><b style="color: #FF5722;">Reconciliation Barrier</b></td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;">Extends an "empty hand" burdened by paternal pride; wants the son to initiate repentance and submission.</td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;">Extends an "empty hand" paralyzed by adolescent pride; wants unconditional acceptance of his adult identity.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 2.4: MASTER POETIC & LITERARY DEVICES TABLE -->
-  <h2 style="color: #FF5722; font-weight: bold; border-bottom: 2px solid #FF5722; padding-bottom: 6px; margin-top: 35px;">2.4 Master Poetic &amp; Literary Devices Table</h2>
-
-  <div style="overflow-x: auto; margin: 20px 0;" class="table-container">
-    <table style="width: 100%; border-collapse: collapse; border: 1.5px solid #FF5722; font-size: 15px;">
-      <thead>
-        <tr style="background: rgba(255, 87, 34, 0.25); color: #FF5722;">
-          <th style="border: 1px solid #FF5722; padding: 12px; text-align: left; width: 22%;">Literary Device</th>
-          <th style="border: 1px solid #FF5722; padding: 12px; text-align: left; width: 38%;">Textual Illustration</th>
-          <th style="border: 1px solid #FF5722; padding: 12px; text-align: left; width: 40%;">Poetic Purpose &amp; Critical Effect</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;"><b style="color: #FF5722;">Extended Metaphor</b></td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px; font-style: italic; color: #FBE9E7;">"The seed I spent or sown it where / The land is his and none of mine?"</td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;">Compares raising a child to agricultural sowing: father provided the genetic and emotional seed, but the resultant harvest belongs to an alien terrain.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;"><b style="color: #FF5722;">Biblical Allusion</b></td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px; font-style: italic; color: #FBE9E7;">"I would have / Him prodigal, returning to / His father’s house..."</td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;">Evokes the parable of the Prodigal Son (Luke 15), exposing the father's subconscious desire for his son to fail so he can play the gracious forgiver.</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;"><b style="color: #FF5722;">Biological Paradox</b></td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px; font-style: italic; color: #FBE9E7;">"This child is built to my design / Yet what he loves I cannot share."</td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;">Contrasts physical/genetic symmetry with complete spiritual and intellectual divergence between generations.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;"><b style="color: #FF5722;">Psychological Paradox</b></td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px; font-style: italic; color: #FBE9E7;">"why anger grows from grief"</td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;">Illuminates how vulnerable human sorrow and wounded affection instinctively transmute into defensive, combative anger to protect pride.</td>
-        </tr>
-        <tr>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;"><b style="color: #FF5722;">Symbolism</b></td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px; font-style: italic; color: #FBE9E7;">"We each put out an empty hand, / Longing for something to forgive."</td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;">The 'empty hand' symbolizes the mutual desire for reconciliation that remains tragic and unfulfilled due to the absence of genuine concession.</td>
-        </tr>
-        <tr style="background: rgba(255,255,255,0.02);">
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;"><b style="color: #FF5722;">Personification</b></td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px; font-style: italic; color: #FBE9E7;">"Silence surrounds us."</td>
-          <td style="border: 1px solid #FF5722; padding: 10px 12px;">Personifies silence as an active, hostile physical barrier encircling them, emphasizing communication paralysis.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- SECTION 2.5: COMPREHENSIVE VOCABULARY GLOSSARY -->
-  <h2 style="color: #FF5722; font-weight: bold; border-bottom: 2px solid #FF5722; padding-bottom: 6px; margin-top: 35px;">2.5 High-Frequency Board Vocabulary &amp; Terminology</h2>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 20px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FF5722; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #FF5722;">1. Prodigal:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">Wastefully or recklessly extravagant; spending money freely. Alludes directly to the biblical son who returned home destitute.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FF5722; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #FF5722;">2. Generation Gap:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">The psychological, social, and cultural divide between younger and older generations resulting in conflicting values, tastes, and mutual incomprehension.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FF5722; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #FF5722;">3. Estrangement:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">The fact of being no longer on friendly terms or part of a social group; emotional distance and alienation among family members.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FF5722; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #FF5722;">4. Built to My Design:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">Sharing the physical, genetic, and biological features of the father; bearing an unmistakable facial and physical family resemblance.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FF5722; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #FF5722;">5. Seed:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">Metaphor for paternal genetic lineage, upbringing, moral instruction, and emotional investment dedicated to raising a child.</span>
-    </div>
-    <div style="background: rgba(0,0,0,0.25); border-left: 3px solid #FF5722; padding: 12px 14px; border-radius: 6px;">
-      <b style="color: #FF5722;">6. Empty Hand:</b>
-      <span style="color: #CBD5E1; font-size: 14.5px; display: block; margin-top: 3px;">Symbol of an unfulfilled, hesitant reaching out; extending an arm to reconcile without yielding the pride or concessions necessary for peace.</span>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 2: BOARD SOLUTIONS                           */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH11HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;">
-
-  <!-- SECTION A: EXTRACT-BASED QUESTIONS -->
-  <h2 style="color: #FF5722; font-weight: bold; border-bottom: 2px solid #FF5722; padding-bottom: 6px;">Section A: Extract-Based Comprehension Questions (16 Marks &bull; 1 Mark Each)</h2>
-  <p style="margin-bottom: 20px; color: #FFAB91; font-size: 14.5px;">Read the following poetic stanzas by Elizabeth Jennings and answer the questions with analytical precision.</p>
-
-  <!-- EXTRACT 1 -->
-  <div style="background: rgba(255, 87, 34, 0.06); border: 1.5px solid #FF5722; border-radius: 8px; padding: 16px; margin: 16px 0;">
-    <b style="color: #FF5722; font-size: 16px;">Poetic Stanza 1:</b>
-    <p style="font-style: italic; color: #FBE9E7; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;I do not understand this child<br/>
-      Though we have lived together now<br/>
-      In the same house for years. I know<br/>
-      Nothing of him, so try to build<br/>
-      Up a relationship from how<br/>
-      He was when small. Yet have I killed...&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #FF5722; margin: 10px 0 4px 0; font-size: 15.5px;">Question 1.1:</h3>
-      <p><b>Who is the speaker in this poem and whom does he refer to as 'this child'?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> The speaker is an aging father, and he refers to his grown-up, adult son as <i>"this child"</i>.</p>
-
-      <h3 style="color: #FF5722; margin: 14px 0 4px 0; font-size: 15.5px;">Question 1.2:</h3>
-      <p><b>What tragic domestic paradox is exposed in the opening lines?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> Father and son have lived under the same roof for years, yet the father confesses that he knows nothing of his son's inner world.</p>
-
-      <h3 style="color: #FF5722; margin: 14px 0 4px 0; font-size: 15.5px;">Question 1.3:</h3>
-      <p><b>How does the father attempt to reconstruct their fractured relationship?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> He tries to build a connection by relying on memories of how his son behaved and thought when he was small.</p>
-
-      <h3 style="color: #FF5722; margin: 14px 0 4px 0; font-size: 15.5px;">Question 1.4:</h3>
-      <p><b>What self-doubt is hinted at by the phrase 'Yet have I killed'?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> The father painfully questions whether his own parenting, strictness, or mistakes destroyed the mutual love they once shared.</p>
-    </div>
-  </div>
-
-  <!-- EXTRACT 2 -->
-  <div style="background: rgba(255, 87, 34, 0.06); border: 1.5px solid #FF5722; border-radius: 8px; padding: 16px; margin: 24px 0;">
-    <b style="color: #FF5722; font-size: 16px;">Poetic Stanza 2:</b>
-    <p style="font-style: italic; color: #FBE9E7; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;The seed I spent or sown it where<br/>
-      The land is his and none of mine?<br/>
-      We speak like strangers, there’s no sign<br/>
-      Of understanding in the air.<br/>
-      This child is built to my design<br/>
-      Yet what he loves I cannot share.&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #FF5722; margin: 10px 0 4px 0; font-size: 15.5px;">Question 2.1:</h3>
-      <p><b>Explain the agricultural metaphor of the 'seed' and the 'land'.</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> The 'seed' represents the father's genetic heritage and upbringing, while the 'land' represents the son's autonomous mind over which the father holds no control.</p>
-
-      <h3 style="color: #FF5722; margin: 14px 0 4px 0; font-size: 15.5px;">Question 2.2:</h3>
-      <p><b>How do the father and son converse in daily life?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> They speak like complete strangers, with cold formality and zero mutual understanding or emotional warmth.</p>
-
-      <h3 style="color: #FF5722; margin: 14px 0 4px 0; font-size: 15.5px;">Question 2.3:</h3>
-      <p><b>What is meant by 'This child is built to my design'?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> It means the son bears an unmistakable physical and genetic resemblance to the father, sharing his features, build, and likeness.</p>
-
-      <h3 style="color: #FF5722; margin: 14px 0 4px 0; font-size: 15.5px;">Question 2.4:</h3>
-      <p><b>What biological and psychological paradox does the final line highlight?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> Despite their identical physical design, their interests, passions, and cultural values are entirely unshared and incompatible.</p>
-    </div>
-  </div>
-
-  <!-- EXTRACT 3 -->
-  <div style="background: rgba(255, 87, 34, 0.06); border: 1.5px solid #FF5722; border-radius: 8px; padding: 16px; margin: 24px 0;">
-    <b style="color: #FF5722; font-size: 16px;">Poetic Stanza 3:</b>
-    <p style="font-style: italic; color: #FBE9E7; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;Silence surrounds us. I would have<br/>
-      Him prodigal, returning to<br/>
-      His father’s house, because he knew<br/>
-      Than see him make and move into<br/>
-      Another world. I would forgive<br/>
-      Him too, shaping from sorrow a new love.&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #FF5722; margin: 10px 0 4px 0; font-size: 15.5px;">Question 3.1:</h3>
-      <p><b>What oppressive atmosphere envelops the father and son?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> An oppressive, suffocating <b>silence</b> surrounds them, symbolizing an unbridgeable communication breakdown.</p>
-
-      <h3 style="color: #FF5722; margin: 14px 0 4px 0; font-size: 15.5px;">Question 3.2:</h3>
-      <p><b>What biblical allusion is invoked by the word 'prodigal'?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> It alludes to the <b>Parable of the Prodigal Son</b> (Luke 15), where a wasteful son returns destitute to be forgiven by his loving father.</p>
-
-      <h3 style="color: #FF5722; margin: 14px 0 4px 0; font-size: 15.5px;">Question 3.3:</h3>
-      <p><b>What does the father prefer over seeing his son 'make and move into another world'?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> The father would rather have his son fail in life and return home needy and dependent, than see him build an independent world apart from him.</p>
-
-      <h3 style="color: #FF5722; margin: 14px 0 4px 0; font-size: 15.5px;">Question 3.4:</h3>
-      <p><b>What generous transformation is the father willing to make in the final line?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> He is willing to forgive all grievances and transmute his deep paternal sorrow into a renewed bond of love.</p>
-    </div>
-  </div>
-
-  <!-- EXTRACT 4 -->
-  <div style="background: rgba(255, 87, 34, 0.06); border: 1.5px solid #FF5722; border-radius: 8px; padding: 16px; margin: 24px 0;">
-    <b style="color: #FF5722; font-size: 16px;">Poetic Stanza 4:</b>
-    <p style="font-style: italic; color: #FBE9E7; margin: 8px 0 12px 0; line-height: 1.65;">
-      &ldquo;Father and son, we both must live<br/>
-      On the same globe and the same land.<br/>
-      He speaks: I cannot understand<br/>
-      Myself, why anger grows from grief.<br/>
-      We each put out an empty hand,<br/>
-      Longing for something to forgive.&rdquo;
-    </p>
-
-    <div style="margin-top: 14px;">
-      <h3 style="color: #FF5722; margin: 10px 0 4px 0; font-size: 15.5px;">Question 4.1:</h3>
-      <p><b>What inescapable physical reality unites both father and son?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> They are bound by natural law to coexist on the same globe and on the exact same land.</p>
-
-      <h3 style="color: #FF5722; margin: 14px 0 4px 0; font-size: 15.5px;">Question 4.2:</h3>
-      <p><b>Explain the psychological truth: 'why anger grows from grief'.</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> Paternal sorrow and vulnerable grief, unable to find affectionate expression, defensively disguise themselves as bitter, aggressive anger.</p>
-
-      <h3 style="color: #FF5722; margin: 14px 0 4px 0; font-size: 15.5px;">Question 4.3:</h3>
-      <p><b>What does the gesture of putting out an 'empty hand' symbolize?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> It symbolizes a mutual, tentative desire for reconciliation that remains unfulfilled because neither person offers the humble concession needed to heal the rift.</p>
-
-      <h3 style="color: #FF5722; margin: 14px 0 4px 0; font-size: 15.5px;">Question 4.4:</h3>
-      <p><b>What profound mutual longing is expressed in the concluding line?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> Both father and son ache for an excuse or pretext to forgive one another and restore their broken familial bond.</p>
-    </div>
-  </div>
-
-  <!-- SECTION B: SHORT ANSWER QUESTIONS -->
-  <h2 style="color: #FF5722; font-weight: bold; border-bottom: 2px solid #FF5722; padding-bottom: 6px; margin-top: 35px;">Section B: Short Answer Conceptual Questions (36 Marks &bull; 3 Marks Each &bull; 40&ndash;50 Words)</h2>
-
-  <div style="margin-top: 16px;">
-    <h3 style="color: #FF5722; font-size: 16px;">Question 1: What is the central grievance expressed by the father in the opening stanza?</h3>
-    <p><b style="color: #FF5722;">Answer:</b> The father laments that despite living in the same house with his son for years, he knows nothing about his inner life, thoughts, or aspirations. Physical cohabitation has failed to create emotional intimacy, reducing them to strangers sharing a common roof.</p>
-
-    <h3 style="color: #FF5722; font-size: 16px; margin-top: 18px;">Question 2: Why is the father's attempt to rebuild a relationship from childhood memories futile?</h3>
-    <p><b style="color: #FF5722;">Answer:</b> A grown man possesses independent values, adult challenges, and personal worldviews that cannot be nurtured through the lens of toddlerhood. Clinging to memories of an obedient child prevents the father from accepting and engaging with the adult his son has become.</p>
-
-    <h3 style="color: #FF5722; font-size: 16px; margin-top: 18px;">Question 3: Explain the agricultural metaphor: 'The seed I spent or sown it where / The land is his and none of mine?'.</h3>
-    <p><b style="color: #FF5722;">Answer:</b> The father spent his genetic legacy, love, and care (seed) in raising the boy. However, the resulting harvest belongs to the son's independent personality and modern life (the land), an autonomous realm over which the father holds no authority.</p>
-
-    <h3 style="color: #FF5722; font-size: 16px; margin-top: 18px;">Question 4: What is the biological and emotional paradox in 'This child is built to my design / Yet what he loves I cannot share'?</h3>
-    <p><b style="color: #FF5722;">Answer:</b> Physically, the son mirrors the father's genetic appearance and bodily design. Yet emotionally and intellectually, their tastes, passions, and cultural values diverge so completely that they cannot share a single common interest or joy.</p>
-
-    <h3 style="color: #FF5722; font-size: 16px; margin-top: 18px;">Question 5: How does silence act as a destructive force in the relationship between father and son?</h3>
-    <p><b style="color: #FF5722;">Answer:</b> Silence is not merely quietness; it is an active, suffocating wall erected by unexpressed pain and stubborn pride. It prevents meaningful dialogue, allowing misunderstandings to fester and solidifying their emotional estrangement into a permanent barrier.</p>
-
-    <h3 style="color: #FF5722; font-size: 16px; margin-top: 18px;">Question 6: Why does the father wish his son were 'prodigal'?</h3>
-    <p><b style="color: #FF5722;">Answer:</b> Invoking the biblical parable, the father would rather see his son squander his fortune, fail in life, and return home penitent and broken, than watch him flourish independently in another world from which the father is completely excluded.</p>
-
-    <h3 style="color: #FF5722; font-size: 16px; margin-top: 18px;">Question 7: What possessive aspect of parental love is exposed in the father's wish for a prodigal son?</h3>
-    <p><b style="color: #FF5722;">Answer:</b> It reveals that the father craves emotional dependency. He finds it easier to exercise loving paternal forgiveness over a defeated, submissive child than to respect and relate to an equal, self-sufficient adult who does not need him.</p>
-
-    <h3 style="color: #FF5722; font-size: 16px; margin-top: 18px;">Question 8: Explain the psychological insight: 'why anger grows from grief'.</h3>
-    <p><b style="color: #FF5722;">Answer:</b> Vulnerable grief and heartbreak over lost affection are painful to acknowledge. To protect his bruised ego and patriarchal dignity, the father's sorrow instinctively hardens into defensive anger, lashing out at the very person whose love he craves.</p>
-
-    <h3 style="color: #FF5722; font-size: 16px; margin-top: 18px;">Question 9: What does the son reveal when 'He speaks' in the final stanza?</h3>
-    <p><b style="color: #FF5722;">Answer:</b> The son's brief voice reveals that he too feels bewildered, misunderstood, and helpless. The generation gap is not a willful rebellion, but a shared existential tragedy where both parties suffer from an inability to articulate their feelings.</p>
-
-    <h3 style="color: #FF5722; font-size: 16px; margin-top: 18px;">Question 10: What is the significance of the closing image: 'We each put out an empty hand'?</h3>
-    <p><b style="color: #FF5722;">Answer:</b> It symbolizes a hesitant, tragic stalemate. Both father and son reach out desiring an embrace and reconciliation, but their hands remain 'empty' because neither possesses the humility, concessions, or words to bridge their generational pride.</p>
-
-    <h3 style="color: #FF5722; font-size: 16px; margin-top: 18px;">Question 11: What is the meaning of the phrase 'Longing for something to forgive'?</h3>
-    <p><b style="color: #FF5722;">Answer:</b> Both father and son yearn for a pretext or an olive branch that would allow them to let down their defensive armor. They crave mutual forgiveness, desiring to replace bitter estrangement with affectionate reconciliation.</p>
-
-    <h3 style="color: #FF5722; font-size: 16px; margin-top: 18px;">Question 12: How does Elizabeth Jennings achieve emotional restraint in 'Father to Son'?</h3>
-    <p><b style="color: #FF5722;">Answer:</b> As a Movement poet, Jennings avoids melodramatic outbursts. She employs a steady, disciplined metrical structure and understated conversational diction, making the father's quiet, helpless grief all the more poignant and devastating.</p>
-  </div>
-
-  <!-- SECTION C: LONG ANSWER QUESTIONS -->
-  <h2 style="color: #FF5722; font-weight: bold; border-bottom: 2px solid #FF5722; padding-bottom: 6px; margin-top: 35px;">Section C: Long Answer Thematic / Analytical Questions (30 Marks &bull; 6 Marks Each &bull; 120&ndash;150 Words)</h2>
-
-  <div style="margin-top: 16px;">
-    <!-- LA 1 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #FF5722; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #FF5722; font-size: 16.5px; margin: 0 0 8px 0;">Question 13: Discuss the theme of the 'Generation Gap' as portrayed in Elizabeth Jennings' poem 'Father to Son'. How do psychological, cultural, and ideological barriers separate the two generations?</h3>
-      <p><b style="color: #FF5722;">1. Thematic Introduction:</b> In <i>Father to Son</i>, Elizabeth Jennings offers an unflinching exploration of the generation gap, portraying it not as a superficial family quarrel, but as a profound existential tragedy of mutual incomprehension.</p>
-      <p style="margin-top: 8px;"><b style="color: #FF5722;">2. Comprehensive Core Analysis:</b> The generation gap manifests across three major dimensions. Psychologically, the father remains trapped in nostalgic memories of his son's childhood, attempting to enforce patriarchal authority over a man who has outgrown parental tutelage. Ideologically, the son has asserted his autonomy, establishing his own worldview and values (<i>"what he loves I cannot share"</i>). Culturally, the son seeks to <i>"make and move into another world"</i>, embracing modernity, while the father clings to traditional domestic continuity in <i>"his father's house"</i>. Although they cohabit the same physical dwelling and share identical genetic heritage (<i>"built to my design"</i>), their failure to communicate openly creates an impenetrable wall of silence. Neither generation possesses the emotional vocabulary to accept the other's differences without judgment.</p>
-      <p style="margin-top: 8px;"><b style="color: #FF5722;">3. Global Conclusion:</b> Jennings demonstrates that the generation gap is rooted in the tragic paradox of love tangled with pride &mdash; a universal human conflict where parents and children inhabit identical domestic spaces yet remain emotional strangers.</p>
-    </div>
-
-    <!-- LA 2 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #FF5722; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #FF5722; font-size: 16.5px; margin: 0 0 8px 0;">Question 14: Critically analyze the father's invocation of the biblical Parable of the Prodigal Son. What complex psychological motives and possessive impulses underlie this desire?</h3>
-      <p><b style="color: #FF5722;">1. Thematic Introduction:</b> The father's yearning for his son to become a 'prodigal' is the emotional and psychological fulcrum of the poem, revealing the deep ambivalence and possessive nature of parental affection.</p>
-      <p style="margin-top: 8px;"><b style="color: #FF5722;">2. Comprehensive Core Analysis:</b> In biblical scripture (Luke 15), the Prodigal Son returns destitute after squandering his fortune, submitting humbly to his father's benevolent mercy. Jennings' speaker startlingly wishes this exact fate upon his son: <i>"I would have / Him prodigal, returning to / His father’s house... Than see him make and move into / Another world."</i> Superficially, this reflects a generous paternal readiness to forgive (<i>"shaping from sorrow a new love"</i>). However, a deeper psychological reading exposes an agonizing possessiveness. The father cannot bear his son's independent success. A self-reliant, prosperous son does not need his father and can easily abandon him. But a broken, bankrupt prodigal son is forced to seek shelter under the patriarchal roof. The father prefers his son's ruinous dependency over his autonomous flourishing, because only in dependency can the father retain his traditional, cherished role as protector and forgiver.</p>
-      <p style="margin-top: 8px;"><b style="color: #FF5722;">3. Global Conclusion:</b> Jennings masterfully exposes the dark complexity of parental love, showing that the desire to forgive is often intertwined with an egoistic hunger to remain indispensable to one's offspring.</p>
-    </div>
-
-    <!-- LA 3 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #FF5722; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #FF5722; font-size: 16.5px; margin: 0 0 8px 0;">Question 15: Examine the psychological mechanism behind the statement: 'I cannot understand / Myself, why anger grows from grief'. How does wounded affection transmute into hostility?</h3>
-      <p><b style="color: #FF5722;">1. Thematic Introduction:</b> In Stanza 4, the father delivers a remarkably honest piece of psychological introspection, diagnosing the subconscious defense mechanism that converts unexpressed sorrow into defensive hostility.</p>
-      <p style="margin-top: 8px;"><b style="color: #FF5722;">2. Comprehensive Core Analysis:</b> Grief is an intensely vulnerable emotion. To confess grief is to admit defeat, weakness, and an aching need for the other person's affection. For a traditional father socialized into patriarchal dignity, admitting that his son's emotional distance breaks his heart feels humiliating and unbearable. Therefore, the psyche employs a classic defense mechanism: it transforms passive, vulnerable grief into active, protective anger. Anger provides an illusion of control, strength, and righteousness. By acting cold, irritable, or censorious, the father constructs an emotional armor to shield his bruised ego. However, this defensive anger only widens the chasm: the son perceives only hostility and rejection, withdrawing further into defensive silence, which in turn deepens the father's underlying grief.</p>
-      <p style="margin-top: 8px;"><b style="color: #FF5722;">3. Global Conclusion:</b> Jennings brilliantly captures the tragic emotional vicious circle of domestic life, where unacknowledged sadness masquerades as fury, sabotaging the very reconciliation both hearts desperately crave.</p>
-    </div>
-
-    <!-- LA 4 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #FF5722; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #FF5722; font-size: 16.5px; margin: 0 0 8px 0;">Question 16: Analyze the concluding image of the poem: 'We each put out an empty hand, / Longing for something to forgive'. Why does the poem end on a note of poignant, unresolved stalemate?</h3>
-      <p><b style="color: #FF5722;">1. Thematic Introduction:</b> The closing couplet of <i>Father to Son</i> provides an unforgettable visual tableau of mutual yearning trapped in generational paralysis, resisting easy sentimental closure.</p>
-      <p style="margin-top: 8px;"><b style="color: #FF5722;">2. Comprehensive Core Analysis:</b> The gesture of putting out a hand is an ancient, universal symbol of reconciliation, peace, and fraternal embrace. Both father and son make this tentative physical reach. Yet the hands are described as <i>"empty"</i>. The hand is empty because neither generation brings the concrete concession necessary for peace: the father cannot bring an acceptance of the son's adult autonomy, and the son cannot bring the filial submission the father craves. Both hands remain empty of the humble words that could dissolve their pride. Yet, they are both <i>"longing for something to forgive"</i>. This paradoxical phrase reveals that neither bears genuine malice; both are desperately hunting for any small pretext or excuse to forgive each other and restore intimacy.</p>
-      <p style="margin-top: 8px;"><b style="color: #FF5722;">3. Global Conclusion:</b> By concluding on this unresolved, suspended gesture, Jennings captures the tragic reality of human estrangement &mdash; two souls aching to bridge the void, yet immobilized by the very pride that alienates them.</p>
-    </div>
-
-    <!-- LA 5 -->
-    <div style="background: rgba(255,255,255,0.02); border-left: 4px solid #FF5722; padding: 14px 16px; margin-bottom: 22px; border-radius: 4px;">
-      <h3 style="color: #FF5722; font-size: 16.5px; margin: 0 0 8px 0;">Question 17: How does Elizabeth Jennings' poetic technique &mdash; restrained diction, disciplined structure, and subtle metaphors &mdash; amplify the tragic emotional weight of the poem?</h3>
-      <p><b style="color: #FF5722;">1. Thematic Introduction:</b> As a premier poet of 'The Movement', Elizabeth Jennings rejects florid romantic sentimentality in favor of formal discipline, understated conversational language, and precise metaphysical imagery.</p>
-      <p style="margin-top: 8px;"><b style="color: #FF5722;">2. Comprehensive Core Analysis:</b> The poem is constructed in four uniform six-line stanzas with an intricate rhyme scheme and steady iambic rhythm. This strict formal architecture mirrors the father's desperate attempt to maintain emotional self-control amidst internal heartbreak. The language is deceptively simple and colloquial, employing everyday domestic phrasing (<i>"in the same house", "speak like strangers", "an empty hand"</i>). There are no shrieks of melodramatic rage; instead, the tragedy resides in quiet, crushing understatements. Her metaphors are grounded in primal, relatable realms: the agricultural sowing of seed, the physical design of human anatomy, and the suffocating personification of domestic silence. Furthermore, the subtle biblical echo of the Prodigal Son adds archetypal, timeless resonance to a contemporary household tragedy.</p>
-      <p style="margin-top: 8px;"><b style="color: #FF5722;">3. Global Conclusion:</b> Jennings proves that poetic restraint is vastly more powerful than melodrama; the quiet, dignified cadence of the father's confession leaves an indelible ache in the reader's conscience.</p>
-    </div>
-  </div>
-
-  <!-- SECTION D: NCERT OFFICIAL TEXTBOOK EXERCISE SOLUTIONS -->
-  <h2 style="color: #FF5722; font-weight: bold; border-bottom: 2px solid #FF5722; padding-bottom: 6px; margin-top: 35px;">Section D: Complete Official NCERT Textbook Exercise Solutions (Think It Out)</h2>
-
-  <div style="margin-top: 16px;">
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #FF5722; border-radius: 4px;">
-      <p><b>Q1: Does the poem talk of an exclusively personal experience or is it fairly universal?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> Although written in an intimate, first-person confessional voice, the poem depicts a <b>deeply universal human condition</b>. The generational divide, communication breakdown, and emotional estrangement between aging parents and adolescent or adult children are experienced across all cultures, societies, and historical epochs. While parents inevitably long to hold onto their children as obedient extensions of themselves, children naturally seek autonomy and individuality, leading to the universal sorrow of living as strangers under the same domestic roof.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #FF5722; border-radius: 4px;">
-      <p><b>Q2: How is the father’s helplessness brought out in the poem?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> The father's helplessness is poignantly expressed through several striking confessions:
-      <br/>1. <b>Epistemological Ignorance:</b> Despite decades of cohabitation, he admits: <i>"I know nothing of him"</i>.
-      <br/>2. <b>Futility of Memory:</b> His desperate effort to reconstruct a connection based on childhood memories fails completely against the reality of an adult stranger.
-      <br/>3. <b>Biological Paradox:</b> The child is physically built to his genetic design, yet their emotional, cultural, and intellectual worlds have zero shared ground.
-      <br/>4. <b>Psychological Incoherence:</b> He acknowledges his inability to control his own defensive emotions: <i>"I cannot understand myself, why anger grows from grief."</i>
-      <br/>5. <b>The Empty Gesture:</b> Reaching out with an empty hand, aching to forgive, yet paralyzed by pride and an inability to bridge the silence.</p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #FF5722; border-radius: 4px;">
-      <p><b>Q3: Identify the phrases and lines that indicate distance between father and son.</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> The emotional distance is highlighted by the following powerful textual phrases:
-      <br/>&bull; <i>"I do not understand this child"</i>
-      <br/>&bull; <i>"I know nothing of him"</i>
-      <br/>&bull; <i>"The land is his and none of mine"</i>
-      <br/>&bull; <i>"We speak like strangers, there's no sign of understanding in the air"</i>
-      <br/>&bull; <i>"What he loves I cannot share"</i>
-      <br/>&bull; <i>"Silence surrounds us"</i>
-      <br/>&bull; <i>"See him make and move into another world"</i>
-      <br/>&bull; <i>"We each put out an empty hand"</i></p>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.2); padding: 12px 14px; margin: 12px 0; border-left: 3px solid #FF5722; border-radius: 4px;">
-      <p><b>Q4: Does the poem offer any solution to the problem?</b></p>
-      <p><b style="color: #FF5722;">Answer:</b> The poem does not offer a simplistic, neat, or sentimental solution. Instead, it concludes on an unresolved, suspended note of mutual yearning: <i>"We each put out an empty hand, / Longing for something to forgive."</i> However, it subtly hints at the only true path toward reconciliation: <b>humility, mutual forgiveness, and empathetic acceptance</b>. The generation gap can only be healed when both parents and children let go of rigid pride, stop demanding that the other conform to their design, and transmute their sorrow into unconditional love.</p>
-    </div>
-  </div>
-
-</div>
-`;
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 3: INTERACTIVE MCQS                           */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngH11Mcqs = [
-  {
-    "id": "c11-eng-h11-m1",
-    "question": "Who is the poet of the poem 'Father to Son'?",
-    "options": [
-      "A):   Elizabeth Jennings",
-      "B):   Shirley Toulson",
-      "C):   Walt Whitman",
-      "D):   Ted Hughes"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Biographical Fact: 'Father to Son' is a confessional lyric composed by the distinguished British poet Elizabeth Jennings."
+import { ChapterContent } from "../types";
+
+export const c11EngH11: ChapterContent = {
+  "id": "c11-eng-h11",
+  "number": 11,
+  "title": "Father to Son",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 87, 34, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF5722; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF5722; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFCCBC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFCCBC; font-weight: 700; }\n  .hl { color: #FF5722; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF5722; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF5722; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 87, 34, 0.10); border: 1.5px dashed #FF5722; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF5722; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 87, 34, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 87, 34, 0.18); border: 1px solid #FF5722; color: #FFCCBC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 87, 34, 0.2); color: #FFCCBC; }\n  .q-card .q-text, .q-card .sub-q { color: #FF5722 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 87, 34, 0.35) !important; } .q-card .q-title { color: #FF5722 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFCCBC !important; } .q-card .sol-box { border-left-color: #FF5722 !important; } .q-card .ext { background: rgba(255, 87, 34, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Title</td><td>Father to Son</td></tr><tr><td style=\"white-space:nowrap\">Poet</td><td>Elizabeth Jennings (1926–2001)</td></tr><tr><td style=\"white-space:nowrap\">Book</td><td>Hornbill (Poetry)</td></tr><tr><td style=\"white-space:nowrap\">Form</td><td>Dramatic monologue, four stanzas of six lines</td></tr><tr><td style=\"white-space:nowrap\">Speaker</td><td>A father, speaking of his grown-up son</td></tr><tr><td style=\"white-space:nowrap\">Tone</td><td>Sad, helpless and longing</td></tr><tr><td style=\"white-space:nowrap\">Main subject</td><td>The generation gap</td></tr><tr><td style=\"white-space:nowrap\">Central idea</td><td>Love without understanding leads to silence and pain</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Key Ideas at a Glance</div><div class=\"sol-step\"><div class=\"sec\">(a) Form and genre</div><div class=\"rev\">It is a <b>dramatic monologue</b>: one person, the father, speaks his heart. The tone is that of a lament, because he grieves for a lost closeness.</div><div class=\"sec\">(b) Central conflict</div><div class=\"rev\">Father and son live in the <b>same house</b> but are like <b>strangers</b>. Their bodies are near, their minds are far apart.</div><div class=\"sec\">(c) The story behind the poem</div><div class=\"rev\">The father thinks of the <b>Prodigal Son</b> in the Bible, a son who went away, lost everything and came back to be forgiven.</div><div class=\"sec\">(d) The closing picture</div><div class=\"rev\">Each puts out an <b>empty hand</b>, longing for something to forgive. Both want to make peace, but neither knows how.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. About the Poet</div><div class=\"sol-step\"><div class=\"rev\"><b>Elizabeth Jennings</b> (1926–2001) was an English poet. She studied and lived at <b>Oxford</b>. She belonged to a group of poets called <b>The Movement</b>, with Philip Larkin, Kingsley Amis and Thom Gunn. She won the <b>Somerset Maugham Award</b> and was made a CBE.</div><div class=\"rev\">Her poems are known for <b>clear language, regular form and honest feeling</b>. Faith, family, love and loneliness are her usual subjects.</div><div class=\"rev\">Here she takes the voice of a father. She does not blame the father or the son. She lets us feel the pain of both.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. The Meaning of the Title</div><div class=\"sol-step\"><div class=\"rev\">“Father to Son” looks like the heading of a letter or a message. But the father is not really talking to his son. He is talking <b>about</b> him, to himself. What he wants to say never reaches the son. So the title is <b>ironic</b>: it points to a conversation that does not take place.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Explanation, Stanza by Stanza</div><div class=\"sol-step\"><div class=\"sec\">Stanza 1: Near, yet unknown</div><div class=\"rev\"><b>In simple words:</b> The father says that he does not understand this child, though they have lived together in the same house for years. He knows nothing of him. So he tries to build a relationship from how the boy was when he was small. He wonders whether he himself has destroyed something.</div><div class=\"pt\"><b>“This child”:</b> The son is grown up, but to the father he is still a child. This is a part of the problem.</div><div class=\"pt\"><b>“I know / Nothing of him”:</b> The short, plain words show deep sadness.</div><div class=\"pt\"><b>“How / He was when small”:</b> He holds on to the past, because he cannot reach the son of today.</div><div class=\"pt\"><b>“Yet have I killed”:</b> He asks if he is to blame.</div><div class=\"sec\">Stanza 2: Seed and land</div><div class=\"rev\"><b>In simple words:</b> He has sown the seed, that is, given life, love and care. But the land, the son’s mind and life, belongs to the son and not to him. They speak like strangers, and there is no sign of understanding. The son looks like him, but what the son loves he cannot share.</div><div class=\"pt\"><b>The farming image:</b> A farmer sows a seed in his own land. This father finds that the land is not his.</div><div class=\"pt\"><b>“Like strangers”:</b> They talk, but only about outer things.</div><div class=\"pt\"><b>“Built to my design”:</b> The son has the father’s body and features, but not his tastes and ideas.</div><div class=\"sec\">Stanza 3: The wish for a prodigal son</div><div class=\"rev\"><b>In simple words:</b> Silence surrounds them. The father wishes that his son were like the Prodigal Son, who wasted everything and came back to his father’s house. He would rather have that than see his son make a separate world for himself. He would forgive him and build a new love out of sorrow.</div><div class=\"pt\"><b>The Bible story (Luke 15):</b> A son takes his share, wastes it and returns in rags. His father runs to meet him and forgives him.</div><div class=\"pt\"><b>The father’s wish:</b> He would forgive any fault, if only the son would come back to him.</div><div class=\"pt\"><b>A hidden weakness:</b> He wants his son to <b>need</b> him. He finds it hard to accept an independent son.</div><div class=\"sec\">Stanza 4: Empty hands</div><div class=\"rev\"><b>In simple words:</b> Father and son must both live on the same globe and the same land. The son speaks too: he cannot understand himself, or why anger grows from grief. Each puts out an empty hand, longing for something to forgive.</div><div class=\"pt\"><b>“He speaks”:</b> We now learn that the son suffers as well.</div><div class=\"pt\"><b>“Anger grows from grief”:</b> Hurt feelings often come out as anger.</div><div class=\"pt\"><b>“Empty hand”:</b> A hand is put out to make peace, but it has nothing to offer. Pride and silence stand between them.</div><div class=\"pt\"><b>“Longing”:</b> The word gives some hope. Both still want to be reconciled.</div><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 196\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"196\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#FF5722\" text-anchor=\"middle\" font-weight=\"700\">Two hands that do not meet</text><circle cx=\"60\" cy=\"66\" r=\"15\" fill=\"none\" stroke=\"#FFCCBC\" stroke-width=\"2.2\"/><path d=\"M60 81 V128 M60 128 L46 160 M60 128 L74 160\" fill=\"none\" stroke=\"#FFCCBC\" stroke-width=\"2.2\"/><text x=\"60\" y=\"182\" font-size=\"12\" fill=\"#FFCCBC\" text-anchor=\"middle\" font-weight=\"700\">Father</text><circle cx=\"260\" cy=\"66\" r=\"15\" fill=\"none\" stroke=\"#80DEEA\" stroke-width=\"2.2\"/><path d=\"M260 81 V128 M260 128 L246 160 M260 128 L274 160\" fill=\"none\" stroke=\"#80DEEA\" stroke-width=\"2.2\"/><text x=\"260\" y=\"182\" font-size=\"12\" fill=\"#80DEEA\" text-anchor=\"middle\" font-weight=\"700\">Son</text><line x1=\"60\" y1=\"98\" x2=\"122\" y2=\"98\" stroke=\"#FFCCBC\" stroke-width=\"2.2\"/><line x1=\"260\" y1=\"98\" x2=\"198\" y2=\"98\" stroke=\"#80DEEA\" stroke-width=\"2.2\"/><line x1=\"160\" y1=\"44\" x2=\"160\" y2=\"160\" stroke=\"#94A3B8\" stroke-width=\"1.6\" stroke-dasharray=\"4 5\"/><text x=\"160\" y=\"182\" font-size=\"11.5\" fill=\"#CBD5E1\" text-anchor=\"middle\">silence</text></svg></div><div class=\"diagram-caption\">Both want to make peace, but neither finds the words.</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Father and Son Compared</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Father</th><th>Son</th></tr><tr><td style=\"white-space:nowrap\">Past</td><td>Lives in memories</td><td>Has grown out of it</td></tr><tr><td style=\"white-space:nowrap\">Home</td><td>Wants him in his father’s house</td><td>Wants a world of his own</td></tr><tr><td style=\"white-space:nowrap\">Feeling</td><td>Grief, then anger</td><td>Confusion and grief</td></tr><tr><td style=\"white-space:nowrap\">Speech</td><td>Cannot express love</td><td>Cannot express himself</td></tr><tr><td style=\"white-space:nowrap\">Wish</td><td>To forgive</td><td>To be understood</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Themes Explained</div><div class=\"sol-step\"><div class=\"sec\">(i) The generation gap</div><div class=\"rev\">Every age has its own ideas, tastes and dreams. When parents and children do not talk about them, a gap grows between them.</div><div class=\"sec\">(ii) Failure of communication</div><div class=\"rev\">The real villain of the poem is <b>silence</b>. Neither is cruel. They simply cannot say what they feel.</div><div class=\"sec\">(iii) Love and possession</div><div class=\"rev\">The father loves his son, but also wants to keep him. The poem shows that true love must <b>let the child grow</b>.</div><div class=\"sec\">(iv) Grief and anger</div><div class=\"rev\">Anger is often a mask. Under it there is pain. If we see the pain, we can forgive the anger.</div><div class=\"sec\">(v) The need for forgiveness</div><div class=\"rev\" style=\"text-align:left!important\">Both long to forgive. Forgiveness needs the courage to speak first.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Symbols and What They Mean</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Symbol</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">Seed</td><td>Life, love and care given by the father</td></tr><tr><td style=\"white-space:nowrap\">Land</td><td>The son’s mind and life, which are his own</td></tr><tr><td style=\"white-space:nowrap\">Same house</td><td>Outer nearness</td></tr><tr><td style=\"white-space:nowrap\">Silence</td><td>The wall between them</td></tr><tr><td style=\"white-space:nowrap\">Prodigal</td><td>A son who returns and is forgiven</td></tr><tr><td style=\"white-space:nowrap\">Empty hand</td><td>A wish for peace that has not yet come true</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. Poetic Devices</div><div class=\"sol-step\"><div class=\"sec\">Extended metaphor</div><div class=\"rev\"><i>“The seed I spent or sown it where / The land is his”</i>: bringing up a child is spoken of as farming.</div><div class=\"sec\">Biblical allusion</div><div class=\"rev\"><i>“prodigal, returning to / His father’s house”</i> refers to the story of the Prodigal Son in the Bible (Luke 15).</div><div class=\"sec\">Simile</div><div class=\"rev\"><i>“We speak like strangers”</i>: they are compared to people who do not know each other.</div><div class=\"sec\">Paradox</div><div class=\"rev\"><i>“This child is built to my design / Yet what he loves I cannot share”</i>: alike in body, different in mind. <i>“anger grows from grief”</i> is also a truth that seems strange.</div><div class=\"sec\">Personification</div><div class=\"rev\"><i>“Silence surrounds us”</i>: silence acts like a person or an army that shuts them in. The s-sound is repeated too (<b>alliteration</b>).</div><div class=\"sec\">Symbolism</div><div class=\"rev\" style=\"text-align:left!important\"><i>“an empty hand”</i> stands for the wish for peace which has nothing to offer.</div><div class=\"sec\">Enjambment</div><div class=\"rev\">Lines such as <i>“I know / Nothing of him”</i> run on. The break makes us stop at “know” and then feel the blow of “Nothing”.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Structure and Style</div><div class=\"sol-step\"><div class=\"pt\"><b>Form:</b> Four stanzas of six lines each, with a regular pattern of rhyme. The order of the form controls the pain of the feeling.</div><div class=\"pt\"><b>First person:</b> “I” and “we” make it a confession.</div><div class=\"pt\"><b>Simple words:</b> Most words have one or two syllables. Plain words suit true grief.</div><div class=\"pt\"><b>Movement:</b> from “I” (father alone) to “He speaks” (son) to “We each” (both).</div><div class=\"pt\"><b>Open ending:</b> The poem does not say whether they make peace.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Critical Appreciation</div><div class=\"sol-step\"><div class=\"rev\"><b>Universal subject:</b> The poem could be about any family in any country. So readers of all ages feel its truth.</div><div class=\"rev\"><b>Two sides:</b> Most of the poem is the father’s. But by letting the son speak in the last stanza, the poet makes us see that both are hurt.</div><div class=\"rev\"><b>Restraint:</b> There is no shouting or weeping. The quiet tone makes the sorrow deeper.</div><div class=\"rev\"><b>Images:</b> The house, the seed, the land and the hand are common things. With them the poet explains a difficult feeling.</div><div class=\"rev\"><b>Message:</b> Parents should accept that children grow into separate persons. Children should understand their parents’ love. Both must <b>talk, listen and forgive</b>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Key Lines Explained</div><div class=\"sol-step\"><div class=\"sec\">“I do not understand this child”</div><div class=\"rev\">The poem begins directly with its problem. The word “understand” comes back in the last stanza, so the whole poem is about understanding.</div><div class=\"sec\">“We speak like strangers”</div><div class=\"rev\">Talking is not the same as sharing. They use words, but their hearts stay closed.</div><div class=\"sec\">“what he loves I cannot share”</div><div class=\"rev\">The father admits his own limit. He does not say that what the son loves is wrong, only that he cannot share it.</div><div class=\"sec\">“why anger grows from grief”</div><div class=\"rev\">It is one of the wisest lines in the poem. When we are hurt and cannot say so, we become angry.</div><div class=\"sec\">“Longing for something to forgive”</div><div class=\"rev\">They do not even know what the fault is. They only want the distance to end.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 12. Why the Gap Grows and How It May Close</div><div class=\"sol-step\"><div class=\"sec\">Reasons shown in the poem</div><div class=\"pt\">The father still sees a grown man as a child.</div><div class=\"pt\">They live together but do not really talk.</div><div class=\"pt\">Their likes and interests are different.</div><div class=\"pt\">The father wants to keep his son near; the son wants his own world.</div><div class=\"pt\">Both hide their sorrow, and it turns into anger.</div><div class=\"sec\">What the poem suggests</div><div class=\"pt\">Speak before silence becomes a wall.</div><div class=\"pt\">Listen without judging.</div><div class=\"pt\">Accept that a child is a separate person.</div><div class=\"pt\">Forgive first. A hand that brings a kind word is no longer empty.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 13. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">prodigal</td><td>wasteful; a person who leaves home, wastes money and returns sorry</td></tr><tr><td style=\"white-space:nowrap\">generation gap</td><td>difference in ideas between parents and children</td></tr><tr><td style=\"white-space:nowrap\">estrangement</td><td>loss of love and closeness between people</td></tr><tr><td style=\"white-space:nowrap\">design</td><td>plan, pattern; here, looks and features</td></tr><tr><td style=\"white-space:nowrap\">sown</td><td>planted (of seed)</td></tr><tr><td style=\"white-space:nowrap\">globe</td><td>the earth</td></tr><tr><td style=\"white-space:nowrap\">grief</td><td>deep sorrow</td></tr><tr><td style=\"white-space:nowrap\">longing</td><td>a strong wish</td></tr><tr><td style=\"white-space:nowrap\">reconciliation</td><td>becoming friends again</td></tr></table></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c11-eng-h11-ext": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 87, 34, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF5722; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF5722; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFCCBC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFCCBC; font-weight: 700; }\n  .hl { color: #FF5722; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF5722; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF5722; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 87, 34, 0.10); border: 1.5px dashed #FF5722; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF5722; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 87, 34, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 87, 34, 0.18); border: 1px solid #FF5722; color: #FFCCBC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 87, 34, 0.2); color: #FFCCBC; }\n  .q-card .q-text, .q-card .sub-q { color: #FF5722 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 87, 34, 0.35) !important; } .q-card .q-title { color: #FF5722 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFCCBC !important; } .q-card .sol-box { border-left-color: #FF5722 !important; } .q-card .ext { background: rgba(255, 87, 34, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Stanza Extract Questions (1 Mark Each)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 1</div>\n    <div class=\"ext poem\">“I do not understand this child<br>Though we have lived together now<br>In the same house for years. I know<br>Nothing of him, so try to build<br>Up a relationship from how<br>He was when small. Yet have I killed...”</div>\n    <div class=\"sub-q\">Q1 (i): Who is the speaker in this poem and whom does he refer to as ‘this child’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The speaker is a father. He calls his grown-up son ‘this child’.</div></div></div>\n    <div class=\"sub-q\">Q1 (ii): What tragic domestic paradox is exposed in the opening lines?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Father and son have lived in the same house for years, yet the father knows nothing of his son.</div></div></div>\n    <div class=\"sub-q\">Q1 (iii): How does the father attempt to reconstruct their fractured relationship?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He tries to build it from how the son was when he was small.</div></div></div>\n    <div class=\"sub-q\">Q1 (iv): What self-doubt is hinted at by the phrase ‘Yet have I killed’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He wonders if he himself has destroyed their love by his own mistakes.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 2</div>\n    <div class=\"ext poem\">“The seed I spent or sown it where<br>The land is his and none of mine?<br>We speak like strangers, there’s no sign<br>Of understanding in the air.<br>This child is built to my design<br>Yet what he loves I cannot share.”</div>\n    <div class=\"sub-q\">Q2 (i): Explain the agricultural metaphor of the ‘seed’ and the ‘land’.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The ‘seed’ is the life, love and care given by the father. The ‘land’ is the son’s mind and life, over which the father has no control.</div></div></div>\n    <div class=\"sub-q\">Q2 (ii): How do the father and son converse in daily life?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">They speak like strangers, without any understanding.</div></div></div>\n    <div class=\"sub-q\">Q2 (iii): What is meant by ‘This child is built to my design’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">It means that the son resembles his father in looks and body.</div></div></div>\n    <div class=\"sub-q\">Q2 (iv): What biological and psychological paradox does the final line highlight?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The son is like his father in body, but his likes and interests are quite different.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 3</div>\n    <div class=\"ext poem\">“Silence surrounds us. I would have<br>Him prodigal, returning to<br>His father’s house, because he knew<br>Than see him make and move into<br>Another world. I would forgive<br>Him too, shaping from sorrow a new love.”</div>\n    <div class=\"sub-q\">Q3 (i): What oppressive atmosphere envelops the father and son?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">Silence surrounds them.</div></div></div>\n    <div class=\"sub-q\">Q3 (ii): What biblical allusion is invoked by the word ‘prodigal’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It refers to the story of the Prodigal Son in the Bible. He wasted his wealth and came back, and his father forgave him.</div></div></div>\n    <div class=\"sub-q\">Q3 (iii): What does the father prefer over seeing his son ‘make and move into another world’?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He would prefer his son to fail and return home, as the Prodigal Son did.</div></div></div>\n    <div class=\"sub-q\">Q3 (iv): What generous transformation is the father willing to make in the final line?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">He is willing to forgive him and build a new love out of sorrow.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Extract 4</div>\n    <div class=\"ext poem\">“Father and son, we both must live<br>On the same globe and the same land.<br>He speaks: I cannot understand<br>Myself, why anger grows from grief.<br>We each put out an empty hand,<br>Longing for something to forgive.”</div>\n    <div class=\"sub-q\">Q4 (i): What inescapable physical reality unites both father and son?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">They must both live on the same globe and the same land.</div></div></div>\n    <div class=\"sub-q\">Q4 (ii): Explain the psychological truth: ‘why anger grows from grief’.</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">When sorrow cannot be expressed, it often comes out as anger.</div></div></div>\n    <div class=\"sub-q\">Q4 (iii): What does the gesture of putting out an ‘empty hand’ symbolise?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">It stands for a wish to make peace which brings nothing with it, because neither can give up his pride.</div></div></div>\n    <div class=\"sub-q\">Q4 (iv): What profound mutual longing is expressed in the concluding line?</div><div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">Both long for something to forgive, so that they can be close again.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h11-short": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 87, 34, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF5722; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF5722; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFCCBC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFCCBC; font-weight: 700; }\n  .hl { color: #FF5722; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF5722; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF5722; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 87, 34, 0.10); border: 1.5px dashed #FF5722; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF5722; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 87, 34, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 87, 34, 0.18); border: 1px solid #FF5722; color: #FFCCBC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 87, 34, 0.2); color: #FFCCBC; }\n  .q-card .q-text, .q-card .sub-q { color: #FF5722 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 87, 34, 0.35) !important; } .q-card .q-title { color: #FF5722 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFCCBC !important; } .q-card .sol-box { border-left-color: #FF5722 !important; } .q-card .ext { background: rgba(255, 87, 34, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Short Answer Questions (3 Marks, 40–50 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">What is the central grievance expressed by the father in the opening stanza?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The father’s grievance is that he <b>does not understand his son</b>. They have lived in the same house for years, but he knows nothing of him. He does not know his thoughts, wishes or feelings. They are near in body, but far apart in heart.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Why is the father’s attempt to rebuild a relationship from childhood memories futile?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">He tries to build the relationship from how his son was when he was <b>small</b>. But the son is now a grown man with his own ideas and interests. Memories of the past cannot help him to understand the present. So his attempt fails.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Explain the agricultural metaphor: ‘The seed I spent or sown it where / The land is his and none of mine?’.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The “<b>seed</b>” is the life, love and training that the father gave to his son. The “<b>land</b>” is the son’s own mind and life. The father sowed the seed, but the land belongs to the son. He has no control over what the son has become.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">What is the biological and emotional paradox in ‘This child is built to my design / Yet what he loves I cannot share’?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The son looks like his father, as if he were <b>built to his design</b>. So they are alike in body. But the son’s likes, dreams and ideas are quite different, and the father <b>cannot share</b> them. They are the same outside and strangers inside.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">How does silence act as a destructive force in the relationship between father and son?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Silence works like a <b>wall</b> between father and son. They do not speak of what hurts them, and so misunderstandings grow. Because neither speaks first, the distance becomes greater day by day. Silence thus slowly kills the love and closeness that once existed between them.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q6.</div>\n    <div class=\"q-text\">Why does the father wish his son were ‘prodigal’?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">In the Bible, the Prodigal Son wasted everything, came back to his father’s house and was <b>forgiven</b>. The father wishes his son would return to him in the same way. He would rather have this than see him live in a separate world.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q7.</div>\n    <div class=\"q-text\">What possessive aspect of parental love is exposed in the father’s wish for a prodigal son?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The wish shows that the father wants his son to <b>depend on him</b>. A son who has failed will need his father, but an independent son will not. So his love is mixed with a desire to possess. He finds it hard to accept his son as an equal.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q8.</div>\n    <div class=\"q-text\">Explain the psychological insight: ‘why anger grows from grief’.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The father and son are deeply <b>sad</b> about the loss of their closeness. But they cannot express this sorrow. Feelings that are kept inside turn into <b>anger</b>. So they become angry with the very person they love. The line shows how hurt people often behave.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q9.</div>\n    <div class=\"q-text\">What does the son reveal when ‘He speaks’ in the final stanza?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">When he speaks, the son says that he <b>cannot understand himself</b> or why anger grows from grief. It shows that he too is sad and confused. The distance is not only the father’s sorrow. Both of them suffer, and both are helpless.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q10.</div>\n    <div class=\"q-text\">What is the significance of the closing image: ‘We each put out an empty hand’?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Each puts out a hand because he wants to <b>make peace</b>. But the hand is “empty”, because it brings no words, no apology and no step towards the other. The image shows both their love and their helplessness. They are near to reconciliation but cannot reach it.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q11.</div>\n    <div class=\"q-text\">What is the meaning of the phrase ‘Longing for something to forgive’?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">Both father and son want an <b>excuse to forgive</b> each other and be close again. There is no big crime to forgive, only distance and silence. They long for some reason to end their quarrel. The phrase shows that love is still alive in both.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q12.</div>\n    <div class=\"q-text\">How does Elizabeth Jennings achieve emotional restraint in ‘Father to Son’?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The poet uses <b>simple, quiet words</b> and a regular form. The father does not shout, weep or blame. He says plainly that he knows nothing of his son and that they speak like strangers. This calm tone makes his sorrow deeper and more real.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h11-long": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 87, 34, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF5722; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF5722; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFCCBC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFCCBC; font-weight: 700; }\n  .hl { color: #FF5722; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF5722; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF5722; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 87, 34, 0.10); border: 1.5px dashed #FF5722; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF5722; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 87, 34, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 87, 34, 0.18); border: 1px solid #FF5722; color: #FFCCBC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 87, 34, 0.2); color: #FFCCBC; }\n  .q-card .q-text, .q-card .sub-q { color: #FF5722 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 87, 34, 0.35) !important; } .q-card .q-title { color: #FF5722 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFCCBC !important; } .q-card .sol-box { border-left-color: #FF5722 !important; } .q-card .ext { background: rgba(255, 87, 34, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Long Answer Questions (6 Marks, 120–150 Words)</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Discuss the theme of the ‘Generation Gap’ as portrayed in Elizabeth Jennings’ poem ‘Father to Son’. How do psychological, cultural, and ideological barriers separate the two generations?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> <i>Father to Son</i> deals with the generation gap, the distance between parents and their grown-up children.</div><div class=\"pt\"><b>Lack of understanding:</b> They have lived in the same house for years, but the father knows nothing of his son. He still thinks of him as he was when small.</div><div class=\"pt\"><b>Different interests:</b> The son is built to the father’s design, yet “what he loves I cannot share”. Their ideas and tastes do not meet.</div><div class=\"pt\"><b>Lack of communication:</b> They speak like strangers, and silence surrounds them. Neither says what he feels.</div><div class=\"pt\"><b>Different wishes:</b> The father wants the son to return to his house. The son wants to make a world of his own.</div><div class=\"pt\"><b>Pride:</b> Each puts out an empty hand, but nobody takes the first step.</div><div class=\"rev\"><b>Conclusion:</b> The gap comes not from hatred but from love that cannot speak. It can be closed only by talking, listening and accepting each other’s differences.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">Critically analyse the father’s invocation of the biblical Parable of the Prodigal Son. What complex psychological motives and possessive impulses underlie this desire?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> In the third stanza the father wishes that his son were like the Prodigal Son of the Bible.</div><div class=\"pt\"><b>The story:</b> A young man took his share of the property and wasted it. He came back poor and sorry. His father welcomed and forgave him.</div><div class=\"pt\"><b>The loving motive:</b> The father is ready to forgive any fault. He wants to shape a new love from sorrow. He only wants his son back.</div><div class=\"pt\"><b>The selfish motive:</b> He would rather see his son fail and return than succeed in a separate world. A prodigal son would need him, but an independent son does not.</div><div class=\"pt\"><b>The hidden fear:</b> He is afraid of becoming useless and unwanted.</div><div class=\"rev\"><b>Conclusion:</b> The wish shows that a parent’s love is not simple. It is generous and possessive at the same time. The poet does not condemn the father. She helps us to understand his loneliness.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Examine the psychological mechanism behind the statement: ‘I cannot understand / Myself, why anger grows from grief’. How does wounded affection transmute into hostility?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\"><b>Introduction:</b> The line explains how love that is hurt can turn into anger.</div><div class=\"pt\"><b>Grief:</b> Father and son are sad because they have lost their old closeness. Each wants the love of the other.</div><div class=\"pt\"><b>Hidden sorrow:</b> It is not easy to say, “I am hurt” or “I need you”. Pride makes them hide their pain.</div><div class=\"pt\"><b>Anger:</b> Pain that is kept inside comes out as harsh words, coldness or silence. Anger seems strong, while sorrow seems weak. So anger hides the sorrow.</div><div class=\"pt\"><b>Vicious circle:</b> One person’s anger hurts the other, and the other also becomes angry. The distance grows, and so does the grief.</div><div class=\"pt\"><b>Not understanding oneself:</b> The speaker himself is surprised at this change.</div><div class=\"rev\"><b>Conclusion:</b> The line is full of truth about human nature. If people saw the sorrow behind each other’s anger, they would forgive more easily.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">Analyse the concluding image of the poem: ‘We each put out an empty hand, / Longing for something to forgive’. Why does the poem end on a note of poignant, unresolved stalemate?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> The poem ends with a touching picture: “We each put out an empty hand, longing for something to forgive.”</div><div class=\"pt\"><b>The hand:</b> To put out a hand is a sign of friendship and peace. Both father and son do it. So both want to be close again.</div><div class=\"pt\"><b>“Empty”:</b> The hands have nothing to give. Neither brings an apology, a kind word or acceptance of the other. Pride and silence hold them back.</div><div class=\"pt\"><b>“Longing”:</b> The word shows a strong wish. Their love is not dead.</div><div class=\"pt\"><b>“Something to forgive”:</b> There is no great crime between them. They only want an excuse to end the distance.</div><div class=\"rev\"><b>Conclusion:</b> The poem ends without a solution, because in real life such problems are not solved easily. Yet the stretched hands give a little hope. If one of them speaks, the gap may be closed.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q5.</div>\n    <div class=\"q-text\">How does Elizabeth Jennings’ poetic technique — restrained diction, disciplined structure, and subtle metaphors — amplify the tragic emotional weight of the poem?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\"><b>Introduction:</b> Elizabeth Jennings was a poet of The Movement, who believed in clear words and control. Her technique makes the sadness of the poem stronger.</div><div class=\"pt\"><b>Simple words:</b> She uses everyday language, such as “I know nothing of him” and “We speak like strangers”. It sounds like a real father talking.</div><div class=\"pt\"><b>Regular form:</b> There are four stanzas of six lines with a regular rhyme. The order of the poem shows how hard the father tries to control his feelings.</div><div class=\"pt\"><b>Images:</b> The seed and the land, the same house, the silence and the empty hand are simple pictures with deep meaning.</div><div class=\"pt\"><b>Allusion:</b> The story of the Prodigal Son makes the problem seem old and universal.</div><div class=\"rev\"><b>Conclusion:</b> There is no loud complaint anywhere. Because the father speaks so quietly, we feel his pain more deeply and remember it longer.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-h11-ncert": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(255, 87, 34, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FF5722; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FF5722; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFCCBC; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFCCBC; font-weight: 700; }\n  .hl { color: #FF5722; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FF5722; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FF5722; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(255, 87, 34, 0.10); border: 1.5px dashed #FF5722; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FF5722; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(255, 87, 34, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(255, 87, 34, 0.18); border: 1px solid #FF5722; color: #FFCCBC; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(255, 87, 34, 0.2); color: #FFCCBC; }\n  .q-card .q-text, .q-card .sub-q { color: #FF5722 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(255, 87, 34, 0.35) !important; } .q-card .q-title { color: #FF5722 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFCCBC !important; } .q-card .sol-box { border-left-color: #FF5722 !important; } .q-card .ext { background: rgba(255, 87, 34, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Think It Out</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q1.</div>\n    <div class=\"q-text\">Does the poem talk of an exclusively personal experience or is it fairly universal?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The poem is written in the first person, as if it were a personal experience. But its subject is <b>fairly universal</b>. In every country and age, parents and grown-up children may stop understanding each other. Many readers will find their own families in this poem.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q2.</div>\n    <div class=\"q-text\">How is the father’s helplessness brought out in the poem?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">The father’s helplessness is brought out in these ways:</div><div class=\"pt\">He confesses that he does not understand his son and knows nothing of him.</div><div class=\"pt\">He tries to build a relationship on old memories, but it does not work.</div><div class=\"pt\">They speak like strangers, and he cannot share what his son loves.</div><div class=\"pt\">He can only wish that his son would return like the Prodigal Son.</div><div class=\"pt\">He cannot understand why anger grows from grief.</div><div class=\"pt\">He puts out a hand, but it is empty.</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q3.</div>\n    <div class=\"q-text\">Identify the phrases and lines that indicate distance between father and son.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\" style=\"text-align:left!important\">These phrases and lines show the distance between them:</div><div class=\"pt\">“I do not understand this child”</div><div class=\"pt\">“I know / Nothing of him”</div><div class=\"pt\">“The land is his and none of mine”</div><div class=\"pt\">“We speak like strangers, there’s no sign / Of understanding in the air”</div><div class=\"pt\">“what he loves I cannot share”</div><div class=\"pt\">“Silence surrounds us”</div><div class=\"pt\">“We each put out an empty hand”</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Q4.</div>\n    <div class=\"q-text\">Does the poem offer any solution to the problem?</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"rev\">The poem does not offer a direct solution. It ends with both putting out an empty hand, longing for something to forgive. But it <b>suggests</b> one. Father and son both want to make peace. If they give up their pride, speak openly, accept each other and forgive, the distance can end.</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c11-eng-h11-m2",
-    "question": "From whose perspective is the poem 'Father to Son' written?",
-    "options": [
-      "A):   A rebellious teenage son",
-      "B):   An aging, grieving father",
-      "C):   A neutral family counselor",
-      "D):   A concerned, grieving mother"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Poetic Persona: The poem is a dramatic monologue articulated in the first person by an aging, alienated father."
-  },
-  {
-    "id": "c11-eng-h11-m3",
-    "question": "How long have the father and son lived together according to the opening stanza?",
-    "options": [
-      "A):   For a few brief summer weeks",
-      "B):   Only during the winter holidays",
-      "C):   In the same house for years",
-      "D):   They have never lived in the same city"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Textual Fact: The father laments: 'Though we have lived together now / In the same house for years. I know / Nothing of him'."
-  },
-  {
-    "id": "c11-eng-h11-m4",
-    "question": "How do the father and son converse according to the second stanza?",
-    "options": [
-      "A):   Through passionate daily arguments about politics",
-      "B):   With humorous jokes and laughter",
-      "C):   Through handwritten letters and telegrams",
-      "D):   Like strangers, with no sign of understanding in the air"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Textual Truth: Stanza 2 states: 'We speak like strangers, there’s no sign / Of understanding in the air'."
-  },
-  {
-    "id": "c11-eng-h11-m5",
-    "question": "What physical resemblance does the father acknowledge in Stanza 2?",
-    "options": [
-      "A):   The child is built to the father's design",
-      "B):   The son has completely different eye and hair colors",
-      "C):   The son resembles his maternal grandfather exclusively",
-      "D):   There is no physical resemblance whatsoever between them"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Genetic Irony: The father observes: 'This child is built to my design / Yet what he loves I cannot share'."
-  },
-  {
-    "id": "c11-eng-h11-m6",
-    "question": "Which biblical character is invoked by the father in the third stanza?",
-    "options": [
-      "A):   The Good Samaritan",
-      "B):   The Prodigal Son",
-      "C):   King Solomon",
-      "D):   The Apostle Peter"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Biblical Allusion: The father confesses: 'I would have / Him prodigal, returning to / His father’s house'."
-  },
-  {
-    "id": "c11-eng-h11-m7",
-    "question": "What atmosphere actively surrounds the father and son in their domestic home?",
-    "options": [
-      "A):   Joyful domestic celebration",
-      "B):   Constant loud music and television noise",
-      "C):   Oppressive and heavy silence",
-      "D):   Scholarly academic debate"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Textual Personification: Stanza 3 opens with the stark declaration: 'Silence surrounds us'."
-  },
-  {
-    "id": "c11-eng-h11-m8",
-    "question": "What visual gesture concludes the poem in the final couplet?",
-    "options": [
-      "A):   A tight and tearful embrace",
-      "B):   A formal handshake across a wooden table",
-      "C):   Turning their backs in absolute disgust",
-      "D):   Each putting out an empty hand, longing for something to forgive"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Concluding Tableau: The poem ends: 'We each put out an empty hand, / Longing for something to forgive.'"
-  },
-  {
-    "id": "c11-eng-h11-m9",
-    "question": "Explain the metaphor: 'The seed I spent or sown it where / The land is his and none of mine?'.",
-    "options": [
-      "A):   The father invested genetic heritage, love, and care, but the son's autonomous mind belongs solely to himself",
-      "B):   The father lost a legal property dispute concerning ancestral wheat farmland in court",
-      "C):   The son refused to work as a commercial farmer and moved to an industrial factory",
-      "D):   The family agricultural crops failed because of a prolonged regional drought"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Metaphorical Meaning: The father nurtured the child ('seed'), but the child's adult personality ('land') is an independent territory the father cannot control."
-  },
-  {
-    "id": "c11-eng-h11-m10",
-    "question": "Why does the father attempt to reconstruct their relationship from 'how he was when small'?",
-    "options": [
-      "A):   The son lost his memories due to a childhood concussion",
-      "B):   He possesses a photographic album detailing the son's infant milestones",
-      "C):   He is unable to comprehend the adult his son has become, seeking refuge in the lost era when the son was obedient and dependent",
-      "D):   The father was away on military service during the son's teenage years"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Psychological Insight: Baffled by his son's adult world, the father retreats to nostalgic memories of the boy's childhood when intimacy was natural and simple."
-  },
-  {
-    "id": "c11-eng-h11-m11",
-    "question": "Why would the father prefer his son to be 'prodigal' rather than see him 'make and move into another world'?",
-    "options": [
-      "A):   A prodigal son returns bankrupt and dependent on paternal mercy, whereas an independent son has outgrown the father completely",
-      "B):   The father enjoys hosting expensive banquets for neighborhood relatives",
-      "C):   The father wants to sell the family estate to international investors",
-      "D):   The son promised to pay back all educational expenses with interest"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Possessive Paternal Love: The father craves his son's dependency; he would rather forgive a broken, needy son than be excluded from a self-reliant son's life."
-  },
-  {
-    "id": "c11-eng-h11-m12",
-    "question": "What psychological truth is articulated in the line 'why anger grows from grief'?",
-    "options": [
-      "A):   Grief causes children to rebel against university examinations",
-      "B):   Grief always leads to permanent physical amnesia in elderly parents",
-      "C):   Anger is a medical symptom caused by low blood glucose levels",
-      "D):   Vulnerable sorrow and heartbreak over lost affection defensively transform into bitter, protective anger"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Emotional Defense Mechanism: Because admitting heartbreak makes the father feel vulnerable, his sorrow defensively metastasizes into combative anger."
-  },
-  {
-    "id": "c11-eng-h11-m13",
-    "question": "Why is the hand described as 'empty' in the final line of the poem?",
-    "options": [
-      "A):   Both individuals have donated all their personal belongings to charitable trusts",
-      "B):   Neither father nor son brings the humble words or concessions necessary to dissolve their pride and achieve peace",
-      "C):   They are searching for physical coins dropped on the carpet",
-      "D):   They refuse to shake hands due to contagious viral illness"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Symbolic Resonance: The 'empty hand' represents an outstretched gesture of longing that brings no actual concession or compromise to heal the rift."
-  },
-  {
-    "id": "c11-eng-h11-m14",
-    "question": "What poetic group was Elizabeth Jennings famously associated with in post-war Britain?",
-    "options": [
-      "A):   The Romantics",
-      "B):   The Pre-Raphaelite Brotherhood",
-      "C):   The Movement",
-      "D):   The Beat Generation"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Literary History: Elizabeth Jennings was a prominent member of 'The Movement', known for formal discipline, lucidity, and understated emotion."
-  },
-  {
-    "id": "c11-eng-h11-m15",
-    "question": "What biological paradox lies at the heart of the father's frustration?",
-    "options": [
-      "A):   The son has outlived all his biological cousins",
-      "B):   The son shares his father's physical design and genetic likeness, yet shares none of his emotional or cultural passions",
-      "C):   The father forgot the date of his son's birth",
-      "D):   The son is taller than both of his parents combined"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Biological vs Spiritual Disconnect: The son is physically built to the father's design, yet culturally and emotionally they dwell in mutually alien worlds."
-  },
-  {
-    "id": "c11-eng-h11-m16",
-    "question": "What does the phrase 'Longing for something to forgive' reveal about the mutual feelings of father and son?",
-    "options": [
-      "A):   They are searching for a lost will hidden in the study room",
-      "B):   They are planning to file formal civil lawsuits against each other in court",
-      "C):   They want to completely disown all biological ties and emigrate abroad",
-      "D):   Deep down, both ache for a pretext or reason to let down their pride and reconcile with each other"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Mutual Longing: Beneath their defensive silence, both father and son crave an excuse to forgive and restore their broken familial connection."
-  },
-  {
-    "id": "c11-eng-h11-m17",
-    "question": "Why does the father experience intense anguish over his son's independence?",
-    "options": [
-      "A):   The father wanted the son to join the royal navy",
-      "B):   He fears that the son will ruin the family business empire",
-      "C):   The son refuses to take over the family mortgage payments",
-      "D):   He equates his son's healthy adult autonomy with a total personal rejection of his fatherhood"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Psychological Tragedy: The father struggles to distinguish between healthy individuation and emotional abandonment, viewing the son's autonomy as a rejection."
-  },
-  {
-    "id": "c11-eng-h11-m18",
-    "question": "How does the poem present the generation gap as a reciprocal, two-way tragedy?",
-    "options": [
-      "A):   The poem exclusively condemns the son as an ungrateful and cruel rebel",
-      "B):   The poem exclusively portrays the father as a tyrannical and abusive dictator",
-      "C):   The brief inclusion of the son's voice ('He speaks: I cannot understand') shows that both generations suffer from the same painful barrier",
-      "D):   The poem attributes the family breakdown entirely to government economic inflation"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Reciprocal Pain: When the son speaks ('He speaks: I cannot understand'), it reveals that both father and son are equally baffled, hurt, and paralyzed."
-  },
-  {
-    "id": "c11-eng-h11-m19",
-    "question": "What does the line 'Father and son, we both must live / On the same globe and the same land' suggest about their relationship?",
-    "options": [
-      "A):   They are destined to remain legal tenants on a rented agricultural farm",
-      "B):   They are irrevocably tethered by natural kinship to share the world, making their emotional estrangement even more tragic",
-      "C):   They have signed a treaty to divide their real estate evenly",
-      "D):   They are forced by municipal zoning laws to share an apartment"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Tragic Irony: They are inescapably bound by blood and physical geography to share the same earth, yet light-years apart in emotional intimacy."
-  },
-  {
-    "id": "c11-eng-h11-m20",
-    "question": "Why does Elizabeth Jennings leave the ending of the poem open and unresolved?",
-    "options": [
-      "A):   Because true reconciliation requires ongoing vulnerability, and life rarely offers neat, sentimental Hollywood endings to complex familial divides",
-      "B):   Because the poet passed away before completing the fifth stanza",
-      "C):   Because the publisher imposed an arbitrary 24-line word limit on the poem",
-      "D):   Because the father decided to disinherit the son in the final line"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Artistic Realism: Jennings avoids easy sentimental cliches; the open ending honors the real-life complexity of family estrangement, suspended between pain and hope."
-  }
-];
+  "introduction": "Father to Son",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c11-eng-h11-mcq-1",
+      "question": "<div style='text-align: justify;'>Who is the poet of the poem ‘Father to Son’?</div>",
+      "options": [
+        "A):   Shirley Toulson",
+        "B):   Walt Whitman",
+        "C):   Ted Hughes",
+        "D):   Elizabeth Jennings"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The poem is by the English poet Elizabeth Jennings.</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-2",
+      "question": "<div style='text-align: justify;'>From whose perspective is the poem ‘Father to Son’ written?</div>",
+      "options": [
+        "A):   A sad father",
+        "B):   An angry teenage son",
+        "C):   A family adviser",
+        "D):   A worried mother"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The speaker is a father who grieves over the distance between him and his son.</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-3",
+      "question": "<div style='text-align: justify;'>How long have the father and son lived together according to the opening stanza?</div>",
+      "options": [
+        "A):   In the same house for years",
+        "B):   For a few summer weeks",
+        "C):   Only in the winter holidays",
+        "D):   They have never lived in one city"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>They have lived together ‘in the same house for years’.</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-4",
+      "question": "<div style='text-align: justify;'>How do the father and son converse according to the second stanza?</div>",
+      "options": [
+        "A):   Like strangers, without understanding",
+        "B):   With bitter daily quarrels about politics",
+        "C):   With many jokes and much laughter",
+        "D):   Through letters and telegrams"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘We speak like strangers, there’s no sign / Of understanding in the air.’</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-5",
+      "question": "<div style='text-align: justify;'>What physical resemblance does the father acknowledge in Stanza 2?</div>",
+      "options": [
+        "A):   The son has quite different eyes and hair",
+        "B):   The son looks like his grandfather",
+        "C):   The son is built to his design",
+        "D):   There is no likeness between them"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘This child is built to my design.’</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-6",
+      "question": "<div style='text-align: justify;'>Which biblical character is invoked by the father in the third stanza?</div>",
+      "options": [
+        "A):   The Good Samaritan",
+        "B):   King Solomon",
+        "C):   The Prodigal Son",
+        "D):   The Apostle Peter"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The father wishes that his son were prodigal and came back home.</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-7",
+      "question": "<div style='text-align: justify;'>What atmosphere actively surrounds the father and son in their domestic home?</div>",
+      "options": [
+        "A):   Joyful celebration",
+        "B):   Silence",
+        "C):   Loud music and television",
+        "D):   Learned debate"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Silence surrounds us.’</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-8",
+      "question": "<div style='text-align: justify;'>What visual gesture concludes the poem in the final couplet?</div>",
+      "options": [
+        "A):   They embrace with tears in their eyes",
+        "B):   Each puts out an empty hand",
+        "C):   They shake hands across a table",
+        "D):   They turn away in disgust"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘We each put out an empty hand, / Longing for something to forgive.’</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-9",
+      "question": "<div style='text-align: justify;'>Explain the metaphor: ‘The seed I spent or sown it where / The land is his and none of mine?’.</div>",
+      "options": [
+        "A):   He lost a case about the family’s farmland",
+        "B):   The son would not become a farmer",
+        "C):   The crops failed because of a drought",
+        "D):   He gave life and care, but the son’s mind is his own"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The seed is the father’s care. The land is the son’s own life and mind.</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-10",
+      "question": "<div style='text-align: justify;'>Why does the father attempt to reconstruct their relationship from ‘how he was when small’?</div>",
+      "options": [
+        "A):   The son has lost his memory after an injury",
+        "B):   He has an album of the son’s pictures",
+        "C):   He cannot understand the grown-up son",
+        "D):   He was away when the son was growing up"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He goes back to the past because he cannot reach the son of today.</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-11",
+      "question": "<div style='text-align: justify;'>Why would the father prefer his son to be ‘prodigal’ rather than see him ‘make and move into another world’?</div>",
+      "options": [
+        "A):   He enjoys giving dinners to his relatives",
+        "B):   He wants to sell the family’s property",
+        "C):   The son has promised to repay his fees",
+        "D):   A prodigal son would come back and need him"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>An independent son does not need his father.</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-12",
+      "question": "<div style='text-align: justify;'>What psychological truth is articulated in the line ‘why anger grows from grief’?</div>",
+      "options": [
+        "A):   Hidden sorrow turns into anger",
+        "B):   Grief makes children fail in their examinations",
+        "C):   Grief always makes old people lose memory",
+        "D):   Anger is caused by low sugar in the blood"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Hurt feelings often come out as anger.</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-13",
+      "question": "<div style='text-align: justify;'>Why is the hand described as ‘empty’ in the final line of the poem?</div>",
+      "options": [
+        "A):   Both have given everything to charity",
+        "B):   Neither brings any words of peace",
+        "C):   They are looking for coins on the carpet",
+        "D):   They do not shake hands because of an illness"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>They want peace, but pride and silence hold them back.</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-14",
+      "question": "<div style='text-align: justify;'>What poetic group was Elizabeth Jennings famously associated with in post-war Britain?</div>",
+      "options": [
+        "A):   The Romantics",
+        "B):   The Pre-Raphaelites",
+        "C):   The Beat Generation",
+        "D):   The Movement"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Philip Larkin and Kingsley Amis also belonged to The Movement.</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-15",
+      "question": "<div style='text-align: justify;'>What biological paradox lies at the heart of the father’s frustration?</div>",
+      "options": [
+        "A):   The son has outlived all his cousins",
+        "B):   The son is like him in body but not in interests",
+        "C):   He has forgotten the son’s birthday",
+        "D):   The son is taller than both his parents"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Built to my design / Yet what he loves I cannot share.’</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-16",
+      "question": "<div style='text-align: justify;'>What does the phrase ‘Longing for something to forgive’ reveal about the mutual feelings of father and son?</div>",
+      "options": [
+        "A):   They are searching for a lost will",
+        "B):   They are going to a court of law",
+        "C):   Both want a reason to make peace",
+        "D):   They want to leave the country"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Under their silence both still love each other.</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-17",
+      "question": "<div style='text-align: justify;'>Why does the father experience intense anguish over his son’s independence?</div>",
+      "options": [
+        "A):   He takes it as a rejection of himself",
+        "B):   He wanted his son to join the navy",
+        "C):   He fears for the family business",
+        "D):   The son does not pay the house loan"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He finds it hard to accept that his son no longer needs him.</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-18",
+      "question": "<div style='text-align: justify;'>How does the poem present the generation gap as a reciprocal, two-way tragedy?</div>",
+      "options": [
+        "A):   It calls the son cruel and ungrateful",
+        "B):   It shows the father as a cruel master",
+        "C):   The son also speaks and shows his pain",
+        "D):   It blames high prices for the problem"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>When ‘he speaks’, we see that both are confused and hurt.</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-19",
+      "question": "<div style='text-align: justify;'>What does the line ‘Father and son, we both must live / On the same globe and the same land’ suggest about their relationship?</div>",
+      "options": [
+        "A):   They must live as tenants on one farm",
+        "B):   They have divided their property equally",
+        "C):   The law forces them to share a house",
+        "D):   They belong together, so their distance is sadder"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>They share one world and one land, yet they are like strangers.</div>"
+    },
+    {
+      "id": "c11-eng-h11-mcq-20",
+      "question": "<div style='text-align: justify;'>Why does Elizabeth Jennings leave the ending of the poem open and unresolved?</div>",
+      "options": [
+        "A):   The poet died before finishing the poem",
+        "B):   Such problems are not solved easily in real life",
+        "C):   The publisher did not allow more lines",
+        "D):   The father drove the son out of his house"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The open ending is true to life and leaves a little hope.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c11-eng-h11-ext",
+      "name": "Extracts",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h11-short",
+      "name": "Short Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h11-long",
+      "name": "Long Qs",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-h11-ncert",
+      "name": "NCERT",
+      "questions": []
+    }
+  ],
+  "examples": []
+};
