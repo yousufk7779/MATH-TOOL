@@ -2082,19 +2082,7 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c12-eng-v6": () => require("./content/c12-eng-v6").c12EngV6,
   "c12-eng-w1": () => require("./content/c12-eng-w1").c12EngW1,
   "c12-eng-w2": () => require("./content/c12-eng-w2").c12EngW2,
-  "c12-eng-w3": () => {
-    const mod = require("./content/c12-eng-w3");
-    return {
-      id: "c12-eng-w3",
-      number: 3,
-      title: "Formal & Business Letter Writing",
-      htmlOverview: mod.c12EngW3HtmlOverview,
-      htmlExercises: { "ex-c12-eng": mod.c12EngW3HtmlSolutions },
-      mcqs: mod.c12EngW3Mcqs,
-      exercises: [{ id: "ex-c12-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c12-eng-w3": () => require("./content/c12-eng-w3").c12EngW3,
   "c12-eng-w4": () => {
     const mod = require("./content/c12-eng-w4");
     return {

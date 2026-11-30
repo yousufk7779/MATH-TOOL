@@ -1,672 +1,286 @@
-// Class 12 English - Writing Module 3: Formal & Business Letter Writing
-// Theme Color: #11998E
-// Gold Standard Reference Standard & Full Board Exemplars Suite
+import { ChapterContent } from "../types";
 
-export const c12EngW3HtmlOverview = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.75; color: #E2E8F0; max-width: 950px; margin: 0 auto; padding: 12px; font-size: 15.5px;">
-
-  <!-- Quick Blueprint & Marking Scheme Card -->
-  <div style="background: rgba(15, 23, 42, 0.92); border: 1.5px solid #11998E; border-radius: 12px; padding: 20px; margin-bottom: 25px; box-shadow: 0 4px 22px rgba(17, 153, 142, 0.15);">
-    <h2 class="text-center" style="color: #11998E; font-size: 20px; font-weight: 800; margin: 0 0 6px 0; display: flex; align-items: center; justify-content: center; gap: 8px;">
-      <span>✉️</span> Formal &amp; Business Letter Writing &mdash; Master Exam Blueprint
-    </h2>
-    <p class="text-center" style="color: #38EF7D; margin: 0 0 16px 0; font-size: 14.5px; font-weight: 500;">
-      Long Writing Skills Hub &bull; Section B &bull; 5 Marks Complete Board Strategy
-    </p>
-
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; font-size: 14px; color: #CBD5E1;">
-      <div style="background: rgba(17, 153, 142, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #11998E;">
-        <b style="color: #11998E; font-size: 15px;">Total Marks: 5 Marks</b><br/>
-        Format: 1M | Content: 2M | Expression: 2M
-      </div>
-      <div style="background: rgba(17, 153, 142, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #11998E;">
-        <b style="color: #11998E; font-size: 15px;">Word Limit: 120&ndash;150 Words</b><br/>
-        Strict adherence; 3 balanced paragraphs
-      </div>
-      <div style="background: rgba(17, 153, 142, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #11998E;">
-        <b style="color: #11998E; font-size: 15px;">Modern Full Block Format</b><br/>
-        100% Left Aligned; zero margin indentation
-      </div>
-      <div style="background: rgba(17, 153, 142, 0.08); padding: 12px; border-radius: 8px; border-left: 4px solid #11998E;">
-        <b style="color: #11998E; font-size: 15px;">Zero Trailing Punctuation</b><br/>
-        No commas after address lines, date, or sign-off
-      </div>
-    </div>
-  </div>
-
-  <!-- Section 1: Modern Full Block Format Architecture -->
-  <h2 style="color: #11998E; font-size: 20px; font-weight: 800; border-bottom: 2px solid #11998E; padding-bottom: 6px; margin: 30px 0 16px 0;">
-    1. Modern Full Block Format Architecture
-  </h2>
-  <p>
-    In contemporary board examinations (CBSE/JKBOSE), formal correspondence adheres strictly to the <b>Full Block Format</b>. Every single element &mdash; from sender&rsquo;s coordinates to the closing signature &mdash; originates flush against the <b>LEFT margin</b>. The older practice of indenting paragraphs or placing dates and signatures on the right-hand side is obsolete and penalised.
-  </p>
-
-  <div style="background: #111B27; border: 1.5px solid #11998E; border-radius: 10px; padding: 18px; font-family: 'Courier New', Courier, monospace; font-size: 13.5px; line-height: 1.65; margin: 18px 0; box-shadow: 0 4px 18px rgba(0,0,0,0.35);">
-    <b style="color: #38EF7D;">Sender&rsquo;s Address</b> (2&ndash;3 lines; never include sender&rsquo;s personal name; no commas at line ends)<br/>
-    <i>[Leave 1 blank line space]</i><br/>
-    <b style="color: #38EF7D;">Date</b> (Alphanumeric format: <i>15th October 2026</i> or <i>October 15, 2026</i>; NEVER 15/10/26)<br/>
-    <i>[Leave 1 blank line space]</i><br/>
-    <b style="color: #38EF7D;">Receiver&rsquo;s Official Designation &amp; Office Address:</b><br/>
-    The Editor / The Municipal Commissioner / The Sales Manager<br/>
-    The Times of India / Municipal Corporation / M/s ABC Enterprises<br/>
-    New Delhi &ndash; 110001<br/>
-    <i>[Leave 1 blank line space]</i><br/>
-    <b style="color: #38EF7D;">Subject:</b> [Concise, underlined or bold, Title Case, max 6&ndash;8 words summarizing purpose]<br/>
-    <i>[Leave 1 blank line space]</i><br/>
-    <b style="color: #38EF7D;">Salutation:</b> Sir / Madam (or Dear Sir / Dear Madam)<br/>
-    <i>[Leave 1 blank line space]</i><br/>
-    <b style="color: #38EF7D;">Body of the Letter (Structured in 3 Well-Defined Paragraphs):</b><br/>
-    &bull; <i>Paragraph 1 (Introduction &amp; Context):</i> State the purpose of writing directly.<br/>
-    &bull; <i>Paragraph 2 (Analytical Core &amp; Specific Details):</i> Explain causes, impacts, dates, invoice numbers, or factual evidence.<br/>
-    &bull; <i>Paragraph 3 (Remediation, Constructive Appeal &amp; Closing):</i> Suggest solutions, specify deadlines, request swift administrative action.<br/>
-    <i>[Leave 1 blank line space]</i><br/>
-    <b style="color: #38EF7D;">Complimentary Close:</b> Yours faithfully (or Yours sincerely)<br/>
-    <b style="color: #38EF7D;">Sender&rsquo;s Signature</b> (Sd/-)<br/>
-    <b style="color: #38EF7D;">Full Name in Capital Letters:</b> (RAHUL SHARMA)<br/>
-    <b style="color: #38EF7D;">Official Designation in Parenthesis:</b> (Secretary / Concerned Citizen)
-  </div>
-
-  <!-- Section 2: The Golden Rules of Editorial Letters -->
-  <h2 style="color: #11998E; font-size: 20px; font-weight: 800; border-bottom: 2px solid #11998E; padding-bottom: 6px; margin: 35px 0 16px 0;">
-    2. The Golden Rules of Editorial Letters
-  </h2>
-  <p>
-    Letters to the Editor are the most frequent question in board exams. A common fatal error committed by students is requesting the Editor to personally repair damaged roads, clear stagnant garbage, or arrest criminals. <b>The Editor is a journalist, not an executive civic officer.</b> Your letter requests the Editor to <i>broadcast your grievance</i> in their esteemed publication to awaken public conscience and mobilize the concerned governmental bodies.
-  </p>
-
-  <div style="display: flex; flex-direction: column; gap: 14px; margin: 18px 0;">
-    <div style="background: rgba(17, 153, 142, 0.08); border-left: 4px solid #11998E; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #11998E; font-size: 16px;">(i) High-Scoring Standard Opening Formula:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">
-        <i>&ldquo;Through the esteemed columns of your widely circulated daily, I wish to draw the urgent attention of the concerned civic authorities and the general public towards the alarming rise in [Issue Name] in our locality.&rdquo;</i>
-      </p>
-    </div>
-
-    <div style="background: rgba(17, 153, 142, 0.08); border-left: 4px solid #11998E; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #11998E; font-size: 16px;">(ii) High-Scoring Standard Concluding Formula:</b>
-      <p style="margin: 6px 0 0 0; color: #FFFFFF;">
-        <i>&ldquo;I earnestly hope that my voice finds adequate resonance in your prestigious columns, compelling the municipal authorities to awaken from their bureaucratic slumber and implement swift, decisive remedial measures.&rdquo;</i>
-      </p>
-    </div>
-  </div>
-
-  <!-- Section 3: Business Letters Masterclass -->
-  <h2 style="color: #11998E; font-size: 20px; font-weight: 800; border-bottom: 2px solid #11998E; padding-bottom: 6px; margin: 35px 0 16px 0;">
-    3. Business Letters: Inquiries, Orders &amp; Complaints Toolkit
-  </h2>
-
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 18px 0;">
-    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(17, 153, 142, 0.3); border-radius: 8px; padding: 14px;">
-      <h4 style="color: #11998E; margin: 0 0 6px 0; font-size: 16px;">Letters of Inquiry</h4>
-      <p style="font-size: 13.5px; color: #CBD5E1; margin: 0;">
-        Seeking detailed commercial or academic information. Must specify: course/product of interest, duration, fee structure, institutional discounts, faculty credentials, batch timings, and request for prospectus or catalog.
-      </p>
-    </div>
-    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(17, 153, 142, 0.3); border-radius: 8px; padding: 14px;">
-      <h4 style="color: #11998E; margin: 0 0 6px 0; font-size: 16px;">Letters Placing Orders</h4>
-      <p style="font-size: 13.5px; color: #CBD5E1; margin: 0;">
-        Placing bulk orders for books, sports gear, or lab equipment. <b>Always present items in a neat tabular grid</b> (S.No. | Item Description | Brand/Spec | Quantity). State agreed discount (e.g. 15%), packaging standards, delivery deadline, and payment terms.
-      </p>
-    </div>
-    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(17, 153, 142, 0.3); border-radius: 8px; padding: 14px;">
-      <h4 style="color: #11998E; margin: 0 0 6px 0; font-size: 16px;">Letters of Complaint</h4>
-      <p style="font-size: 13.5px; color: #CBD5E1; margin: 0;">
-        Complaining about defective goods or abysmal service. Cite Cash Memo/Invoice No., date of purchase, warranty coverage, precise malfunction encountered, and demand immediate repair, replacement, or full refund within a specific timeframe.
-      </p>
-    </div>
-    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(17, 153, 142, 0.3); border-radius: 8px; padding: 14px;">
-      <h4 style="color: #11998E; margin: 0 0 6px 0; font-size: 16px;">Official Representations</h4>
-      <p style="font-size: 13.5px; color: #CBD5E1; margin: 0;">
-        Addressed to institutional heads, Municipal Commissioners, or Police Chiefs. Maintain formal, respectful administrative decorum, emphasize public safety or student welfare, and propose feasible administrative solutions.
-      </p>
-    </div>
-  </div>
-
-  <!-- Section 4: Critical Pitfalls Box -->
-  <div style="background: rgba(255, 82, 82, 0.08); border-left: 4px solid #FF5252; padding: 16px; border-radius: 6px; margin: 30px 0;">
-    <h3 style="color: #FF5252; margin: 0 0 8px 0; font-size: 17px; font-weight: bold;">⚠️ Critical Board Exam Pitfalls to Avoid:</h3>
-    <ul style="margin: 0; padding-left: 20px; color: #FFFFFF; font-size: 14.5px; line-height: 1.7;">
-      <li><b>Adding Punctuation at End of Lines:</b> Never put commas after sender&rsquo;s address lines or date (e.g., <i>&ldquo;12, Mall Road,&rdquo;</i> &rarr; WRONG). In modern block format, lines end cleanly without punctuation.</li>
-      <li><b>Writing &lsquo;Yours lovingly&rsquo; or &lsquo;Yours sincerely&rsquo; carelessly:</b> For letters to unknown editors and business entities, use <i>&lsquo;Yours faithfully&rsquo;</i>. Note that &lsquo;Yours&rsquo; has NO apostrophe (<i>&ldquo;Your&rsquo;s&rdquo;</i> is grammatically wrong).</li>
-      <li><b>Missing Alphanumeric Date:</b> Never write dates as <i>15/10/26</i> or <i>15-10-2026</i>. Always write <i>15th October 2026</i> or <i>October 15, 2026</i>.</li>
-      <li><b>Mixing Formats:</b> Do not write sender&rsquo;s address on the left and date on the right. Keep 100% of the elements strictly left-aligned.</li>
-    </ul>
-  </div>
-
-</div>
-`;
-
-export const c12EngW3HtmlSolutions = `
-<style>
-  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {
-    text-align: justify !important;
-  }
-  h1, h2, h3, h4, h5, h6 { text-align: left; }
-  .text-center { text-align: center !important; }
-  .text-left { text-align: left !important; }
-</style>
-
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.75; color: #E2E8F0; max-width: 950px; margin: 0 auto; padding: 12px; font-size: 15.5px;">
-
-  <div style="background: rgba(17, 153, 142, 0.06); border: 1.5px solid #11998E; border-radius: 12px; padding: 18px; margin-bottom: 25px; text-align: center;">
-    <h2 style="color: #11998E; margin: 0 0 6px 0; font-size: 20px; font-weight: bold;">📚 High-Scoring Board Exemplars &amp; Model Solutions</h2>
-    <p style="color: #38EF7D; margin: 0; font-size: 14.5px;">8 Exhaustive Board Solved Exemplars (Editorial, Complaints, Orders, Inquiries &amp; Official) + Practice Bank</p>
-  </div>
-
-  <!-- EXEMPLAR 1: EDITORIAL (RECKLESS DRIVING) -->
-  <div style="margin: 24px 0;">
-    <h3 style="color: #11998E; margin-bottom: 8px;">Exemplar 1: Letter to the Editor &mdash; Menace of Reckless Hill Driving &amp; Road Accidents</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Rohit/Radhika, residing at 12-B, Mall Road, Shimla. You are deeply alarmed by the rampant menace of reckless driving, underage motorists, and frequent accidents on congested hill roads. Write a letter to the Editor of &lsquo;The Tribune&rsquo; in 120&ndash;150 words highlighting the crisis and proposing actionable solutions.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #11998E; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      12-B, Mall Road<br/>
-      Shimla &ndash; 171001<br/><br/>
-      14th October 2026<br/><br/>
-      The Editor<br/>
-      The Tribune<br/>
-      Chandigarh &ndash; 160001<br/><br/>
-      <b>Subject:</b> Menace of Reckless Driving and Spiking Road Fatalities in Shimla<br/><br/>
-      Sir<br/><br/>
-      Through the esteemed columns of your widely circulated daily, I wish to voice grave concern regarding the perilous surge in reckless driving, speeding tourist vehicles, and unlicensed teenage motorists across our hill highways.<br/><br/>
-      The narrow, serpentine topography of Shimla&rsquo;s mountain roads is ill-equipped to sustain reckless over-speeding. Blind hairpin curves on the Cart Road and Circular Road have virtually transformed into fatal accident traps. Tourist buses routinely overtake on treacherous turns, while adolescent bikers indulge in dangerous stunts without helmets. The absence of strict vehicular speed checks and inadequate traffic police presence at vulnerable bends severely aggravate the tragedy.<br/><br/>
-      To avert further loss of precious lives, the traffic administration must deploy automated speed-sensing cameras, mandate speed governors on commercial passenger vehicles, and enforce stringent penal action on underage driving. I earnestly hope this appeal awakens the authorities to restore sanity on our roads.<br/><br/>
-      Yours faithfully<br/>
-      Sd/-<br/>
-      <b>(ROHIT VERMA)</b><br/>
-      Concerned Resident
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 2: EDITORIAL (STUDENT MENTAL HEALTH) -->
-  <div style="margin: 24px 0;">
-    <h3 style="color: #11998E; margin-bottom: 8px;">Exemplar 2: Letter to the Editor &mdash; Acute Mental Health Pressures &amp; Exam Anxiety</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Aanya/Aarav, residing at 45, Civil Lines, Srinagar. With competitive coaching and board exam pressures escalating, adolescent stress and depression are rising alarmingly. Write a letter to the Editor of &lsquo;The Kashmir Times&rsquo; in 120&ndash;150 words urging educational institutions and parents to prioritize mental wellness.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #11998E; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      45, Civil Lines<br/>
-      Srinagar &ndash; 190001<br/><br/>
-      22nd October 2026<br/><br/>
-      The Editor<br/>
-      The Kashmir Times<br/>
-      Srinagar &ndash; 190001<br/><br/>
-      <b>Subject:</b> Urgent Need to Address Acute Academic Stress and Adolescent Burnout<br/><br/>
-      Sir<br/><br/>
-      Through the prestigious columns of your esteemed newspaper, I wish to highlight the distressing crisis of severe examination anxiety, academic burnout, and psychological distress confronting senior secondary students today.<br/><br/>
-      The hyper-competitive rat race for medical and engineering entrance exams, compounded by unrealistically high parental expectations, has turned adolescent lives into high-pressure furnaces. Students routinely endure 14-hour study grinds, resulting in chronic sleep deprivation, anxiety disorders, and clinical depression. Tragedy strikes when marks become the sole barometer of human self-worth, pushing vulnerable young minds toward tragic extremes.<br/><br/>
-      Schools must institutionalize full-time psychiatric counseling, organize de-stressing yoga sessions, and cultivate holistic vocational options beyond conventional rote fields. Furthermore, parents must embrace empathetic dialogue rather than toxic comparison. I hope your platform inspires a compassionate overhaul of our educational expectations.<br/><br/>
-      Yours faithfully<br/>
-      Sd/-<br/>
-      <b>(AANYA SEN)</b><br/>
-      Youth Rights Advocate
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 3: EDITORIAL (CYBERCRIME & DIGITAL LITERACY) -->
-  <div style="margin: 24px 0;">
-    <h3 style="color: #11998E; margin-bottom: 8px;">Exemplar 3: Letter to the Editor &mdash; Rampant Phishing Scams &amp; Cyber Literacy</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Kunal/Kavita of 18, Preet Vihar, Delhi. Cyber fraudsters are increasingly duping elderly citizens through fake banking OTPs and fraudulent links. Write a letter to the Editor of &lsquo;The Indian Express&rsquo; in 120&ndash;150 words demanding aggressive cyber awareness drives.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #11998E; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      18, Preet Vihar<br/>
-      New Delhi &ndash; 110092<br/><br/>
-      5th November 2026<br/><br/>
-      The Editor<br/>
-      The Indian Express<br/>
-      New Delhi &ndash; 110002<br/><br/>
-      <b>Subject:</b> Rampant Cyber Fraud and Urgent Need for Digital Literacy among Seniors<br/><br/>
-      Sir<br/><br/>
-      Through the esteemed columns of your widely respected daily, I seek to draw the urgent attention of the Ministry of Electronics &amp; IT and the Reserve Bank of India towards the predatory proliferation of cyber financial frauds targeting senior citizens.<br/><br/>
-      As digital banking and UPI transactions become ubiquitous, sophisticated phishing syndicates are ruthlessly exploiting non-tech-savvy elderly citizens. Fraudulent calls masquerading as bank KYC verifications, fraudulent lottery messages, and screen-sharing app scams have wiped out the lifelong savings of countless vulnerable retirees. Victims face immense psychological trauma alongside administrative hurdles in recovering stolen funds.<br/><br/>
-      Commercial banks must launch dedicated bi-lingual fraud-awareness campaigns, establish single-window cyber complaint redressal desks, and implement multi-factor biometric authentications. Community centers should also organize grassroots digital literacy workshops for seniors. I urge the authorities to treat this digital menace with utmost urgency.<br/><br/>
-      Yours faithfully<br/>
-      Sd/-<br/>
-      <b>(KUNAL VERMA)</b>
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 4: BUSINESS COMPLAINT -->
-  <div style="margin: 24px 0;">
-    <h3 style="color: #11998E; margin-bottom: 8px;">Exemplar 4: Business Complaint &mdash; Defective Split Air Conditioners in School Computer Lab</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Rajesh Kumar, Estate Officer, Delhi Public School, Jammu. You recently purchased four 2-Ton Inverter Split Air Conditioners from M/s Cool Breeze Electronics, Jammu. Within two weeks, two units started leaking water and making screeching noises. Write a letter of complaint in 120&ndash;150 words demanding immediate replacement.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #11998E; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      Delhi Public School, Canal Road<br/>
-      Jammu &ndash; 180001<br/><br/>
-      18th August 2026<br/><br/>
-      The Sales Manager<br/>
-      M/s Cool Breeze Electronics<br/>
-      Residency Road, Jammu &ndash; 180001<br/><br/>
-      <b>Subject:</b> Complaint Regarding Malfunctioning Split AC Units (Invoice No. CB/2026/894)<br/><br/>
-      Sir<br/><br/>
-      We purchased four &lsquo;Voltas 2-Ton 5-Star Inverter Split ACs&rsquo; from your showroom vide Cash Memo/Invoice No. CB/2026/894 dated 2nd August 2026 for our senior computer laboratory. I regret to inform you that two of the four units have developed severe operational defects within a fortnight of installation.<br/><br/>
-      Unit No. 2 emits an intolerable screeching compressor sound, while Unit No. 4 suffers from continuous water leakage inside the lab, damaging the wooden flooring and posing a hazardous short-circuit risk to computer server terminals. Despite two telephonic complaints to your service desk on 12th and 14th August, no technician has visited our premises.<br/><br/>
-      Since the products are well within the 2-year comprehensive manufacturer warranty period, we request you to immediately replace the two defective units or dispatch senior technical engineers within 48 hours, failing which we shall be constrained to approach the District Consumer Redressal Commission.<br/><br/>
-      Yours faithfully<br/>
-      Sd/-<br/>
-      <b>(RAJESH KUMAR)</b><br/>
-      Estate Officer
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 5: PLACING AN ORDER -->
-  <div style="margin: 24px 0;">
-    <h3 style="color: #11998E; margin-bottom: 8px;">Exemplar 5: Business Order &mdash; Bulk Sports Equipment for Inter-School Meet</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Amit Sen, Sports Secretary of Springdales Public School, Dehradun. Write a formal letter in 120&ndash;150 words to M/s Pioneer Sports Corporation, Meerut, placing a bulk order for athletic and games equipment for the upcoming Inter-School Sports Tournament.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #11998E; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      Springdales Public School, Rajpur Road<br/>
-      Dehradun &ndash; 248001<br/><br/>
-      1st September 2026<br/><br/>
-      The Sales Director<br/>
-      M/s Pioneer Sports Corporation<br/>
-      Suraj Kund Sports Complex, Meerut &ndash; 250001<br/><br/>
-      <b>Subject:</b> Bulk Purchase Order for Sports and Athletic Equipment<br/><br/>
-      Sir<br/><br/>
-      We refer to your quotation letter No. PSC/QUOT/2026/112 dated 24th August 2026 approving a 15% institutional discount on all athletic merchandise. We are pleased to place an order for the supply of the following sports items for our upcoming Inter-School Sports Meet:<br/><br/>
-
-      <div style="overflow-x: auto; margin: 8px 0;">
-        <table style="width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; background: rgba(0,0,0,0.4);">
-          <tr style="border-bottom: 1px solid #11998E; color: #11998E;">
-            <th style="padding: 6px;">S.No.</th><th style="padding: 6px;">Item Description</th><th style="padding: 6px;">Brand / Specification</th><th style="padding: 6px;">Quantity</th>
-          </tr>
-          <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-            <td style="padding: 6px;">1.</td><td style="padding: 6px;">English Willow Cricket Bats</td><td style="padding: 6px;">SS Ton (Size Full)</td><td style="padding: 6px;">12 Nos.</td>
-          </tr>
-          <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-            <td style="padding: 6px;">2.</td><td style="padding: 6px;">Red Leather Cricket Balls</td><td style="padding: 6px;">Kookaburra Turf Match</td><td style="padding: 6px;">4 Dozen</td>
-          </tr>
-          <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-            <td style="padding: 6px;">3.</td><td style="padding: 6px;">Tournament Footballs</td><td style="padding: 6px;">Nivia Storm FIFA Approved</td><td style="padding: 6px;">15 Nos.</td>
-          </tr>
-          <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-            <td style="padding: 6px;">4.</td><td style="padding: 6px;">Badminton Rackets &amp; Shuttles</td><td style="padding: 6px;">Yonex Nanoray / Mavis 350</td><td style="padding: 6px;">10 Pairs / 6 Boxes</td>
-          </tr>
-          <tr>
-            <td style="padding: 6px;">5.</td><td style="padding: 6px;">Volleyballs &amp; Tournament Nets</td><td style="padding: 6px;">Cosco Super Volley</td><td style="padding: 6px;">8 Nos. / 4 Nets</td>
-          </tr>
-        </table>
-      </div><br/>
-      All goods must be genuine, sealed in original factory packaging, and delivered to our campus no later than 20th September 2026. Any item showing manufacturing defects or transit damage will be returned at your cost. Payment will be released via RTGS within 7 days of delivery and physical audit.<br/><br/>
-      Yours faithfully<br/>
-      Sd/-<br/>
-      <b>(AMIT SEN)</b><br/>
-      Sports Secretary
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 6: LETTER OF INQUIRY -->
-  <div style="margin: 24px 0;">
-    <h3 style="color: #11998E; margin-bottom: 8px;">Exemplar 6: Letter of Inquiry &mdash; Artificial Intelligence &amp; Data Science Diploma</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Meera/Manish of 24, Gandhi Nagar, Jammu. You completed Class XII and wish to join a professional diploma course in Artificial Intelligence and Data Science at Apex Tech Institute, Gurugram. Write a letter of inquiry in 120&ndash;150 words asking for details.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #11998E; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      24, Gandhi Nagar<br/>
-      Jammu &ndash; 180004<br/><br/>
-      10th June 2026<br/><br/>
-      The Admissions Director<br/>
-      Apex Institute of Advanced Technology<br/>
-      Cyber City, Sector 29, Gurugram &ndash; 122001<br/><br/>
-      <b>Subject:</b> Inquiry Regarding Diploma Course in Artificial Intelligence &amp; Data Science<br/><br/>
-      Sir<br/><br/>
-      I have recently qualified the Senior School Certificate Examination (CBSE Class XII) in the Science stream with 94% aggregate marks in Mathematics and Computer Science. I came across your prestigious advertisement in &lsquo;The Times of India&rsquo; regarding the upcoming autumn batch of the &lsquo;Advanced Professional Diploma in AI &amp; Data Science&rsquo;.<br/><br/>
-      I am keenly interested in enrolling in this cutting-edge program. Kindly furnish comprehensive information regarding the following coordinates:<br/>
-      1. Complete curriculum syllabus, hands-on Python/TensorFlow practical lab hours, and project internships.<br/>
-      2. Total course duration, lecture batch timings, and weekday versus weekend options.<br/>
-      3. Total fee structure, installment facilities, and merit-based scholarship criteria for senior secondary toppers.<br/>
-      4. Campus placement track record and recruiter partnerships with leading tech MNCs.<br/>
-      5. On-campus residential hostel and dining facilities for outstation students.<br/><br/>
-      Please dispatch the institutional prospectus and admission form to the above postal address or email them to <i>meera.sharma2026@gmail.com</i> at your earliest convenience.<br/><br/>
-      Yours faithfully<br/>
-      Sd/-<br/>
-      <b>(MEERA SHARMA)</b>
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 7: OFFICIAL LETTER TO CIVIC AUTHORITY -->
-  <div style="margin: 24px 0;">
-    <h3 style="color: #11998E; margin-bottom: 8px;">Exemplar 7: Official Letter &mdash; Waterlogging &amp; Dengue Outbreak to Municipal Commissioner</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Sunita Kapoor, General Secretary, Residents&rsquo; Welfare Association (RWA), Block C, Janakpuri, New Delhi. Write an official letter in 120&ndash;150 words to the Municipal Commissioner complaining about severe waterlogging, choked drains, and the resulting mosquito-borne dengue epidemic in your locality.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #11998E; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      Residents&rsquo; Welfare Association, Block-C<br/>
-      Janakpuri, New Delhi &ndash; 110058<br/><br/>
-      28th August 2026<br/><br/>
-      The Municipal Commissioner<br/>
-      Municipal Corporation of Delhi (MCD)<br/>
-      Civic Centre, Minto Road, New Delhi &ndash; 110002<br/><br/>
-      <b>Subject:</b> Urgent Intervention Required: Severe Waterlogging and Dengue Outbreak in Block-C, Janakpuri<br/><br/>
-      Respected Sir<br/><br/>
-      On behalf of the 1,500 families residing in Block-C, Janakpuri, I write to register deep distress regarding the catastrophic sanitary conditions arising from choked drainage lines and chronic waterlogging following recent monsoon downpours.<br/><br/>
-      Due to decades-old, silt-choked drainage conduits that were never desilted prior to the monsoons, knee-deep stagnant water has engulfed our main access roads for over ten days. The contaminated sludge has turned the entire residential zone into a fertile breeding ground for Aedes mosquitoes. Over thirty verified dengue and malaria cases have already been admitted to local hospitals, with elderly residents and young children being the worst sufferers.<br/><br/>
-      Despite repeated representations to the local Ward Sanitary Inspector, no corrective action has been initiated. We urgently appeal to your office to deploy industrial dewatering pumps, conduct immediate desilting of arterial drains, and dispatch anti-larval fogging teams to avert an unmanageable public health catastrophe.<br/><br/>
-      Yours faithfully<br/>
-      Sd/-<br/>
-      <b>(SUNITA KAPOOR)</b><br/>
-      General Secretary, RWA Janakpuri
-    </div>
-  </div>
-
-  <!-- EXEMPLAR 8: OFFICIAL FIRE SAFETY AUDIT -->
-  <div style="margin: 24px 0;">
-    <h3 style="color: #11998E; margin-bottom: 8px;">Exemplar 8: Official Request &mdash; School Fire Safety Audit &amp; Evacuation Drill</h3>
-    <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 10px;">
-      <b>Question:</b> You are Dr. P.K. Nanda, Principal, Greenfield Public School, Chandigarh. Write a formal letter in 120&ndash;150 words to the Chief Fire Officer, Chandigarh Fire Services, requesting a comprehensive campus fire-safety audit and a live evacuation mock drill for students and staff.
-    </p>
-    <div style="background: #111B27; border: 1.5px solid #11998E; border-radius: 8px; padding: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.35); font-size: 14px; color: #FFFFFF; line-height: 1.65;">
-      Greenfield Public School, Sector 21<br/>
-      Chandigarh &ndash; 160022<br/><br/>
-      12th November 2026<br/><br/>
-      The Chief Fire Officer<br/>
-      Chandigarh Fire &amp; Emergency Services Headquarters<br/>
-      Sector 17, Chandigarh &ndash; 160017<br/><br/>
-      <b>Subject:</b> Request for Campus Fire Safety Inspection and Disaster Evacuation Mock Drill<br/><br/>
-      Respected Sir<br/><br/>
-      Greenfield Public School accommodates over 2,200 students and 150 staff members across its four multi-storey academic blocks, chemistry laboratories, and indoor sports stadium. In accordance with National Disaster Management Authority (NDMA) safety guidelines, our institution prioritizes proactive preparedness against fire hazards.<br/><br/>
-      We have recently upgraded our campus fire infrastructure with automated sprinkler networks, dry-powder fire extinguishers, and illuminated emergency exit signage. We earnestly request your department to depute an expert team of fire safety inspectors to conduct a comprehensive structural audit of our campus equipment and grant the official Fire Safety Clearance Certificate.<br/><br/>
-      Furthermore, we request you to conduct a live simulated fire-evacuation drill and hands-on firefighting demonstration for our senior students during the upcoming National Fire Safety Week. Your practical guidance will empower our school community with life-saving crisis response skills.<br/><br/>
-      Yours faithfully<br/>
-      Sd/-<br/>
-      <b>(DR. P.K. NANDA)</b><br/>
-      Principal
-    </div>
-  </div>
-
-  <!-- PART B: BOARD PRACTICE BANK -->
-  <h2 style="color: #11998E; font-weight: bold; border-bottom: 2px solid #11998E; padding-bottom: 6px; margin-top: 35px;">
-    Part B: Board Exam Practice Bank with Examiner Keys
-  </h2>
-
-  <div style="display: flex; flex-direction: column; gap: 18px; margin: 18px 0;">
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #11998E; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #11998E; font-size: 16px;">Practice Q1 (Letter to Editor &mdash; Plastic Packaging Pollution):</b>
-      <p style="margin: 6px 0; color: #FFFFFF;">
-        You are deeply troubled by the unchecked proliferation of single-use plastic packaging and non-biodegradable parcel wrappers used by e-commerce delivery firms. Write a letter to the Editor of &lsquo;The Hindu&rsquo; in 120&ndash;150 words urging mandatory eco-friendly paper packaging laws.
-      </p>
-      <span style="color: #38EF7D; font-size: 14px;">
-        <b>Examiner Evaluation Key:</b> 3-tier structure: opening formula &rarr; environmental hazards (landfill overload, microplastics in water) &rarr; solution (enforcing Extended Producer Responsibility, biodegradable alternatives).
-      </span>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #11998E; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #11998E; font-size: 16px;">Practice Q2 (Business Complaint &mdash; Defective Library Furniture):</b>
-      <p style="margin: 6px 0; color: #FFFFFF;">
-        As the Librarian of Modern High School, Shimla, you ordered 40 wooden reading tables and 150 ergonomic chairs from M/s WoodCraft Furnishers, Ambala. On unpacking, 15 tables were found with cracked surfaces and unfinished edges. Draft a formal letter of complaint in 120&ndash;150 words demanding prompt replacement.
-      </p>
-      <span style="color: #38EF7D; font-size: 14px;">
-        <b>Examiner Evaluation Key:</b> Mention invoice and dispatch date, specify exact defects (cracked laminate, wobbling legs), invoke warranty terms, and demand replacement within 7 working days.
-      </span>
-    </div>
-
-    <div style="background: rgba(0,0,0,0.25); border-left: 4px solid #11998E; padding: 14px 18px; border-radius: 6px;">
-      <b style="color: #11998E; font-size: 16px;">Practice Q3 (Letter of Inquiry &mdash; Mountaineering &amp; Adventure Camp):</b>
-      <p style="margin: 6px 0; color: #FFFFFF;">
-        You are the Adventure Club In-Charge of St. Xavier&rsquo;s Senior Secondary School, Jaipur. You wish to organize a 7-day summer trekking and wilderness survival camp in Manali for 50 senior students. Write a letter of inquiry in 120&ndash;150 words to the Director, Himalayan Adventure Institute, Manali.
-      </p>
-      <span style="color: #38EF7D; font-size: 14px;">
-        <b>Examiner Evaluation Key:</b> Inquire about itinerary, safety protocols, qualified mountaineering instructors, equipment provided, medical backup, food and tenting accommodations, and group discounts.
-      </span>
-    </div>
-  </div>
-
-</div>
-`;
-
-export const c12EngW3Mcqs = [
-  {
-    "id": "c12-eng-w3-m1",
-    "question": "What is the total board marks weightage assigned to the Formal Letter Writing question?",
-    "options": [
-      "A):   5 Marks (Format 1M, Content 2M, Expression 2M)",
-      "B):   10 Marks total",
-      "C):   3 Marks total",
-      "D):   8 Marks total"
-    ],
-    "correctAnswer": "a",
-    "explanation": "Under CBSE and JKBOSE examination rubrics, formal letters carry 5 marks (Format: 1M, Content: 2M, Expression: 2M)."
+export const c12EngW3: ChapterContent = {
+  "id": "c12-eng-w3",
+  "number": 3,
+  "title": "Formal & Business Letter Writing",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(26, 191, 175, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #1ABFAF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #1ABFAF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #A7F3E4; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #A7F3E4; font-weight: 700; }\n  .hl { color: #1ABFAF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #1ABFAF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #1ABFAF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(26, 191, 175, 0.10); border: 1.5px dashed #1ABFAF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #1ABFAF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(26, 191, 175, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(26, 191, 175, 0.18); border: 1px solid #1ABFAF; color: #A7F3E4; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(26, 191, 175, 0.2); color: #A7F3E4; }\n  .q-card .q-text, .q-card .sub-q { color: #1ABFAF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(26, 191, 175, 0.35) !important; } .q-card .q-title { color: #1ABFAF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #A7F3E4 !important; } .q-card .sol-box { border-left-color: #1ABFAF !important; } .q-card .ext { background: rgba(26, 191, 175, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Section</td><td>Creative Writing Skills</td></tr><tr><td style=\"white-space:nowrap\">Marks</td><td>5</td></tr><tr><td style=\"white-space:nowrap\">Word limit</td><td>120–150 words</td></tr><tr><td style=\"white-space:nowrap\">Types</td><td>Letter to the editor, business letter, official letter</td></tr><tr><td style=\"white-space:nowrap\">Layout</td><td>Full block: everything begins at the left</td></tr><tr><td style=\"white-space:nowrap\">Paragraphs</td><td>Three</td></tr><tr><td style=\"white-space:nowrap\">Close</td><td>Yours faithfully</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. Marking Scheme</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Part</th><th>Marks and what is expected</th></tr><tr><td style=\"white-space:nowrap\">Format</td><td>1 mark: all parts in the right order</td></tr><tr><td style=\"white-space:nowrap\">Content</td><td>2 marks: full and suitable details</td></tr><tr><td style=\"white-space:nowrap\">Expression</td><td>2 marks: grammar, spelling, style and linking of ideas</td></tr></table></div><div class=\"rev\" style=\"text-align:left!important\"><b>Total: 5 marks.</b></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. What is a Formal Letter?</div><div class=\"sol-step\"><div class=\"rev\">A formal letter is written to <b>officials, editors, companies and institutions</b>. Its language is <b>polite, clear and brief</b>. It has a fixed form, and every part has its own place.</div><div class=\"pt\">Do not use short forms such as <i>don’t, can’t, I’m</i>.</div><div class=\"pt\">Do not use slang, jokes or angry words.</div><div class=\"pt\">Come to the point in the first paragraph.</div><div class=\"pt\">Write only what is needed, in about 120 to 150 words.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. The Format (Full Block)</div><div class=\"sol-step\"><div class=\"rev\">In the modern <b>full block format</b> every line begins at the <b>left margin</b>. There are no commas at the ends of the lines of the address or the date.</div><div style=\"border:1.5px solid #1ABFAF;border-radius:8px;padding:12px 12px;background:rgba(26, 191, 175,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sender’s address (2–3 lines, no name)</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Date (15 October 2026)</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Receiver’s designation</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Office and address</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: short and clear</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sir / Madam</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Paragraph 1: Why I am writing</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Paragraph 2: Details, causes, effects, dates, numbers</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Paragraph 3: Solution, request, thanks</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours faithfully</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Signature</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">NAME IN CAPITAL LETTERS</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Designation</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Parts of the Letter Explained</div><div class=\"sol-step\"><div class=\"sec\">(i) Sender’s address</div><div class=\"rev\">Write only the address and not your name. If no address is given, write ‘Examination Hall, ABC City’.</div><div class=\"sec\">(ii) Date</div><div class=\"rev\" style=\"text-align:left!important\">Write <b>15 October 2026</b> or <b>October 15, 2026</b>. Never write 15/10/26.</div><div class=\"sec\">(iii) Receiver’s address</div><div class=\"rev\">Write the post, office and place, such as ‘The Editor, The Tribune, Chandigarh’.</div><div class=\"sec\">(iv) Subject</div><div class=\"rev\" style=\"text-align:left!important\">Give the purpose in <b>6 to 8 words</b>. It is a phrase and not a sentence.</div><div class=\"sec\">(v) Salutation</div><div class=\"rev\" style=\"text-align:left!important\">‘Sir’ or ‘Madam’; ‘Respected Sir’ for a high officer or a Principal.</div><div class=\"sec\">(vi) Body</div><div class=\"rev\" style=\"text-align:left!important\">Three short paragraphs: introduction, details, and request or suggestion.</div><div class=\"sec\">(vii) Close</div><div class=\"rev\">‘Yours faithfully’ for editors, officials and firms. ‘Yours’ has <b>no apostrophe</b>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Letter to the Editor</div><div class=\"sol-step\"><div class=\"sec\">The golden rule</div><div class=\"rev\">The editor cannot repair roads or remove garbage. He or she can only <b>print your letter</b>. So ask for space in the newspaper, so that the public and the authorities may know and act.</div><div class=\"sec\">A good opening</div><div class=\"rev\">“Through the columns of your esteemed newspaper, I wish to draw the attention of the authorities and the public to ...”</div><div class=\"sec\">A good ending</div><div class=\"rev\">“I hope that you will publish this letter, so that the authorities may take quick and proper steps.”</div><div class=\"sec\">What to write</div><div class=\"pt\">What the problem is and where it is seen</div><div class=\"pt\">Its causes</div><div class=\"pt\">Its effects on people</div><div class=\"pt\">Two or three practical solutions</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Business and Official Letters</div><div class=\"sol-step\"><div class=\"sec\">(a) Enquiry</div><div class=\"rev\">Ask for details of a <b>course or product</b>: duration, fees, discount, timings, teachers, facilities. Ask for a prospectus or catalogue. Points may be numbered.</div><div class=\"sec\">(b) Placing an order</div><div class=\"rev\">Give the goods in a <b>table</b> with item, brand and quantity. Mention the discount, packing, date of delivery and payment.</div><div class=\"sec\">(c) Complaint</div><div class=\"rev\">Give the <b>bill or invoice number</b>, date of purchase and guarantee. State the fault clearly. Ask for repair, replacement or refund within a fixed time. Be firm but polite.</div><div class=\"sec\">(d) Official letter</div><div class=\"rev\">Write to a Commissioner, Principal, Police or Fire Officer. Be respectful. Explain the need of the public or the students and suggest what can be done.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Types Compared</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Type</th><th>Must have</th><th>Last paragraph</th></tr><tr><td style=\"white-space:nowrap\">Editor</td><td>Problem, causes, effects</td><td>Solutions; request to publish</td></tr><tr><td style=\"white-space:nowrap\">Enquiry</td><td>List of questions</td><td>Request for prospectus</td></tr><tr><td style=\"white-space:nowrap\">Order</td><td>Table of goods</td><td>Delivery and payment</td></tr><tr><td style=\"white-space:nowrap\">Complaint</td><td>Bill no., fault, guarantee</td><td>Replace within a time</td></tr><tr><td style=\"white-space:nowrap\">Official</td><td>Facts and public need</td><td>Request for action</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. Useful Expressions</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">For</th><th>Expressions</th></tr><tr><td style=\"white-space:nowrap\">Beginning</td><td>I wish to draw your attention to; This is with reference to; I am writing to enquire about</td></tr><tr><td style=\"white-space:nowrap\">Giving details</td><td>It is a matter of great concern that; As a result; In spite of several complaints</td></tr><tr><td style=\"white-space:nowrap\">Suggesting</td><td>It is suggested that; The authorities should; Strict action must be taken</td></tr><tr><td style=\"white-space:nowrap\">Ending</td><td>I hope that prompt action will be taken; An early reply will be appreciated; Thanking you</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Method, Step by Step</div><div class=\"sol-step\"><div class=\"diagram-card\"><div class=\"diagram-wrapper\"><svg viewBox=\"0 0 320 418\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"418\" fill=\"#1E1E2E\" rx=\"8\"/><text x=\"160\" y=\"21\" font-size=\"13\" fill=\"#1ABFAF\" text-anchor=\"middle\" font-weight=\"700\">Letter writing in six steps</text><text x=\"160\" y=\"38\" font-size=\"11\" fill=\"#CBD5E1\" text-anchor=\"middle\">Plan first, then write</text><rect x=\"14\" y=\"50\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"70\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Read the question: who writes</text><text x=\"160\" y=\"86\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">to whom, and why?</text><line x1=\"160\" y1=\"98\" x2=\"160\" y2=\"105\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 111 L164 104 L156 104 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"112\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"139\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Choose the type of letter</text><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"167\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 173 L164 166 L156 166 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"174\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"201\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Note 4 or 5 points</text><line x1=\"160\" y1=\"222\" x2=\"160\" y2=\"229\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 235 L164 228 L156 228 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"236\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(79,195,247,0.16)\" stroke=\"#4FC3F7\" stroke-width=\"1.2\"/><text x=\"160\" y=\"256\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Write the format parts</text><text x=\"160\" y=\"272\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">at the left margin</text><line x1=\"160\" y1=\"284\" x2=\"160\" y2=\"291\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 297 L164 290 L156 290 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"298\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(239,83,80,0.16)\" stroke=\"#EF5350\" stroke-width=\"1.2\"/><text x=\"160\" y=\"318\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Write three paragraphs</text><text x=\"160\" y=\"334\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">of about 45 words each</text><line x1=\"160\" y1=\"346\" x2=\"160\" y2=\"353\" stroke=\"#B0BEC5\" stroke-width=\"1.4\"/><path d=\"M160 359 L164 352 L156 352 Z\" fill=\"#B0BEC5\"/><rect x=\"14\" y=\"360\" width=\"292\" height=\"46\" rx=\"7\" fill=\"rgba(255,183,77,0.16)\" stroke=\"#FFB74D\" stroke-width=\"1.2\"/><text x=\"160\" y=\"380\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">Check spelling, date</text><text x=\"160\" y=\"396\" font-size=\"11.5\" fill=\"#FFFFFF\" text-anchor=\"middle\">and close</text></svg></div><div class=\"diagram-caption\">Spend two minutes on planning</div></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Common Mistakes and How to Avoid Them</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><colgroup><col style=\"width:50%%\"><col style=\"width:50%%\"></colgroup><tr><th>Mistake</th><th>Correct way</th></tr><tr><td>Commas after address lines</td><td>No punctuation at line ends</td></tr><tr><td>Date as 15/10/26</td><td>15 October 2026</td></tr><tr><td>Date on the right</td><td>All parts on the left</td></tr><tr><td>Asking the editor to repair roads</td><td>Ask the editor to publish</td></tr><tr><td>Your’s faithfully</td><td>Yours faithfully</td></tr><tr><td>No bill number in a complaint</td><td>Give number and date</td></tr><tr><td>More than 200 words</td><td>Keep to 120–150 words</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">salutation</td><td>words of greeting</td></tr><tr><td style=\"white-space:nowrap\">designation</td><td>name of one’s post</td></tr><tr><td style=\"white-space:nowrap\">grievance</td><td>cause of complaint</td></tr><tr><td style=\"white-space:nowrap\">menace</td><td>danger, threat</td></tr><tr><td style=\"white-space:nowrap\">fatal</td><td>causing death</td></tr><tr><td style=\"white-space:nowrap\">phishing</td><td>cheating to get secret bank details</td></tr><tr><td style=\"white-space:nowrap\">warranty</td><td>written promise to repair</td></tr><tr><td style=\"white-space:nowrap\">invoice</td><td>bill</td></tr><tr><td style=\"white-space:nowrap\">prospectus</td><td>booklet about a school or course</td></tr><tr><td style=\"white-space:nowrap\">desilting</td><td>removing mud from a drain</td></tr><tr><td style=\"white-space:nowrap\">fumigation</td><td>killing insects with smoke</td></tr><tr><td style=\"white-space:nowrap\">evacuation</td><td>moving people to safety</td></tr></table></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c12-eng-w3-ed": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(26, 191, 175, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #1ABFAF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #1ABFAF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #A7F3E4; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #A7F3E4; font-weight: 700; }\n  .hl { color: #1ABFAF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #1ABFAF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #1ABFAF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(26, 191, 175, 0.10); border: 1.5px dashed #1ABFAF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #1ABFAF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(26, 191, 175, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(26, 191, 175, 0.18); border: 1px solid #1ABFAF; color: #A7F3E4; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(26, 191, 175, 0.2); color: #A7F3E4; }\n  .q-card .q-text, .q-card .sub-q { color: #1ABFAF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(26, 191, 175, 0.35) !important; } .q-card .q-title { color: #1ABFAF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #A7F3E4 !important; } .q-card .sol-box { border-left-color: #1ABFAF !important; } .q-card .ext { background: rgba(26, 191, 175, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Letters to the Editor</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Example 1. Reckless Hill Driving and Road Accidents</div>\n    <div class=\"q-text\">You are Rohit/Radhika, residing at 12-B, Mall Road, Shimla. You are deeply alarmed by the rampant menace of reckless driving, underage motorists, and frequent accidents on congested hill roads. Write a letter to the Editor of ‘The Tribune’ in 120–150 words highlighting the crisis and proposing actionable solutions.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #1ABFAF;border-radius:8px;padding:12px 12px;background:rgba(26, 191, 175,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">12-B, Mall Road</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Shimla 171001</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">14 October 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Editor</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Tribune</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Chandigarh</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: Reckless driving and road accidents in Shimla</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sir</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Through the columns of your esteemed newspaper, I wish to draw the attention of the authorities and the public to the growing danger of reckless driving on the hill roads of Shimla.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Our roads are narrow and have many blind curves. Yet tourist vehicles overtake on sharp turns, and young boys ride motorcycles at high speed without helmets or licences. There are few traffic policemen at dangerous points, and speed is seldom checked. As a result, accidents have become common and many lives have been lost.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">The traffic police should install speed cameras, fix speed governors in commercial vehicles and punish underage drivers and their parents. Awareness programmes should be held in schools. I hope that you will publish this letter so that the authorities may act before more lives are lost.</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours faithfully</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">ROHIT VERMA</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">A resident</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Example 2. Exam Stress and Mental Health</div>\n    <div class=\"q-text\">You are Aanya/Aarav, residing at 45, Civil Lines, Srinagar. With competitive coaching and board exam pressures escalating, adolescent stress and depression are rising alarmingly. Write a letter to the Editor of ‘The Kashmir Times’ in 120–150 words urging educational institutions and parents to prioritize mental wellness.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #1ABFAF;border-radius:8px;padding:12px 12px;background:rgba(26, 191, 175,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">45, Civil Lines</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Srinagar 190001</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">22 October 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Editor</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Kashmir Times</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Srinagar</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: Exam stress and the mental health of students</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sir</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Through the columns of your esteemed newspaper, I wish to express my concern about the rising stress and depression among students of senior classes.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Board examinations and entrance tests have turned learning into a race. Students study for many hours in schools and coaching centres. They get little sleep, no games and no time with friends. Parents expect very high marks and compare them with others. Many students suffer from anxiety and sadness, but they are afraid to speak about it.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Every school should appoint a trained counsellor and hold yoga, sports and hobby classes. Teachers should make students aware of different careers. Parents should listen to their children and value effort more than marks. I hope that your newspaper will help to spread this message.</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours faithfully</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">AANYA SEN</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">A student</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Example 3. Cyber Fraud and Digital Awareness</div>\n    <div class=\"q-text\">You are Kunal/Kavita of 18, Preet Vihar, Delhi. Cyber fraudsters are increasingly duping elderly citizens through fake banking OTPs and fraudulent links. Write a letter to the Editor of ‘The Indian Express’ in 120–150 words demanding aggressive cyber awareness drives.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #1ABFAF;border-radius:8px;padding:12px 12px;background:rgba(26, 191, 175,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">18, Preet Vihar</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Delhi 110092</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">5 November 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Editor</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Indian Express</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">New Delhi</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: Cyber fraud and the need for awareness</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sir</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Through the columns of your esteemed newspaper, I wish to draw the attention of the government, banks and the public to the increasing cases of cyber fraud against elderly people.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Most payments are now made by phone, but many senior citizens do not know the risks. Cheats pose as bank officers and ask for OTPs. They send false links and lottery messages or ask people to share their screens. In a few minutes the savings of a lifetime are lost, and the victims do not know where to complain.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Banks should hold awareness drives in simple language and set up a help desk for victims. Resident associations can arrange classes for the elderly. The helpline number 1930 should be widely advertised. I hope that strict action will be taken against the cheats.</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours faithfully</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">KUNAL VERMA</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">A concerned citizen</div></div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w3-bus": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(26, 191, 175, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #1ABFAF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #1ABFAF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #A7F3E4; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #A7F3E4; font-weight: 700; }\n  .hl { color: #1ABFAF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #1ABFAF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #1ABFAF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(26, 191, 175, 0.10); border: 1.5px dashed #1ABFAF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #1ABFAF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(26, 191, 175, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(26, 191, 175, 0.18); border: 1px solid #1ABFAF; color: #A7F3E4; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(26, 191, 175, 0.2); color: #A7F3E4; }\n  .q-card .q-text, .q-card .sub-q { color: #1ABFAF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(26, 191, 175, 0.35) !important; } .q-card .q-title { color: #1ABFAF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #A7F3E4 !important; } .q-card .sol-box { border-left-color: #1ABFAF !important; } .q-card .ext { background: rgba(26, 191, 175, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Business Letters</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Example 4. Complaint: Defective Air Conditioners</div>\n    <div class=\"q-text\">You are Rajesh Kumar, Estate Officer, Delhi Public School, Jammu. You recently purchased four 2-Ton Inverter Split Air Conditioners from M/s Cool Breeze Electronics, Jammu. Within two weeks, two units started leaking water and making screeching noises. Write a letter of complaint in 120–150 words demanding immediate replacement.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #1ABFAF;border-radius:8px;padding:12px 12px;background:rgba(26, 191, 175,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Delhi Public School, Canal Road</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Jammu 180001</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">18 August 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Sales Manager</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">M/s Cool Breeze Electronics</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Residency Road, Jammu</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: Complaint about two defective air conditioners</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sir</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">We bought four 2-Ton Inverter Split Air Conditioners from your showroom for our school (Invoice No. CB/2026/894, dated 2 August 2026). I am sorry to inform you that two of them have developed serious faults within two weeks.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">One of them makes a loud screeching noise, and students cannot work in the room. The other leaks water all the time. The water has spoilt the floor and may cause a short circuit near the computers. We complained on the telephone on 12 and 14 August, but no mechanic has come so far.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">The machines are under a two-year warranty. You are therefore requested to replace the two units within a week. If this is not done, we shall have to approach the consumer court. We hope for prompt action.</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours faithfully</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">RAJESH KUMAR</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Estate Officer</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Example 5. Order: Sports Equipment</div>\n    <div class=\"q-text\">You are Amit Sen, Sports Secretary of Springdales Public School, Dehradun. Write a formal letter in 120–150 words to M/s Pioneer Sports Corporation, Meerut, placing a bulk order for athletic and games equipment for the upcoming Inter-School Sports Tournament.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #1ABFAF;border-radius:8px;padding:12px 12px;background:rgba(26, 191, 175,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Springdales Public School, Rajpur Road</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Dehradun 248001</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">1 September 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Sales Director</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">M/s Pioneer Sports Corporation</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Meerut 250001</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: Order for sports equipment</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sir</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">With reference to your quotation No. PSC/112 dated 24 August 2026, we are pleased to place an order for the following articles. They are needed for the Inter-School Sports Tournament to be held in our school this month.</div><div style=\"margin:8px 0\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th>Item and brand</th><th style=\"white-space:nowrap\">Quantity</th></tr><tr><td>Cricket bats (SS)</td><td style=\"white-space:nowrap\">12</td></tr><tr><td>Cricket balls (Kookaburra)</td><td style=\"white-space:nowrap\">4 dozen</td></tr><tr><td>Footballs (Nivia)</td><td style=\"white-space:nowrap\">15</td></tr><tr><td>Badminton rackets (Yonex)</td><td style=\"white-space:nowrap\">10 pairs</td></tr><tr><td>Shuttlecocks (Yonex)</td><td style=\"white-space:nowrap\">6 boxes</td></tr><tr><td>Volleyballs (Cosco)</td><td style=\"white-space:nowrap\">8</td></tr><tr><td>Volleyball nets (Cosco)</td><td style=\"white-space:nowrap\">4</td></tr></table></div></div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Please allow the discount of 15% that you have promised to schools. The goods should be new, of good quality and properly packed. They must reach us by 20 September 2026. Damaged or defective articles will be returned at your cost, and you will have to replace them.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">The payment will be made by bank transfer within seven days of the receipt and checking of the goods. Kindly send the bill in duplicate with the goods. We look forward to your early confirmation of this order.</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours faithfully</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">AMIT SEN</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sports Secretary</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Example 6. Enquiry: Diploma in Artificial Intelligence</div>\n    <div class=\"q-text\">You are Meera/Manish of 24, Gandhi Nagar, Jammu. You completed Class XII and wish to join a professional diploma course in Artificial Intelligence and Data Science at Apex Tech Institute, Gurugram. Write a letter of inquiry in 120–150 words asking for details.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #1ABFAF;border-radius:8px;padding:12px 12px;background:rgba(26, 191, 175,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">24, Gandhi Nagar</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Jammu 180004</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">10 June 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Admissions Director</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Apex Tech Institute</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Gurugram 122001</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: Enquiry about the diploma in AI and Data Science</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sir</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">I have passed Class XII with Mathematics and Computer Science and secured 94% marks. I saw your advertisement in ‘The Times of India’ and wish to join your diploma course in Artificial Intelligence and Data Science.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Kindly send me information on the following points:</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">1. The duration of the course, the subjects and the practical training</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">2. The qualification required and the last date for applying</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">3. The timings of classes and the facility of weekend classes</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">4. The total fees, instalments and scholarships</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">5. The hostel facility for students from other cities</div><div class=\"rev\" style=\"text-align:left!important;padding-left:16px;text-indent:-16px\">6. The placement record of the institute</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Please send the prospectus and the application form to the above address or to meera@xyz.com. As I have to decide soon, an early reply will be appreciated.</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours faithfully</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">MEERA SHARMA</div></div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w3-off": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(26, 191, 175, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #1ABFAF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #1ABFAF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #A7F3E4; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #A7F3E4; font-weight: 700; }\n  .hl { color: #1ABFAF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #1ABFAF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #1ABFAF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(26, 191, 175, 0.10); border: 1.5px dashed #1ABFAF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #1ABFAF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(26, 191, 175, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(26, 191, 175, 0.18); border: 1px solid #1ABFAF; color: #A7F3E4; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(26, 191, 175, 0.2); color: #A7F3E4; }\n  .q-card .q-text, .q-card .sub-q { color: #1ABFAF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(26, 191, 175, 0.35) !important; } .q-card .q-title { color: #1ABFAF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #A7F3E4 !important; } .q-card .sol-box { border-left-color: #1ABFAF !important; } .q-card .ext { background: rgba(26, 191, 175, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Official Letters</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Example 7. Waterlogging and Dengue</div>\n    <div class=\"q-text\">You are Sunita Kapoor, General Secretary, Residents’ Welfare Association (RWA), Block C, Janakpuri, New Delhi. Write an official letter in 120–150 words to the Municipal Commissioner complaining about severe waterlogging, choked drains, and the resulting mosquito-borne dengue epidemic in your locality.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #1ABFAF;border-radius:8px;padding:12px 12px;background:rgba(26, 191, 175,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Residents’ Welfare Association, Block C</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Janakpuri, New Delhi 110058</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">28 August 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Municipal Commissioner</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Municipal Corporation of Delhi</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">New Delhi 110002</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: Waterlogging and dengue in Block C, Janakpuri</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Respected Sir</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">On behalf of the residents of Block C, Janakpuri, I wish to draw your kind attention to the serious problem of waterlogging and the spread of dengue in our area.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">The drains were not cleaned before the rains and are choked with mud and plastic. Dirty water has stood on our roads for more than ten days. It gives out a foul smell, and people find it hard to walk. Mosquitoes are breeding in it. More than thirty cases of dengue have been reported, and most of the patients are children and old people. Our complaints to the sanitary inspector have had no effect.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">You are requested to have the water pumped out, the drains cleaned and the area fogged without delay. We shall be grateful for your immediate action.</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours faithfully</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">SUNITA KAPOOR</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">General Secretary, RWA</div></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Example 8. Fire-Safety Audit and Mock Drill</div>\n    <div class=\"q-text\">You are Dr. P.K. Nanda, Principal, Greenfield Public School, Chandigarh. Write a formal letter in 120–150 words to the Chief Fire Officer, Chandigarh Fire Services, requesting a comprehensive campus fire-safety audit and a live evacuation mock drill for students and staff.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div style=\"border:1.5px solid #1ABFAF;border-radius:8px;padding:12px 12px;background:rgba(26, 191, 175,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Greenfield Public School, Sector 21</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Chandigarh 160022</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">12 November 2026</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Chief Fire Officer</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Chandigarh Fire Services</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Sector 17, Chandigarh</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">Subject: Request for a fire-safety audit and mock drill</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Respected Sir</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">Our school has more than two thousand students and 150 members of staff. The safety of all of them is our first duty. I write this letter to request your help in making our campus safe from fire.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">We have recently fitted new fire extinguishers, water sprinklers and lighted exit signs in our four buildings and laboratories. We request you to send a team of experts to inspect the whole campus and check whether these are enough and in working order. Their report will help us to remove any defects and to get the safety certificate.</div><div class=\"rev\" style=\"text-align:justify!important;line-height:1.8;margin:5px 0!important\">We also request you to conduct a live evacuation drill and to show our students and staff how to use an extinguisher. A date in the Fire Safety Week will suit us. We shall be grateful for your guidance.</div><div style=\"height:6px\"></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yours faithfully</div><div class=\"rev\" style=\"text-align:left!important;font-weight:700;line-height:1.7;margin:3px 0!important\">DR. P.K. NANDA</div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Principal</div></div></div></div>\n  </div>\n\n</div>",
+    "c12-eng-w3-prac": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(26, 191, 175, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #1ABFAF; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #1ABFAF; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #A7F3E4; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #A7F3E4; font-weight: 700; }\n  .hl { color: #1ABFAF; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #1ABFAF; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #1ABFAF; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(26, 191, 175, 0.10); border: 1.5px dashed #1ABFAF; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #1ABFAF; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(26, 191, 175, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(26, 191, 175, 0.18); border: 1px solid #1ABFAF; color: #A7F3E4; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(26, 191, 175, 0.2); color: #A7F3E4; }\n  .q-card .q-text, .q-card .sub-q { color: #1ABFAF !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(26, 191, 175, 0.35) !important; } .q-card .q-title { color: #1ABFAF !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #A7F3E4 !important; } .q-card .sol-box { border-left-color: #1ABFAF !important; } .q-card .ext { background: rgba(26, 191, 175, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\"><div class=\"q-title\">✦ Practice Questions</div></div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q1. Letter to Editor — Plastic Packaging Pollution</div>\n    <div class=\"q-text\">You are deeply troubled by the unchecked proliferation of single-use plastic packaging and non-biodegradable parcel wrappers used by e-commerce delivery firms. Write a letter to the Editor of ‘The Hindu’ in 120–150 words urging mandatory eco-friendly paper packaging laws.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\"><b>Paragraph 1:</b> purpose; plastic packing by e-commerce firms</div><div class=\"pt\"><b>Paragraph 2:</b> dangers: garbage heaps, microplastics in water, harm to animals</div><div class=\"pt\"><b>Paragraph 3:</b> solutions: paper packing, strict laws, responsibility of companies</div><div class=\"pt\">Request to publish the letter</div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q2. Business Complaint — Defective Library Furniture</div>\n    <div class=\"q-text\">As the Librarian of Modern High School, Shimla, you ordered 40 wooden reading tables and 150 ergonomic chairs from M/s WoodCraft Furnishers, Ambala. On unpacking, 15 tables were found with cracked surfaces and unfinished edges. Draft a formal letter of complaint in 120–150 words demanding prompt replacement.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\">Bill number and <b>date of delivery</b></div><div class=\"pt\">Faults: 15 tables with cracked surfaces and unfinished edges</div><div class=\"pt\">Terms of the <b>warranty</b></div><div class=\"pt\">Replacement within <b>7 working days</b></div></div></div>\n  </div>\n  <div class=\"q-card\">\n    <div class=\"q-title\">Practice Q3. Letter of Inquiry — Mountaineering &amp; Adventure Camp</div>\n    <div class=\"q-text\">You are the Adventure Club In-Charge of St. Xavier’s Senior Secondary School, Jaipur. You wish to organise a 7-day summer trekking and wilderness survival camp in Manali for 50 senior students. Write a letter of inquiry in 120–150 words to the Director, Himalayan Adventure Institute, Manali.</div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Points to include:</div><div class=\"sol-step\"><div class=\"pt\">Dates and <b>programme</b> of the 7-day camp</div><div class=\"pt\">Safety rules, trained instructors and equipment</div><div class=\"pt\">Medical help, food and tents</div><div class=\"pt\">Cost for 50 students and <b>group discount</b></div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c12-eng-w3-m2",
-    "question": "Which of the following alignment styles is mandated under the Modern Full Block format?",
-    "options": [
-      "A):   Right aligned for date and center aligned for subject",
-      "B):   Every element strictly left-aligned against the margin without indentations",
-      "C):   Indented paragraphs with five-space tab offsets",
-      "D):   Justified margins with centered addresses"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Modern block format requires all components, including addresses, date, and body paragraphs, to be strictly left-aligned."
-  },
-  {
-    "id": "c12-eng-w3-m3",
-    "question": "What is the cardinal rule when addressing a civic or environmental grievance to the Editor of a newspaper?",
-    "options": [
-      "A):   Demand that the Editor personally clean the locality or fix roads",
-      "B):   Threaten legal action against the newspaper",
-      "C):   Request the Editor to publish your views to awaken public conscience and mobilize concerned authorities",
-      "D):   Ask the Editor for monetary compensation"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The Editor is a journalist; you appeal to them to publish your letter to alert the public and authorities."
-  },
-  {
-    "id": "c12-eng-w3-m4",
-    "question": "What is the recommended alphanumeric format for writing the Date in formal letters?",
-    "options": [
-      "A):   24/10/26",
-      "B):   24-10-2026",
-      "C):   'Today's Date'",
-      "D):   24th October 2026 (or October 24, 2026)"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Dates must always be written in full alphanumeric form (e.g., 24th October 2026); numerical slashes attract deductions."
-  },
-  {
-    "id": "c12-eng-w3-m5",
-    "question": "What is the prescribed board word limit for Formal & Business Letters?",
-    "options": [
-      "A):   120 to 150 words",
-      "B):   50 words only",
-      "C):   250 to 300 words",
-      "D):   75 words"
-    ],
-    "correctAnswer": "a",
-    "explanation": "The official board word limit for long writing skills letters is 120 to 150 words."
-  },
-  {
-    "id": "c12-eng-w3-m6",
-    "question": "Where should the Sender's Address be placed in a formal letter?",
-    "options": [
-      "A):   At the very bottom right below the signature",
-      "B):   At the top left corner of the page",
-      "C):   In the middle of the first paragraph",
-      "D):   Inside the Subject line"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The Sender's Address is always the first element positioned at the top left corner."
-  },
-  {
-    "id": "c12-eng-w3-m7",
-    "question": "What should you do if no sender's address is provided in the exam question paper?",
-    "options": [
-      "A):   Leave the top blank",
-      "B):   Write your personal home address",
-      "C):   Use an examination placeholder such as 'Examination Hall, ABC City'",
-      "D):   Write the school principal's mobile number"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Standard exam protocol mandates using 'Examination Hall, ABC City' to protect student anonymity."
-  },
-  {
-    "id": "c12-eng-w3-m8",
-    "question": "How should the Subject line be crafted in a formal business letter?",
-    "options": [
-      "A):   A long rambling paragraph of 40 words",
-      "B):   Written in slang",
-      "C):   Omitted entirely",
-      "D):   Brief, clear, and focused (max 6 to 8 words) in Title Case"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The Subject must be brief, crisp (6-8 words), highlighting the core purpose of the letter at a glance."
-  },
-  {
-    "id": "c12-eng-w3-m9",
-    "question": "Which complimentary close is universally accepted for letters addressed to authorities and editors?",
-    "options": [
-      "A):   'Yours faithfully' or 'Yours sincerely'",
-      "B):   'Yours lovingly'",
-      "C):   'Best buddies'",
-      "D):   'Warm hugs'"
-    ],
-    "correctAnswer": "a",
-    "explanation": "'Yours faithfully' and 'Yours sincerely' are the standard formal complimentary closures."
-  },
-  {
-    "id": "c12-eng-w3-m10",
-    "question": "What punctuation rule applies to the ends of lines in the address blocks of modern letters?",
-    "options": [
-      "A):   Every line must end with an exclamation mark",
-      "B):   Zero trailing commas or periods (open punctuation rule)",
-      "C):   Every line must end with a semicolon",
-      "D):   Colons must be used after every word"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Under modern open punctuation rules, no commas or periods are placed at the end of address lines."
-  },
-  {
-    "id": "c12-eng-w3-m11",
-    "question": "In a Business Letter placing an order, how should the list of ordered items ideally be formatted?",
-    "options": [
-      "A):   As an informal narrative story",
-      "B):   Written in a rhyming song",
-      "C):   In a clear, organized tabular grid showing S.No., Item, Brand/Spec, and Quantity",
-      "D):   In tiny footnotes"
-    ],
-    "correctAnswer": "c",
-    "explanation": "A structured table ensures precision, professional clarity, and immediate verification of specifications."
-  },
-  {
-    "id": "c12-eng-w3-m12",
-    "question": "What critical documentation detail must always be cited in a Letter of Complaint regarding defective goods?",
-    "options": [
-      "A):   The store owner's horoscope",
-      "B):   The color of the delivery truck",
-      "C):   The weather on the day of delivery",
-      "D):   The Invoice / Cash Memo number, purchase date, and warranty terms"
-    ],
-    "correctAnswer": "d",
-    "explanation": "A valid commercial complaint requires invoice number, date of purchase, and warranty reference."
-  },
-  {
-    "id": "c12-eng-w3-m13",
-    "question": "How many distinct paragraphs should a standard formal letter ideally contain?",
-    "options": [
-      "A):   Exactly 3 paragraphs (Introduction -> Details & Impact -> Expected Resolution)",
-      "B):   Only one single continuous block of 200 words",
-      "C):   Ten micro-paragraphs",
-      "D):   No paragraphs, only bullet points"
-    ],
-    "correctAnswer": "a",
-    "explanation": "The 3-paragraph structure ensures logical progression: Introduction, Detailed Elaboration, and Conclusion."
-  },
-  {
-    "id": "c12-eng-w3-m14",
-    "question": "What tone is mandatory throughout a formal letter of complaint?",
-    "options": [
-      "A):   Abusive and insulting",
-      "B):   Firm, objective, polite, yet assertive and professional",
-      "C):   Sarcastic and mocking",
-      "D):   Tearful and helpless"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Professional complaints demand a courteous, assertive, and factual tone without emotional outbursts."
-  },
-  {
-    "id": "c12-eng-w3-m15",
-    "question": "In the marking rubric, what two elements comprise the 2 marks for 'Expression'?",
-    "options": [
-      "A):   Drawing borders and underlining words",
-      "B):   Using colored pencils",
-      "C):   Grammatical accuracy and coherence of ideas with appropriate formal register",
-      "D):   Writing exactly 150 words"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Expression evaluates grammatical accuracy, syntactic variety, vocabulary, and structural coherence."
-  },
-  {
-    "id": "c12-eng-w3-m16",
-    "question": "What should be placed immediately below the sender's signature in a formal letter?",
-    "options": [
-      "A):   The sender's home telephone number in brackets",
-      "B):   A smiley face",
-      "C):   The sender's full name in block capital letters, followed by designation",
-      "D):   The examination roll number"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Below the signature, write the sender's full name in block capital letters with their official designation."
-  },
-  {
-    "id": "c12-eng-w3-m17",
-    "question": "Which of the following phrases is most suitable for concluding a letter of inquiry?",
-    "options": [
-      "A):   'Looking forward to a prompt response with prospectus and fee details at your earliest convenience.'",
-      "B):   'Send details immediately or I will complain.'",
-      "C):   'I hope you are having fun.'",
-      "D):   'Bye for now!'"
-    ],
-    "correctAnswer": "a",
-    "explanation": "A polite, professional request for prompt information is standard for closing inquiries."
-  },
-  {
-    "id": "c12-eng-w3-m18",
-    "question": "Why should contractions like 'don't', 'can't', or 'won't' be avoided in formal letters?",
-    "options": [
-      "A):   Because they are too expensive to print",
-      "B):   Because teachers deduct marks for apostrophes",
-      "C):   Because keyboards lack apostrophe keys",
-      "D):   Because contractions represent informal colloquial speech unsuitable for formal register"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Formal correspondence requires unabbreviated formal language ('do not', 'cannot', 'will not')."
-  },
-  {
-    "id": "c12-eng-w3-m19",
-    "question": "What should be written if the exam question says: 'You are Secretary of the Eco Club'?",
-    "options": [
-      "A):   Write 'Eco Club Secretary' in the sender's address",
-      "B):   Mention 'Secretary, Eco Club' as your designation under your name at the complimentary close",
-      "C):   Sign as the school principal",
-      "D):   Ignore the prompt"
-    ],
-    "correctAnswer": "b",
-    "explanation": "Designations provided in prompts must be placed in parentheses beneath your printed name at the close."
-  },
-  {
-    "id": "c12-eng-w3-m20",
-    "question": "What is the consequence of exceeding 200 words in a 120–150 word formal letter in board exams?",
-    "options": [
-      "A):   Automatic award of full marks",
-      "B):   Disqualification from the exam",
-      "C):   The letter is discarded",
-      "D):   Deduction of marks under the Expression and Coherence rubrics"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Excessive word count breaches conciseness criteria, leading to deductions under the Expression rubric."
-  }
-];
+  "introduction": "Formal & Business Letter Writing",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c12-eng-w3-mcq-1",
+      "question": "<div style='text-align: justify;'>What is the total board marks weightage assigned to the Formal Letter Writing question?</div>",
+      "options": [
+        "A):   3 marks",
+        "B):   8 marks",
+        "C):   5 marks",
+        "D):   10 marks"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Format 1, content 2 and expression 2 make 5 marks.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-2",
+      "question": "<div style='text-align: justify;'>Which of the following alignment styles is mandated under the Modern Full Block format?</div>",
+      "options": [
+        "A):   The date is on the right and the subject in the centre",
+        "B):   Every part begins at the left margin",
+        "C):   Every paragraph begins five spaces inside",
+        "D):   The addresses are written in the centre of the page"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>This is the full block format.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-3",
+      "question": "<div style='text-align: justify;'>What is the cardinal rule when addressing a civic or environmental grievance to the Editor of a newspaper?</div>",
+      "options": [
+        "A):   Ask the editor to clean or repair the place",
+        "B):   Threaten the newspaper with a court case",
+        "C):   Ask the editor to pay money for your loss",
+        "D):   Request the editor to publish your views"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The editor can only make the problem known.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-4",
+      "question": "<div style='text-align: justify;'>What is the recommended alphanumeric format for writing the Date in formal letters?</div>",
+      "options": [
+        "A):   24/10/26",
+        "B):   24 October 2026",
+        "C):   24-10-2026",
+        "D):   Today’s date"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The month is written in words.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-5",
+      "question": "<div style='text-align: justify;'>What is the prescribed board word limit for Formal & Business Letters?</div>",
+      "options": [
+        "A):   120 to 150 words",
+        "B):   50 words",
+        "C):   75 words",
+        "D):   250 to 300 words"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>This is the limit for the formal letter.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-6",
+      "question": "<div style='text-align: justify;'>Where should the Sender’s Address be placed in a formal letter?</div>",
+      "options": [
+        "A):   At the top left corner",
+        "B):   At the bottom, below the signature",
+        "C):   In the middle of the first paragraph",
+        "D):   Inside the line of the subject"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The letter begins with the sender’s address.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-7",
+      "question": "<div style='text-align: justify;'>What should you do if no sender’s address is provided in the exam question paper?</div>",
+      "options": [
+        "A):   Write ‘Examination Hall, ABC City’",
+        "B):   Leave the top of the page blank",
+        "C):   Write your own home address there",
+        "D):   Write the Principal’s phone number"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Never give your real address in the examination.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-8",
+      "question": "<div style='text-align: justify;'>How should the Subject line be crafted in a formal business letter?</div>",
+      "options": [
+        "A):   Long, in a paragraph of 40 words",
+        "B):   Short and clear, in 6 to 8 words",
+        "C):   In slang, to make it interesting",
+        "D):   Left out, as it is not necessary"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The subject tells the purpose at once.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-9",
+      "question": "<div style='text-align: justify;'>Which complimentary close is universally accepted for letters addressed to authorities and editors?</div>",
+      "options": [
+        "A):   ‘Yours faithfully’ or ‘Yours sincerely’",
+        "B):   ‘Yours lovingly’ or ‘Your own friend’",
+        "C):   ‘Best buddies’ or ‘Your dear pal’",
+        "D):   ‘Warm hugs’ or ‘With lots of love’"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>These closes are used in formal letters.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-10",
+      "question": "<div style='text-align: justify;'>What punctuation rule applies to the ends of lines in the address blocks of modern letters?</div>",
+      "options": [
+        "A):   An exclamation mark at the end of each line",
+        "B):   A semicolon at the end of each line",
+        "C):   A colon after each word of the address",
+        "D):   No commas or full stops at the ends of lines"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>This is called open punctuation.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-11",
+      "question": "<div style='text-align: justify;'>In a Business Letter placing an order, how should the list of ordered items ideally be formatted?</div>",
+      "options": [
+        "A):   In the form of a short story",
+        "B):   In a song with rhyming lines",
+        "C):   In very small notes at the foot",
+        "D):   In a table with item, brand and quantity"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A table makes the order clear.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-12",
+      "question": "<div style='text-align: justify;'>What critical documentation detail must always be cited in a Letter of Complaint regarding defective goods?</div>",
+      "options": [
+        "A):   The bill number, date of purchase and warranty",
+        "B):   The colour of the van that brought the goods",
+        "C):   The weather on the day of the delivery",
+        "D):   The name of the father of the shopkeeper"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>These prove that the goods were bought.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-13",
+      "question": "<div style='text-align: justify;'>How many distinct paragraphs should a standard formal letter ideally contain?</div>",
+      "options": [
+        "A):   One paragraph",
+        "B):   Ten paragraphs",
+        "C):   Three paragraphs",
+        "D):   Only points"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>They are introduction, details and request.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-14",
+      "question": "<div style='text-align: justify;'>What tone is mandatory throughout a formal letter of complaint?</div>",
+      "options": [
+        "A):   Angry and insulting",
+        "B):   Sarcastic and mocking",
+        "C):   Sad and helpless",
+        "D):   Firm but polite"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A polite letter gets better results.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-15",
+      "question": "<div style='text-align: justify;'>In the marking rubric, what two elements comprise the 2 marks for ‘Expression’?</div>",
+      "options": [
+        "A):   Borders, and lines drawn under the words",
+        "B):   Coloured pencils, and pictures in the margin",
+        "C):   Grammar, and ideas in good order and style",
+        "D):   Exactly 150 words, and not one word more"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Expression carries 2 marks.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-16",
+      "question": "<div style='text-align: justify;'>What should be placed immediately below the sender’s signature in a formal letter?</div>",
+      "options": [
+        "A):   The sender’s home telephone number in brackets",
+        "B):   The examination roll number of the sender",
+        "C):   The sender’s name in capitals and the designation",
+        "D):   A small smiling face drawn by the sender"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The name and post come below the signature.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-17",
+      "question": "<div style='text-align: justify;'>Which of the following phrases is most suitable for concluding a letter of inquiry?</div>",
+      "options": [
+        "A):   ‘Send the details at once or I will complain about you.’",
+        "B):   ‘An early reply with the prospectus will be appreciated.’",
+        "C):   ‘I hope that you are all having a lot of fun there.’",
+        "D):   ‘Bye for now, and do write back to me very soon!’"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>It is polite and to the point.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-18",
+      "question": "<div style='text-align: justify;'>Why should contractions like ‘don’t’, ‘can’t’, or ‘won’t’ be avoided in formal letters?</div>",
+      "options": [
+        "A):   They cost too much money when they are printed",
+        "B):   They have an apostrophe, which is always wrong",
+        "C):   They are too hard for most readers to understand",
+        "D):   They are informal and belong to everyday talk"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Formal letters use full forms.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-19",
+      "question": "<div style='text-align: justify;'>What should be written if the exam question says: ‘You are Secretary of the Eco Club’?</div>",
+      "options": [
+        "A):   As the first line of your address",
+        "B):   As the subject line of your letter",
+        "C):   As the designation below your name",
+        "D):   It should not be written anywhere"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Write ‘Secretary, Eco Club’ below the name.</div>"
+    },
+    {
+      "id": "c12-eng-w3-mcq-20",
+      "question": "<div style='text-align: justify;'>What is the consequence of exceeding 200 words in a 120–150 word formal letter in board exams?</div>",
+      "options": [
+        "A):   Full marks are given at once",
+        "B):   Marks are cut for expression",
+        "C):   The student is not allowed to pass",
+        "D):   The letter is not read at all"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The word limit must be kept.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c12-eng-w3-ed",
+      "name": "Editor",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w3-bus",
+      "name": "Business",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w3-off",
+      "name": "Official",
+      "questions": []
+    },
+    {
+      "id": "c12-eng-w3-prac",
+      "name": "Practice",
+      "questions": []
+    }
+  ],
+  "examples": []
+};

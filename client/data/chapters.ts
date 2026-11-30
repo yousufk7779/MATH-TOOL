@@ -248,7 +248,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
     "Writing & Grammar": [
       { id: "c12-eng-w1", number: 1, name: "Note-Making & Summarizing", color: "#FF512F" },
       { id: "c12-eng-w2", number: 2, name: "Advertisements & Invitations/Replies", color: "#00C6FF" },
-      { id: "c12-eng-w3", number: 3, name: "Formal & Business Letter Writing", color: "#11998E" },
+      { id: "c12-eng-w3", number: 3, name: "Formal & Business Letter Writing", color: "#1ABFAF" },
       { id: "c12-eng-w4", number: 4, name: "Resume & Cover Letter Writing", color: "#8E2DE2" },
       { id: "c12-eng-w5", number: 5, name: "Article, Debate, Speech & Narrative Writing", color: "#FF8A65" },
       { id: "c12-eng-w6", number: 6, name: "Grammar Editing Master Toolkit", color: "#FDC830" },
@@ -1942,7 +1942,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
       // Writing & Grammar
       "c12-eng-w1": ["#FF512F", "#DD2476"], // Note-Making
       "c12-eng-w2": ["#00C6FF", "#0072FF"], // Ads & Invitations
-      "c12-eng-w3": ["#11998E", "#38EF7D"], // Letters
+      "c12-eng-w3": ["#1ABFAF", "#11998E"], // Letters
       "c12-eng-w4": ["#8E2DE2", "#4A00E0"], // Resume & Cover Letter
       "c12-eng-w5": ["#FF8A65", "#FF3D00"], // Article & Debate
       "c12-eng-w6": ["#FDC830", "#F37335"], // Grammar Toolkit

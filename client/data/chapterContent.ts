@@ -1360,7 +1360,7 @@ c12EngVistas.forEach((item) => {
 const c12EngWriting = [
   { id: "c12-eng-w1", number: 1, title: "Note-Making & Summarizing", marks: "10 Marks", section: "Reading Skills", color: "#FF512F" },
   { id: "c12-eng-w2", number: 2, title: "Advertisements & Invitations/Replies", marks: "4 Marks", section: "Writing Skills", color: "#00C6FF" },
-  { id: "c12-eng-w3", number: 3, title: "Formal & Business Letter Writing", marks: "6 Marks", section: "Writing Skills", color: "#11998E" },
+  { id: "c12-eng-w3", number: 3, title: "Formal & Business Letter Writing", marks: "6 Marks", section: "Writing Skills", color: "#1ABFAF" },
   { id: "c12-eng-w4", number: 4, title: "Resume & Cover Letter Writing", marks: "6 Marks", section: "Writing Skills", color: "#8E2DE2" },
   { id: "c12-eng-w5", number: 5, title: "Article, Debate, Speech & Narrative Writing", marks: "6 Marks", section: "Writing Skills", color: "#FF8A65" },
   { id: "c12-eng-w6", number: 6, title: "Grammar Editing Master Toolkit", marks: "8 Marks", section: "Grammar", color: "#FDC830" },
