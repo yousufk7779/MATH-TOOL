@@ -15,7 +15,7 @@ export const c7Sci11: ChapterContent = {
     "Light travels along a straight line.",
     "Reflection occurs when light hits a polished surface.",
     "Real images can be caught on a screen, while virtual images cannot.",
-    "White light is composed of seven colors."
+    "White light is composed of seven colours."
   ],
   "formulas": [],
   "crux": [],

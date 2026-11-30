@@ -15,7 +15,7 @@ export const c7Sci7: ChapterContent = {
     "Blood transports oxygen, food and waste products.",
     "The heart acts as a pump for the circulatory system.",
     "Kidneys filter blood to remove waste in the form of urine.",
-    "Xylem and phloem are specialized tissues for transport in plants."
+    "Xylem and phloem are specialised tissues for transport in plants."
   ],
   "formulas": [],
   "crux": [],
