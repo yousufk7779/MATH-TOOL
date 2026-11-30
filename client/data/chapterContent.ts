@@ -1298,7 +1298,7 @@ const c12EngVistas = [
   { id: "c12-eng-v2", number: 2, title: "The Tiger King", author: "Kalki", type: "Story", color: "#FF6D00" },
   { id: "c12-eng-v3", number: 3, title: "Journey to The End of the Earth", author: "Tishani Doshi", type: "Travelogue", color: "#26C6DA" },
   { id: "c12-eng-v4", number: 4, title: "The Enemy", author: "Pearl S. Buck", type: "Story", color: "#FF4D6D" },
-  { id: "c12-eng-v5", number: 5, title: "On the Face of It", author: "Susan Hill", type: "Play", color: "#AB47BC" },
+  { id: "c12-eng-v5", number: 5, title: "On the Face of It", author: "Susan Hill", type: "Play", color: "#CE7BE0" },
   { id: "c12-eng-v6", number: 6, title: "Memories of Childhood", author: "Zitkala-Sa & Bama", type: "Narrative", color: "#64DD17" },
 ];
 
