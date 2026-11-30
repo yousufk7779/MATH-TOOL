@@ -200,7 +200,7 @@ export const c11EngH1: ChapterContent = {
     },
     {
       "id": "c11-eng-h1-mcq-16",
-      "question": "<div style='text-align: justify;'>Assertion (A): The author’s grandmother accepted her seclusion with stoic resignation when the common link of friendship snapped.<br>Reason (R): She had lost all emotional love and affectionate regard for her grandson due to his western education.</div>",
+      "question": "<div style='text-align: left;'>Assertion (A): The author’s grandmother accepted her seclusion with stoic resignation when the common link of friendship snapped.<br>Reason (R): She had lost all emotional love and affectionate regard for her grandson due to his western education.</div>",
       "options": [
         "A):   Both (A) and (R) are true, and (R) is the correct explanation of (A)",
         "B):   Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
