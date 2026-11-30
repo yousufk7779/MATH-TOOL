@@ -22,6 +22,7 @@ export interface C7UrduEntry {
 export const C7_URDU: C7UrduEntry[] = [
   // حصۂ نثر
   { id: "c7-urdu-2", number: 2, name: "ماحولیاتی توازن: کیوں اور کیسے؟", category: "Prose", genre: "نثر", page: 11, gradient: ["#00C6FF", "#0072FF"] },
+  { id: "c7-urdu-3", number: 3, name: "اخلاقِ نبوی ﷺ", category: "Prose", genre: "نثر", page: 20, gradient: ["#F39C12", "#D35400"] },
   // حصۂ نظم
   { id: "c7-urdu-1", number: 1, name: "ترانۂ وحدت", category: "Nazms", genre: "نظم", page: 7, gradient: ["#2ECC8F", "#0B6E4F"] },
 ];
