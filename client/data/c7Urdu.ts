@@ -24,9 +24,11 @@ export const C7_URDU: C7UrduEntry[] = [
   { id: "c7-urdu-2", number: 2, name: "ماحولیاتی توازن: کیوں اور کیسے؟", category: "Prose", genre: "نثر", page: 11, gradient: ["#00C6FF", "#0072FF"] },
   { id: "c7-urdu-3", number: 3, name: "اخلاقِ نبوی ﷺ", category: "Prose", genre: "نثر", page: 20, gradient: ["#F39C12", "#D35400"] },
   { id: "c7-urdu-5", number: 5, name: "بھلے اور بُرے کی پہچان", category: "Prose", genre: "نثر", page: 33, gradient: ["#2ED3B7", "#0B7A75"] },
+  { id: "c7-urdu-6", number: 6, name: "شری رام چندر جی", category: "Prose", genre: "نثر", page: 37, gradient: ["#FF8A65", "#FF3D00"] },
   // حصۂ نظم
   { id: "c7-urdu-1", number: 1, name: "ترانۂ وحدت", category: "Nazms", genre: "نظم", page: 7, gradient: ["#2ECC8F", "#0B6E4F"] },
   { id: "c7-urdu-4", number: 4, name: "نعت", category: "Nazms", genre: "نظم", page: 29, gradient: ["#FF4DA6", "#FC6767"] },
+  { id: "c7-urdu-7", number: 7, name: "قلم", category: "Nazms", genre: "نظم", page: 42, gradient: ["#E040FB", "#7B1FA2"] },
 ];
 
 /** Chapter lists per category, in the shape ChapterListScreen expects (otherSubjectsData["Class 7 Urdu"]). */
