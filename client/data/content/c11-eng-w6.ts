@@ -1,265 +1,286 @@
-// Class 11 English (Writing & Grammar) - Module 6: Grammar Error Correction Master Toolkit
-// Standardized for JKBOSE & CBSE / NCERT Curriculum
-// Gold Standard 3-Tab Architecture & Master Skills Toolkit
-// Theme Color: #FDC830 (Golden Amber / Sunburst Theme)
+import { ChapterContent } from "../types";
 
-const themeColor = "#FDC830";
-
-/* -------------------------------------------------------------------------- */
-/*                          TAB 1: REFERENCE OVERVIEW                         */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngW6HtmlOverview = "\n<style>\n  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {\n    text-align: justify !important;\n  }\n  h1, h2, h3, h4, h5, h6 { text-align: left; }\n  .text-center { text-align: center !important; }\n  .text-left { text-align: left !important; }\n</style>\n\n<div style=\"padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;\">\n\n  <!-- QUICK GLOSSARY & EXAM BLUEPRINT CARD -->\n  <div style=\"background: rgba(253, 200, 48, 0.06); border: 1.5px solid #FDC830; border-radius: 12px; padding: 18px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);\">\n    <h2 class=\"text-center\" style=\"color: #FDC830; font-weight: bold; margin: 0 0 6px 0; font-size: 20px;\">🧠 Grammar Error Correction Master Toolkit &mdash; Exam Blueprint</h2>\n    <p class=\"text-center\" style=\"color: #FFF59D; margin: 0 0 16px 0; font-size: 14.5px;\">Applied Grammar Hub &bull; Section B &bull; 8 Marks Guaranteed Board Strategy</p>\n\n    <div style=\"display: flex; flex-direction: column; gap: 12px;\">\n      <div style=\"background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FDC830; border-radius: 6px;\">\n        <b style=\"color: #FDC830; font-size: 16px; display: block; margin-bottom: 4px;\">1. Official Board Format &amp; Marking Scheme (8 Marks Total):</b>\n        <span style=\"color: #FFFFFF; font-size: 15px; line-height: 1.6;\">\n          Candidates are provided with an unedited passage containing 8 numbered lines. In each numbered line, there is <b>exactly one grammatical error</b>. Candidates must identify the error and provide the correction in a standardized two-column format: <b>Incorrect Word &rarr; Correct Word</b> (1 Mark per correct pair = 8 Marks).\n        </span>\n      </div>\n      <div style=\"background: rgba(0,0,0,0.25); padding: 14px 16px; border-left: 4px solid #FDC830; border-radius: 6px;\">\n        <b style=\"color: #FDC830; font-size: 16px; display: block; margin-bottom: 4px;\">2. The Universal 3-Step Editing Algorithm:</b>\n        <span style=\"color: #FFFFFF; font-size: 15px; line-height: 1.6;\">\n          &bull; <b>Step 1 (Global Read):</b> Read the entire passage once without marking anything to understand the overarching narrative, context, and dominant tense (Past, Present, or Universal Truth).<br/>\n          &bull; <b>Step 2 (Sentence Deconstruction):</b> Identify Subject-Verb pairs, check determiners/articles, inspect prepositions and connecting conjunctions.<br/>\n          &bull; <b>Step 3 (The Replacement Sanity Check):</b> Replace the suspect word with your correction and read the full clause aloud mentally. Does it sound natural, grammatically coherent, and syntactically balanced?\n        </span>\n      </div>\n    </div>\n  </div>\n\n  <!-- SECTION 1: THE SIX GOLDEN PILLARS OF BOARD GRAMMAR -->\n  <h2 style=\"color: #FDC830; font-weight: bold; border-bottom: 2px solid #FDC830; padding-bottom: 6px; margin-top: 30px;\">1. The Six Golden Pillars of Board Examination Grammar</h2>\n  <p>Over 95% of all board exam editing and omission errors originate from six fundamental grammatical domains. Master these six pillars to achieve a flawless 8/8 score:</p>\n\n  <div style=\"display: flex; flex-direction: column; gap: 16px; margin: 18px 0;\">\n\n    <!-- PILLAR 1: DETERMINERS & QUANTIFIERS -->\n    <div style=\"background: rgba(253, 200, 48, 0.08); border-left: 4px solid #FDC830; padding: 14px 16px; border-radius: 6px;\">\n      <h3 style=\"color: #FDC830; margin: 0 0 6px 0; font-size: 17px;\">Pillar 1: Determiners, Articles &amp; Quantifiers</h3>\n      <p style=\"margin: 0 0 8px 0; color: #FFFFFF; font-size: 14.5px; line-height: 1.65;\">\n        &bull; <b>Few / A few / The few</b> (Countable Nouns): <i>&lsquo;Few&rsquo;</i> means almost none (negative); <i>&lsquo;A few&rsquo;</i> means a small number (positive); <i>&lsquo;The few&rsquo;</i> means all of the small number available.<br/>\n        &bull; <b>Little / A little / The little</b> (Uncountable Nouns): <i>&lsquo;Little&rsquo;</i> = negligible amount (negative); <i>&lsquo;A little&rsquo;</i> = some quantity (positive); <i>&lsquo;The little&rsquo;</i> = all that small quantity.<br/>\n        &bull; <b>Much vs. Many:</b> <i>&lsquo;Much&rsquo;</i> qualifies uncountable quantity (<i>much patience, much water</i>); <i>&lsquo;Many&rsquo;</i> qualifies countable plural items (<i>many students, many books</i>).<br/>\n        &bull; <b>Each vs. Every:</b> <i>&lsquo;Each&rsquo;</i> highlights individuals in a finite group of two or more; <i>&lsquo;Every&rsquo;</i> considers members collectively in a larger group of three or more.<br/>\n        &bull; <b>Article Traps:</b> Unique celestial bodies (<i>the Sun, the Moon</i>), mountain ranges (<i>the Himalayas</i> &mdash; but NOT individual peaks like <i>Mount Everest</i>), rivers (<i>the Ganges</i>), and holy scriptures (<i>the Gita</i>) require <i>&lsquo;The&rsquo;</i>.\n      </p>\n    </div>\n\n    <!-- PILLAR 2: TENSES & ASPECT NUANCES -->\n    <div style=\"background: rgba(253, 200, 48, 0.08); border-left: 4px solid #FDC830; padding: 14px 16px; border-radius: 6px;\">\n      <h3 style=\"color: #FDC830; margin: 0 0 6px 0; font-size: 17px;\">Pillar 2: Tenses &amp; Chronological Aspect Nuances</h3>\n      <p style=\"margin: 0 0 8px 0; color: #FFFFFF; font-size: 14.5px; line-height: 1.65;\">\n        &bull; <b>Simple Past vs. Present Perfect:</b> When a specific past time point is mentioned (<i>yesterday, in 1947, two days ago</i>), use <b>Simple Past (V2)</b>, NEVER Present Perfect. Incorrect: <i>&ldquo;I have seen him yesterday.&rdquo;</i> &rarr; Correct: <i>&ldquo;I saw him yesterday.&rdquo;</i><br/>\n        &bull; <b>Past Perfect (The Earlier Past):</b> When two past actions occur sequentially, the earlier completed action takes <b>Past Perfect (had + V3)</b>, while the subsequent action takes <b>Simple Past (V2)</b>. Example: <i>&ldquo;The patient had died before the doctor arrived.&rdquo;</i><br/>\n        &bull; <b>Three Conditional Formulas:</b><br/>\n        &nbsp;&nbsp;&bull; Type 1: <i>If + Simple Present &rarr; will + V1</i> (<i>If it rains, we will cancel the match.</i>)<br/>\n        &nbsp;&nbsp;&bull; Type 2: <i>If + Simple Past &rarr; would + V1</i> (<i>If I were you, I would accept the offer.</i>)<br/>\n        &nbsp;&nbsp;&bull; Type 3: <i>If + Past Perfect &rarr; would have + V3</i> (<i>If she had studied, she would have cleared the test.</i>)\n      </p>\n    </div>\n\n    <!-- PILLAR 3: SUBJECT-VERB AGREEMENT -->\n    <div style=\"background: rgba(253, 200, 48, 0.08); border-left: 4px solid #FDC830; padding: 14px 16px; border-radius: 6px;\">\n      <h3 style=\"color: #FDC830; margin: 0 0 6px 0; font-size: 17px;\">Pillar 3: Subject-Verb Agreement (Syntax Harmony)</h3>\n      <p style=\"margin: 0 0 8px 0; color: #FFFFFF; font-size: 14.5px; line-height: 1.65;\">\n        &bull; <b>The Proximity Trap (Intervening Prepositional Phrases):</b> The verb agrees with the true subject, NOT the intervening noun. Example: <i>&ldquo;The quality of these mangoes <b>is</b> (not are) exceptional.&rdquo;</i> &bull; <i>&ldquo;A bouquet of fresh roses <b>was</b> presented.&rdquo;</i><br/>\n        &bull; <b>Parenthetical Additives:</b> Phrases like <i>as well as, along with, together with, in addition to, accompanied by</i> do NOT alter the number of the subject. The verb agrees strictly with the first subject: <i>&ldquo;The captain, along with his players, <b>was</b> honoured.&rdquo;</i><br/>\n        &bull; <b>Correlative Conjunctions (Either...or / Neither...nor):</b> The verb agrees with the subject closest to it. Example: <i>&ldquo;Neither the teacher nor the students <b>were</b> present.&rdquo;</i> vs. <i>&ldquo;Neither the students nor the teacher <b>was</b> present.&rdquo;</i><br/>\n        &bull; <b>Plural-looking Singular Nouns:</b> Academic subjects and diseases ending in &lsquo;s&rsquo; take singular verbs: <i>Physics <b>is</b> fascinating.</i> &bull; <i>Measles <b>is</b> contagious.</i> &bull; <i>The news <b>is</b> authentic.</i>\n      </p>\n    </div>\n\n    <!-- PILLAR 4: MODALS & SEMI-MODALS -->\n    <div style=\"background: rgba(253, 200, 48, 0.08); border-left: 4px solid #FDC830; padding: 14px 16px; border-radius: 6px;\">\n      <h3 style=\"color: #FDC830; margin: 0 0 6px 0; font-size: 17px;\">Pillar 4: Modals &amp; Auxiliary Nuances</h3>\n      <p style=\"margin: 0 0 8px 0; color: #FFFFFF; font-size: 14.5px; line-height: 1.65;\">\n        &bull; <b>Must vs. Should vs. Ought to:</b> <i>&lsquo;Must&rsquo;</i> signifies absolute compulsion or legal necessity; <i>&lsquo;Ought to&rsquo;</i> denotes moral obligation and duty (<i>We ought to respect our elders</i>); <i>&lsquo;Should&rsquo;</i> expresses general advice or recommendation.<br/>\n        &bull; <b>May vs. Might:</b> <i>&lsquo;May&rsquo;</i> denotes high probability or formal permission; <i>&lsquo;Might&rsquo;</i> expresses a remote, weak probability.<br/>\n        &bull; <b>Used to vs. Would:</b> <i>&lsquo;Used to&rsquo;</i> describes discontinued past habits or past states; <i>&lsquo;Would&rsquo;</i> describes recurring past routines.\n      </p>\n    </div>\n\n    <!-- PILLAR 5: PREPOSITIONS & PHRASAL VERBS -->\n    <div style=\"background: rgba(253, 200, 48, 0.08); border-left: 4px solid #FDC830; padding: 14px 16px; border-radius: 6px;\">\n      <h3 style=\"color: #FDC830; margin: 0 0 6px 0; font-size: 17px;\">Pillar 5: Prepositions &amp; Fixed Collocations</h3>\n      <p style=\"margin: 0 0 8px 0; color: #FFFFFF; font-size: 14.5px; line-height: 1.65;\">\n        &bull; <b>Time Prepositions:</b> <b>At</b> for exact clock times (<i>at 5 PM</i>); <b>On</b> for days and dates (<i>on Monday, on 15th August</i>); <b>In</b> for months, years, and long eras (<i>in July, in 2026, in the 21st century</i>).<br/>\n        &bull; <b>Between vs. Among:</b> <i>&lsquo;Between&rsquo;</i> refers to two distinct entities; <i>&lsquo;Among&rsquo;</i> refers to more than two entities in a collective group.<br/>\n        &bull; <b>In vs. Into:</b> <i>&lsquo;In&rsquo;</i> indicates static position inside; <i>&lsquo;Into&rsquo;</i> indicates dynamic motion toward the inside (<i>He jumped into the swimming pool</i>).<br/>\n        &bull; <b>Fixed Board Prepositions:</b> <i>Congratulate <b>on</b></i> (never &lsquo;for&rsquo;) &bull; <i>Superior/Inferior/Junior/Senior <b>to</b></i> (never &lsquo;than&rsquo;) &bull; <i>Prevent/Refrain <b>from</b></i> &bull; <i>Abide <b>by</b></i> &bull; <i>Absorbed <b>in</b></i>.\n      </p>\n    </div>\n\n    <!-- PILLAR 6: CONNECTORS & CONJUNCTIONS -->\n    <div style=\"background: rgba(253, 200, 48, 0.08); border-left: 4px solid #FDC830; padding: 14px 16px; border-radius: 6px;\">\n      <h3 style=\"color: #FDC830; margin: 0 0 6px 0; font-size: 17px;\">Pillar 6: Correlative Conjunctions &amp; Sentence Linkers</h3>\n      <p style=\"margin: 0 0 8px 0; color: #FFFFFF; font-size: 14.5px; line-height: 1.65;\">\n        &bull; <b>Although / Though &rarr; NEVER paired with &lsquo;But&rsquo;:</b> Use <i>&lsquo;yet&rsquo;</i> or a simple comma. Incorrect: <i>&ldquo;Although he was poor, but he was honest.&rdquo;</i> &rarr; Correct: <i>&ldquo;Although he was poor, he was honest.&rdquo;</i><br/>\n        &bull; <b>Lest &rarr; ALWAYS paired with &lsquo;Should&rsquo; (Never &lsquo;Not&rsquo;):</b> <i>&lsquo;Lest&rsquo;</i> itself is negative, meaning <i>&lsquo;for fear that&rsquo;</i>. Correct: <i>&ldquo;Walk carefully lest you should stumble.&rdquo;</i><br/>\n        &bull; <b>Scarcely / Hardly... when &amp; No sooner... than:</b> Inversion occurs with negative adverbs: <i>&ldquo;Hardly had I reached the station when the train left.&rdquo;</i> &bull; <i>&ldquo;No sooner did the bell ring than the students rushed out.&rdquo;</i>\n      </p>\n    </div>\n\n  </div>\n\n  <!-- SECTION 2: COMPARISON TABLE -->\n  <h2 style=\"color: #FDC830; font-weight: bold; border-bottom: 2px solid #FDC830; padding-bottom: 6px; margin-top: 35px;\">2. Common High-Frequency Board Exam Error Patterns</h2>\n  <div style=\"overflow-x: auto; margin: 18px 0;\">\n    <table style=\"width: 100%; border-collapse: collapse; background: rgba(0,0,0,0.35); font-size: 14px;\">\n      <thead>\n        <tr style=\"background: rgba(253, 200, 48, 0.2); color: #FDC830;\">\n          <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 10px; text-align: left;\">Grammar Category</th>\n          <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 10px; text-align: left;\">Typical Incorrect Form in Question</th>\n          <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 10px; text-align: left;\">Mandatory Correct Form</th>\n          <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 10px; text-align: left;\">Underlying Grammatical Principle</th>\n        </tr>\n      </thead>\n      <tbody>\n        <tr>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; font-weight: bold; color: #FFF59D;\">Comparative Degree</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #FF8A80;\">He is senior than me.</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #B9F6CA;\">He is senior to me.</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">Latin adjectives ending in &lsquo;-ior&rsquo; take &lsquo;to&rsquo;, not &lsquo;than&rsquo;.</td>\n        </tr>\n        <tr>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; font-weight: bold; color: #FFF59D;\">Time Duration</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #FF8A80;\">I have lived here since five years.</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #B9F6CA;\">I have lived here for five years.</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">&lsquo;For&rsquo; denotes duration; &lsquo;Since&rsquo; marks point of start.</td>\n        </tr>\n        <tr>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; font-weight: bold; color: #FFF59D;\">Quantifier Quantity</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #FF8A80;\">He has much friends in city.</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #B9F6CA;\">He has many friends in city.</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">&lsquo;Friends&rsquo; is countable plural; requires &lsquo;many&rsquo;.</td>\n        </tr>\n        <tr>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; font-weight: bold; color: #FFF59D;\">Subjunctive Mood</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #FF8A80;\">If I was a bird, I would fly.</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #B9F6CA;\">If I were a bird, I would fly.</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">Hypothetical / unreal condition takes &lsquo;were&rsquo; with all persons.</td>\n        </tr>\n        <tr>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; font-weight: bold; color: #FFF59D;\">Double Negation</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #FF8A80;\">He denied that he did not steal.</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #B9F6CA;\">He denied that he stole.</td>\n          <td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 8px;\">&lsquo;Denied&rsquo; is inherently negative; adding &lsquo;not&rsquo; creates an erroneous double negative.</td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n\n  <!-- SECTION 3: EXAM PITFALLS -->\n  <div style=\"background: rgba(255, 82, 82, 0.08); border-left: 4px solid #FF5252; padding: 16px; border-radius: 6px; margin: 24px 0;\">\n    <h3 style=\"color: #FF5252; margin: 0 0 8px 0; font-size: 17px; font-weight: bold;\">⚠️ Critical Editing Traps to Avoid:</h3>\n    <ul style=\"margin: 0; padding-left: 20px; color: #FFFFFF; font-size: 15px; line-height: 1.7;\">\n      <li><b>Never Rewrite the Whole Passage:</b> Board examiners only look at your two-column table. Writing full sentences wastes precious exam time.</li>\n      <li><b>Changing Meaning Rather than Syntax:</b> Only correct words that violate grammatical rules. Do not substitute words simply because you prefer a different synonym.</li>\n      <li><b>Spelling Mistakes in Corrected Words:</b> If you write the correct grammatical replacement but spell it incorrectly (e.g. writing <i>&lsquo;definately&rsquo;</i> instead of <i>&lsquo;definitely&rsquo;</i>), no credit will be awarded.</li>\n      <li><b>One Error Per Line:</b> Do not try to find two errors in a single numbered line. Each line has exactly ONE error.</li>\n    </ul>\n  </div>\n\n</div>\n";
-
-/* -------------------------------------------------------------------------- */
-/*                     TAB 2: SOLUTIONS & MODEL EXEMPLARS                     */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngW6HtmlSolutions = "\n<style>\n  p, li, div:not(.table-container):not(.table-responsive):not(.pt-scroll-wrapper):not(.mcq-option) {\n    text-align: justify !important;\n  }\n  h1, h2, h3, h4, h5, h6 { text-align: left; }\n  .text-center { text-align: center !important; }\n  .text-left { text-align: left !important; }\n</style>\n\n<div style=\"padding: 12px; color: #E0E0E0; text-align: justify; font-family: system-ui, -apple-system, sans-serif; line-height: 1.75; font-size: 16px;\">\n\n  <div style=\"background: rgba(253, 200, 48, 0.06); border: 1.5px solid #FDC830; border-radius: 12px; padding: 16px; margin-bottom: 25px;\">\n    <h2 class=\"text-center\" style=\"color: #FDC830; margin: 0 0 6px 0; font-size: 20px; font-weight: bold;\">📚 High-Scoring Board Editing Exemplars &amp; Model Solutions</h2>\n    <p class=\"text-center\" style=\"color: #FFF59D; margin: 0; font-size: 14.5px;\">10 High-Yield Solved Board Passages &bull; Exact 2-Column Format &bull; Complete Explanations</p>\n  </div>\n\n  <!-- PASSAGE 1: HIMALAYAN GLACIERS -->\n  <div style=\"margin: 22px 0;\">\n    <h3 style=\"color: #FDC830; margin-bottom: 8px;\">Passage 1: Himalayan Glaciers &amp; Climate Change</h3>\n    <p style=\"color: #CBD5E1; font-size: 14.5px; margin-bottom: 10px;\">\n      <b>Question:</b> The following passage has not been edited. There is one error in each line. Identify the incorrect word and write its correction along with the line number.\n    </p>\n    <div style=\"background: #19160B; border: 1px solid #FDC830; border-radius: 8px; padding: 14px; font-family: monospace; font-size: 14px; line-height: 1.8; color: #E2E8F0; margin-bottom: 14px;\">\n      The Himalayas, who are the youngest mountain ranges, (a) ________ ________<br/>\n      plays an crucial role in regulating Asian climate. (b) ________ ________<br/>\n      Glaciers in these heights feeds perennial rivers (c) ________ ________<br/>\n      like the Ganges and Indus. However, since the last (d) ________ ________<br/>\n      decade, unprecedented warming have triggered rapid (e) ________ ________<br/>\n      melting of ice. Scientists warns that if greenhouse (f) ________ ________<br/>\n      emissions continued at this pace, millions will (g) ________ ________<br/>\n      suffer from water scarcity between future years. (h) ________ ________\n    </div>\n    \n    <div style=\"overflow-x: auto; margin-bottom: 16px;\">\n      <table style=\"width: 100%; border-collapse: collapse; background: rgba(0,0,0,0.4); font-size: 14px;\">\n        <thead>\n          <tr style=\"background: rgba(253, 200, 48, 0.25); color: #FDC830;\">\n            <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 8px; width: 10%;\">Line</th>\n            <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 8px; width: 25%;\">Incorrect Word</th>\n            <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 8px; width: 25%;\">Correction</th>\n            <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 8px;\">Grammatical Reason</th>\n          </tr>\n        </thead>\n        <tbody>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(a)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">who</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">which</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Relative pronoun &lsquo;which&rsquo; is used for inanimate mountains, not &lsquo;who&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(b)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">plays</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">play</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Subject &lsquo;Himalayas&rsquo; is plural; requires plural verb &lsquo;play&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(c)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">feeds</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">feed</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Subject &lsquo;Glaciers&rsquo; is plural; takes plural verb &lsquo;feed&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(d)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">since</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">for</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">&lsquo;The last decade&rsquo; represents a period/duration, so &lsquo;for&rsquo; is required.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(e)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">have</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">has</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Subject &lsquo;unprecedented warming&rsquo; is singular; takes &lsquo;has&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(f)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">warns</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">warn</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Subject &lsquo;Scientists&rsquo; is plural; requires plural verb &lsquo;warn&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(g)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">continued</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">continue</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">First conditional clause (if + simple present &rarr; will + V1).</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(h)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">between</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">in</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Time period requires &lsquo;in future years&rsquo;, not &lsquo;between&rsquo;.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  </div>\n\n  <!-- PASSAGE 2: THE PRINTING PRESS -->\n  <div style=\"margin: 22px 0;\">\n    <h3 style=\"color: #FDC830; margin-bottom: 8px;\">Passage 2: The Invention of the Printing Press</h3>\n    <div style=\"background: #19160B; border: 1px solid #FDC830; border-radius: 8px; padding: 14px; font-family: monospace; font-size: 14px; line-height: 1.8; color: #E2E8F0; margin-bottom: 14px;\">\n      Before the invention of printing, every book (a) ________ ________<br/>\n      were painstakingly copied by hand by scribes. (b) ________ ________<br/>\n      This tedious process made books very rarely and (c) ________ ________<br/>\n      costly, so that only the wealthy could afforded them. (d) ________ ________<br/>\n      In 1440, Johannes Gutenberg have revolutionized (e) ________ ________<br/>\n      the world by developing a movable type press. (f) ________ ________<br/>\n      Knowledge began to spread rapid across continents, (g) ________ ________<br/>\n      transforming education among millions of ordinary citizens. (h) ________ ________\n    </div>\n    <div style=\"overflow-x: auto; margin-bottom: 16px;\">\n      <table style=\"width: 100%; border-collapse: collapse; background: rgba(0,0,0,0.4); font-size: 14px;\">\n        <thead>\n          <tr style=\"background: rgba(253, 200, 48, 0.25); color: #FDC830;\">\n            <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 8px; width: 10%;\">Line</th>\n            <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 8px; width: 25%;\">Incorrect Word</th>\n            <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 8px; width: 25%;\">Correction</th>\n            <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 8px;\">Grammatical Reason</th>\n          </tr>\n        </thead>\n        <tbody>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(b)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">were</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">was</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Subject &lsquo;every book&rsquo; is singular; takes singular verb &lsquo;was&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(c)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">rarely</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">rare</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Adjective complement &lsquo;rare&rsquo; needed to pair with &lsquo;costly&rsquo;, not adverb &lsquo;rarely&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(d)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">afforded</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">afford</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Modal auxiliary &lsquo;could&rsquo; takes base verb form &lsquo;afford&rsquo; (V1).</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(e)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">have</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">had / [omit have]</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Specific past year (1440) requires simple past &lsquo;revolutionized&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(f)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">a</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">the</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Refers to the unique historical invention; requires definite article &lsquo;the&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(g)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">rapid</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">rapidly</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Adverb &lsquo;rapidly&rsquo; modifies the verb &lsquo;spread&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(h)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">among</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">for</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Context requires &lsquo;transforming education for millions of citizens&rsquo;.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  </div>\n\n  <!-- PASSAGE 3: YOGA & MENTAL HEALTH -->\n  <div style=\"margin: 22px 0;\">\n    <h3 style=\"color: #FDC830; margin-bottom: 8px;\">Passage 3: Yoga &amp; Psychophysical Well-being</h3>\n    <div style=\"background: #19160B; border: 1px solid #FDC830; border-radius: 8px; padding: 14px; font-family: monospace; font-size: 14px; line-height: 1.8; color: #E2E8F0; margin-bottom: 14px;\">\n      Yoga are not merely physical exercise. (a) ________ ________<br/>\n      It is a ancient discipline that unifies (b) ________ ________<br/>\n      the mind with body. Practicing asanas (c) ________ ________<br/>\n      regularly enhance cardiovascular endurance and (d) ________ ________<br/>\n      relieves chronic anxiety. Many a student have (e) ________ ________<br/>\n      discovered that pranayama improve focus (f) ________ ________<br/>\n      during strenuous exam preparations. Everyone should (g) ________ ________<br/>\n      dedicated twenty minutes daily to this art. (h) ________ ________\n    </div>\n    <div style=\"overflow-x: auto; margin-bottom: 16px;\">\n      <table style=\"width: 100%; border-collapse: collapse; background: rgba(0,0,0,0.4); font-size: 14px;\">\n        <thead>\n          <tr style=\"background: rgba(253, 200, 48, 0.25); color: #FDC830;\">\n            <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 8px; width: 10%;\">Line</th>\n            <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 8px; width: 25%;\">Incorrect Word</th>\n            <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 8px; width: 25%;\">Correction</th>\n            <th style=\"border: 1px solid rgba(253, 200, 48, 0.4); padding: 8px;\">Grammatical Reason</th>\n          </tr>\n        </thead>\n        <tbody>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(a)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">are</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">is</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">&lsquo;Yoga&rsquo; is an uncountable singular noun; requires &lsquo;is&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(b)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">a</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">an</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">&lsquo;Ancient&rsquo; begins with a vowel sound; takes &lsquo;an&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(c)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">with</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">and</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">&lsquo;Unifies mind and body&rsquo; is the standard idiom.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(d)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">enhance</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">enhances</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Gerund subject &lsquo;Practicing asanas&rsquo; is singular; takes &lsquo;enhances&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(e)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">have</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">has</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">&lsquo;Many a + singular noun&rsquo; takes a singular verb &lsquo;has&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(f)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">improve</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">improves</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Subject &lsquo;pranayama&rsquo; is singular; requires singular verb &lsquo;improves&rsquo;.</td></tr>\n          <tr><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; text-align: center;\">(h)</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #FF8A80;\">dedicated</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px; color: #B9F6CA; font-weight: bold;\">dedicate</td><td style=\"border: 1px solid rgba(255,255,255,0.1); padding: 6px;\">Modal &lsquo;should&rsquo; requires base verb form &lsquo;dedicate&rsquo; (V1).</td></tr>\n        </tbody>\n      </table>\n    </div>\n  </div>\n\n  <!-- PART D: STEP-BY-STEP BOARD EXAM PRACTICE PROMPTS -->\n  <h2 style=\"color: #FDC830; font-weight: bold; border-bottom: 2px solid #FDC830; padding-bottom: 6px; margin-top: 35px;\">Part D: Self-Assessment Editing Passages with Answer Keys</h2>\n\n  <div style=\"display: flex; flex-direction: column; gap: 18px; margin: 18px 0;\">\n    <div style=\"background: rgba(0,0,0,0.25); border-left: 4px solid #FDC830; padding: 14px 16px; border-radius: 6px;\">\n      <b style=\"color: #FDC830; font-size: 15.5px;\">Practice Passage 1 (Tigers in India):</b>\n      <p style=\"margin: 6px 0; color: #FFFFFF; font-family: monospace; font-size: 13.5px;\">\n        India are home to the largest tiger population. (a) are &rarr; is<br/>\n        Project Tiger was launch in 1973 to save them. (b) launch &rarr; launched<br/>\n        Poaching remain a severe ecological threat. (c) remain &rarr; remains<br/>\n        Forest guards must be equipped by modern rifles. (d) by &rarr; with\n      </p>\n    </div>\n  </div>\n\n</div>\n";
-
-/* -------------------------------------------------------------------------- */
-/*                           TAB 3: INTERACTIVE MCQS                          */
-/* -------------------------------------------------------------------------- */
-
-export const c11EngW6Mcqs = [
-  {
-    "id": "c11-eng-w6-mcq-1",
-    "question": "Which of the following sentences correctly applies the rule of Subject-Verb Agreement with parenthetical phrases like 'as well as'?",
-    "options": [
-      "A):   The Principal, as well as the teachers, was present at the annual convocation.",
-      "B):   The Principal, as well as the teachers, were present at the annual convocation.",
-      "C):   The Principal, as well as the teachers, are present at the annual convocation yesterday.",
-      "D):   The Principal, as well as the teachers, have been present at the annual convocation."
-    ],
-    "correctAnswer": "a",
-    "explanation": "When a subject is connected to another noun by phrases like 'as well as', 'along with', or 'together with', the verb agrees strictly with the first subject. Since 'The Principal' is singular, the verb must be singular ('was')."
+export const c11EngW6: ChapterContent = {
+  "id": "c11-eng-w6",
+  "number": 6,
+  "title": "Grammar Error Correction Master Toolkit",
+  "isHtmlView": true,
+  "htmlOverview": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(253, 200, 48, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FDC830; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FDC830; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFF0BF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFF0BF; font-weight: 700; }\n  .hl { color: #FDC830; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FDC830; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FDC830; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(253, 200, 48, 0.10); border: 1.5px dashed #FDC830; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FDC830; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(253, 200, 48, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(253, 200, 48, 0.18); border: 1px solid #FDC830; color: #FFF0BF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(253, 200, 48, 0.2); color: #FFF0BF; }\n  .q-card .q-text, .q-card .sub-q { color: #FDC830 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(253, 200, 48, 0.35) !important; } .q-card .q-title { color: #FDC830 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFF0BF !important; } .q-card .sol-box { border-left-color: #FDC830 !important; } .q-card .ext { background: rgba(253, 200, 48, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 📖 Quick Snapshot</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Point</th><th>Detail</th></tr><tr><td style=\"white-space:nowrap\">Section</td><td>Grammar</td></tr><tr><td style=\"white-space:nowrap\">Marks</td><td>8 (1 mark for each line)</td></tr><tr><td style=\"white-space:nowrap\">Task</td><td>Find one error in each line and correct it</td></tr><tr><td style=\"white-space:nowrap\">Answer</td><td>Line, incorrect word, correct word</td></tr><tr><td style=\"white-space:nowrap\">Key areas</td><td>Determiners, tenses, subject-verb agreement, modals, prepositions, conjunctions</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 1. The Question and How to Do It</div><div class=\"sol-step\"><div class=\"rev\">You get a short passage of <b>eight lines</b>. Each line has <b>one error</b>. Write the incorrect word and the correct word beside the line letter.</div><div class=\"sec\">Step 1: Read the whole passage</div><div class=\"rev\" style=\"text-align:left!important\">Know what it is about and which <b>tense</b> is used.</div><div class=\"sec\">Step 2: Examine each line</div><div class=\"rev\">Look at the subject and verb, articles, prepositions, pronouns and joining words.</div><div class=\"sec\">Step 3: Replace and read again</div><div class=\"rev\">Put your correction in the line and read the full sentence. It must sound natural and have the same meaning.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 2. Determiners and Articles</div><div class=\"sol-step\"><div class=\"sec\">Few, a few, the few (with countable nouns)</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning and example</th></tr><tr><td style=\"white-space:nowrap\">few</td><td>almost none: Few people came.</td></tr><tr><td style=\"white-space:nowrap\">a few</td><td>some: A few friends helped me.</td></tr><tr><td style=\"white-space:nowrap\">the few</td><td>all of the small number: The few books I had were lost.</td></tr></table></div><div class=\"sec\">Little, a little, the little (with uncountable nouns)</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning and example</th></tr><tr><td style=\"white-space:nowrap\">little</td><td>almost none: There is little hope.</td></tr><tr><td style=\"white-space:nowrap\">a little</td><td>some: I have a little money.</td></tr><tr><td style=\"white-space:nowrap\">the little</td><td>all of the small amount: The little milk we had is finished.</td></tr></table></div><div class=\"sec\">Much and many</div><div class=\"rev\"><b>Much</b> with uncountable nouns (<i>much water</i>); <b>many</b> with countable nouns (<i>many books</i>).</div><div class=\"sec\">Each and every</div><div class=\"rev\"><b>Each</b>: one by one, of two or more. <b>Every</b>: all together, of three or more. Both take a <b>singular</b> verb.</div><div class=\"sec\">A, an, the</div><div class=\"pt\"><b>A</b> before a consonant sound: <i>a university, a European, a one-rupee coin</i>.</div><div class=\"pt\"><b>An</b> before a vowel sound: <i>an hour, an honest man, an MLA</i>.</div><div class=\"pt\"><b>The</b> before unique things (<i>the sun</i>), rivers (<i>the Ganges</i>), mountain ranges (<i>the Himalayas</i>), holy books (<i>the Gita</i>) and superlatives (<i>the best</i>).</div><div class=\"pt\">No article before single peaks (<i>Mount Everest</i>), languages, games and meals.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 3. Tenses</div><div class=\"sol-step\"><div class=\"sec\">Simple past or present perfect?</div><div class=\"rev\">With a definite past time (<i>yesterday, ago, in 1947, last week</i>) use the <b>simple past</b>.</div><div class=\"tbl-wrap\"><table class=\"dt\"><colgroup><col style=\"width:50%\"><col style=\"width:50%\"></colgroup><tr><th>Wrong</th><th>Right</th></tr><tr><td>I have seen him yesterday.</td><td>I saw him yesterday.</td></tr></table></div><div class=\"sec\">Past perfect</div><div class=\"rev\">Of two past actions, the earlier one takes <b>had + third form</b>: <i>The patient <b>had died</b> before the doctor <b>arrived</b>.</i></div><div class=\"sec\">Since and for</div><div class=\"rev\"><b>Since</b> with a starting point (<i>since Monday</i>), <b>for</b> with a length of time (<i>for two days</i>).</div><div class=\"sec\">Conditional sentences</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Type</th><th>Form and example</th></tr><tr><td style=\"white-space:nowrap\">1. Possible</td><td>If + simple present, will + first form: If it rains, we will cancel the match.</td></tr><tr><td style=\"white-space:nowrap\">2. Imaginary</td><td>If + simple past, would + first form: If I were you, I would accept it.</td></tr><tr><td style=\"white-space:nowrap\">3. Past, unreal</td><td>If + past perfect, would have + third form: If she had studied, she would have passed.</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 4. Subject-Verb Agreement</div><div class=\"sol-step\"><div class=\"sec\">Find the true subject</div><div class=\"rev\">Words between the subject and the verb do not matter: <i>The <b>quality</b> of these mangoes <b>is</b> good. A <b>bouquet</b> of roses <b>was</b> given.</i></div><div class=\"sec\">As well as, along with, together with, in addition to</div><div class=\"rev\">The verb agrees with the <b>first</b> subject: <i>The <b>captain</b>, along with his players, <b>was</b> honoured.</i></div><div class=\"sec\">Either… or, neither… nor, or</div><div class=\"rev\">The verb agrees with the <b>nearer</b> subject: <i>Neither the teacher nor the <b>students were</b> present. Neither the students nor the <b>teacher was</b> present.</i></div><div class=\"sec\">Always singular</div><div class=\"pt\"><i>Each, every, everyone, either, neither, many a</i>: <i>Many a student <b>has</b> passed.</i></div><div class=\"pt\"><i>Physics, mathematics, news, measles</i>: <i>The news <b>is</b> good.</i></div><div class=\"pt\">Distance, money, time as one amount: <i>Ten miles <b>is</b> a long way.</i></div><div class=\"sec\">Always plural</div><div class=\"rev\" style=\"text-align:left!important\"><i>Police, people, cattle</i>: <i>The police <b>have</b> arrested the thief.</i></div><div class=\"sec\">The number of, a number of</div><div class=\"rev\" style=\"text-align:left!important\"><i>The number of boys <b>is</b> ten. A number of boys <b>are</b> absent.</i></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 5. Modals</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Modal</th><th>Use</th></tr><tr><td style=\"white-space:nowrap\">must</td><td>strong duty or necessity: You must obey the law.</td></tr><tr><td style=\"white-space:nowrap\">ought to</td><td>moral duty: We ought to respect our elders.</td></tr><tr><td style=\"white-space:nowrap\">should</td><td>advice: You should rest.</td></tr><tr><td style=\"white-space:nowrap\">may</td><td>permission or possibility: It may rain.</td></tr><tr><td style=\"white-space:nowrap\">might</td><td>weak possibility: He might come.</td></tr><tr><td style=\"white-space:nowrap\">used to</td><td>a past habit now given up: I used to play chess.</td></tr><tr><td style=\"white-space:nowrap\">would</td><td>a repeated action in the past: He would walk for hours.</td></tr></table></div><div class=\"rev\">After a modal, the verb is in the <b>first form</b>: <i>could <b>afford</b></i>, not <i>could afforded</i>.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 6. Prepositions</div><div class=\"sol-step\"><div class=\"sec\">Time</div><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Use</th></tr><tr><td style=\"white-space:nowrap\">at</td><td>clock time: at 5 p.m.</td></tr><tr><td style=\"white-space:nowrap\">on</td><td>days and dates: on Monday, on 15th August</td></tr><tr><td style=\"white-space:nowrap\">in</td><td>months, years, ages: in July, in 2026</td></tr></table></div><div class=\"sec\">Between and among</div><div class=\"rev\" style=\"text-align:left!important\"><b>Between</b> two, <b>among</b> more than two.</div><div class=\"sec\">In and into</div><div class=\"rev\" style=\"text-align:left!important\"><b>In</b> shows position; <b>into</b> shows movement: <i>He jumped into the pool.</i></div><div class=\"sec\">Fixed prepositions</div><div class=\"tbl-wrap\"><table class=\"dt\"><colgroup><col style=\"width:50%\"><col style=\"width:50%\"></colgroup><tr><th>Expression</th><th>Expression</th></tr><tr><td>congratulate on</td><td>insist on</td></tr><tr><td>senior to, junior to</td><td>superior to, inferior to</td></tr><tr><td>prevent from</td><td>refrain from</td></tr><tr><td>abide by</td><td>absorbed in</td></tr><tr><td>afraid of</td><td>fond of</td></tr><tr><td>good at</td><td>married to</td></tr><tr><td>depend on</td><td>interested in</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 7. Conjunctions and Linkers</div><div class=\"sol-step\"><div class=\"sec\">Although or though: no “but”</div><div class=\"tbl-wrap\"><table class=\"dt\"><colgroup><col style=\"width:50%\"><col style=\"width:50%\"></colgroup><tr><th>Wrong</th><th>Right</th></tr><tr><td>Although he was poor, but he was honest.</td><td>Although he was poor, he was honest.</td></tr></table></div><div class=\"sec\">Lest… should: no “not”</div><div class=\"rev\" style=\"text-align:left!important\"><i>Walk carefully <b>lest</b> you <b>should</b> fall.</i></div><div class=\"sec\">Scarcely / hardly… when; no sooner… than</div><div class=\"rev\"><i><b>Hardly had</b> I reached the station <b>when</b> the train left. <b>No sooner did</b> the bell ring <b>than</b> the students rushed out.</i></div><div class=\"sec\">Not only… but also; both… and</div><div class=\"rev\" style=\"text-align:left!important\">Use them in pairs: <i>He is <b>not only</b> wise <b>but also</b> kind.</i></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 8. Common Errors</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><colgroup><col style=\"width:46%\"><col style=\"width:54%\"></colgroup><tr><th>Wrong</th><th>Right and why</th></tr><tr><td>He is senior than me.</td><td>senior <b>to</b> me (-ior words take ‘to’)</td></tr><tr><td>I have lived here since five years.</td><td><b>for</b> five years (length of time)</td></tr><tr><td>He has much friends.</td><td><b>many</b> friends (countable)</td></tr><tr><td>If I was a bird, I would fly.</td><td>If I <b>were</b> a bird (imaginary)</td></tr><tr><td>He denied that he did not steal.</td><td>He denied that he <b>had stolen</b> (‘deny’ is already negative)</td></tr><tr><td>He is more taller than I.</td><td><b>taller</b> (no double comparative)</td></tr><tr><td>She sings very good.</td><td>sings very <b>well</b> (adverb)</td></tr><tr><td>Each boy have a pen.</td><td>Each boy <b>has</b> a pen (singular)</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 9. Adjective or Adverb?</div><div class=\"sol-step\"><div class=\"rev\">An <b>adjective</b> tells about a noun; an <b>adverb</b> tells about a verb. After <i>is, seem, become, look, make</i> use an adjective.</div><div class=\"tbl-wrap\"><table class=\"dt\"><colgroup><col style=\"width:50%\"><col style=\"width:50%\"></colgroup><tr><th>Wrong</th><th>Right</th></tr><tr><td>Knowledge spread rapid.</td><td>Knowledge spread <b>rapidly</b>.</td></tr><tr><td>Books were very rarely and costly.</td><td>Books were very <b>rare</b> and costly.</td></tr><tr><td>She looks sadly.</td><td>She looks <b>sad</b>.</td></tr></table></div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 10. Do’s and Don’ts in the Examination</div><div class=\"sol-step\"><div class=\"pt\">Write only the incorrect and the correct word. Do <b>not</b> rewrite the passage.</div><div class=\"pt\">Correct only a <b>mistake of grammar</b>. Do not change a word because you like another.</div><div class=\"pt\">Spell the correct word properly.</div><div class=\"pt\">Find only <b>one</b> error in a line.</div><div class=\"pt\">Do not leave any line blank.</div></div>\n  </div>\n\n  <div class=\"q-card\">\n    <div class=\"q-title\">✦ 11. Word Meanings</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Word</th><th>Meaning</th></tr><tr><td style=\"white-space:nowrap\">determiner</td><td>a word used before a noun, such as a, the, few, each</td></tr><tr><td style=\"white-space:nowrap\">quantifier</td><td>a word that shows how much or how many</td></tr><tr><td style=\"white-space:nowrap\">modal</td><td>a helping verb such as can, must, should</td></tr><tr><td style=\"white-space:nowrap\">preposition</td><td>a word such as in, on, at, by</td></tr><tr><td style=\"white-space:nowrap\">conjunction</td><td>a joining word</td></tr><tr><td style=\"white-space:nowrap\">agreement</td><td>matching of subject and verb</td></tr><tr><td style=\"white-space:nowrap\">conditional</td><td>depending on ‘if’</td></tr><tr><td style=\"white-space:nowrap\">collocation</td><td>words that usually go together</td></tr></table></div></div>\n  </div>\n\n</div>",
+  "htmlExercises": {
+    "c11-eng-w6-p1": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(253, 200, 48, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FDC830; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FDC830; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFF0BF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFF0BF; font-weight: 700; }\n  .hl { color: #FDC830; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FDC830; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FDC830; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(253, 200, 48, 0.10); border: 1.5px dashed #FDC830; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FDC830; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(253, 200, 48, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(253, 200, 48, 0.18); border: 1px solid #FDC830; color: #FFF0BF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(253, 200, 48, 0.2); color: #FFF0BF; }\n  .q-card .q-text, .q-card .sub-q { color: #FDC830 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(253, 200, 48, 0.35) !important; } .q-card .q-title { color: #FDC830 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFF0BF !important; } .q-card .sol-box { border-left-color: #FDC830 !important; } .q-card .ext { background: rgba(253, 200, 48, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\">\n    <div class=\"q-title\">Passage 1: Himalayan Glaciers &amp; Climate Change</div>\n    <div class=\"q-text\">The following passage has not been edited. There is one error in each line. Identify the incorrect word and write its correction along with the line number.</div>\n    <div style=\"border:1.5px solid #FDC830;border-radius:8px;padding:12px 12px;background:rgba(253, 200, 48,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">The Himalayas, who are the youngest mountain ranges, <b>(a)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">plays a crucial role in regulating Asian climate. <b>(b)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Glaciers in these heights feeds perennial rivers <b>(c)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">like the Ganges and Indus. However, since the last <b>(d)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">decade, unprecedented warming have triggered rapid <b>(e)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">melting of ice. Scientists warns that if greenhouse <b>(f)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">emissions continued at this pace, millions will <b>(g)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">suffer from water scarcity between future years. <b>(h)</b></div></div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Line</th><th>Incorrect</th><th>Correct</th></tr><tr><td style=\"white-space:nowrap\">(a)</td><td>who</td><td>which</td></tr><tr><td style=\"white-space:nowrap\">(b)</td><td>plays</td><td>play</td></tr><tr><td style=\"white-space:nowrap\">(c)</td><td>feeds</td><td>feed</td></tr><tr><td style=\"white-space:nowrap\">(d)</td><td>since</td><td>for</td></tr><tr><td style=\"white-space:nowrap\">(e)</td><td>have</td><td>has</td></tr><tr><td style=\"white-space:nowrap\">(f)</td><td>warns</td><td>warn</td></tr><tr><td style=\"white-space:nowrap\">(g)</td><td>continued</td><td>continue</td></tr><tr><td style=\"white-space:nowrap\">(h)</td><td>between</td><td>in</td></tr></table></div><div class=\"sec\">Reasons</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(a) ‘Which’ is used for things; ‘who’ is for persons.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(b) The subject ‘Himalayas’ is plural.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(c) The subject ‘glaciers’ is plural.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(d) ‘The last decade’ is a length of time.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(e) The subject ‘warming’ is singular.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(f) The subject ‘scientists’ is plural.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(g) First conditional: if + simple present, will + first form.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(h) ‘In’ is used with a period of time.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-w6-p2": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(253, 200, 48, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FDC830; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FDC830; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFF0BF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFF0BF; font-weight: 700; }\n  .hl { color: #FDC830; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FDC830; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FDC830; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(253, 200, 48, 0.10); border: 1.5px dashed #FDC830; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FDC830; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(253, 200, 48, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(253, 200, 48, 0.18); border: 1px solid #FDC830; color: #FFF0BF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(253, 200, 48, 0.2); color: #FFF0BF; }\n  .q-card .q-text, .q-card .sub-q { color: #FDC830 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(253, 200, 48, 0.35) !important; } .q-card .q-title { color: #FDC830 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFF0BF !important; } .q-card .sol-box { border-left-color: #FDC830 !important; } .q-card .ext { background: rgba(253, 200, 48, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\">\n    <div class=\"q-title\">Passage 2: The Invention of the Printing Press</div>\n    \n    <div style=\"border:1.5px solid #FDC830;border-radius:8px;padding:12px 12px;background:rgba(253, 200, 48,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Before the invention of printing, every books <b>(a)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">were painstakingly copied by hand by scribes. <b>(b)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">This tedious process made books very rarely and <b>(c)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">costly, so that only the wealthy could afforded them. <b>(d)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">In 1440, Johannes Gutenberg have revolutionised <b>(e)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">the world by develop a movable type press. <b>(f)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Knowledge began to spread rapid across continents, <b>(g)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">transforming education among millions of ordinary citizens. <b>(h)</b></div></div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Line</th><th>Incorrect</th><th>Correct</th></tr><tr><td style=\"white-space:nowrap\">(a)</td><td>books</td><td>book</td></tr><tr><td style=\"white-space:nowrap\">(b)</td><td>were</td><td>was</td></tr><tr><td style=\"white-space:nowrap\">(c)</td><td>rarely</td><td>rare</td></tr><tr><td style=\"white-space:nowrap\">(d)</td><td>afforded</td><td>afford</td></tr><tr><td style=\"white-space:nowrap\">(e)</td><td>have</td><td>(leave out)</td></tr><tr><td style=\"white-space:nowrap\">(f)</td><td>develop</td><td>developing</td></tr><tr><td style=\"white-space:nowrap\">(g)</td><td>rapid</td><td>rapidly</td></tr><tr><td style=\"white-space:nowrap\">(h)</td><td>among</td><td>for</td></tr></table></div><div class=\"sec\">Reasons</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(a) ‘Every’ takes a singular noun.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(b) ‘Every book’ takes a singular verb.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(c) An adjective is needed, like ‘costly’.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(d) After ‘could’ the first form is used.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(e) A definite past year (1440) needs the simple past ‘revolutionised’.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(f) After the preposition ‘by’ the -ing form is used.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(g) An adverb is needed with the verb ‘spread’.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(h) Education was transformed <b>for</b> the citizens.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-w6-p3": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(253, 200, 48, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FDC830; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FDC830; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFF0BF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFF0BF; font-weight: 700; }\n  .hl { color: #FDC830; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FDC830; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FDC830; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(253, 200, 48, 0.10); border: 1.5px dashed #FDC830; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FDC830; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(253, 200, 48, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(253, 200, 48, 0.18); border: 1px solid #FDC830; color: #FFF0BF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(253, 200, 48, 0.2); color: #FFF0BF; }\n  .q-card .q-text, .q-card .sub-q { color: #FDC830 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(253, 200, 48, 0.35) !important; } .q-card .q-title { color: #FDC830 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFF0BF !important; } .q-card .sol-box { border-left-color: #FDC830 !important; } .q-card .ext { background: rgba(253, 200, 48, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\">\n    <div class=\"q-title\">Passage 3: Yoga &amp; Psychophysical Well-being</div>\n    \n    <div style=\"border:1.5px solid #FDC830;border-radius:8px;padding:12px 12px;background:rgba(253, 200, 48,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Yoga are not merely physical exercise. <b>(a)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">It is a ancient discipline that unifies <b>(b)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">the mind with body. Practising asanas <b>(c)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">regularly enhance cardiovascular endurance and <b>(d)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">relieves chronic anxiety. Many a student have <b>(e)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">discovered that pranayama improve focus <b>(f)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">while strenuous exam preparations. Everyone should <b>(g)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">dedicated twenty minutes daily to this art. <b>(h)</b></div></div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Line</th><th>Incorrect</th><th>Correct</th></tr><tr><td style=\"white-space:nowrap\">(a)</td><td>are</td><td>is</td></tr><tr><td style=\"white-space:nowrap\">(b)</td><td>a</td><td>an</td></tr><tr><td style=\"white-space:nowrap\">(c)</td><td>with</td><td>and</td></tr><tr><td style=\"white-space:nowrap\">(d)</td><td>enhance</td><td>enhances</td></tr><tr><td style=\"white-space:nowrap\">(e)</td><td>have</td><td>has</td></tr><tr><td style=\"white-space:nowrap\">(f)</td><td>improve</td><td>improves</td></tr><tr><td style=\"white-space:nowrap\">(g)</td><td>while</td><td>during</td></tr><tr><td style=\"white-space:nowrap\">(h)</td><td>dedicated</td><td>dedicate</td></tr></table></div><div class=\"sec\">Reasons</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(a) ‘Yoga’ is singular.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(b) ‘Ancient’ begins with a vowel sound.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(c) The correct expression is ‘unifies the mind and body’.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(d) The subject ‘practising asanas’ is singular.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(e) ‘Many a’ takes a singular verb.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(f) The subject ‘pranayama’ is singular.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(g) ‘During’ is used before a noun; ‘while’ needs a clause.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(h) After ‘should’ the first form is used.</div></div></div>\n  </div>\n\n</div>",
+    "c11-eng-w6-prac": "<style>\n  .q-card { background: rgba(15, 23, 42, 0.75); border: 1.5px solid rgba(253, 200, 48, 0.35); border-radius: 12px; padding: 16px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }\n  .q-title { font-size: 17.5px; font-weight: 700; color: #FDC830; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }\n  .q-text { font-size: 15.5px; color: #FFFFFF; line-height: 1.9; margin-bottom: 12px; font-weight: 500; }\n  .sub-q { font-size: 15px; font-weight: 600; margin: 12px 0 4px; line-height: 1.8; }\n  .sol-box { background: rgba(0, 0, 0, 0.32); border-left: 3.5px solid #FDC830; border-radius: 8px; padding: 14px 16px; margin-top: 12px; }\n  .sol-title { font-size: 14.5px; font-weight: 700; color: #FFF0BF; margin-bottom: 8px; }\n  .sol-step { font-size: 15px; color: #E2E8F0; line-height: 1.9; }\n  .sol-step div { margin-top: 5px; margin-bottom: 5px; }\n  .lbl { color: #FFF0BF; font-weight: 700; }\n  .hl { color: #FDC830; font-weight: 700; }\n  .rev { text-align: justify; }\n  .pt { text-align: left !important; padding-left: 16px; text-indent: -16px; }\n  .pt::before { content: \"•\"; color: #FDC830; font-weight: 700; display: inline-block; width: 16px; text-indent: 0; }\n  .sec { color: #FDC830; font-weight: 700; font-size: 15.5px; margin-top: 14px !important; text-align: left !important; }\n  .exam { background: rgba(253, 200, 48, 0.10); border: 1.5px dashed #FDC830; border-radius: 8px; padding: 10px 12px; margin: 12px 0 4px; color: #FFFFFF; text-align: left; line-height: 1.8; }\n  .exam-t { color: #FDC830; font-weight: 700; font-size: 14.5px; display: block; margin-bottom: 2px; }\n  .diagram-card { background: rgba(15, 23, 42, 0.9); border: 1.5px solid rgba(253, 200, 48, 0.4); border-radius: 10px; padding: 10px; margin: 14px 0; text-align: center; }\n  .diagram-wrapper { display: block; background: #1E1E2E; border-radius: 8px; padding: 4px; margin: 0 auto; width: 100%; box-sizing: border-box; overflow: hidden; }\n  .diagram-wrapper svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }\n  .diagram-caption { color: #CBD5E1; font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 500; }\n  .badge { display: inline-block; background: rgba(253, 200, 48, 0.18); border: 1px solid #FDC830; color: #FFF0BF; border-radius: 6px; padding: 0 8px; font-size: 12.5px; font-weight: 700; }\n  .tbl-wrap { width: 100%; overflow-x: auto; margin: 8px 0; }\n  .dt { width: 100%; border-collapse: collapse; font-size: 13px; }\n  .dt th, .dt td { border: 1px solid rgba(255, 255, 255, 0.2); padding: 6px 5px; color: #FFFFFF; line-height: 1.45; text-align: left; vertical-align: top; }\n  .dt th { background: rgba(253, 200, 48, 0.2); color: #FFF0BF; }\n  .q-card .q-text, .q-card .sub-q { color: #FDC830 !important; text-align: justify !important; }\n  .q-card .sol-step > div.rev { text-align: justify !important; }\n  .q-card .sol-step > div.pt, .q-card .sol-step > div.sec { text-align: left !important; }\n  .q-card .sol-step > div.eq { color: #FFFFFF; font-weight: 600; text-align: left !important; }\n</style>\n<style>.q-card { border-color: rgba(253, 200, 48, 0.35) !important; } .q-card .q-title { color: #FDC830 !important; font-weight: 700 !important; display: block !important; } .q-card .q-text { text-align: left !important; line-height: 1.75 !important; font-weight: 600 !important; } .q-card .sub-q { text-align: left !important; line-height: 1.75 !important; margin: 16px 0 0 !important; } .q-card .sol-step { line-height: 1.9 !important; } .q-card .sol-title { color: #FFF0BF !important; } .q-card .sol-box { border-left-color: #FDC830 !important; } .q-card .ext { background: rgba(253, 200, 48, 0.08); border-radius: 8px; padding: 12px 14px; color: #F8FAFC; font-style: italic; font-size: 15px; line-height: 1.8; text-align: justify !important; } .q-card .sol-step div.c { text-align: center !important; } .q-card .ext.poem { text-align: left !important; font-size: 13.5px; padding: 10px 10px; }</style>\n<div style=\"padding: 4px 2px;\">\n  <div class=\"q-card\">\n    <div class=\"q-title\">Passage for Practice: Tigers in India</div>\n    \n    <div style=\"border:1.5px solid #FDC830;border-radius:8px;padding:12px 12px;background:rgba(253, 200, 48,0.05)\"><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">India are home to the largest tiger population. <b>(a)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Project Tiger was launch in 1973 to save them. <b>(b)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Poaching remain a severe ecological threat. <b>(c)</b></div><div class=\"rev\" style=\"text-align:left!important;line-height:1.75;margin:3px 0!important\">Forest guards must be equipped by modern rifles. <b>(d)</b></div></div>\n    <div class=\"sol-box\"><div class=\"sol-title\">Answer:</div><div class=\"sol-step\"><div class=\"tbl-wrap\"><table class=\"dt\"><tr><th style=\"white-space:nowrap\">Line</th><th>Incorrect</th><th>Correct</th></tr><tr><td style=\"white-space:nowrap\">(a)</td><td>are</td><td>is</td></tr><tr><td style=\"white-space:nowrap\">(b)</td><td>launch</td><td>launched</td></tr><tr><td style=\"white-space:nowrap\">(c)</td><td>remain</td><td>remains</td></tr><tr><td style=\"white-space:nowrap\">(d)</td><td>by</td><td>with</td></tr></table></div><div class=\"sec\">Reasons</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(a) ‘India’ is singular.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(b) Passive voice: was + third form.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(c) The subject ‘poaching’ is singular.</div><div class=\"rev\" style=\"text-align:left!important;padding-left:26px;text-indent:-26px\">(d) The correct expression is ‘equipped with’.</div></div></div>\n  </div>\n\n</div>"
   },
-  {
-    "id": "c11-eng-w6-mcq-2",
-    "question": "Identify the grammatically correct sentence using the quantifier 'few' / 'a few':",
-    "options": [
-      "A):   I have little friends in the new school, so we play football every evening.",
-      "B):   Although he was new to the city, he managed to make a few good friends.",
-      "C):   He has much friends who visit him on Sundays.",
-      "D):   She has a little friends living in Jammu."
-    ],
-    "correctAnswer": "b",
-    "explanation": "'Friends' is a countable noun, so it requires 'few' or 'a few' (not 'little' or 'much'). 'A few' conveys the positive sense of having some friends."
-  },
-  {
-    "id": "c11-eng-w6-mcq-3",
-    "question": "What is the error in the sentence: 'He is senior than all his colleagues in the department'?",
-    "options": [
-      "A):   'He' should be replaced by 'Him'",
-      "B):   'All' should be replaced by 'Every'",
-      "C):   'Than' should be replaced by 'To'",
-      "D):   'Department' should be replaced by 'Factory'"
-    ],
-    "correctAnswer": "c",
-    "explanation": "Latin comparative adjectives ending in '-ior' (senior, junior, superior, inferior, prior) take the preposition 'to', never the conjunction 'than'. Hence: 'He is senior to all his colleagues'."
-  },
-  {
-    "id": "c11-eng-w6-mcq-4",
-    "question": "Which tense form correctly fills the conditional sentence: 'If she had informed me earlier, I ________ at the station.'?",
-    "options": [
-      "A):   will meet her",
-      "B):   would meet her",
-      "C):   had met her",
-      "D):   would have met her"
-    ],
-    "correctAnswer": "d",
-    "explanation": "In a third conditional sentence expressing an unreal past scenario (If + past perfect), the main clause must strictly use 'would have + V3'. Hence: 'would have met her'."
-  },
-  {
-    "id": "c11-eng-w6-mcq-5",
-    "question": "Why is the sentence 'Although he worked tirelessly, but he failed the examination' grammatically incorrect?",
-    "options": [
-      "A):   'Although' and 'but' are both adversative conjunctions; using both creates an erroneous double conjunction",
-      "B):   'Tirelessly' is an illegal adverb in modern English",
-      "C):   'Examination' must always be preceded by the definite article 'the'",
-      "D):   'Failed' must be followed by the preposition 'into'"
-    ],
-    "correctAnswer": "a",
-    "explanation": "'Although' and 'but' express contrast. Pairing 'although' with 'but' in the same sentence is redundant. The correct structure is: 'Although he worked tirelessly, he failed the examination.'"
-  },
-  {
-    "id": "c11-eng-w6-mcq-6",
-    "question": "Which of the following sentences correctly handles the negative conjunction 'lest'?",
-    "options": [
-      "A):   Run fast lest you will not miss the morning bus.",
-      "B):   Run fast lest you should miss the morning bus.",
-      "C):   Run fast lest you may not miss the morning bus.",
-      "D):   Run fast lest you did miss the morning bus."
-    ],
-    "correctAnswer": "b",
-    "explanation": "'Lest' means 'for fear that' and inherently contains a negative meaning. It is strictly followed by the auxiliary modal 'should' and NEVER takes 'not'."
-  },
-  {
-    "id": "c11-eng-w6-mcq-7",
-    "question": "Identify the correction for the error in: 'Neither the manager nor his assistants was present in the meeting.'",
-    "options": [
-      "A):   'Neither' should be changed to 'Either'",
-      "B):   'Meeting' should be changed to 'Conference'",
-      "C):   'Was' should be changed to 'Were'",
-      "D):   'Assistants' should be changed to 'Assistant'"
-    ],
-    "correctAnswer": "c",
-    "explanation": "With correlative conjunctions 'Neither... nor', the verb agrees with the closer subject. Since 'his assistants' is plural, the verb must be plural ('were')."
-  },
-  {
-    "id": "c11-eng-w6-mcq-8",
-    "question": "What is the grammatical error in: 'I have purchased this laptop three days ago'?",
-    "options": [
-      "A):   'Laptop' should be pluralized",
-      "B):   'Three' should be spelled in Roman numerals",
-      "C):   'Ago' should be replaced by 'before'",
-      "D):   'Have purchased' should be changed to 'purchased' because specific past time points require Simple Past"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Whenever an adverb of past time (such as 'yesterday', 'ago', 'in 2020') is specified, the sentence must use the Simple Past tense (V2), not the Present Perfect tense."
-  },
-  {
-    "id": "c11-eng-w6-mcq-9",
-    "question": "Which of the following demonstrates the correct use of prepositions for date, time, and month?",
-    "options": [
-      "A):   The conference starts at 10:00 AM on Monday in November.",
-      "B):   The conference starts on 10:00 AM in Monday at November.",
-      "C):   The conference starts in 10:00 AM at Monday on November.",
-      "D):   The conference starts by 10:00 AM for Monday of November."
-    ],
-    "correctAnswer": "a",
-    "explanation": "The standard English rules for time prepositions dictate: 'at' for precise clock times (at 10:00 AM), 'on' for specific days/dates (on Monday), and 'in' for months/years (in November)."
-  },
-  {
-    "id": "c11-eng-w6-mcq-10",
-    "question": "In the sentence 'Many a soldier ________ laid down their life for the country', which verb is syntactically accurate?",
-    "options": [
-      "A):   have",
-      "B):   has",
-      "C):   are",
-      "D):   were"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The idiomatic structure 'Many a + singular noun' is grammatically singular in form and always takes a singular verb ('has laid down')."
-  },
-  {
-    "id": "c11-eng-w6-mcq-11",
-    "question": "What is the correct preposition in: 'She was congratulated ________ her remarkable victory in the state championships'?",
-    "options": [
-      "A):   for",
-      "B):   with",
-      "C):   on",
-      "D):   about"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The verb 'congratulate' takes the fixed preposition 'on' (congratulate someone ON something). Using 'for' is an extremely common board examination trap."
-  },
-  {
-    "id": "c11-eng-w6-mcq-12",
-    "question": "Identify the correction for: 'The police has arrested the burglar who broke into the shop.'",
-    "options": [
-      "A):   'Burglar' should be changed to 'Thiefs'",
-      "B):   'Who' should be changed to 'Which'",
-      "C):   'Into' should be changed to 'Inside of'",
-      "D):   'Has' should be changed to 'Have' because 'Police' is a collective plural noun"
-    ],
-    "correctAnswer": "d",
-    "explanation": "In English grammar, 'police' is a plural collective noun that always takes a plural verb ('The police have arrested...')."
-  },
-  {
-    "id": "c11-eng-w6-mcq-13",
-    "question": "Which of the following sentences correctly employs the past subjunctive mood for an unreal wish?",
-    "options": [
-      "A):   I wish I were the Prime Minister of this nation.",
-      "B):   I wish I was the Prime Minister of this nation.",
-      "C):   I wish I am the Prime Minister of this nation.",
-      "D):   I wish I will be the Prime Minister of this nation."
-    ],
-    "correctAnswer": "a",
-    "explanation": "In expressing hypothetical, counter-factual wishes or conditions contrary to fact, the subjunctive form 'were' is used for all persons (including I, he, she, it)."
-  },
-  {
-    "id": "c11-eng-w6-mcq-14",
-    "question": "What is the error in: 'Scarcely had he entered the room than the lights went out'?",
-    "options": [
-      "A):   'Entered' should be 'Entering'",
-      "B):   'Than' should be replaced by 'When'",
-      "C):   'Had' should be moved after 'he'",
-      "D):   'Out' should be 'Off'"
-    ],
-    "correctAnswer": "b",
-    "explanation": "'Scarcely' and 'Hardly' are always correlated with 'when' (Scarcely... when), while 'No sooner' is correlated with 'than' (No sooner... than)."
-  },
-  {
-    "id": "c11-eng-w6-mcq-15",
-    "question": "Which determiner completes the sentence correctly: 'There is ________ milk left in the refrigerator, so we cannot make tea.'?",
-    "options": [
-      "A):   a few",
-      "B):   a little",
-      "C):   little",
-      "D):   many"
-    ],
-    "correctAnswer": "c",
-    "explanation": "The context indicates that tea cannot be made, implying an almost negligible, negative quantity. For uncountable nouns (milk) in a negative sense, 'little' is used."
-  },
-  {
-    "id": "c11-eng-w6-mcq-16",
-    "question": "What is the error in: 'Each of the participants were given a certificate of appreciation'?",
-    "options": [
-      "A):   'Participants' should be 'Participant'",
-      "B):   'Certificate' should be 'Certificates'",
-      "C):   'Given' should be 'Gave'",
-      "D):   'Were' should be replaced by 'Was' because 'Each' is a distributive singular pronoun"
-    ],
-    "correctAnswer": "d",
-    "explanation": "The pronoun 'Each' is distributive and grammatically singular. Even though it is followed by the plural phrase 'of the participants', the verb must remain singular ('was given')."
-  },
-  {
-    "id": "c11-eng-w6-mcq-17",
-    "question": "In the sentence 'She insisted ________ accompanying us to the museum', which preposition is required?",
-    "options": [
-      "A):   on",
-      "B):   for",
-      "C):   at",
-      "D):   with"
-    ],
-    "correctAnswer": "a",
-    "explanation": "The verb 'insist' takes the fixed preposition 'on' followed by a gerund ('insisted on accompanying us')."
-  },
-  {
-    "id": "c11-eng-w6-mcq-18",
-    "question": "Identify the correction in: 'He prevented me to go out in the torrential rain.'",
-    "options": [
-      "A):   'Torrential' should be 'Heavy'",
-      "B):   'To go' should be changed to 'From going'",
-      "C):   'Me' should be 'My'",
-      "D):   'Out' should be 'Outside'"
-    ],
-    "correctAnswer": "b",
-    "explanation": "The verb 'prevent' requires the construction 'prevent someone FROM doing something' (prevent from going), not an infinitive 'to go'."
-  },
-  {
-    "id": "c11-eng-w6-mcq-19",
-    "question": "What is the syntactically correct form of: 'Ten miles are a long distance to walk on foot'?",
-    "options": [
-      "A):   Ten miles were a long distance to walk on foot.",
-      "B):   Ten mile is a long distance to walk on foot.",
-      "C):   Ten miles is a long distance to walk on foot.",
-      "D):   Ten miles has been a long distance to walk on foot."
-    ],
-    "correctAnswer": "c",
-    "explanation": "When a plural noun of distance, time, weight, or money represents a single collective unit or quantity, it takes a singular verb ('Ten miles is...')."
-  },
-  {
-    "id": "c11-eng-w6-mcq-20",
-    "question": "Why should you never write the entire corrected passage in board editing questions?",
-    "options": [
-      "A):   Because the examiner will penalize you 5 marks for writing too clearly",
-      "B):   Because cursive handwriting is banned by the board",
-      "C):   Because pens run out of ink quickly in winter exams",
-      "D):   Because the board marking scheme strictly demands the two-column 'Incorrect Word -> Correct Word' table; rewriting the whole passage wastes critical exam time"
-    ],
-    "correctAnswer": "d",
-    "explanation": "Official board instructions instruct candidates to record their answers in a neat two-column table (Incorrect Word | Correct Word). Rewriting the entire passage squanders valuable exam minutes with zero extra marks."
-  }
-];
+  "introduction": "Grammar Error Correction Master Toolkit",
+  "definitions": [],
+  "keyPoints": [],
+  "formulas": [],
+  "crux": [],
+  "mcqs": [
+    {
+      "id": "c11-eng-w6-mcq-1",
+      "question": "<div style='text-align: justify;'>Which of the following sentences correctly applies the rule of Subject-Verb Agreement with parenthetical phrases like ‘as well as’?</div>",
+      "options": [
+        "A):   The Principal, as well as the teachers, was present.",
+        "B):   The Principal, as well as the teachers, were present.",
+        "C):   The Principal, as well as the teachers, are present yesterday.",
+        "D):   The Principal, as well as the teachers, have been present."
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The verb agrees with the first subject, ‘The Principal’, which is singular.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-2",
+      "question": "<div style='text-align: justify;'>Identify the grammatically correct sentence using the quantifier ‘few’ / ‘a few’:</div>",
+      "options": [
+        "A):   I have little friends in the new school.",
+        "B):   He has much friends who visit him on Sundays.",
+        "C):   He managed to make a few good friends.",
+        "D):   She has a little friends living in Jammu."
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Friends’ is countable, so ‘a few’ is correct.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-3",
+      "question": "<div style='text-align: justify;'>What is the error in the sentence: ‘He is senior than all his colleagues in the department’?</div>",
+      "options": [
+        "A):   ‘He’ should be replaced by ‘him’",
+        "B):   ‘All’ should be replaced by ‘every’",
+        "C):   ‘Than’ should be replaced by ‘to’",
+        "D):   ‘Department’ should be ‘factory’"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Senior’ takes the preposition ‘to’.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-4",
+      "question": "<div style='text-align: justify;'>Which tense form correctly fills the conditional sentence: ‘If she had informed me earlier, I ________ at the station.’?</div>",
+      "options": [
+        "A):   would have met her",
+        "B):   will meet her",
+        "C):   would meet her",
+        "D):   had met her"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Third conditional: if + past perfect, would have + third form.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-5",
+      "question": "<div style='text-align: justify;'>Why is the sentence ‘Although he worked tirelessly, but he failed the examination’ grammatically incorrect?</div>",
+      "options": [
+        "A):   ‘Tirelessly’ is not an English word",
+        "B):   ‘Examination’ must always have ‘the’ before it",
+        "C):   ‘Failed’ must be followed by ‘into’",
+        "D):   ‘Although’ and ‘but’ cannot be used together"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Use only one of the two.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-6",
+      "question": "<div style='text-align: justify;'>Which of the following sentences correctly handles the negative conjunction ‘lest’?</div>",
+      "options": [
+        "A):   Run fast lest you will not miss the morning bus.",
+        "B):   Run fast lest you may not miss the morning bus.",
+        "C):   Run fast lest you did miss the morning bus.",
+        "D):   Run fast lest you should miss the morning bus."
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Lest’ is followed by ‘should’ and never by ‘not’.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-7",
+      "question": "<div style='text-align: justify;'>Identify the correction for the error in: ‘Neither the manager nor his assistants was present in the meeting.’</div>",
+      "options": [
+        "A):   ‘Neither’ should be changed to ‘either’",
+        "B):   ‘Was’ should be changed to ‘were’",
+        "C):   ‘Meeting’ should be ‘conference’",
+        "D):   ‘Assistants’ should be ‘assistant’"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The verb agrees with the nearer subject, ‘his assistants’.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-8",
+      "question": "<div style='text-align: justify;'>What is the grammatical error in: ‘I have purchased this laptop three days ago’?</div>",
+      "options": [
+        "A):   ‘Laptop’ should be plural in this sentence",
+        "B):   ‘Three’ should be in Roman numerals",
+        "C):   ‘Ago’ should be replaced by ‘before’",
+        "D):   ‘Have purchased’ should be ‘purchased’"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>With ‘ago’ the simple past is used.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-9",
+      "question": "<div style='text-align: justify;'>Which of the following demonstrates the correct use of prepositions for date, time, and month?</div>",
+      "options": [
+        "A):   on 10:00 a.m. in Monday at November",
+        "B):   in 10:00 a.m. at Monday on November",
+        "C):   by 10:00 a.m. for Monday of November",
+        "D):   at 10:00 a.m. on Monday in November"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘At’ for clock time, ‘on’ for days and ‘in’ for months.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-10",
+      "question": "<div style='text-align: justify;'>In the sentence ‘Many a soldier ________ laid down their life for the country’, which verb is syntactically accurate?</div>",
+      "options": [
+        "A):   has",
+        "B):   have",
+        "C):   are",
+        "D):   were"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘Many a’ takes a singular verb.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-11",
+      "question": "<div style='text-align: justify;'>What is the correct preposition in: ‘She was congratulated ________ her remarkable victory in the state championships’?</div>",
+      "options": [
+        "A):   for",
+        "B):   on",
+        "C):   with",
+        "D):   about"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>We congratulate a person on something.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-12",
+      "question": "<div style='text-align: justify;'>Identify the correction for: ‘The police has arrested the burglar who broke into the shop.’</div>",
+      "options": [
+        "A):   ‘Burglar’ should be ‘thiefs’",
+        "B):   ‘Who’ should be ‘which’",
+        "C):   ‘Has’ should be ‘have’",
+        "D):   ‘Into’ should be ‘inside of’"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Police’ always takes a plural verb.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-13",
+      "question": "<div style='text-align: justify;'>Which of the following sentences correctly employs the past subjunctive mood for an unreal wish?</div>",
+      "options": [
+        "A):   I wish I were the Prime Minister.",
+        "B):   I wish I was the Prime Minister.",
+        "C):   I wish I am the Prime Minister.",
+        "D):   I wish I will be the Prime Minister."
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>In an imaginary wish ‘were’ is used with all persons.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-14",
+      "question": "<div style='text-align: justify;'>What is the error in: ‘Scarcely had he entered the room than the lights went out’?</div>",
+      "options": [
+        "A):   ‘Entered’ should be ‘entering’",
+        "B):   ‘Than’ should be replaced by ‘when’",
+        "C):   ‘Had’ should come after ‘he’",
+        "D):   ‘Out’ should be ‘off’"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Scarcely’ goes with ‘when’.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-15",
+      "question": "<div style='text-align: justify;'>Which determiner completes the sentence correctly: ‘There is ________ milk left in the refrigerator, so we cannot make tea.’?</div>",
+      "options": [
+        "A):   a few",
+        "B):   little",
+        "C):   a little",
+        "D):   many"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Little’ means almost none, so tea cannot be made.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-16",
+      "question": "<div style='text-align: justify;'>What is the error in: ‘Each of the participants were given a certificate of appreciation’?</div>",
+      "options": [
+        "A):   ‘Were’ should be replaced by ‘was’",
+        "B):   ‘Participants’ should be ‘participant’",
+        "C):   ‘Certificate’ should be ‘certificates’",
+        "D):   ‘Given’ should be replaced by ‘gave’"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘Each’ takes a singular verb.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-17",
+      "question": "<div style='text-align: justify;'>In the sentence ‘She insisted ________ accompanying us to the museum’, which preposition is required?</div>",
+      "options": [
+        "A):   for",
+        "B):   at",
+        "C):   on",
+        "D):   with"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Insist’ is followed by ‘on’.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-18",
+      "question": "<div style='text-align: justify;'>Identify the correction in: ‘He prevented me to go out in the torrential rain.’</div>",
+      "options": [
+        "A):   ‘Torrential’ should be ‘heavy’",
+        "B):   ‘Me’ should be ‘my’",
+        "C):   ‘Out’ should be ‘outside’",
+        "D):   ‘To go’ should be ‘from going’"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>We prevent a person from doing something.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-19",
+      "question": "<div style='text-align: justify;'>What is the syntactically correct form of: ‘Ten miles are a long distance to walk on foot’?</div>",
+      "options": [
+        "A):   Ten miles were a long distance to walk on foot.",
+        "B):   Ten mile is a long distance to walk on foot.",
+        "C):   Ten miles is a long distance to walk on foot.",
+        "D):   Ten miles has been a long distance to walk on foot."
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A distance taken as one amount is singular.</div>"
+    },
+    {
+      "id": "c11-eng-w6-mcq-20",
+      "question": "<div style='text-align: justify;'>Why should you never write the entire corrected passage in board editing questions?</div>",
+      "options": [
+        "A):   Marks are cut for writing clearly",
+        "B):   Only the incorrect and correct words are asked",
+        "C):   Joined handwriting is banned",
+        "D):   Pens run out of ink in winter"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Rewriting the passage wastes time and brings no marks.</div>"
+    }
+  ],
+  "summary": [],
+  "exercises": [
+    {
+      "id": "c11-eng-w6-p1",
+      "name": "Passage 1",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-w6-p2",
+      "name": "Passage 2",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-w6-p3",
+      "name": "Passage 3",
+      "questions": []
+    },
+    {
+      "id": "c11-eng-w6-prac",
+      "name": "Practice",
+      "questions": []
+    }
+  ],
+  "examples": []
+};

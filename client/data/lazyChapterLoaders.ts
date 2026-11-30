@@ -2060,19 +2060,7 @@ export const lazyChapterLoaders: Record<string, () => any> = {
   "c11-eng-w3": () => require("./content/c11-eng-w3").c11EngW3,
   "c11-eng-w4": () => require("./content/c11-eng-w4").c11EngW4,
   "c11-eng-w5": () => require("./content/c11-eng-w5").c11EngW5,
-  "c11-eng-w6": () => {
-    const mod = require("./content/c11-eng-w6");
-    return {
-      id: "c11-eng-w6",
-      number: 6,
-      title: "Grammar Error Correction Master Toolkit",
-      htmlOverview: mod.c11EngW6HtmlOverview,
-      htmlExercises: { "ex-c11-eng": mod.c11EngW6HtmlSolutions },
-      mcqs: mod.c11EngW6Mcqs,
-      exercises: [{ id: "ex-c11-eng", name: "Q & A", questions: [] }],
-      isHtmlView: true,
-    };
-  },
+  "c11-eng-w6": () => require("./content/c11-eng-w6").c11EngW6,
   "c12-eng-f1": () => {
     const mod = require("./content/c12-eng-f1");
     return {
