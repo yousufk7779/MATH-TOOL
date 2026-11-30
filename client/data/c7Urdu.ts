@@ -31,6 +31,8 @@ export const C7_URDU: C7UrduEntry[] = [
   { id: "c7-urdu-12", number: 12, name: "سرینگر سے کرگل تک", category: "Prose", genre: "نثر", page: 68, gradient: ["#4FACFE", "#0072FF"] },
   { id: "c7-urdu-13", number: 13, name: "نیوٹن کا کارنامہ", category: "Prose", genre: "نثر", page: 77, gradient: ["#FF7A85", "#FFC371"] },
   { id: "c7-urdu-14", number: 14, name: "بُرزہ ہامہ کی تاریخی اہمیت", category: "Prose", genre: "نثر", page: 85, gradient: ["#F7971E", "#FFD200"] },
+  { id: "c7-urdu-16", number: 16, name: "سائنس اور جنگ", category: "Prose", genre: "نثر", page: 96, gradient: ["#FF7675", "#C0392B"] },
+  { id: "c7-urdu-17", number: 17, name: "کشمیر کے دلکش باغات", category: "Prose", genre: "نثر", page: 101, gradient: ["#A3E635", "#3F8F29"] },
   // حصۂ نظم
   { id: "c7-urdu-1", number: 1, name: "ترانۂ وحدت", category: "Nazms", genre: "نظم", page: 7, gradient: ["#2ECC8F", "#0B6E4F"] },
   { id: "c7-urdu-4", number: 4, name: "نعت", category: "Nazms", genre: "نظم", page: 29, gradient: ["#FF4DA6", "#FC6767"] },
