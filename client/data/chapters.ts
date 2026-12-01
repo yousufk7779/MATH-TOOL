@@ -123,7 +123,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       // Part A: Indian Constitution at Work (40 Marks)
       { id: "c11-pol-1", number: 1, name: "Making of the Constitution", color: "#FF512F", marks: "3 Marks", section: "Part A" },
       { id: "c11-pol-2", number: 2, name: "Fundamental Rights", color: "#00C6FF", marks: "5 Marks", section: "Part A" },
-      { id: "c11-pol-3", number: 3, name: "System of Representational Democracy", color: "#11998E", marks: "6 Marks", section: "Part A" },
+      { id: "c11-pol-3", number: 3, name: "System of Representational Democracy", color: "#26C6B6", marks: "6 Marks", section: "Part A" },
       { id: "c11-pol-4", number: 4, name: "Executive in a Parliamentary System", color: "#8E2DE2", marks: "4 Marks", section: "Part A" },
       { id: "c11-pol-5", number: 5, name: "Legislature at the Central and State Level", color: "#FF8A65", marks: "4 Marks", section: "Part A" },
       { id: "c11-pol-6", number: 6, name: "Judiciary", color: "#FDC830", marks: "4 Marks", section: "Part A" },
@@ -1701,7 +1701,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   // Class 11 Political Science (18 Chapters - Vibrant Two-Stop Gradients)
   if (chapterId === "c11-pol-1") return ["#FF512F", "#DD2476"]; // Sunset Crimson
   if (chapterId === "c11-pol-2") return ["#00C6FF", "#0072FF"]; // Ocean Cyan
-  if (chapterId === "c11-pol-3") return ["#11998E", "#38EF7D"]; // Mint Teal
+  if (chapterId === "c11-pol-3") return ["#26C6B6", "#38EF7D"]; // Mint Teal
   if (chapterId === "c11-pol-4") return ["#8E2DE2", "#4A00E0"]; // Royal Violet
   if (chapterId === "c11-pol-5") return ["#FF8A65", "#FF5722"]; // Coral Flame
   if (chapterId === "c11-pol-6") return ["#FDC830", "#F37335"]; // Amber Sunburst
