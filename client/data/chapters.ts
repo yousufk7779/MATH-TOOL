@@ -116,7 +116,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c11-edu-4", number: 4, name: "Sociological Foundations of Education", color: "#B57BFF" },
       { id: "c11-edu-5", number: 5, name: "Guidance and Counseling", color: "#FF8A65" },
       { id: "c11-edu-6", number: 6, name: "National Educational Policy 2020 and the Curriculum Frameworks", color: "#FDC830" },
-      { id: "c11-edu-7", number: 7, name: "Statistics and Education", color: "#FF007F" },
+      { id: "c11-edu-7", number: 7, name: "Statistics and Education", color: "#FF5CAB" },
       { id: "c11-edu-8", number: 8, name: "Peace and Value Education", color: "#29B6F6" },
     ],
     "Political Science": [
@@ -1636,7 +1636,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c11-edu-4") return ["#B57BFF", "#8E2DE2"]; // Violet Purple
   if (chapterId === "c11-edu-5") return ["#FF8A65", "#FF3D00"]; // Deep Orange
   if (chapterId === "c11-edu-6") return ["#FDC830", "#F39C12"]; // Golden Amber
-  if (chapterId === "c11-edu-7") return ["#FF007F", "#C2185B"]; // Neon Rose
+  if (chapterId === "c11-edu-7") return ["#FF5CAB", "#C2185B"]; // Neon Rose
   if (chapterId === "c11-edu-8") return ["#29B6F6", "#0288D1"]; // Sky Royal Blue
 
   // Class 12 Education (8 Chapters - Vibrant Multi-Color Gradients)
