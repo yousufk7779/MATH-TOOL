@@ -262,7 +262,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c11-phy-4", number: 4, name: "Work, Energy and Power", color: "#00c6ff" },
       { id: "c11-phy-5", number: 5, name: "Motion of System of Particles and Rigid Body", color: "#E07BF0" },
       { id: "c11-phy-6", number: 6, name: "Gravitation", color: "#FDC830" },
-      { id: "c11-phy-7", number: 7, name: "Properties of Bulk Matter", color: "#FF007F" },
+      { id: "c11-phy-7", number: 7, name: "Properties of Bulk Matter", color: "#FF4D94" },
       { id: "c11-phy-8", number: 8, name: "Thermodynamics", color: "#26C6DA" },
       { id: "c11-phy-9", number: 9, name: "Behaviour of Perfect Gases and Kinetic Theory of Gases", color: "#42A5F5" },
       { id: "c11-phy-10", number: 10, name: "Oscillations and Waves", color: "#00E5FF" },
@@ -1580,7 +1580,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c11-phy-4") return ["#00c6ff", "#0072ff"];
   if (chapterId === "c11-phy-5") return ["#E07BF0", "#AB47BC"];
   if (chapterId === "c11-phy-6") return ["#FDC830", "#F39C12"];
-  if (chapterId === "c11-phy-7") return ["#FF007F", "#C2185B"];
+  if (chapterId === "c11-phy-7") return ["#FF4D94", "#FF007F"];
   if (chapterId === "c11-phy-8") return ["#26C6DA", "#00838F"];
   if (chapterId === "c11-phy-9") return ["#42A5F5", "#1E88E5"];
   if (chapterId === "c11-phy-10") return ["#00E5FF", "#00838F"];
