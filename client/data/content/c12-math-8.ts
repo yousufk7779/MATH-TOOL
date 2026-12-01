@@ -99,7 +99,7 @@ export const c12Math8: ChapterContent = {
     },
     {
       "id": "c12-math-8-mcq-3",
-      "question": "The area bounded by the curve y = f(x), x2011axis, and ordinates x = a, x = b is computed using:",
+      "question": "The area bounded by the curve y = f(x), x‑axis, and ordinates x = a, x = b is computed using:",
       "options": [
         "A):   ∫ [a to b] x dy",
         "B):   ∫ [a to b] y dx",
@@ -111,7 +111,7 @@ export const c12Math8: ChapterContent = {
     },
     {
       "id": "c12-math-8-mcq-4",
-      "question": "Area bounded by the curve x = g(y), the y2011axis, and horizontal lines y = c and y = d is:",
+      "question": "Area bounded by the curve x = g(y), the y‑axis, and horizontal lines y = c and y = d is:",
       "options": [
         "A):   ∫ [c to d] y dx",
         "B):   ∫ [c to d] x dy",
@@ -147,7 +147,7 @@ export const c12Math8: ChapterContent = {
     },
     {
       "id": "c12-math-8-mcq-7",
-      "question": "Area of the region bounded by y² = 4x, y2011axis, and line y = 3 is:",
+      "question": "Area of the region bounded by y² = 4x, y‑axis, and line y = 3 is:",
       "options": [
         "A):   2",
         "B):   9/4",
@@ -159,7 +159,7 @@ export const c12Math8: ChapterContent = {
     },
     {
       "id": "c12-math-8-mcq-8",
-      "question": "The area bounded by y = x³, the x2011axis, and ordinates x = −1 and x = 1 is:",
+      "question": "The area bounded by y = x³, the x‑axis, and ordinates x = −1 and x = 1 is:",
       "options": [
         "A):   0",
         "B):   1/2",
@@ -267,7 +267,7 @@ export const c12Math8: ChapterContent = {
     },
     {
       "id": "c12-math-8-mcq-17",
-      "question": "The area bounded by y = x|x|, the x2011axis, and lines x = −1 and x = 1 is:",
+      "question": "The area bounded by y = x|x|, the x‑axis, and lines x = −1 and x = 1 is:",
       "options": [
         "A):   0",
         "B):   1/3",
@@ -291,7 +291,7 @@ export const c12Math8: ChapterContent = {
     },
     {
       "id": "c12-math-8-mcq-19",
-      "question": "The area bounded by y2011axis, y = cos x and y = sin x for 0 ≤ x ≤ π/2 is:",
+      "question": "The area bounded by y‑axis, y = cos x and y = sin x for 0 ≤ x ≤ π/2 is:",
       "options": [
         "A):   2(√2 − 1)",
         "B):   √2 − 1",
@@ -335,7 +335,7 @@ export const c12Math8: ChapterContent = {
         "D):   1/2"
       ],
       "correctAnswer": "B",
-      "explanation": "In 1st quadrant, Area = ∫ [0 to 1] (x − x²) dx = 1/6. By y2011axis symmetry, Total Area = 2 × (1/6) = 1/3 sq. units."
+      "explanation": "In 1st quadrant, Area = ∫ [0 to 1] (x − x²) dx = 1/6. By y‑axis symmetry, Total Area = 2 × (1/6) = 1/3 sq. units."
     },
     {
       "id": "c12-math-8-mcq-23",
