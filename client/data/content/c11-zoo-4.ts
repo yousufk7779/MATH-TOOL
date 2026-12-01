@@ -10,8 +10,8 @@ export const c11Zoo4Mcqs = [
     "question": "What is the normal Tidal Volume (TV) of air inspired or expired during normal restful breathing in a healthy human adult?",
     "options": [
       "A):   Approximately 500 mL",
-      "B):   1,000 − 1,100 mL",
-      "C):   2,500 − 3,000 mL",
+      "B):   1,000–1,100 mL",
+      "C):   2,500–3,000 mL",
       "D):   1,200 mL"
     ],
     "correctAnswer": "a",
@@ -51,7 +51,7 @@ export const c11Zoo4Mcqs = [
       "D):   Sinoatrial (SA) node"
     ],
     "correctAnswer": "d",
-    "explanation": "The Sinoatrial (SA) node located in the right upper corner of the right atrium possesses the highest rate of automaticity (~70-75/min)."
+    "explanation": "The Sinoatrial (SA) node located in the right upper corner of the right atrium possesses the highest rate of automaticity (~70–75/min)."
   },
   {
     "id": "c11-zoo-4-mcq-5",
@@ -303,6 +303,6 @@ export const c11Zoo4Mcqs = [
       "D):   TLC − ERV"
     ],
     "correctAnswer": "b",
-    "explanation": "Vital Capacity (VC) is the maximum volume of air that can be expired after maximum inspiration: VC = TV + IRV + ERV (~3,500 − 4,500 mL)."
+    "explanation": "Vital Capacity (VC) is the maximum volume of air that can be expired after maximum inspiration: VC = TV + IRV + ERV (~3,500–4,500 mL)."
   }
 ];
