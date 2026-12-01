@@ -113,7 +113,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c11-edu-1", number: 1, name: "Concept and Nature of Education", color: "#FF512F" },
       { id: "c11-edu-2", number: 2, name: "Aims of Education", color: "#00C6FF" },
       { id: "c11-edu-3", number: 3, name: "Psychological Foundations of Education", color: "#26C6B6" },
-      { id: "c11-edu-4", number: 4, name: "Sociological Foundations of Education", color: "#8E2DE2" },
+      { id: "c11-edu-4", number: 4, name: "Sociological Foundations of Education", color: "#B57BFF" },
       { id: "c11-edu-5", number: 5, name: "Guidance and Counseling", color: "#FF8A65" },
       { id: "c11-edu-6", number: 6, name: "National Educational Policy 2020 and the Curriculum Frameworks", color: "#FDC830" },
       { id: "c11-edu-7", number: 7, name: "Statistics and Education", color: "#FF007F" },
@@ -1633,7 +1633,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c11-edu-1") return ["#FF512F", "#DD2476"]; // Sunset Coral
   if (chapterId === "c11-edu-2") return ["#00C6FF", "#0072FF"]; // Electric Cyan
   if (chapterId === "c11-edu-3") return ["#26C6B6", "#38EF7D"]; // Mint Emerald
-  if (chapterId === "c11-edu-4") return ["#8E2DE2", "#4A00E0"]; // Violet Purple
+  if (chapterId === "c11-edu-4") return ["#B57BFF", "#8E2DE2"]; // Violet Purple
   if (chapterId === "c11-edu-5") return ["#FF8A65", "#FF3D00"]; // Deep Orange
   if (chapterId === "c11-edu-6") return ["#FDC830", "#F39C12"]; // Golden Amber
   if (chapterId === "c11-edu-7") return ["#FF007F", "#C2185B"]; // Neon Rose
