@@ -140,7 +140,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c11-pol-15", number: 15, name: "Rights", color: "#00C853", marks: "4 Marks", section: "Part B" },
       { id: "c11-pol-16", number: 16, name: "Citizenship", color: "#FFAB00", marks: "4 Marks", section: "Part B" },
       { id: "c11-pol-17", number: 17, name: "Nationalism", color: "#00E5FF", marks: "4 Marks", section: "Part B" },
-      { id: "c11-pol-18", number: 18, name: "Secularism", color: "#E91E63", marks: "6 Marks", section: "Part B" },
+      { id: "c11-pol-18", number: 18, name: "Secularism", color: "#FF5C8D", marks: "6 Marks", section: "Part B" },
     ],
   },
   // Class 10 English (JKBOSE Tulip Series Book-X): Prose, Poetry, Short Stories, Play, Grammar & Writing Skills
@@ -1716,7 +1716,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c11-pol-15") return ["#00C853", "#64DD17"]; // Vibrant Green
   if (chapterId === "c11-pol-16") return ["#FFAB00", "#FF6D00"]; // Golden Honey
   if (chapterId === "c11-pol-17") return ["#00E5FF", "#0091EA"]; // Electric Azure
-  if (chapterId === "c11-pol-18") return ["#E91E63", "#C2185B"]; // Pink Ruby
+  if (chapterId === "c11-pol-18") return ["#FF5C8D", "#C2185B"]; // Pink Ruby
 
   if (chapterId === "c7-math-10") return JiguuColors.gradients.gold;
   if (chapterId === "c7-math-11") return JiguuColors.gradients.pink;
