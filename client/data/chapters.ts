@@ -129,7 +129,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c11-pol-6", number: 6, name: "Judiciary", color: "#FDC830", marks: "4 Marks", section: "Part A" },
       { id: "c11-pol-7", number: 7, name: "Federalism", color: "#00E676", marks: "6 Marks", section: "Part A" },
       { id: "c11-pol-8", number: 8, name: "Local Government", color: "#FF6D00", marks: "4 Marks", section: "Part A" },
-      { id: "c11-pol-9", number: 9, name: "Political Philosophy Underlying the Constitution", color: "#2979FF", marks: "2 Marks", section: "Part A" },
+      { id: "c11-pol-9", number: 9, name: "Political Philosophy Underlying the Constitution", color: "#64A0FF", marks: "2 Marks", section: "Part A" },
       { id: "c11-pol-10", number: 10, name: "Constitution as a Living Document", color: "#00BFA5", marks: "2 Marks", section: "Part A" },
 
       // Part B: Political Theory (40 Marks)
@@ -1707,7 +1707,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c11-pol-6") return ["#FDC830", "#F37335"]; // Amber Sunburst
   if (chapterId === "c11-pol-7") return ["#00E676", "#00B0FF"]; // Neon Spring
   if (chapterId === "c11-pol-8") return ["#FF6D00", "#FFAB00"]; // Tangerine Flame
-  if (chapterId === "c11-pol-9") return ["#2979FF", "#1565C0"]; // Cobalt Royal
+  if (chapterId === "c11-pol-9") return ["#64A0FF", "#1565C0"]; // Cobalt Royal
   if (chapterId === "c11-pol-10") return ["#00BFA5", "#00E5FF"]; // Deep Aqua
   if (chapterId === "c11-pol-11") return ["#E040FB", "#8E24AA"]; // Neon Amethyst
   if (chapterId === "c11-pol-12") return ["#FF007F", "#E91E63"]; // Rose Fuchsia
