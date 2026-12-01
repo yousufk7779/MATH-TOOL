@@ -273,7 +273,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c11-chem-3", number: 3, name: "Classification of Elements & Periodicity in Properties", color: "#FF8A65" },
       { id: "c11-chem-4", number: 4, name: "Chemical Bonding & Molecular Structure", color: "#5EE173" },
       { id: "c11-chem-5", number: 5, name: "Thermodynamics", color: "#FF8A65" },
-      { id: "c11-chem-6", number: 6, name: "Equilibrium", color: "#AB47BC" },
+      { id: "c11-chem-6", number: 6, name: "Equilibrium", color: "#E07BF0" },
       { id: "c11-chem-7", number: 7, name: "Redox Reactions", color: "#FDC830" },
       { id: "c11-chem-8", number: 8, name: "ORGANIC CHEMISTRY-SOME BASIC PRINCIPLES AND TECHNIQUES", color: "#FF007F" },
       { id: "c11-chem-9", number: 9, name: "Hydrocarbons", color: "#29B6F6" },
@@ -1589,7 +1589,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c11-chem-3") return ["#FF8A65", "#FF3D00"];
   if (chapterId === "c11-chem-4") return ["#5EE173", "#388E3C"];
   if (chapterId === "c11-chem-5") return ["#FF8A65", "#FF3D00"];
-  if (chapterId === "c11-chem-6") return ["#AB47BC", "#7B1FA2"];
+  if (chapterId === "c11-chem-6") return ["#E07BF0", "#7B1FA2"];
   if (chapterId === "c11-chem-7") return ["#FDC830", "#F39C12"];
   if (chapterId === "c11-chem-8") return ["#FF007F", "#C2185B"];
   if (chapterId === "c11-chem-9") return ["#29B6F6", "#0288D1"];
