@@ -241,7 +241,7 @@ export const c12Math10: ChapterContent = {
         "D):   î + ĵ + k̂"
       ],
       "correctAnswer": "A",
-      "explanation": "Midpoint position vector = (OP⃗ + OQ⃗)/2 = ((2+4)î + (3+1)ĵ + (4-2)k̂)/2 = (6î + 4ĵ + 2k̂)/2 = 3î + 2ĵ + k̂."
+      "explanation": "Midpoint position vector = (OP⃗ + OQ⃗)/2 = ((2 + 4)î + (3 + 1)ĵ + (4 − 2)k̂)/2 = (6î + 4ĵ + 2k̂)/2 = 3î + 2ĵ + k̂."
     },
     {
       "id": "c12-m10-mcq-13",

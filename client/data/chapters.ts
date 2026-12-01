@@ -103,7 +103,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c12-math-8", number: 8, name: "Application of Integrals", color: "#FFD600" },
       { id: "c12-math-9", number: 9, name: "Differential Equations", color: "#E040FB" },
       { id: "c12-math-10", number: 10, name: "Vector Algebra", color: "#00E5FF" },
-      { id: "c12-math-11", number: 11, name: "Three Dimensional Geometry", color: "#FF3D00" },
+      { id: "c12-math-11", number: 11, name: "Three Dimensional Geometry", color: "#FF7043" },
       { id: "c12-math-12", number: 12, name: "Linear Programming", color: "#00B0FF" },
       { id: "c12-math-13", number: 13, name: "Probability", color: "#11998E" },
     ],
@@ -1677,7 +1677,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c12-math-8") return ["#FFD600", "#F37335"]; // Application of Integrals
   if (chapterId === "c12-math-9") return ["#E040FB", "#8E24AA"]; // Differential Equations
   if (chapterId === "c12-math-10") return ["#00E5FF", "#00838F"]; // Vector Algebra
-  if (chapterId === "c12-math-11") return ["#FF3D00", "#DD2476"]; // Three Dimensional Geometry
+  if (chapterId === "c12-math-11") return ["#FF7043", "#DD2476"]; // Three Dimensional Geometry
   if (chapterId === "c12-math-12") return ["#00B0FF", "#0072FF"]; // Linear Programming
   if (chapterId === "c12-math-13") return ["#11998E", "#38EF7D"]; // Probability
 
