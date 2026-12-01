@@ -99,7 +99,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c12-math-4", number: 4, name: "Determinants", color: "#FF9100" },
       { id: "c12-math-5", number: 5, name: "Continuity and Differentiability", color: "#00E676" },
       { id: "c12-math-6", number: 6, name: "Application of Derivatives", color: "#FF4D94" },
-      { id: "c12-math-7", number: 7, name: "Integrals", color: "#2979FF" },
+      { id: "c12-math-7", number: 7, name: "Integrals", color: "#5B9BFF" },
       { id: "c12-math-8", number: 8, name: "Application of Integrals", color: "#FFD600" },
       { id: "c12-math-9", number: 9, name: "Differential Equations", color: "#E040FB" },
       { id: "c12-math-10", number: 10, name: "Vector Algebra", color: "#00E5FF" },
@@ -1673,7 +1673,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c12-math-4") return ["#FF9100", "#FF3D00"]; // Determinants
   if (chapterId === "c12-math-5") return ["#00E676", "#00B0FF"]; // Continuity and Differentiability
   if (chapterId === "c12-math-6") return ["#FF4D94", "#E91E63"]; // Application of Derivatives
-  if (chapterId === "c12-math-7") return ["#2979FF", "#1565C0"]; // Integrals
+  if (chapterId === "c12-math-7") return ["#5B9BFF", "#1565C0"]; // Integrals
   if (chapterId === "c12-math-8") return ["#FDC830", "#F37335"]; // Application of Integrals
   if (chapterId === "c12-math-9") return ["#E040FB", "#8E24AA"]; // Differential Equations
   if (chapterId === "c12-math-10") return ["#00E5FF", "#00838F"]; // Vector Algebra
