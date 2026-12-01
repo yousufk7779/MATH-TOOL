@@ -134,7 +134,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
 
       // Part B: Political Theory (40 Marks)
       { id: "c11-pol-11", number: 11, name: "Introduction to Political Theory", color: "#E040FB", marks: "4 Marks", section: "Part B" },
-      { id: "c11-pol-12", number: 12, name: "Freedom", color: "#FF007F", marks: "6 Marks", section: "Part B" },
+      { id: "c11-pol-12", number: 12, name: "Freedom", color: "#FF5CAB", marks: "6 Marks", section: "Part B" },
       { id: "c11-pol-13", number: 13, name: "Equality", color: "#D50000", marks: "6 Marks", section: "Part B" },
       { id: "c11-pol-14", number: 14, name: "Social Justice", color: "#7C4DFF", marks: "6 Marks", section: "Part B" },
       { id: "c11-pol-15", number: 15, name: "Rights", color: "#00C853", marks: "4 Marks", section: "Part B" },
@@ -1710,7 +1710,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c11-pol-9") return ["#64A0FF", "#1565C0"]; // Cobalt Royal
   if (chapterId === "c11-pol-10") return ["#00BFA5", "#00E5FF"]; // Deep Aqua
   if (chapterId === "c11-pol-11") return ["#E040FB", "#8E24AA"]; // Neon Amethyst
-  if (chapterId === "c11-pol-12") return ["#FF007F", "#E91E63"]; // Rose Fuchsia
+  if (chapterId === "c11-pol-12") return ["#FF5CAB", "#E91E63"]; // Rose Fuchsia
   if (chapterId === "c11-pol-13") return ["#D50000", "#B71C1C"]; // Bold Crimson
   if (chapterId === "c11-pol-14") return ["#7C4DFF", "#536DFE"]; // Deep Indigo
   if (chapterId === "c11-pol-15") return ["#00C853", "#64DD17"]; // Vibrant Green
