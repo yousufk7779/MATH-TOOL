@@ -257,7 +257,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
   "Class 11 Science": {
     Physics: [
       { id: "c11-phy-1", number: 1, name: "Physical World and Measurement", color: "#FF512F" },
-      { id: "c11-phy-2", number: 2, name: "Kinematics", color: "#8E2DE2" },
+      { id: "c11-phy-2", number: 2, name: "Kinematics", color: "#B388FF" },
       { id: "c11-phy-3", number: 3, name: "Laws of Motion", color: "#FF8A65" },
       { id: "c11-phy-4", number: 4, name: "Work, Energy and Power", color: "#00c6ff" },
       { id: "c11-phy-5", number: 5, name: "Motion of System of Particles and Rigid Body", color: "#AB47BC" },
@@ -1575,7 +1575,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
 
   // Targeted theme color replacement for Class 7 Math Chapters 10-13
   if (chapterId === "c11-phy-1") return ["#FF512F", "#DD2476"];
-  if (chapterId === "c11-phy-2") return ["#8E2DE2", "#4A00E0"];
+  if (chapterId === "c11-phy-2") return ["#B388FF", "#7C4DFF"];
   if (chapterId === "c11-phy-3") return ["#FF8A65", "#FF3D00"];
   if (chapterId === "c11-phy-4") return ["#00c6ff", "#0072ff"];
   if (chapterId === "c11-phy-5") return ["#AB47BC", "#7B1FA2"];
