@@ -1674,7 +1674,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c12-math-5") return ["#00E676", "#00B0FF"]; // Continuity and Differentiability
   if (chapterId === "c12-math-6") return ["#FF4D94", "#E91E63"]; // Application of Derivatives
   if (chapterId === "c12-math-7") return ["#5B9BFF", "#1565C0"]; // Integrals
-  if (chapterId === "c12-math-8") return ["#FDC830", "#F37335"]; // Application of Integrals
+  if (chapterId === "c12-math-8") return ["#FFD600", "#F37335"]; // Application of Integrals
   if (chapterId === "c12-math-9") return ["#E040FB", "#8E24AA"]; // Differential Equations
   if (chapterId === "c12-math-10") return ["#00E5FF", "#00838F"]; // Vector Algebra
   if (chapterId === "c12-math-11") return ["#FF3D00", "#DD2476"]; // Three Dimensional Geometry
