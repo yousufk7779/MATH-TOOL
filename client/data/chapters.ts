@@ -105,7 +105,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c12-math-10", number: 10, name: "Vector Algebra", color: "#00E5FF" },
       { id: "c12-math-11", number: 11, name: "Three Dimensional Geometry", color: "#FF7043" },
       { id: "c12-math-12", number: 12, name: "Linear Programming", color: "#00B0FF" },
-      { id: "c12-math-13", number: 13, name: "Probability", color: "#11998E" },
+      { id: "c12-math-13", number: 13, name: "Probability", color: "#2DD4BF" },
     ],
   },
   "Class 11 Arts": {
@@ -1679,7 +1679,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c12-math-10") return ["#00E5FF", "#00838F"]; // Vector Algebra
   if (chapterId === "c12-math-11") return ["#FF7043", "#DD2476"]; // Three Dimensional Geometry
   if (chapterId === "c12-math-12") return ["#00B0FF", "#0072FF"]; // Linear Programming
-  if (chapterId === "c12-math-13") return ["#11998E", "#38EF7D"]; // Probability
+  if (chapterId === "c12-math-13") return ["#2DD4BF", "#0F766E"]; // Probability
 
   // Class 11 Mathematics (14 Chapters - Curated High Contrast Two-Stop Gradients)
   if (chapterId === "c11-math-1") return ["#FF512F", "#DD2476"]; // Sets
