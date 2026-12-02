@@ -216,7 +216,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c12-pol-10", number: 10, name: "Politics of Planned Development", color: "#00BFA5", marks: "2 Marks", section: "Part B" },
       { id: "c12-pol-11", number: 11, name: "India's External Relations", color: "#E040FB", marks: "6 Marks", section: "Part B" },
       { id: "c12-pol-12", number: 12, name: "Challenge to & Restoration of Congress System", color: "#FF5CAB", marks: "5 Marks", section: "Part B" },
-      { id: "c12-pol-13", number: 13, name: "Crisis of the Constitutional Order", color: "#D50000", marks: "4 Marks", section: "Part B" },
+      { id: "c12-pol-13", number: 13, name: "Crisis of the Constitutional Order", color: "#FF5252", marks: "4 Marks", section: "Part B" },
       { id: "c12-pol-14", number: 14, name: "Regional Aspirations and Conflicts", color: "#7C4DFF", marks: "6 Marks", section: "Part B" },
       { id: "c12-pol-15", number: 15, name: "Recent Developments in Indian Politics", color: "#00C853", marks: "7 Marks", section: "Part B" },
     ],
@@ -1662,7 +1662,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c12-pol-10") return ["#00BFA5", "#00E5FF"]; // Deep Aqua
   if (chapterId === "c12-pol-11") return ["#E040FB", "#8E24AA"]; // Neon Amethyst
   if (chapterId === "c12-pol-12") return ["#FF5CAB", "#E91E63"]; // Rose Fuchsia
-  if (chapterId === "c12-pol-13") return ["#D50000", "#B71C1C"]; // Bold Crimson
+  if (chapterId === "c12-pol-13") return ["#FF5252", "#B71C1C"]; // Bold Crimson
   if (chapterId === "c12-pol-14") return ["#7C4DFF", "#536DFE"]; // Deep Indigo
   if (chapterId === "c12-pol-15") return ["#00C853", "#64DD17"]; // Vibrant Green
 
