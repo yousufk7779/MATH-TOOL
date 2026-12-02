@@ -52,7 +52,13 @@
           "backgroundColor": "#0B0F1A"
         }
       ],
-      "expo-status-bar"
+      [
+        "expo-status-bar",
+        {
+          "style": "light"
+        }
+      ],
+      "./plugins/withAndroidReleaseShrinking"
     ],
     "experiments": {
       "reactCompiler": true

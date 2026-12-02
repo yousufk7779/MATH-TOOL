@@ -85,7 +85,10 @@ export default function App() {
             <NavigationContainer theme={navTheme}>
               <RootStackNavigator />
             </NavigationContainer>
-            <StatusBar style="dark" />
+            {/* Edge-to-edge: the bar is transparent over the dark navy
+                background, so its icons must be light. Insets are applied
+                with react-native-safe-area-context. */}
+            <StatusBar style="light" />
           </GestureHandlerRootView>
         </SafeAreaProvider>
       </QueryClientProvider>

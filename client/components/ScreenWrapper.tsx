@@ -1,5 +1,6 @@
 import React, { ReactNode, memo } from "react";
 import { StyleSheet, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { StaticHeader } from "@/components/StaticHeader";
 import { NavigationButtons } from "@/components/NavigationButtons";
@@ -29,8 +30,17 @@ export const ScreenWrapper = memo(function ScreenWrapper({
   confirmLeave,
   urdu,
 }: ScreenWrapperProps) {
+  // Edge-to-edge: top/bottom insets are applied by StaticHeader and
+  // CreatorCredit; left/right insets keep content clear of a display
+  // cutout or the navigation bar in landscape (0 in portrait).
+  const insets = useSafeAreaInsets();
   return (
-    <View style={styles.container}>
+    <View
+      style={[
+        styles.container,
+        { paddingLeft: insets.left, paddingRight: insets.right },
+      ]}
+    >
       <StaticHeader />
       {showBackButton ? (
         <NavigationButtons
