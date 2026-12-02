@@ -60,7 +60,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
     Physics: [
       { id: "c12-phy-1", number: 1, name: "Electrostatics", color: "#FF6E54" },
       { id: "c12-phy-2", number: 2, name: "Current Electricity", color: "#FF9100" },
-      { id: "c12-phy-3", number: 3, name: "Magnetic Effects of Current & Magnetism", color: "#11998E" },
+      { id: "c12-phy-3", number: 3, name: "Magnetic Effects of Current & Magnetism", color: "#26D0B0" },
       { id: "c12-phy-4", number: 4, name: "Electromagnetic Induction & Alternating Currents", color: "#00C6FF" },
       { id: "c12-phy-5", number: 5, name: "Electromagnetic Waves", color: "#00E5FF" },
       { id: "c12-phy-6", number: 6, name: "Optics", color: "#FF5252" },
@@ -1617,7 +1617,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c12-chem-10") return ["#00B0FF", "#0072FF"];
   if (chapterId === "c12-phy-1") return ["#FF6E54", "#DD2476"];
   if (chapterId === "c12-phy-2") return ["#FF9100", "#FF5722"];
-  if (chapterId === "c12-phy-3") return ["#11998E", "#38EF7D"];
+  if (chapterId === "c12-phy-3") return ["#26D0B0", "#38EF7D"];
   if (chapterId === "c12-phy-4") return ["#00C6FF", "#0072FF"];
   if (chapterId === "c12-phy-5") return ["#00E5FF", "#0097A7"];
   if (chapterId === "c12-phy-6") return ["#FF5252", "#FF793F"];
