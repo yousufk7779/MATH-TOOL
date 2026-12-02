@@ -212,7 +212,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
 
       // Part B: Politics in India since Independence (40 Marks)
       { id: "c12-pol-8", number: 8, name: "Nation-Building and Its Problems", color: "#FF6D00", marks: "6 Marks", section: "Part B" },
-      { id: "c12-pol-9", number: 9, name: "Era of One-Party Dominance", color: "#2979FF", marks: "4 Marks", section: "Part B" },
+      { id: "c12-pol-9", number: 9, name: "Era of One-Party Dominance", color: "#64A0FF", marks: "4 Marks", section: "Part B" },
       { id: "c12-pol-10", number: 10, name: "Politics of Planned Development", color: "#00BFA5", marks: "2 Marks", section: "Part B" },
       { id: "c12-pol-11", number: 11, name: "India's External Relations", color: "#E040FB", marks: "6 Marks", section: "Part B" },
       { id: "c12-pol-12", number: 12, name: "Challenge to & Restoration of Congress System", color: "#FF007F", marks: "5 Marks", section: "Part B" },
@@ -1658,7 +1658,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c12-pol-6") return ["#FDC830", "#F37335"]; // Golden Amber
   if (chapterId === "c12-pol-7") return ["#00E676", "#00B0FF"]; // Emerald Cyan
   if (chapterId === "c12-pol-8") return ["#FF6D00", "#FFAB00"]; // Saffron Flame
-  if (chapterId === "c12-pol-9") return ["#2979FF", "#1565C0"]; // Cobalt Electric
+  if (chapterId === "c12-pol-9") return ["#64A0FF", "#1565C0"]; // Cobalt Electric
   if (chapterId === "c12-pol-10") return ["#00BFA5", "#00E5FF"]; // Deep Aqua
   if (chapterId === "c12-pol-11") return ["#E040FB", "#8E24AA"]; // Neon Amethyst
   if (chapterId === "c12-pol-12") return ["#FF007F", "#E91E63"]; // Rose Fuchsia
