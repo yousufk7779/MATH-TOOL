@@ -205,7 +205,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c12-pol-1", number: 1, name: "Disintegration of the Second World & Collapse of Bipolarity", color: "#FF512F", marks: "6 Marks", section: "Part A" },
       { id: "c12-pol-2", number: 2, name: "Alternative Centres of Economic & Political Power", color: "#00C6FF", marks: "6 Marks", section: "Part A" },
       { id: "c12-pol-3", number: 3, name: "South Asia in the Post-Cold War Era", color: "#26C6B6", marks: "6 Marks", section: "Part A" },
-      { id: "c12-pol-4", number: 4, name: "International Organizations in a Unipolar World", color: "#8E2DE2", marks: "6 Marks", section: "Part A" },
+      { id: "c12-pol-4", number: 4, name: "International Organizations in a Unipolar World", color: "#B57BFF", marks: "6 Marks", section: "Part A" },
       { id: "c12-pol-5", number: 5, name: "Security in Contemporary World", color: "#FF8A65", marks: "6 Marks", section: "Part A" },
       { id: "c12-pol-6", number: 6, name: "Globalization and its Critics", color: "#FDC830", marks: "4 Marks", section: "Part A" },
       { id: "c12-pol-7", number: 7, name: "Environmental & Natural Resources in Global Politics", color: "#00E676", marks: "6 Marks", section: "Part A" },
@@ -1653,7 +1653,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c12-pol-1") return ["#FF512F", "#DD2476"]; // Sunset Crimson
   if (chapterId === "c12-pol-2") return ["#00C6FF", "#0072FF"]; // Ocean Cyan
   if (chapterId === "c12-pol-3") return ["#26C6B6", "#38EF7D"]; // Mint Teal
-  if (chapterId === "c12-pol-4") return ["#8E2DE2", "#4A00E0"]; // Royal Violet
+  if (chapterId === "c12-pol-4") return ["#B57BFF", "#4A00E0"]; // Royal Violet
   if (chapterId === "c12-pol-5") return ["#FF8A65", "#FF5722"]; // Bronze Coral
   if (chapterId === "c12-pol-6") return ["#FDC830", "#F37335"]; // Golden Amber
   if (chapterId === "c12-pol-7") return ["#00E676", "#00B0FF"]; // Emerald Cyan
