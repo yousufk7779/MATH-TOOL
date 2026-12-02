@@ -58,7 +58,7 @@ export const class10Chapters: Chapter[] = [
 export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
   "Class 12 Science": {
     Physics: [
-      { id: "c12-phy-1", number: 1, name: "Electrostatics", color: "#FF512F" },
+      { id: "c12-phy-1", number: 1, name: "Electrostatics", color: "#FF6E54" },
       { id: "c12-phy-2", number: 2, name: "Current Electricity", color: "#FF9100" },
       { id: "c12-phy-3", number: 3, name: "Magnetic Effects of Current & Magnetism", color: "#11998E" },
       { id: "c12-phy-4", number: 4, name: "Electromagnetic Induction & Alternating Currents", color: "#00C6FF" },
@@ -1615,7 +1615,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c12-chem-8") return ["#FFD600", "#F57F17"];
   if (chapterId === "c12-chem-9") return ["#FF1744", "#C2185B"];
   if (chapterId === "c12-chem-10") return ["#00B0FF", "#0072FF"];
-  if (chapterId === "c12-phy-1") return ["#FF512F", "#DD2476"];
+  if (chapterId === "c12-phy-1") return ["#FF6E54", "#DD2476"];
   if (chapterId === "c12-phy-2") return ["#FF9100", "#FF5722"];
   if (chapterId === "c12-phy-3") return ["#11998E", "#38EF7D"];
   if (chapterId === "c12-phy-4") return ["#00C6FF", "#0072FF"];
