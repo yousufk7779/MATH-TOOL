@@ -193,7 +193,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
     Education: [
       { id: "c12-edu-1", number: 1, name: "Philosophical Foundations of Education", color: "#FF512F" },
       { id: "c12-edu-2", number: 2, name: "Mental Health and Wellbeing", color: "#00C6FF" },
-      { id: "c12-edu-3", number: 3, name: "Adjustment and Maladjustment", color: "#11998E" },
+      { id: "c12-edu-3", number: 3, name: "Adjustment and Maladjustment", color: "#26C6B6" },
       { id: "c12-edu-4", number: 4, name: "Human Growth and Development", color: "#8E2DE2" },
       { id: "c12-edu-5", number: 5, name: "Educational Technology", color: "#FF8A65" },
       { id: "c12-edu-6", number: 6, name: "Inclusive Education", color: "#FDC830" },
@@ -1642,7 +1642,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   // Class 12 Education (8 Chapters - Vibrant Multi-Color Gradients)
   if (chapterId === "c12-edu-1") return ["#FF512F", "#DD2476"]; // Sunset Coral
   if (chapterId === "c12-edu-2") return ["#00C6FF", "#0072FF"]; // Electric Cyan
-  if (chapterId === "c12-edu-3") return ["#11998E", "#38EF7D"]; // Mint Emerald
+  if (chapterId === "c12-edu-3") return ["#26C6B6", "#38EF7D"]; // Mint Emerald
   if (chapterId === "c12-edu-4") return ["#8E2DE2", "#4A00E0"]; // Violet Purple
   if (chapterId === "c12-edu-5") return ["#FF8A65", "#FF3D00"]; // Deep Orange
   if (chapterId === "c12-edu-6") return ["#FDC830", "#F39C12"]; // Golden Amber
