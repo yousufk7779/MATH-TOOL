@@ -197,7 +197,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c12-edu-4", number: 4, name: "Human Growth and Development", color: "#B57BFF" },
       { id: "c12-edu-5", number: 5, name: "Educational Technology", color: "#FF8A65" },
       { id: "c12-edu-6", number: 6, name: "Inclusive Education", color: "#FDC830" },
-      { id: "c12-edu-7", number: 7, name: "Statistics in Education", color: "#FF007F" },
+      { id: "c12-edu-7", number: 7, name: "Statistics in Education", color: "#FF5CAB" },
       { id: "c12-edu-8", number: 8, name: "Education and the Contemporary World", color: "#29B6F6" },
     ],
     "Political Science": [
@@ -1646,7 +1646,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c12-edu-4") return ["#B57BFF", "#4A00E0"]; // Violet Purple
   if (chapterId === "c12-edu-5") return ["#FF8A65", "#FF3D00"]; // Deep Orange
   if (chapterId === "c12-edu-6") return ["#FDC830", "#F39C12"]; // Golden Amber
-  if (chapterId === "c12-edu-7") return ["#FF007F", "#C2185B"]; // Neon Rose
+  if (chapterId === "c12-edu-7") return ["#FF5CAB", "#C2185B"]; // Neon Rose
   if (chapterId === "c12-edu-8") return ["#29B6F6", "#0288D1"]; // Sky Royal Blue
 
   // Class 12 Political Science (15 Chapters - Vibrant Two-Stop Gradients)
