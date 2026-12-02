@@ -66,7 +66,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
       { id: "c12-phy-6", number: 6, name: "Optics", color: "#FF5252" },
       { id: "c12-phy-7", number: 7, name: "Dual Nature of Matter & Radiation", color: "#E040FB" },
       { id: "c12-phy-8", number: 8, name: "Atoms & Nuclei", color: "#FDC830" },
-      { id: "c12-phy-9", number: 9, name: "Electronic Devices", color: "#FF007F" },
+      { id: "c12-phy-9", number: 9, name: "Electronic Devices", color: "#FF4FA3" },
     ],
     Chemistry: [
       { id: "c12-chem-1", number: 1, name: "Solutions", color: "#FF4081" },
@@ -1623,7 +1623,7 @@ export function getChapterGradient(chapter: Chapter | string): string[] {
   if (chapterId === "c12-phy-6") return ["#FF5252", "#FF793F"];
   if (chapterId === "c12-phy-7") return ["#E040FB", "#7B1FA2"];
   if (chapterId === "c12-phy-8") return ["#FDC830", "#F57F17"];
-  if (chapterId === "c12-phy-9") return ["#FF007F", "#FF4081"];
+  if (chapterId === "c12-phy-9") return ["#FF4FA3", "#FF4081"];
   if (chapterId === "c12-zoo-1") return ["#FF3D00", "#DD2476"];
   if (chapterId === "c12-zoo-2") return ["#7C4DFF", "#4A00E0"];
   if (chapterId === "c12-zoo-3") return ["#FF007F", "#C2185B"];
