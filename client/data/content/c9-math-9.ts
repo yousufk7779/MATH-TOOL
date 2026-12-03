@@ -98,14 +98,7 @@ export const c9Math9: ChapterContent = {
       </style>
 <div class="ch-content">
         <div class="question">1. A traffic signal board, indicating 'SCHOOL AHEAD', is an equilateral triangle with side 'a'. Find the area of the signal board, using Heron's formula. If its perimeter is 180 cm, what will be the area?</div>
-        <svg viewBox="0 0 240 190" class="ex-img">
-          <path d="M40,165 L200,165 L120,26.44 Z" fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5"/>
-          <text x="116.5" y="187" font-size="13" fill="white">a</text>
-          <text x="59.15" y="92.22" font-size="13" fill="white">a</text>
-          <text x="173.85" y="92.22" font-size="13" fill="white">a</text>
-          <text x="92" y="118" font-size="13" fill="white">SCHOOL</text>
-          <text x="97" y="137" font-size="13" fill="white">AHEAD</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 190"><path fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5" d="M40 165h160L120 26.44Z"/><text x="116.5" y="187" fill="#fff" font-size="13">a</text><text x="59.15" y="92.22" fill="#fff" font-size="13">a</text><text x="173.85" y="92.22" fill="#fff" font-size="13">a</text><text x="92" y="118" fill="#fff" font-size="13">SCHOOL</text><text x="97" y="137" fill="#fff" font-size="13">AHEAD</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Sides: a, a, a<br/>
@@ -118,13 +111,7 @@ export const c9Math9: ChapterContent = {
         </div>
 
         <div class="question">2. Triangular side walls of a flyover have sides 122m, 22m and 120m. Rent is Rs 5000 per m&sup2; per year. Company hired it for 3 months. Find total rent.</div>
-        <svg viewBox="0 0 240 100" class="ex-img">
-          <path d="M15,70 L189,70 L189,38.1 Z" fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5"/>
-          <path d="M182,70 L182,63 L189,63" fill="none" stroke="white" stroke-width="1"/>
-          <text x="84.5" y="92" font-size="13" fill="white">120 m</text>
-          <text x="80.87" y="42.33" font-size="13" fill="white">122 m</text>
-          <text x="195" y="59.05" font-size="13" fill="white">22 m</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 100"><path fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5" d="M15 70h174V38.1Z"/><path fill="none" stroke="#fff" d="M182 70v-7h7"/><text x="84.5" y="92" fill="#fff" font-size="13">120 m</text><text x="80.87" y="42.33" fill="#fff" font-size="13">122 m</text><text x="195" y="59.05" fill="#fff" font-size="13">22 m</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           a = 122 m, b = 22 m, c = 120 m<br/>
@@ -138,13 +125,7 @@ export const c9Math9: ChapterContent = {
         </div>
 
         <div class="question">3. There is a slide in a park. One side wall is painted with message "KEEP THE PARK GREEN AND CLEAN". Sides are 15m, 11m and 6m. Find area.</div>
-        <svg viewBox="0 0 240 115" class="ex-img">
-          <path d="M22,75 L217,75 L156.33,25.97 Z" fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5"/>
-          <text x="105.5" y="97" font-size="13" fill="white">15 m</text>
-          <text x="67.7" y="39.52" font-size="13" fill="white">11 m</text>
-          <text x="188.49" y="45.38" font-size="13" fill="white">6 m</text>
-          <text x="22" y="110" font-size="10" fill="#00C6FF">KEEP THE PARK GREEN AND CLEAN</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 115"><path fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5" d="M22 75h195l-60.67-49.03Z"/><text x="105.5" y="97" fill="#fff" font-size="13">15 m</text><text x="67.7" y="39.52" fill="#fff" font-size="13">11 m</text><text x="188.49" y="45.38" fill="#fff" font-size="13">6 m</text><text x="22" y="110" fill="#00C6FF" font-size="10">KEEP THE PARK GREEN AND CLEAN</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           a = 15 m, b = 11 m, c = 6 m<br/>
@@ -156,12 +137,7 @@ export const c9Math9: ChapterContent = {
         </div>
 
         <div class="question">4. Find the area of a triangle two sides of which are 18cm and 10cm and the perimeter is 42cm.</div>
-        <svg viewBox="0 0 240 130" class="ex-img">
-          <path d="M38,105 L200,105 L143,35.35 Z" fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5"/>
-          <text x="101.5" y="127" font-size="13" fill="white">18 cm</text>
-          <text x="58.26" y="61.01" font-size="13" fill="white">14 cm</text>
-          <text x="174.54" y="66.95" font-size="13" fill="white">10 cm</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 130"><path fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5" d="M38 105h162l-57-69.65Z"/><text x="101.5" y="127" fill="#fff" font-size="13">18 cm</text><text x="58.26" y="61.01" fill="#fff" font-size="13">14 cm</text><text x="174.54" y="66.95" fill="#fff" font-size="13">10 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Third side = 42 − (18 + 10) = 14 cm<br/>
@@ -173,12 +149,7 @@ export const c9Math9: ChapterContent = {
         </div>
 
         <div class="question">5. Sides of a triangle are in the ratio of 12 : 17 : 25 and its perimeter is 540cm. Find its area.</div>
-        <svg viewBox="0 0 240 110" class="ex-img">
-          <path d="M30,85 L210,85 L99.12,33.16 Z" fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5"/>
-          <text x="99" y="107" font-size="13" fill="white">250 cm</text>
-          <text x="25.8" y="50.48" font-size="13" fill="white">120 cm</text>
-          <text x="142.83" y="52.3" font-size="13" fill="white">170 cm</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 110"><path fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5" d="M30 85h180L99.12 33.16Z"/><text x="99" y="107" fill="#fff" font-size="13">250 cm</text><text x="25.8" y="50.48" fill="#fff" font-size="13">120 cm</text><text x="142.83" y="52.3" fill="#fff" font-size="13">170 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let the sides be 12x, 17x and 25x.<br/>
@@ -192,12 +163,7 @@ export const c9Math9: ChapterContent = {
         </div>
 
         <div class="question">6. An isosceles triangle has perimeter 30 cm and each of the equal sides is 12 cm. Find the area of the triangle.</div>
-        <svg viewBox="0 0 240 175" class="ex-img">
-          <path d="M87,150 L153,150 L120,22.19 Z" fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5"/>
-          <text x="106" y="172" font-size="13" fill="white">6 cm</text>
-          <text x="53.13" y="86.85" font-size="13" fill="white">12 cm</text>
-          <text x="147.99" y="87.85" font-size="13" fill="white">12 cm</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 175"><path fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5" d="M87 150h66L120 22.19Z"/><text x="106" y="172" fill="#fff" font-size="13">6 cm</text><text x="53.13" y="86.85" fill="#fff" font-size="13">12 cm</text><text x="147.99" y="87.85" fill="#fff" font-size="13">12 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Third side = 30 − (12 + 12) = 6 cm<br/>

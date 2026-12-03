@@ -97,14 +97,7 @@ export const c9Math6: ChapterContent = {
       </style>
 <div class="ch-content">
         <div class="question">1. In quadrilateral ACBD, AC = AD and AB bisects &ang;A. Show that &Delta;ABC &cong; &Delta;ABD. What can you say about BC and BD?</div>
-        <svg viewBox="0 0 240 140" class="ex-img">
-          <path d="M40,70 L120,20 L200,70 L120,120 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="40" y1="70" x2="200" y2="70" stroke="#FF6CAB" stroke-width="2.5"/>
-          <text x="15" y="75" font-size="14" fill="white">A</text>
-          <text x="115" y="15" font-size="14" fill="white">C</text>
-          <text x="210" y="75" font-size="14" fill="white">B</text>
-          <text x="115" y="138" font-size="14" fill="white">D</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 140"><path fill="none" stroke="#fff" stroke-width="2.5" d="m40 70 80-50 80 50-80 50Z"/><line x1="40" x2="200" y1="70" y2="70" stroke="#FF6CAB" stroke-width="2.5"/><text x="15" y="75" fill="#fff" font-size="14">A</text><text x="115" y="15" fill="#fff" font-size="14">C</text><text x="210" y="75" fill="#fff" font-size="14">B</text><text x="115" y="138" fill="#fff" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABC and ΔABD:<br/>
@@ -117,15 +110,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">2. ABCD is a quadrilateral in which AD = BC and &ang;DAB = &ang;CBA. Prove that: (i) &Delta;ABD &cong; &Delta;BAC (ii) BD = AC (iii) &ang;ABD = &ang;BAC.</div>
-        <svg viewBox="0 0 240 160" class="ex-img">
-          <path d="M50,130 L70,40 L170,40 L190,130 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="50" y1="130" x2="170" y2="40" stroke="#FF6CAB" stroke-width="1.5" stroke-dasharray="5,3"/>
-          <line x1="70" y1="40" x2="190" y2="130" stroke="#FF6CAB" stroke-width="1.5" stroke-dasharray="5,3"/>
-          <text x="30" y="145" font-size="14" fill="white">A</text>
-          <text x="195" y="145" font-size="14" fill="white">B</text>
-          <text x="175" y="30" font-size="14" fill="white">C</text>
-          <text x="55" y="30" font-size="14" fill="white">D</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 160"><path fill="none" stroke="#fff" stroke-width="2.5" d="m50 130 20-90h100l20 90Z"/><line x1="50" x2="170" y1="130" y2="40" stroke="#FF6CAB" stroke-dasharray="5,3" stroke-width="1.5"/><line x1="70" x2="190" y1="40" y2="130" stroke="#FF6CAB" stroke-dasharray="5,3" stroke-width="1.5"/><text x="30" y="145" fill="#fff" font-size="14">A</text><text x="195" y="145" fill="#fff" font-size="14">B</text><text x="175" y="30" fill="#fff" font-size="14">C</text><text x="55" y="30" fill="#fff" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABD and ΔBAC:<br/>
@@ -139,19 +124,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">3. AD and BC are equal perpendiculars to a line segment AB. Show that CD bisects AB.</div>
-        <svg viewBox="0 0 240 160" class="ex-img">
-          <line x1="120" y1="30" x2="120" y2="130" stroke="white" stroke-width="2.5"/>
-          <line x1="40" y1="30" x2="120" y2="30" stroke="white" stroke-width="2.5"/>
-          <line x1="120" y1="130" x2="200" y2="130" stroke="white" stroke-width="2.5"/>
-          <line x1="40" y1="30" x2="200" y2="130" stroke="#FF6CAB" stroke-width="2.5"/>
-          <text x="125" y="25" font-size="14" fill="white">B</text>
-          <text x="125" y="145" font-size="14" fill="white">A</text>
-          <text x="25" y="30" font-size="14" fill="white">C</text>
-          <text x="205" y="145" font-size="14" fill="white">D</text>
-          <text x="102" y="100" font-size="14" fill="#FF6CAB">O</text>
-          <rect x="110" y="30" width="10" height="10" fill="none" stroke="white" stroke-width="1"/>
-          <rect x="120" y="120" width="10" height="10" fill="none" stroke="white" stroke-width="1"/>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 160"><line x1="120" x2="120" y1="30" y2="130" stroke="#fff" stroke-width="2.5"/><line x1="40" x2="120" y1="30" y2="30" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="200" y1="130" y2="130" stroke="#fff" stroke-width="2.5"/><line x1="40" x2="200" y1="30" y2="130" stroke="#FF6CAB" stroke-width="2.5"/><text x="125" y="25" fill="#fff" font-size="14">B</text><text x="125" y="145" fill="#fff" font-size="14">A</text><text x="25" y="30" fill="#fff" font-size="14">C</text><text x="205" y="145" fill="#fff" font-size="14">D</text><text x="102" y="100" fill="#FF6CAB" font-size="14">O</text><rect width="10" height="10" x="110" y="30" fill="none" stroke="#fff"/><rect width="10" height="10" x="120" y="120" fill="none" stroke="#fff"/></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let CD meet AB at O.<br/>
@@ -166,21 +139,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">4. l and m are two parallel lines intersected by another pair of parallel lines p and q. Show that &Delta;ABC &cong; &Delta;CDA.</div>
-        <svg viewBox="0 0 240 160" class="ex-img">
-          <line x1="30" y1="50" x2="210" y2="50" stroke="white" stroke-width="1.5"/>
-          <line x1="30" y1="110" x2="210" y2="110" stroke="white" stroke-width="1.5"/>
-          <line x1="80" y1="20" x2="40" y2="140" stroke="white" stroke-width="1.5"/>
-          <line x1="180" y1="20" x2="140" y2="140" stroke="white" stroke-width="1.5"/>
-          <line x1="170" y1="50" x2="50" y2="110" stroke="#FF6CAB" stroke-width="2.5"/>
-          <text x="215" y="55" font-size="14" fill="white">l</text>
-          <text x="215" y="115" font-size="14" fill="white">m</text>
-          <text x="85" y="15" font-size="14" fill="white">p</text>
-          <text x="185" y="15" font-size="14" fill="white">q</text>
-          <text x="55" y="44" font-size="14" fill="white">D</text>
-          <text x="156" y="44" font-size="14" fill="white">A</text>
-          <text x="28" y="128" font-size="14" fill="white">C</text>
-          <text x="152" y="128" font-size="14" fill="white">B</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 160"><line x1="30" x2="210" y1="50" y2="50" stroke="#fff" stroke-width="1.5"/><line x1="30" x2="210" y1="110" y2="110" stroke="#fff" stroke-width="1.5"/><line x1="80" x2="40" y1="20" y2="140" stroke="#fff" stroke-width="1.5"/><line x1="180" x2="140" y1="20" y2="140" stroke="#fff" stroke-width="1.5"/><line x1="170" x2="50" y1="50" y2="110" stroke="#FF6CAB" stroke-width="2.5"/><text x="215" y="55" fill="#fff" font-size="14">l</text><text x="215" y="115" fill="#fff" font-size="14">m</text><text x="85" y="15" fill="#fff" font-size="14">p</text><text x="185" y="15" fill="#fff" font-size="14">q</text><text x="55" y="44" fill="#fff" font-size="14">D</text><text x="156" y="44" fill="#fff" font-size="14">A</text><text x="28" y="128" fill="#fff" font-size="14">C</text><text x="152" y="128" fill="#fff" font-size="14">B</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABC and ΔCDA:<br/>
@@ -192,20 +151,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">5. Line l is the bisector of an angle &ang;A and B is any point on l. BP and BQ are perpendiculars from B to the arms of &ang;A. Show that: (i) &Delta;APB &cong; &Delta;AQB (ii) BP = BQ.</div>
-        <svg viewBox="0 0 240 160" class="ex-img">
-          <line x1="30" y1="130" x2="220" y2="130" stroke="white" stroke-width="2.5"/>
-          <line x1="30" y1="130" x2="175.55" y2="7.87" stroke="white" stroke-width="2.5"/>
-          <line x1="30" y1="130" x2="217.94" y2="61.6" stroke="#FF6CAB" stroke-width="2.5"/>
-          <line x1="156.86" y1="83.83" x2="156.86" y2="130" stroke="white" stroke-width="1.5" stroke-dasharray="3"/>
-          <line x1="156.86" y1="83.83" x2="127.18" y2="48.46" stroke="white" stroke-width="1.5" stroke-dasharray="3"/>
-          <path d="M148.86,130 L148.86,122 L156.86,122" fill="none" stroke="white" stroke-width="1"/>
-          <path d="M121.05,53.6 L126.19,59.73 L132.32,54.59" fill="none" stroke="white" stroke-width="1"/>
-          <text x="12" y="136" font-size="14" fill="white">A</text>
-          <text x="152.86" y="75.83" font-size="14" fill="white">B</text>
-          <text x="152.86" y="146" font-size="14" fill="white">P</text>
-          <text x="113.18" y="44.46" font-size="14" fill="white">Q</text>
-          <text x="221.94" y="65.6" font-size="14" fill="#FF6CAB">l</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 160"><line x1="30" x2="220" y1="130" y2="130" stroke="#fff" stroke-width="2.5"/><line x1="30" x2="175.55" y1="130" y2="7.87" stroke="#fff" stroke-width="2.5"/><line x1="30" x2="217.94" y1="130" y2="61.6" stroke="#FF6CAB" stroke-width="2.5"/><line x1="156.86" x2="156.86" y1="83.83" y2="130" stroke="#fff" stroke-dasharray="3" stroke-width="1.5"/><line x1="156.86" x2="127.18" y1="83.83" y2="48.46" stroke="#fff" stroke-dasharray="3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M148.86 130v-8h8"/><path fill="none" stroke="#fff" d="m121.05 53.6 5.14 6.13 6.13-5.14"/><text x="12" y="136" fill="#fff" font-size="14">A</text><text x="152.86" y="75.83" fill="#fff" font-size="14">B</text><text x="152.86" y="146" fill="#fff" font-size="14">P</text><text x="113.18" y="44.46" fill="#fff" font-size="14">Q</text><text x="221.94" y="65.6" fill="#FF6CAB" font-size="14">l</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔAPB and ΔAQB:<br/>
@@ -219,19 +165,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">6. In Fig. 6.21, AC = AE, AB = AD and &ang;BAD = &ang;EAC. Show that BC = DE.</div>
-        <svg viewBox="0 0 240 180" class="ex-img">
-          <line x1="120" y1="160" x2="46.39" y2="117.5" stroke="white" stroke-width="2.5"/>
-          <line x1="120" y1="160" x2="77.5" y2="86.39" stroke="white" stroke-width="2.5"/>
-          <line x1="120" y1="160" x2="182.5" y2="51.75" stroke="white" stroke-width="2.5"/>
-          <line x1="120" y1="160" x2="228.25" y2="97.5" stroke="white" stroke-width="2.5"/>
-          <line x1="46.39" y1="117.5" x2="182.5" y2="51.75" stroke="#FF6CAB" stroke-width="2"/>
-          <line x1="77.5" y1="86.39" x2="228.25" y2="97.5" stroke="#FF6CAB" stroke-width="2"/>
-          <text x="116" y="176" font-size="14" fill="white">A</text>
-          <text x="32.39" y="117.5" font-size="14" fill="white">B</text>
-          <text x="65.5" y="82.39" font-size="14" fill="white">D</text>
-          <text x="178.5" y="45.75" font-size="14" fill="white">C</text>
-          <text x="232.25" y="97.5" font-size="14" fill="white">E</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><line x1="120" x2="46.39" y1="160" y2="117.5" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="77.5" y1="160" y2="86.39" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="182.5" y1="160" y2="51.75" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="228.25" y1="160" y2="97.5" stroke="#fff" stroke-width="2.5"/><line x1="46.39" x2="182.5" y1="117.5" y2="51.75" stroke="#FF6CAB" stroke-width="2"/><line x1="77.5" x2="228.25" y1="86.39" y2="97.5" stroke="#FF6CAB" stroke-width="2"/><text x="116" y="176" fill="#fff" font-size="14">A</text><text x="32.39" y="117.5" fill="#fff" font-size="14">B</text><text x="65.5" y="82.39" fill="#fff" font-size="14">D</text><text x="178.5" y="45.75" fill="#fff" font-size="14">C</text><text x="232.25" y="97.5" fill="#fff" font-size="14">E</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           ∠BAD = ∠EAC (Given)<br/>
@@ -248,15 +182,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">7. AB is a line segment and P is its mid-point. D and E are points on the same side of AB such that &ang;BAD = &ang;ABE and &ang;EPA = &ang;DPB. Show that: (i) &Delta;DAP &cong; &Delta;EBP (ii) AD = BE</div>
-        <svg viewBox="0 0 240 140" class="ex-img">
-          <line x1="40" y1="110" x2="200" y2="110" stroke="white" stroke-width="2.5"/>
-          <path d="M40,110 L80,30 L120,110 L160,30 L200,110" fill="none" stroke="white" stroke-width="2.5"/>
-          <text x="25" y="125" font-size="14" fill="white">A</text>
-          <text x="205" y="125" font-size="14" fill="white">B</text>
-          <text x="115" y="125" font-size="14" fill="#FF6CAB">P</text>
-          <text x="70" y="25" font-size="14" fill="white">D</text>
-          <text x="165" y="25" font-size="14" fill="white">E</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 140"><line x1="40" x2="200" y1="110" y2="110" stroke="#fff" stroke-width="2.5"/><path fill="none" stroke="#fff" stroke-width="2.5" d="m40 110 40-80 40 80 40-80 40 80"/><text x="25" y="125" fill="#fff" font-size="14">A</text><text x="205" y="125" fill="#fff" font-size="14">B</text><text x="115" y="125" fill="#FF6CAB" font-size="14">P</text><text x="70" y="25" fill="#fff" font-size="14">D</text><text x="165" y="25" fill="#fff" font-size="14">E</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           ∠EPA = ∠DPB (Given)<br/>
@@ -273,17 +199,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">8. In right triangle ABC, right angled at C, M is the mid-point of hypotenuse AB. C is joined to M and produced to a point D such that DM = CM. Point D is joined to point B. Show that: (i) &Delta;AMC &cong; &Delta;BMD (ii) &ang;DBC = 90&deg; (iii) &Delta;DBC &cong; &Delta;ACB (iv) CM = 1/2 AB</div>
-        <svg viewBox="0 0 240 180" class="ex-img">
-          <path d="M60,40 L60,140 L180,140 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="180" y1="140" x2="180" y2="40" stroke="white" stroke-width="2.5"/>
-          <line x1="60" y1="140" x2="180" y2="40" stroke="#FF6CAB" stroke-width="2"/>
-          <line x1="60" y1="40" x2="180" y2="40" stroke="white" stroke-width="1.5" stroke-dasharray="4,2"/>
-          <text x="185" y="155" font-size="14" fill="white">B</text>
-          <text x="45" y="155" font-size="14" fill="white">C</text>
-          <text x="185" y="35" font-size="14" fill="white">D</text>
-          <text x="45" y="35" font-size="14" fill="white">A</text>
-          <text x="134" y="95" font-size="14" fill="white">M</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M60 40v100h120Z"/><line x1="180" x2="180" y1="140" y2="40" stroke="#fff" stroke-width="2.5"/><line x1="60" x2="180" y1="140" y2="40" stroke="#FF6CAB" stroke-width="2"/><line x1="60" x2="180" y1="40" y2="40" stroke="#fff" stroke-dasharray="4,2" stroke-width="1.5"/><text x="185" y="155" fill="#fff" font-size="14">B</text><text x="45" y="155" fill="#fff" font-size="14">C</text><text x="185" y="35" fill="#fff" font-size="14">D</text><text x="45" y="35" fill="#fff" font-size="14">A</text><text x="134" y="95" fill="#fff" font-size="14">M</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) In ΔAMC and ΔBMD:<br/>
@@ -346,16 +262,7 @@ export const c9Math6: ChapterContent = {
       </style>
 <div class="ch-content">
         <div class="question">1. In an isosceles triangle ABC, with AB = AC, the bisectors of &ang;B and &ang;C intersect each other at O. Join A to O. Show that: (i) OB = OC (ii) AO bisects &ang;A</div>
-        <svg viewBox="0 0 240 180" class="ex-img">
-          <path d="M120,30 L60,150 L180,150 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="60" y1="150" x2="120" y2="112.92" stroke="#FF6CAB" stroke-width="1.5"/>
-          <line x1="180" y1="150" x2="120" y2="112.92" stroke="#FF6CAB" stroke-width="1.5"/>
-          <line x1="120" y1="30" x2="120" y2="112.92" stroke="white" stroke-width="1.5" stroke-dasharray="3"/>
-          <text x="116" y="24" font-size="14" fill="white">A</text>
-          <text x="44" y="164" font-size="14" fill="white">B</text>
-          <text x="184" y="164" font-size="14" fill="white">C</text>
-          <text x="126" y="108.92" font-size="14" fill="#FF6CAB">O</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 30 60 150h120Z"/><line x1="60" x2="120" y1="150" y2="112.92" stroke="#FF6CAB" stroke-width="1.5"/><line x1="180" x2="120" y1="150" y2="112.92" stroke="#FF6CAB" stroke-width="1.5"/><line x1="120" x2="120" y1="30" y2="112.92" stroke="#fff" stroke-dasharray="3" stroke-width="1.5"/><text x="116" y="24" fill="#fff" font-size="14">A</text><text x="44" y="164" fill="#fff" font-size="14">B</text><text x="184" y="164" fill="#fff" font-size="14">C</text><text x="126" y="108.92" fill="#FF6CAB" font-size="14">O</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           AB = AC (Given)<br/>
@@ -376,15 +283,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">2. In &Delta;ABC, AD is the perpendicular bisector of BC. Show that &Delta;ABC is an isosceles triangle in which AB = AC.</div>
-        <svg viewBox="0 0 240 160" class="ex-img">
-          <path d="M120,20 L60,130 L180,130 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="120" y1="20" x2="120" y2="130" stroke="#FF6CAB" stroke-width="2.5"/>
-          <text x="115" y="15" font-size="14" fill="white">A</text>
-          <text x="45" y="145" font-size="14" fill="white">B</text>
-          <text x="185" y="145" font-size="14" fill="white">C</text>
-          <text x="125" y="145" font-size="14" fill="#FF6CAB">D</text>
-          <rect x="120" y="120" width="10" height="10" fill="none" stroke="#FF6CAB" stroke-width="1"/>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 160"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 20 60 130h120Z"/><line x1="120" x2="120" y1="20" y2="130" stroke="#FF6CAB" stroke-width="2.5"/><text x="115" y="15" fill="#fff" font-size="14">A</text><text x="45" y="145" fill="#fff" font-size="14">B</text><text x="185" y="145" fill="#fff" font-size="14">C</text><text x="125" y="145" fill="#FF6CAB" font-size="14">D</text><rect width="10" height="10" x="120" y="120" fill="none" stroke="#FF6CAB"/></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABD and ΔACD:<br/>
@@ -397,18 +296,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">3. ABC is an isosceles triangle in which altitudes BE and CF are drawn to equal sides AC and AB respectively. Show that these altitudes are equal.</div>
-        <svg viewBox="0 0 240 180" class="ex-img">
-          <path d="M120,30 L60,150 L180,150 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="60" y1="150" x2="156" y2="102" stroke="#FF6CAB" stroke-width="2"/>
-          <line x1="180" y1="150" x2="84" y2="102" stroke="#FF6CAB" stroke-width="2"/>
-          <path d="M152.42,94.84 L145.27,98.42 L148.84,105.58" fill="none" stroke="white" stroke-width="1"/>
-          <path d="M87.58,94.84 L94.73,98.42 L91.16,105.58" fill="none" stroke="white" stroke-width="1"/>
-          <text x="116" y="24" font-size="14" fill="white">A</text>
-          <text x="44" y="164" font-size="14" fill="white">B</text>
-          <text x="184" y="164" font-size="14" fill="white">C</text>
-          <text x="162" y="104" font-size="14" fill="#FF6CAB">E</text>
-          <text x="68" y="104" font-size="14" fill="#FF6CAB">F</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 30 60 150h120Z"/><line x1="60" x2="156" y1="150" y2="102" stroke="#FF6CAB" stroke-width="2"/><line x1="180" x2="84" y1="150" y2="102" stroke="#FF6CAB" stroke-width="2"/><path fill="none" stroke="#fff" d="m152.42 94.84-7.15 3.58 3.57 7.16"/><path fill="none" stroke="#fff" d="m87.58 94.84 7.15 3.58-3.57 7.16"/><text x="116" y="24" fill="#fff" font-size="14">A</text><text x="44" y="164" fill="#fff" font-size="14">B</text><text x="184" y="164" fill="#fff" font-size="14">C</text><text x="162" y="104" fill="#FF6CAB" font-size="14">E</text><text x="68" y="104" fill="#FF6CAB" font-size="14">F</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABE and ΔACF:<br/>
@@ -421,18 +309,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">4. ABC is a triangle in which altitudes BE and CF to sides AC and AB are equal. Show that: (i) &Delta;ABE &cong; &Delta;ACF (ii) AB = AC.</div>
-        <svg viewBox="0 0 240 180" class="ex-img">
-          <path d="M120,30 L60,150 L180,150 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="60" y1="150" x2="156" y2="102" stroke="#FF6CAB" stroke-width="2"/>
-          <line x1="180" y1="150" x2="84" y2="102" stroke="#FF6CAB" stroke-width="2"/>
-          <path d="M152.42,94.84 L145.27,98.42 L148.84,105.58" fill="none" stroke="white" stroke-width="1"/>
-          <path d="M87.58,94.84 L94.73,98.42 L91.16,105.58" fill="none" stroke="white" stroke-width="1"/>
-          <text x="116" y="24" font-size="14" fill="white">A</text>
-          <text x="44" y="164" font-size="14" fill="white">B</text>
-          <text x="184" y="164" font-size="14" fill="white">C</text>
-          <text x="162" y="104" font-size="14" fill="#FF6CAB">E</text>
-          <text x="68" y="104" font-size="14" fill="#FF6CAB">F</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 30 60 150h120Z"/><line x1="60" x2="156" y1="150" y2="102" stroke="#FF6CAB" stroke-width="2"/><line x1="180" x2="84" y1="150" y2="102" stroke="#FF6CAB" stroke-width="2"/><path fill="none" stroke="#fff" d="m152.42 94.84-7.15 3.58 3.57 7.16"/><path fill="none" stroke="#fff" d="m87.58 94.84 7.15 3.58-3.57 7.16"/><text x="116" y="24" fill="#fff" font-size="14">A</text><text x="44" y="164" fill="#fff" font-size="14">B</text><text x="184" y="164" fill="#fff" font-size="14">C</text><text x="162" y="104" fill="#FF6CAB" font-size="14">E</text><text x="68" y="104" fill="#FF6CAB" font-size="14">F</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABE and ΔACF:<br/>
@@ -445,14 +322,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">5. ABC and DBC are two isosceles triangles on the same base BC. Show that &ang;ABD = &ang;ACD.</div>
-        <svg viewBox="0 0 240 200" class="ex-img">
-          <path d="M60,100 L120,30 L180,100 L120,170 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="60" y1="100" x2="180" y2="100" stroke="white" stroke-width="1.5" stroke-dasharray="4,2"/>
-          <text x="115" y="25" font-size="14" fill="white">A</text>
-          <text x="40" y="105" font-size="14" fill="white">B</text>
-          <text x="185" y="105" font-size="14" fill="white">C</text>
-          <text x="115" y="188" font-size="14" fill="#FF6CAB">D</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 200"><path fill="none" stroke="#fff" stroke-width="2.5" d="m60 100 60-70 60 70-60 70Z"/><line x1="60" x2="180" y1="100" y2="100" stroke="#fff" stroke-dasharray="4,2" stroke-width="1.5"/><text x="115" y="25" fill="#fff" font-size="14">A</text><text x="40" y="105" fill="#fff" font-size="14">B</text><text x="185" y="105" fill="#fff" font-size="14">C</text><text x="115" y="188" fill="#FF6CAB" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABC: AB = AC (Given)<br/>
@@ -467,14 +337,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">6. &Delta;ABC is an isosceles triangle in which AB = AC. Side BA is produced to D such that AD = AB. Show that &ang;BCD is a right angle.</div>
-        <svg viewBox="0 0 200 240" class="ex-img">
-          <path d="M50,210 L140,210 L140,50 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="140" y1="210" x2="95" y2="130" stroke="#FF6CAB" stroke-width="2.5"/>
-          <text x="40" y="228" font-size="14" fill="white">B</text>
-          <text x="145" y="228" font-size="14" fill="white">C</text>
-          <text x="145" y="45" font-size="14" fill="white">D</text>
-          <text x="78" y="126" font-size="14" fill="#FF6CAB">A</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 200 240"><path fill="none" stroke="#fff" stroke-width="2.5" d="M50 210h90V50Z"/><line x1="140" x2="95" y1="210" y2="130" stroke="#FF6CAB" stroke-width="2.5"/><text x="40" y="228" fill="#fff" font-size="14">B</text><text x="145" y="228" fill="#fff" font-size="14">C</text><text x="145" y="45" fill="#fff" font-size="14">D</text><text x="78" y="126" fill="#FF6CAB" font-size="14">A</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           AB = AC and AD = AB, so AD = AC<br/>
@@ -491,13 +354,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">7. ABC is a right angled triangle in which &ang;A = 90&deg; and AB = AC. Find &ang;B and &ang;C.</div>
-        <svg viewBox="0 0 200 160" class="ex-img">
-          <path d="M60,40 L60,130 L150,130 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <rect x="60" y="120" width="10" height="10" fill="none" stroke="white" stroke-width="1"/>
-          <text x="45" y="145" font-size="14" fill="white">A</text>
-          <text x="45" y="35" font-size="14" fill="white">B</text>
-          <text x="155" y="145" font-size="14" fill="white">C</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 200 160"><path fill="none" stroke="#fff" stroke-width="2.5" d="M60 40v90h90Z"/><rect width="10" height="10" x="60" y="120" fill="none" stroke="#fff"/><text x="45" y="145" fill="#fff" font-size="14">A</text><text x="45" y="35" fill="#fff" font-size="14">B</text><text x="155" y="145" fill="#fff" font-size="14">C</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           AB = AC, so ∠C = ∠B (angles opposite equal sides)<br/>
@@ -511,12 +368,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">8. Show that the angles of an equilateral triangle are 60&deg; each.</div>
-        <svg viewBox="0 0 200 150" class="ex-img">
-          <path d="M100,26.08 L40,130 L160,130 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <text x="96" y="20.08" font-size="14" fill="white">A</text>
-          <text x="26" y="144" font-size="14" fill="white">B</text>
-          <text x="164" y="144" font-size="14" fill="white">C</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 200 150"><path fill="none" stroke="#fff" stroke-width="2.5" d="M100 26.08 40 130h120Z"/><text x="96" y="20.08" fill="#fff" font-size="14">A</text><text x="26" y="144" fill="#fff" font-size="14">B</text><text x="164" y="144" fill="#fff" font-size="14">C</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let ΔABC be equilateral: AB = BC = CA<br/>
@@ -569,16 +421,7 @@ export const c9Math6: ChapterContent = {
       </style>
 <div class="ch-content">
         <div class="question">1. &Delta;ABC and &Delta;DBC are two isosceles triangles on the same base BC and vertices A and D are on the same side of BC. If AD is extended to intersect BC at P, show that: (i) &Delta;ABD &cong; &Delta;ACD (ii) &Delta;ABP &cong; &Delta;ACP (iii) AP bisects &ang;A as well as &ang;D (iv) AP is the perpendicular bisector of BC.</div>
-        <svg viewBox="0 0 240 180" class="ex-img">
-          <path d="M120,20 L60,150 L180,150 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <path d="M120,100 L60,150 L180,150 Z" fill="none" stroke="#FF6CAB" stroke-width="2.5"/>
-          <line x1="120" y1="20" x2="120" y2="150" stroke="white" stroke-width="1.5" stroke-dasharray="5,3"/>
-          <text x="115" y="15" font-size="14" fill="white">A</text>
-          <text x="45" y="165" font-size="14" fill="white">B</text>
-          <text x="185" y="165" font-size="14" fill="white">C</text>
-          <text x="127" y="96" font-size="14" fill="#FF6CAB">D</text>
-          <text x="125" y="168" font-size="14" fill="white">P</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 20 60 150h120Z"/><path fill="none" stroke="#FF6CAB" stroke-width="2.5" d="m120 100-60 50h120Z"/><line x1="120" x2="120" y1="20" y2="150" stroke="#fff" stroke-dasharray="5,3" stroke-width="1.5"/><text x="115" y="15" fill="#fff" font-size="14">A</text><text x="45" y="165" fill="#fff" font-size="14">B</text><text x="185" y="165" fill="#fff" font-size="14">C</text><text x="127" y="96" fill="#FF6CAB" font-size="14">D</text><text x="125" y="168" fill="#fff" font-size="14">P</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) In ΔABD and ΔACD:<br/>
@@ -605,15 +448,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">2. AD is an altitude of an isosceles triangle ABC in which AB = AC. Show that: (i) AD bisects BC (ii) AD bisects &ang;A.</div>
-        <svg viewBox="0 0 240 160" class="ex-img">
-          <path d="M120,20 L60,130 L180,130 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="120" y1="20" x2="120" y2="130" stroke="#FF6CAB" stroke-width="2.5"/>
-          <rect x="120" y="120" width="10" height="10" fill="none" stroke="#FF6CAB" stroke-width="1.5"/>
-          <text x="115" y="15" font-size="14" fill="white">A</text>
-          <text x="45" y="145" font-size="14" fill="white">B</text>
-          <text x="185" y="145" font-size="14" fill="white">C</text>
-          <text x="125" y="145" font-size="14" fill="#FF6CAB">D</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 160"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 20 60 130h120Z"/><line x1="120" x2="120" y1="20" y2="130" stroke="#FF6CAB" stroke-width="2.5"/><rect width="10" height="10" x="120" y="120" fill="none" stroke="#FF6CAB" stroke-width="1.5"/><text x="115" y="15" fill="#fff" font-size="14">A</text><text x="45" y="145" fill="#fff" font-size="14">B</text><text x="185" y="145" fill="#fff" font-size="14">C</text><text x="125" y="145" fill="#FF6CAB" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABD and ΔACD:<br/>
@@ -627,20 +462,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">3. Two sides AB and BC and median AM of one triangle ABC are respectively equal to sides PQ and QR and median PN of &Delta;PQR. Show that: (i) &Delta;ABM &cong; &Delta;PQN (ii) &Delta;ABC &cong; &Delta;PQR.</div>
-        <svg viewBox="0 0 320 140" class="ex-img">
-          <path d="M55,25 L20,115 L140,115 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="55" y1="25" x2="80" y2="115" stroke="#FF6CAB" stroke-width="2"/>
-          <path d="M220,25 L185,115 L305,115 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="220" y1="25" x2="245" y2="115" stroke="#FF6CAB" stroke-width="2"/>
-          <text x="51" y="19" font-size="14" fill="white">A</text>
-          <text x="8" y="131" font-size="14" fill="white">B</text>
-          <text x="142" y="131" font-size="14" fill="white">C</text>
-          <text x="76" y="131" font-size="14" fill="#FF6CAB">M</text>
-          <text x="216" y="19" font-size="14" fill="white">P</text>
-          <text x="173" y="131" font-size="14" fill="white">Q</text>
-          <text x="307" y="131" font-size="14" fill="white">R</text>
-          <text x="241" y="131" font-size="14" fill="#FF6CAB">N</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 320 140"><path fill="none" stroke="#fff" stroke-width="2.5" d="m55 25-35 90h120Z"/><line x1="55" x2="80" y1="25" y2="115" stroke="#FF6CAB" stroke-width="2"/><path fill="none" stroke="#fff" stroke-width="2.5" d="m220 25-35 90h120Z"/><line x1="220" x2="245" y1="25" y2="115" stroke="#FF6CAB" stroke-width="2"/><text x="51" y="19" fill="#fff" font-size="14">A</text><text x="8" y="131" fill="#fff" font-size="14">B</text><text x="142" y="131" fill="#fff" font-size="14">C</text><text x="76" y="131" fill="#FF6CAB" font-size="14">M</text><text x="216" y="19" fill="#fff" font-size="14">P</text><text x="173" y="131" fill="#fff" font-size="14">Q</text><text x="307" y="131" fill="#fff" font-size="14">R</text><text x="241" y="131" fill="#FF6CAB" font-size="14">N</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           BC = QR (Given)<br/>
@@ -661,18 +483,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">4. BE and CF are two equal altitudes of a triangle ABC. Using RHS congruence rule, prove that the triangle ABC is isosceles.</div>
-        <svg viewBox="0 0 240 180" class="ex-img">
-          <path d="M120,30 L60,150 L180,150 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="60" y1="150" x2="156" y2="102" stroke="#FF6CAB" stroke-width="2"/>
-          <line x1="180" y1="150" x2="84" y2="102" stroke="#FF6CAB" stroke-width="2"/>
-          <path d="M152.42,94.84 L145.27,98.42 L148.84,105.58" fill="none" stroke="white" stroke-width="1"/>
-          <path d="M87.58,94.84 L94.73,98.42 L91.16,105.58" fill="none" stroke="white" stroke-width="1"/>
-          <text x="116" y="24" font-size="14" fill="white">A</text>
-          <text x="44" y="164" font-size="14" fill="white">B</text>
-          <text x="184" y="164" font-size="14" fill="white">C</text>
-          <text x="162" y="104" font-size="14" fill="#FF6CAB">E</text>
-          <text x="68" y="104" font-size="14" fill="#FF6CAB">F</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 30 60 150h120Z"/><line x1="60" x2="156" y1="150" y2="102" stroke="#FF6CAB" stroke-width="2"/><line x1="180" x2="84" y1="150" y2="102" stroke="#FF6CAB" stroke-width="2"/><path fill="none" stroke="#fff" d="m152.42 94.84-7.15 3.58 3.57 7.16"/><path fill="none" stroke="#fff" d="m87.58 94.84 7.15 3.58-3.57 7.16"/><text x="116" y="24" fill="#fff" font-size="14">A</text><text x="44" y="164" fill="#fff" font-size="14">B</text><text x="184" y="164" fill="#fff" font-size="14">C</text><text x="162" y="104" fill="#FF6CAB" font-size="14">E</text><text x="68" y="104" fill="#FF6CAB" font-size="14">F</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔBEC and ΔCFB:<br/>
@@ -687,14 +498,7 @@ export const c9Math6: ChapterContent = {
         </div>
 
         <div class="question">5. ABC is an isosceles triangle with AB = AC. Draw AP &perp; BC to show that &ang;B = &ang;C.</div>
-        <svg viewBox="0 0 240 160" class="ex-img">
-          <path d="M120,20 L50,140 L190,140 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="120" y1="20" x2="120" y2="140" stroke="#FF6CAB" stroke-width="2.5"/>
-          <text x="115" y="15" font-size="14" fill="white">A</text>
-          <text x="35" y="155" font-size="14" fill="white">B</text>
-          <text x="195" y="155" font-size="14" fill="white">C</text>
-          <text x="115" y="155" font-size="14" fill="#FF6CAB">P</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 160"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 20 50 140h140Z"/><line x1="120" x2="120" y1="20" y2="140" stroke="#FF6CAB" stroke-width="2.5"/><text x="115" y="15" fill="#fff" font-size="14">A</text><text x="35" y="155" fill="#fff" font-size="14">B</text><text x="195" y="155" fill="#fff" font-size="14">C</text><text x="115" y="155" fill="#FF6CAB" font-size="14">P</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Draw AP ⊥ BC.<br/>

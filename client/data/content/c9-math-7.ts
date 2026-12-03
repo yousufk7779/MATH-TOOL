@@ -101,16 +101,7 @@ export const c9Math7: ChapterContent = {
       </style>
 <div class="ch-content">
         <div class="question">1. If the diagonals of a parallelogram are equal, then show that it is a rectangle.</div>
-        <svg viewBox="0 0 240 170" class="ex-img">
-          <path d="M40,140 L200,140 L200,40 L40,40 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="40" y1="140" x2="200" y2="40" stroke="#FB8C00" stroke-width="2"/>
-          <line x1="200" y1="140" x2="40" y2="40" stroke="#FB8C00" stroke-width="2"/>
-          <path d="M192,140 L192,132 L200,132" fill="none" stroke="white" stroke-width="1"/>
-          <text x="24" y="154" font-size="14" fill="white">A</text>
-          <text x="204" y="154" font-size="14" fill="white">B</text>
-          <text x="204" y="36" font-size="14" fill="white">C</text>
-          <text x="24" y="36" font-size="14" fill="white">D</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M40 140h160V40H40Z"/><line x1="40" x2="200" y1="140" y2="40" stroke="#FB8C00" stroke-width="2"/><line x1="200" x2="40" y1="140" y2="40" stroke="#FB8C00" stroke-width="2"/><path fill="none" stroke="#fff" d="M192 140v-8h8"/><text x="24" y="154" fill="#fff" font-size="14">A</text><text x="204" y="154" fill="#fff" font-size="14">B</text><text x="204" y="36" fill="#fff" font-size="14">C</text><text x="24" y="36" fill="#fff" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABC and ΔDCB:<br/>
@@ -126,17 +117,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">2. Show that the diagonals of a square are equal and bisect each other at right angles.</div>
-        <svg viewBox="0 0 240 180" class="ex-img">
-          <path d="M60,150 L180,150 L180,30 L60,30 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="60" y1="150" x2="180" y2="30" stroke="#FB8C00" stroke-width="2"/>
-          <line x1="180" y1="150" x2="60" y2="30" stroke="#FB8C00" stroke-width="2"/>
-          <path d="M124.95,94.95 L129.9,90 L124.95,85.05" fill="none" stroke="white" stroke-width="1"/>
-          <text x="101" y="95" font-size="14" fill="#FB8C00">O</text>
-          <text x="44" y="164" font-size="14" fill="white">A</text>
-          <text x="184" y="164" font-size="14" fill="white">B</text>
-          <text x="184" y="26" font-size="14" fill="white">C</text>
-          <text x="44" y="26" font-size="14" fill="white">D</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M60 150h120V30H60Z"/><line x1="60" x2="180" y1="150" y2="30" stroke="#FB8C00" stroke-width="2"/><line x1="180" x2="60" y1="150" y2="30" stroke="#FB8C00" stroke-width="2"/><path fill="none" stroke="#fff" d="M124.95 94.95 129.9 90l-4.95-4.95"/><text x="101" y="95" fill="#FB8C00" font-size="14">O</text><text x="44" y="164" fill="#fff" font-size="14">A</text><text x="184" y="164" fill="#fff" font-size="14">B</text><text x="184" y="26" fill="#fff" font-size="14">C</text><text x="44" y="26" fill="#fff" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let the diagonals AC and BD meet at O.<br/>
@@ -154,16 +135,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">3. Diagonal AC of a parallelogram ABCD bisects ∠A (see Fig. 7.11). Show that<br/>(i) it bisects ∠C also,<br/>(ii) ABCD is a rhombus.</div>
-        <svg viewBox="0 0 240 170" class="ex-img">
-          <path d="M40,150 L150,150 L205,54.74 L95,54.74 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="40" y1="150" x2="205" y2="54.74" stroke="#FB8C00" stroke-width="2"/>
-          <path d="M58,150 A18,18 0 0 0 55.59,141" fill="none" stroke="#FB8C00" stroke-width="1.5"/>
-          <path d="M59.05,139 A22,22 0 0 0 51,130.95" fill="none" stroke="#FB8C00" stroke-width="1.5"/>
-          <text x="24" y="164" font-size="14" fill="white">A</text>
-          <text x="154" y="164" font-size="14" fill="white">B</text>
-          <text x="209" y="50.74" font-size="14" fill="white">C</text>
-          <text x="79" y="50.74" font-size="14" fill="white">D</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M40 150h110l55-95.26H95Z"/><line x1="40" x2="205" y1="150" y2="54.74" stroke="#FB8C00" stroke-width="2"/><path fill="none" stroke="#FB8C00" stroke-width="1.5" d="M58 150a18 18 0 0 0-2.41-9"/><path fill="none" stroke="#FB8C00" stroke-width="1.5" d="M59.05 139a22 22 0 0 0-8.05-8.05"/><text x="24" y="164" fill="#fff" font-size="14">A</text><text x="154" y="164" fill="#fff" font-size="14">B</text><text x="209" y="50.74" fill="#fff" font-size="14">C</text><text x="79" y="50.74" fill="#fff" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           ∠DAC = ∠CAB (AC bisects ∠A) ...(1)<br/>
@@ -177,16 +149,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">4. ABCD is a rectangle in which diagonal AC bisects ∠A as well as ∠C. Show that:<br/>(i) ABCD is a square<br/>(ii) diagonal BD bisects ∠B as well as ∠D.</div>
-        <svg viewBox="0 0 240 180" class="ex-img">
-          <path d="M60,150 L180,150 L180,30 L60,30 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="60" y1="150" x2="180" y2="30" stroke="#FB8C00" stroke-width="2"/>
-          <line x1="180" y1="150" x2="60" y2="30" stroke="white" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M68,150 L68,142 L60,142" fill="none" stroke="white" stroke-width="1"/>
-          <text x="44" y="164" font-size="14" fill="white">A</text>
-          <text x="184" y="164" font-size="14" fill="white">B</text>
-          <text x="184" y="26" font-size="14" fill="white">C</text>
-          <text x="44" y="26" font-size="14" fill="white">D</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M60 150h120V30H60Z"/><line x1="60" x2="180" y1="150" y2="30" stroke="#FB8C00" stroke-width="2"/><line x1="180" x2="60" y1="150" y2="30" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M68 150v-8h-8"/><text x="44" y="164" fill="#fff" font-size="14">A</text><text x="184" y="164" fill="#fff" font-size="14">B</text><text x="184" y="26" fill="#fff" font-size="14">C</text><text x="44" y="26" fill="#fff" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) ∠A = ∠C = 90°, and AC bisects both:<br/>
@@ -200,20 +163,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">5. In parallelogram ABCD, two points P and Q are taken on diagonal BD such that DP = BQ (see Fig. 7.12). Show that:<br/>(i) ΔAPD ≅ ΔCQB<br/>(ii) AP = CQ<br/>(iii) ΔAQB ≅ ΔCPD<br/>(iv) AQ = CP<br/>(v) APCQ is a parallelogram</div>
-        <svg viewBox="0 0 240 170" class="ex-img">
-          <path d="M125,25 L25,125 L115,140 L215,40 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="25" y1="125" x2="215" y2="40" stroke="white" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <line x1="125" y1="25" x2="158" y2="65.5" stroke="#FB8C00" stroke-width="2"/>
-          <line x1="158" y1="65.5" x2="115" y2="140" stroke="#FB8C00" stroke-width="2"/>
-          <line x1="115" y1="140" x2="82" y2="99.5" stroke="#FB8C00" stroke-width="2"/>
-          <line x1="82" y1="99.5" x2="125" y2="25" stroke="#FB8C00" stroke-width="2"/>
-          <text x="121" y="19" font-size="14" fill="white">A</text>
-          <text x="11" y="129" font-size="14" fill="white">B</text>
-          <text x="111" y="156" font-size="14" fill="white">C</text>
-          <text x="219" y="44" font-size="14" fill="white">D</text>
-          <text x="160" y="59.5" font-size="14" fill="#FB8C00">P</text>
-          <text x="76" y="115.5" font-size="14" fill="#FB8C00">Q</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M125 25 25 125l90 15L215 40Z"/><line x1="25" x2="215" y1="125" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="125" x2="158" y1="25" y2="65.5" stroke="#FB8C00" stroke-width="2"/><line x1="158" x2="115" y1="65.5" y2="140" stroke="#FB8C00" stroke-width="2"/><line x1="115" x2="82" y1="140" y2="99.5" stroke="#FB8C00" stroke-width="2"/><line x1="82" x2="125" y1="99.5" y2="25" stroke="#FB8C00" stroke-width="2"/><text x="121" y="19" fill="#fff" font-size="14">A</text><text x="11" y="129" fill="#fff" font-size="14">B</text><text x="111" y="156" fill="#fff" font-size="14">C</text><text x="219" y="44" fill="#fff" font-size="14">D</text><text x="160" y="59.5" fill="#FB8C00" font-size="14">P</text><text x="76" y="115.5" fill="#FB8C00" font-size="14">Q</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) In ΔAPD and ΔCQB:<br/>
@@ -233,20 +183,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">6. ABCD is a parallelogram and AP and CQ are perpendiculars from vertices A and C on diagonal BD (see Fig. 7.13). Show that<br/>(i) ΔAPB ≅ ΔCQD<br/>(ii) AP = CQ</div>
-        <svg viewBox="0 0 240 170" class="ex-img">
-          <path d="M30,140 L190,140 L215,40 L55,40 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="190" y1="140" x2="55" y2="40" stroke="white" stroke-width="2.5"/>
-          <line x1="30" y1="140" x2="86.69" y2="63.47" stroke="#FB8C00" stroke-width="2" stroke-dasharray="4,3"/>
-          <line x1="215" y1="40" x2="158.31" y2="116.53" stroke="#FB8C00" stroke-width="2" stroke-dasharray="4,3"/>
-          <path d="M81.93,69.9 L75.5,65.14 L80.26,58.71" fill="none" stroke="white" stroke-width="1"/>
-          <path d="M163.07,110.1 L169.5,114.86 L164.74,121.29" fill="none" stroke="white" stroke-width="1"/>
-          <text x="14" y="154" font-size="14" fill="white">A</text>
-          <text x="192" y="156" font-size="14" fill="white">B</text>
-          <text x="219" y="38" font-size="14" fill="white">C</text>
-          <text x="41" y="36" font-size="14" fill="white">D</text>
-          <text x="82.69" y="55.47" font-size="14" fill="#FB8C00">P</text>
-          <text x="144.31" y="130.53" font-size="14" fill="#FB8C00">Q</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M30 140h160l25-100H55Z"/><line x1="190" x2="55" y1="140" y2="40" stroke="#fff" stroke-width="2.5"/><line x1="30" x2="86.69" y1="140" y2="63.47" stroke="#FB8C00" stroke-dasharray="4,3" stroke-width="2"/><line x1="215" x2="158.31" y1="40" y2="116.53" stroke="#FB8C00" stroke-dasharray="4,3" stroke-width="2"/><path fill="none" stroke="#fff" d="m81.93 69.9-6.43-4.76 4.76-6.43"/><path fill="none" stroke="#fff" d="m163.07 110.1 6.43 4.76-4.76 6.43"/><text x="14" y="154" fill="#fff" font-size="14">A</text><text x="192" y="156" fill="#fff" font-size="14">B</text><text x="219" y="38" fill="#fff" font-size="14">C</text><text x="41" y="36" fill="#fff" font-size="14">D</text><text x="82.69" y="55.47" fill="#FB8C00" font-size="14">P</text><text x="144.31" y="130.53" fill="#FB8C00" font-size="14">Q</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔAPB and ΔCQD:<br/>
@@ -259,19 +196,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">7. ABCD is a trapezium in which AB ∥ CD and AD = BC (see Fig. 7.14). Show that<br/>(i) ∠A = ∠B<br/>(ii) ∠C = ∠D<br/>(iii) ΔABC ≅ ΔBAD<br/>(iv) diagonal AC = diagonal BD<br/>[Hint : Extend AB and draw a line through C parallel to DA intersecting AB produced at E.]</div>
-        <svg viewBox="0 0 240 170" class="ex-img">
-          <line x1="70" y1="40" x2="150" y2="40" stroke="white" stroke-width="2.5"/>
-          <line x1="150" y1="40" x2="225" y2="40" stroke="white" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <line x1="70" y1="40" x2="30" y2="140" stroke="white" stroke-width="2.5"/>
-          <line x1="30" y1="140" x2="190" y2="140" stroke="white" stroke-width="2.5"/>
-          <line x1="150" y1="40" x2="190" y2="140" stroke="white" stroke-width="2.5"/>
-          <line x1="190" y1="140" x2="230" y2="40" stroke="#FB8C00" stroke-width="2" stroke-dasharray="4,3"/>
-          <text x="58" y="34" font-size="14" fill="white">A</text>
-          <text x="146" y="32" font-size="14" fill="white">B</text>
-          <text x="194" y="154" font-size="14" fill="white">C</text>
-          <text x="16" y="154" font-size="14" fill="white">D</text>
-          <text x="232" y="32" font-size="14" fill="#FB8C00">E</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 170"><line x1="70" x2="150" y1="40" y2="40" stroke="#fff" stroke-width="2.5"/><line x1="150" x2="225" y1="40" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="70" x2="30" y1="40" y2="140" stroke="#fff" stroke-width="2.5"/><line x1="30" x2="190" y1="140" y2="140" stroke="#fff" stroke-width="2.5"/><line x1="150" x2="190" y1="40" y2="140" stroke="#fff" stroke-width="2.5"/><line x1="190" x2="230" y1="140" y2="40" stroke="#FB8C00" stroke-dasharray="4,3" stroke-width="2"/><text x="58" y="34" fill="#fff" font-size="14">A</text><text x="146" y="32" fill="#fff" font-size="14">B</text><text x="194" y="154" fill="#fff" font-size="14">C</text><text x="16" y="154" fill="#fff" font-size="14">D</text><text x="232" y="32" fill="#FB8C00" font-size="14">E</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Extend AB and draw CE ∥ DA meeting AB produced at E.<br/>
@@ -330,19 +255,7 @@ export const c9Math7: ChapterContent = {
       </style>
 <div class="ch-content">
         <div class="question">1. ABCD is a quadrilateral in which P, Q, R and S are mid-points of the sides AB, BC, CD and DA. AC is a diagonal. Show that : </br> (i) SR || AC and SR = 1/2 AC </br> (ii) PQ = SR  </br>(iii) PQRS is a parallelogram.</div>
-        <svg viewBox="0 0 240 170" class="ex-img">
-          <path d="M30,140 L190,150 L215,40 L80,25 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <path d="M110,145 L202.5,95 L147.5,32.5 L55,82.5 Z" fill="none" stroke="#FB8C00" stroke-width="2"/>
-          <line x1="30" y1="140" x2="215" y2="40" stroke="white" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <text x="16" y="152" font-size="14" fill="white">A</text>
-          <text x="192" y="166" font-size="14" fill="white">B</text>
-          <text x="219" y="40" font-size="14" fill="white">C</text>
-          <text x="74" y="19" font-size="14" fill="white">D</text>
-          <text x="106" y="161" font-size="14" fill="#FB8C00">P</text>
-          <text x="208.5" y="99" font-size="14" fill="#FB8C00">Q</text>
-          <text x="145.5" y="26.5" font-size="14" fill="#FB8C00">R</text>
-          <text x="39" y="82.5" font-size="14" fill="#FB8C00">S</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="m30 140 160 10 25-110L80 25Z"/><path fill="none" stroke="#FB8C00" stroke-width="2" d="m110 145 92.5-50-55-62.5-92.5 50Z"/><line x1="30" x2="215" y1="140" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><text x="16" y="152" fill="#fff" font-size="14">A</text><text x="192" y="166" fill="#fff" font-size="14">B</text><text x="219" y="40" fill="#fff" font-size="14">C</text><text x="74" y="19" fill="#fff" font-size="14">D</text><text x="106" y="161" fill="#FB8C00" font-size="14">P</text><text x="208.5" y="99" fill="#FB8C00" font-size="14">Q</text><text x="145.5" y="26.5" fill="#FB8C00" font-size="14">R</text><text x="39" y="82.5" fill="#FB8C00" font-size="14">S</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) In ΔACD, S and R are the mid-points of AD and CD.<br/>
@@ -356,20 +269,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">2. ABCD is a rhombus and P, Q, R and S are the mid-points of the sides AB, BC, CD and DA respectively. Show that the quadrilateral PQRS is a rectangle.</div>
-        <svg viewBox="0 0 240 180" class="ex-img">
-          <path d="M20,90 L120,160 L220,90 L120,20 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <path d="M70,125 L170,125 L170,55 L70,55 Z" fill="none" stroke="#FB8C00" stroke-width="2"/>
-          <line x1="20" y1="90" x2="220" y2="90" stroke="white" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <line x1="120" y1="160" x2="120" y2="20" stroke="white" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <text x="6" y="94" font-size="14" fill="white">A</text>
-          <text x="116" y="176" font-size="14" fill="white">B</text>
-          <text x="224" y="94" font-size="14" fill="white">C</text>
-          <text x="116" y="14" font-size="14" fill="white">D</text>
-          <text x="56" y="137" font-size="14" fill="#FB8C00">P</text>
-          <text x="174" y="137" font-size="14" fill="#FB8C00">Q</text>
-          <text x="174" y="51" font-size="14" fill="#FB8C00">R</text>
-          <text x="56" y="51" font-size="14" fill="#FB8C00">S</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="m20 90 100 70 100-70-100-70Z"/><path fill="none" stroke="#FB8C00" stroke-width="2" d="M70 125h100V55H70Z"/><line x1="20" x2="220" y1="90" y2="90" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="120" y1="160" y2="20" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><text x="6" y="94" fill="#fff" font-size="14">A</text><text x="116" y="176" fill="#fff" font-size="14">B</text><text x="224" y="94" fill="#fff" font-size="14">C</text><text x="116" y="14" fill="#fff" font-size="14">D</text><text x="56" y="137" fill="#FB8C00" font-size="14">P</text><text x="174" y="137" fill="#FB8C00" font-size="14">Q</text><text x="174" y="51" fill="#FB8C00" font-size="14">R</text><text x="56" y="51" fill="#FB8C00" font-size="14">S</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABC: PQ ∥ AC (Mid-point Theorem)<br/>
@@ -382,20 +282,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">3. ABCD is a rectangle and P, Q, R and S are mid-points of the sides AB, BC, CD and DA respectively. Show that the quadrilateral PQRS is a rhombus.</div>
-        <svg viewBox="0 0 240 180" class="ex-img">
-          <path d="M30,150 L210,150 L210,40 L30,40 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <path d="M120,150 L210,95 L120,40 L30,95 Z" fill="none" stroke="#FB8C00" stroke-width="2"/>
-          <line x1="30" y1="150" x2="210" y2="40" stroke="white" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <line x1="210" y1="150" x2="30" y2="40" stroke="white" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <text x="14" y="164" font-size="14" fill="white">A</text>
-          <text x="214" y="164" font-size="14" fill="white">B</text>
-          <text x="214" y="36" font-size="14" fill="white">C</text>
-          <text x="14" y="36" font-size="14" fill="white">D</text>
-          <text x="116" y="166" font-size="14" fill="#FB8C00">P</text>
-          <text x="216" y="99" font-size="14" fill="#FB8C00">Q</text>
-          <text x="116" y="34" font-size="14" fill="#FB8C00">R</text>
-          <text x="14" y="99" font-size="14" fill="#FB8C00">S</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M30 150h180V40H30Z"/><path fill="none" stroke="#FB8C00" stroke-width="2" d="m120 150 90-55-90-55-90 55Z"/><line x1="30" x2="210" y1="150" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="210" x2="30" y1="150" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><text x="14" y="164" fill="#fff" font-size="14">A</text><text x="214" y="164" fill="#fff" font-size="14">B</text><text x="214" y="36" fill="#fff" font-size="14">C</text><text x="14" y="36" fill="#fff" font-size="14">D</text><text x="116" y="166" fill="#FB8C00" font-size="14">P</text><text x="216" y="99" fill="#FB8C00" font-size="14">Q</text><text x="116" y="34" fill="#FB8C00" font-size="14">R</text><text x="14" y="99" fill="#FB8C00" font-size="14">S</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABC: PQ = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>AC (Mid-point Theorem)<br/>
@@ -408,18 +295,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">4. ABCD is a trapezium in which AB || DC, BD is a diagonal and E is the mid-point of AD. A line is drawn through E parallel to AB intersecting BC at F. Show that F is the mid-point of BC.</div>
-        <svg viewBox="0 0 240 180" class="ex-img">
-          <path d="M20,150 L220,150 L170,40 L60,40 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="220" y1="150" x2="60" y2="40" stroke="white" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <line x1="40" y1="95" x2="195" y2="95" stroke="#FB8C00" stroke-width="2"/>
-          <text x="4" y="164" font-size="14" fill="white">A</text>
-          <text x="224" y="164" font-size="14" fill="white">B</text>
-          <text x="174" y="36" font-size="14" fill="white">C</text>
-          <text x="44" y="36" font-size="14" fill="white">D</text>
-          <text x="24" y="99" font-size="14" fill="#FB8C00">E</text>
-          <text x="201" y="99" font-size="14" fill="#FB8C00">F</text>
-          <text x="136" y="111" font-size="14" fill="#FB8C00">G</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M20 150h200L170 40H60Z"/><line x1="220" x2="60" y1="150" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="40" x2="195" y1="95" y2="95" stroke="#FB8C00" stroke-width="2"/><text x="4" y="164" fill="#fff" font-size="14">A</text><text x="224" y="164" fill="#fff" font-size="14">B</text><text x="174" y="36" fill="#fff" font-size="14">C</text><text x="44" y="36" fill="#fff" font-size="14">D</text><text x="24" y="99" fill="#FB8C00" font-size="14">E</text><text x="201" y="99" fill="#FB8C00" font-size="14">F</text><text x="136" y="111" fill="#FB8C00" font-size="14">G</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let EF meet BD at G.<br/>
@@ -431,20 +307,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">5. In a parallelogram ABCD, E and F are the mid-points of sides AB and CD respectively. Show that the line segments AF and EC trisect the diagonal BD.</div>
-        <svg viewBox="0 0 240 170" class="ex-img">
-          <path d="M20,140 L170,140 L220,40 L70,40 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="170" y1="140" x2="70" y2="40" stroke="white" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <line x1="20" y1="140" x2="145" y2="40" stroke="#FB8C00" stroke-width="2"/>
-          <line x1="95" y1="140" x2="220" y2="40" stroke="#FB8C00" stroke-width="2"/>
-          <text x="4" y="154" font-size="14" fill="white">A</text>
-          <text x="174" y="154" font-size="14" fill="white">B</text>
-          <text x="224" y="36" font-size="14" fill="white">C</text>
-          <text x="54" y="36" font-size="14" fill="white">D</text>
-          <text x="91" y="156" font-size="14" fill="#FB8C00">E</text>
-          <text x="141" y="34" font-size="14" fill="#FB8C00">F</text>
-          <text x="85.33" y="78.33" font-size="14" fill="#FB8C00">P</text>
-          <text x="147.67" y="108.67" font-size="14" fill="#FB8C00">Q</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M20 140h150l50-100H70Z"/><line x1="170" x2="70" y1="140" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="20" x2="145" y1="140" y2="40" stroke="#FB8C00" stroke-width="2"/><line x1="95" x2="220" y1="140" y2="40" stroke="#FB8C00" stroke-width="2"/><text x="4" y="154" fill="#fff" font-size="14">A</text><text x="174" y="154" fill="#fff" font-size="14">B</text><text x="224" y="36" fill="#fff" font-size="14">C</text><text x="54" y="36" fill="#fff" font-size="14">D</text><text x="91" y="156" fill="#FB8C00" font-size="14">E</text><text x="141" y="34" fill="#FB8C00" font-size="14">F</text><text x="85.33" y="78.33" fill="#FB8C00" font-size="14">P</text><text x="147.67" y="108.67" fill="#FB8C00" font-size="14">Q</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           AE = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>AB and FC = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>DC; since AB = DC, AE = FC<br/>
@@ -457,18 +320,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">6. ABC is a triangle right angled at C. A line through the mid-point M of hypotenuse AB and parallel to BC intersects AC at D. Show that </br> (i) D is the mid-point of AC </br> (ii) MD &perp; AC </br> (iii) CM = MA = 1/2 AB.</div>
-        <svg viewBox="0 0 240 180" class="ex-img">
-          <path d="M210,150 L40,30 L40,150 Z" fill="none" stroke="white" stroke-width="2.5"/>
-          <line x1="125" y1="90" x2="125" y2="150" stroke="#FB8C00" stroke-width="2"/>
-          <line x1="40" y1="150" x2="125" y2="90" stroke="#FB8C00" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M48,150 L48,142 L40,142" fill="none" stroke="white" stroke-width="1"/>
-          <path d="M132,150 L132,143 L125,143" fill="none" stroke="white" stroke-width="1"/>
-          <text x="214" y="164" font-size="14" fill="white">A</text>
-          <text x="36" y="24" font-size="14" fill="white">B</text>
-          <text x="24" y="164" font-size="14" fill="white">C</text>
-          <text x="131" y="86" font-size="14" fill="#FB8C00">M</text>
-          <text x="121" y="166" font-size="14" fill="#FB8C00">D</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M210 150 40 30v120Z"/><line x1="125" x2="125" y1="90" y2="150" stroke="#FB8C00" stroke-width="2"/><line x1="40" x2="125" y1="150" y2="90" stroke="#FB8C00" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M48 150v-8h-8"/><path fill="none" stroke="#fff" d="M132 150v-7h-7"/><text x="214" y="164" fill="#fff" font-size="14">A</text><text x="36" y="24" fill="#fff" font-size="14">B</text><text x="24" y="164" fill="#fff" font-size="14">C</text><text x="131" y="86" fill="#FB8C00" font-size="14">M</text><text x="121" y="166" fill="#FB8C00" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) In ΔABC: M is the mid-point of AB and MD ∥ BC<br/>

@@ -229,17 +229,7 @@ export const c9Math10: ChapterContent = {
         <div class="step"><i>Assume π = <span class='frac'><span class='num'>22</span><span class='den'>7</span></span>, unless stated otherwise.</i></div>
 
         <div class="question">1. Diameter of the base of a cone is 10.5 cm and its slant height is 10 cm. Find its curved surface area.</div>
-        <svg viewBox="0 0 240 183.59" class="ex-img">
-          <path d="M45,139.59 L120,18 L195,139.59 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M45,139.59 A75,18 0 0 1 195,139.59" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M45,139.59 A75,18 0 0 0 195,139.59" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="45" y1="139.59" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="195" y1="139.59" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="120" y1="139.59" x2="195" y2="139.59" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="120" cy="139.59" r="2.2" fill="white"/>
-          <text x="157.5" y="172.59" font-size="12" fill="#FFA726" text-anchor="middle">r = 5.25 cm</text>
-          <text x="164.5" y="82.79" font-size="12" fill="#FFA726" text-anchor="start">l = 10 cm</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 183.59"><path fill="rgba(255,167,38,0.10)" d="M45 139.59 120 18l75 121.59Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M45 139.59a75 18 0 0 1 150 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M45 139.59a75 18 0 0 0 150 0"/><line x1="45" x2="120" y1="139.59" y2="18" stroke="#fff" stroke-width="2"/><line x1="195" x2="120" y1="139.59" y2="18" stroke="#fff" stroke-width="2"/><line x1="120" x2="195" y1="139.59" y2="139.59" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="120" cy="139.59" r="2.2" fill="#fff"/><text x="157.5" y="172.59" fill="#FFA726" font-size="12" text-anchor="middle">r = 5.25 cm</text><text x="164.5" y="82.79" fill="#FFA726" font-size="12">l = 10 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           r = <span class='frac'><span class='num'>10.5</span><span class='den'>2</span></span> = 5.25 cm, l = 10 cm<br/>
@@ -250,17 +240,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">2. Find the total surface area of a cone, if its slant height is 21 m and diameter of its base is 24 m.</div>
-        <svg viewBox="0 0 240 169.71" class="ex-img">
-          <path d="M45,125.71 L120,18 L195,125.71 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M45,125.71 A75,18 0 0 1 195,125.71" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M45,125.71 A75,18 0 0 0 195,125.71" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="45" y1="125.71" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="195" y1="125.71" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="120" y1="125.71" x2="195" y2="125.71" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="120" cy="125.71" r="2.2" fill="white"/>
-          <text x="157.5" y="158.71" font-size="12" fill="#FFA726" text-anchor="middle">r = 12 m</text>
-          <text x="164.5" y="75.86" font-size="12" fill="#FFA726" text-anchor="start">l = 21 m</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 169.71"><path fill="rgba(255,167,38,0.10)" d="M45 125.71 120 18l75 107.71Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M45 125.71a75 18 0 0 1 150 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M45 125.71a75 18 0 0 0 150 0"/><line x1="45" x2="120" y1="125.71" y2="18" stroke="#fff" stroke-width="2"/><line x1="195" x2="120" y1="125.71" y2="18" stroke="#fff" stroke-width="2"/><line x1="120" x2="195" y1="125.71" y2="125.71" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="120" cy="125.71" r="2.2" fill="#fff"/><text x="157.5" y="158.71" fill="#FFA726" font-size="12" text-anchor="middle">r = 12 m</text><text x="164.5" y="75.86" fill="#FFA726" font-size="12">l = 21 m</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           r = <span class='frac'><span class='num'>24</span><span class='den'>2</span></span> = 12 m, l = 21 m<br/>
@@ -271,18 +251,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">3. Curved surface area of a cone is 308 cm² and its slant height is 14 cm. Find<br/>(i) radius of the base and<br/>(ii) total surface area of the cone.</div>
-        <svg viewBox="0 0 240 209.9" class="ex-img">
-          <path d="M45,147.9 L120,18 L195,147.9 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M45,147.9 A75,18 0 0 1 195,147.9" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M45,147.9 A75,18 0 0 0 195,147.9" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="45" y1="147.9" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="195" y1="147.9" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="120" y1="147.9" x2="195" y2="147.9" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="120" cy="147.9" r="2.2" fill="white"/>
-          <text x="157.5" y="180.9" font-size="12" fill="#FFA726" text-anchor="middle">r = ?</text>
-          <text x="164.5" y="86.95" font-size="12" fill="#FFA726" text-anchor="start">l = 14 cm</text>
-          <text x="120" y="201.9" font-size="11" fill="white" text-anchor="middle">CSA = 308 cm²</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 209.9"><path fill="rgba(255,167,38,0.10)" d="M45 147.9 120 18l75 129.9Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M45 147.9a75 18 0 0 1 150 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M45 147.9a75 18 0 0 0 150 0"/><line x1="45" x2="120" y1="147.9" y2="18" stroke="#fff" stroke-width="2"/><line x1="195" x2="120" y1="147.9" y2="18" stroke="#fff" stroke-width="2"/><line x1="120" x2="195" y1="147.9" y2="147.9" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="120" cy="147.9" r="2.2" fill="#fff"/><text x="157.5" y="180.9" fill="#FFA726" font-size="12" text-anchor="middle">r = ?</text><text x="164.5" y="86.95" fill="#FFA726" font-size="12">l = 14 cm</text><text x="120" y="201.9" fill="#fff" font-size="11" text-anchor="middle">CSA = 308 cm²</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) CSA = πrl = 308<br/>
@@ -294,24 +263,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">4. A conical tent is 10 m high and the radius of its base is 24 m. Find<br/>(i) slant height of the tent.<br/>(ii) cost of the canvas required to make the tent, if the cost of 1 m² canvas is Rs 70.</div>
-        <svg viewBox="0 0 330 148.23" class="ex-img">
-          <path d="M35,77.83 L145,32 L255,77.83 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M35,77.83 A110,26.4 0 0 1 255,77.83" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M35,77.83 A110,26.4 0 0 0 255,77.83" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="35" y1="77.83" x2="145" y2="32" stroke="white" stroke-width="2"/>
-          <line x1="255" y1="77.83" x2="145" y2="32" stroke="white" stroke-width="2"/>
-          <line x1="145" y1="32" x2="145" y2="77.83" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M152,77.83 L152,70.83 L145,70.83" fill="none" stroke="white" stroke-width="1"/>
-          <line x1="267" y1="32" x2="267" y2="77.83" stroke="#FFA726" stroke-width="1.2"/>
-          <line x1="263" y1="32" x2="271" y2="32" stroke="#FFA726" stroke-width="1.2"/>
-          <line x1="263" y1="77.83" x2="271" y2="77.83" stroke="#FFA726" stroke-width="1.2"/>
-          <text x="273" y="58.92" font-size="12" fill="#FFA726" text-anchor="start">h = 10 m</text>
-          <line x1="145" y1="77.83" x2="255" y2="77.83" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="145" cy="77.83" r="2.2" fill="white"/>
-          <text x="200" y="119.23" font-size="12" fill="#FFA726" text-anchor="middle">r = 24 m</text>
-          <text x="82" y="48.92" font-size="12" fill="#FFA726" text-anchor="end">l = ?</text>
-          <text x="145" y="140.23" font-size="11" fill="white" text-anchor="middle">Conical tent</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 330 148.23"><path fill="rgba(255,167,38,0.10)" d="M35 77.83 145 32l110 45.83Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M35 77.83a110 26.4 0 0 1 220 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M35 77.83a110 26.4 0 0 0 220 0"/><line x1="35" x2="145" y1="77.83" y2="32" stroke="#fff" stroke-width="2"/><line x1="255" x2="145" y1="77.83" y2="32" stroke="#fff" stroke-width="2"/><line x1="145" x2="145" y1="32" y2="77.83" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M152 77.83v-7h-7"/><line x1="267" x2="267" y1="32" y2="77.83" stroke="#FFA726" stroke-width="1.2"/><line x1="263" x2="271" y1="32" y2="32" stroke="#FFA726" stroke-width="1.2"/><line x1="263" x2="271" y1="77.83" y2="77.83" stroke="#FFA726" stroke-width="1.2"/><text x="273" y="58.92" fill="#FFA726" font-size="12">h = 10 m</text><line x1="145" x2="255" y1="77.83" y2="77.83" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="145" cy="77.83" r="2.2" fill="#fff"/><text x="200" y="119.23" fill="#FFA726" font-size="12" text-anchor="middle">r = 24 m</text><text x="82" y="48.92" fill="#FFA726" font-size="12" text-anchor="end">l = ?</text><text x="145" y="140.23" fill="#fff" font-size="11" text-anchor="middle">Conical tent</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) l = √(r² + h²) = √(24² + 10²)<br/>
@@ -322,21 +274,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">5. What length of tarpaulin 3 m wide will be required to make conical tent of height 8 m and base radius 6 m? Assume that the extra length of material that will be required for stitching margins and wastage in cutting is approximately 20 cm (Use π = 3.14).</div>
-        <svg viewBox="0 0 240 180" class="ex-img">
-          <path d="M45,118 L120,18 L195,118 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M45,118 A75,18 0 0 1 195,118" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M45,118 A75,18 0 0 0 195,118" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="45" y1="118" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="195" y1="118" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="120" y1="18" x2="120" y2="118" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M127,118 L127,111 L120,111" fill="none" stroke="white" stroke-width="1"/>
-          <text x="76.5" y="72" font-size="12" fill="#FFA726" text-anchor="end">h = 8 m</text>
-          <line x1="120" y1="118" x2="195" y2="118" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="120" cy="118" r="2.2" fill="white"/>
-          <text x="157.5" y="151" font-size="12" fill="#FFA726" text-anchor="middle">r = 6 m</text>
-          <text x="164.5" y="72" font-size="12" fill="#FFA726" text-anchor="start">l = ?</text>
-          <text x="120" y="172" font-size="11" fill="white" text-anchor="middle">Tent made from tarpaulin 3 m wide</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="rgba(255,167,38,0.10)" d="m45 118 75-100 75 100Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M45 118a75 18 0 0 1 150 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M45 118a75 18 0 0 0 150 0"/><line x1="45" x2="120" y1="118" y2="18" stroke="#fff" stroke-width="2"/><line x1="195" x2="120" y1="118" y2="18" stroke="#fff" stroke-width="2"/><line x1="120" x2="120" y1="18" y2="118" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M127 118v-7h-7"/><text x="76.5" y="72" fill="#FFA726" font-size="12" text-anchor="end">h = 8 m</text><line x1="120" x2="195" y1="118" y2="118" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="120" cy="118" r="2.2" fill="#fff"/><text x="157.5" y="151" fill="#FFA726" font-size="12" text-anchor="middle">r = 6 m</text><text x="164.5" y="72" fill="#FFA726" font-size="12">l = ?</text><text x="120" y="172" fill="#fff" font-size="11" text-anchor="middle">Tent made from tarpaulin 3 m wide</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           l = √(8² + 6²) = √(64 + 36) = √100 = 10 m<br/>
@@ -347,18 +285,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">6. The slant height and base diameter of a conical tomb are 25 m and 14 m respectively. Find the cost of white-washing its curved surface at the rate of Rs 210 per 100 m².</div>
-        <svg viewBox="0 0 240 201.1" class="ex-img">
-          <path d="M82.08,148 L120,18 L157.92,148 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M82.08,148 A37.92,9.1 0 0 1 157.92,148" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M82.08,148 A37.92,9.1 0 0 0 157.92,148" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="82.08" y1="148" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="157.92" y1="148" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="120" y1="148" x2="157.92" y2="148" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="120" cy="148" r="2.2" fill="white"/>
-          <text x="138.96" y="172.1" font-size="12" fill="#FFA726" text-anchor="middle">r = 7 m</text>
-          <text x="145.96" y="87" font-size="12" fill="#FFA726" text-anchor="start">l = 25 m</text>
-          <text x="120" y="193.1" font-size="11" fill="white" text-anchor="middle">Conical tomb (curved surface)</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 201.1"><path fill="rgba(255,167,38,0.10)" d="M82.08 148 120 18l37.92 130Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M82.08 148a37.92 9.1 0 0 1 75.84 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M82.08 148a37.92 9.1 0 0 0 75.84 0"/><line x1="82.08" x2="120" y1="148" y2="18" stroke="#fff" stroke-width="2"/><line x1="157.92" x2="120" y1="148" y2="18" stroke="#fff" stroke-width="2"/><line x1="120" x2="157.92" y1="148" y2="148" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="120" cy="148" r="2.2" fill="#fff"/><text x="138.96" y="172.1" fill="#FFA726" font-size="12" text-anchor="middle">r = 7 m</text><text x="145.96" y="87" fill="#FFA726" font-size="12">l = 25 m</text><text x="120" y="193.1" fill="#fff" font-size="11" text-anchor="middle">Conical tomb (curved surface)</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           r = <span class='frac'><span class='num'>14</span><span class='den'>2</span></span> = 7 m, l = 25 m<br/>
@@ -368,21 +295,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">7. A joker's cap is in the form of a right circular cone of base radius 7 cm and height 24 cm. Find the area of the sheet required to make 10 such caps.</div>
-        <svg viewBox="0 0 240 201.1" class="ex-img">
-          <path d="M82.08,148 L120,18 L157.92,148 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M82.08,148 A37.92,9.1 0 0 1 157.92,148" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M82.08,148 A37.92,9.1 0 0 0 157.92,148" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="82.08" y1="148" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="157.92" y1="148" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="120" y1="18" x2="120" y2="148" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M127,148 L127,141 L120,141" fill="none" stroke="white" stroke-width="1"/>
-          <text x="95.04" y="87" font-size="12" fill="#FFA726" text-anchor="end">h = 24 cm</text>
-          <line x1="120" y1="148" x2="157.92" y2="148" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="120" cy="148" r="2.2" fill="white"/>
-          <text x="138.96" y="172.1" font-size="12" fill="#FFA726" text-anchor="middle">r = 7 cm</text>
-          <text x="145.96" y="87" font-size="12" fill="#FFA726" text-anchor="start">l = ?</text>
-          <text x="120" y="193.1" font-size="11" fill="white" text-anchor="middle">Joker's cap</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 201.1"><path fill="rgba(255,167,38,0.10)" d="M82.08 148 120 18l37.92 130Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M82.08 148a37.92 9.1 0 0 1 75.84 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M82.08 148a37.92 9.1 0 0 0 75.84 0"/><line x1="82.08" x2="120" y1="148" y2="18" stroke="#fff" stroke-width="2"/><line x1="157.92" x2="120" y1="148" y2="18" stroke="#fff" stroke-width="2"/><line x1="120" x2="120" y1="18" y2="148" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M127 148v-7h-7"/><text x="95.04" y="87" fill="#FFA726" font-size="12" text-anchor="end">h = 24 cm</text><line x1="120" x2="157.92" y1="148" y2="148" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="120" cy="148" r="2.2" fill="#fff"/><text x="138.96" y="172.1" fill="#FFA726" font-size="12" text-anchor="middle">r = 7 cm</text><text x="145.96" y="87" fill="#FFA726" font-size="12">l = ?</text><text x="120" y="193.1" fill="#fff" font-size="11" text-anchor="middle">Joker&apos;s cap</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           l = √(24² + 7²) = √(576 + 49) = √625 = 25 cm<br/>
@@ -392,21 +305,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">8. A bus stop is barricaded from the remaining part of the road, by using 50 hollow cones made of recycled cardboard. Each cone has a base diameter of 40 cm and height 1 m. If the outer side of each of the cones is to be painted and the cost of painting is Rs 12 per m², what will be the cost of painting all these cones? (Use π = 3.14 and take √1.04 = 1.02)</div>
-        <svg viewBox="0 0 240 208.72" class="ex-img">
-          <path d="M92,158 L120,18 L148,158 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M92,158 A28,6.72 0 0 1 148,158" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M92,158 A28,6.72 0 0 0 148,158" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="92" y1="158" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="148" y1="158" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="120" y1="18" x2="120" y2="158" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M127,158 L127,151 L120,151" fill="none" stroke="white" stroke-width="1"/>
-          <text x="100" y="92" font-size="12" fill="#FFA726" text-anchor="end">h = 1 m</text>
-          <line x1="120" y1="158" x2="148" y2="158" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="120" cy="158" r="2.2" fill="white"/>
-          <text x="134" y="179.72" font-size="12" fill="#FFA726" text-anchor="middle">r = 0.2 m</text>
-          <text x="141" y="92" font-size="12" fill="#FFA726" text-anchor="start">l = ?</text>
-          <text x="120" y="200.72" font-size="11" fill="white" text-anchor="middle">One of 50 hollow cones</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 208.72"><path fill="rgba(255,167,38,0.10)" d="m92 158 28-140 28 140Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M92 158a28 6.72 0 0 1 56 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M92 158a28 6.72 0 0 0 56 0"/><line x1="92" x2="120" y1="158" y2="18" stroke="#fff" stroke-width="2"/><line x1="148" x2="120" y1="158" y2="18" stroke="#fff" stroke-width="2"/><line x1="120" x2="120" y1="18" y2="158" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M127 158v-7h-7"/><text x="100" y="92" fill="#FFA726" font-size="12" text-anchor="end">h = 1 m</text><line x1="120" x2="148" y1="158" y2="158" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="120" cy="158" r="2.2" fill="#fff"/><text x="134" y="179.72" fill="#FFA726" font-size="12" text-anchor="middle">r = 0.2 m</text><text x="141" y="92" fill="#FFA726" font-size="12">l = ?</text><text x="120" y="200.72" fill="#fff" font-size="11" text-anchor="middle">One of 50 hollow cones</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           r = 20 cm = 0.2 m, h = 1 m<br/>
@@ -457,29 +356,7 @@ export const c9Math10: ChapterContent = {
         <div class="step"><i>Assume π = <span class='frac'><span class='num'>22</span><span class='den'>7</span></span>, unless stated otherwise.</i></div>
 
         <div class="question">1. Find the surface area of a sphere of radius:<br/>(i) 10.5 cm<br/>(ii) 5.6 cm<br/>(iii) 14 cm</div>
-        <svg viewBox="0 0 240 122" class="ex-img">
-          <circle cx="42" cy="46" r="32" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M10,46 A32,8.96 0 0 1 74,46" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M10,46 A32,8.96 0 0 0 74,46" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="42" cy="46" r="2.2" fill="white"/>
-          <line x1="42" y1="46" x2="74" y2="46" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="42" y="96" font-size="11.5" fill="white" text-anchor="middle">(i)</text>
-          <text x="42" y="113" font-size="11.5" fill="#FFA726" text-anchor="middle">r = 10.5 cm</text>
-          <circle cx="120" cy="46" r="32" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M88,46 A32,8.96 0 0 1 152,46" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M88,46 A32,8.96 0 0 0 152,46" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="120" cy="46" r="2.2" fill="white"/>
-          <line x1="120" y1="46" x2="152" y2="46" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="120" y="96" font-size="11.5" fill="white" text-anchor="middle">(ii)</text>
-          <text x="120" y="113" font-size="11.5" fill="#FFA726" text-anchor="middle">r = 5.6 cm</text>
-          <circle cx="198" cy="46" r="32" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M166,46 A32,8.96 0 0 1 230,46" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M166,46 A32,8.96 0 0 0 230,46" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="198" cy="46" r="2.2" fill="white"/>
-          <line x1="198" y1="46" x2="230" y2="46" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="198" y="96" font-size="11.5" fill="white" text-anchor="middle">(iii)</text>
-          <text x="198" y="113" font-size="11.5" fill="#FFA726" text-anchor="middle">r = 14 cm</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 122"><circle cx="42" cy="46" r="32" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M10 46a32 8.96 0 0 1 64 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M10 46a32 8.96 0 0 0 64 0"/><circle cx="42" cy="46" r="2.2" fill="#fff"/><line x1="42" x2="74" y1="46" y2="46" stroke="#FFA726" stroke-width="1.6"/><text x="42" y="96" fill="#fff" font-size="11.5" text-anchor="middle">(i)</text><text x="42" y="113" fill="#FFA726" font-size="11.5" text-anchor="middle">r = 10.5 cm</text><circle cx="120" cy="46" r="32" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M88 46a32 8.96 0 0 1 64 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M88 46a32 8.96 0 0 0 64 0"/><circle cx="120" cy="46" r="2.2" fill="#fff"/><line x1="120" x2="152" y1="46" y2="46" stroke="#FFA726" stroke-width="1.6"/><text x="120" y="96" fill="#fff" font-size="11.5" text-anchor="middle">(ii)</text><text x="120" y="113" fill="#FFA726" font-size="11.5" text-anchor="middle">r = 5.6 cm</text><circle cx="198" cy="46" r="32" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M166 46a32 8.96 0 0 1 64 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M166 46a32 8.96 0 0 0 64 0"/><circle cx="198" cy="46" r="2.2" fill="#fff"/><line x1="198" x2="230" y1="46" y2="46" stroke="#FFA726" stroke-width="1.6"/><text x="198" y="96" fill="#fff" font-size="11.5" text-anchor="middle">(iii)</text><text x="198" y="113" fill="#FFA726" font-size="11.5" text-anchor="middle">r = 14 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Surface area = 4πr²<br/>
@@ -490,29 +367,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">2. Find the surface area of a sphere of diameter:<br/>(i) 14 cm<br/>(ii) 21 cm<br/>(iii) 3.5 m</div>
-        <svg viewBox="0 0 240 122" class="ex-img">
-          <circle cx="42" cy="46" r="32" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M10,46 A32,8.96 0 0 1 74,46" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M10,46 A32,8.96 0 0 0 74,46" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="42" cy="46" r="2.2" fill="white"/>
-          <line x1="10" y1="46" x2="74" y2="46" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="42" y="96" font-size="11.5" fill="white" text-anchor="middle">(i)</text>
-          <text x="42" y="113" font-size="11.5" fill="#FFA726" text-anchor="middle">d = 14 cm</text>
-          <circle cx="120" cy="46" r="32" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M88,46 A32,8.96 0 0 1 152,46" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M88,46 A32,8.96 0 0 0 152,46" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="120" cy="46" r="2.2" fill="white"/>
-          <line x1="88" y1="46" x2="152" y2="46" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="120" y="96" font-size="11.5" fill="white" text-anchor="middle">(ii)</text>
-          <text x="120" y="113" font-size="11.5" fill="#FFA726" text-anchor="middle">d = 21 cm</text>
-          <circle cx="198" cy="46" r="32" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M166,46 A32,8.96 0 0 1 230,46" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M166,46 A32,8.96 0 0 0 230,46" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="198" cy="46" r="2.2" fill="white"/>
-          <line x1="166" y1="46" x2="230" y2="46" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="198" y="96" font-size="11.5" fill="white" text-anchor="middle">(iii)</text>
-          <text x="198" y="113" font-size="11.5" fill="#FFA726" text-anchor="middle">d = 3.5 m</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 122"><circle cx="42" cy="46" r="32" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M10 46a32 8.96 0 0 1 64 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M10 46a32 8.96 0 0 0 64 0"/><circle cx="42" cy="46" r="2.2" fill="#fff"/><line x1="10" x2="74" y1="46" y2="46" stroke="#FFA726" stroke-width="1.6"/><text x="42" y="96" fill="#fff" font-size="11.5" text-anchor="middle">(i)</text><text x="42" y="113" fill="#FFA726" font-size="11.5" text-anchor="middle">d = 14 cm</text><circle cx="120" cy="46" r="32" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M88 46a32 8.96 0 0 1 64 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M88 46a32 8.96 0 0 0 64 0"/><circle cx="120" cy="46" r="2.2" fill="#fff"/><line x1="88" x2="152" y1="46" y2="46" stroke="#FFA726" stroke-width="1.6"/><text x="120" y="96" fill="#fff" font-size="11.5" text-anchor="middle">(ii)</text><text x="120" y="113" fill="#FFA726" font-size="11.5" text-anchor="middle">d = 21 cm</text><circle cx="198" cy="46" r="32" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M166 46a32 8.96 0 0 1 64 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M166 46a32 8.96 0 0 0 64 0"/><circle cx="198" cy="46" r="2.2" fill="#fff"/><line x1="166" x2="230" y1="46" y2="46" stroke="#FFA726" stroke-width="1.6"/><text x="198" y="96" fill="#fff" font-size="11.5" text-anchor="middle">(iii)</text><text x="198" y="113" fill="#FFA726" font-size="11.5" text-anchor="middle">d = 3.5 m</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Surface area = 4πr², where r = <span class='frac'><span class='num'>d</span><span class='den'>2</span></span><br/>
@@ -523,14 +378,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">3. Find the total surface area of a hemisphere of radius 10 cm. (Use π = 3.14)</div>
-        <svg viewBox="0 0 240 130" class="ex-img">
-          <path d="M48,84 A72,72 0 0 1 192,84" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M48,84 A72,20.16 0 0 1 192,84" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M48,84 A72,20.16 0 0 0 192,84" fill="none" stroke="white" stroke-width="2"/>
-          <circle cx="120" cy="84" r="2.2" fill="white"/>
-          <line x1="120" y1="84" x2="192" y2="84" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="156" y="119.16" font-size="12" fill="#FFA726" text-anchor="middle">r = 10 cm</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 130"><path fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2" d="M48 84a72 72 0 0 1 144 0"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M48 84a72 20.16 0 0 1 144 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M48 84a72 20.16 0 0 0 144 0"/><circle cx="120" cy="84" r="2.2" fill="#fff"/><line x1="120" x2="192" y1="84" y2="84" stroke="#FFA726" stroke-width="1.6"/><text x="156" y="119.16" fill="#FFA726" font-size="12" text-anchor="middle">r = 10 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           TSA of hemisphere = 3πr²<br/>
@@ -539,22 +387,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">4. The radius of a spherical balloon increases from 7 cm to 14 cm as air is being pumped into it. Find the ratio of surface areas of the balloon in the two cases.</div>
-        <svg viewBox="0 0 240 158" class="ex-img">
-          <circle cx="62" cy="72" r="30.8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M31.2,72 A30.8,8.62 0 0 1 92.8,72" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M31.2,72 A30.8,8.62 0 0 0 92.8,72" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="62" cy="72" r="2.2" fill="white"/>
-          <line x1="62" y1="72" x2="92.8" y2="72" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="77.4" y="58.38" font-size="11" fill="#FFA726" text-anchor="middle">7 cm</text>
-          <circle cx="170" cy="72" r="61.6" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M108.4,72 A61.6,17.25 0 0 1 231.6,72" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M108.4,72 A61.6,17.25 0 0 0 231.6,72" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="170" cy="72" r="2.2" fill="white"/>
-          <line x1="170" y1="72" x2="231.6" y2="72" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="200.8" y="49.75" font-size="11" fill="#FFA726" text-anchor="middle">14 cm</text>
-          <text x="62" y="151" font-size="11.5" fill="white" text-anchor="middle">Before</text>
-          <text x="170" y="151" font-size="11.5" fill="white" text-anchor="middle">After</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 158"><circle cx="62" cy="72" r="30.8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M31.2 72a30.8 8.62 0 0 1 61.6 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M31.2 72a30.8 8.62 0 0 0 61.6 0"/><circle cx="62" cy="72" r="2.2" fill="#fff"/><line x1="62" x2="92.8" y1="72" y2="72" stroke="#FFA726" stroke-width="1.6"/><text x="77.4" y="58.38" fill="#FFA726" font-size="11" text-anchor="middle">7 cm</text><circle cx="170" cy="72" r="61.6" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M108.4 72a61.6 17.25 0 0 1 123.2 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M108.4 72a61.6 17.25 0 0 0 123.2 0"/><circle cx="170" cy="72" r="2.2" fill="#fff"/><line x1="170" x2="231.6" y1="72" y2="72" stroke="#FFA726" stroke-width="1.6"/><text x="200.8" y="49.75" fill="#FFA726" font-size="11" text-anchor="middle">14 cm</text><text x="62" y="151" fill="#fff" font-size="11.5" text-anchor="middle">Before</text><text x="170" y="151" fill="#fff" font-size="11.5" text-anchor="middle">After</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Ratio = 4π(7)² : 4π(14)²<br/>
@@ -563,14 +396,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">5. A hemispherical bowl made of brass has inner diameter 10.5 cm. Find the cost of tin-plating it on the inside at the rate of Rs 16 per 100 cm².</div>
-        <svg viewBox="0 0 240 156" class="ex-img">
-          <path d="M40,50 A80,80 0 0 0 200,50" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <ellipse cx="120" cy="50" rx="80" ry="22.4" fill="rgba(255,167,38,0.18)" stroke="white" stroke-width="2"/>
-          <circle cx="120" cy="50" r="2.2" fill="white"/>
-          <line x1="120" y1="50" x2="200" y2="50" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="160" y="21.6" font-size="12" fill="#FFA726" text-anchor="middle">r = 5.25 cm</text>
-          <text x="120" y="149" font-size="11.5" fill="white" text-anchor="middle">Tin-plated inside</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 156"><path fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2" d="M40 50a80 80 0 0 0 160 0"/><ellipse cx="120" cy="50" fill="rgba(255,167,38,0.18)" stroke="#fff" stroke-width="2" rx="80" ry="22.4"/><circle cx="120" cy="50" r="2.2" fill="#fff"/><line x1="120" x2="200" y1="50" y2="50" stroke="#FFA726" stroke-width="1.6"/><text x="160" y="21.6" fill="#FFA726" font-size="12" text-anchor="middle">r = 5.25 cm</text><text x="120" y="149" fill="#fff" font-size="11.5" text-anchor="middle">Tin-plated inside</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           r = <span class='frac'><span class='num'>10.5</span><span class='den'>2</span></span> = 5.25 cm<br/>
@@ -580,15 +406,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">6. Find the radius of a sphere whose surface area is 154 cm².</div>
-        <svg viewBox="0 0 240 150" class="ex-img">
-          <circle cx="120" cy="68" r="58" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M62,68 A58,16.24 0 0 1 178,68" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M62,68 A58,16.24 0 0 0 178,68" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="120" cy="68" r="2.2" fill="white"/>
-          <line x1="120" y1="68" x2="178" y2="68" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="149" y="46.76" font-size="12" fill="#FFA726" text-anchor="middle">r = ?</text>
-          <text x="120" y="144" font-size="11.5" fill="white" text-anchor="middle">Surface area = 154 cm²</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 150"><circle cx="120" cy="68" r="58" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M62 68a58 16.24 0 0 1 116 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M62 68a58 16.24 0 0 0 116 0"/><circle cx="120" cy="68" r="2.2" fill="#fff"/><line x1="120" x2="178" y1="68" y2="68" stroke="#FFA726" stroke-width="1.6"/><text x="149" y="46.76" fill="#FFA726" font-size="12" text-anchor="middle">r = ?</text><text x="120" y="144" fill="#fff" font-size="11.5" text-anchor="middle">Surface area = 154 cm²</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           4πr² = 154<br/>
@@ -599,19 +417,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">7. The diameter of the moon is approximately one fourth of the diameter of the earth. Find the ratio of their surface areas.</div>
-        <svg viewBox="0 0 240 148" class="ex-img">
-          <circle cx="70" cy="70" r="52" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M18,70 A52,14.56 0 0 1 122,70" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M18,70 A52,14.56 0 0 0 122,70" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="70" cy="70" r="2.2" fill="white"/>
-          <circle cx="186" cy="70" r="13" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M173,70 A13,3.64 0 0 1 199,70" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M173,70 A13,3.64 0 0 0 199,70" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="186" cy="70" r="2.2" fill="white"/>
-          <text x="70" y="140" font-size="11.5" fill="white" text-anchor="middle">Earth: d</text>
-          <text x="186" y="102" font-size="11.5" fill="white" text-anchor="middle">Moon: </text>
-          <text x="186" y="118" font-size="11.5" fill="#FFA726" text-anchor="middle">d ÷ 4</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 148"><circle cx="70" cy="70" r="52" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M18 70a52 14.56 0 0 1 104 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M18 70a52 14.56 0 0 0 104 0"/><circle cx="70" cy="70" r="2.2" fill="#fff"/><circle cx="186" cy="70" r="13" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M173 70a13 3.64 0 0 1 26 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M173 70a13 3.64 0 0 0 26 0"/><circle cx="186" cy="70" r="2.2" fill="#fff"/><text x="70" y="140" fill="#fff" font-size="11.5" text-anchor="middle">Earth: d</text><text x="186" y="102" fill="#fff" font-size="11.5" text-anchor="middle">Moon: </text><text x="186" y="118" fill="#FFA726" font-size="11.5" text-anchor="middle">d ÷ 4</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let the radius of the earth be r; then the radius of the moon is <span class='frac'><span class='num'>r</span><span class='den'>4</span></span>.<br/>
@@ -621,16 +427,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">8. A hemispherical bowl is made of steel, 0.25 cm thick. The inner radius of the bowl is 5 cm. Find the outer curved surface area of the bowl.</div>
-        <svg viewBox="0 0 240 162" class="ex-img">
-          <path d="M36,50 A84,84 0 0 0 204,50 L200,50 A80,80 0 0 1 40,50 Z" fill="rgba(255,167,38,0.35)" stroke="white" stroke-width="1.6"/>
-          <ellipse cx="120" cy="50" rx="84" ry="23.52" fill="none" stroke="white" stroke-width="1.6"/>
-          <ellipse cx="120" cy="50" rx="80" ry="22.4" fill="rgba(255,167,38,0.12)" stroke="white" stroke-width="1.4"/>
-          <circle cx="120" cy="50" r="2.2" fill="white"/>
-          <line x1="120" y1="50" x2="40" y2="50" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="80" y="20.48" font-size="11.5" fill="#FFA726" text-anchor="middle">inner r = 5 cm</text>
-          <line x1="120" y1="50" x2="204" y2="50" stroke="#4FC3F7" stroke-width="1.6"/>
-          <text x="120" y="152" font-size="11.5" fill="#4FC3F7" text-anchor="middle">outer R = 5.25 cm</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 162"><path fill="rgba(255,167,38,0.35)" stroke="#fff" stroke-width="1.6" d="M36 50a84 84 0 0 0 168 0h-4a80 80 0 0 1-160 0Z"/><ellipse cx="120" cy="50" fill="none" stroke="#fff" stroke-width="1.6" rx="84" ry="23.52"/><ellipse cx="120" cy="50" fill="rgba(255,167,38,0.12)" stroke="#fff" stroke-width="1.4" rx="80" ry="22.4"/><circle cx="120" cy="50" r="2.2" fill="#fff"/><line x1="120" x2="40" y1="50" y2="50" stroke="#FFA726" stroke-width="1.6"/><text x="80" y="20.48" fill="#FFA726" font-size="11.5" text-anchor="middle">inner r = 5 cm</text><line x1="120" x2="204" y1="50" y2="50" stroke="#4FC3F7" stroke-width="1.6"/><text x="120" y="152" fill="#4FC3F7" font-size="11.5" text-anchor="middle">outer R = 5.25 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Outer radius R = 5 + 0.25 = 5.25 cm<br/>
@@ -639,22 +436,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">9. A right circular cylinder just encloses a sphere of radius r (see Fig. 10.22). Find<br/>(i) surface area of the sphere,<br/>(ii) curved surface area of the cylinder,<br/>(iii) ratio of the areas obtained in (i) and (ii).</div>
-        <svg viewBox="0 0 240 153.52" class="ex-img">
-          <rect x="68" y="24" width="104" height="104" fill="rgba(79,195,247,0.08)" stroke="none"/>
-          <line x1="68" y1="24" x2="68" y2="128" stroke="white" stroke-width="2"/>
-          <line x1="172" y1="24" x2="172" y2="128" stroke="white" stroke-width="2"/>
-          <ellipse cx="120" cy="24" rx="52" ry="13.52" fill="none" stroke="white" stroke-width="2"/>
-          <path d="M68,128 A52,13.52 0 0 1 172,128" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M68,128 A52,13.52 0 0 0 172,128" fill="none" stroke="white" stroke-width="2"/>
-          <circle cx="120" cy="76" r="52" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M68,76 A52,14.56 0 0 1 172,76" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M68,76 A52,14.56 0 0 0 172,76" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="120" cy="76" r="2.2" fill="white"/>
-          <line x1="120" y1="76" x2="172" y2="76" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="146" y="56.44" font-size="12" fill="#FFA726" text-anchor="middle">r</text>
-          <line x1="184" y1="24" x2="184" y2="128" stroke="#4FC3F7" stroke-width="1.4"/>
-          <text x="188" y="80" font-size="12" fill="#4FC3F7" text-anchor="start">h = 2r</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 153.52"><rect width="104" height="104" x="68" y="24" fill="rgba(79,195,247,0.08)"/><line x1="68" x2="68" y1="24" y2="128" stroke="#fff" stroke-width="2"/><line x1="172" x2="172" y1="24" y2="128" stroke="#fff" stroke-width="2"/><ellipse cx="120" cy="24" fill="none" stroke="#fff" stroke-width="2" rx="52" ry="13.52"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M68 128a52 13.52 0 0 1 104 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M68 128a52 13.52 0 0 0 104 0"/><circle cx="120" cy="76" r="52" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M68 76a52 14.56 0 0 1 104 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M68 76a52 14.56 0 0 0 104 0"/><circle cx="120" cy="76" r="2.2" fill="#fff"/><line x1="120" x2="172" y1="76" y2="76" stroke="#FFA726" stroke-width="1.6"/><text x="146" y="56.44" fill="#FFA726" font-size="12" text-anchor="middle">r</text><line x1="184" x2="184" y1="24" y2="128" stroke="#4FC3F7" stroke-width="1.4"/><text x="188" y="80" fill="#4FC3F7" font-size="12">h = 2r</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) Surface area of sphere = 4πr²<br/>
@@ -704,32 +486,7 @@ export const c9Math10: ChapterContent = {
         <div class="step"><i>Assume π = <span class='frac'><span class='num'>22</span><span class='den'>7</span></span>, unless stated otherwise.</i></div>
 
         <div class="question">1. Find the volume of the right circular cone with<br/>(i) radius 6 cm, height 7 cm<br/>(ii) radius 3.5 cm, height 12 cm</div>
-        <svg viewBox="0 0 240 181.52" class="ex-img">
-          <path d="M14,130 L62,74 L110,130 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M14,130 A48,11.52 0 0 1 110,130" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M14,130 A48,11.52 0 0 0 110,130" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="14" y1="130" x2="62" y2="74" stroke="white" stroke-width="2"/>
-          <line x1="110" y1="130" x2="62" y2="74" stroke="white" stroke-width="2"/>
-          <line x1="62" y1="74" x2="62" y2="130" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M69,130 L69,123 L62,123" fill="none" stroke="white" stroke-width="1"/>
-          <text x="32" y="106" font-size="12" fill="#FFA726" text-anchor="end">7</text>
-          <line x1="62" y1="130" x2="110" y2="130" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="62" cy="130" r="2.2" fill="white"/>
-          <text x="86" y="156.52" font-size="12" fill="#FFA726" text-anchor="middle">6</text>
-          <text x="62" y="173.52" font-size="11.5" fill="white" text-anchor="middle">(i) r 6 cm, h 7 cm</text>
-          <path d="M145.92,130 L178,20 L210.08,130 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M145.92,130 A32.08,7.7 0 0 1 210.08,130" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M145.92,130 A32.08,7.7 0 0 0 210.08,130" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="145.92" y1="130" x2="178" y2="20" stroke="white" stroke-width="2"/>
-          <line x1="210.08" y1="130" x2="178" y2="20" stroke="white" stroke-width="2"/>
-          <line x1="178" y1="20" x2="178" y2="130" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M185,130 L185,123 L178,123" fill="none" stroke="white" stroke-width="1"/>
-          <text x="155.96" y="79" font-size="12" fill="#FFA726" text-anchor="end">12</text>
-          <line x1="178" y1="130" x2="210.08" y2="130" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="178" cy="130" r="2.2" fill="white"/>
-          <text x="194.04" y="152.7" font-size="12" fill="#FFA726" text-anchor="middle">3.5</text>
-          <text x="178" y="169.7" font-size="11.5" fill="white" text-anchor="middle">(ii) r 3.5 cm, h 12 cm</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 181.52"><path fill="rgba(255,167,38,0.10)" d="m14 130 48-56 48 56Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M14 130a48 11.52 0 0 1 96 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M14 130a48 11.52 0 0 0 96 0"/><line x1="14" x2="62" y1="130" y2="74" stroke="#fff" stroke-width="2"/><line x1="110" x2="62" y1="130" y2="74" stroke="#fff" stroke-width="2"/><line x1="62" x2="62" y1="74" y2="130" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M69 130v-7h-7"/><text x="32" y="106" fill="#FFA726" font-size="12" text-anchor="end">7</text><line x1="62" x2="110" y1="130" y2="130" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="62" cy="130" r="2.2" fill="#fff"/><text x="86" y="156.52" fill="#FFA726" font-size="12" text-anchor="middle">6</text><text x="62" y="173.52" fill="#fff" font-size="11.5" text-anchor="middle">(i) r 6 cm, h 7 cm</text><path fill="rgba(255,167,38,0.10)" d="M145.92 130 178 20l32.08 110Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M145.92 130a32.08 7.7 0 0 1 64.16 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M145.92 130a32.08 7.7 0 0 0 64.16 0"/><line x1="145.92" x2="178" y1="130" y2="20" stroke="#fff" stroke-width="2"/><line x1="210.08" x2="178" y1="130" y2="20" stroke="#fff" stroke-width="2"/><line x1="178" x2="178" y1="20" y2="130" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M185 130v-7h-7"/><text x="155.96" y="79" fill="#FFA726" font-size="12" text-anchor="end">12</text><line x1="178" x2="210.08" y1="130" y2="130" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="178" cy="130" r="2.2" fill="#fff"/><text x="194.04" y="152.7" fill="#FFA726" font-size="12" text-anchor="middle">3.5</text><text x="178" y="169.7" fill="#fff" font-size="11.5" text-anchor="middle">(ii) r 3.5 cm, h 12 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Volume of cone = <span class='frac'><span class='num'>1</span><span class='den'>3</span></span>πr²h<br/>
@@ -739,34 +496,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">2. Find the capacity in litres of a conical vessel with<br/>(i) radius 7 cm, slant height 25 cm<br/>(ii) height 12 cm, slant height 13 cm</div>
-        <svg viewBox="0 0 240 181" class="ex-img">
-          <path d="M29.92,130 L62,20 L94.08,130 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M29.92,130 A32.08,7.7 0 0 1 94.08,130" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M29.92,130 A32.08,7.7 0 0 0 94.08,130" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="29.92" y1="130" x2="62" y2="20" stroke="white" stroke-width="2"/>
-          <line x1="94.08" y1="130" x2="62" y2="20" stroke="white" stroke-width="2"/>
-          <line x1="62" y1="20" x2="62" y2="130" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M69,130 L69,123 L62,123" fill="none" stroke="white" stroke-width="1"/>
-          <text x="39.96" y="79" font-size="12" fill="#FFA726" text-anchor="end">?</text>
-          <line x1="62" y1="130" x2="94.08" y2="130" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="62" cy="130" r="2.2" fill="white"/>
-          <text x="78.04" y="152.7" font-size="12" fill="#FFA726" text-anchor="middle">7</text>
-          <text x="85.04" y="79" font-size="12" fill="#FFA726" text-anchor="start">25</text>
-          <text x="62" y="169.7" font-size="11.5" fill="white" text-anchor="middle">(i) r 7 cm, l 25 cm</text>
-          <path d="M132.17,130 L178,20 L223.83,130 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M132.17,130 A45.83,11 0 0 1 223.83,130" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M132.17,130 A45.83,11 0 0 0 223.83,130" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="132.17" y1="130" x2="178" y2="20" stroke="white" stroke-width="2"/>
-          <line x1="223.83" y1="130" x2="178" y2="20" stroke="white" stroke-width="2"/>
-          <line x1="178" y1="20" x2="178" y2="130" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M185,130 L185,123 L178,123" fill="none" stroke="white" stroke-width="1"/>
-          <text x="149.08" y="79" font-size="12" fill="#FFA726" text-anchor="end">12</text>
-          <line x1="178" y1="130" x2="223.83" y2="130" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="178" cy="130" r="2.2" fill="white"/>
-          <text x="200.92" y="156" font-size="12" fill="#FFA726" text-anchor="middle">?</text>
-          <text x="207.92" y="79" font-size="12" fill="#FFA726" text-anchor="start">13</text>
-          <text x="178" y="173" font-size="11.5" fill="white" text-anchor="middle">(ii) h 12 cm, l 13 cm</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 181"><path fill="rgba(255,167,38,0.10)" d="M29.92 130 62 20l32.08 110Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M29.92 130a32.08 7.7 0 0 1 64.16 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M29.92 130a32.08 7.7 0 0 0 64.16 0"/><line x1="29.92" x2="62" y1="130" y2="20" stroke="#fff" stroke-width="2"/><line x1="94.08" x2="62" y1="130" y2="20" stroke="#fff" stroke-width="2"/><line x1="62" x2="62" y1="20" y2="130" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M69 130v-7h-7"/><text x="39.96" y="79" fill="#FFA726" font-size="12" text-anchor="end">?</text><line x1="62" x2="94.08" y1="130" y2="130" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="62" cy="130" r="2.2" fill="#fff"/><text x="78.04" y="152.7" fill="#FFA726" font-size="12" text-anchor="middle">7</text><text x="85.04" y="79" fill="#FFA726" font-size="12">25</text><text x="62" y="169.7" fill="#fff" font-size="11.5" text-anchor="middle">(i) r 7 cm, l 25 cm</text><path fill="rgba(255,167,38,0.10)" d="M132.17 130 178 20l45.83 110Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M132.17 130a45.83 11 0 0 1 91.66 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M132.17 130a45.83 11 0 0 0 91.66 0"/><line x1="132.17" x2="178" y1="130" y2="20" stroke="#fff" stroke-width="2"/><line x1="223.83" x2="178" y1="130" y2="20" stroke="#fff" stroke-width="2"/><line x1="178" x2="178" y1="20" y2="130" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M185 130v-7h-7"/><text x="149.08" y="79" fill="#FFA726" font-size="12" text-anchor="end">12</text><line x1="178" x2="223.83" y1="130" y2="130" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="178" cy="130" r="2.2" fill="#fff"/><text x="200.92" y="156" fill="#FFA726" font-size="12" text-anchor="middle">?</text><text x="207.92" y="79" fill="#FFA726" font-size="12">13</text><text x="178" y="173" fill="#fff" font-size="11.5" text-anchor="middle">(ii) h 12 cm, l 13 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) h = √(25² − 7²) = √(625 − 49) = √576 = 24 cm<br/>
@@ -777,20 +507,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">3. The height of a cone is 15 cm. If its volume is 1570 cm³, find the radius of the base. (Use π = 3.14)</div>
-        <svg viewBox="0 0 240 192.5" class="ex-img">
-          <path d="M45,130.5 L120,18 L195,130.5 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M45,130.5 A75,18 0 0 1 195,130.5" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M45,130.5 A75,18 0 0 0 195,130.5" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="45" y1="130.5" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="195" y1="130.5" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="120" y1="18" x2="120" y2="130.5" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M127,130.5 L127,123.5 L120,123.5" fill="none" stroke="white" stroke-width="1"/>
-          <text x="76.5" y="78.25" font-size="12" fill="#FFA726" text-anchor="end">h = 15 cm</text>
-          <line x1="120" y1="130.5" x2="195" y2="130.5" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="120" cy="130.5" r="2.2" fill="white"/>
-          <text x="157.5" y="163.5" font-size="12" fill="#FFA726" text-anchor="middle">r = ?</text>
-          <text x="120" y="184.5" font-size="11" fill="white" text-anchor="middle">Volume = 1570 cm³</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 192.5"><path fill="rgba(255,167,38,0.10)" d="M45 130.5 120 18l75 112.5Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M45 130.5a75 18 0 0 1 150 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M45 130.5a75 18 0 0 0 150 0"/><line x1="45" x2="120" y1="130.5" y2="18" stroke="#fff" stroke-width="2"/><line x1="195" x2="120" y1="130.5" y2="18" stroke="#fff" stroke-width="2"/><line x1="120" x2="120" y1="18" y2="130.5" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M127 130.5v-7h-7"/><text x="76.5" y="78.25" fill="#FFA726" font-size="12" text-anchor="end">h = 15 cm</text><line x1="120" x2="195" y1="130.5" y2="130.5" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="120" cy="130.5" r="2.2" fill="#fff"/><text x="157.5" y="163.5" fill="#FFA726" font-size="12" text-anchor="middle">r = ?</text><text x="120" y="184.5" fill="#fff" font-size="11" text-anchor="middle">Volume = 1570 cm³</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           <span class='frac'><span class='num'>1</span><span class='den'>3</span></span> × 3.14 × r² × 15 = 1570<br/>
@@ -800,20 +517,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">4. If the volume of a right circular cone of height 9 cm is 48π cm³, find the diameter of its base.</div>
-        <svg viewBox="0 0 240 205.87" class="ex-img">
-          <path d="M62.22,148 L120,18 L177.78,148 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M62.22,148 A57.78,13.87 0 0 1 177.78,148" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M62.22,148 A57.78,13.87 0 0 0 177.78,148" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="62.22" y1="148" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="177.78" y1="148" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="120" y1="18" x2="120" y2="148" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M127,148 L127,141 L120,141" fill="none" stroke="white" stroke-width="1"/>
-          <text x="85.11" y="87" font-size="12" fill="#FFA726" text-anchor="end">h = 9 cm</text>
-          <line x1="120" y1="148" x2="177.78" y2="148" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="120" cy="148" r="2.2" fill="white"/>
-          <text x="148.89" y="176.87" font-size="12" fill="#FFA726" text-anchor="middle">r = ?</text>
-          <text x="120" y="197.87" font-size="11" fill="white" text-anchor="middle">Volume = 48π cm³</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 205.87"><path fill="rgba(255,167,38,0.10)" d="M62.22 148 120 18l57.78 130Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M62.22 148a57.78 13.87 0 0 1 115.56 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M62.22 148a57.78 13.87 0 0 0 115.56 0"/><line x1="62.22" x2="120" y1="148" y2="18" stroke="#fff" stroke-width="2"/><line x1="177.78" x2="120" y1="148" y2="18" stroke="#fff" stroke-width="2"/><line x1="120" x2="120" y1="18" y2="148" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M127 148v-7h-7"/><text x="85.11" y="87" fill="#FFA726" font-size="12" text-anchor="end">h = 9 cm</text><line x1="120" x2="177.78" y1="148" y2="148" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="120" cy="148" r="2.2" fill="#fff"/><text x="148.89" y="176.87" fill="#FFA726" font-size="12" text-anchor="middle">r = ?</text><text x="120" y="197.87" fill="#fff" font-size="11" text-anchor="middle">Volume = 48π cm³</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           <span class='frac'><span class='num'>1</span><span class='den'>3</span></span> × π × r² × 9 = 48π<br/>
@@ -823,19 +527,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">5. A conical pit of top diameter 3.5 m is 12 m deep. What is its capacity in kilolitres?</div>
-        <svg viewBox="0 0 240 195.38" class="ex-img">
-          <path d="M101.77,42.38 L120,167.38 L138.23,42.38 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <ellipse cx="120" cy="42.38" rx="18.23" ry="4.37" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <line x1="101.77" y1="42.38" x2="120" y2="167.38" stroke="white" stroke-width="2"/>
-          <line x1="138.23" y1="42.38" x2="120" y2="167.38" stroke="white" stroke-width="2"/>
-          <line x1="120" y1="167.38" x2="120" y2="42.38" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M127,42.38 L127,49.38 L120,49.38" fill="none" stroke="white" stroke-width="1"/>
-          <text x="104.89" y="108.88" font-size="12" fill="#FFA726" text-anchor="end">h = 12 m</text>
-          <line x1="120" y1="42.38" x2="138.23" y2="42.38" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="120" cy="42.38" r="2.2" fill="white"/>
-          <text x="129.11" y="32" font-size="12" fill="#FFA726" text-anchor="middle">r = 1.75 m</text>
-          <text x="120" y="187.38" font-size="11" fill="white" text-anchor="middle">Conical pit (top diameter 3.5 m)</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 195.38"><path fill="rgba(255,167,38,0.10)" d="m101.77 42.38 18.23 125 18.23-125Z"/><ellipse cx="120" cy="42.38" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2" rx="18.23" ry="4.37"/><line x1="101.77" x2="120" y1="42.38" y2="167.38" stroke="#fff" stroke-width="2"/><line x1="138.23" x2="120" y1="42.38" y2="167.38" stroke="#fff" stroke-width="2"/><line x1="120" x2="120" y1="167.38" y2="42.38" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M127 42.38v7h-7"/><text x="104.89" y="108.88" fill="#FFA726" font-size="12" text-anchor="end">h = 12 m</text><line x1="120" x2="138.23" y1="42.38" y2="42.38" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="120" cy="42.38" r="2.2" fill="#fff"/><text x="129.11" y="32" fill="#FFA726" font-size="12" text-anchor="middle">r = 1.75 m</text><text x="120" y="187.38" fill="#fff" font-size="11" text-anchor="middle">Conical pit (top diameter 3.5 m)</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           r = <span class='frac'><span class='num'>3.5</span><span class='den'>2</span></span> = 1.75 m, h = 12 m<br/>
@@ -845,21 +537,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">6. The volume of a right circular cone is 9856 cm³. If the diameter of the base is 28 cm, find<br/>(i) height of the cone<br/>(ii) slant height of the cone<br/>(iii) curved surface area of the cone</div>
-        <svg viewBox="0 0 240 201.1" class="ex-img">
-          <path d="M82.08,148 L120,18 L157.92,148 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M82.08,148 A37.92,9.1 0 0 1 157.92,148" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M82.08,148 A37.92,9.1 0 0 0 157.92,148" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="82.08" y1="148" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="157.92" y1="148" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="120" y1="18" x2="120" y2="148" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M127,148 L127,141 L120,141" fill="none" stroke="white" stroke-width="1"/>
-          <text x="95.04" y="87" font-size="12" fill="#FFA726" text-anchor="end">h = ?</text>
-          <line x1="120" y1="148" x2="157.92" y2="148" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="120" cy="148" r="2.2" fill="white"/>
-          <text x="138.96" y="172.1" font-size="12" fill="#FFA726" text-anchor="middle">r = 14 cm</text>
-          <text x="145.96" y="87" font-size="12" fill="#FFA726" text-anchor="start">l = ?</text>
-          <text x="120" y="193.1" font-size="11" fill="white" text-anchor="middle">Volume = 9856 cm³</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 201.1"><path fill="rgba(255,167,38,0.10)" d="M82.08 148 120 18l37.92 130Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M82.08 148a37.92 9.1 0 0 1 75.84 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M82.08 148a37.92 9.1 0 0 0 75.84 0"/><line x1="82.08" x2="120" y1="148" y2="18" stroke="#fff" stroke-width="2"/><line x1="157.92" x2="120" y1="148" y2="18" stroke="#fff" stroke-width="2"/><line x1="120" x2="120" y1="18" y2="148" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M127 148v-7h-7"/><text x="95.04" y="87" fill="#FFA726" font-size="12" text-anchor="end">h = ?</text><line x1="120" x2="157.92" y1="148" y2="148" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="120" cy="148" r="2.2" fill="#fff"/><text x="138.96" y="172.1" fill="#FFA726" font-size="12" text-anchor="middle">r = 14 cm</text><text x="145.96" y="87" fill="#FFA726" font-size="12">l = ?</text><text x="120" y="193.1" fill="#fff" font-size="11" text-anchor="middle">Volume = 9856 cm³</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           r = <span class='frac'><span class='num'>28</span><span class='den'>2</span></span> = 14 cm<br/>
@@ -871,22 +549,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">7. A right triangle ABC with sides 5 cm, 12 cm and 13 cm is revolved about the side 12 cm. Find the volume of the solid so obtained.</div>
-        <svg viewBox="0 0 240 205" class="ex-img">
-          <path d="M65.83,148 L120,18 L174.17,148 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M65.83,148 A54.17,13 0 0 1 174.17,148" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M65.83,148 A54.17,13 0 0 0 174.17,148" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="65.83" y1="148" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="174.17" y1="148" x2="120" y2="18" stroke="white" stroke-width="2"/>
-          <line x1="120" y1="18" x2="120" y2="148" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M127,148 L127,141 L120,141" fill="none" stroke="white" stroke-width="1"/>
-          <text x="86.92" y="87" font-size="12" fill="#FFA726" text-anchor="end">12 cm</text>
-          <line x1="120" y1="148" x2="174.17" y2="148" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="120" cy="148" r="2.2" fill="white"/>
-          <text x="147.08" y="176" font-size="12" fill="#FFA726" text-anchor="middle">5 cm</text>
-          <text x="154.08" y="87" font-size="12" fill="#FFA726" text-anchor="start">13 cm</text>
-          <path d="M120,18 L120,148 L174.17,148 Z" fill="rgba(79,195,247,0.30)" stroke="#4FC3F7" stroke-width="2"/>
-          <text x="120" y="197" font-size="11" fill="white" text-anchor="middle">Turned about the 12 cm side</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 205"><path fill="rgba(255,167,38,0.10)" d="M65.83 148 120 18l54.17 130Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M65.83 148a54.17 13 0 0 1 108.34 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M65.83 148a54.17 13 0 0 0 108.34 0"/><line x1="65.83" x2="120" y1="148" y2="18" stroke="#fff" stroke-width="2"/><line x1="174.17" x2="120" y1="148" y2="18" stroke="#fff" stroke-width="2"/><line x1="120" x2="120" y1="18" y2="148" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M127 148v-7h-7"/><text x="86.92" y="87" fill="#FFA726" font-size="12" text-anchor="end">12 cm</text><line x1="120" x2="174.17" y1="148" y2="148" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="120" cy="148" r="2.2" fill="#fff"/><text x="147.08" y="176" fill="#FFA726" font-size="12" text-anchor="middle">5 cm</text><text x="154.08" y="87" fill="#FFA726" font-size="12">13 cm</text><path fill="rgba(79,195,247,0.30)" stroke="#4FC3F7" stroke-width="2" d="M120 18v130h54.17Z"/><text x="120" y="197" fill="#fff" font-size="11" text-anchor="middle">Turned about the 12 cm side</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           The solid is a cone with h = 12 cm and r = 5 cm.<br/>
@@ -895,25 +558,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">8. If the triangle ABC in the Question 7 above is revolved about the side 5 cm, then find the volume of the solid so obtained. Find also the ratio of the volumes of the two solids obtained in Questions 7 and 8.</div>
-        <svg viewBox="0 0 330 148.23" class="ex-img">
-          <path d="M35,77.83 L145,32 L255,77.83 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M35,77.83 A110,26.4 0 0 1 255,77.83" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M35,77.83 A110,26.4 0 0 0 255,77.83" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="35" y1="77.83" x2="145" y2="32" stroke="white" stroke-width="2"/>
-          <line x1="255" y1="77.83" x2="145" y2="32" stroke="white" stroke-width="2"/>
-          <line x1="145" y1="32" x2="145" y2="77.83" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M152,77.83 L152,70.83 L145,70.83" fill="none" stroke="white" stroke-width="1"/>
-          <line x1="267" y1="32" x2="267" y2="77.83" stroke="#FFA726" stroke-width="1.2"/>
-          <line x1="263" y1="32" x2="271" y2="32" stroke="#FFA726" stroke-width="1.2"/>
-          <line x1="263" y1="77.83" x2="271" y2="77.83" stroke="#FFA726" stroke-width="1.2"/>
-          <text x="273" y="58.92" font-size="12" fill="#FFA726" text-anchor="start">5 cm</text>
-          <line x1="145" y1="77.83" x2="255" y2="77.83" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="145" cy="77.83" r="2.2" fill="white"/>
-          <text x="200" y="119.23" font-size="12" fill="#FFA726" text-anchor="middle">12 cm</text>
-          <text x="82" y="48.92" font-size="12" fill="#FFA726" text-anchor="end">13 cm</text>
-          <path d="M145,32 L145,77.83333333333333 L255,77.83333333333333 Z" fill="rgba(79,195,247,0.30)" stroke="#4FC3F7" stroke-width="2"/>
-          <text x="145" y="140.23" font-size="11" fill="white" text-anchor="middle">Turned about the 5 cm side</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 330 148.23"><path fill="rgba(255,167,38,0.10)" d="M35 77.83 145 32l110 45.83Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M35 77.83a110 26.4 0 0 1 220 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M35 77.83a110 26.4 0 0 0 220 0"/><line x1="35" x2="145" y1="77.83" y2="32" stroke="#fff" stroke-width="2"/><line x1="255" x2="145" y1="77.83" y2="32" stroke="#fff" stroke-width="2"/><line x1="145" x2="145" y1="32" y2="77.83" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M152 77.83v-7h-7"/><line x1="267" x2="267" y1="32" y2="77.83" stroke="#FFA726" stroke-width="1.2"/><line x1="263" x2="271" y1="32" y2="32" stroke="#FFA726" stroke-width="1.2"/><line x1="263" x2="271" y1="77.83" y2="77.83" stroke="#FFA726" stroke-width="1.2"/><text x="273" y="58.92" fill="#FFA726" font-size="12">5 cm</text><line x1="145" x2="255" y1="77.83" y2="77.83" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="145" cy="77.83" r="2.2" fill="#fff"/><text x="200" y="119.23" fill="#FFA726" font-size="12" text-anchor="middle">12 cm</text><text x="82" y="48.92" fill="#FFA726" font-size="12" text-anchor="end">13 cm</text><path fill="rgba(79,195,247,0.30)" stroke="#4FC3F7" stroke-width="2" d="M145 32v45.83h110Z"/><text x="145" y="140.23" fill="#fff" font-size="11" text-anchor="middle">Turned about the 5 cm side</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           The solid is a cone with h = 5 cm and r = 12 cm.<br/>
@@ -923,24 +568,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">9. A heap of wheat is in the form of a cone whose diameter is 10.5 m and height is 3 m. Find its volume. The heap is to be covered by canvas to protect it from rain. Find the area of the canvas required.</div>
-        <svg viewBox="0 0 330 165.26" class="ex-img">
-          <path d="M35,94.86 L145,32 L255,94.86 Z" fill="rgba(255,167,38,0.10)" stroke="none"/>
-          <path d="M35,94.86 A110,26.4 0 0 1 255,94.86" fill="none" stroke="white" stroke-width="1.4" stroke-dasharray="4,3"/>
-          <path d="M35,94.86 A110,26.4 0 0 0 255,94.86" fill="none" stroke="white" stroke-width="2"/>
-          <line x1="35" y1="94.86" x2="145" y2="32" stroke="white" stroke-width="2"/>
-          <line x1="255" y1="94.86" x2="145" y2="32" stroke="white" stroke-width="2"/>
-          <line x1="145" y1="32" x2="145" y2="94.86" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <path d="M152,94.86 L152,87.86 L145,87.86" fill="none" stroke="white" stroke-width="1"/>
-          <line x1="267" y1="32" x2="267" y2="94.86" stroke="#FFA726" stroke-width="1.2"/>
-          <line x1="263" y1="32" x2="271" y2="32" stroke="#FFA726" stroke-width="1.2"/>
-          <line x1="263" y1="94.86" x2="271" y2="94.86" stroke="#FFA726" stroke-width="1.2"/>
-          <text x="273" y="67.43" font-size="12" fill="#FFA726" text-anchor="start">h = 3 m</text>
-          <line x1="145" y1="94.86" x2="255" y2="94.86" stroke="#FFA726" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="145" cy="94.86" r="2.2" fill="white"/>
-          <text x="200" y="136.26" font-size="12" fill="#FFA726" text-anchor="middle">r = 5.25 m</text>
-          <text x="82" y="57.43" font-size="12" fill="#FFA726" text-anchor="end">l = ?</text>
-          <text x="145" y="157.26" font-size="11" fill="white" text-anchor="middle">Heap of wheat</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 330 165.26"><path fill="rgba(255,167,38,0.10)" d="M35 94.86 145 32l110 62.86Z"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.4" d="M35 94.86a110 26.4 0 0 1 220 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M35 94.86a110 26.4 0 0 0 220 0"/><line x1="35" x2="145" y1="94.86" y2="32" stroke="#fff" stroke-width="2"/><line x1="255" x2="145" y1="94.86" y2="32" stroke="#fff" stroke-width="2"/><line x1="145" x2="145" y1="32" y2="94.86" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M152 94.86v-7h-7"/><line x1="267" x2="267" y1="32" y2="94.86" stroke="#FFA726" stroke-width="1.2"/><line x1="263" x2="271" y1="32" y2="32" stroke="#FFA726" stroke-width="1.2"/><line x1="263" x2="271" y1="94.86" y2="94.86" stroke="#FFA726" stroke-width="1.2"/><text x="273" y="67.43" fill="#FFA726" font-size="12">h = 3 m</text><line x1="145" x2="255" y1="94.86" y2="94.86" stroke="#FFA726" stroke-dasharray="4,3" stroke-width="1.5"/><circle cx="145" cy="94.86" r="2.2" fill="#fff"/><text x="200" y="136.26" fill="#FFA726" font-size="12" text-anchor="middle">r = 5.25 m</text><text x="82" y="57.43" fill="#FFA726" font-size="12" text-anchor="end">l = ?</text><text x="145" y="157.26" fill="#fff" font-size="11" text-anchor="middle">Heap of wheat</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           r = <span class='frac'><span class='num'>10.5</span><span class='den'>2</span></span> = 5.25 m, h = 3 m<br/>
@@ -990,20 +618,7 @@ export const c9Math10: ChapterContent = {
         <div class="step"><i>Assume π = <span class='frac'><span class='num'>22</span><span class='den'>7</span></span>, unless stated otherwise.</i></div>
 
         <div class="question">1. Find the volume of a sphere whose radius is<br/>(i) 7 cm<br/>(ii) 0.63 m</div>
-        <svg viewBox="0 0 240 112" class="ex-img">
-          <circle cx="62" cy="50" r="40" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M22,50 A40,11.2 0 0 1 102,50" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M22,50 A40,11.2 0 0 0 102,50" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="62" cy="50" r="2.2" fill="white"/>
-          <line x1="62" y1="50" x2="102" y2="50" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="62" y="104" font-size="11.5" fill="#FFA726" text-anchor="middle">(i) r = 7 cm</text>
-          <circle cx="178" cy="50" r="40" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M138,50 A40,11.2 0 0 1 218,50" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M138,50 A40,11.2 0 0 0 218,50" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="178" cy="50" r="2.2" fill="white"/>
-          <line x1="178" y1="50" x2="218" y2="50" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="178" y="104" font-size="11.5" fill="#FFA726" text-anchor="middle">(ii) r = 0.63 m</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 112"><circle cx="62" cy="50" r="40" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M22 50a40 11.2 0 0 1 80 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M22 50a40 11.2 0 0 0 80 0"/><circle cx="62" cy="50" r="2.2" fill="#fff"/><line x1="62" x2="102" y1="50" y2="50" stroke="#FFA726" stroke-width="1.6"/><text x="62" y="104" fill="#FFA726" font-size="11.5" text-anchor="middle">(i) r = 7 cm</text><circle cx="178" cy="50" r="40" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M138 50a40 11.2 0 0 1 80 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M138 50a40 11.2 0 0 0 80 0"/><circle cx="178" cy="50" r="2.2" fill="#fff"/><line x1="178" x2="218" y1="50" y2="50" stroke="#FFA726" stroke-width="1.6"/><text x="178" y="104" fill="#FFA726" font-size="11.5" text-anchor="middle">(ii) r = 0.63 m</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Volume of sphere = <span class='frac'><span class='num'>4</span><span class='den'>3</span></span>πr³<br/>
@@ -1013,20 +628,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">2. Find the amount of water displaced by a solid spherical ball of diameter<br/>(i) 28 cm<br/>(ii) 0.21 m</div>
-        <svg viewBox="0 0 240 112" class="ex-img">
-          <circle cx="62" cy="50" r="40" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M22,50 A40,11.2 0 0 1 102,50" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M22,50 A40,11.2 0 0 0 102,50" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="62" cy="50" r="2.2" fill="white"/>
-          <line x1="22" y1="50" x2="102" y2="50" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="62" y="104" font-size="11.5" fill="#FFA726" text-anchor="middle">(i) d = 28 cm</text>
-          <circle cx="178" cy="50" r="40" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M138,50 A40,11.2 0 0 1 218,50" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M138,50 A40,11.2 0 0 0 218,50" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="178" cy="50" r="2.2" fill="white"/>
-          <line x1="138" y1="50" x2="218" y2="50" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="178" y="104" font-size="11.5" fill="#FFA726" text-anchor="middle">(ii) d = 0.21 m</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 112"><circle cx="62" cy="50" r="40" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M22 50a40 11.2 0 0 1 80 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M22 50a40 11.2 0 0 0 80 0"/><circle cx="62" cy="50" r="2.2" fill="#fff"/><line x1="22" x2="102" y1="50" y2="50" stroke="#FFA726" stroke-width="1.6"/><text x="62" y="104" fill="#FFA726" font-size="11.5" text-anchor="middle">(i) d = 28 cm</text><circle cx="178" cy="50" r="40" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M138 50a40 11.2 0 0 1 80 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M138 50a40 11.2 0 0 0 80 0"/><circle cx="178" cy="50" r="2.2" fill="#fff"/><line x1="138" x2="218" y1="50" y2="50" stroke="#FFA726" stroke-width="1.6"/><text x="178" y="104" fill="#FFA726" font-size="11.5" text-anchor="middle">(ii) d = 0.21 m</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Water displaced = volume of the ball = <span class='frac'><span class='num'>4</span><span class='den'>3</span></span>πr³<br/>
@@ -1036,15 +638,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">3. The diameter of a metallic ball is 4.2 cm. What is the mass of the ball, if the density of the metal is 8.9 g per cm³?</div>
-        <svg viewBox="0 0 240 150" class="ex-img">
-          <circle cx="120" cy="68" r="58" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M62,68 A58,16.24 0 0 1 178,68" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M62,68 A58,16.24 0 0 0 178,68" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="120" cy="68" r="2.2" fill="white"/>
-          <line x1="62" y1="68" x2="178" y2="68" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="120" y="46.76" font-size="12" fill="#FFA726" text-anchor="middle">d = 4.2 cm</text>
-          <text x="120" y="144" font-size="11.5" fill="white" text-anchor="middle">Density 8.9 g per cm³</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 150"><circle cx="120" cy="68" r="58" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M62 68a58 16.24 0 0 1 116 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M62 68a58 16.24 0 0 0 116 0"/><circle cx="120" cy="68" r="2.2" fill="#fff"/><line x1="62" x2="178" y1="68" y2="68" stroke="#FFA726" stroke-width="1.6"/><text x="120" y="46.76" fill="#FFA726" font-size="12" text-anchor="middle">d = 4.2 cm</text><text x="120" y="144" fill="#fff" font-size="11.5" text-anchor="middle">Density 8.9 g per cm³</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           r = <span class='frac'><span class='num'>4.2</span><span class='den'>2</span></span> = 2.1 cm<br/>
@@ -1054,19 +648,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">4. The diameter of the moon is approximately one-fourth of the diameter of the earth. What fraction of the volume of the earth is the volume of the moon?</div>
-        <svg viewBox="0 0 240 148" class="ex-img">
-          <circle cx="70" cy="70" r="52" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M18,70 A52,14.56 0 0 1 122,70" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M18,70 A52,14.56 0 0 0 122,70" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="70" cy="70" r="2.2" fill="white"/>
-          <circle cx="186" cy="70" r="13" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M173,70 A13,3.64 0 0 1 199,70" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M173,70 A13,3.64 0 0 0 199,70" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="186" cy="70" r="2.2" fill="white"/>
-          <text x="70" y="140" font-size="11.5" fill="white" text-anchor="middle">Earth: d</text>
-          <text x="186" y="102" font-size="11.5" fill="white" text-anchor="middle">Moon: </text>
-          <text x="186" y="118" font-size="11.5" fill="#FFA726" text-anchor="middle">d ÷ 4</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 148"><circle cx="70" cy="70" r="52" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M18 70a52 14.56 0 0 1 104 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M18 70a52 14.56 0 0 0 104 0"/><circle cx="70" cy="70" r="2.2" fill="#fff"/><circle cx="186" cy="70" r="13" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M173 70a13 3.64 0 0 1 26 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M173 70a13 3.64 0 0 0 26 0"/><circle cx="186" cy="70" r="2.2" fill="#fff"/><text x="70" y="140" fill="#fff" font-size="11.5" text-anchor="middle">Earth: d</text><text x="186" y="102" fill="#fff" font-size="11.5" text-anchor="middle">Moon: </text><text x="186" y="118" fill="#FFA726" font-size="11.5" text-anchor="middle">d ÷ 4</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let the radius of the earth be r; then the radius of the moon is <span class='frac'><span class='num'>r</span><span class='den'>4</span></span>.<br/>
@@ -1077,14 +659,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">5. How many litres of milk can a hemispherical bowl of diameter 10.5 cm hold?</div>
-        <svg viewBox="0 0 240 156" class="ex-img">
-          <path d="M40,50 A80,80 0 0 0 200,50" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <ellipse cx="120" cy="50" rx="80" ry="22.4" fill="rgba(255,167,38,0.18)" stroke="white" stroke-width="2"/>
-          <circle cx="120" cy="50" r="2.2" fill="white"/>
-          <line x1="120" y1="50" x2="200" y2="50" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="160" y="21.6" font-size="12" fill="#FFA726" text-anchor="middle">r = 5.25 cm</text>
-          <text x="120" y="149" font-size="11.5" fill="white" text-anchor="middle">Bowl of milk</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 156"><path fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2" d="M40 50a80 80 0 0 0 160 0"/><ellipse cx="120" cy="50" fill="rgba(255,167,38,0.18)" stroke="#fff" stroke-width="2" rx="80" ry="22.4"/><circle cx="120" cy="50" r="2.2" fill="#fff"/><line x1="120" x2="200" y1="50" y2="50" stroke="#FFA726" stroke-width="1.6"/><text x="160" y="21.6" fill="#FFA726" font-size="12" text-anchor="middle">r = 5.25 cm</text><text x="120" y="149" fill="#fff" font-size="11.5" text-anchor="middle">Bowl of milk</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           r = <span class='frac'><span class='num'>10.5</span><span class='den'>2</span></span> = 5.25 cm<br/>
@@ -1094,17 +669,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">6. A hemispherical tank is made up of an iron sheet 1 cm thick. If the inner radius is 1 m, then find the volume of the iron used to make the tank.</div>
-        <svg viewBox="0 0 240 176" class="ex-img">
-          <path d="M36.2,50 A83.8,83.8 0 0 0 203.8,50 L200,50 A80,80 0 0 1 40,50 Z" fill="rgba(255,167,38,0.35)" stroke="white" stroke-width="1.6"/>
-          <ellipse cx="120" cy="50" rx="83.8" ry="23.46" fill="none" stroke="white" stroke-width="1.6"/>
-          <ellipse cx="120" cy="50" rx="80" ry="22.4" fill="rgba(255,167,38,0.12)" stroke="white" stroke-width="1.4"/>
-          <circle cx="120" cy="50" r="2.2" fill="white"/>
-          <line x1="120" y1="50" x2="40" y2="50" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="80" y="20.54" font-size="11.5" fill="#FFA726" text-anchor="middle">inner r = 1 m</text>
-          <line x1="120" y1="50" x2="203.8" y2="50" stroke="#4FC3F7" stroke-width="1.6"/>
-          <text x="120" y="151.8" font-size="11.5" fill="#4FC3F7" text-anchor="middle">outer R = 1.01 m</text>
-          <text x="120" y="170" font-size="10.5" fill="white" text-anchor="middle">Sheet 1 cm thick (gap enlarged to be visible)</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 176"><path fill="rgba(255,167,38,0.35)" stroke="#fff" stroke-width="1.6" d="M36.2 50a83.8 83.8 0 0 0 167.6 0H200a80 80 0 0 1-160 0Z"/><ellipse cx="120" cy="50" fill="none" stroke="#fff" stroke-width="1.6" rx="83.8" ry="23.46"/><ellipse cx="120" cy="50" fill="rgba(255,167,38,0.12)" stroke="#fff" stroke-width="1.4" rx="80" ry="22.4"/><circle cx="120" cy="50" r="2.2" fill="#fff"/><line x1="120" x2="40" y1="50" y2="50" stroke="#FFA726" stroke-width="1.6"/><text x="80" y="20.54" fill="#FFA726" font-size="11.5" text-anchor="middle">inner r = 1 m</text><line x1="120" x2="203.8" y1="50" y2="50" stroke="#4FC3F7" stroke-width="1.6"/><text x="120" y="151.8" fill="#4FC3F7" font-size="11.5" text-anchor="middle">outer R = 1.01 m</text><text x="120" y="170" fill="#fff" font-size="10.5" text-anchor="middle">Sheet 1 cm thick (gap enlarged to be visible)</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Inner radius r = 1 m, outer radius R = 1 m + 0.01 m = 1.01 m<br/>
@@ -1115,15 +680,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">7. Find the volume of a sphere whose surface area is 154 cm².</div>
-        <svg viewBox="0 0 240 150" class="ex-img">
-          <circle cx="120" cy="68" r="58" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M62,68 A58,16.24 0 0 1 178,68" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M62,68 A58,16.24 0 0 0 178,68" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="120" cy="68" r="2.2" fill="white"/>
-          <line x1="120" y1="68" x2="178" y2="68" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="149" y="46.76" font-size="12" fill="#FFA726" text-anchor="middle">r = ?</text>
-          <text x="120" y="144" font-size="11.5" fill="white" text-anchor="middle">Surface area = 154 cm²</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 150"><circle cx="120" cy="68" r="58" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M62 68a58 16.24 0 0 1 116 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M62 68a58 16.24 0 0 0 116 0"/><circle cx="120" cy="68" r="2.2" fill="#fff"/><line x1="120" x2="178" y1="68" y2="68" stroke="#FFA726" stroke-width="1.6"/><text x="149" y="46.76" fill="#FFA726" font-size="12" text-anchor="middle">r = ?</text><text x="120" y="144" fill="#fff" font-size="11.5" text-anchor="middle">Surface area = 154 cm²</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           4πr² = 154, so r² = <span class='frac'><span class='num'>154 × 7</span><span class='den'>4 × 22</span></span> = 12.25 and r = 3.5 cm<br/>
@@ -1132,15 +689,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">8. A dome of a building is in the form of a hemisphere. From inside, it was white-washed at the cost of Rs 4989.60. If the cost of white-washing is Rs 20 per square metre, find the<br/>(i) inside surface area of the dome,<br/>(ii) volume of the air inside the dome.</div>
-        <svg viewBox="0 0 240 148" class="ex-img">
-          <path d="M48,84 A72,72 0 0 1 192,84" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M48,84 A72,20.16 0 0 1 192,84" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M48,84 A72,20.16 0 0 0 192,84" fill="none" stroke="white" stroke-width="2"/>
-          <circle cx="120" cy="84" r="2.2" fill="white"/>
-          <line x1="120" y1="84" x2="192" y2="84" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="156" y="119.16" font-size="12" fill="#FFA726" text-anchor="middle">r = ?</text>
-          <text x="120" y="140" font-size="11.5" fill="white" text-anchor="middle">Dome (inside white-washed)</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 148"><path fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2" d="M48 84a72 72 0 0 1 144 0"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M48 84a72 20.16 0 0 1 144 0"/><path fill="none" stroke="#fff" stroke-width="2" d="M48 84a72 20.16 0 0 0 144 0"/><circle cx="120" cy="84" r="2.2" fill="#fff"/><line x1="120" x2="192" y1="84" y2="84" stroke="#FFA726" stroke-width="1.6"/><text x="156" y="119.16" fill="#FFA726" font-size="12" text-anchor="middle">r = ?</text><text x="120" y="140" fill="#fff" font-size="11.5" text-anchor="middle">Dome (inside white-washed)</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) Inside surface area = <span class='frac'><span class='num'>4989.60</span><span class='den'>20</span></span> = 249.48 m²<br/>
@@ -1151,43 +700,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">9. Twenty seven solid iron spheres, each of radius r and surface area S are melted to form a sphere with surface area S′. Find the<br/>(i) radius r′ of the new sphere,<br/>(ii) ratio of S and S′.</div>
-        <svg viewBox="0 0 240 122" class="ex-img">
-          <circle cx="18" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="31.5" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="45" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="58.5" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="72" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="85.5" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="99" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="112.5" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="126" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="18" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="31.5" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="45" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="58.5" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="72" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="85.5" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="99" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="112.5" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="126" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="18" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="31.5" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="45" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="58.5" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="72" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="85.5" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="99" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="112.5" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <circle cx="126" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="1.2"/>
-          <text x="72" y="112" font-size="11" fill="white" text-anchor="middle">27 spheres, radius r</text>
-          <path d="M140,64 L158,64" stroke="#FFA726" stroke-width="2"/>
-          <path d="M154,59 L160,64 L154,69" fill="none" stroke="#FFA726" stroke-width="2"/>
-          <circle cx="196" cy="64" r="31.2" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M164.8,64 A31.2,8.74 0 0 1 227.2,64" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M164.8,64 A31.2,8.74 0 0 0 227.2,64" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="196" cy="64" r="2.2" fill="white"/>
-          <text x="196" y="112" font-size="11" fill="#FFA726" text-anchor="middle">r′ = ?</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 122"><circle cx="18" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="31.5" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="45" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="58.5" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="72" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="85.5" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="99" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="112.5" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="126" cy="42" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="18" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="31.5" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="45" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="58.5" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="72" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="85.5" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="99" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="112.5" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="126" cy="64" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="18" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="31.5" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="45" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="58.5" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="72" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="85.5" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="99" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="112.5" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><circle cx="126" cy="86" r="8" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="1.2"/><text x="72" y="112" fill="#fff" font-size="11" text-anchor="middle">27 spheres, radius r</text><path stroke="#FFA726" stroke-width="2" d="M140 64h18"/><path fill="none" stroke="#FFA726" stroke-width="2" d="m154 59 6 5-6 5"/><circle cx="196" cy="64" r="31.2" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M164.8 64a31.2 8.74 0 0 1 62.4 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M164.8 64a31.2 8.74 0 0 0 62.4 0"/><circle cx="196" cy="64" r="2.2" fill="#fff"/><text x="196" y="112" fill="#FFA726" font-size="11" text-anchor="middle">r′ = ?</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) Volume of new sphere = volume of 27 spheres<br/>
@@ -1198,15 +711,7 @@ export const c9Math10: ChapterContent = {
         </div>
 
         <div class="question">10. A capsule of medicine is in the shape of a sphere of diameter 3.5 mm. How much medicine (in mm³) is needed to fill this capsule?</div>
-        <svg viewBox="0 0 240 150" class="ex-img">
-          <circle cx="120" cy="68" r="58" fill="rgba(255,167,38,0.10)" stroke="white" stroke-width="2"/>
-          <path d="M62,68 A58,16.24 0 0 1 178,68" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="4,3"/>
-          <path d="M62,68 A58,16.24 0 0 0 178,68" fill="none" stroke="white" stroke-width="1.2"/>
-          <circle cx="120" cy="68" r="2.2" fill="white"/>
-          <line x1="62" y1="68" x2="178" y2="68" stroke="#FFA726" stroke-width="1.6"/>
-          <text x="120" y="46.76" font-size="12" fill="#FFA726" text-anchor="middle">d = 3.5 mm</text>
-          <text x="120" y="144" font-size="11.5" fill="white" text-anchor="middle">Spherical capsule</text>
-        </svg>
+        <svg class="ex-img" viewBox="0 0 240 150"><circle cx="120" cy="68" r="58" fill="rgba(255,167,38,0.10)" stroke="#fff" stroke-width="2"/><path fill="none" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.2" d="M62 68a58 16.24 0 0 1 116 0"/><path fill="none" stroke="#fff" stroke-width="1.2" d="M62 68a58 16.24 0 0 0 116 0"/><circle cx="120" cy="68" r="2.2" fill="#fff"/><line x1="62" x2="178" y1="68" y2="68" stroke="#FFA726" stroke-width="1.6"/><text x="120" y="46.76" fill="#FFA726" font-size="12" text-anchor="middle">d = 3.5 mm</text><text x="120" y="144" fill="#fff" font-size="11.5" text-anchor="middle">Spherical capsule</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           r = <span class='frac'><span class='num'>3.5</span><span class='den'>2</span></span> = 1.75 mm<br/>

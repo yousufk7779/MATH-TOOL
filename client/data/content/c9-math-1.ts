@@ -388,19 +388,7 @@ export const c9Math1: ChapterContent = {
           OP = OB = √5<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">P represents √5 on the number line.</span></div><br/>
           <div class="svg-container">
-            <svg width="280" height="150" style="background: #1E1E2E; border-radius: 12px; padding: 10px;">
-              <line x1="20" y1="90" x2="260" y2="90" stroke="white" stroke-width="2" />
-              <text x="40" y="125" fill="white" font-size="13">0 (O)</text>
-              <text x="130" y="125" fill="white" font-size="13">2 (A)</text>
-              <line x1="50" y1="80" x2="50" y2="100" stroke="white" />
-              <line x1="150" y1="80" x2="150" y2="100" stroke="white" />
-              <line x1="150" y1="90" x2="150" y2="40" stroke="#FFB74D" stroke-width="3" />
-              <text x="155" y="55" fill="#FFB74D" font-size="13">1 (B)</text>
-              <line x1="50" y1="90" x2="150" y2="40" stroke="#FFB74D" stroke-width="2" stroke-dasharray="5" />
-              <text x="85" y="55" fill="#FFB74D" font-size="14" font-weight="bold">√5</text>
-              <path d="M 150 40 A 111.8 111.8 0 0 1 161.8 90" stroke="#FFB74D" fill="none" stroke-dasharray="5" />
-              <text x="164" y="109" fill="#FFB74D" font-size="15" font-weight="bold">P</text>
-            </svg>
+            <svg width="280" height="150" style="background:#1E1E2E;border-radius:12px;padding:10px"><line x1="20" x2="260" y1="90" y2="90" stroke="#fff" stroke-width="2"/><text x="40" y="125" fill="#fff" font-size="13">0 (O)</text><text x="130" y="125" fill="#fff" font-size="13">2 (A)</text><line x1="50" x2="50" y1="80" y2="100" stroke="#fff"/><line x1="150" x2="150" y1="80" y2="100" stroke="#fff"/><line x1="150" x2="150" y1="90" y2="40" stroke="#FFB74D" stroke-width="3"/><text x="155" y="55" fill="#FFB74D" font-size="13">1 (B)</text><line x1="50" x2="150" y1="90" y2="40" stroke="#FFB74D" stroke-dasharray="5" stroke-width="2"/><text x="85" y="55" fill="#FFB74D" font-size="14" font-weight="bold">√5</text><path fill="none" stroke="#FFB74D" stroke-dasharray="5" d="M150 40a112 112 0 0 1 11.8 50"/><text x="164" y="109" fill="#FFB74D" font-size="15" font-weight="bold">P</text></svg>
           </div>
         </div>
       </div>
@@ -752,37 +740,7 @@ export const c9Math1: ChapterContent = {
           BP = BD = √9.3<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">P represents √9.3 on the number line.</span></div><br/>
           <div class="svg-container">
-            <svg viewBox="0 0 320 222" width="100%" style="max-width: 320px; background: #1E1E2E; border-radius: 12px;">
-              <path d="M 25 150 A 113.3 113.3 0 0 1 251.6 150" fill="none" stroke="#90CAF9" stroke-width="1.5" stroke-dasharray="4 3" />
-              <line x1="10" y1="150" x2="312" y2="150" stroke="white" stroke-width="2" />
-              <line x1="138.3" y1="150" x2="229.6" y2="82.9" stroke="#90CAF9" stroke-width="1.5" />
-              <line x1="229.6" y1="150" x2="229.6" y2="82.9" stroke="#FFB74D" stroke-width="3" />
-              <path d="M 221.6 150 L 221.6 142 L 229.6 142" fill="none" stroke="white" stroke-width="1" />
-              <path d="M 229.6 82.9 A 67.09 67.09 0 0 1 296.7 150" fill="none" stroke="#FFB74D" stroke-width="1.5" stroke-dasharray="5 3" />
-              <circle cx="25" cy="150" r="3" fill="white" />
-              <circle cx="138.3" cy="150" r="3" fill="white" />
-              <circle cx="229.6" cy="150" r="3" fill="white" />
-              <circle cx="251.6" cy="150" r="3" fill="white" />
-              <circle cx="296.7" cy="150" r="3.5" fill="#FFB74D" />
-              <circle cx="229.6" cy="82.9" r="3" fill="#FFB74D" />
-              <text x="25" y="168" fill="white" font-size="13" font-weight="bold" text-anchor="middle">A</text>
-              <text x="138.3" y="168" fill="white" font-size="13" font-weight="bold" text-anchor="middle">O</text>
-              <text x="229.6" y="168" fill="white" font-size="13" font-weight="bold" text-anchor="middle">B</text>
-              <text x="229.6" y="183" fill="white" font-size="12" text-anchor="middle">0</text>
-              <text x="251.6" y="168" fill="white" font-size="13" font-weight="bold" text-anchor="middle">C</text>
-              <text x="296.7" y="168" fill="#FFB74D" font-size="13" font-weight="bold" text-anchor="middle">P</text>
-              <text x="296.7" y="184" fill="#FFB74D" font-size="12" font-weight="bold" text-anchor="middle">√9.3</text>
-              <text x="229.6" y="76" fill="#FFB74D" font-size="13" font-weight="bold" text-anchor="middle">D</text>
-              <text x="221" y="133" fill="#FFB74D" font-size="12" font-weight="bold" text-anchor="end">√9.3</text>
-              <text x="178" y="110" fill="#90CAF9" font-size="11" text-anchor="end">5.15</text>
-              <line x1="25" y1="198" x2="229.6" y2="198" stroke="white" stroke-width="1" />
-              <line x1="25" y1="194" x2="25" y2="202" stroke="white" stroke-width="1" />
-              <line x1="229.6" y1="194" x2="229.6" y2="202" stroke="white" stroke-width="1" />
-              <text x="127.3" y="214" fill="white" font-size="12" text-anchor="middle">9.3</text>
-              <line x1="251.6" y1="194" x2="251.6" y2="202" stroke="white" stroke-width="1" />
-              <line x1="229.6" y1="198" x2="251.6" y2="198" stroke="white" stroke-width="1" />
-              <text x="240.6" y="214" fill="white" font-size="12" text-anchor="middle">1</text>
-            </svg>
+            <svg style="max-width:320px;background:#1E1E2E;border-radius:12px" viewBox="0 0 320 222"><path fill="none" stroke="#90CAF9" stroke-dasharray="4 3" stroke-width="1.5" d="M25 150a113.3 113.3 0 0 1 226.6 0"/><line x1="10" x2="312" y1="150" y2="150" stroke="#fff" stroke-width="2"/><line x1="138.3" x2="229.6" y1="150" y2="82.9" stroke="#90CAF9" stroke-width="1.5"/><line x1="229.6" x2="229.6" y1="150" y2="82.9" stroke="#FFB74D" stroke-width="3"/><path fill="none" stroke="#fff" d="M221.6 150v-8h8"/><path fill="none" stroke="#FFB74D" stroke-dasharray="5 3" stroke-width="1.5" d="M229.6 82.9a67.1 67.1 0 0 1 67.1 67.1"/><circle cx="25" cy="150" r="3" fill="#fff"/><circle cx="138.3" cy="150" r="3" fill="#fff"/><circle cx="229.6" cy="150" r="3" fill="#fff"/><circle cx="251.6" cy="150" r="3" fill="#fff"/><circle cx="296.7" cy="150" r="3.5" fill="#FFB74D"/><circle cx="229.6" cy="82.9" r="3" fill="#FFB74D"/><text x="25" y="168" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">A</text><text x="138.3" y="168" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">O</text><text x="229.6" y="168" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">B</text><text x="229.6" y="183" fill="#fff" font-size="12" text-anchor="middle">0</text><text x="251.6" y="168" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">C</text><text x="296.7" y="168" fill="#FFB74D" font-size="13" font-weight="bold" text-anchor="middle">P</text><text x="296.7" y="184" fill="#FFB74D" font-size="12" font-weight="bold" text-anchor="middle">√9.3</text><text x="229.6" y="76" fill="#FFB74D" font-size="13" font-weight="bold" text-anchor="middle">D</text><text x="221" y="133" fill="#FFB74D" font-size="12" font-weight="bold" text-anchor="end">√9.3</text><text x="178" y="110" fill="#90CAF9" font-size="11" text-anchor="end">5.15</text><line x1="25" x2="229.6" y1="198" y2="198" stroke="#fff"/><line x1="25" x2="25" y1="194" y2="202" stroke="#fff"/><line x1="229.6" x2="229.6" y1="194" y2="202" stroke="#fff"/><text x="127.3" y="214" fill="#fff" font-size="12" text-anchor="middle">9.3</text><line x1="251.6" x2="251.6" y1="194" y2="202" stroke="#fff"/><line x1="229.6" x2="251.6" y1="198" y2="198" stroke="#fff"/><text x="240.6" y="214" fill="#fff" font-size="12" text-anchor="middle">1</text></svg>
           </div>
         </div>
 
