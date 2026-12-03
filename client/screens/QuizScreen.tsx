@@ -9,6 +9,7 @@ import {
   Animated,
   Easing,
   useWindowDimensions,
+  ActivityIndicator,
 } from "react-native";
 import { useNavigation, useRoute, RouteProp } from "@react-navigation/native";
 import Feather from "@expo/vector-icons/Feather";
@@ -26,6 +27,7 @@ import { ParsedText } from "@/components/ParsedText";
 import { generateQuizAsync, QuizQuestion } from "@/utils/quiz-engine";
 import { getHomeRoute } from "@/utils/navigation-utils";
 import { recordQuiz } from "@/utils/progress-storage";
+import { getTodaySet, finishToday, DailyQuestion } from "@/utils/daily-challenge";
 import { SUBJECT_THEME, quizSubjectsFor } from "@/utils/quizSubjects";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 import { generateChapterQuiz, hasChapterQuiz, quizBooksFor } from "@/utils/languageQuiz";
@@ -190,6 +192,8 @@ export default function QuizScreen() {
   const quizBook = route.params?.quizBook;
   const bookSubject = route.params?.quizSubject || "English";
   const urduBooks = !!quizBook && bookSubject === "Urdu";
+  // Daily Challenge (from the first screen): today's 10 mixed-subject questions, no subject menu
+  const daily = !!route.params?.daily;
 
   const [viewState, setViewState] = useState<QuizState>("menu");
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
@@ -206,10 +210,15 @@ export default function QuizScreen() {
   // result card line: best score so far in this subject (from My Progress)
   const [bestInfo, setBestInfo] = useState<{ best: number; isNew: boolean } | null>(null);
   // English/Urdu quizzes come from chapter MCQs (with explanations); Urdu is right-to-left Nastaliq
-  const isUrdu = quizSubject === "Urdu";
+  // Daily Challenge mixes subjects: colours and right-to-left Urdu follow the current question
+  const dailySubject = daily
+    ? (questions[currentQuestionIndex] as DailyQuestion | undefined)?.quizSubject
+    : undefined;
+  const isUrdu = daily ? viewState === "active" && dailySubject === "Urdu" : quizSubject === "Urdu";
+  const [dailyResult, setDailyResult] = useState<{ streak: number; counted: boolean } | null>(null);
   // quizzes built from chapter MCQs carry explanations: give the feedback line room for 3 lines
   const explanationQuiz = questions.some((q) => !!q.explanation);
-  useUrduFonts(isUrdu || urduBooks);
+  useUrduFonts(isUrdu || urduBooks || daily);
   // question/options area: scrolls only if its content is taller than the space it has
   const midScrollRef = useRef<any>(null);
   const [midBoxH, setMidBoxH] = useState(0);
@@ -266,6 +275,33 @@ export default function QuizScreen() {
     [className],
   );
 
+  useEffect(() => {
+    if (!daily) return;
+    let alive = true;
+    setLoading(true);
+    getTodaySet()
+      .then((set) => {
+        if (!alive) return;
+        if (!set || !set.questions.length) {
+          Alert.alert("Daily Challenge", "Questions could not be loaded. Please try again.");
+          navigation.goBack();
+          return;
+        }
+        setQuestions(set.questions);
+        setCurrentQuestionIndex(0);
+        setScore(0);
+        setAnswers([]);
+        setSelectedIndex(null);
+        setShowAnswer(false);
+        setDailyResult(null);
+        setViewState("active");
+      })
+      .finally(() => alive && setLoading(false));
+    return () => {
+      alive = false;
+    };
+  }, [daily]); // eslint-disable-line react-hooks/exhaustive-deps
+
   // One question per screen: tapping an option only reveals the feedback; the learner moves on with "Next Question"
   const handleOptionSelect = (optionIndex: number) => {
     if (showAnswer) return;
@@ -297,6 +333,12 @@ export default function QuizScreen() {
   };
 
   const finishQuiz = async () => {
+    if (daily) {
+      const r = await finishToday(score);
+      setDailyResult({ streak: r.streak, counted: r.counted });
+      setViewState("result");
+      return;
+    }
     const wrong = questions.filter((_, i) => answers[i] === false).map(weakLabel).filter(Boolean);
     const { previousBest } = await recordQuiz({
       s: quizSubject,
@@ -321,7 +363,7 @@ export default function QuizScreen() {
         {
           text: "Quit",
           style: "destructive",
-          onPress: () => setViewState("menu"),
+          onPress: () => (daily ? navigation.goBack() : setViewState("menu")),
         },
       ],
     );
@@ -429,7 +471,7 @@ export default function QuizScreen() {
   const renderActiveQuiz = () => {
     const question = questions[currentQuestionIndex];
     if (!question) return null;
-    const theme = SUBJECT_THEME[quizSubject] || SUBJECT_THEME.Mathematics;
+    const theme = SUBJECT_THEME[dailySubject || quizSubject] || SUBJECT_THEME.Mathematics;
     const correctLetter = (question.correctAnswer || "").trim().toUpperCase();
     const correctIdx = correctLetter.charCodeAt(0) - 65;
     const lastAnswerCorrect = showAnswer && selectedIndex === correctIdx;
@@ -634,6 +676,10 @@ export default function QuizScreen() {
   };
 
   const resetQuiz = () => {
+    if (daily) {
+      navigation.goBack();
+      return;
+    }
     setViewState("menu");
     setScore(0);
     setCurrentQuestionIndex(0);
@@ -647,7 +693,9 @@ export default function QuizScreen() {
     const total = questions.length || 1;
     const percentage = Math.round((score / total) * 100);
     const wrong = questions.length - score;
-    const theme = SUBJECT_THEME[quizSubject] || SUBJECT_THEME.Mathematics;
+    const theme = daily
+      ? { colors: ["#FFB300", "#FF6D00", "#FF1744"], emoji: "🔥" }
+      : SUBJECT_THEME[quizSubject] || SUBJECT_THEME.Mathematics;
     const tierIdx = Math.max(0, RESULT_TIERS.findIndex((t) => percentage >= t.min));
     const perfect = percentage === 100 && questions.length > 0;
     const tier = RESULT_TIERS[tierIdx];
@@ -682,6 +730,13 @@ export default function QuizScreen() {
                 {words.title}
               </ThemedText>
               <ThemedText style={[styles.resultMessage, isUrdu && styles.urResultMessage]}>{words.message}</ThemedText>
+              {daily && dailyResult && (
+                <ThemedText style={styles.bestLine}>
+                  {dailyResult.counted
+                    ? `🔥 ${dailyResult.streak}-day streak! Come back tomorrow.`
+                    : "Today's challenge was already counted. This try was practice."}
+                </ThemedText>
+              )}
               {bestInfo && (
                 <ThemedText style={[styles.bestLine, isUrdu && styles.urBestLine]}>
                   {bestInfo.isNew
@@ -726,6 +781,25 @@ export default function QuizScreen() {
                 </View>
               </View>
 
+              {daily ? (
+                <Pressable
+                  style={({ pressed }) => [styles.resultPrimaryWrap, pressed && { opacity: 0.85 }]}
+                  onPress={resetQuiz}
+                >
+                  <LinearGradient
+                    colors={theme.colors as any}
+                    start={{ x: 0, y: 0 }}
+                    end={{ x: 1, y: 0 }}
+                    style={styles.resultPrimary}
+                  >
+                    <Feather name="check" size={18} color="#FFF" />
+                    <ThemedText style={styles.resultPrimaryText} numberOfLines={1}>
+                      Done
+                    </ThemedText>
+                  </LinearGradient>
+                </Pressable>
+              ) : (
+              <>
               <Pressable
                 style={({ pressed }) => [styles.resultPrimaryWrap, pressed && { opacity: 0.85 }]}
                 onPress={() => startQuiz(quizSubject, quizChapter)}
@@ -750,6 +824,8 @@ export default function QuizScreen() {
                   {isUrdu ? (quizChapter ? "دوسرا سبق منتخب کیجیے" : quizBook ? "اُردو کوئز پر واپس" : "دوسرا مضمون منتخب کیجیے") : quizChapter ? "Choose Another Chapter" : quizBook ? "Back to English Quiz" : "Choose Another Subject"}
                 </ThemedText>
               </Pressable>
+              </>
+              )}
             </View>
           </LinearGradient>
           </ScrollView>
@@ -759,7 +835,8 @@ export default function QuizScreen() {
     );
   };
 
-  const homeRoute = getHomeRoute(className);
+  // Daily Challenge opens from the first screen: Home goes back there
+  const homeRoute = daily ? "ClassSelector" : getHomeRoute(className);
 
   // During a quiz, Back and Home ask first (same prompt as the Quit button) so answers are not lost by accident
   const confirmLeave =
@@ -784,7 +861,12 @@ export default function QuizScreen() {
         contentContainerStyle={styles.scrollView}
         showsVerticalScrollIndicator={false}
       >
-        {viewState === "menu" && (quizBook ? renderBookMenu() : renderMenu())}
+        {viewState === "menu" && !daily && (quizBook ? renderBookMenu() : renderMenu())}
+        {viewState === "menu" && daily && (
+          <View style={{ flex: 1, alignItems: "center", justifyContent: "center", paddingVertical: 80 }}>
+            <ActivityIndicator size="large" color="#FF6D00" />
+          </View>
+        )}
       </ScrollView>
       )}
       {viewState === "result" && renderResult()}

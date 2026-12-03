@@ -1,10 +1,16 @@
 import React, { memo } from "react";
-import { StyleSheet, View, ScrollView } from "react-native";
+import {
+  StyleSheet,
+  View,
+  ScrollView,
+  useWindowDimensions,
+} from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 
 import { ScreenWrapper } from "@/components/ScreenWrapper";
 import { ColorButton } from "@/components/ColorButton";
+import { DailyChallengeCard } from "@/components/DailyChallengeCard";
 import { JiguuColors, Spacing } from "@/constants/theme";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 
@@ -15,6 +21,8 @@ type ClassSelectorNavigationProp = NativeStackNavigationProp<
 
 function ClassSelectorScreen() {
   const navigation = useNavigation<ClassSelectorNavigationProp>();
+  // short screens (old 16:9 phones): a slimmer Daily Challenge card and tighter gaps keep all six classes in view
+  const compact = useWindowDimensions().height < 720;
 
   return (
     <ScreenWrapper>
@@ -23,7 +31,18 @@ function ClassSelectorScreen() {
         contentContainerStyle={[styles.content, styles.centeredContent]}
         showsVerticalScrollIndicator={false}
       >
-        <View style={styles.buttonsContainer}>
+        <View style={[styles.dailyWrap, compact && styles.dailyWrapCompact]}>
+          <DailyChallengeCard
+            compact={compact}
+            onStart={(cls) =>
+              navigation.navigate("Quiz", { daily: true, className: cls })
+            }
+          />
+        </View>
+
+        <View
+          style={[styles.buttonsContainer, compact && styles.buttonsCompact]}
+        >
           <View style={styles.buttonWrapper}>
             <ColorButton
               testID="button-class-12"
@@ -132,6 +151,15 @@ const styles = StyleSheet.create({
     width: 6,
     height: 6,
     borderRadius: 3,
+  },
+  dailyWrap: {
+    marginBottom: Spacing.xl,
+  },
+  dailyWrapCompact: {
+    marginBottom: Spacing.md,
+  },
+  buttonsCompact: {
+    gap: Spacing.md,
   },
   buttonsContainer: {
     gap: Spacing.lg,
