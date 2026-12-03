@@ -1906,6 +1906,8 @@ const listenJS = (skipNumericals: boolean) => `
 (function () {
   if (window.__ttsInit) return;
   window.__ttsInit = true;
+  // let the page draw first; the speaker icons appear a moment later
+  setTimeout(function () {
   var SKIP_NUM = ${skipNumericals ? "true" : "false"};
   var ICON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>';
   var css = document.createElement('style');
@@ -2001,10 +2003,17 @@ const listenJS = (skipNumericals: boolean) => `
     host.appendChild(b);
   }
 
-  document.querySelectorAll('.q-card').forEach(function (card) {
+  // read every card's title colour first, then change the page: reading a style right after a
+  // change makes the browser recalculate the whole page each time (slow on long chapters)
+  var cardList = Array.prototype.filter.call(document.querySelectorAll('.q-card'), function (c) {
+    return c.querySelector('.q-title');
+  });
+  var colours = cardList.map(function (c) {
+    return getComputedStyle(c.querySelector('.q-title')).color || '#FFFFFF';
+  });
+  cardList.forEach(function (card, ci) {
     var title = card.querySelector('.q-title');
-    if (!title) return;
-    var ac = getComputedStyle(title).color || '#FFFFFF';
+    var ac = colours[ci];
     card.style.setProperty('--tts-ac', ac);
     var titleText = (title.textContent || '').replace(/\\s+/g, ' ').trim().slice(0, 60);
     var parts = subParts(card);
@@ -2043,6 +2052,7 @@ const listenJS = (skipNumericals: boolean) => `
     document.querySelectorAll('.q-card.tts-on').forEach(function (c) { if (c !== on) c.classList.remove('tts-on'); });
     if (on) on.classList.add('tts-on');
   };
+  }, 60);
 })();
 `;
 

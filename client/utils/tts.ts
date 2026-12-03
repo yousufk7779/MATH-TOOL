@@ -128,7 +128,11 @@ export async function warmUpTts(l: TtsLang) {
   if (warmed === l) return;
   warmed = l;
   const v = await pickVoice(l);
-  if (!v.ok || state.status !== "idle") return;
+  if (!v.ok) {
+    warmed = null; // engine not ready or voice missing: try again on the next chapter
+    return;
+  }
+  if (state.status !== "idle") return;
   Speech.speak(" ", { language: v.language, voice: v.id, volume: 0 });
 }
 
