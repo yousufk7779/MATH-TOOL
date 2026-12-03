@@ -48,6 +48,7 @@ import { ListenPlayer, ListenSpacer } from "@/components/ListenPlayer";
 import {
   playCard,
   stop as stopListening,
+  warmUpTts,
   subscribeTts,
   getTtsState,
   isMathsChapter,
@@ -475,6 +476,12 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
 
   // Listen button: stop reading when the tab changes, the app goes to the background or the screen closes
   const listenEnabled = !isMathsChapter(chapterId);
+  // get the voice ready shortly after the chapter opens, so the first tap speaks at once
+  useEffect(() => {
+    if (!listenEnabled) return;
+    const t = setTimeout(() => warmUpTts(isUrduChapter(chapterId) ? "ur" : "en"), 700);
+    return () => clearTimeout(t);
+  }, [listenEnabled, chapterId]);
   useEffect(() => {
     stopListening();
   }, [activeSection, activeSubSection]);

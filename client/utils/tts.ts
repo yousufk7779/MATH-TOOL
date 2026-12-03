@@ -61,20 +61,29 @@ let session = 0; // bumps on every start/stop so stale callbacks are ignored
 
 // ---- voices -----------------------------------------------------------------
 let voicesCache: Speech.Voice[] | null = null;
-async function getVoices(): Promise<Speech.Voice[]> {
-  if (voicesCache && voicesCache.length) return voicesCache;
-  try {
-    let v = await Speech.getAvailableVoicesAsync();
-    if (!v.length) {
-      // the Android engine can need a moment after first use
-      await new Promise((r) => setTimeout(r, 400));
-      v = await Speech.getAvailableVoicesAsync();
-    }
-    voicesCache = v;
-    return v;
-  } catch {
-    return [];
+let voicesLoading: Promise<Speech.Voice[]> | null = null;
+/** The phone's voices; the first call also starts Android's speech engine (shared by all callers) */
+function getVoices(): Promise<Speech.Voice[]> {
+  if (voicesCache && voicesCache.length) return Promise.resolve(voicesCache);
+  if (!voicesLoading) {
+    voicesLoading = (async () => {
+      try {
+        let v = await Speech.getAvailableVoicesAsync();
+        // the engine can need a moment after it starts
+        for (let n = 0; !v.length && n < 4; n++) {
+          await new Promise((r) => setTimeout(r, 300));
+          v = await Speech.getAvailableVoicesAsync();
+        }
+        voicesCache = v;
+        return v;
+      } catch {
+        return [];
+      } finally {
+        voicesLoading = null;
+      }
+    })();
   }
+  return voicesLoading;
 }
 
 const langOf = (v: Speech.Voice) =>
@@ -91,9 +100,33 @@ const best = (vs: Speech.Voice[]) =>
       Number(a.quality === Speech.VoiceQuality.Enhanced),
   )[0];
 
-async function pickVoice(
-  l: TtsLang,
-): Promise<{ ok: boolean; id?: string; language: string }> {
+type Picked = { ok: boolean; id?: string; language: string };
+const picked: Partial<Record<TtsLang, Picked>> = {};
+
+/** Best voice for a language, worked out once per app run */
+async function pickVoice(l: TtsLang): Promise<Picked> {
+  const cached = picked[l];
+  if (cached) return cached;
+  const p = await findVoice(l);
+  // keep only a real answer (an empty voice list may just mean the engine was not ready)
+  if (p.ok && voicesCache?.length) picked[l] = p;
+  return p;
+}
+
+let warmed: TtsLang | null = null;
+/**
+ * Get the voice ready before the first tap: starts the speech engine, picks the voice and
+ * loads it with a silent, empty utterance. Called a moment after a chapter opens.
+ */
+export async function warmUpTts(l: TtsLang) {
+  if (warmed === l) return;
+  warmed = l;
+  const v = await pickVoice(l);
+  if (!v.ok || state.status !== "idle") return;
+  Speech.speak(" ", { language: v.language, voice: v.id, volume: 0 });
+}
+
+async function findVoice(l: TtsLang): Promise<Picked> {
   const voices = (await getVoices()).filter(isOffline);
   if (l === "ur") {
     const all = await getVoices();
