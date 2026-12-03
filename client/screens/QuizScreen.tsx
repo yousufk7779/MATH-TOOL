@@ -540,6 +540,14 @@ export default function QuizScreen() {
             </ThemedText>
           </Pressable>
         )}
+        {MISTAKE_CLASSES.includes(className || "Class 10") && (
+          <Pressable
+            style={({ pressed }) => [styles.examButton, pressed && { opacity: 0.85 }]}
+            onPress={() => (navigation as any).navigate("Exam", { className: className || "Class 10" })}
+          >
+            <ThemedText style={styles.examButtonText}>⏱️ Exam Mode</ThemedText>
+          </Pressable>
+        )}
         {menuSubjects.map((m) => (
           <Pressable key={m.subject} style={styles.subjectButton} onPress={() => openQuizMenu(m.subject)}>
             <LinearGradient
@@ -1288,6 +1296,22 @@ const styles = StyleSheet.create({
     borderWidth: 1.5,
     borderColor: "#FF6B6B",
     backgroundColor: "rgba(255, 107, 107, 0.10)",
+  },
+  examButton: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 8,
+    paddingVertical: 12,
+    borderRadius: BorderRadius.lg,
+    borderWidth: 1.5,
+    borderColor: "#7C4DFF",
+    backgroundColor: "rgba(124, 77, 255, 0.12)",
+  },
+  examButtonText: {
+    color: "#B3A6FF",
+    fontSize: 16,
+    fontFamily: "NotoSans_700Bold",
   },
   mistakeButtonText: {
     color: "#FF8A80",

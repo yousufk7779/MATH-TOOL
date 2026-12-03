@@ -107,7 +107,7 @@ const shuffle = <T>(arr: T[]): T[] => {
   return a;
 };
 
-interface ChapterMcq {
+export interface ChapterMcq {
   id?: string;
   question: string;
   options: string[];
@@ -154,6 +154,27 @@ export function generateLanguageQuiz(
   return generateChapterQuiz(subject, className, count);
 }
 
+/** English / Urdu (Class 7–10) and Social Science (Class 7–8) chapters of a class, in book order */
+export function languageChapters(className: string, subject: string): { id: string; name: string }[] {
+  return CHAPTER_LISTS[className]?.[subject] || [];
+}
+
+/** One chapter's MCQs: from the quiz banks (Class 7 English and Urdu, Class 8 English) or the chapter itself */
+export async function getChapterMcqs(chapterId: string): Promise<ChapterMcq[]> {
+  const quizOnly: ChapterMcq[] = chapterId.startsWith("c7-eng-")
+    ? c7EnglishQuizMcqs(chapterId)
+    : chapterId.startsWith("c7-urdu-")
+      ? c7UrduQuizMcqs(chapterId)
+      : c8EnglishQuizMcqs(chapterId);
+  if (quizOnly.length) return quizOnly;
+  try {
+    const content: any = await loadChapterContent(chapterId);
+    return Array.isArray(content?.mcqs) ? content.mcqs : [];
+  } catch {
+    return [];
+  }
+}
+
 /** Pass `chapterId` for a quiz of that chapter only */
 export async function generateChapterQuiz(
   subject: string,
@@ -168,23 +189,10 @@ export async function generateChapterQuiz(
   // load each chapter's MCQs once (offline content files, read in parallel)
   const pools = (
     await Promise.all(
-      shuffle(chapters).map(async (ch) => {
-        const quizOnly: ChapterMcq[] = ch.id.startsWith("c7-eng-")
-          ? c7EnglishQuizMcqs(ch.id)
-          : ch.id.startsWith("c7-urdu-")
-            ? c7UrduQuizMcqs(ch.id)
-            : c8EnglishQuizMcqs(ch.id);
-        if (quizOnly.length) return { ch, mcqs: shuffle<ChapterMcq>(quizOnly) };
-        try {
-          const content: any = await loadChapterContent(ch.id);
-          const mcqs: ChapterMcq[] = Array.isArray(content?.mcqs)
-            ? content.mcqs
-            : [];
-          return { ch, mcqs: shuffle(mcqs) };
-        } catch {
-          return { ch, mcqs: [] as ChapterMcq[] };
-        }
-      }),
+      shuffle(chapters).map(async (ch) => ({
+        ch,
+        mcqs: shuffle<ChapterMcq>(await getChapterMcqs(ch.id)),
+      })),
     )
   ).filter((p) => p.mcqs.length > 0);
 
