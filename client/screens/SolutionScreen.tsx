@@ -2426,7 +2426,7 @@ const MathWebView = memo(
           }
           .sol-step {
             font-size: 15px !important;
-            color: #E2E8F0 !important;
+            color: #FFFFFF !important;
             line-height: 2.35 !important;
           }
           .sol-step div {
@@ -2434,7 +2434,7 @@ const MathWebView = memo(
             margin-bottom: 6px !important;
           }
           .reason {
-            color: #94A3B8 !important;
+            color: #FFFFFF !important;
             font-size: 13.5px !important;
             font-style: italic !important;
             display: inline-block !important;
@@ -2458,6 +2458,29 @@ const MathWebView = memo(
             color: #FFFFFF !important;
             font-weight: 700 !important;
             font-size: 15px !important;
+          }
+          /* Answers in pure white, in every subject. The chapters' own styles tint answer text
+             (#E2E8F0, grey notes, or a pale shade of the chapter colour, also on the bold labels and
+             list numbers inside answers); "html body" outranks them. Labels only inside answers (.lb
+             is also used in some questions). Questions, section headings, table headers, the "Answer:"
+             heading, the green Final Answer and the strong highlight colours keep their colours. */
+          html body .sol-step,
+          html body .sol-step .why,
+          html body .sol-box .why,
+          html body .q-card .li,
+          html body .q-card .pr,
+          html body .sol-box .li > span:first-child,
+          html body .sol-box .lb,
+          html body .sol-box .lbl,
+          html body .sol-box .tt,
+          html body .sol-box .ar i,
+          html body .q-card .th .lb,
+          html body .q-card .pr .lb,
+          html body .q-card .li .lb,
+          html body .step b,
+          html body .reason,
+          html body .solution {
+            color: #FFFFFF !important;
           }
         </style>
         ${urduCss ? `<style>${urduCss}</style>` : ""}
