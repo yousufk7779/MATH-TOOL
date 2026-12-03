@@ -20,8 +20,8 @@ export interface TtsState {
   rate: number;
 }
 
-// default 0.9x: a little slower than the phone voice's normal speed, easier to follow
-export const TTS_RATES = [0.9, 1, 1.25, 0.75];
+// default 0.7x: slower than the phone voice's normal speed, easier for students to follow
+export const TTS_RATES = [0.7, 0.85, 1, 1.25];
 
 let state: TtsState = {
   cardKey: null,
@@ -244,7 +244,7 @@ export function stop() {
   finish();
 }
 
-/** 0.9x → 1x → 1.25x → 0.75x → 0.9x; the current sentence restarts at the new speed */
+/** 0.7x → 0.85x → 1x → 1.25x → 0.7x; the current sentence restarts at the new speed */
 export function cycleRate() {
   const next =
     TTS_RATES[(TTS_RATES.indexOf(state.rate) + 1) % TTS_RATES.length];
