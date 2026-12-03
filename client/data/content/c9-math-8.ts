@@ -20,28 +20,28 @@ export const c9Math8: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #FF8A65; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #FF8A65; padding-left: 15px; margin-top: 15px; background: rgba(255, 138, 101, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #FF5252; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #FF5252; padding-left: 15px; margin-top: 15px; background: rgba(255, 82, 82, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #FF8A65 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #FF8A65 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(255, 138, 101, 0.05) !important; border-left: 4px solid #FF8A65 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #FF8A65 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #FF8A65 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #FF8A65 !important; font-weight: 700; }
-        strong { color: #FF8A65 !important; font-weight: 600; }
+        .section-title { color: #FF5252 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #FF5252 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(255, 82, 82, 0.05) !important; border-left: 4px solid #FF5252 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #FF5252 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #FF5252 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #FF5252 !important; font-weight: 700; }
+        strong { color: #FF5252 !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #FF8A65; font-weight: 700; }
+        .ans-highlight { color: #FF5252; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(255, 138, 101, 0.05); color: #FF8A65; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(255, 82, 82, 0.05); color: #FF5252; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -75,28 +75,28 @@ export const c9Math8: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #FF8A65; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #FF8A65; padding-left: 15px; margin-top: 15px; background: rgba(255, 138, 101, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #FF5252; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #FF5252; padding-left: 15px; margin-top: 15px; background: rgba(255, 82, 82, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #FF8A65 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #FF8A65 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(255, 138, 101, 0.05) !important; border-left: 4px solid #FF8A65 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #FF8A65 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #FF8A65 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #FF8A65 !important; font-weight: 700; }
-        strong { color: #FF8A65 !important; font-weight: 600; }
+        .section-title { color: #FF5252 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #FF5252 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(255, 82, 82, 0.05) !important; border-left: 4px solid #FF5252 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #FF5252 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #FF5252 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #FF5252 !important; font-weight: 700; }
+        strong { color: #FF5252 !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #FF8A65; font-weight: 700; }
+        .ans-highlight { color: #FF5252; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(255, 138, 101, 0.05); color: #FF8A65; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(255, 82, 82, 0.05); color: #FF5252; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -104,7 +104,7 @@ export const c9Math8: ChapterContent = {
       </style>
 <div class="ch-content">
         <div class="question">1. Recall that two circles are congruent if they have the same radii. Prove that equal chords of congruent circles subtend equal angles at their centres.</div>
-        <svg class="ex-img" viewBox="0 0 290 155"><circle cx="70" cy="80" r="55" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="215" cy="80" r="55" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="70" cy="80" r="2.5" fill="#fff"/><circle cx="215" cy="80" r="2.5" fill="#fff"/><line x1="70" x2="22.37" y1="80" y2="107.5" stroke="#fff" stroke-width="1.5"/><line x1="70" x2="117.63" y1="80" y2="107.5" stroke="#fff" stroke-width="1.5"/><line x1="215" x2="163.32" y1="80" y2="98.81" stroke="#fff" stroke-width="1.5"/><line x1="215" x2="257.13" y1="80" y2="115.35" stroke="#fff" stroke-width="1.5"/><text x="65" y="73" fill="#fff" font-size="14">O</text><text x="209" y="73" fill="#fff" font-size="14">O′</text><text x="6.61" y="119" fill="#fff" font-size="14">A</text><text x="124.39" y="119" fill="#fff" font-size="14">B</text><text x="146.6" y="108.26" fill="#fff" font-size="14">C</text><text x="262.59" y="128.71" fill="#fff" font-size="14">D</text><line x1="22.37" x2="117.63" y1="107.5" y2="107.5" stroke="#FF8A65" stroke-width="2.5"/><line x1="163.32" x2="257.13" y1="98.81" y2="115.35" stroke="#FF8A65" stroke-width="2.5"/></svg>
+        <svg class="ex-img" viewBox="0 0 290 155"><circle cx="70" cy="80" r="55" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="215" cy="80" r="55" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="70" cy="80" r="2.5" fill="#fff"/><circle cx="215" cy="80" r="2.5" fill="#fff"/><line x1="70" x2="22.37" y1="80" y2="107.5" stroke="#fff" stroke-width="1.5"/><line x1="70" x2="117.63" y1="80" y2="107.5" stroke="#fff" stroke-width="1.5"/><line x1="215" x2="163.32" y1="80" y2="98.81" stroke="#fff" stroke-width="1.5"/><line x1="215" x2="257.13" y1="80" y2="115.35" stroke="#fff" stroke-width="1.5"/><text x="65" y="73" fill="#fff" font-size="14">O</text><text x="209" y="73" fill="#fff" font-size="14">O′</text><text x="6.61" y="119" fill="#fff" font-size="14">A</text><text x="124.39" y="119" fill="#fff" font-size="14">B</text><text x="146.6" y="108.26" fill="#fff" font-size="14">C</text><text x="262.59" y="128.71" fill="#fff" font-size="14">D</text><line x1="22.37" x2="117.63" y1="107.5" y2="107.5" stroke="#FF5252" stroke-width="2.5"/><line x1="163.32" x2="257.13" y1="98.81" y2="115.35" stroke="#FF5252" stroke-width="2.5"/></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let the congruent circles have centres O and O′, with equal chords AB and CD.<br/>
@@ -118,7 +118,7 @@ export const c9Math8: ChapterContent = {
         </div>
 
         <div class="question">2. Prove that if chords of congruent circles subtend equal angles at their centres, then the chords are equal.</div>
-        <svg class="ex-img" viewBox="0 0 290 155"><circle cx="70" cy="80" r="55" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="215" cy="80" r="55" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="70" cy="80" r="2.5" fill="#fff"/><circle cx="215" cy="80" r="2.5" fill="#fff"/><line x1="70" x2="22.37" y1="80" y2="107.5" stroke="#fff" stroke-width="1.5"/><line x1="70" x2="117.63" y1="80" y2="107.5" stroke="#fff" stroke-width="1.5"/><line x1="215" x2="163.32" y1="80" y2="98.81" stroke="#fff" stroke-width="1.5"/><line x1="215" x2="257.13" y1="80" y2="115.35" stroke="#fff" stroke-width="1.5"/><text x="65" y="73" fill="#fff" font-size="14">O</text><text x="209" y="73" fill="#fff" font-size="14">O′</text><text x="6.61" y="119" fill="#fff" font-size="14">A</text><text x="124.39" y="119" fill="#fff" font-size="14">B</text><text x="146.6" y="108.26" fill="#fff" font-size="14">C</text><text x="262.59" y="128.71" fill="#fff" font-size="14">D</text><line x1="22.37" x2="117.63" y1="107.5" y2="107.5" stroke="#fff" stroke-width="2.5"/><line x1="163.32" x2="257.13" y1="98.81" y2="115.35" stroke="#fff" stroke-width="2.5"/><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M57.88 87a14 14 0 0 0 24.24 0"/><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M201.84 84.79A14 14 0 0 0 225.72 89"/></svg>
+        <svg class="ex-img" viewBox="0 0 290 155"><circle cx="70" cy="80" r="55" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="215" cy="80" r="55" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="70" cy="80" r="2.5" fill="#fff"/><circle cx="215" cy="80" r="2.5" fill="#fff"/><line x1="70" x2="22.37" y1="80" y2="107.5" stroke="#fff" stroke-width="1.5"/><line x1="70" x2="117.63" y1="80" y2="107.5" stroke="#fff" stroke-width="1.5"/><line x1="215" x2="163.32" y1="80" y2="98.81" stroke="#fff" stroke-width="1.5"/><line x1="215" x2="257.13" y1="80" y2="115.35" stroke="#fff" stroke-width="1.5"/><text x="65" y="73" fill="#fff" font-size="14">O</text><text x="209" y="73" fill="#fff" font-size="14">O′</text><text x="6.61" y="119" fill="#fff" font-size="14">A</text><text x="124.39" y="119" fill="#fff" font-size="14">B</text><text x="146.6" y="108.26" fill="#fff" font-size="14">C</text><text x="262.59" y="128.71" fill="#fff" font-size="14">D</text><line x1="22.37" x2="117.63" y1="107.5" y2="107.5" stroke="#fff" stroke-width="2.5"/><line x1="163.32" x2="257.13" y1="98.81" y2="115.35" stroke="#fff" stroke-width="2.5"/><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M57.88 87a14 14 0 0 0 24.24 0"/><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M201.84 84.79A14 14 0 0 0 225.72 89"/></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let the congruent circles have centres O and O′, with ∠AOB = ∠CO′D.<br/>
@@ -140,28 +140,28 @@ export const c9Math8: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #FF8A65; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #FF8A65; padding-left: 15px; margin-top: 15px; background: rgba(255, 138, 101, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #FF5252; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #FF5252; padding-left: 15px; margin-top: 15px; background: rgba(255, 82, 82, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #FF8A65 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #FF8A65 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(255, 138, 101, 0.05) !important; border-left: 4px solid #FF8A65 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #FF8A65 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #FF8A65 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #FF8A65 !important; font-weight: 700; }
-        strong { color: #FF8A65 !important; font-weight: 600; }
+        .section-title { color: #FF5252 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #FF5252 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(255, 82, 82, 0.05) !important; border-left: 4px solid #FF5252 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #FF5252 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #FF5252 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #FF5252 !important; font-weight: 700; }
+        strong { color: #FF5252 !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #FF8A65; font-weight: 700; }
+        .ans-highlight { color: #FF5252; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(255, 138, 101, 0.05); color: #FF8A65; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(255, 82, 82, 0.05); color: #FF5252; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -169,7 +169,7 @@ export const c9Math8: ChapterContent = {
       </style>
 <div class="ch-content">
         <div class="question">1. Two circles of radii 5 cm and 3 cm intersect at two points and the distance between their centres is 4 cm. Find the length of the common chord.</div>
-        <svg class="ex-img" viewBox="0 0 270 250"><circle cx="110" cy="125" r="100" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="190" cy="125" r="60" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="110" x2="190" y1="125" y2="125" stroke="#fff" stroke-width="2.5"/><line x1="110" x2="190" y1="125" y2="65" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="190" x2="190" y1="65" y2="185" stroke="#FF8A65" stroke-width="2.5"/><path fill="none" stroke="#fff" d="M183 125v-7h7"/><circle cx="110" cy="125" r="2.5" fill="#fff"/><circle cx="190" cy="125" r="2.5" fill="#fff"/><text x="104" y="142" fill="#fff" font-size="14">O</text><text x="172" y="142" fill="#fff" font-size="14">O′</text><text x="186" y="58" fill="#FF8A65" font-size="14">P</text><text x="186" y="203" fill="#FF8A65" font-size="14">Q</text><text x="110" y="89" fill="#FF8A65" font-size="11">5 cm</text><text x="198" y="99" fill="#FF8A65" font-size="11">3 cm</text><text x="138" y="140" fill="#FF8A65" font-size="11">4 cm</text></svg>
+        <svg class="ex-img" viewBox="0 0 270 250"><circle cx="110" cy="125" r="100" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="190" cy="125" r="60" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="110" x2="190" y1="125" y2="125" stroke="#fff" stroke-width="2.5"/><line x1="110" x2="190" y1="125" y2="65" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="190" x2="190" y1="65" y2="185" stroke="#FF5252" stroke-width="2.5"/><path fill="none" stroke="#fff" d="M183 125v-7h7"/><circle cx="110" cy="125" r="2.5" fill="#fff"/><circle cx="190" cy="125" r="2.5" fill="#fff"/><text x="104" y="142" fill="#fff" font-size="14">O</text><text x="172" y="142" fill="#fff" font-size="14">O′</text><text x="186" y="58" fill="#FF5252" font-size="14">P</text><text x="186" y="203" fill="#FF5252" font-size="14">Q</text><text x="110" y="89" fill="#FF5252" font-size="11">5 cm</text><text x="198" y="99" fill="#FF5252" font-size="11">3 cm</text><text x="138" y="140" fill="#FF5252" font-size="11">4 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let O (radius 5 cm) and O′ (radius 3 cm) be the centres, OO′ = 4 cm, and PQ the common chord.<br/>
@@ -185,7 +185,7 @@ export const c9Math8: ChapterContent = {
         </div>
 
         <div class="question">2. If two equal chords of a circle intersect within the circle, prove that the segments of one chord are equal to corresponding segments of the other chord.</div>
-        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="56.58" x2="201.81" y1="178.59" y2="145.06" stroke="#fff" stroke-width="2.5"/><line x1="151.48" x2="169.65" y1="43.04" y2="190.99" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="129.19" y1="122" y2="161.83" stroke="#FF8A65" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="160.57" y1="122" y2="117.02" stroke="#FF8A65" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="165.05" y1="122" y2="153.55" stroke="#FF8A65" stroke-width="2"/><path fill="none" stroke="#fff" d="m127.84 155.98 5.85-1.35 1.35 5.85"/><path fill="none" stroke="#fff" d="m154.61 117.75.74 5.96 5.95-.73"/><circle cx="120" cy="122" r="2.5" fill="#fff"/><text x="114" y="116" fill="#fff" font-size="14">O</text><text x="42.38" y="192.25" fill="#fff" font-size="14">A</text><text x="209.82" y="153.59" fill="#fff" font-size="14">B</text><text x="151.79" y="35.96" fill="#fff" font-size="14">C</text><text x="172.74" y="206.54" fill="#fff" font-size="14">D</text><text x="172.02" y="166.58" fill="#FF8A65" font-size="14">E</text><text x="127.84" y="180.47" fill="#FF8A65" font-size="14">M</text><text x="169.97" y="120.31" fill="#FF8A65" font-size="14">N</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="56.58" x2="201.81" y1="178.59" y2="145.06" stroke="#fff" stroke-width="2.5"/><line x1="151.48" x2="169.65" y1="43.04" y2="190.99" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="129.19" y1="122" y2="161.83" stroke="#FF5252" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="160.57" y1="122" y2="117.02" stroke="#FF5252" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="165.05" y1="122" y2="153.55" stroke="#FF5252" stroke-width="2"/><path fill="none" stroke="#fff" d="m127.84 155.98 5.85-1.35 1.35 5.85"/><path fill="none" stroke="#fff" d="m154.61 117.75.74 5.96 5.95-.73"/><circle cx="120" cy="122" r="2.5" fill="#fff"/><text x="114" y="116" fill="#fff" font-size="14">O</text><text x="42.38" y="192.25" fill="#fff" font-size="14">A</text><text x="209.82" y="153.59" fill="#fff" font-size="14">B</text><text x="151.79" y="35.96" fill="#fff" font-size="14">C</text><text x="172.74" y="206.54" fill="#fff" font-size="14">D</text><text x="172.02" y="166.58" fill="#FF5252" font-size="14">E</text><text x="127.84" y="180.47" fill="#FF5252" font-size="14">M</text><text x="169.97" y="120.31" fill="#FF5252" font-size="14">N</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let equal chords AB and CD meet at E. Draw OM ⊥ AB, ON ⊥ CD and join OE.<br/>
@@ -203,7 +203,7 @@ export const c9Math8: ChapterContent = {
         </div>
 
         <div class="question">3. If two equal chords of a circle intersect within the circle, prove that the line joining the point of intersection to the centre makes equal angles with the chords.</div>
-        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="56.58" x2="201.81" y1="178.59" y2="145.06" stroke="#fff" stroke-width="2.5"/><line x1="151.48" x2="169.65" y1="43.04" y2="190.99" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="129.19" y1="122" y2="161.83" stroke="#FF8A65" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="160.57" y1="122" y2="117.02" stroke="#FF8A65" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="165.05" y1="122" y2="153.55" stroke="#FF8A65" stroke-width="2"/><path fill="none" stroke="#fff" d="m127.84 155.98 5.85-1.35 1.35 5.85"/><path fill="none" stroke="#fff" d="m154.61 117.75.74 5.96 5.95-.73"/><circle cx="120" cy="122" r="2.5" fill="#fff"/><text x="114" y="116" fill="#fff" font-size="14">O</text><text x="42.38" y="192.25" fill="#fff" font-size="14">A</text><text x="209.82" y="153.59" fill="#fff" font-size="14">B</text><text x="151.79" y="35.96" fill="#fff" font-size="14">C</text><text x="172.74" y="206.54" fill="#fff" font-size="14">D</text><text x="172.02" y="166.58" fill="#FF8A65" font-size="14">E</text><text x="127.84" y="180.47" fill="#FF8A65" font-size="14">M</text><text x="169.97" y="120.31" fill="#FF8A65" font-size="14">N</text><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M152.76 144.95a15 15 0 0 0-2.33 11.97"/><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M149.49 142.65a19 19 0 0 1 13.25-7.96"/></svg>
+        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="56.58" x2="201.81" y1="178.59" y2="145.06" stroke="#fff" stroke-width="2.5"/><line x1="151.48" x2="169.65" y1="43.04" y2="190.99" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="129.19" y1="122" y2="161.83" stroke="#FF5252" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="160.57" y1="122" y2="117.02" stroke="#FF5252" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="165.05" y1="122" y2="153.55" stroke="#FF5252" stroke-width="2"/><path fill="none" stroke="#fff" d="m127.84 155.98 5.85-1.35 1.35 5.85"/><path fill="none" stroke="#fff" d="m154.61 117.75.74 5.96 5.95-.73"/><circle cx="120" cy="122" r="2.5" fill="#fff"/><text x="114" y="116" fill="#fff" font-size="14">O</text><text x="42.38" y="192.25" fill="#fff" font-size="14">A</text><text x="209.82" y="153.59" fill="#fff" font-size="14">B</text><text x="151.79" y="35.96" fill="#fff" font-size="14">C</text><text x="172.74" y="206.54" fill="#fff" font-size="14">D</text><text x="172.02" y="166.58" fill="#FF5252" font-size="14">E</text><text x="127.84" y="180.47" fill="#FF5252" font-size="14">M</text><text x="169.97" y="120.31" fill="#FF5252" font-size="14">N</text><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M152.76 144.95a15 15 0 0 0-2.33 11.97"/><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M149.49 142.65a19 19 0 0 1 13.25-7.96"/></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let equal chords AB and CD meet at E. Draw OM ⊥ AB, ON ⊥ CD and join OE.<br/>
@@ -218,7 +218,7 @@ export const c9Math8: ChapterContent = {
         </div>
 
         <div class="question">4. If a line intersects two concentric circles (circles with the same centre) with centre O at A, B, C and D, prove that AB = CD (see Fig. 8.12).</div>
-        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="120" r="90" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="120" cy="120" r="55" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="33.61" x2="226.91" y1="183.37" y2="113.01" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="130.26" y1="120" y2="148.19" stroke="#FF8A65" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="m128.21 142.55 5.64-2.05 2.05 5.64"/><circle cx="120" cy="120" r="2.5" fill="#fff"/><circle cx="50.52" cy="177.21" r="2.5" fill="#FF8A65"/><circle cx="86.94" cy="163.96" r="2.5" fill="#FF8A65"/><circle cx="173.58" cy="132.42" r="2.5" fill="#FF8A65"/><circle cx="210" cy="119.17" r="2.5" fill="#FF8A65"/><text x="115" y="113" fill="#fff" font-size="14">O</text><text x="44.52" y="195.21" fill="#fff" font-size="14">A</text><text x="84.94" y="181.96" fill="#fff" font-size="14">B</text><text x="176.58" y="148.42" fill="#fff" font-size="14">C</text><text x="214" y="135.17" fill="#fff" font-size="14">D</text><text x="127.26" y="166.19" fill="#FF8A65" font-size="14">M</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="120" r="90" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="120" cy="120" r="55" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="33.61" x2="226.91" y1="183.37" y2="113.01" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="130.26" y1="120" y2="148.19" stroke="#FF5252" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="m128.21 142.55 5.64-2.05 2.05 5.64"/><circle cx="120" cy="120" r="2.5" fill="#fff"/><circle cx="50.52" cy="177.21" r="2.5" fill="#FF5252"/><circle cx="86.94" cy="163.96" r="2.5" fill="#FF5252"/><circle cx="173.58" cy="132.42" r="2.5" fill="#FF5252"/><circle cx="210" cy="119.17" r="2.5" fill="#FF5252"/><text x="115" y="113" fill="#fff" font-size="14">O</text><text x="44.52" y="195.21" fill="#fff" font-size="14">A</text><text x="84.94" y="181.96" fill="#fff" font-size="14">B</text><text x="176.58" y="148.42" fill="#fff" font-size="14">C</text><text x="214" y="135.17" fill="#fff" font-size="14">D</text><text x="127.26" y="166.19" fill="#FF5252" font-size="14">M</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Draw OM ⊥ AD.<br/>
@@ -230,7 +230,7 @@ export const c9Math8: ChapterContent = {
         </div>
 
         <div class="question">5. Three girls Reshma, Salma and Mandip are playing a game by standing on a circle of radius 5m drawn in a park. Reshma throws a ball to Salma, Salma to Mandip, Mandip to Reshma. If the distance between Reshma and Salma and between Salma and Mandip is 6m each, what is the distance between Reshma and Mandip?</div>
-        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="90" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="33.6" x2="120" y1="96.8" y2="32" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="206.4" y1="32" y2="96.8" stroke="#fff" stroke-width="2.5"/><line x1="33.6" x2="206.4" y1="96.8" y2="96.8" stroke="#FF8A65" stroke-width="2.5"/><line x1="120" x2="120" y1="32" y2="96.8" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="33.6" y1="122" y2="96.8" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M120 90.8h6v6"/><circle cx="120" cy="122" r="2.5" fill="#fff"/><text x="16.62" y="98.16" fill="#fff" font-size="14">R</text><text x="115.5" y="24" fill="#fff" font-size="14">S</text><text x="214.38" y="98.16" fill="#fff" font-size="14">M</text><text x="125" y="126" fill="#fff" font-size="14">O</text><text x="116" y="113.8" fill="#FF8A65" font-size="14">P</text><text x="49.8" y="54.4" fill="#FF8A65" font-size="11">6 m</text><text x="173.2" y="52.4" fill="#FF8A65" font-size="11">6 m</text><text x="66.8" y="125.4" fill="#FF8A65" font-size="11">5 m</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="90" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="33.6" x2="120" y1="96.8" y2="32" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="206.4" y1="32" y2="96.8" stroke="#fff" stroke-width="2.5"/><line x1="33.6" x2="206.4" y1="96.8" y2="96.8" stroke="#FF5252" stroke-width="2.5"/><line x1="120" x2="120" y1="32" y2="96.8" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="33.6" y1="122" y2="96.8" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M120 90.8h6v6"/><circle cx="120" cy="122" r="2.5" fill="#fff"/><text x="16.62" y="98.16" fill="#fff" font-size="14">R</text><text x="115.5" y="24" fill="#fff" font-size="14">S</text><text x="214.38" y="98.16" fill="#fff" font-size="14">M</text><text x="125" y="126" fill="#fff" font-size="14">O</text><text x="116" y="113.8" fill="#FF5252" font-size="14">P</text><text x="49.8" y="54.4" fill="#FF5252" font-size="11">6 m</text><text x="173.2" y="52.4" fill="#FF5252" font-size="11">6 m</text><text x="66.8" y="125.4" fill="#FF5252" font-size="11">5 m</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let R, S, M be Reshma, Salma and Mandip, and O the centre.<br/>
@@ -247,7 +247,7 @@ export const c9Math8: ChapterContent = {
         </div>
 
         <div class="question">6. A circular park of radius 20m is situated in a colony. Three boys Ankur, Syed and David are sitting at equal distance on its boundary each having a toy telephone in his hands to talk each other. Find the length of the string of each phone.</div>
-        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="90" fill="none" stroke="#fff" stroke-width="2.5"/><path fill="none" stroke="#FF8A65" stroke-width="2.5" d="M120 32 42.06 167h155.88Z"/><line x1="120" x2="120" y1="32" y2="167" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="42.06" y1="122" y2="167" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M120 161h6v6"/><circle cx="120" cy="122" r="2.5" fill="#fff"/><text x="115.5" y="24" fill="#fff" font-size="14">A</text><text x="26.3" y="178.5" fill="#fff" font-size="14">S</text><text x="204.7" y="178.5" fill="#fff" font-size="14">D</text><text x="125" y="126" fill="#fff" font-size="14">O</text><text x="116" y="184" fill="#fff" font-size="14">P</text><text x="77.03" y="160.5" fill="#FF8A65" font-size="11">20 m</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="90" fill="none" stroke="#fff" stroke-width="2.5"/><path fill="none" stroke="#FF5252" stroke-width="2.5" d="M120 32 42.06 167h155.88Z"/><line x1="120" x2="120" y1="32" y2="167" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="42.06" y1="122" y2="167" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M120 161h6v6"/><circle cx="120" cy="122" r="2.5" fill="#fff"/><text x="115.5" y="24" fill="#fff" font-size="14">A</text><text x="26.3" y="178.5" fill="#fff" font-size="14">S</text><text x="204.7" y="178.5" fill="#fff" font-size="14">D</text><text x="125" y="126" fill="#fff" font-size="14">O</text><text x="116" y="184" fill="#fff" font-size="14">P</text><text x="77.03" y="160.5" fill="#FF5252" font-size="11">20 m</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let A, S, D be Ankur, Syed and David, and O the centre: OA = 20 m.<br/>
@@ -271,28 +271,28 @@ export const c9Math8: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #FF8A65; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #FF8A65; padding-left: 15px; margin-top: 15px; background: rgba(255, 138, 101, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #FF5252; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #FF5252; padding-left: 15px; margin-top: 15px; background: rgba(255, 82, 82, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #FF8A65 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #FF8A65 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(255, 138, 101, 0.05) !important; border-left: 4px solid #FF8A65 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #FF8A65 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #FF8A65 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #FF8A65 !important; font-weight: 700; }
-        strong { color: #FF8A65 !important; font-weight: 600; }
+        .section-title { color: #FF5252 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #FF5252 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(255, 82, 82, 0.05) !important; border-left: 4px solid #FF5252 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #FF5252 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #FF5252 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #FF5252 !important; font-weight: 700; }
+        strong { color: #FF5252 !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #FF8A65; font-weight: 700; }
+        .ans-highlight { color: #FF5252; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(255, 138, 101, 0.05); color: #FF8A65; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(255, 82, 82, 0.05); color: #FF5252; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -300,7 +300,7 @@ export const c9Math8: ChapterContent = {
       </style>
 <div class="ch-content">
         <div class="question">1. In Fig. 8.23, A, B and C are three points on a circle with centre O such that ∠BOC = 30° and ∠AOB = 60°. If D is a point on the circle other than the arc ABC, find ∠ADC.</div>
-        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="46.39" y1="122" y2="79.5" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="120" y1="122" y2="37" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="162.5" y1="122" y2="48.39" stroke="#fff" stroke-width="2.5"/><line x1="134.76" x2="46.39" y1="205.71" y2="79.5" stroke="#FF8A65" stroke-width="2"/><line x1="134.76" x2="162.5" y1="205.71" y2="48.39" stroke="#FF8A65" stroke-width="2"/><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M106.14 114a16 16 0 0 1 13.86-8"/><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M120 100a22 22 0 0 1 11 2.95"/><circle cx="120" cy="122" r="2.5" fill="#fff"/><text x="30.63" y="78" fill="#fff" font-size="14">A</text><text x="115.5" y="29" fill="#fff" font-size="14">B</text><text x="164.5" y="42.13" fill="#fff" font-size="14">C</text><text x="132.52" y="223.51" fill="#fff" font-size="14">D</text><text x="116" y="140" fill="#fff" font-size="14">O</text><text x="94" y="98.29" fill="#FF8A65" font-size="11">60°</text><text x="121.91" y="81.57" fill="#FF8A65" font-size="11">30°</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="46.39" y1="122" y2="79.5" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="120" y1="122" y2="37" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="162.5" y1="122" y2="48.39" stroke="#fff" stroke-width="2.5"/><line x1="134.76" x2="46.39" y1="205.71" y2="79.5" stroke="#FF5252" stroke-width="2"/><line x1="134.76" x2="162.5" y1="205.71" y2="48.39" stroke="#FF5252" stroke-width="2"/><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M106.14 114a16 16 0 0 1 13.86-8"/><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M120 100a22 22 0 0 1 11 2.95"/><circle cx="120" cy="122" r="2.5" fill="#fff"/><text x="30.63" y="78" fill="#fff" font-size="14">A</text><text x="115.5" y="29" fill="#fff" font-size="14">B</text><text x="164.5" y="42.13" fill="#fff" font-size="14">C</text><text x="132.52" y="223.51" fill="#fff" font-size="14">D</text><text x="116" y="140" fill="#fff" font-size="14">O</text><text x="94" y="98.29" fill="#FF5252" font-size="11">60°</text><text x="121.91" y="81.57" fill="#FF5252" font-size="11">30°</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           ∠AOC = ∠AOB + ∠BOC = 60° + 30° = 90°<br/>
@@ -310,7 +310,7 @@ export const c9Math8: ChapterContent = {
         </div>
 
         <div class="question">2. A chord of a circle is equal to the radius of the circle. Find the angle subtended by the chord at a point on the minor arc and also at a point on the major arc.</div>
-        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="120" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="77.5" y1="120" y2="193.61" stroke="#fff" stroke-width="1.5"/><line x1="120" x2="162.5" y1="120" y2="193.61" stroke="#fff" stroke-width="1.5"/><line x1="77.5" x2="162.5" y1="193.61" y2="193.61" stroke="#FF8A65" stroke-width="2.5"/><line x1="120" x2="77.5" y1="35" y2="193.61" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="162.5" y1="35" y2="193.61" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="77.5" y1="205" y2="193.61" stroke="#fff" stroke-width="1.5"/><line x1="120" x2="162.5" y1="205" y2="193.61" stroke="#fff" stroke-width="1.5"/><circle cx="120" cy="120" r="2.5" fill="#fff"/><text x="66.5" y="209.87" fill="#fff" font-size="14">A</text><text x="164.5" y="209.87" fill="#fff" font-size="14">B</text><text x="115.5" y="27" fill="#fff" font-size="14">C</text><text x="115.5" y="223" fill="#fff" font-size="14">D</text><text x="115" y="113" fill="#fff" font-size="14">O</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="120" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="77.5" y1="120" y2="193.61" stroke="#fff" stroke-width="1.5"/><line x1="120" x2="162.5" y1="120" y2="193.61" stroke="#fff" stroke-width="1.5"/><line x1="77.5" x2="162.5" y1="193.61" y2="193.61" stroke="#FF5252" stroke-width="2.5"/><line x1="120" x2="77.5" y1="35" y2="193.61" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="162.5" y1="35" y2="193.61" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="77.5" y1="205" y2="193.61" stroke="#fff" stroke-width="1.5"/><line x1="120" x2="162.5" y1="205" y2="193.61" stroke="#fff" stroke-width="1.5"/><circle cx="120" cy="120" r="2.5" fill="#fff"/><text x="66.5" y="209.87" fill="#fff" font-size="14">A</text><text x="164.5" y="209.87" fill="#fff" font-size="14">B</text><text x="115.5" y="27" fill="#fff" font-size="14">C</text><text x="115.5" y="223" fill="#fff" font-size="14">D</text><text x="115" y="113" fill="#fff" font-size="14">O</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let chord AB = radius. Then OA = OB = AB, so ΔOAB is equilateral: ∠AOB = 60°<br/>
@@ -321,7 +321,7 @@ export const c9Math8: ChapterContent = {
         </div>
 
         <div class="question">3. In Fig. 8.24, ∠PQR = 100°, where P, Q and R are points on a circle with centre O. Find ∠OPR.</div>
-        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="124" r="90" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="31.37" x2="81.96" y1="108.37" y2="42.43" stroke="#fff" stroke-width="2.5"/><line x1="81.96" x2="208.63" y1="42.43" y2="108.37" stroke="#fff" stroke-width="2.5"/><line x1="31.37" x2="208.63" y1="108.37" y2="108.37" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="31.37" y1="124" y2="108.37" stroke="#FF8A65" stroke-width="2"/><line x1="120" x2="208.63" y1="124" y2="108.37" stroke="#FF8A65" stroke-width="2"/><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M72.22 55.12a16 16 0 0 0 23.93-5.3"/><circle cx="120" cy="124" r="2.5" fill="#fff"/><text x="14.07" y="111.11" fill="#fff" font-size="14">P</text><text x="71.97" y="35.65" fill="#fff" font-size="14">Q</text><text x="216.93" y="111.11" fill="#fff" font-size="14">R</text><text x="116" y="142" fill="#fff" font-size="14">O</text><text x="78.45" y="75.72" fill="#FF8A65" font-size="11">100°</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="124" r="90" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="31.37" x2="81.96" y1="108.37" y2="42.43" stroke="#fff" stroke-width="2.5"/><line x1="81.96" x2="208.63" y1="42.43" y2="108.37" stroke="#fff" stroke-width="2.5"/><line x1="31.37" x2="208.63" y1="108.37" y2="108.37" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="31.37" y1="124" y2="108.37" stroke="#FF5252" stroke-width="2"/><line x1="120" x2="208.63" y1="124" y2="108.37" stroke="#FF5252" stroke-width="2"/><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M72.22 55.12a16 16 0 0 0 23.93-5.3"/><circle cx="120" cy="124" r="2.5" fill="#fff"/><text x="14.07" y="111.11" fill="#fff" font-size="14">P</text><text x="71.97" y="35.65" fill="#fff" font-size="14">Q</text><text x="216.93" y="111.11" fill="#fff" font-size="14">R</text><text x="116" y="142" fill="#fff" font-size="14">O</text><text x="78.45" y="75.72" fill="#FF5252" font-size="11">100°</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Reflex ∠POR = 2∠PQR = 2 × 100° = 200° (Angle at the centre)<br/>
@@ -332,7 +332,7 @@ export const c9Math8: ChapterContent = {
         </div>
 
         <div class="question">4. In Fig. 8.25, ∠ABC = 69°, ∠ACB = 31°, find ∠BDC.</div>
-        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="36.29" x2="203.71" y1="136.76" y2="136.76" stroke="#fff" stroke-width="2.5"/><line x1="67.67" x2="36.29" y1="55.02" y2="136.76" stroke="#fff" stroke-width="2.5"/><line x1="67.67" x2="203.71" y1="55.02" y2="136.76" stroke="#fff" stroke-width="2.5"/><line x1="142" x2="36.29" y1="39.9" y2="136.76" stroke="#FF8A65" stroke-width="2"/><line x1="142" x2="203.71" y1="39.9" y2="136.76" stroke="#FF8A65" stroke-width="2"/><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M42.02 121.82a16 16 0 0 1 10.27 14.94"/><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M184.85 125.43a22 22 0 0 0-3.14 11.33"/><text x="55.17" y="49.78" fill="#fff" font-size="14">A</text><text x="18.99" y="144.02" fill="#fff" font-size="14">B</text><text x="212.01" y="144.02" fill="#fff" font-size="14">C</text><text x="140.86" y="32.34" fill="#fff" font-size="14">D</text><text x="67.3" y="124.81" fill="#FF8A65" font-size="11">69°</text><text x="157.09" y="130.61" fill="#FF8A65" font-size="11">31°</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="36.29" x2="203.71" y1="136.76" y2="136.76" stroke="#fff" stroke-width="2.5"/><line x1="67.67" x2="36.29" y1="55.02" y2="136.76" stroke="#fff" stroke-width="2.5"/><line x1="67.67" x2="203.71" y1="55.02" y2="136.76" stroke="#fff" stroke-width="2.5"/><line x1="142" x2="36.29" y1="39.9" y2="136.76" stroke="#FF5252" stroke-width="2"/><line x1="142" x2="203.71" y1="39.9" y2="136.76" stroke="#FF5252" stroke-width="2"/><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M42.02 121.82a16 16 0 0 1 10.27 14.94"/><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M184.85 125.43a22 22 0 0 0-3.14 11.33"/><text x="55.17" y="49.78" fill="#fff" font-size="14">A</text><text x="18.99" y="144.02" fill="#fff" font-size="14">B</text><text x="212.01" y="144.02" fill="#fff" font-size="14">C</text><text x="140.86" y="32.34" fill="#fff" font-size="14">D</text><text x="67.3" y="124.81" fill="#FF5252" font-size="11">69°</text><text x="157.09" y="130.61" fill="#FF5252" font-size="11">31°</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABC: ∠BAC = 180° − 69° − 31° = 80°<br/>
@@ -341,7 +341,7 @@ export const c9Math8: ChapterContent = {
         </div>
 
         <div class="question">5. In Fig. 8.26, A, B, C and D are four points on a circle. AC and BD intersect at a point E such that ∠BEC = 130° and ∠ECD = 20°. Find ∠BAC.</div>
-        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="124" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="90.93" x2="40.13" y1="44.13" y2="94.93" stroke="#fff" stroke-width="2.5"/><line x1="40.13" x2="199.87" y1="94.93" y2="94.93" stroke="#fff" stroke-width="2.5"/><line x1="199.87" x2="149.07" y1="94.93" y2="44.13" stroke="#fff" stroke-width="2.5"/><line x1="90.93" x2="199.87" y1="44.13" y2="94.93" stroke="#FF8A65" stroke-width="2"/><line x1="40.13" x2="149.07" y1="94.93" y2="44.13" stroke="#FF8A65" stroke-width="2"/><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M111.84 61.49a9 9 0 0 0 16.32 0"/><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M176.31 83.94a26 26 0 0 1 5.18-7.39"/><text x="81.98" y="36.91" fill="#fff" font-size="14">A</text><text x="23.41" y="95.48" fill="#fff" font-size="14">B</text><text x="207.59" y="95.48" fill="#fff" font-size="14">C</text><text x="149.02" y="36.91" fill="#fff" font-size="14">D</text><text x="116" y="51.69" fill="#FF8A65" font-size="14">E</text><text x="110" y="85.69" fill="#FF8A65" font-size="11">130°</text><text x="142.36" y="65.66" fill="#FF8A65" font-size="11">20°</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="124" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="90.93" x2="40.13" y1="44.13" y2="94.93" stroke="#fff" stroke-width="2.5"/><line x1="40.13" x2="199.87" y1="94.93" y2="94.93" stroke="#fff" stroke-width="2.5"/><line x1="199.87" x2="149.07" y1="94.93" y2="44.13" stroke="#fff" stroke-width="2.5"/><line x1="90.93" x2="199.87" y1="44.13" y2="94.93" stroke="#FF5252" stroke-width="2"/><line x1="40.13" x2="149.07" y1="94.93" y2="44.13" stroke="#FF5252" stroke-width="2"/><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M111.84 61.49a9 9 0 0 0 16.32 0"/><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M176.31 83.94a26 26 0 0 1 5.18-7.39"/><text x="81.98" y="36.91" fill="#fff" font-size="14">A</text><text x="23.41" y="95.48" fill="#fff" font-size="14">B</text><text x="207.59" y="95.48" fill="#fff" font-size="14">C</text><text x="149.02" y="36.91" fill="#fff" font-size="14">D</text><text x="116" y="51.69" fill="#FF5252" font-size="14">E</text><text x="110" y="85.69" fill="#FF5252" font-size="11">130°</text><text x="142.36" y="65.66" fill="#FF5252" font-size="11">20°</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           ∠CED = 180° − ∠BEC = 180° − 130° = 50° (Linear pair)<br/>
@@ -351,7 +351,7 @@ export const c9Math8: ChapterContent = {
         </div>
 
         <div class="question">6. ABCD is a cyclic quadrilateral whose diagonals intersect at a point E. If ∠DBC = 70°, ∠BAC is 30°, find ∠BCD. Further, if AB = BC, find ∠ECD.</div>
-        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><path fill="none" stroke="#fff" stroke-width="2.5" d="m37.9 100 22 82.1 82.1 22 13.92-159.14Z"/><line x1="37.9" x2="142" y1="100" y2="204.1" stroke="#FF8A65" stroke-width="2"/><line x1="59.9" x2="155.92" y1="182.1" y2="44.96" stroke="#FF8A65" stroke-width="2"/><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M72.52 164.08a22 22 0 0 1 8.63 23.71"/><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M44.11 123.18a24 24 0 0 0 10.76-6.21"/><text x="20.84" y="101.64" fill="#fff" font-size="14">A</text><text x="46.21" y="196.29" fill="#fff" font-size="14">B</text><text x="140.86" y="221.66" fill="#fff" font-size="14">C</text><text x="156.91" y="38.18" fill="#fff" font-size="14">D</text><text x="91.65" y="151.75" fill="#FF8A65" font-size="14">E</text><text x="83.73" y="173.79" fill="#FF8A65" font-size="11">70°</text><text x="47.9" y="138.64" fill="#FF8A65" font-size="11">30°</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><path fill="none" stroke="#fff" stroke-width="2.5" d="m37.9 100 22 82.1 82.1 22 13.92-159.14Z"/><line x1="37.9" x2="142" y1="100" y2="204.1" stroke="#FF5252" stroke-width="2"/><line x1="59.9" x2="155.92" y1="182.1" y2="44.96" stroke="#FF5252" stroke-width="2"/><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M72.52 164.08a22 22 0 0 1 8.63 23.71"/><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M44.11 123.18a24 24 0 0 0 10.76-6.21"/><text x="20.84" y="101.64" fill="#fff" font-size="14">A</text><text x="46.21" y="196.29" fill="#fff" font-size="14">B</text><text x="140.86" y="221.66" fill="#fff" font-size="14">C</text><text x="156.91" y="38.18" fill="#fff" font-size="14">D</text><text x="91.65" y="151.75" fill="#FF5252" font-size="14">E</text><text x="83.73" y="173.79" fill="#FF5252" font-size="11">70°</text><text x="47.9" y="138.64" fill="#FF5252" font-size="11">30°</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           ∠BDC = ∠BAC = 30° (Angles in the same segment)<br/>
@@ -362,7 +362,7 @@ export const c9Math8: ChapterContent = {
         </div>
 
         <div class="question">7. If diagonals of a cyclic quadrilateral are diameters of the circle through the vertices of the quadrilateral, prove that it is a rectangle.</div>
-        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><path fill="none" stroke="#fff" stroke-width="2.5" d="M46.39 79.5v85h147.22v-85Z"/><line x1="46.39" x2="193.61" y1="79.5" y2="164.5" stroke="#FF8A65" stroke-width="2"/><line x1="46.39" x2="193.61" y1="164.5" y2="79.5" stroke="#FF8A65" stroke-width="2"/><path fill="none" stroke="#fff" d="M54.39 79.5v8h-8"/><path fill="none" stroke="#fff" d="M46.39 156.5h8v8"/><path fill="none" stroke="#fff" d="M185.61 164.5v-8h8"/><path fill="none" stroke="#fff" d="M193.61 87.5h-8v-8"/><circle cx="120" cy="122" r="2.5" fill="#fff"/><text x="30.63" y="78" fill="#fff" font-size="14">A</text><text x="30.63" y="176" fill="#fff" font-size="14">B</text><text x="200.37" y="176" fill="#fff" font-size="14">C</text><text x="200.37" y="78" fill="#fff" font-size="14">D</text><text x="115" y="114" fill="#fff" font-size="14">O</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="122" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><path fill="none" stroke="#fff" stroke-width="2.5" d="M46.39 79.5v85h147.22v-85Z"/><line x1="46.39" x2="193.61" y1="79.5" y2="164.5" stroke="#FF5252" stroke-width="2"/><line x1="46.39" x2="193.61" y1="164.5" y2="79.5" stroke="#FF5252" stroke-width="2"/><path fill="none" stroke="#fff" d="M54.39 79.5v8h-8"/><path fill="none" stroke="#fff" d="M46.39 156.5h8v8"/><path fill="none" stroke="#fff" d="M185.61 164.5v-8h8"/><path fill="none" stroke="#fff" d="M193.61 87.5h-8v-8"/><circle cx="120" cy="122" r="2.5" fill="#fff"/><text x="30.63" y="78" fill="#fff" font-size="14">A</text><text x="30.63" y="176" fill="#fff" font-size="14">B</text><text x="200.37" y="176" fill="#fff" font-size="14">C</text><text x="200.37" y="78" fill="#fff" font-size="14">D</text><text x="115" y="114" fill="#fff" font-size="14">O</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let ABCD be cyclic with diagonals AC and BD as diameters.<br/>
@@ -373,7 +373,7 @@ export const c9Math8: ChapterContent = {
         </div>
 
         <div class="question">8. If the non-parallel sides of a trapezium are equal, prove that it is cyclic.</div>
-        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="120" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><path fill="none" stroke="#FF8A65" stroke-width="2.5" d="M40.13 149.07h159.74l-25.23-94.18H65.36Z"/><line x1="65.36" x2="65.36" y1="54.89" y2="149.07" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="174.64" x2="174.64" y1="54.89" y2="149.07" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M59.36 149.07v-6h6"/><path fill="none" stroke="#fff" d="M180.64 149.07v-6h-6"/><text x="23.41" y="158.52" fill="#fff" font-size="14">A</text><text x="207.59" y="158.52" fill="#fff" font-size="14">B</text><text x="178.5" y="49.93" fill="#fff" font-size="14">C</text><text x="52.5" y="49.93" fill="#fff" font-size="14">D</text><text x="60.36" y="165.07" fill="#fff" font-size="14">M</text><text x="169.64" y="165.07" fill="#fff" font-size="14">N</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 245"><circle cx="120" cy="120" r="85" fill="none" stroke="#fff" stroke-width="2.5"/><path fill="none" stroke="#FF5252" stroke-width="2.5" d="M40.13 149.07h159.74l-25.23-94.18H65.36Z"/><line x1="65.36" x2="65.36" y1="54.89" y2="149.07" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="174.64" x2="174.64" y1="54.89" y2="149.07" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M59.36 149.07v-6h6"/><path fill="none" stroke="#fff" d="M180.64 149.07v-6h-6"/><text x="23.41" y="158.52" fill="#fff" font-size="14">A</text><text x="207.59" y="158.52" fill="#fff" font-size="14">B</text><text x="178.5" y="49.93" fill="#fff" font-size="14">C</text><text x="52.5" y="49.93" fill="#fff" font-size="14">D</text><text x="60.36" y="165.07" fill="#fff" font-size="14">M</text><text x="169.64" y="165.07" fill="#fff" font-size="14">N</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let ABCD be a trapezium with AB ∥ DC and AD = BC.<br/>
@@ -391,7 +391,7 @@ export const c9Math8: ChapterContent = {
         </div>
 
         <div class="question">9. Two circles intersect at two points B and C. Through B, two line segments ABD and PBQ are drawn to intersect the circles at A, D and P, Q respectively (see Fig. 8.27). Prove that ∠ACP = ∠QCD.</div>
-        <svg class="ex-img" viewBox="0 0 275 190"><circle cx="98" cy="108" r="70" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="198" cy="108" r="55" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="28.46" x2="206.63" y1="116.04" y2="53.68" stroke="#fff" stroke-width="2.5"/><line x1="105.16" x2="249.17" y1="38.36" y2="128.16" stroke="#fff" stroke-width="2.5"/><line x1="157.38" x2="28.46" y1="145.08" y2="116.04" stroke="#FF8A65" stroke-width="2"/><line x1="157.38" x2="105.16" y1="145.08" y2="38.36" stroke="#FF8A65" stroke-width="2"/><line x1="157.38" x2="249.17" y1="145.08" y2="128.16" stroke="#FF8A65" stroke-width="2"/><line x1="157.38" x2="206.63" y1="145.08" y2="53.68" stroke="#FF8A65" stroke-width="2"/><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M137.87 140.69a20 20 0 0 1 10.72-13.57"/><path fill="none" stroke="#FF8A65" stroke-width="1.5" d="M177.05 141.45a20 20 0 0 0-10.18-13.98"/><text x="11.05" y="122.53" fill="#fff" font-size="14">A</text><text x="101.99" y="30.43" fill="#fff" font-size="14">P</text><text x="204.17" y="45.84" fill="#fff" font-size="14">D</text><text x="256.77" y="137.93" fill="#fff" font-size="14">Q</text><text x="153.38" y="61.92" fill="#fff" font-size="14">B</text><text x="153.38" y="164.08" fill="#fff" font-size="14">C</text></svg>
+        <svg class="ex-img" viewBox="0 0 275 190"><circle cx="98" cy="108" r="70" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="198" cy="108" r="55" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="28.46" x2="206.63" y1="116.04" y2="53.68" stroke="#fff" stroke-width="2.5"/><line x1="105.16" x2="249.17" y1="38.36" y2="128.16" stroke="#fff" stroke-width="2.5"/><line x1="157.38" x2="28.46" y1="145.08" y2="116.04" stroke="#FF5252" stroke-width="2"/><line x1="157.38" x2="105.16" y1="145.08" y2="38.36" stroke="#FF5252" stroke-width="2"/><line x1="157.38" x2="249.17" y1="145.08" y2="128.16" stroke="#FF5252" stroke-width="2"/><line x1="157.38" x2="206.63" y1="145.08" y2="53.68" stroke="#FF5252" stroke-width="2"/><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M137.87 140.69a20 20 0 0 1 10.72-13.57"/><path fill="none" stroke="#FF5252" stroke-width="1.5" d="M177.05 141.45a20 20 0 0 0-10.18-13.98"/><text x="11.05" y="122.53" fill="#fff" font-size="14">A</text><text x="101.99" y="30.43" fill="#fff" font-size="14">P</text><text x="204.17" y="45.84" fill="#fff" font-size="14">D</text><text x="256.77" y="137.93" fill="#fff" font-size="14">Q</text><text x="153.38" y="61.92" fill="#fff" font-size="14">B</text><text x="153.38" y="164.08" fill="#fff" font-size="14">C</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           ∠ACP = ∠ABP (Angles in the same segment, first circle) ...(1)<br/>

@@ -127,28 +127,28 @@ export const c9Math1: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #FFB74D; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #FFB74D; padding-left: 15px; margin-top: 15px; background: rgba(255, 183, 77, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #FF3EA5; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #FF3EA5; padding-left: 15px; margin-top: 15px; background: rgba(255, 62, 165, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #FFB74D !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #FFB74D !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(255, 183, 77, 0.05) !important; border-left: 4px solid #FFB74D !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #FFB74D !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #FFB74D !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #FFB74D !important; font-weight: 700; }
-        strong { color: #FFB74D !important; font-weight: 600; }
+        .section-title { color: #FF3EA5 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #FF3EA5 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(255, 62, 165, 0.05) !important; border-left: 4px solid #FF3EA5 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #FF3EA5 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #FF3EA5 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #FF3EA5 !important; font-weight: 700; }
+        strong { color: #FF3EA5 !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #FFB74D; font-weight: 700; }
+        .ans-highlight { color: #FF3EA5; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(255, 183, 77, 0.05); color: #FFB74D; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(255, 62, 165, 0.05); color: #FF3EA5; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -218,28 +218,28 @@ export const c9Math1: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #FFB74D; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #FFB74D; padding-left: 15px; margin-top: 15px; background: rgba(255, 183, 77, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #FF3EA5; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #FF3EA5; padding-left: 15px; margin-top: 15px; background: rgba(255, 62, 165, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #FFB74D !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #FFB74D !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(255, 183, 77, 0.05) !important; border-left: 4px solid #FFB74D !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #FFB74D !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #FFB74D !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #FFB74D !important; font-weight: 700; }
-        strong { color: #FFB74D !important; font-weight: 600; }
+        .section-title { color: #FF3EA5 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #FF3EA5 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(255, 62, 165, 0.05) !important; border-left: 4px solid #FF3EA5 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #FF3EA5 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #FF3EA5 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #FF3EA5 !important; font-weight: 700; }
+        strong { color: #FF3EA5 !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #FFB74D; font-weight: 700; }
+        .ans-highlight { color: #FF3EA5; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(255, 183, 77, 0.05); color: #FFB74D; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(255, 62, 165, 0.05); color: #FF3EA5; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -313,28 +313,28 @@ export const c9Math1: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #FFB74D; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #FFB74D; padding-left: 15px; margin-top: 15px; background: rgba(255, 183, 77, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #FF3EA5; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #FF3EA5; padding-left: 15px; margin-top: 15px; background: rgba(255, 62, 165, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #FFB74D !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #FFB74D !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(255, 183, 77, 0.05) !important; border-left: 4px solid #FFB74D !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #FFB74D !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #FFB74D !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #FFB74D !important; font-weight: 700; }
-        strong { color: #FFB74D !important; font-weight: 600; }
+        .section-title { color: #FF3EA5 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #FF3EA5 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(255, 62, 165, 0.05) !important; border-left: 4px solid #FF3EA5 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #FF3EA5 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #FF3EA5 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #FF3EA5 !important; font-weight: 700; }
+        strong { color: #FF3EA5 !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #FFB74D; font-weight: 700; }
+        .ans-highlight { color: #FF3EA5; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(255, 183, 77, 0.05); color: #FFB74D; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(255, 62, 165, 0.05); color: #FF3EA5; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -388,7 +388,7 @@ export const c9Math1: ChapterContent = {
           OP = OB = √5<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">P represents √5 on the number line.</span></div><br/>
           <div class="svg-container">
-            <svg width="280" height="150" style="background:#1E1E2E;border-radius:12px;padding:10px"><line x1="20" x2="260" y1="90" y2="90" stroke="#fff" stroke-width="2"/><text x="40" y="125" fill="#fff" font-size="13">0 (O)</text><text x="130" y="125" fill="#fff" font-size="13">2 (A)</text><line x1="50" x2="50" y1="80" y2="100" stroke="#fff"/><line x1="150" x2="150" y1="80" y2="100" stroke="#fff"/><line x1="150" x2="150" y1="90" y2="40" stroke="#FFB74D" stroke-width="3"/><text x="155" y="55" fill="#FFB74D" font-size="13">1 (B)</text><line x1="50" x2="150" y1="90" y2="40" stroke="#FFB74D" stroke-dasharray="5" stroke-width="2"/><text x="85" y="55" fill="#FFB74D" font-size="14" font-weight="bold">√5</text><path fill="none" stroke="#FFB74D" stroke-dasharray="5" d="M150 40a112 112 0 0 1 11.8 50"/><text x="164" y="109" fill="#FFB74D" font-size="15" font-weight="bold">P</text></svg>
+            <svg width="280" height="150" style="background:#1E1E2E;border-radius:12px;padding:10px"><line x1="20" x2="260" y1="90" y2="90" stroke="#fff" stroke-width="2"/><text x="40" y="125" fill="#fff" font-size="13">0 (O)</text><text x="130" y="125" fill="#fff" font-size="13">2 (A)</text><line x1="50" x2="50" y1="80" y2="100" stroke="#fff"/><line x1="150" x2="150" y1="80" y2="100" stroke="#fff"/><line x1="150" x2="150" y1="90" y2="40" stroke="#FF3EA5" stroke-width="3"/><text x="155" y="55" fill="#FF3EA5" font-size="13">1 (B)</text><line x1="50" x2="150" y1="90" y2="40" stroke="#FF3EA5" stroke-dasharray="5" stroke-width="2"/><text x="85" y="55" fill="#FF3EA5" font-size="14" font-weight="bold">√5</text><path fill="none" stroke="#FF3EA5" stroke-dasharray="5" d="M150 40a112 112 0 0 1 11.8 50"/><text x="164" y="109" fill="#FF3EA5" font-size="15" font-weight="bold">P</text></svg>
           </div>
         </div>
       </div>
@@ -402,28 +402,28 @@ export const c9Math1: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #FFB74D; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #FFB74D; padding-left: 15px; margin-top: 15px; background: rgba(255, 183, 77, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #FF3EA5; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #FF3EA5; padding-left: 15px; margin-top: 15px; background: rgba(255, 62, 165, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #FFB74D !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #FFB74D !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(255, 183, 77, 0.05) !important; border-left: 4px solid #FFB74D !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #FFB74D !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #FFB74D !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #FFB74D !important; font-weight: 700; }
-        strong { color: #FFB74D !important; font-weight: 600; }
+        .section-title { color: #FF3EA5 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #FF3EA5 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(255, 62, 165, 0.05) !important; border-left: 4px solid #FF3EA5 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #FF3EA5 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #FF3EA5 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #FF3EA5 !important; font-weight: 700; }
+        strong { color: #FF3EA5 !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #FFB74D; font-weight: 700; }
+        .ans-highlight { color: #FF3EA5; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(255, 183, 77, 0.05); color: #FFB74D; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(255, 62, 165, 0.05); color: #FF3EA5; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -610,28 +610,28 @@ export const c9Math1: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #FFB74D; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #FFB74D; padding-left: 15px; margin-top: 15px; background: rgba(255, 183, 77, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #FF3EA5; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #FF3EA5; padding-left: 15px; margin-top: 15px; background: rgba(255, 62, 165, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #FFB74D !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #FFB74D !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(255, 183, 77, 0.05) !important; border-left: 4px solid #FFB74D !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #FFB74D !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #FFB74D !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #FFB74D !important; font-weight: 700; }
-        strong { color: #FFB74D !important; font-weight: 600; }
+        .section-title { color: #FF3EA5 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #FF3EA5 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(255, 62, 165, 0.05) !important; border-left: 4px solid #FF3EA5 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #FF3EA5 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #FF3EA5 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #FF3EA5 !important; font-weight: 700; }
+        strong { color: #FF3EA5 !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #FFB74D; font-weight: 700; }
+        .ans-highlight { color: #FF3EA5; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(255, 183, 77, 0.05); color: #FFB74D; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(255, 62, 165, 0.05); color: #FF3EA5; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -740,7 +740,7 @@ export const c9Math1: ChapterContent = {
           BP = BD = √9.3<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">P represents √9.3 on the number line.</span></div><br/>
           <div class="svg-container">
-            <svg style="max-width:320px;background:#1E1E2E;border-radius:12px" viewBox="0 0 320 222"><path fill="none" stroke="#90CAF9" stroke-dasharray="4 3" stroke-width="1.5" d="M25 150a113.3 113.3 0 0 1 226.6 0"/><line x1="10" x2="312" y1="150" y2="150" stroke="#fff" stroke-width="2"/><line x1="138.3" x2="229.6" y1="150" y2="82.9" stroke="#90CAF9" stroke-width="1.5"/><line x1="229.6" x2="229.6" y1="150" y2="82.9" stroke="#FFB74D" stroke-width="3"/><path fill="none" stroke="#fff" d="M221.6 150v-8h8"/><path fill="none" stroke="#FFB74D" stroke-dasharray="5 3" stroke-width="1.5" d="M229.6 82.9a67.1 67.1 0 0 1 67.1 67.1"/><circle cx="25" cy="150" r="3" fill="#fff"/><circle cx="138.3" cy="150" r="3" fill="#fff"/><circle cx="229.6" cy="150" r="3" fill="#fff"/><circle cx="251.6" cy="150" r="3" fill="#fff"/><circle cx="296.7" cy="150" r="3.5" fill="#FFB74D"/><circle cx="229.6" cy="82.9" r="3" fill="#FFB74D"/><text x="25" y="168" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">A</text><text x="138.3" y="168" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">O</text><text x="229.6" y="168" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">B</text><text x="229.6" y="183" fill="#fff" font-size="12" text-anchor="middle">0</text><text x="251.6" y="168" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">C</text><text x="296.7" y="168" fill="#FFB74D" font-size="13" font-weight="bold" text-anchor="middle">P</text><text x="296.7" y="184" fill="#FFB74D" font-size="12" font-weight="bold" text-anchor="middle">√9.3</text><text x="229.6" y="76" fill="#FFB74D" font-size="13" font-weight="bold" text-anchor="middle">D</text><text x="221" y="133" fill="#FFB74D" font-size="12" font-weight="bold" text-anchor="end">√9.3</text><text x="178" y="110" fill="#90CAF9" font-size="11" text-anchor="end">5.15</text><line x1="25" x2="229.6" y1="198" y2="198" stroke="#fff"/><line x1="25" x2="25" y1="194" y2="202" stroke="#fff"/><line x1="229.6" x2="229.6" y1="194" y2="202" stroke="#fff"/><text x="127.3" y="214" fill="#fff" font-size="12" text-anchor="middle">9.3</text><line x1="251.6" x2="251.6" y1="194" y2="202" stroke="#fff"/><line x1="229.6" x2="251.6" y1="198" y2="198" stroke="#fff"/><text x="240.6" y="214" fill="#fff" font-size="12" text-anchor="middle">1</text></svg>
+            <svg style="max-width:320px;background:#1E1E2E;border-radius:12px" viewBox="0 0 320 222"><path fill="none" stroke="#90CAF9" stroke-dasharray="4 3" stroke-width="1.5" d="M25 150a113.3 113.3 0 0 1 226.6 0"/><line x1="10" x2="312" y1="150" y2="150" stroke="#fff" stroke-width="2"/><line x1="138.3" x2="229.6" y1="150" y2="82.9" stroke="#90CAF9" stroke-width="1.5"/><line x1="229.6" x2="229.6" y1="150" y2="82.9" stroke="#FF3EA5" stroke-width="3"/><path fill="none" stroke="#fff" d="M221.6 150v-8h8"/><path fill="none" stroke="#FF3EA5" stroke-dasharray="5 3" stroke-width="1.5" d="M229.6 82.9a67.1 67.1 0 0 1 67.1 67.1"/><circle cx="25" cy="150" r="3" fill="#fff"/><circle cx="138.3" cy="150" r="3" fill="#fff"/><circle cx="229.6" cy="150" r="3" fill="#fff"/><circle cx="251.6" cy="150" r="3" fill="#fff"/><circle cx="296.7" cy="150" r="3.5" fill="#FF3EA5"/><circle cx="229.6" cy="82.9" r="3" fill="#FF3EA5"/><text x="25" y="168" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">A</text><text x="138.3" y="168" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">O</text><text x="229.6" y="168" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">B</text><text x="229.6" y="183" fill="#fff" font-size="12" text-anchor="middle">0</text><text x="251.6" y="168" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">C</text><text x="296.7" y="168" fill="#FF3EA5" font-size="13" font-weight="bold" text-anchor="middle">P</text><text x="296.7" y="184" fill="#FF3EA5" font-size="12" font-weight="bold" text-anchor="middle">√9.3</text><text x="229.6" y="76" fill="#FF3EA5" font-size="13" font-weight="bold" text-anchor="middle">D</text><text x="221" y="133" fill="#FF3EA5" font-size="12" font-weight="bold" text-anchor="end">√9.3</text><text x="178" y="110" fill="#90CAF9" font-size="11" text-anchor="end">5.15</text><line x1="25" x2="229.6" y1="198" y2="198" stroke="#fff"/><line x1="25" x2="25" y1="194" y2="202" stroke="#fff"/><line x1="229.6" x2="229.6" y1="194" y2="202" stroke="#fff"/><text x="127.3" y="214" fill="#fff" font-size="12" text-anchor="middle">9.3</text><line x1="251.6" x2="251.6" y1="194" y2="202" stroke="#fff"/><line x1="229.6" x2="251.6" y1="198" y2="198" stroke="#fff"/><text x="240.6" y="214" fill="#fff" font-size="12" text-anchor="middle">1</text></svg>
           </div>
         </div>
 
@@ -796,28 +796,28 @@ export const c9Math1: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #FFB74D; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #FFB74D; padding-left: 15px; margin-top: 15px; background: rgba(255, 183, 77, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #FF3EA5; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #FF3EA5; padding-left: 15px; margin-top: 15px; background: rgba(255, 62, 165, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #FFB74D !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #FFB74D !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(255, 183, 77, 0.05) !important; border-left: 4px solid #FFB74D !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #FFB74D !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #FFB74D !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #FFB74D !important; font-weight: 700; }
-        strong { color: #FFB74D !important; font-weight: 600; }
+        .section-title { color: #FF3EA5 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #FF3EA5 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(255, 62, 165, 0.05) !important; border-left: 4px solid #FF3EA5 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #FF3EA5 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #FF3EA5 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #FF3EA5 !important; font-weight: 700; }
+        strong { color: #FF3EA5 !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #FFB74D; font-weight: 700; }
+        .ans-highlight { color: #FF3EA5; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(255, 183, 77, 0.05); color: #FFB74D; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(255, 62, 165, 0.05); color: #FF3EA5; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */

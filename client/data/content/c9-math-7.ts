@@ -19,28 +19,28 @@ export const c9Math7: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #FFA726; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #FFA726; padding-left: 15px; margin-top: 15px; background: rgba(255, 167, 38, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #00E5FF; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #00E5FF; padding-left: 15px; margin-top: 15px; background: rgba(0, 229, 255, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #FFA726 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #FFA726 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(255, 167, 38, 0.05) !important; border-left: 4px solid #FFA726 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #FFA726 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #FFA726 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #FFA726 !important; font-weight: 700; }
-        strong { color: #FFA726 !important; font-weight: 600; }
+        .section-title { color: #00E5FF !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #00E5FF !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(0, 229, 255, 0.05) !important; border-left: 4px solid #00E5FF !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #00E5FF !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #00E5FF !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #00E5FF !important; font-weight: 700; }
+        strong { color: #00E5FF !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #FFA726; font-weight: 700; }
+        .ans-highlight { color: #00E5FF; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(255, 167, 38, 0.05); color: #FFA726; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(0, 229, 255, 0.05); color: #00E5FF; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -72,28 +72,28 @@ export const c9Math7: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #FFA726; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #FFA726; padding-left: 15px; margin-top: 15px; background: rgba(255, 167, 38, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #00E5FF; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #00E5FF; padding-left: 15px; margin-top: 15px; background: rgba(0, 229, 255, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #FFA726 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #FFA726 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(255, 167, 38, 0.05) !important; border-left: 4px solid #FFA726 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #FFA726 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #FFA726 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #FFA726 !important; font-weight: 700; }
-        strong { color: #FFA726 !important; font-weight: 600; }
+        .section-title { color: #00E5FF !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #00E5FF !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(0, 229, 255, 0.05) !important; border-left: 4px solid #00E5FF !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #00E5FF !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #00E5FF !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #00E5FF !important; font-weight: 700; }
+        strong { color: #00E5FF !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #FFA726; font-weight: 700; }
+        .ans-highlight { color: #00E5FF; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(255, 167, 38, 0.05); color: #FFA726; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(0, 229, 255, 0.05); color: #00E5FF; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -101,7 +101,7 @@ export const c9Math7: ChapterContent = {
       </style>
 <div class="ch-content">
         <div class="question">1. If the diagonals of a parallelogram are equal, then show that it is a rectangle.</div>
-        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M40 140h160V40H40Z"/><line x1="40" x2="200" y1="140" y2="40" stroke="#FB8C00" stroke-width="2"/><line x1="200" x2="40" y1="140" y2="40" stroke="#FB8C00" stroke-width="2"/><path fill="none" stroke="#fff" d="M192 140v-8h8"/><text x="24" y="154" fill="#fff" font-size="14">A</text><text x="204" y="154" fill="#fff" font-size="14">B</text><text x="204" y="36" fill="#fff" font-size="14">C</text><text x="24" y="36" fill="#fff" font-size="14">D</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M40 140h160V40H40Z"/><line x1="40" x2="200" y1="140" y2="40" stroke="#39A2D8" stroke-width="2"/><line x1="200" x2="40" y1="140" y2="40" stroke="#39A2D8" stroke-width="2"/><path fill="none" stroke="#fff" d="M192 140v-8h8"/><text x="24" y="154" fill="#fff" font-size="14">A</text><text x="204" y="154" fill="#fff" font-size="14">B</text><text x="204" y="36" fill="#fff" font-size="14">C</text><text x="24" y="36" fill="#fff" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABC and ΔDCB:<br/>
@@ -117,7 +117,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">2. Show that the diagonals of a square are equal and bisect each other at right angles.</div>
-        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M60 150h120V30H60Z"/><line x1="60" x2="180" y1="150" y2="30" stroke="#FB8C00" stroke-width="2"/><line x1="180" x2="60" y1="150" y2="30" stroke="#FB8C00" stroke-width="2"/><path fill="none" stroke="#fff" d="M124.95 94.95 129.9 90l-4.95-4.95"/><text x="101" y="95" fill="#FB8C00" font-size="14">O</text><text x="44" y="164" fill="#fff" font-size="14">A</text><text x="184" y="164" fill="#fff" font-size="14">B</text><text x="184" y="26" fill="#fff" font-size="14">C</text><text x="44" y="26" fill="#fff" font-size="14">D</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M60 150h120V30H60Z"/><line x1="60" x2="180" y1="150" y2="30" stroke="#39A2D8" stroke-width="2"/><line x1="180" x2="60" y1="150" y2="30" stroke="#39A2D8" stroke-width="2"/><path fill="none" stroke="#fff" d="M124.95 94.95 129.9 90l-4.95-4.95"/><text x="101" y="95" fill="#39A2D8" font-size="14">O</text><text x="44" y="164" fill="#fff" font-size="14">A</text><text x="184" y="164" fill="#fff" font-size="14">B</text><text x="184" y="26" fill="#fff" font-size="14">C</text><text x="44" y="26" fill="#fff" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let the diagonals AC and BD meet at O.<br/>
@@ -135,7 +135,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">3. Diagonal AC of a parallelogram ABCD bisects ∠A (see Fig. 7.11). Show that<br/>(i) it bisects ∠C also,<br/>(ii) ABCD is a rhombus.</div>
-        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M40 150h110l55-95.26H95Z"/><line x1="40" x2="205" y1="150" y2="54.74" stroke="#FB8C00" stroke-width="2"/><path fill="none" stroke="#FB8C00" stroke-width="1.5" d="M58 150a18 18 0 0 0-2.41-9"/><path fill="none" stroke="#FB8C00" stroke-width="1.5" d="M59.05 139a22 22 0 0 0-8.05-8.05"/><text x="24" y="164" fill="#fff" font-size="14">A</text><text x="154" y="164" fill="#fff" font-size="14">B</text><text x="209" y="50.74" fill="#fff" font-size="14">C</text><text x="79" y="50.74" fill="#fff" font-size="14">D</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M40 150h110l55-95.26H95Z"/><line x1="40" x2="205" y1="150" y2="54.74" stroke="#39A2D8" stroke-width="2"/><path fill="none" stroke="#39A2D8" stroke-width="1.5" d="M58 150a18 18 0 0 0-2.41-9"/><path fill="none" stroke="#39A2D8" stroke-width="1.5" d="M59.05 139a22 22 0 0 0-8.05-8.05"/><text x="24" y="164" fill="#fff" font-size="14">A</text><text x="154" y="164" fill="#fff" font-size="14">B</text><text x="209" y="50.74" fill="#fff" font-size="14">C</text><text x="79" y="50.74" fill="#fff" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           ∠DAC = ∠CAB (AC bisects ∠A) ...(1)<br/>
@@ -149,7 +149,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">4. ABCD is a rectangle in which diagonal AC bisects ∠A as well as ∠C. Show that:<br/>(i) ABCD is a square<br/>(ii) diagonal BD bisects ∠B as well as ∠D.</div>
-        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M60 150h120V30H60Z"/><line x1="60" x2="180" y1="150" y2="30" stroke="#FB8C00" stroke-width="2"/><line x1="180" x2="60" y1="150" y2="30" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M68 150v-8h-8"/><text x="44" y="164" fill="#fff" font-size="14">A</text><text x="184" y="164" fill="#fff" font-size="14">B</text><text x="184" y="26" fill="#fff" font-size="14">C</text><text x="44" y="26" fill="#fff" font-size="14">D</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M60 150h120V30H60Z"/><line x1="60" x2="180" y1="150" y2="30" stroke="#39A2D8" stroke-width="2"/><line x1="180" x2="60" y1="150" y2="30" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M68 150v-8h-8"/><text x="44" y="164" fill="#fff" font-size="14">A</text><text x="184" y="164" fill="#fff" font-size="14">B</text><text x="184" y="26" fill="#fff" font-size="14">C</text><text x="44" y="26" fill="#fff" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) ∠A = ∠C = 90°, and AC bisects both:<br/>
@@ -163,7 +163,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">5. In parallelogram ABCD, two points P and Q are taken on diagonal BD such that DP = BQ (see Fig. 7.12). Show that:<br/>(i) ΔAPD ≅ ΔCQB<br/>(ii) AP = CQ<br/>(iii) ΔAQB ≅ ΔCPD<br/>(iv) AQ = CP<br/>(v) APCQ is a parallelogram</div>
-        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M125 25 25 125l90 15L215 40Z"/><line x1="25" x2="215" y1="125" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="125" x2="158" y1="25" y2="65.5" stroke="#FB8C00" stroke-width="2"/><line x1="158" x2="115" y1="65.5" y2="140" stroke="#FB8C00" stroke-width="2"/><line x1="115" x2="82" y1="140" y2="99.5" stroke="#FB8C00" stroke-width="2"/><line x1="82" x2="125" y1="99.5" y2="25" stroke="#FB8C00" stroke-width="2"/><text x="121" y="19" fill="#fff" font-size="14">A</text><text x="11" y="129" fill="#fff" font-size="14">B</text><text x="111" y="156" fill="#fff" font-size="14">C</text><text x="219" y="44" fill="#fff" font-size="14">D</text><text x="160" y="59.5" fill="#FB8C00" font-size="14">P</text><text x="76" y="115.5" fill="#FB8C00" font-size="14">Q</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M125 25 25 125l90 15L215 40Z"/><line x1="25" x2="215" y1="125" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="125" x2="158" y1="25" y2="65.5" stroke="#39A2D8" stroke-width="2"/><line x1="158" x2="115" y1="65.5" y2="140" stroke="#39A2D8" stroke-width="2"/><line x1="115" x2="82" y1="140" y2="99.5" stroke="#39A2D8" stroke-width="2"/><line x1="82" x2="125" y1="99.5" y2="25" stroke="#39A2D8" stroke-width="2"/><text x="121" y="19" fill="#fff" font-size="14">A</text><text x="11" y="129" fill="#fff" font-size="14">B</text><text x="111" y="156" fill="#fff" font-size="14">C</text><text x="219" y="44" fill="#fff" font-size="14">D</text><text x="160" y="59.5" fill="#39A2D8" font-size="14">P</text><text x="76" y="115.5" fill="#39A2D8" font-size="14">Q</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) In ΔAPD and ΔCQB:<br/>
@@ -183,7 +183,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">6. ABCD is a parallelogram and AP and CQ are perpendiculars from vertices A and C on diagonal BD (see Fig. 7.13). Show that<br/>(i) ΔAPB ≅ ΔCQD<br/>(ii) AP = CQ</div>
-        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M30 140h160l25-100H55Z"/><line x1="190" x2="55" y1="140" y2="40" stroke="#fff" stroke-width="2.5"/><line x1="30" x2="86.69" y1="140" y2="63.47" stroke="#FB8C00" stroke-dasharray="4,3" stroke-width="2"/><line x1="215" x2="158.31" y1="40" y2="116.53" stroke="#FB8C00" stroke-dasharray="4,3" stroke-width="2"/><path fill="none" stroke="#fff" d="m81.93 69.9-6.43-4.76 4.76-6.43"/><path fill="none" stroke="#fff" d="m163.07 110.1 6.43 4.76-4.76 6.43"/><text x="14" y="154" fill="#fff" font-size="14">A</text><text x="192" y="156" fill="#fff" font-size="14">B</text><text x="219" y="38" fill="#fff" font-size="14">C</text><text x="41" y="36" fill="#fff" font-size="14">D</text><text x="82.69" y="55.47" fill="#FB8C00" font-size="14">P</text><text x="144.31" y="130.53" fill="#FB8C00" font-size="14">Q</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M30 140h160l25-100H55Z"/><line x1="190" x2="55" y1="140" y2="40" stroke="#fff" stroke-width="2.5"/><line x1="30" x2="86.69" y1="140" y2="63.47" stroke="#39A2D8" stroke-dasharray="4,3" stroke-width="2"/><line x1="215" x2="158.31" y1="40" y2="116.53" stroke="#39A2D8" stroke-dasharray="4,3" stroke-width="2"/><path fill="none" stroke="#fff" d="m81.93 69.9-6.43-4.76 4.76-6.43"/><path fill="none" stroke="#fff" d="m163.07 110.1 6.43 4.76-4.76 6.43"/><text x="14" y="154" fill="#fff" font-size="14">A</text><text x="192" y="156" fill="#fff" font-size="14">B</text><text x="219" y="38" fill="#fff" font-size="14">C</text><text x="41" y="36" fill="#fff" font-size="14">D</text><text x="82.69" y="55.47" fill="#39A2D8" font-size="14">P</text><text x="144.31" y="130.53" fill="#39A2D8" font-size="14">Q</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔAPB and ΔCQD:<br/>
@@ -196,7 +196,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">7. ABCD is a trapezium in which AB ∥ CD and AD = BC (see Fig. 7.14). Show that<br/>(i) ∠A = ∠B<br/>(ii) ∠C = ∠D<br/>(iii) ΔABC ≅ ΔBAD<br/>(iv) diagonal AC = diagonal BD<br/>[Hint : Extend AB and draw a line through C parallel to DA intersecting AB produced at E.]</div>
-        <svg class="ex-img" viewBox="0 0 240 170"><line x1="70" x2="150" y1="40" y2="40" stroke="#fff" stroke-width="2.5"/><line x1="150" x2="225" y1="40" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="70" x2="30" y1="40" y2="140" stroke="#fff" stroke-width="2.5"/><line x1="30" x2="190" y1="140" y2="140" stroke="#fff" stroke-width="2.5"/><line x1="150" x2="190" y1="40" y2="140" stroke="#fff" stroke-width="2.5"/><line x1="190" x2="230" y1="140" y2="40" stroke="#FB8C00" stroke-dasharray="4,3" stroke-width="2"/><text x="58" y="34" fill="#fff" font-size="14">A</text><text x="146" y="32" fill="#fff" font-size="14">B</text><text x="194" y="154" fill="#fff" font-size="14">C</text><text x="16" y="154" fill="#fff" font-size="14">D</text><text x="232" y="32" fill="#FB8C00" font-size="14">E</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 170"><line x1="70" x2="150" y1="40" y2="40" stroke="#fff" stroke-width="2.5"/><line x1="150" x2="225" y1="40" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="70" x2="30" y1="40" y2="140" stroke="#fff" stroke-width="2.5"/><line x1="30" x2="190" y1="140" y2="140" stroke="#fff" stroke-width="2.5"/><line x1="150" x2="190" y1="40" y2="140" stroke="#fff" stroke-width="2.5"/><line x1="190" x2="230" y1="140" y2="40" stroke="#39A2D8" stroke-dasharray="4,3" stroke-width="2"/><text x="58" y="34" fill="#fff" font-size="14">A</text><text x="146" y="32" fill="#fff" font-size="14">B</text><text x="194" y="154" fill="#fff" font-size="14">C</text><text x="16" y="154" fill="#fff" font-size="14">D</text><text x="232" y="32" fill="#39A2D8" font-size="14">E</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Extend AB and draw CE ∥ DA meeting AB produced at E.<br/>
@@ -226,28 +226,28 @@ export const c9Math7: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #FFA726; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #FFA726; padding-left: 15px; margin-top: 15px; background: rgba(255, 167, 38, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #00E5FF; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #00E5FF; padding-left: 15px; margin-top: 15px; background: rgba(0, 229, 255, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #FFA726 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #FFA726 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(255, 167, 38, 0.05) !important; border-left: 4px solid #FFA726 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #FFA726 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #FFA726 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #FFA726 !important; font-weight: 700; }
-        strong { color: #FFA726 !important; font-weight: 600; }
+        .section-title { color: #00E5FF !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #00E5FF !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(0, 229, 255, 0.05) !important; border-left: 4px solid #00E5FF !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #00E5FF !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #00E5FF !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #00E5FF !important; font-weight: 700; }
+        strong { color: #00E5FF !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #FFA726; font-weight: 700; }
+        .ans-highlight { color: #00E5FF; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(255, 167, 38, 0.05); color: #FFA726; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(0, 229, 255, 0.05); color: #00E5FF; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -255,7 +255,7 @@ export const c9Math7: ChapterContent = {
       </style>
 <div class="ch-content">
         <div class="question">1. ABCD is a quadrilateral in which P, Q, R and S are mid-points of the sides AB, BC, CD and DA. AC is a diagonal. Show that : </br> (i) SR || AC and SR = 1/2 AC </br> (ii) PQ = SR  </br>(iii) PQRS is a parallelogram.</div>
-        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="m30 140 160 10 25-110L80 25Z"/><path fill="none" stroke="#FB8C00" stroke-width="2" d="m110 145 92.5-50-55-62.5-92.5 50Z"/><line x1="30" x2="215" y1="140" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><text x="16" y="152" fill="#fff" font-size="14">A</text><text x="192" y="166" fill="#fff" font-size="14">B</text><text x="219" y="40" fill="#fff" font-size="14">C</text><text x="74" y="19" fill="#fff" font-size="14">D</text><text x="106" y="161" fill="#FB8C00" font-size="14">P</text><text x="208.5" y="99" fill="#FB8C00" font-size="14">Q</text><text x="145.5" y="26.5" fill="#FB8C00" font-size="14">R</text><text x="39" y="82.5" fill="#FB8C00" font-size="14">S</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="m30 140 160 10 25-110L80 25Z"/><path fill="none" stroke="#39A2D8" stroke-width="2" d="m110 145 92.5-50-55-62.5-92.5 50Z"/><line x1="30" x2="215" y1="140" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><text x="16" y="152" fill="#fff" font-size="14">A</text><text x="192" y="166" fill="#fff" font-size="14">B</text><text x="219" y="40" fill="#fff" font-size="14">C</text><text x="74" y="19" fill="#fff" font-size="14">D</text><text x="106" y="161" fill="#39A2D8" font-size="14">P</text><text x="208.5" y="99" fill="#39A2D8" font-size="14">Q</text><text x="145.5" y="26.5" fill="#39A2D8" font-size="14">R</text><text x="39" y="82.5" fill="#39A2D8" font-size="14">S</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) In ΔACD, S and R are the mid-points of AD and CD.<br/>
@@ -269,7 +269,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">2. ABCD is a rhombus and P, Q, R and S are the mid-points of the sides AB, BC, CD and DA respectively. Show that the quadrilateral PQRS is a rectangle.</div>
-        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="m20 90 100 70 100-70-100-70Z"/><path fill="none" stroke="#FB8C00" stroke-width="2" d="M70 125h100V55H70Z"/><line x1="20" x2="220" y1="90" y2="90" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="120" y1="160" y2="20" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><text x="6" y="94" fill="#fff" font-size="14">A</text><text x="116" y="176" fill="#fff" font-size="14">B</text><text x="224" y="94" fill="#fff" font-size="14">C</text><text x="116" y="14" fill="#fff" font-size="14">D</text><text x="56" y="137" fill="#FB8C00" font-size="14">P</text><text x="174" y="137" fill="#FB8C00" font-size="14">Q</text><text x="174" y="51" fill="#FB8C00" font-size="14">R</text><text x="56" y="51" fill="#FB8C00" font-size="14">S</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="m20 90 100 70 100-70-100-70Z"/><path fill="none" stroke="#39A2D8" stroke-width="2" d="M70 125h100V55H70Z"/><line x1="20" x2="220" y1="90" y2="90" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="120" x2="120" y1="160" y2="20" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><text x="6" y="94" fill="#fff" font-size="14">A</text><text x="116" y="176" fill="#fff" font-size="14">B</text><text x="224" y="94" fill="#fff" font-size="14">C</text><text x="116" y="14" fill="#fff" font-size="14">D</text><text x="56" y="137" fill="#39A2D8" font-size="14">P</text><text x="174" y="137" fill="#39A2D8" font-size="14">Q</text><text x="174" y="51" fill="#39A2D8" font-size="14">R</text><text x="56" y="51" fill="#39A2D8" font-size="14">S</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABC: PQ ∥ AC (Mid-point Theorem)<br/>
@@ -282,7 +282,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">3. ABCD is a rectangle and P, Q, R and S are mid-points of the sides AB, BC, CD and DA respectively. Show that the quadrilateral PQRS is a rhombus.</div>
-        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M30 150h180V40H30Z"/><path fill="none" stroke="#FB8C00" stroke-width="2" d="m120 150 90-55-90-55-90 55Z"/><line x1="30" x2="210" y1="150" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="210" x2="30" y1="150" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><text x="14" y="164" fill="#fff" font-size="14">A</text><text x="214" y="164" fill="#fff" font-size="14">B</text><text x="214" y="36" fill="#fff" font-size="14">C</text><text x="14" y="36" fill="#fff" font-size="14">D</text><text x="116" y="166" fill="#FB8C00" font-size="14">P</text><text x="216" y="99" fill="#FB8C00" font-size="14">Q</text><text x="116" y="34" fill="#FB8C00" font-size="14">R</text><text x="14" y="99" fill="#FB8C00" font-size="14">S</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M30 150h180V40H30Z"/><path fill="none" stroke="#39A2D8" stroke-width="2" d="m120 150 90-55-90-55-90 55Z"/><line x1="30" x2="210" y1="150" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="210" x2="30" y1="150" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><text x="14" y="164" fill="#fff" font-size="14">A</text><text x="214" y="164" fill="#fff" font-size="14">B</text><text x="214" y="36" fill="#fff" font-size="14">C</text><text x="14" y="36" fill="#fff" font-size="14">D</text><text x="116" y="166" fill="#39A2D8" font-size="14">P</text><text x="216" y="99" fill="#39A2D8" font-size="14">Q</text><text x="116" y="34" fill="#39A2D8" font-size="14">R</text><text x="14" y="99" fill="#39A2D8" font-size="14">S</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           In ΔABC: PQ = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>AC (Mid-point Theorem)<br/>
@@ -295,7 +295,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">4. ABCD is a trapezium in which AB || DC, BD is a diagonal and E is the mid-point of AD. A line is drawn through E parallel to AB intersecting BC at F. Show that F is the mid-point of BC.</div>
-        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M20 150h200L170 40H60Z"/><line x1="220" x2="60" y1="150" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="40" x2="195" y1="95" y2="95" stroke="#FB8C00" stroke-width="2"/><text x="4" y="164" fill="#fff" font-size="14">A</text><text x="224" y="164" fill="#fff" font-size="14">B</text><text x="174" y="36" fill="#fff" font-size="14">C</text><text x="44" y="36" fill="#fff" font-size="14">D</text><text x="24" y="99" fill="#FB8C00" font-size="14">E</text><text x="201" y="99" fill="#FB8C00" font-size="14">F</text><text x="136" y="111" fill="#FB8C00" font-size="14">G</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M20 150h200L170 40H60Z"/><line x1="220" x2="60" y1="150" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="40" x2="195" y1="95" y2="95" stroke="#39A2D8" stroke-width="2"/><text x="4" y="164" fill="#fff" font-size="14">A</text><text x="224" y="164" fill="#fff" font-size="14">B</text><text x="174" y="36" fill="#fff" font-size="14">C</text><text x="44" y="36" fill="#fff" font-size="14">D</text><text x="24" y="99" fill="#39A2D8" font-size="14">E</text><text x="201" y="99" fill="#39A2D8" font-size="14">F</text><text x="136" y="111" fill="#39A2D8" font-size="14">G</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let EF meet BD at G.<br/>
@@ -307,7 +307,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">5. In a parallelogram ABCD, E and F are the mid-points of sides AB and CD respectively. Show that the line segments AF and EC trisect the diagonal BD.</div>
-        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M20 140h150l50-100H70Z"/><line x1="170" x2="70" y1="140" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="20" x2="145" y1="140" y2="40" stroke="#FB8C00" stroke-width="2"/><line x1="95" x2="220" y1="140" y2="40" stroke="#FB8C00" stroke-width="2"/><text x="4" y="154" fill="#fff" font-size="14">A</text><text x="174" y="154" fill="#fff" font-size="14">B</text><text x="224" y="36" fill="#fff" font-size="14">C</text><text x="54" y="36" fill="#fff" font-size="14">D</text><text x="91" y="156" fill="#FB8C00" font-size="14">E</text><text x="141" y="34" fill="#FB8C00" font-size="14">F</text><text x="85.33" y="78.33" fill="#FB8C00" font-size="14">P</text><text x="147.67" y="108.67" fill="#FB8C00" font-size="14">Q</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="M20 140h150l50-100H70Z"/><line x1="170" x2="70" y1="140" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="20" x2="145" y1="140" y2="40" stroke="#39A2D8" stroke-width="2"/><line x1="95" x2="220" y1="140" y2="40" stroke="#39A2D8" stroke-width="2"/><text x="4" y="154" fill="#fff" font-size="14">A</text><text x="174" y="154" fill="#fff" font-size="14">B</text><text x="224" y="36" fill="#fff" font-size="14">C</text><text x="54" y="36" fill="#fff" font-size="14">D</text><text x="91" y="156" fill="#39A2D8" font-size="14">E</text><text x="141" y="34" fill="#39A2D8" font-size="14">F</text><text x="85.33" y="78.33" fill="#39A2D8" font-size="14">P</text><text x="147.67" y="108.67" fill="#39A2D8" font-size="14">Q</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           AE = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>AB and FC = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>DC; since AB = DC, AE = FC<br/>
@@ -320,7 +320,7 @@ export const c9Math7: ChapterContent = {
         </div>
 
         <div class="question">6. ABC is a triangle right angled at C. A line through the mid-point M of hypotenuse AB and parallel to BC intersects AC at D. Show that </br> (i) D is the mid-point of AC </br> (ii) MD &perp; AC </br> (iii) CM = MA = 1/2 AB.</div>
-        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M210 150 40 30v120Z"/><line x1="125" x2="125" y1="90" y2="150" stroke="#FB8C00" stroke-width="2"/><line x1="40" x2="125" y1="150" y2="90" stroke="#FB8C00" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M48 150v-8h-8"/><path fill="none" stroke="#fff" d="M132 150v-7h-7"/><text x="214" y="164" fill="#fff" font-size="14">A</text><text x="36" y="24" fill="#fff" font-size="14">B</text><text x="24" y="164" fill="#fff" font-size="14">C</text><text x="131" y="86" fill="#FB8C00" font-size="14">M</text><text x="121" y="166" fill="#FB8C00" font-size="14">D</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M210 150 40 30v120Z"/><line x1="125" x2="125" y1="90" y2="150" stroke="#39A2D8" stroke-width="2"/><line x1="40" x2="125" y1="150" y2="90" stroke="#39A2D8" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M48 150v-8h-8"/><path fill="none" stroke="#fff" d="M132 150v-7h-7"/><text x="214" y="164" fill="#fff" font-size="14">A</text><text x="36" y="24" fill="#fff" font-size="14">B</text><text x="24" y="164" fill="#fff" font-size="14">C</text><text x="131" y="86" fill="#39A2D8" font-size="14">M</text><text x="121" y="166" fill="#39A2D8" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           (i) In ΔABC: M is the mid-point of AB and MD ∥ BC<br/>

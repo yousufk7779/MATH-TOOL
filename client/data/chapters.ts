@@ -1,4 +1,5 @@
 import { JiguuColors } from "@/constants/theme";
+import { CHAPTER_COLOURS } from "./chapterColours";
 import { c10EnglishTopics, C10_ENGLISH_GRADIENTS } from "./c10English";
 import { c9EnglishTopics, C9_ENGLISH_GRADIENTS } from "./c9English";
 import { c8EnglishTopics, C8_ENGLISH_GRADIENTS } from "./c8English";
@@ -1377,6 +1378,10 @@ const C7_SST_GRADIENTS: Record<string, string[]> = {
 
 export function getChapterGradient(chapter: Chapter | string): string[] {
   const chapterId = typeof chapter === "string" ? chapter : chapter.id;
+
+  // Every chapter in a list has its own colour from the bright palette (data/chapterColours.ts); its page
+  // was recoloured to match. The older per-subject colours below are only a fallback for unlisted ids.
+  if (CHAPTER_COLOURS[chapterId]) return CHAPTER_COLOURS[chapterId];
 
   // Class 7 Maths: per-chapter gradients
   if (C7_MATH_GRADIENTS[chapterId]) return C7_MATH_GRADIENTS[chapterId];

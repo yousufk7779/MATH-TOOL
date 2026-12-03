@@ -121,18 +121,18 @@ export const c9Math5: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #66BB6A; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #66BB6A; padding-left: 15px; margin-top: 15px; background: rgba(102, 187, 106, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #E040FB; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #E040FB; padding-left: 15px; margin-top: 15px; background: rgba(224, 64, 251, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #66BB6A !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #66BB6A !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(102, 187, 106, 0.05) !important; border-left: 4px solid #66BB6A !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #66BB6A !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #66BB6A !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #66BB6A !important; font-weight: 700; }
-        strong { color: #66BB6A !important; font-weight: 600; }
+        .section-title { color: #E040FB !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #E040FB !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(224, 64, 251, 0.05) !important; border-left: 4px solid #E040FB !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #E040FB !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #E040FB !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #E040FB !important; font-weight: 700; }
+        strong { color: #E040FB !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
@@ -142,7 +142,7 @@ export const c9Math5: ChapterContent = {
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(102, 187, 106, 0.05); color: #66BB6A; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(224, 64, 251, 0.05); color: #E040FB; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -180,18 +180,18 @@ export const c9Math5: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #66BB6A; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #66BB6A; padding-left: 15px; margin-top: 15px; background: rgba(102, 187, 106, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #E040FB; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #E040FB; padding-left: 15px; margin-top: 15px; background: rgba(224, 64, 251, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #66BB6A !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #66BB6A !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(102, 187, 106, 0.05) !important; border-left: 4px solid #66BB6A !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #66BB6A !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #66BB6A !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #66BB6A !important; font-weight: 700; }
-        strong { color: #66BB6A !important; font-weight: 600; }
+        .section-title { color: #E040FB !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #E040FB !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(224, 64, 251, 0.05) !important; border-left: 4px solid #E040FB !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #E040FB !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #E040FB !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #E040FB !important; font-weight: 700; }
+        strong { color: #E040FB !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
@@ -201,7 +201,7 @@ export const c9Math5: ChapterContent = {
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(102, 187, 106, 0.05); color: #66BB6A; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(224, 64, 251, 0.05); color: #E040FB; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -227,7 +227,7 @@ export const c9Math5: ChapterContent = {
         </div>
 
         <div class="question">2. In Fig. 5.24, lines XY and MN intersect at O. If &ang;POY = 90&deg; and a : b = 2 : 3, find c.</div>
-        <svg class="ex-img" viewBox="0 0 200 150"><line x1="20" x2="180" y1="95" y2="95" stroke="#fff" stroke-width="2"/><line x1="55.92" x2="132.33" y1="34.32" y2="139.5" stroke="#fff" stroke-width="2"/><line x1="100" x2="100" y1="95" y2="20" stroke="#fff" stroke-width="2"/><rect width="10" height="10" x="100" y="85" fill="none" stroke="#fff"/><text x="8" y="99" fill="#fff" font-size="12">X</text><text x="184" y="99" fill="#fff" font-size="12">Y</text><text x="43.92" y="34.32" fill="#fff" font-size="12">M</text><text x="136.33" y="149.5" fill="#fff" font-size="12">N</text><text x="96" y="16" fill="#fff" font-size="12">P</text><text x="114" y="111" fill="#fff" font-size="12">O</text><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M100 73a22 22 0 0 0-12.93 4.2"/><text x="86.11" y="68.57" fill="#66BB6A" font-size="12">a</text><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M90.6 82.06A16 16 0 0 0 84 95"/><text x="72.83" y="87.2" fill="#66BB6A" font-size="12">b</text><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M88 95a12 12 0 0 0 19.05 9.71"/><text x="85.1" y="120.38" fill="#66BB6A" font-size="12">c</text></svg>
+        <svg class="ex-img" viewBox="0 0 200 150"><line x1="20" x2="180" y1="95" y2="95" stroke="#fff" stroke-width="2"/><line x1="55.92" x2="132.33" y1="34.32" y2="139.5" stroke="#fff" stroke-width="2"/><line x1="100" x2="100" y1="95" y2="20" stroke="#fff" stroke-width="2"/><rect width="10" height="10" x="100" y="85" fill="none" stroke="#fff"/><text x="8" y="99" fill="#fff" font-size="12">X</text><text x="184" y="99" fill="#fff" font-size="12">Y</text><text x="43.92" y="34.32" fill="#fff" font-size="12">M</text><text x="136.33" y="149.5" fill="#fff" font-size="12">N</text><text x="96" y="16" fill="#fff" font-size="12">P</text><text x="114" y="111" fill="#fff" font-size="12">O</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M100 73a22 22 0 0 0-12.93 4.2"/><text x="86.11" y="68.57" fill="#E040FB" font-size="12">a</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M90.6 82.06A16 16 0 0 0 84 95"/><text x="72.83" y="87.2" fill="#E040FB" font-size="12">b</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M88 95a12 12 0 0 0 19.05 9.71"/><text x="85.1" y="120.38" fill="#E040FB" font-size="12">c</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           ∠POY = 90°<br/>
@@ -263,7 +263,7 @@ export const c9Math5: ChapterContent = {
         </div>
 
         <div class="question">4. In Fig. 5.26, if x + y = w + z, then prove that AOB is a line.</div>
-        <svg class="ex-img" viewBox="0 0 200 150"><line x1="100" x2="20" y1="75" y2="75" stroke="#fff" stroke-width="2"/><line x1="100" x2="180" y1="75" y2="75" stroke="#fff" stroke-width="2"/><line x1="100" x2="79.48" y1="75" y2="18.62" stroke="#fff" stroke-width="2"/><line x1="100" x2="79.48" y1="75" y2="131.38" stroke="#fff" stroke-width="2"/><text x="8" y="79" fill="#fff" font-size="12">A</text><text x="184" y="79" fill="#fff" font-size="12">B</text><text x="75.48" y="14.62" fill="#fff" font-size="12">C</text><text x="75.48" y="145.38" fill="#fff" font-size="12">D</text><text x="104" y="89" fill="#fff" font-size="12">O</text><text x="76.34" y="65.23" fill="#66BB6A" font-size="12">x</text><text x="109.77" y="59.34" fill="#66BB6A" font-size="12">y</text><text x="109.77" y="98.66" fill="#66BB6A" font-size="12">z</text><text x="76.34" y="92.77" fill="#66BB6A" font-size="12">w</text></svg>
+        <svg class="ex-img" viewBox="0 0 200 150"><line x1="100" x2="20" y1="75" y2="75" stroke="#fff" stroke-width="2"/><line x1="100" x2="180" y1="75" y2="75" stroke="#fff" stroke-width="2"/><line x1="100" x2="79.48" y1="75" y2="18.62" stroke="#fff" stroke-width="2"/><line x1="100" x2="79.48" y1="75" y2="131.38" stroke="#fff" stroke-width="2"/><text x="8" y="79" fill="#fff" font-size="12">A</text><text x="184" y="79" fill="#fff" font-size="12">B</text><text x="75.48" y="14.62" fill="#fff" font-size="12">C</text><text x="75.48" y="145.38" fill="#fff" font-size="12">D</text><text x="104" y="89" fill="#fff" font-size="12">O</text><text x="76.34" y="65.23" fill="#E040FB" font-size="12">x</text><text x="109.77" y="59.34" fill="#E040FB" font-size="12">y</text><text x="109.77" y="98.66" fill="#E040FB" font-size="12">z</text><text x="76.34" y="92.77" fill="#E040FB" font-size="12">w</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Angles around point O add up to 360°:<br/>
@@ -292,7 +292,7 @@ export const c9Math5: ChapterContent = {
         </div>
 
         <div class="question">6. It is given that &ang;XYZ = 64&deg; and XY is produced to point P. Draw a figure from the given information. If ray YQ bisects &ang;ZYP, find &ang;XYQ and reflex &ang;QYP.</div>
-        <svg class="ex-img" viewBox="0 0 200 120"><line x1="20" x2="180" y1="100" y2="100" stroke="#fff" stroke-width="2"/><line x1="100" x2="132.88" y1="100" y2="32.59" stroke="#fff" stroke-width="2"/><line x1="100" x2="60.26" y1="100" y2="36.4" stroke="#fff" stroke-width="2"/><text x="8" y="104" fill="#fff" font-size="12">P</text><text x="184" y="104" fill="#fff" font-size="12">X</text><text x="96" y="116" fill="#fff" font-size="12">Y</text><text x="134.88" y="30.59" fill="#fff" font-size="12">Z</text><text x="50.26" y="34.4" fill="#fff" font-size="12">Q</text><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M118 100a18 18 0 0 0-10.11-16.18"/><text x="121.44" y="88.1" fill="#66BB6A" font-size="12">64°</text><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M105.26 89.21a12 12 0 0 0-11.62.61"/><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M93.64 89.82A12 12 0 0 0 88 100"/></svg>
+        <svg class="ex-img" viewBox="0 0 200 120"><line x1="20" x2="180" y1="100" y2="100" stroke="#fff" stroke-width="2"/><line x1="100" x2="132.88" y1="100" y2="32.59" stroke="#fff" stroke-width="2"/><line x1="100" x2="60.26" y1="100" y2="36.4" stroke="#fff" stroke-width="2"/><text x="8" y="104" fill="#fff" font-size="12">P</text><text x="184" y="104" fill="#fff" font-size="12">X</text><text x="96" y="116" fill="#fff" font-size="12">Y</text><text x="134.88" y="30.59" fill="#fff" font-size="12">Z</text><text x="50.26" y="34.4" fill="#fff" font-size="12">Q</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M118 100a18 18 0 0 0-10.11-16.18"/><text x="121.44" y="88.1" fill="#E040FB" font-size="12">64°</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M105.26 89.21a12 12 0 0 0-11.62.61"/><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M93.64 89.82A12 12 0 0 0 88 100"/></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Figure: draw ∠XYZ = 64°, produce XY to P, and draw ray YQ bisecting ∠ZYP (see the figure).<br/>
@@ -319,18 +319,18 @@ export const c9Math5: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #66BB6A; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #66BB6A; padding-left: 15px; margin-top: 15px; background: rgba(102, 187, 106, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #E040FB; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #E040FB; padding-left: 15px; margin-top: 15px; background: rgba(224, 64, 251, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #66BB6A !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #66BB6A !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(102, 187, 106, 0.05) !important; border-left: 4px solid #66BB6A !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #66BB6A !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #66BB6A !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #66BB6A !important; font-weight: 700; }
-        strong { color: #66BB6A !important; font-weight: 600; }
+        .section-title { color: #E040FB !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #E040FB !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(224, 64, 251, 0.05) !important; border-left: 4px solid #E040FB !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #E040FB !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #E040FB !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #E040FB !important; font-weight: 700; }
+        strong { color: #E040FB !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
@@ -340,7 +340,7 @@ export const c9Math5: ChapterContent = {
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(102, 187, 106, 0.05); color: #66BB6A; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(224, 64, 251, 0.05); color: #E040FB; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -348,7 +348,7 @@ export const c9Math5: ChapterContent = {
       </style>
 <div class="container">
         <div class="question">1. In Fig. 5.31, if AB ∥ CD, CD ∥ EF and y : z = 3 : 7, find x.</div>
-        <svg class="ex-img" viewBox="0 0 200 140"><line x1="20" x2="180" y1="30" y2="30" stroke="#fff" stroke-width="2"/><line x1="20" x2="180" y1="70" y2="70" stroke="#fff" stroke-width="2"/><line x1="20" x2="180" y1="110" y2="110" stroke="#fff" stroke-width="2"/><line x1="55.47" x2="142.65" y1="10" y2="130" stroke="#fff" stroke-width="2"/><text x="8" y="34" fill="#fff" font-size="12">A</text><text x="184" y="34" fill="#fff" font-size="12">B</text><text x="8" y="74" fill="#fff" font-size="12">C</text><text x="184" y="74" fill="#fff" font-size="12">D</text><text x="8" y="114" fill="#fff" font-size="12">E</text><text x="184" y="114" fill="#fff" font-size="12">F</text><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M58 30a12 12 0 0 0 19.05 9.71"/><text x="56.01" y="53.6" fill="#66BB6A" font-size="12">x</text><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M107.29 81.33A14 14 0 0 0 113.06 70"/><text x="116.44" y="84.9" fill="#66BB6A" font-size="12">y</text><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M140.12 110a12 12 0 0 0-19.05-9.71"/><text x="134.11" y="94.4" fill="#66BB6A" font-size="12">z</text></svg>
+        <svg class="ex-img" viewBox="0 0 200 140"><line x1="20" x2="180" y1="30" y2="30" stroke="#fff" stroke-width="2"/><line x1="20" x2="180" y1="70" y2="70" stroke="#fff" stroke-width="2"/><line x1="20" x2="180" y1="110" y2="110" stroke="#fff" stroke-width="2"/><line x1="55.47" x2="142.65" y1="10" y2="130" stroke="#fff" stroke-width="2"/><text x="8" y="34" fill="#fff" font-size="12">A</text><text x="184" y="34" fill="#fff" font-size="12">B</text><text x="8" y="74" fill="#fff" font-size="12">C</text><text x="184" y="74" fill="#fff" font-size="12">D</text><text x="8" y="114" fill="#fff" font-size="12">E</text><text x="184" y="114" fill="#fff" font-size="12">F</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M58 30a12 12 0 0 0 19.05 9.71"/><text x="56.01" y="53.6" fill="#E040FB" font-size="12">x</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M107.29 81.33A14 14 0 0 0 113.06 70"/><text x="116.44" y="84.9" fill="#E040FB" font-size="12">y</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M140.12 110a12 12 0 0 0-19.05-9.71"/><text x="134.11" y="94.4" fill="#E040FB" font-size="12">z</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           AB ∥ CD and CD ∥ EF<br/>
@@ -369,7 +369,7 @@ export const c9Math5: ChapterContent = {
         </div>
 
         <div class="question">2. In Fig. 5.32, if AB ∥ CD, EF ⊥ CD and ∠GED = 126°, find ∠AGE, ∠GEF and ∠FGE.</div>
-        <svg class="ex-img" viewBox="0 0 200 140"><line x1="20" x2="180" y1="30" y2="30" stroke="#fff" stroke-width="2"/><line x1="20" x2="180" y1="110" y2="110" stroke="#fff" stroke-width="2"/><line x1="120" x2="120" y1="110" y2="30" stroke="#fff" stroke-width="2"/><line x1="61.88" x2="120" y1="30" y2="110" stroke="#fff" stroke-width="2"/><rect width="10" height="10" x="120" y="100" fill="none" stroke="#fff"/><text x="8" y="34" fill="#fff" font-size="12">A</text><text x="57.88" y="24" fill="#fff" font-size="12">G</text><text x="116" y="24" fill="#fff" font-size="12">F</text><text x="184" y="34" fill="#fff" font-size="12">B</text><text x="8" y="114" fill="#fff" font-size="12">C</text><text x="116" y="126" fill="#fff" font-size="12">E</text><text x="184" y="114" fill="#fff" font-size="12">D</text><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M142 110a22 22 0 0 0-34.93-17.8"/><text x="99.52" y="73.2" fill="#66BB6A" font-size="12">126°</text></svg>
+        <svg class="ex-img" viewBox="0 0 200 140"><line x1="20" x2="180" y1="30" y2="30" stroke="#fff" stroke-width="2"/><line x1="20" x2="180" y1="110" y2="110" stroke="#fff" stroke-width="2"/><line x1="120" x2="120" y1="110" y2="30" stroke="#fff" stroke-width="2"/><line x1="61.88" x2="120" y1="30" y2="110" stroke="#fff" stroke-width="2"/><rect width="10" height="10" x="120" y="100" fill="none" stroke="#fff"/><text x="8" y="34" fill="#fff" font-size="12">A</text><text x="57.88" y="24" fill="#fff" font-size="12">G</text><text x="116" y="24" fill="#fff" font-size="12">F</text><text x="184" y="34" fill="#fff" font-size="12">B</text><text x="8" y="114" fill="#fff" font-size="12">C</text><text x="116" y="126" fill="#fff" font-size="12">E</text><text x="184" y="114" fill="#fff" font-size="12">D</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M142 110a22 22 0 0 0-34.93-17.8"/><text x="99.52" y="73.2" fill="#E040FB" font-size="12">126°</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Alternate interior angles are equal (AB ∥ CD, transversal GE):<br/>
@@ -387,7 +387,7 @@ export const c9Math5: ChapterContent = {
         </div>
 
         <div class="question">3. In Fig. 5.33, if PQ ∥ ST, ∠PQR = 110° and ∠RST = 130°, find ∠QRS. [Hint : Draw a line parallel to ST through point R.]</div>
-        <svg class="ex-img" viewBox="0 0 200 140"><line x1="30" x2="76.06" y1="44.22" y2="44.22" stroke="#fff" stroke-width="2"/><line x1="157.85" x2="190" y1="41.06" y2="41.06" stroke="#fff" stroke-width="2"/><line x1="76.06" x2="100" y1="44.22" y2="110" stroke="#fff" stroke-width="2"/><line x1="100" x2="157.85" y1="110" y2="41.06" stroke="#fff" stroke-width="2"/><line x1="30" x2="180" y1="110" y2="110" stroke="#fff" stroke-dasharray="4" stroke-width="2"/><text x="18" y="48.22" fill="#fff" font-size="12">P</text><text x="74.06" y="38.22" fill="#fff" font-size="12">Q</text><text x="153.85" y="35.06" fill="#fff" font-size="12">S</text><text x="184" y="35.06" fill="#fff" font-size="12">T</text><text x="96" y="126" fill="#fff" font-size="12">R</text><text x="18" y="114" fill="#fff" font-size="12">X</text><text x="184" y="114" fill="#fff" font-size="12">Y</text><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M64.06 44.22a12 12 0 0 0 16.1 11.28"/><text x="58.29" y="67.88" fill="#66BB6A" font-size="12">110°</text><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M150.14 50.25a12 12 0 0 0 19.71-9.19"/><text x="166.85" y="67.58" fill="#66BB6A" font-size="12">130°</text></svg>
+        <svg class="ex-img" viewBox="0 0 200 140"><line x1="30" x2="76.06" y1="44.22" y2="44.22" stroke="#fff" stroke-width="2"/><line x1="157.85" x2="190" y1="41.06" y2="41.06" stroke="#fff" stroke-width="2"/><line x1="76.06" x2="100" y1="44.22" y2="110" stroke="#fff" stroke-width="2"/><line x1="100" x2="157.85" y1="110" y2="41.06" stroke="#fff" stroke-width="2"/><line x1="30" x2="180" y1="110" y2="110" stroke="#fff" stroke-dasharray="4" stroke-width="2"/><text x="18" y="48.22" fill="#fff" font-size="12">P</text><text x="74.06" y="38.22" fill="#fff" font-size="12">Q</text><text x="153.85" y="35.06" fill="#fff" font-size="12">S</text><text x="184" y="35.06" fill="#fff" font-size="12">T</text><text x="96" y="126" fill="#fff" font-size="12">R</text><text x="18" y="114" fill="#fff" font-size="12">X</text><text x="184" y="114" fill="#fff" font-size="12">Y</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M64.06 44.22a12 12 0 0 0 16.1 11.28"/><text x="58.29" y="67.88" fill="#E040FB" font-size="12">110°</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M150.14 50.25a12 12 0 0 0 19.71-9.19"/><text x="166.85" y="67.58" fill="#E040FB" font-size="12">130°</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Draw a line XY through R, parallel to ST (dotted line in the figure).<br/>
@@ -408,7 +408,7 @@ export const c9Math5: ChapterContent = {
         </div>
 
         <div class="question">4. In Fig. 5.34, if AB ∥ CD, ∠APQ = 50° and ∠PRD = 127°, find x and y.</div>
-        <svg class="ex-img" viewBox="0 0 200 130"><line x1="10" x2="190" y1="25" y2="25" stroke="#fff" stroke-width="2"/><line x1="10" x2="190" y1="105" y2="105" stroke="#fff" stroke-width="2"/><line x1="100" x2="32.87" y1="25" y2="105" stroke="#fff" stroke-width="2"/><line x1="100" x2="160.28" y1="25" y2="105" stroke="#fff" stroke-width="2"/><text y="21" fill="#fff" font-size="12">A</text><text x="96" y="19" fill="#fff" font-size="12">P</text><text x="184" y="19" fill="#fff" font-size="12">B</text><text y="121" fill="#fff" font-size="12">C</text><text x="28.87" y="121" fill="#fff" font-size="12">Q</text><text x="156.28" y="121" fill="#fff" font-size="12">R</text><text x="184" y="121" fill="#fff" font-size="12">D</text><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M86 25a14 14 0 0 0 5 10.72"/><text x="59.47" y="39.47" fill="#66BB6A" font-size="12">50°</text><text x="95.23" y="50.99" fill="#66BB6A" font-size="12">y</text><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M44.87 105a12 12 0 0 0-4.29-9.19"/><text x="48.81" y="99.7" fill="#66BB6A" font-size="12">x</text><path fill="none" stroke="#66BB6A" stroke-width="1.5" d="M172.28 105a12 12 0 0 0-19.22-9.58"/><text x="169.28" y="86.48" fill="#66BB6A" font-size="12">127°</text></svg>
+        <svg class="ex-img" viewBox="0 0 200 130"><line x1="10" x2="190" y1="25" y2="25" stroke="#fff" stroke-width="2"/><line x1="10" x2="190" y1="105" y2="105" stroke="#fff" stroke-width="2"/><line x1="100" x2="32.87" y1="25" y2="105" stroke="#fff" stroke-width="2"/><line x1="100" x2="160.28" y1="25" y2="105" stroke="#fff" stroke-width="2"/><text y="21" fill="#fff" font-size="12">A</text><text x="96" y="19" fill="#fff" font-size="12">P</text><text x="184" y="19" fill="#fff" font-size="12">B</text><text y="121" fill="#fff" font-size="12">C</text><text x="28.87" y="121" fill="#fff" font-size="12">Q</text><text x="156.28" y="121" fill="#fff" font-size="12">R</text><text x="184" y="121" fill="#fff" font-size="12">D</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M86 25a14 14 0 0 0 5 10.72"/><text x="59.47" y="39.47" fill="#E040FB" font-size="12">50°</text><text x="95.23" y="50.99" fill="#E040FB" font-size="12">y</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M44.87 105a12 12 0 0 0-4.29-9.19"/><text x="48.81" y="99.7" fill="#E040FB" font-size="12">x</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M172.28 105a12 12 0 0 0-19.22-9.58"/><text x="169.28" y="86.48" fill="#E040FB" font-size="12">127°</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Alternate interior angles are equal (AB ∥ CD, transversal PQ):<br/>

@@ -18,28 +18,28 @@ export const c9Math9: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #00C6FF; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #00C6FF; padding-left: 15px; margin-top: 15px; background: rgba(0, 198, 255, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #9CCC65; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #9CCC65; padding-left: 15px; margin-top: 15px; background: rgba(156, 204, 101, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #00C6FF !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #00C6FF !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(0, 198, 255, 0.05) !important; border-left: 4px solid #00C6FF !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #00C6FF !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #00C6FF !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #00C6FF !important; font-weight: 700; }
-        strong { color: #00C6FF !important; font-weight: 600; }
+        .section-title { color: #9CCC65 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #9CCC65 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(156, 204, 101, 0.05) !important; border-left: 4px solid #9CCC65 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #9CCC65 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #9CCC65 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #9CCC65 !important; font-weight: 700; }
+        strong { color: #9CCC65 !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #00C6FF; font-weight: 700; }
+        .ans-highlight { color: #9CCC65; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(0, 198, 255, 0.05); color: #00C6FF; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(156, 204, 101, 0.05); color: #9CCC65; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -69,28 +69,28 @@ export const c9Math9: ChapterContent = {
         .container { padding: 15px; color: #e0e0e0; font-family: 'Inter', sans-serif; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
-        .question { color: #00C6FF; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
-        .solution { border-left: 3px solid #00C6FF; padding-left: 15px; margin-top: 15px; background: rgba(0, 198, 255, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
+        .question { color: #9CCC65; font-weight: 600; margin-top: 25px; margin-bottom: 12px; text-align: justify; font-size: 16px; line-height: 1.8; }
+        .solution { border-left: 3px solid #9CCC65; padding-left: 15px; margin-top: 15px; background: rgba(156, 204, 101, 0.05); padding: 10px 15px; border-radius: 0 8px 8px 0; text-align: justify; font-size: 16px; line-height: 1.8; margin-bottom: 25px; }
         .subpart { color: #e0e0e0; margin-top: 10px; margin-bottom: 5px; font-size: 16px; line-height: 1.8; margin-left: 10px; }
         
         /* Overview styles */
-        .section-title { color: #00C6FF !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
-        .sub-header { color: #00C6FF !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
-        .formula-box { background: rgba(0, 198, 255, 0.05) !important; border-left: 4px solid #00C6FF !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
-        h2 { color: #00C6FF !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
-        h3 { color: #00C6FF !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
-        .highlight { color: #00C6FF !important; font-weight: 700; }
-        strong { color: #00C6FF !important; font-weight: 600; }
+        .section-title { color: #9CCC65 !important; font-weight: 600; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+        .sub-header { color: #9CCC65 !important; font-weight: 600; margin-top: 15px; margin-bottom: 8px; font-size: 16px; }
+        .formula-box { background: rgba(156, 204, 101, 0.05) !important; border-left: 4px solid #9CCC65 !important; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.8; }
+        h2 { color: #9CCC65 !important; font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-weight: 600; }
+        h3 { color: #9CCC65 !important; font-size: 16px; margin-top: 15px; margin-bottom: 8px; font-weight: 600; }
+        .highlight { color: #9CCC65 !important; font-weight: 700; }
+        strong { color: #9CCC65 !important; font-weight: 600; }
         
         /* Utility classes for step-by-step */
         .step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
         .sol-step { margin-bottom: 8px; font-size: 16px; line-height: 1.8; }
-        .ans-highlight { color: #00C6FF; font-weight: 700; }
+        .ans-highlight { color: #9CCC65; font-weight: 700; }
         .svg-container { display: flex; justify-content: center; margin: 15px 0; width: 100%; }
         
         /* Table styles */
         table { width: 100%; border-collapse: collapse; margin: 15px auto; font-size: 15px; color: #e0e0e0; text-align: center; }
-        th { background: rgba(0, 198, 255, 0.05); color: #00C6FF; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
+        th { background: rgba(156, 204, 101, 0.05); color: #9CCC65; font-weight: 600; padding: 10px 8px; border: 1px solid rgba(255, 255, 255, 0.15); text-align: center; }
         td { padding: 8px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         
         /* Bar graph styles */
@@ -98,7 +98,7 @@ export const c9Math9: ChapterContent = {
       </style>
 <div class="ch-content">
         <div class="question">1. A traffic signal board, indicating 'SCHOOL AHEAD', is an equilateral triangle with side 'a'. Find the area of the signal board, using Heron's formula. If its perimeter is 180 cm, what will be the area?</div>
-        <svg class="ex-img" viewBox="0 0 240 190"><path fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5" d="M40 165h160L120 26.44Z"/><text x="116.5" y="187" fill="#fff" font-size="13">a</text><text x="59.15" y="92.22" fill="#fff" font-size="13">a</text><text x="173.85" y="92.22" fill="#fff" font-size="13">a</text><text x="92" y="118" fill="#fff" font-size="13">SCHOOL</text><text x="97" y="137" fill="#fff" font-size="13">AHEAD</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 190"><path fill="rgba(156,204,101,0.12)" stroke="#9CCC65" stroke-width="2.5" d="M40 165h160L120 26.44Z"/><text x="116.5" y="187" fill="#fff" font-size="13">a</text><text x="59.15" y="92.22" fill="#fff" font-size="13">a</text><text x="173.85" y="92.22" fill="#fff" font-size="13">a</text><text x="92" y="118" fill="#fff" font-size="13">SCHOOL</text><text x="97" y="137" fill="#fff" font-size="13">AHEAD</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Sides: a, a, a<br/>
@@ -111,7 +111,7 @@ export const c9Math9: ChapterContent = {
         </div>
 
         <div class="question">2. Triangular side walls of a flyover have sides 122m, 22m and 120m. Rent is Rs 5000 per m&sup2; per year. Company hired it for 3 months. Find total rent.</div>
-        <svg class="ex-img" viewBox="0 0 240 100"><path fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5" d="M15 70h174V38.1Z"/><path fill="none" stroke="#fff" d="M182 70v-7h7"/><text x="84.5" y="92" fill="#fff" font-size="13">120 m</text><text x="80.87" y="42.33" fill="#fff" font-size="13">122 m</text><text x="195" y="59.05" fill="#fff" font-size="13">22 m</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 100"><path fill="rgba(156,204,101,0.12)" stroke="#9CCC65" stroke-width="2.5" d="M15 70h174V38.1Z"/><path fill="none" stroke="#fff" d="M182 70v-7h7"/><text x="84.5" y="92" fill="#fff" font-size="13">120 m</text><text x="80.87" y="42.33" fill="#fff" font-size="13">122 m</text><text x="195" y="59.05" fill="#fff" font-size="13">22 m</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           a = 122 m, b = 22 m, c = 120 m<br/>
@@ -125,7 +125,7 @@ export const c9Math9: ChapterContent = {
         </div>
 
         <div class="question">3. There is a slide in a park. One side wall is painted with message "KEEP THE PARK GREEN AND CLEAN". Sides are 15m, 11m and 6m. Find area.</div>
-        <svg class="ex-img" viewBox="0 0 240 115"><path fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5" d="M22 75h195l-60.67-49.03Z"/><text x="105.5" y="97" fill="#fff" font-size="13">15 m</text><text x="67.7" y="39.52" fill="#fff" font-size="13">11 m</text><text x="188.49" y="45.38" fill="#fff" font-size="13">6 m</text><text x="22" y="110" fill="#00C6FF" font-size="10">KEEP THE PARK GREEN AND CLEAN</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 115"><path fill="rgba(156,204,101,0.12)" stroke="#9CCC65" stroke-width="2.5" d="M22 75h195l-60.67-49.03Z"/><text x="105.5" y="97" fill="#fff" font-size="13">15 m</text><text x="67.7" y="39.52" fill="#fff" font-size="13">11 m</text><text x="188.49" y="45.38" fill="#fff" font-size="13">6 m</text><text x="22" y="110" fill="#9CCC65" font-size="10">KEEP THE PARK GREEN AND CLEAN</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           a = 15 m, b = 11 m, c = 6 m<br/>
@@ -137,7 +137,7 @@ export const c9Math9: ChapterContent = {
         </div>
 
         <div class="question">4. Find the area of a triangle two sides of which are 18cm and 10cm and the perimeter is 42cm.</div>
-        <svg class="ex-img" viewBox="0 0 240 130"><path fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5" d="M38 105h162l-57-69.65Z"/><text x="101.5" y="127" fill="#fff" font-size="13">18 cm</text><text x="58.26" y="61.01" fill="#fff" font-size="13">14 cm</text><text x="174.54" y="66.95" fill="#fff" font-size="13">10 cm</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 130"><path fill="rgba(156,204,101,0.12)" stroke="#9CCC65" stroke-width="2.5" d="M38 105h162l-57-69.65Z"/><text x="101.5" y="127" fill="#fff" font-size="13">18 cm</text><text x="58.26" y="61.01" fill="#fff" font-size="13">14 cm</text><text x="174.54" y="66.95" fill="#fff" font-size="13">10 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Third side = 42 − (18 + 10) = 14 cm<br/>
@@ -149,7 +149,7 @@ export const c9Math9: ChapterContent = {
         </div>
 
         <div class="question">5. Sides of a triangle are in the ratio of 12 : 17 : 25 and its perimeter is 540cm. Find its area.</div>
-        <svg class="ex-img" viewBox="0 0 240 110"><path fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5" d="M30 85h180L99.12 33.16Z"/><text x="99" y="107" fill="#fff" font-size="13">250 cm</text><text x="25.8" y="50.48" fill="#fff" font-size="13">120 cm</text><text x="142.83" y="52.3" fill="#fff" font-size="13">170 cm</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 110"><path fill="rgba(156,204,101,0.12)" stroke="#9CCC65" stroke-width="2.5" d="M30 85h180L99.12 33.16Z"/><text x="99" y="107" fill="#fff" font-size="13">250 cm</text><text x="25.8" y="50.48" fill="#fff" font-size="13">120 cm</text><text x="142.83" y="52.3" fill="#fff" font-size="13">170 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let the sides be 12x, 17x and 25x.<br/>
@@ -163,7 +163,7 @@ export const c9Math9: ChapterContent = {
         </div>
 
         <div class="question">6. An isosceles triangle has perimeter 30 cm and each of the equal sides is 12 cm. Find the area of the triangle.</div>
-        <svg class="ex-img" viewBox="0 0 240 175"><path fill="rgba(0,198,255,0.12)" stroke="#00C6FF" stroke-width="2.5" d="M87 150h66L120 22.19Z"/><text x="106" y="172" fill="#fff" font-size="13">6 cm</text><text x="53.13" y="86.85" fill="#fff" font-size="13">12 cm</text><text x="147.99" y="87.85" fill="#fff" font-size="13">12 cm</text></svg>
+        <svg class="ex-img" viewBox="0 0 240 175"><path fill="rgba(156,204,101,0.12)" stroke="#9CCC65" stroke-width="2.5" d="M87 150h66L120 22.19Z"/><text x="106" y="172" fill="#fff" font-size="13">6 cm</text><text x="53.13" y="86.85" fill="#fff" font-size="13">12 cm</text><text x="147.99" y="87.85" fill="#fff" font-size="13">12 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Third side = 30 − (12 + 12) = 6 cm<br/>
