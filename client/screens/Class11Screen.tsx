@@ -6,6 +6,7 @@ import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 
 import { ScreenWrapper } from "@/components/ScreenWrapper";
 import { ColorButton } from "@/components/ColorButton";
+import { ImportantButton } from "@/components/ImportantButton";
 import { Spacing } from "@/constants/theme";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 
@@ -98,6 +99,10 @@ function Class11Screen() {
                 })
               }
             />
+          </View>
+
+          <View style={styles.buttonWrapper}>
+            <ImportantButton className="Class 11" />
           </View>
         </View>
       </View>

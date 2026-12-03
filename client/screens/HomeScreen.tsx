@@ -6,6 +6,7 @@ import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 
 import { ScreenWrapper } from "@/components/ScreenWrapper";
 import { ColorButton } from "@/components/ColorButton";
+import { ImportantButton } from "@/components/ImportantButton";
 import { JiguuColors, Spacing } from "@/constants/theme";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 
@@ -87,6 +88,10 @@ function HomeScreen() {
                 colors={JiguuColors.gradients.brightBlue}
                 onPress={() => navigation.navigate("Quiz")}
               />
+            </View>
+
+            <View style={styles.buttonWrapper}>
+              <ImportantButton className="Class 10" />
             </View>
           </View>
         </View>

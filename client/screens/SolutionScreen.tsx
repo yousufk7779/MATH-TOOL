@@ -45,6 +45,7 @@ import type { ChapterContent } from "@/data/types";
 import { useChapterContent } from "@/data/contentStore";
 import { getHomeRoute } from "@/utils/navigation-utils";
 import { ListenPlayer, ListenSpacer } from "@/components/ListenPlayer";
+import { pageBookmarks, toggleBookmark } from "@/utils/bookmarks";
 import {
   addMistakes,
   chapterMcqToQuestion,
@@ -451,17 +452,28 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
   const route = useRoute<SolutionRouteProp>();
   const { chapterId, className } = route.params;
   const scrollViewRef = useRef<any>(null);
+  const bmRef = useRef<any>(null);
+  // a bookmarked card was found on the page: scroll to it once the page has its full height
+  const onCardY = useCallback((y: number) => {
+    jumpRef.current = null;
+    setTimeout(() => scrollViewRef.current?.scrollTo({ y: Math.max(0, y - 12), animated: true }), 700);
+  }, []);
   const shakeAnimRefs = useRef<Record<string, Animated.Value>>({});
   // Scrolling exercise tab bar (5+ tabs): positions of each tab, used to bring the active tab into view.
   const subTabScrollRef = useRef<any>(null);
   const subTabLayoutsRef = useRef<Record<string, { x: number; width: number }>>({});
   const { width: screenWidth } = useWindowDimensions();
 
-  const [activeSection, setActiveSection] = useState<SectionType>("overview");
+  // opened from "My Important": start on the card's tab, then scroll to the card
+  const jumpParam = (route.params as any)?.jump as
+    | { section: SectionType; sub?: string; cid: number; title?: string }
+    | undefined;
+  const jumpRef = useRef(jumpParam || null);
+  const [activeSection, setActiveSection] = useState<SectionType>(jumpParam?.section || "overview");
   const [mountedSections, setMountedSections] = useState<
     Record<string, boolean>
   >({ overview: true });
-  const [activeSubSection, setActiveSubSection] = useState<string>("");
+  const [activeSubSection, setActiveSubSection] = useState<string>(jumpParam?.sub || "");
   const [mountedSubSections, setMountedSubSections] = useState<
     Record<string, boolean>
   >({});
@@ -642,6 +654,12 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
     return parts.length > 1 ? parts : [];
   }, [chapterData]);
   const [activePart, setActivePart] = useState<string>("");
+  // opened at a bookmarked card inside a multi-part chapter: show that card's Part
+  useEffect(() => {
+    if (!jumpParam?.sub || exerciseParts.length === 0) return;
+    const part = chapterData?.exercises?.find((ex: any) => ex.id === jumpParam.sub)?.part;
+    if (part) setActivePart(part);
+  }, [exerciseParts]); // eslint-disable-line react-hooks/exhaustive-deps
   const currentPart = exerciseParts.includes(activePart) ? activePart : exerciseParts[0] || "";
   const subsForPart = useCallback(
     (part: string) =>
@@ -800,6 +818,10 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
               activeSection={activeSection}
               activeSubSection={activeSubSection}
               listen={listenEnabled && activeSection !== "mcq"}
+              star={activeSection !== "mcq"}
+              bmRef={bmRef}
+              jumpRef={jumpRef}
+              onCardY={onCardY}
               onScrollTop={() =>
                 scrollViewRef.current?.scrollTo({ y: 0, animated: true })
               }
@@ -1332,6 +1354,15 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
   }
 
   const homeRoute = getHomeRoute(className, chapterId);
+
+  // ⭐ My Important: what the web view needs to save a starred card on this page
+  bmRef.current = {
+    chapterId,
+    chapterName: chapter?.name || (route.params as any)?.chapterName || "",
+    section: activeSection,
+    sub: activeSection === "overview" ? "" : activeSubSection,
+    tabLabel: activeSection === "overview" ? tab1Title : tab2Title,
+  };
 
   // Urdu: wait (first time only, a moment) for the Nastaliq font, so text never flashes in the wrong font
   if (isUrdu && !urduReady) {
@@ -1912,28 +1943,40 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
 export default memo(SolutionScreen);
 
 /**
- * Script added to a chapter page for the Listen button: a speaker icon pinned to the top corner
+ * Script added to a chapter page for the card tools: a small toolbar pinned to the top corner of
+ * every card with a ☆ (star the card for My Important; every subject, Maths too) and, where Listen
+ * applies, a speaker icon pinned to the top corner
  * (top-left on Urdu pages) of every card (.q-card with a .q-title), and one more on each sub-part
  * (.sub-item, or a .sub-q with the answer after it). A card button reads the card without its
  * sub-parts; a sub-part button reads that sub-part (after a short instruction such as
  * "State whether true or false:"). Title-only header cards and Physics / Chemistry numericals
  * (equations with numbers, fractions, units) get no icon.
  */
-const listenJS = (skipNumericals: boolean) => `
+const cardToolsJS = (skipNumericals: boolean, listen: boolean, star: boolean) => `
 (function () {
   if (window.__ttsInit) return;
   window.__ttsInit = true;
-  // let the page draw first; the speaker icons appear a moment later
+  // let the page draw first; the card icons appear a moment later
   setTimeout(function () {
   var SKIP_NUM = ${skipNumericals ? "true" : "false"};
+  var LISTEN = ${listen ? "true" : "false"};
+  var STAR = ${star ? "true" : "false"};
+  var STAR_ICON = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><polygon points="12 2.5 14.9 8.6 21.5 9.3 16.6 13.8 18 20.4 12 17 6 20.4 7.4 13.8 2.5 9.3 9.1 8.6 12 2.5"></polygon></svg>';
+  var post = function (m) { window.ReactNativeWebView.postMessage(JSON.stringify(m)); };
   var ICON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>';
   var css = document.createElement('style');
   css.innerHTML =
     '.tts-host{position:relative !important;padding-inline-end:42px !important;}' +
     '.tts-btn{position:absolute;top:0;inset-inline-end:0;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.10);color:var(--tts-ac);cursor:pointer;z-index:2;-webkit-tap-highlight-color:transparent;}' +
     '.q-card.tts-card{position:relative !important;}' +
-    '.q-card.tts-card > .tts-btn{top:10px;inset-inline-end:10px;}' +
-    '.q-card.tts-card > .q-title{padding-inline-end:40px !important;}' +
+    '.card-tools{position:absolute;top:10px;inset-inline-end:10px;display:flex;gap:6px;z-index:2;}' +
+    '.card-tools .tts-btn{position:static;}' +
+    '.tts-star{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.10);color:#FFD54F;cursor:pointer;-webkit-tap-highlight-color:transparent;}' +
+    '.tts-star.on{background:rgba(255,213,79,0.20);box-shadow:0 0 0 1px rgba(255,213,79,0.55);}' +
+    '.tts-star.on svg{fill:#FFD54F;}' +
+    '.q-card.tts-card > .q-title{padding-inline-end:var(--tools-w,40px) !important;}' +
+    '.q-card.bm-flash{animation:bmflash 1.8s ease-out;}' +
+    '@keyframes bmflash{0%{box-shadow:0 0 0 3px #FFD54F;}100%{box-shadow:0 0 0 0 rgba(255,213,79,0);}}' +
     '.q-card.tts-on{border-color:var(--tts-ac) !important;box-shadow:0 0 0 1.5px var(--tts-ac) !important;}' +
     '.tts-btn.tts-btn-on{background:var(--tts-ac);color:#0B0F1A;}';
   document.head.appendChild(css);
@@ -1948,7 +1991,7 @@ const listenJS = (skipNumericals: boolean) => `
       if (n.nodeType !== 1) return;
       var tag = n.tagName.toLowerCase();
       var cl = n.classList;
-      if (SKIP.test(tag) || cl.contains('tts-btn') || cl.contains('diagram-card') || cl.contains('diagram-wrapper')) return;
+      if (SKIP.test(tag) || cl.contains('tts-btn') || cl.contains('card-tools') || cl.contains('diagram-card') || cl.contains('diagram-wrapper')) return;
       if (!isRoot && n.hasAttribute('data-tts-part')) return;
       if (cl.contains('frac')) {
         var nu = n.querySelector('.num'), de = n.querySelector('.den');
@@ -2015,13 +2058,32 @@ const listenJS = (skipNumericals: boolean) => `
       e.preventDefault();
       e.stopPropagation();
       var text = (prefix ? prefix + '\\n' : '') + textOf(nodes);
-      window.ReactNativeWebView.postMessage(JSON.stringify({ tts: 1, i: i, title: label, text: text }));
+      post({ tts: 1, i: i, title: label, text: text });
     });
     host.appendChild(b);
   }
 
+  // ☆ in the card corner: star / un-star the card for "My Important"
+  var stars = {};
+  function addStar(host, cid, label, snippet) {
+    var s = document.createElement('span');
+    s.className = 'tts-star';
+    s.setAttribute('role', 'button');
+    s.setAttribute('aria-label', 'Mark as important');
+    s.innerHTML = STAR_ICON;
+    stars[cid] = s;
+    s.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      s.classList.toggle('on'); // instant feedback; the app confirms with __bmSet
+      post({ bm: 1, c: cid, title: label, snippet: snippet });
+    });
+    host.appendChild(s);
+  }
+
   // read every card's title colour first, then change the page: reading a style right after a
   // change makes the browser recalculate the whole page each time (slow on long chapters)
+  var titles = [];
   var cardList = Array.prototype.filter.call(document.querySelectorAll('.q-card'), function (c) {
     return c.querySelector('.q-title');
   });
@@ -2033,6 +2095,17 @@ const listenJS = (skipNumericals: boolean) => `
     var ac = colours[ci];
     card.style.setProperty('--tts-ac', ac);
     var titleText = (title.textContent || '').replace(/\\s+/g, ' ').trim().slice(0, 60);
+    titles[ci] = titleText;
+    var tools = null;
+    var toolsBox = function () {
+      if (!tools) {
+        tools = document.createElement('div');
+        tools.className = 'card-tools';
+        card.appendChild(tools);
+        card.classList.add('tts-card');
+      }
+      return tools;
+    };
     var parts = subParts(card);
     parts.forEach(function (p) { p.nodes.forEach(function (n) { n.setAttribute('data-tts-part', '1'); }); });
 
@@ -2041,18 +2114,27 @@ const listenJS = (skipNumericals: boolean) => `
     var titleLen = letters(title.textContent || '');
     // a card with only a title (section header) gets no button
     var mainOk = letters(main) - titleLen >= (parts.length ? 60 : 25);
-    if (mainOk && !(SKIP_NUM && numerical([card], main))) {
-      card.classList.add('tts-card');
-      addButton(card, ac, titleText, [card], card);
+    // ☆ on every card with content (Maths and numericals too)
+    if (STAR && letters(card.textContent || '') - titleLen >= 25) {
+      var qt = card.querySelector('.q-text, .sub-q');
+      var snippet = (qt ? qt.textContent : main.replace(title.textContent || '', ''))
+        .replace(/\\s+/g, ' ')
+        .trim()
+        .slice(0, 160);
+      addStar(toolsBox(), ci, titleText, snippet);
     }
+    if (LISTEN && mainOk && !(SKIP_NUM && numerical([card], main))) {
+      addButton(toolsBox(), ac, titleText, [card], card);
+    }
+    if (tools) card.style.setProperty('--tools-w', tools.children.length * 38 + 4 + 'px');
     // a short instruction above the sub-parts ("State whether true or false:") is read before each sub-part
     var stemNodes = Array.prototype.filter.call(card.children, function (c) {
-      return c !== title && !c.hasAttribute('data-tts-part') && !c.classList.contains('tts-btn');
+      return c !== title && !c.hasAttribute('data-tts-part') && !c.classList.contains('card-tools');
     });
     var stem = textOf(stemNodes).replace(/\\s+/g, ' ').trim();
     var prefix = parts.length && letters(stem) > 0 && letters(stem) <= 150 ? stem : '';
     // each sub-part gets its own button at the top corner of its question line
-    parts.forEach(function (p) {
+    if (LISTEN) parts.forEach(function (p) {
       var t = textOf(p.nodes);
       if (letters(t) < 12 || (SKIP_NUM && numerical(p.nodes, t))) return;
       p.anchor.classList.add('tts-host');
@@ -2069,14 +2151,40 @@ const listenJS = (skipNumericals: boolean) => `
     document.querySelectorAll('.q-card.tts-on').forEach(function (c) { if (c !== on) c.classList.remove('tts-on'); });
     if (on) on.classList.add('tts-on');
   };
+  // the app tells which cards are starred
+  window.__bmSet = function (list) {
+    Object.keys(stars).forEach(function (k) {
+      stars[k].classList.toggle('on', list.indexOf(Number(k)) >= 0);
+    });
+  };
+  // opened from "My Important": report where the card is, then flash it
+  window.__cardScroll = function (cid, title) {
+    var target = null;
+    if (title) cardList.forEach(function (c, i) { if (!target && titles[i] === title) target = c; });
+    if (!target) target = cardList[cid];
+    if (!target) return;
+    post({ cardY: target.getBoundingClientRect().top + window.scrollY });
+    target.classList.add('bm-flash');
+    setTimeout(function () { target.classList.remove('bm-flash'); }, 1900);
+  };
+  post({ ready: 1 });
   }, 60);
 })();
 `;
 
 const MathWebView = memo(
-  ({ chapterData, activeSection, activeSubSection, onScrollTop, listen }: any) => {
+  ({ chapterData, activeSection, activeSubSection, onScrollTop, listen, star, bmRef, jumpRef, onCardY }: any) => {
     const [height, setHeight] = useState(500);
     const webRef = useRef<any>(null);
+    // where this page sits in the chapter's scroll view (to scroll to a bookmarked card)
+    const topRef = useRef(0);
+    const sendStars = useCallback(() => {
+      const b = bmRef?.current;
+      if (!b) return;
+      pageBookmarks(b.chapterId, b.section, b.sub).then((list) =>
+        webRef.current?.injectJavaScript(`window.__bmSet && window.__bmSet(${JSON.stringify(list)}); true;`),
+      );
+    }, [bmRef]);
 
     // Listen button: mark the card that is being read (no re-render of the page)
     const sectionKey = `${activeSection}/${activeSubSection}`;
@@ -2460,7 +2568,7 @@ const MathWebView = memo(
       window.ReactNativeWebView.postMessage(h.toString());
     });
     observer.observe(document.body, { attributes: true, childList: true, subtree: true });
-    ${listen ? listenJS(skipNumericals) : ""}
+    ${listen || star ? cardToolsJS(skipNumericals, !!listen, !!star) : ""}
     true;
   `;
 
@@ -2479,6 +2587,7 @@ const MathWebView = memo(
 
     return (
       <View
+        onLayout={(e) => (topRef.current = e.nativeEvent.layout.y)}
         style={{
           height: Math.max(height + 10, 100),
           width: "100%",
@@ -2501,6 +2610,19 @@ const MathWebView = memo(
                 try {
                   const m = JSON.parse(event.nativeEvent.data);
                   if (m.tts && listen) playCard(`${sectionKey}:${m.i}`, m.title || "", m.text || "", ttsLang);
+                  else if (m.ready) {
+                    if (star) sendStars();
+                    const j = jumpRef?.current;
+                    const b = bmRef?.current;
+                    if (j && b && j.section === b.section && (j.sub || "") === b.sub)
+                      webRef.current?.injectJavaScript(
+                        `window.__cardScroll && window.__cardScroll(${Number(j.cid) || 0}, ${JSON.stringify(j.title || "")}); true;`,
+                      );
+                  } else if (m.bm && bmRef?.current) {
+                    toggleBookmark({ ...bmRef.current, cid: m.c, title: m.title || "", snippet: m.snippet || "" }).then(sendStars);
+                  } else if (typeof m.cardY === "number" && onCardY) {
+                    onCardY(topRef.current + m.cardY);
+                  }
                 } catch {}
               } else if (event.nativeEvent.data === "scroll_to_top") {
                 if (onScrollTop) onScrollTop();

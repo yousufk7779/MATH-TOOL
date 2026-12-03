@@ -16,6 +16,7 @@ import NoteEditorScreen from "@/screens/NoteEditorScreen";
 import QuizScreen from "@/screens/QuizScreen";
 import MistakeBookScreen from "@/screens/MistakeBookScreen";
 import ExamScreen from "@/screens/ExamScreen";
+import BookmarksScreen from "@/screens/BookmarksScreen";
 import ProgressScreen from "@/screens/ProgressScreen";
 
 import ClassSelectorScreen from "@/screens/ClassSelectorScreen";
@@ -79,6 +80,8 @@ export type RootStackParamList = {
     exerciseId?: string;
     questionId?: string;
     className?: string;
+    /** opened from My Important: the card to show */
+    jump?: { section: "overview" | "exercises" | "mcq"; sub?: string; cid: number; title?: string };
   };
   QuickNotes: { className?: string } | undefined;
   NoteEditor: { note?: Note; className?: string } | undefined;
@@ -86,6 +89,7 @@ export type RootStackParamList = {
   Quiz: { className?: string; quizBook?: string; quizSubject?: "English" | "Urdu"; daily?: boolean; mistakes?: string } | undefined;
   Mistakes: { className: string };
   Exam: { className: string };
+  Bookmarks: { className: string };
   Progress: { className?: string } | undefined;
   NewsEvents: { className?: string } | undefined;
   AboutEducator: { className?: string } | undefined;
@@ -147,6 +151,7 @@ export default function RootStackNavigator() {
       <Stack.Screen name="Quiz" component={QuizScreen} />
       <Stack.Screen name="Mistakes" component={MistakeBookScreen} />
       <Stack.Screen name="Exam" component={ExamScreen} />
+      <Stack.Screen name="Bookmarks" component={BookmarksScreen} />
       <Stack.Screen name="Progress" component={ProgressScreen} />
       <Stack.Screen name="QuickNotes" component={QuickNotesScreen} />
       <Stack.Screen
