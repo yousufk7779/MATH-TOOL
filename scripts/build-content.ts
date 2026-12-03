@@ -81,7 +81,10 @@ if (check) {
     }
   if (
     !fs.existsSync(MANIFEST) ||
-    fs.readFileSync(MANIFEST, "utf8") !== manifestSrc
+    // ignore line endings: Git may check the file out with CRLF on Windows
+    fs.readFileSync(MANIFEST, "utf8").replace(/
+/g, "
+") !== manifestSrc
   ) {
     console.log("stale: contentAssets.ts");
     stale++;
