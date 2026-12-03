@@ -39,7 +39,7 @@ import {
 import { SUBJECT_THEME, baseClass, isSeniorClass, quizSubjectsFor } from "@/utils/quizSubjects";
 import { stripOptionLabels } from "@/utils/option-labels";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
-import { generateChapterQuiz, hasChapterQuiz, quizBooksFor } from "@/utils/languageQuiz";
+import { generateChapterQuiz, hasChapterQuiz } from "@/utils/languageQuiz";
 import { URDU_FONT, URDU_FONT_BOLD, toUrduDigits, urduTextBox, useUrduFonts } from "@/utils/urduFont";
 
 type QuizState = "menu" | "active" | "result";
@@ -203,10 +203,6 @@ export default function QuizScreen() {
   const navigation = useNavigation();
   const route = useRoute<RouteProp<RootStackParamList, "Quiz">>();
   const className = route.params?.className;
-  // English or Urdu quiz with books (Class 7): "all" = book picker, or a book's key = its chapter picker
-  const quizBook = route.params?.quizBook;
-  const bookSubject = route.params?.quizSubject || "English";
-  const urduBooks = !!quizBook && bookSubject === "Urdu";
   // Daily Challenge (from the first screen): today's 10 mixed-subject questions, no subject menu
   const daily = !!route.params?.daily;
   // Mistake practice (from My Mistake Book): one subject's mistakes, or "all"
@@ -221,8 +217,6 @@ export default function QuizScreen() {
   const [showAnswer, setShowAnswer] = useState(false);
   const [loading, setLoading] = useState(false);
   const [quizSubject, setQuizSubject] = useState("Mathematics");
-  // set while practising one chapter, so "Play Again" stays in it
-  const [quizChapter, setQuizChapter] = useState<string | undefined>(undefined);
   const [answers, setAnswers] = useState<boolean[]>([]);
   const [praise, setPraise] = useState(PRAISE[0]);
   // result card line: best score so far in this subject (from My Progress)
@@ -241,7 +235,7 @@ export default function QuizScreen() {
   const [mistakeTotal, setMistakeTotal] = useState(0);
   // quizzes built from chapter MCQs carry explanations: give the feedback line room for 3 lines
   const explanationQuiz = questions.some((q) => !!q.explanation);
-  useUrduFonts(isUrdu || urduBooks || mixed);
+  useUrduFonts(isUrdu || mixed);
   // question/options area: scrolls only if its content is taller than the space it has
   const midScrollRef = useRef<any>(null);
   const [midBoxH, setMidBoxH] = useState(0);
@@ -250,8 +244,7 @@ export default function QuizScreen() {
   const [menuH, setMenuH] = useState(0);
 
   const startQuiz = useCallback(
-    async (subject: string = "Mathematics", chapterId?: string) => {
-      // Mathematics for Class 9 is now available
+    async (subject: string = "Mathematics") => {
 
       if (
         className &&
@@ -271,14 +264,13 @@ export default function QuizScreen() {
         // from the subject quiz banks
         const cls = className || "Class 10";
         const newQuestions = hasChapterQuiz(cls, subject)
-          ? await generateChapterQuiz(subject, cls, 10, chapterId)
+          ? await generateChapterQuiz(subject, cls, 10)
           : await generateQuizAsync(10, subject, cls);
         if (newQuestions.length === 0) {
           Alert.alert("Error", "No questions available to generate a quiz.");
           return;
         }
         setQuizSubject(subject);
-        setQuizChapter(chapterId);
         setMistakesAdded(0);
         setAnswers([]);
         setBestInfo(null);
@@ -354,13 +346,13 @@ export default function QuizScreen() {
   // Quiz menu button: refresh the mistake count whenever the menu shows
   useFocusEffect(
     useCallback(() => {
-      if (mixed || quizBook || !MISTAKE_CLASSES.includes(className || "Class 10")) return;
+      if (mixed || !MISTAKE_CLASSES.includes(className || "Class 10")) return;
       let alive = true;
       getMistakes(className || "Class 10").then((m) => alive && setMistakeTotal(m.length));
       return () => {
         alive = false;
       };
-    }, [mixed, quizBook, className, viewState]),
+    }, [mixed, className, viewState]),
   );
 
   // One question per screen: tapping an option only reveals the feedback; the learner moves on with "Next Question"
@@ -457,84 +449,8 @@ export default function QuizScreen() {
   const menuSubjects = quizSubjectsFor(className || "Class 10");
   const senior = isSeniorClass(className || "");
 
-  const openQuizMenu = (subject: string) => {
-    if (quizBooksFor(className || "Class 10", subject).length > 0)
-      (navigation as any).push("Quiz", { className, quizBook: "all", quizSubject: subject });
-    else startQuiz(subject);
-  };
-
-  // Class 7 English: Mixed Quiz + one button per book, then one button per chapter or poem of the chosen book.
-  // Class 7 Urdu has a single list: Mixed Quiz, then every lesson and poem in serial order on the same screen.
-  const renderBookMenu = () => {
-    const books = quizBooksFor(className || "Class 10", bookSubject);
-    const book = books.find((b) => b.key === quizBook);
-    const single = !book && books.length === 1 ? books[0] : undefined;
-    const chapterItems = (book || single)?.chapters.map((c) => ({
-      key: c.id,
-      label: urduBooks ? `${toUrduDigits(c.number)}۔ ${c.name}` : `${c.number}. ${c.name}`,
-      colors: c.gradient,
-      onPress: () => startQuiz(bookSubject, c.id),
-    })) || [];
-    const items: { key: string; label: string; colors: string[]; onPress: () => void }[] = book
-      ? chapterItems
-      : single
-        ? [
-            {
-              key: "mixed",
-              label: urduBooks ? "تمام اسباق کا کوئز" : "Mixed Quiz",
-              colors: SUBJECT_THEME[bookSubject].colors,
-              onPress: () => startQuiz(bookSubject),
-            },
-            ...chapterItems,
-          ]
-        : [
-          {
-            key: "mixed",
-            label: urduBooks ? "تمام اسباق کا کوئز" : "Mixed Quiz",
-            colors: SUBJECT_THEME[bookSubject].colors,
-            onPress: () => startQuiz(bookSubject),
-          },
-          ...books.map((b) => ({
-            key: b.key,
-            label: b.book,
-            colors: b.key === books[0].key ? ["#EC008C", "#FC6767"] : urduBooks ? ["#F39C12", "#D35400"] : ["#00C6FF", "#0072FF"],
-            onPress: () => (navigation as any).push("Quiz", { className, quizBook: b.key, quizSubject: bookSubject }),
-          })),
-        ];
-    return (
-      <View style={styles.bookMenu}>
-        <View style={styles.menuHeader}>
-          <ThemedText style={[styles.subtitle, urduBooks && styles.urSubtitle]}>
-            {urduBooks ? (book ? `اُردو کوئز: ${book.book}` : "اُردو کوئز") : book ? `${book.book} Quiz` : "English Quiz"}
-          </ThemedText>
-        </View>
-        <View style={styles.subjectButtonsContainer}>
-          {items.map((it) => (
-            <Pressable key={it.key} testID={`button-quiz-${it.key}`} style={styles.subjectButton} onPress={it.onPress}>
-              <LinearGradient
-                colors={it.colors as any}
-                start={{ x: 0, y: 0 }}
-                end={{ x: 1, y: 0 }}
-                style={[styles.startButton, urduBooks && styles.startButtonUr]}
-              >
-                <ThemedText style={[styles.startButtonText, styles.bookButtonText, urduBooks && styles.urBookButtonText]}>
-                  {/* ﷺ is a tall ligature: smaller, so it stays inside the button */}
-                  {it.label.includes("ﷺ") ? (
-                    <>
-                      {it.label.replace("ﷺ", "")}
-                      <ThemedText style={styles.urSmallLigature}>ﷺ</ThemedText>
-                    </>
-                  ) : (
-                    it.label
-                  )}
-                </ThemedText>
-              </LinearGradient>
-            </Pressable>
-          ))}
-        </View>
-      </View>
-    );
-  };
+  // a subject tile starts its quiz straight away (10 questions from all of the subject's chapters)
+  const openQuizMenu = (subject: string) => startQuiz(subject);
 
   // Quiz menu (every class): a row of tools, then the subjects in two columns (an odd last one spans
   // the row). No scrolling: the tiles take their height from the space the screen has, and on a short
@@ -1004,7 +920,7 @@ export default function QuizScreen() {
               <>
               <Pressable
                 style={({ pressed }) => [styles.resultPrimaryWrap, pressed && { opacity: 0.85 }]}
-                onPress={() => startQuiz(quizSubject, quizChapter)}
+                onPress={() => startQuiz(quizSubject)}
               >
                 <LinearGradient
                   colors={theme.colors as any}
@@ -1023,7 +939,7 @@ export default function QuizScreen() {
                 onPress={resetQuiz}
               >
                 <ThemedText style={[styles.resultSecondaryText, isUrdu && styles.urButtonText]} numberOfLines={1}>
-                  {isUrdu ? (quizChapter ? "دوسرا سبق منتخب کیجیے" : quizBook ? "اُردو کوئز پر واپس" : "دوسرا مضمون منتخب کیجیے") : quizChapter ? "Choose Another Chapter" : quizBook ? "Back to English Quiz" : "Choose Another Subject"}
+                  {isUrdu ? "دوسرا مضمون منتخب کیجیے" : "Choose Another Subject"}
                 </ThemedText>
               </Pressable>
               </>
@@ -1058,14 +974,13 @@ export default function QuizScreen() {
     >
       {viewState === "active" ? (
         renderActiveQuiz()
-      ) : viewState === "menu" && !mixed && !quizBook ? (
+      ) : viewState === "menu" && !mixed ? (
         renderMenu()
       ) : (
       <ScrollView
         contentContainerStyle={styles.scrollView}
         showsVerticalScrollIndicator={false}
       >
-        {viewState === "menu" && !mixed && quizBook && renderBookMenu()}
         {viewState === "menu" && mixed && (
           <View style={{ flex: 1, alignItems: "center", justifyContent: "center", paddingVertical: 80 }}>
             <ActivityIndicator size="large" color="#FF6D00" />
@@ -1094,26 +1009,6 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: "center",
     gap: MENU_GAP,
-  },
-  menuHeader: {
-    marginBottom: Spacing.xl,
-    alignItems: "center",
-  },
-  title: {
-    ...Typography.h2,
-    textAlign: "center",
-    marginBottom: Spacing.sm,
-    fontFamily: "NotoSans_400Regular",
-  },
-  subtitle: {
-    ...Typography.body,
-    textAlign: "center",
-    color: JiguuColors.textSecondary,
-    fontFamily: "NotoSans_400Regular",
-  },
-  subjectButtonsContainer: {
-    gap: Spacing.lg,
-    width: "100%",
   },
   subjectGrid: {
     flexDirection: "row",
@@ -1168,30 +1063,6 @@ const styles = StyleSheet.create({
     shadowOpacity: 0.3,
     shadowRadius: 8,
   },
-  startButton: {
-    flexDirection: "row",
-    paddingVertical: Spacing.lg,
-    paddingHorizontal: Spacing.xl,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  startButtonText: {
-    ...Typography.button,
-    color: "#FFF",
-    fontFamily: "NotoSans_400Regular",
-  },
-  // long chapter lists: grows with its buttons so the screen can scroll
-  bookMenu: {
-    flexGrow: 1,
-    justifyContent: "center",
-  },
-  bookButtonText: {
-    textAlign: "center",
-  },
-  startButtonUr: { paddingTop: 8, paddingBottom: 14 },
-  urSubtitle: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(17, 38) },
-  urBookButtonText: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(16, 36, 1.9, 0.7) },
-  urSmallLigature: { fontFamily: URDU_FONT, fontSize: 10, color: "#FFF" },
   // Active quiz — one fixed, non-scrolling screen: top bar, progress, question/options, reserved bottom panel
   quizScreen: {
     flex: 1,

@@ -84,8 +84,7 @@ export type RootStackParamList = {
   };
   QuickNotes: { className?: string } | undefined;
   NoteEditor: { note?: Note; className?: string } | undefined;
-  /** quizBook: "all" = book picker of a class's English or Urdu quiz, or a book's key = that book's chapter picker */
-  Quiz: { className?: string; quizBook?: string; quizSubject?: "English" | "Urdu"; daily?: boolean; mistakes?: string } | undefined;
+  Quiz: { className?: string; daily?: boolean; mistakes?: string } | undefined;
   Mistakes: { className: string };
   Exam: { className: string };
   Bookmarks: { className: string };

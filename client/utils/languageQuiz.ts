@@ -4,7 +4,7 @@
  * (English, Mathematics, Physics, Chemistry, Biology = Botany + Zoology, Education, Political Science).
  * Class 8 English units have no MCQs of their own: their quiz MCQs are in data/c8EnglishQuiz.
  * Class 7 English and Class 7 Urdu quiz MCQs are in data/c7EnglishQuiz and data/c7UrduQuiz, one set per chapter
- * or poem; the Quiz screen can start a mixed quiz or a quiz of one chapter.
+ * or poem; a subject's quiz mixes questions from all of its chapters.
  *
  * Each quiz takes one random MCQ from each of `count` randomly chosen chapters, so every start or replay
  * is different and, over a few plays, every chapter is covered. Options are shuffled and the correct
@@ -82,41 +82,6 @@ export function hasLanguageQuiz(className: string, subject: string): boolean {
     hasChapterQuiz(className, subject)
   );
 }
-
-/** A book, or a section of a book, in the Quiz screen's chapter picker */
-export interface QuizBook {
-  key: string;
-  book: string;
-  chapters: { id: string; number: number; name: string; gradient: string[] }[];
-}
-
-/** Books whose chapters can be practised one by one; a chapter is listed once its quiz is ready */
-export function quizBooksFor(className: string, subject: string): QuizBook[] {
-  if (className !== "Class 7") return [];
-  const books: QuizBook[] =
-    subject === "English"
-      ? ["Melody", "Let's Read"].map((book) => ({
-          key: book,
-          book,
-          chapters: C7_ENGLISH.filter(
-            (c) => c.book === book && c7EnglishQuizMcqs(c.id).length > 0,
-          ),
-        }))
-      : subject === "Urdu"
-        ? // one list of every lesson and poem in the book's serial order (not split into نثر / نظم)
-          [
-            {
-              key: "Lessons",
-              book: "اسباق",
-              chapters: C7_URDU.filter((c) => c7UrduQuizMcqs(c.id).length > 0).sort(
-                (a, b) => a.number - b.number,
-              ),
-            },
-          ]
-        : [];
-  return books.filter((b) => b.chapters.length > 0);
-}
-
 
 const shuffle = <T>(arr: T[]): T[] => {
   const a = [...arr];
