@@ -1888,32 +1888,42 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
 export default memo(SolutionScreen);
 
 /**
- * Script added to a chapter page for the Listen button: a speaker icon in the title of every
- * card (.q-card with a .q-title), which sends that card's question and full answer to the app.
- * Physics / Chemistry numerical cards (equations with numbers, fractions, units) get no icon.
+ * Script added to a chapter page for the Listen button: a speaker icon pinned to the top corner
+ * (top-left on Urdu pages) of every card (.q-card with a .q-title), and one more on each sub-part
+ * (.sub-item, or a .sub-q with the answer after it). A card button reads the card without its
+ * sub-parts; a sub-part button reads that sub-part (after a short instruction such as
+ * "State whether true or false:"). Title-only header cards and Physics / Chemistry numericals
+ * (equations with numbers, fractions, units) get no icon.
  */
 const listenJS = (skipNumericals: boolean) => `
 (function () {
   if (window.__ttsInit) return;
   window.__ttsInit = true;
   var SKIP_NUM = ${skipNumericals ? "true" : "false"};
-  var ICON = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>';
+  var ICON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>';
   var css = document.createElement('style');
-  css.innerHTML = '.tts-btn{margin-inline-start:auto;flex-shrink:0;width:32px;height:32px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.10);cursor:pointer;-webkit-tap-highlight-color:transparent;}'
-    + '.q-card.tts-on{border-color:var(--tts-ac) !important;box-shadow:0 0 0 1.5px var(--tts-ac) !important;}'
-    + '.q-card.tts-on .tts-btn{background:var(--tts-ac);}'
-    + '.q-card.tts-on .tts-btn svg{stroke:#0B0F1A;}';
+  css.innerHTML =
+    '.tts-host{position:relative !important;padding-inline-end:42px !important;}' +
+    '.tts-btn{position:absolute;top:0;inset-inline-end:0;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.10);color:var(--tts-ac);cursor:pointer;z-index:2;-webkit-tap-highlight-color:transparent;}' +
+    '.q-card.tts-card{position:relative !important;}' +
+    '.q-card.tts-card > .tts-btn{top:10px;inset-inline-end:10px;}' +
+    '.q-card.tts-card > .q-title{padding-inline-end:40px !important;}' +
+    '.q-card.tts-on{border-color:var(--tts-ac) !important;box-shadow:0 0 0 1.5px var(--tts-ac) !important;}' +
+    '.tts-btn.tts-btn-on{background:var(--tts-ac);color:#0B0F1A;}';
   document.head.appendChild(css);
+
   var SKIP = /^(svg|img|style|script|button|video|audio|canvas)$/;
   var BLOCK = /^(div|p|li|ul|ol|tr|table|h[1-6]|br|section|blockquote)$/;
-  function textOf(root) {
+  // text of the given nodes; skips speaker buttons, pictures and (unless it is the root) sub-parts
+  function textOf(nodes) {
     var out = '';
-    (function walk(n) {
+    function walk(n, isRoot) {
       if (n.nodeType === 3) { out += n.nodeValue; return; }
       if (n.nodeType !== 1) return;
       var tag = n.tagName.toLowerCase();
       var cl = n.classList;
       if (SKIP.test(tag) || cl.contains('tts-btn') || cl.contains('diagram-card') || cl.contains('diagram-wrapper')) return;
+      if (!isRoot && n.hasAttribute('data-tts-part')) return;
       if (cl.contains('frac')) {
         var nu = n.querySelector('.num'), de = n.querySelector('.den');
         out += ' ' + (nu ? nu.textContent : '') + ' by ' + (de ? de.textContent : '') + ' ';
@@ -1921,49 +1931,110 @@ const listenJS = (skipNumericals: boolean) => `
       }
       if (tag === 'sup') {
         var t = (n.textContent || '').trim();
-        out += t === '2' ? '\\u00b2' : t === '3' ? '\\u00b3' : ' power ' + t + ' ';
+        out += t === '2' ? '²' : t === '3' ? '³' : ' power ' + t + ' ';
         return;
       }
       var block = BLOCK.test(tag);
       if (block) out += '\\n';
-      for (var c = n.firstChild; c; c = c.nextSibling) walk(c);
+      for (var c = n.firstChild; c; c = c.nextSibling) walk(c, false);
       if (tag === 'td' || tag === 'th') out += ', ';
       if (block) out += '\\n';
-    })(root);
+    }
+    nodes.forEach(function (n) { walk(n, true); });
     return out;
   }
-  function numerical(card, text) {
+  function numerical(nodes, text) {
     var score = 0;
-    if (card.querySelector('.frac, .lad, .ldv, .mat, .det')) score += 2;
-    var eq = (text.match(/[0-9)]\\s*[=\\u00d7\\u00f7]\\s*[-\\u2212]?\\s*[0-9(]|=\\s*[-\\u2212]?\\s*[0-9]/g) || []).length;
+    if (nodes.some(function (n) { return n.nodeType === 1 && (n.matches('.frac, .lad, .ldv, .mat, .det') || n.querySelector('.frac, .lad, .ldv, .mat, .det')); })) score += 2;
+    var eq = (text.match(/[0-9)]\\s*[=×÷]\\s*[-−]?\\s*[0-9(]|=\\s*[-−]?\\s*[0-9]/g) || []).length;
     score += eq >= 2 ? 2 : eq;
     if (/\\b(Given|Calculate|Find|Compute|Determine)\\b/.test(text) && /[0-9]/.test(text)) score += 1;
-    if (/[0-9]\\s?(m\\/s|km\\/h|kg|N|J|W|V|A|mol|cm|mm|nm|Hz|Pa|K|g|mL|L|s|\\u03a9|\\u00b0C)\\b/.test(text)) score += 1;
+    if (/[0-9]\\s?(m\\/s|km\\/h|kg|N|J|W|V|A|mol|cm|mm|nm|Hz|Pa|K|g|mL|L|s|Ω|°C)\\b/.test(text)) score += 1;
     return score >= 3;
   }
-  var cards = Array.prototype.slice.call(document.querySelectorAll('.q-card'));
-  cards.forEach(function (card, i) {
-    var title = card.querySelector('.q-title');
-    if (!title) return;
-    var text = textOf(card);
-    if (text.replace(/\\s/g, '').length < 25) return;
-    if (SKIP_NUM && numerical(card, text)) return;
-    card.style.setProperty('--tts-ac', getComputedStyle(title).color || '#FFFFFF');
+  var letters = function (t) { return t.replace(/\\s/g, '').length; };
+
+  // sub-parts of a card: a .sub-item box, or a .sub-q with the answer that follows it
+  function subParts(card) {
+    var parts = [];
+    var subqs = card.querySelectorAll('.sub-q');
+    for (var k = 0; k < subqs.length; k++) {
+      var q = subqs[k];
+      var box = q.closest('.sub-item');
+      if (box && card.contains(box)) {
+        if (!parts.some(function (p) { return p.anchor === q || p.nodes[0] === box; })) parts.push({ anchor: q, nodes: [box] });
+        continue;
+      }
+      var nodes = [q];
+      for (var s = q.nextElementSibling; s; s = s.nextElementSibling) {
+        if (s.classList.contains('sub-q') || s.classList.contains('sub-item') || s.querySelector('.sub-q')) break;
+        nodes.push(s);
+      }
+      parts.push({ anchor: q, nodes: nodes });
+    }
+    return parts;
+  }
+
+  var items = [];
+  function addButton(host, ac, label, nodes, card, prefix) {
     var b = document.createElement('span');
     b.className = 'tts-btn';
     b.setAttribute('role', 'button');
     b.setAttribute('aria-label', 'Listen');
     b.innerHTML = ICON;
+    b.style.setProperty('--tts-ac', ac);
+    var i = items.length;
+    items.push({ card: card, btn: b });
     b.addEventListener('click', function (e) {
       e.preventDefault();
       e.stopPropagation();
-      var label = (title.textContent || '').replace(/\\s+/g, ' ').trim().slice(0, 60);
-      window.ReactNativeWebView.postMessage(JSON.stringify({ tts: 1, i: i, title: label, text: textOf(card) }));
+      var text = (prefix ? prefix + '\\n' : '') + textOf(nodes);
+      window.ReactNativeWebView.postMessage(JSON.stringify({ tts: 1, i: i, title: label, text: text }));
     });
-    title.appendChild(b);
+    host.appendChild(b);
+  }
+
+  document.querySelectorAll('.q-card').forEach(function (card) {
+    var title = card.querySelector('.q-title');
+    if (!title) return;
+    var ac = getComputedStyle(title).color || '#FFFFFF';
+    card.style.setProperty('--tts-ac', ac);
+    var titleText = (title.textContent || '').replace(/\\s+/g, ' ').trim().slice(0, 60);
+    var parts = subParts(card);
+    parts.forEach(function (p) { p.nodes.forEach(function (n) { n.setAttribute('data-tts-part', '1'); }); });
+
+    // whole card (title, question or passage), without its sub-parts
+    var main = textOf([card]);
+    var titleLen = letters(title.textContent || '');
+    // a card with only a title (section header) gets no button
+    var mainOk = letters(main) - titleLen >= (parts.length ? 60 : 25);
+    if (mainOk && !(SKIP_NUM && numerical([card], main))) {
+      card.classList.add('tts-card');
+      addButton(card, ac, titleText, [card], card);
+    }
+    // a short instruction above the sub-parts ("State whether true or false:") is read before each sub-part
+    var stemNodes = Array.prototype.filter.call(card.children, function (c) {
+      return c !== title && !c.hasAttribute('data-tts-part') && !c.classList.contains('tts-btn');
+    });
+    var stem = textOf(stemNodes).replace(/\\s+/g, ' ').trim();
+    var prefix = parts.length && letters(stem) > 0 && letters(stem) <= 150 ? stem : '';
+    // each sub-part gets its own button at the top corner of its question line
+    parts.forEach(function (p) {
+      var t = textOf(p.nodes);
+      if (letters(t) < 12 || (SKIP_NUM && numerical(p.nodes, t))) return;
+      p.anchor.classList.add('tts-host');
+      var label = (p.anchor.textContent || '').replace(/\\s+/g, ' ').trim().slice(0, 60);
+      addButton(p.anchor, ac, label, p.nodes, card, prefix);
+    });
   });
+
   window.__ttsMark = function (k) {
-    cards.forEach(function (c, j) { c.classList.toggle('tts-on', j === k); });
+    items.forEach(function (it, j) {
+      it.btn.classList.toggle('tts-btn-on', j === k);
+    });
+    var on = k >= 0 && items[k] ? items[k].card : null;
+    document.querySelectorAll('.q-card.tts-on').forEach(function (c) { if (c !== on) c.classList.remove('tts-on'); });
+    if (on) on.classList.add('tts-on');
   };
 })();
 `;

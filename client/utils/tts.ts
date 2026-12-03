@@ -20,9 +20,15 @@ export interface TtsState {
   rate: number;
 }
 
-export const TTS_RATES = [1, 1.25, 0.75];
+// default 0.9x: a little slower than the phone voice's normal speed, easier to follow
+export const TTS_RATES = [0.9, 1, 1.25, 0.75];
 
-let state: TtsState = { cardKey: null, label: "", status: "idle", rate: 1 };
+let state: TtsState = {
+  cardKey: null,
+  label: "",
+  status: "idle",
+  rate: TTS_RATES[0],
+};
 const listeners = new Set<() => void>();
 const setState = (patch: Partial<TtsState>) => {
   const next = { ...state, ...patch };
@@ -238,7 +244,7 @@ export function stop() {
   finish();
 }
 
-/** 1x → 1.25x → 0.75x → 1x; the current sentence restarts at the new speed */
+/** 0.9x → 1x → 1.25x → 0.75x → 0.9x; the current sentence restarts at the new speed */
 export function cycleRate() {
   const next =
     TTS_RATES[(TTS_RATES.indexOf(state.rate) + 1) % TTS_RATES.length];
