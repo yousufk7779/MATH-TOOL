@@ -79,7 +79,9 @@ export const JiguuLogo = memo(function JiguuLogo({
     (typeof params?.chapterId === "string" &&
       params.chapterId.startsWith("c7-"));
 
-  const isClassSelector = route.name === "ClassSelector";
+  // the first screen, and Search opened from it (no class chosen)
+  const isClassSelector =
+    route.name === "ClassSelector" || (route.name === "Search" && !params?.className);
 
   if (isClass12) subtitleSuffix = "Class 12";
   else if (isClass11) subtitleSuffix = "Class 11";

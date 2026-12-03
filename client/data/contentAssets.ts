@@ -613,3 +613,4 @@ export const CONTENT_ASSETS: Record<string, number> = {
   "sst-his-c9-5": require("../../assets/content/sst_his_c9_5.jgz"),
   "sst-his-c9-6": require("../../assets/content/sst_his_c9_6.jgz"),
 };
+export const SEARCH_INDEX: number = require("../../assets/content/search_index.jgz");

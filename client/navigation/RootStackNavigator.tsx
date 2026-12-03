@@ -17,6 +17,7 @@ import QuizScreen from "@/screens/QuizScreen";
 import MistakeBookScreen from "@/screens/MistakeBookScreen";
 import ExamScreen from "@/screens/ExamScreen";
 import BookmarksScreen from "@/screens/BookmarksScreen";
+import SearchScreen from "@/screens/SearchScreen";
 import ProgressScreen from "@/screens/ProgressScreen";
 
 import ClassSelectorScreen from "@/screens/ClassSelectorScreen";
@@ -90,6 +91,7 @@ export type RootStackParamList = {
   Mistakes: { className: string };
   Exam: { className: string };
   Bookmarks: { className: string };
+  Search: { className?: string } | undefined;
   Progress: { className?: string } | undefined;
   NewsEvents: { className?: string } | undefined;
   AboutEducator: { className?: string } | undefined;
@@ -152,6 +154,7 @@ export default function RootStackNavigator() {
       <Stack.Screen name="Mistakes" component={MistakeBookScreen} />
       <Stack.Screen name="Exam" component={ExamScreen} />
       <Stack.Screen name="Bookmarks" component={BookmarksScreen} />
+      <Stack.Screen name="Search" component={SearchScreen} />
       <Stack.Screen name="Progress" component={ProgressScreen} />
       <Stack.Screen name="QuickNotes" component={QuickNotesScreen} />
       <Stack.Screen

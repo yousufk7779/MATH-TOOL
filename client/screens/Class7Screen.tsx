@@ -19,7 +19,7 @@ function Class7Screen() {
   const navigation = useNavigation<Class7ScreenNavigationProp>();
 
   return (
-    <ScreenWrapper showBackButton hideHomeButton>
+    <ScreenWrapper showBackButton hideHomeButton search="Class 7">
       <ScrollView
         style={styles.scrollView}
         contentContainerStyle={styles.content}

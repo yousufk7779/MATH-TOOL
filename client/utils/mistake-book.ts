@@ -6,6 +6,9 @@
  */
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import type { QuizQuestion } from "@/utils/quiz-engine";
+import { classOfChapter, subjectOfChapter } from "@/utils/chapter-info";
+
+export { classOfChapter, subjectOfChapter };
 
 const KEY = "@jiguu_mistakes_v1";
 const KEEP_PER_CLASS = 300;
@@ -161,23 +164,6 @@ export async function recordPractice(
 }
 
 // ---- chapter MCQ tab -----------------------------------------------------------------------
-/** Class of a chapter (Class 7–10 only; null for Class 11–12) */
-export function classOfChapter(id: string): string | null {
-  if (/^c1[12]-/.test(id)) return null;
-  if (/^c7-/.test(id)) return "Class 7";
-  if (/^c8-/.test(id)) return "Class 8";
-  if (/^c9-|-c9-/.test(id)) return "Class 9";
-  return "Class 10";
-}
-/** Quiz subject of a chapter, matching the Quiz menu */
-export function subjectOfChapter(id: string): string {
-  if (/urdu/.test(id)) return "Urdu";
-  if (/eng/.test(id)) return "English";
-  if (/math|^ch\d/.test(id)) return "Mathematics";
-  if (/sst|his|geo|civ|eco/.test(id)) return "Social Science";
-  return "Science";
-}
-
 /** A chapter MCQ ({ options, correctAnswer: "a".."d" or the option text }) in quiz form */
 export function chapterMcqToQuestion(
   mcq: {

@@ -4,6 +4,7 @@
  * a chapter is read, inflated and parsed only when it is opened, then kept in memory.
  */
 import { useEffect, useState } from "react";
+import { Platform } from "react-native";
 import { Asset } from "expo-asset";
 import { File } from "expo-file-system";
 import { inflate } from "pako";
@@ -24,15 +25,25 @@ export function getCachedChapterContent(
   return cache.get(chapterId);
 }
 
+/** Read and inflate one of the compressed files in assets/content */
+export async function readCompressedAsset(mod: number): Promise<string> {
+  const asset = Asset.fromModule(mod);
+  // web preview (development only): the file is served by the bundler
+  if (Platform.OS === "web") {
+    const res = await fetch(asset.uri);
+    return inflate(new Uint8Array(await res.arrayBuffer()), { to: "string" });
+  }
+  if (!asset.localUri) await asset.downloadAsync();
+  const bytes = await new File(asset.localUri || asset.uri).bytes();
+  return inflate(bytes, { to: "string" });
+}
+
 async function readChapter(
   chapterId: string,
 ): Promise<ChapterContent | undefined> {
   const mod = CONTENT_ASSETS[chapterId];
   if (mod == null) return undefined;
-  const asset = Asset.fromModule(mod);
-  if (!asset.localUri) await asset.downloadAsync();
-  const bytes = await new File(asset.localUri || asset.uri).bytes();
-  const data = JSON.parse(inflate(bytes, { to: "string" })) as ChapterContent;
+  const data = JSON.parse(await readCompressedAsset(mod)) as ChapterContent;
   cache.set(chapterId, data);
   return data;
 }

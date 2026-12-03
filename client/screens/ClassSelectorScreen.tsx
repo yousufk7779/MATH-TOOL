@@ -25,7 +25,7 @@ function ClassSelectorScreen() {
   const compact = useWindowDimensions().height < 720;
 
   return (
-    <ScreenWrapper>
+    <ScreenWrapper search="All">
       <ScrollView
         style={styles.scrollView}
         contentContainerStyle={[styles.content, styles.centeredContent]}

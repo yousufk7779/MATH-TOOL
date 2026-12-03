@@ -4,7 +4,9 @@
  * sub-tab, card number and title), so the list can open the chapter right at that card.
  */
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { classOfChapter, subjectOfChapter } from "@/utils/mistake-book";
+import { chapterClass, chapterSubject } from "@/utils/chapter-info";
+
+export { chapterClass, chapterSubject };
 
 const KEY = "@jiguu_bookmarks_v1";
 const MAX = 500;
@@ -56,27 +58,6 @@ export const onBookmarksChange = (l: () => void) => {
     listeners.delete(l);
   };
 };
-
-/** Class of any chapter, Class 7–12 */
-export function chapterClass(id: string): string {
-  if (/^c11-/.test(id)) return "Class 11";
-  if (/^c12-/.test(id)) return "Class 12";
-  return classOfChapter(id) || "Class 10";
-}
-/** Subject name of any chapter, for grouping the list */
-export function chapterSubject(id: string): string {
-  if (/^c1[12]-/.test(id)) {
-    if (/-phy-/.test(id)) return "Physics";
-    if (/-chem-/.test(id)) return "Chemistry";
-    if (/-bot-/.test(id)) return "Botany";
-    if (/-zoo-/.test(id)) return "Zoology";
-    if (/-math-/.test(id)) return "Mathematics";
-    if (/-eng-/.test(id)) return "English";
-    if (/-edu-/.test(id)) return "Education";
-    if (/-pol-/.test(id)) return "Political Science";
-  }
-  return subjectOfChapter(id);
-}
 
 const keyOf = (
   b: Pick<Bookmark, "chapterId" | "section" | "sub" | "cid" | "title">,

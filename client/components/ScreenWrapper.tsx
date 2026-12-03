@@ -18,6 +18,8 @@ interface ScreenWrapperProps {
   confirmLeave?: (proceed: () => void) => void;
   /** Urdu subject screens: Urdu captions/title in the header. */
   urdu?: boolean;
+  /** Show the 🔍 Search button in the header ("All", or the class to search in first) */
+  search?: string;
 }
 
 export const ScreenWrapper = memo(function ScreenWrapper({
@@ -29,6 +31,7 @@ export const ScreenWrapper = memo(function ScreenWrapper({
   homeRoute,
   confirmLeave,
   urdu,
+  search,
 }: ScreenWrapperProps) {
   // Edge-to-edge: top/bottom insets are applied by StaticHeader and
   // CreatorCredit; left/right insets keep content clear of a display
@@ -41,7 +44,7 @@ export const ScreenWrapper = memo(function ScreenWrapper({
         { paddingLeft: insets.left, paddingRight: insets.right },
       ]}
     >
-      <StaticHeader />
+      <StaticHeader search={search} />
       {showBackButton ? (
         <NavigationButtons
           title={title}
