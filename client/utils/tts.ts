@@ -7,7 +7,7 @@
  * sentence, and Play continues from that sentence.
  */
 import { useSyncExternalStore } from "react";
-import { Alert } from "react-native";
+import { Alert, Linking } from "react-native";
 import * as Speech from "expo-speech";
 
 export type TtsLang = "en" | "ur";
@@ -100,7 +100,13 @@ const best = (vs: Speech.Voice[]) =>
       Number(a.quality === Speech.VoiceQuality.Enhanced),
   )[0];
 
-type Picked = { ok: boolean; id?: string; language: string };
+/** missing: "none" = the phone has no reading voice at all; "ur" = no Urdu voice */
+type Picked = {
+  ok: boolean;
+  id?: string;
+  language: string;
+  missing?: "none" | "ur";
+};
 const picked: Partial<Record<TtsLang, Picked>> = {};
 
 /** Best voice for a language, worked out once per app run */
@@ -127,13 +133,20 @@ export async function warmUpTts(l: TtsLang) {
 }
 
 async function findVoice(l: TtsLang): Promise<Picked> {
-  const voices = (await getVoices()).filter(isOffline);
+  const all = await getVoices();
+  // no voices even after the engine had time to start: no speech engine / voice on this phone
+  if (!all.length)
+    return {
+      ok: false,
+      language: l === "ur" ? "ur-PK" : "en-IN",
+      missing: "none",
+    };
+  const voices = all.filter(isOffline);
   if (l === "ur") {
-    const all = await getVoices();
     const ur = voices.filter((v) => langOf(v).startsWith("ur"));
-    // empty list = engine did not report voices; try anyway
-    if (all.length && !all.some((v) => langOf(v).startsWith("ur")))
-      return { ok: false, language: "ur-PK" };
+    // never read Urdu with an English voice: ask for the Urdu voice instead
+    if (!all.some((v) => langOf(v).startsWith("ur")))
+      return { ok: false, language: "ur-PK", missing: "ur" };
     const v = best(ur);
     return {
       ok: true,
@@ -328,6 +341,60 @@ function toChunks(text: string, l: TtsLang): string[] {
   );
 }
 
+// ---- help when a voice is missing ---------------------------------------------
+const GOOGLE_TTS = "com.google.android.tts";
+
+/** Google's "download voices" screen; else the phone's text-to-speech settings; else the Play Store */
+async function openVoiceDownload() {
+  const tries = [
+    () => Linking.sendIntent("android.speech.tts.engine.INSTALL_TTS_DATA"),
+    () => Linking.sendIntent("com.android.settings.TTS_SETTINGS"),
+    () => Linking.openURL(`market://details?id=${GOOGLE_TTS}`),
+  ];
+  for (const t of tries) {
+    try {
+      await t();
+      return;
+    } catch {
+      // try the next way
+    }
+  }
+}
+
+/** Play Store page of Google's free speech app (the voice engine) */
+async function openVoiceApp() {
+  try {
+    await Linking.openURL(`market://details?id=${GOOGLE_TTS}`);
+  } catch {
+    Linking.openURL(
+      `https://play.google.com/store/apps/details?id=${GOOGLE_TTS}`,
+    ).catch(() => {});
+  }
+}
+
+function showVoiceHelp(missing: "none" | "ur" | "en") {
+  if (missing === "none") {
+    Alert.alert(
+      "Voice not available",
+      'This phone does not have a reading voice yet.\n\nTap Install Voice to get the free "Speech Services by Google" app from the Play Store, then tap the speaker again.\n\nInternet is needed only for this download. After that, listening works offline.',
+      [
+        { text: "Not now", style: "cancel" },
+        { text: "Install Voice", onPress: openVoiceApp },
+      ],
+    );
+    return;
+  }
+  const lang = missing === "ur" ? "Urdu" : "English (India)";
+  Alert.alert(
+    `${missing === "ur" ? "Urdu" : "English"} voice not installed`,
+    `To listen to these lessons, download the ${lang} voice once.\n\nTap Download Voice, choose ${lang} in the list and tap the download button.\n\nInternet is needed only for this download. After that, listening works offline.`,
+    [
+      { text: "Not now", style: "cancel" },
+      { text: "Download Voice", onPress: openVoiceDownload },
+    ],
+  );
+}
+
 // ---- playback ---------------------------------------------------------------
 function speakFrom(i: number) {
   const my = ++session;
@@ -345,7 +412,11 @@ function speakFrom(i: number) {
       if (my === session) speakFrom(index + 1);
     },
     onError: () => {
-      if (my === session) finish();
+      if (my !== session) return;
+      const first = index === 0;
+      finish();
+      if (first)
+        showVoiceHelp(voiceLang.toLowerCase().startsWith("ur") ? "ur" : "en");
     },
   });
 }
@@ -382,10 +453,7 @@ export async function playCard(
   if (my !== session) return; // stopped or another card tapped meanwhile
   if (!voice.ok) {
     finish();
-    Alert.alert(
-      "Urdu voice not installed",
-      "To listen to Urdu lessons, add the Urdu voice on your phone:\n\nSettings → Text-to-speech output → Google Text-to-speech → Install voice data → Urdu\n\nThe menu names can differ a little on some phones.",
-    );
+    showVoiceHelp(voice.missing || (l === "ur" ? "ur" : "en"));
     return;
   }
   chunks = pieces;
