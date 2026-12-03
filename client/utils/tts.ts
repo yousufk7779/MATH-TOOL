@@ -80,27 +80,42 @@ async function getVoices(): Promise<Speech.Voice[]> {
 const langOf = (v: Speech.Voice) =>
   (v.language || "").toLowerCase().replace("_", "-");
 
+/** Voices that need the internet are left out: the app works offline */
+const isOffline = (v: Speech.Voice) =>
+  !/network|online/i.test(`${v.identifier} ${v.name}`);
+/** Clearest first: "Enhanced" (high quality) voices before the default ones */
+const best = (vs: Speech.Voice[]) =>
+  [...vs].sort(
+    (a, b) =>
+      Number(b.quality === Speech.VoiceQuality.Enhanced) -
+      Number(a.quality === Speech.VoiceQuality.Enhanced),
+  )[0];
+
 async function pickVoice(
   l: TtsLang,
 ): Promise<{ ok: boolean; id?: string; language: string }> {
-  const voices = await getVoices();
+  const voices = (await getVoices()).filter(isOffline);
   if (l === "ur") {
+    const all = await getVoices();
     const ur = voices.filter((v) => langOf(v).startsWith("ur"));
     // empty list = engine did not report voices; try anyway
-    if (voices.length && !ur.length) return { ok: false, language: "ur-PK" };
-    const best = ur.find((v) => !/network/i.test(v.identifier)) || ur[0];
+    if (all.length && !all.some((v) => langOf(v).startsWith("ur")))
+      return { ok: false, language: "ur-PK" };
+    const v = best(ur);
     return {
       ok: true,
-      id: best?.identifier,
-      language: best ? langOf(best) : "ur-PK",
+      id: v?.identifier,
+      language: v ? v.language.replace("_", "-") : "ur-PK",
     };
   }
-  const en = voices.filter((v) => langOf(v).startsWith("en-in"));
-  const best = en.find((v) => !/network/i.test(v.identifier)) || en[0];
+  // Indian English first; any other offline English voice next; else the phone's default
+  const v =
+    best(voices.filter((x) => langOf(x).startsWith("en-in"))) ||
+    best(voices.filter((x) => langOf(x).startsWith("en")));
   return {
     ok: true,
-    id: best?.identifier,
-    language: best ? langOf(best) : "en-IN",
+    id: v?.identifier,
+    language: v ? v.language.replace("_", "-") : "en-IN",
   };
 }
 
@@ -108,29 +123,145 @@ async function pickVoice(
 const EMOJI =
   /[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}✦✧★☆✓✔✗✘•◆◇▶►]/gu;
 
-/** Symbols that a voice would skip or misread (English pages only) */
+const ROMAN: Record<string, number> = {
+  i: 1,
+  ii: 2,
+  iii: 3,
+  iv: 4,
+  v: 5,
+  vi: 6,
+  vii: 7,
+  viii: 8,
+  ix: 9,
+  x: 10,
+  xi: 11,
+  xii: 12,
+};
+
+// unit after a number -> words (longest first). Single letters need a space before them,
+// so "1990s" or "5A" are left alone.
+const UNITS: [string, string][] = [
+  ["km/h", "kilometres per hour"],
+  ["m/s²", "metres per second squared"],
+  ["m/s", "metres per second"],
+  ["kWh", "kilowatt hours"],
+  ["kW", "kilowatts"],
+  ["kJ", "kilojoules"],
+  ["km", "kilometres"],
+  ["cm", "centimetres"],
+  ["mm", "millimetres"],
+  ["nm", "nanometres"],
+  ["kg", "kilograms"],
+  ["mg", "milligrams"],
+  ["mL", "millilitres"],
+  ["mol", "moles"],
+  ["min", "minutes"],
+  ["Hz", "hertz"],
+  ["Pa", "pascals"],
+  ["eV", "electron volts"],
+  ["mA", "milliamperes"],
+  ["μC", "microcoulombs"],
+  ["μF", "microfarads"],
+  ["J", "joules"],
+  ["N", "newtons"],
+  ["W", "watts"],
+  ["V", "volts"],
+  ["A", "amperes"],
+  ["K", "kelvin"],
+  ["s", "seconds"],
+  ["g", "grams"],
+  ["m", "metres"],
+  ["L", "litres"],
+];
+const esc = (u: string) => u.replace(/[/]/g, "\\/");
+const UNIT_RE = new RegExp(
+  `(\\d)(${UNITS.map(([u]) => (u.length > 1 ? `\\s?${esc(u)}` : `\\s${esc(u)}`)).join("|")})(?![A-Za-z0-9²])`,
+  "g",
+);
+const UNIT_WORD = new Map(UNITS.map(([u, w]) => [u, w]));
+
+const SUP: Record<string, string> = {
+  "⁰": "0",
+  "¹": "1",
+  "²": "2",
+  "³": "3",
+  "⁴": "4",
+  "⁵": "5",
+  "⁶": "6",
+  "⁷": "7",
+  "⁸": "8",
+  "⁹": "9",
+  "⁻": "minus ",
+  "⁺": "plus ",
+};
+
+/** Words, abbreviations, units and symbols said the way a teacher reads them (English pages only) */
 function speakableEnglish(t: string): string {
-  return t
-    .replace(/°\s?C\b/g, " degree Celsius")
-    .replace(/°/g, " degrees")
-    .replace(/²/g, " square")
-    .replace(/³/g, " cube")
-    .replace(/√\s*/g, " root of ")
-    .replace(/×/g, " into ")
-    .replace(/÷/g, " divided by ")
-    .replace(/[→⟶]/g, " gives ")
-    .replace(/⇌/g, " gives, reversibly, ")
-    .replace(/≈/g, " approximately ")
-    .replace(/≠/g, " not equal to ")
-    .replace(/≤/g, " less than or equal to ")
-    .replace(/≥/g, " greater than or equal to ")
-    .replace(/±/g, " plus or minus ")
-    .replace(/\s<\s/g, " less than ")
-    .replace(/\s>\s/g, " greater than ")
-    .replace(/π/g, " pi ")
-    .replace(/Δ/g, " delta ")
-    .replace(/Ω/g, " ohm ")
-    .replace(/\s=\s/g, " equals ");
+  return (
+    t
+      // "Q1." / "Q 12:" -> "Question 1"
+      .replace(/\bQ\s?(\d+)\b\.?/g, "Question $1")
+      // (i), (ii) … -> "Part 1." at the start of a line or sentence, else ", part 1,"
+      .replace(
+        /(^|[.!?:]\s*|\n\s*)?\(([ivx]{1,4})\)/g,
+        (m, lead: string | undefined, r: string) =>
+          !ROMAN[r]
+            ? m
+            : lead !== undefined
+              ? `${lead}Part ${ROMAN[r]}. `
+              : `, part ${ROMAN[r]}, `,
+      )
+      .replace(/\bi\.\s?e\.?(?=[\s,])/g, "that is")
+      .replace(/\be\.\s?g\.?(?=[\s,])/g, "for example")
+      .replace(/\betc\./g, "etcetera.")
+      .replace(/\bviz\./g, "namely")
+      .replace(/\bvs\.?(?=\s)/g, "versus")
+      .replace(/\bapprox\./g, "approximately")
+      .replace(/\bFig\.\s?/g, "Figure ")
+      .replace(/\bEq\.\s?/g, "Equation ")
+      .replace(/\bNo\.\s?(?=\d)/g, "number ")
+      .replace(/\bAns\b\.?:?/g, "Answer:")
+      .replace(/_{3,}/g, " blank ")
+      .replace(/&/g, " and ")
+      // units after numbers: 10 km/h, 5 kg, 20 m
+      .replace(
+        UNIT_RE,
+        (m, d: string, u: string) => `${d} ${UNIT_WORD.get(u.trim()) || u}`,
+      )
+      // powers: 10⁴, C⁻¹ (a single ² or ³ is said as square / cube below)
+      .replace(
+        /[⁻⁺]?[⁰¹²³⁴⁵⁶⁷⁸⁹]{2,}|[⁻⁺][⁰¹²³⁴⁵⁶⁷⁸⁹]+|[⁰¹⁴⁵⁶⁷⁸⁹]/g,
+        (p) => ` to the power ${[...p].map((c) => SUP[c] ?? c).join("")} `,
+      )
+      // minus sign before a number
+      .replace(/(^|[\s(=,:])−\s?(?=\d)/g, "$1minus ")
+      .replace(/°\s?C\b/g, " degree Celsius")
+      .replace(/°/g, " degrees")
+      .replace(/²/g, " square")
+      .replace(/³/g, " cube")
+      .replace(/√\s*/g, " root of ")
+      // scientific notation: 9.0 × 10⁴ -> "9.0 times 10 to the power 4"
+      .replace(/×\s*10 to the power/g, " times 10 to the power")
+      .replace(/×/g, " into ")
+      .replace(/÷/g, " divided by ")
+      .replace(/[→⟶]/g, " gives ")
+      .replace(/⇌/g, " gives, reversibly, ")
+      .replace(/≈/g, " approximately ")
+      .replace(/≠/g, " not equal to ")
+      .replace(/≤/g, " less than or equal to ")
+      .replace(/≥/g, " greater than or equal to ")
+      .replace(/±/g, " plus or minus ")
+      .replace(/\s<\s/g, " less than ")
+      .replace(/\s>\s/g, " greater than ")
+      .replace(/π/g, " pi ")
+      .replace(/Δ/g, " delta ")
+      .replace(/Ω/g, " ohm ")
+      .replace(/\s=\s/g, " equals ")
+      // tidy spaces and doubled punctuation left by the replacements above
+      .replace(/\s+([,;:.?!])/g, "$1")
+      .replace(/,([:;.?!])/g, "$1")
+      .replace(/,{2,}/g, ",")
+  );
 }
 
 /** Split into sentence-sized pieces (Android limits one utterance; Pause resumes per piece) */
@@ -143,7 +274,11 @@ function toChunks(text: string, l: TtsLang): string[] {
     .filter((s) => /[A-Za-z0-9؀-ۿݐ-ݿ]/.test(s));
   const out: string[] = [];
   for (const line of lines) {
-    const sentences = line.match(/[^.!?۔؟]+[.!?۔؟]*\s*/g) || [line];
+    // split only at a full stop / ? / ! followed by a space, so "9.0" or "3.14" stay whole
+    const sentences = line
+      .replace(/([.!?۔؟])\s+/g, "$1\u0001")
+      .split("\u0001")
+      .map((x) => x + " ");
     let cur = "";
     for (const s of sentences) {
       if ((cur + s).length > 350 && cur) {
