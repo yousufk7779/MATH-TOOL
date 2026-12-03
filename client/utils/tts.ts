@@ -385,11 +385,14 @@ function showVoiceHelp(missing: "none" | "ur" | "en") {
     return;
   }
   const lang = missing === "ur" ? "Urdu" : "English (India)";
+  // The voice is downloaded inside Google's speech app. If the language is not in its list,
+  // that app is missing or old, or another engine (e.g. Samsung's) is the phone's default.
   Alert.alert(
     `${missing === "ur" ? "Urdu" : "English"} voice not installed`,
-    `To listen to these lessons, download the ${lang} voice once.\n\nTap Download Voice, choose ${lang} in the list and tap the download button.\n\nInternet is needed only for this download. After that, listening works offline.`,
+    `To listen to these lessons, download the ${lang} voice once.\n\n1. Tap Download Voice, choose ${lang} in the list and tap the download button.\n\n2. If ${lang} is not in the list, tap Get Voice App to install or update "Speech Services by Google". Then set it as the preferred engine: Settings → Text-to-speech output → Preferred engine.\n\nInternet is needed only for this download. After that, listening works offline.`,
     [
       { text: "Not now", style: "cancel" },
+      { text: "Get Voice App", onPress: openVoiceApp },
       { text: "Download Voice", onPress: openVoiceDownload },
     ],
   );
