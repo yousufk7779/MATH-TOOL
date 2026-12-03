@@ -9,6 +9,7 @@ import {
   Modal,
   Animated,
   ActivityIndicator,
+  AppState,
 } from "react-native";
 import { useRoute, RouteProp, useFocusEffect } from "@react-navigation/native";
 import Feather from "@expo/vector-icons/Feather";
@@ -43,6 +44,15 @@ import { getChapter, getChapterGradient } from "@/data/chapters";
 import type { ChapterContent } from "@/data/types";
 import { useChapterContent } from "@/data/contentStore";
 import { getHomeRoute } from "@/utils/navigation-utils";
+import { ListenPlayer, ListenSpacer } from "@/components/ListenPlayer";
+import {
+  playCard,
+  stop as stopListening,
+  subscribeTts,
+  getTtsState,
+  isMathsChapter,
+  isNumericalScienceChapter,
+} from "@/utils/tts";
 
 type SolutionRouteProp = RouteProp<RootStackParamList, "Solution">;
 
@@ -463,6 +473,21 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
   );
   const accentColor = chapterGradient[0];
 
+  // Listen button: stop reading when the tab changes, the app goes to the background or the screen closes
+  const listenEnabled = !isMathsChapter(chapterId);
+  useEffect(() => {
+    stopListening();
+  }, [activeSection, activeSubSection]);
+  useEffect(() => {
+    const sub = AppState.addEventListener("change", (s) => {
+      if (s !== "active") stopListening();
+    });
+    return () => {
+      sub.remove();
+      stopListening();
+    };
+  }, []);
+
   const hasExercises = React.useMemo(() => {
     return (
       (chapterData?.exercises && chapterData.exercises.length > 0) ||
@@ -751,6 +776,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
               chapterData={chapterData}
               activeSection={activeSection}
               activeSubSection={activeSubSection}
+              listen={listenEnabled && activeSection !== "mcq"}
               onScrollTop={() =>
                 scrollViewRef.current?.scrollTo({ y: 0, animated: true })
               }
@@ -1444,7 +1470,9 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
           contentContainerStyle={{ paddingBottom: 40 }}
         >
           {renderSectionContent()}
+          <ListenSpacer />
         </ZoomableScrollView>
+        {listenEnabled && <ListenPlayer accent={accentColor} />}
 
         <Modal
           visible={showResultDialog}
@@ -1859,9 +1887,110 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
 
 export default memo(SolutionScreen);
 
+/**
+ * Script added to a chapter page for the Listen button: a speaker icon in the title of every
+ * card (.q-card with a .q-title), which sends that card's question and full answer to the app.
+ * Physics / Chemistry numerical cards (equations with numbers, fractions, units) get no icon.
+ */
+const listenJS = (skipNumericals: boolean) => `
+(function () {
+  if (window.__ttsInit) return;
+  window.__ttsInit = true;
+  var SKIP_NUM = ${skipNumericals ? "true" : "false"};
+  var ICON = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>';
+  var css = document.createElement('style');
+  css.innerHTML = '.tts-btn{margin-inline-start:auto;flex-shrink:0;width:32px;height:32px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.10);cursor:pointer;-webkit-tap-highlight-color:transparent;}'
+    + '.q-card.tts-on{border-color:var(--tts-ac) !important;box-shadow:0 0 0 1.5px var(--tts-ac) !important;}'
+    + '.q-card.tts-on .tts-btn{background:var(--tts-ac);}'
+    + '.q-card.tts-on .tts-btn svg{stroke:#0B0F1A;}';
+  document.head.appendChild(css);
+  var SKIP = /^(svg|img|style|script|button|video|audio|canvas)$/;
+  var BLOCK = /^(div|p|li|ul|ol|tr|table|h[1-6]|br|section|blockquote)$/;
+  function textOf(root) {
+    var out = '';
+    (function walk(n) {
+      if (n.nodeType === 3) { out += n.nodeValue; return; }
+      if (n.nodeType !== 1) return;
+      var tag = n.tagName.toLowerCase();
+      var cl = n.classList;
+      if (SKIP.test(tag) || cl.contains('tts-btn') || cl.contains('diagram-card') || cl.contains('diagram-wrapper')) return;
+      if (cl.contains('frac')) {
+        var nu = n.querySelector('.num'), de = n.querySelector('.den');
+        out += ' ' + (nu ? nu.textContent : '') + ' by ' + (de ? de.textContent : '') + ' ';
+        return;
+      }
+      if (tag === 'sup') {
+        var t = (n.textContent || '').trim();
+        out += t === '2' ? '\\u00b2' : t === '3' ? '\\u00b3' : ' power ' + t + ' ';
+        return;
+      }
+      var block = BLOCK.test(tag);
+      if (block) out += '\\n';
+      for (var c = n.firstChild; c; c = c.nextSibling) walk(c);
+      if (tag === 'td' || tag === 'th') out += ', ';
+      if (block) out += '\\n';
+    })(root);
+    return out;
+  }
+  function numerical(card, text) {
+    var score = 0;
+    if (card.querySelector('.frac, .lad, .ldv, .mat, .det')) score += 2;
+    var eq = (text.match(/[0-9)]\\s*[=\\u00d7\\u00f7]\\s*[-\\u2212]?\\s*[0-9(]|=\\s*[-\\u2212]?\\s*[0-9]/g) || []).length;
+    score += eq >= 2 ? 2 : eq;
+    if (/\\b(Given|Calculate|Find|Compute|Determine)\\b/.test(text) && /[0-9]/.test(text)) score += 1;
+    if (/[0-9]\\s?(m\\/s|km\\/h|kg|N|J|W|V|A|mol|cm|mm|nm|Hz|Pa|K|g|mL|L|s|\\u03a9|\\u00b0C)\\b/.test(text)) score += 1;
+    return score >= 3;
+  }
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.q-card'));
+  cards.forEach(function (card, i) {
+    var title = card.querySelector('.q-title');
+    if (!title) return;
+    var text = textOf(card);
+    if (text.replace(/\\s/g, '').length < 25) return;
+    if (SKIP_NUM && numerical(card, text)) return;
+    card.style.setProperty('--tts-ac', getComputedStyle(title).color || '#FFFFFF');
+    var b = document.createElement('span');
+    b.className = 'tts-btn';
+    b.setAttribute('role', 'button');
+    b.setAttribute('aria-label', 'Listen');
+    b.innerHTML = ICON;
+    b.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      var label = (title.textContent || '').replace(/\\s+/g, ' ').trim().slice(0, 60);
+      window.ReactNativeWebView.postMessage(JSON.stringify({ tts: 1, i: i, title: label, text: textOf(card) }));
+    });
+    title.appendChild(b);
+  });
+  window.__ttsMark = function (k) {
+    cards.forEach(function (c, j) { c.classList.toggle('tts-on', j === k); });
+  };
+})();
+`;
+
 const MathWebView = memo(
-  ({ chapterData, activeSection, activeSubSection, onScrollTop }: any) => {
+  ({ chapterData, activeSection, activeSubSection, onScrollTop, listen }: any) => {
     const [height, setHeight] = useState(500);
+    const webRef = useRef<any>(null);
+
+    // Listen button: mark the card that is being read (no re-render of the page)
+    const sectionKey = `${activeSection}/${activeSubSection}`;
+    useEffect(() => {
+      if (!listen) return;
+      let last = "";
+      const mark = () => {
+        const key = getTtsState().cardKey;
+        const i = key && key.startsWith(sectionKey + ":") ? Number(key.slice(sectionKey.length + 1)) : -1;
+        const js = `window.__ttsMark && window.__ttsMark(${i}); true;`;
+        if (js !== last) {
+          last = js;
+          webRef.current?.injectJavaScript(js);
+        }
+      };
+      return subscribeTts(mark);
+    }, [listen, sectionKey]);
+    const ttsLang = isUrduChapter(chapterData?.id) ? "ur" : "en";
+    const skipNumericals = isNumericalScienceChapter(chapterData?.id);
 
     // Urdu pages: point the page at the bundled Nastaliq font files (loaded once, then cached)
     const isUrduPage = isUrduChapter(chapterData?.id);
@@ -2226,6 +2355,7 @@ const MathWebView = memo(
       window.ReactNativeWebView.postMessage(h.toString());
     });
     observer.observe(document.body, { attributes: true, childList: true, subtree: true });
+    ${listen ? listenJS(skipNumericals) : ""}
     true;
   `;
 
@@ -2258,10 +2388,16 @@ const MathWebView = memo(
           allowingReadAccessToURL="*"
           mixedContentMode="always"
           source={{ html: fullHtml, baseUrl: isUrduPage ? urduBaseUrl : "" }}
+          ref={webRef}
           injectedJavaScript={injectedJS}
           onMessage={(event) => {
             if (event.nativeEvent.data) {
-              if (event.nativeEvent.data === "scroll_to_top") {
+              if (event.nativeEvent.data.startsWith("{")) {
+                try {
+                  const m = JSON.parse(event.nativeEvent.data);
+                  if (m.tts && listen) playCard(`${sectionKey}:${m.i}`, m.title || "", m.text || "", ttsLang);
+                } catch {}
+              } else if (event.nativeEvent.data === "scroll_to_top") {
                 if (onScrollTop) onScrollTop();
               } else {
                 const numericHeight = Number(event.nativeEvent.data);
