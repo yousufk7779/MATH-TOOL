@@ -463,18 +463,31 @@ export default function QuizScreen() {
     else startQuiz(subject);
   };
 
-  // Class 7 English and Urdu: Mixed Quiz + one button per book, then one button per chapter or poem of the chosen book
+  // Class 7 English: Mixed Quiz + one button per book, then one button per chapter or poem of the chosen book.
+  // Class 7 Urdu has a single list: Mixed Quiz, then every lesson and poem in serial order on the same screen.
   const renderBookMenu = () => {
     const books = quizBooksFor(className || "Class 10", bookSubject);
     const book = books.find((b) => b.key === quizBook);
+    const single = !book && books.length === 1 ? books[0] : undefined;
+    const chapterItems = (book || single)?.chapters.map((c) => ({
+      key: c.id,
+      label: urduBooks ? `${toUrduDigits(c.number)}۔ ${c.name}` : `${c.number}. ${c.name}`,
+      colors: c.gradient,
+      onPress: () => startQuiz(bookSubject, c.id),
+    })) || [];
     const items: { key: string; label: string; colors: string[]; onPress: () => void }[] = book
-      ? book.chapters.map((c) => ({
-          key: c.id,
-          label: urduBooks ? `${toUrduDigits(c.number)}۔ ${c.name}` : `${c.number}. ${c.name}`,
-          colors: c.gradient,
-          onPress: () => startQuiz(bookSubject, c.id),
-        }))
-      : [
+      ? chapterItems
+      : single
+        ? [
+            {
+              key: "mixed",
+              label: urduBooks ? "تمام اسباق کا کوئز" : "Mixed Quiz",
+              colors: SUBJECT_THEME[bookSubject].colors,
+              onPress: () => startQuiz(bookSubject),
+            },
+            ...chapterItems,
+          ]
+        : [
           {
             key: "mixed",
             label: urduBooks ? "تمام اسباق کا کوئز" : "Mixed Quiz",

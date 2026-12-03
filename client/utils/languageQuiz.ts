@@ -56,7 +56,8 @@ const seniorLists = (cls: string): Record<string, ChapterRef[]> => ({
 const CHAPTER_LISTS: Record<string, Record<string, ChapterRef[]>> = {
   "Class 7": {
     English: C7_ENGLISH,
-    Urdu: C7_URDU,
+    // lessons and poems in the book's serial order (Exam Mode lists them like this)
+    Urdu: [...C7_URDU].sort((a, b) => a.number - b.number),
     "Social Science": sstChapters("Class 7 Social Science"),
   },
   "Class 8": {
@@ -102,15 +103,16 @@ export function quizBooksFor(className: string, subject: string): QuizBook[] {
           ),
         }))
       : subject === "Urdu"
-        ? [
-            { key: "Prose", book: "حصۂ نثر" },
-            { key: "Nazms", book: "حصۂ نظم" },
-          ].map((b) => ({
-            ...b,
-            chapters: C7_URDU.filter(
-              (c) => c.category === b.key && c7UrduQuizMcqs(c.id).length > 0,
-            ),
-          }))
+        ? // one list of every lesson and poem in the book's serial order (not split into نثر / نظم)
+          [
+            {
+              key: "Lessons",
+              book: "اسباق",
+              chapters: C7_URDU.filter((c) => c7UrduQuizMcqs(c.id).length > 0).sort(
+                (a, b) => a.number - b.number,
+              ),
+            },
+          ]
         : [];
   return books.filter((b) => b.chapters.length > 0);
 }
