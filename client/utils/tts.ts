@@ -310,10 +310,27 @@ function speakableEnglish(t: string): string {
   );
 }
 
+/**
+ * Urdu marks that the voice cannot read. The takhallus sign ؔ over a poet's name (نازکیؔ) made the
+ * voice spell the word letter by letter, so it is dropped; honorific signs are said in full.
+ * Vowel marks (zer, zabar, pesh, shadda) are kept: they help the pronunciation.
+ */
+function speakableUrdu(t: string): string {
+  return t
+    .replace(/ؔ/g, "") // ؔ takhallus
+    .replace(/ـ/g, "") // ـ tatweel
+    .replace(/؎/g, " ") // ؎ verse sign
+    .replace(/[ﷺؐ]/g, " صلی اللہ علیہ وسلم ") // ﷺ ؐ
+    .replace(/ؑ/g, " علیہ السلام ") // ؑ
+    .replace(/ؒ/g, " رحمۃ اللہ علیہ ") // ؒ
+    .replace(/ؓ/g, " رضی اللہ عنہ ") // ؓ
+    .replace(/ +/g, " ");
+}
+
 /** Split into sentence-sized pieces (Android limits one utterance; Pause resumes per piece) */
 function toChunks(text: string, l: TtsLang): string[] {
   let t = text.replace(EMOJI, " ");
-  if (l === "en") t = speakableEnglish(t);
+  t = l === "en" ? speakableEnglish(t) : speakableUrdu(t);
   const lines = t
     .split(/\n+/)
     .map((s) => s.replace(/\s+/g, " ").trim())
