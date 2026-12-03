@@ -49,6 +49,12 @@ const QUIZ_GREEN = "#22C55E";
 const QUIZ_RED = "#EF4444";
 // A / B / C / D badge colours
 const LETTER_COLORS = ["#F59E0B", "#14B8A6", "#8B5CF6", "#EC4899"];
+// Quiz menu sizes: tools row, gaps, and the tallest a subject tile gets (below TILE_COMPACT it turns compact)
+const TOOLS_H = 64;
+const MENU_GAP = Spacing.lg;
+const GRID_GAP = Spacing.md;
+const TILE_MAX = 88;
+const TILE_COMPACT = 66;
 // Progress "weak spot" for a wrong answer: its chapter, or the area when the bank only has a generic title
 const AREA_LABEL: Record<string, string> = {
   physics: "Physics",
@@ -240,6 +246,8 @@ export default function QuizScreen() {
   const midScrollRef = useRef<any>(null);
   const [midBoxH, setMidBoxH] = useState(0);
   const [midContentH, setMidContentH] = useState(0);
+  // Quiz menu: height of the space between header and footer (the tiles are sized to fit it)
+  const [menuH, setMenuH] = useState(0);
 
   const startQuiz = useCallback(
     async (subject: string = "Mathematics", chapterId?: string) => {
@@ -515,89 +523,95 @@ export default function QuizScreen() {
     );
   };
 
-  const renderMenu = () => (
-    <View style={styles.menuContainer}>
-      <View style={styles.menuHeader}>
-        <ThemedText style={styles.subtitle}>Practice Quiz</ThemedText>
-      </View>
-
-      <View style={styles.subjectButtonsContainer}>
-        <Pressable
-          style={({ pressed }) => [styles.progressButton, pressed && { opacity: 0.85 }]}
-          onPress={() => (navigation as any).navigate("Progress", { className: className || "Class 10" })}
-        >
-          <Feather name="bar-chart-2" size={18} color="#FFD54F" />
-          <ThemedText style={styles.progressButtonText}>📊 My Progress</ThemedText>
-        </Pressable>
-        {MISTAKE_CLASSES.includes(className || "Class 10") && (
-          <Pressable
-            style={({ pressed }) => [styles.mistakeButton, pressed && { opacity: 0.85 }]}
-            onPress={() =>
-              (navigation as any).navigate("Mistakes", { className: className || "Class 10" })
-            }
-          >
-            <ThemedText style={styles.mistakeButtonText}>
-              {mistakeTotal > 0 ? `📕 My Mistakes · ${mistakeTotal}` : "📕 My Mistakes"}
-            </ThemedText>
-          </Pressable>
-        )}
-        {MISTAKE_CLASSES.includes(className || "Class 10") && (
-          <Pressable
-            style={({ pressed }) => [styles.examButton, pressed && { opacity: 0.85 }]}
-            onPress={() => (navigation as any).navigate("Exam", { className: className || "Class 10" })}
-          >
-            <ThemedText style={styles.examButtonText}>⏱️ Exam Mode</ThemedText>
-          </Pressable>
-        )}
-        {senior ? (
-          // Class 11–12: seven subjects in two columns (an odd last one spans the row)
-          <View style={styles.subjectGrid}>
-            {menuSubjects.map((m, i) => {
-              const full = i === menuSubjects.length - 1 && menuSubjects.length % 2 === 1;
-              return (
+  // Quiz menu (every class): a row of tools, then the subjects in two columns (an odd last one spans
+  // the row). No scrolling: the tiles take their height from the space the screen has, and on a short
+  // screen they turn compact (emoji beside the name).
+  const renderMenu = () => {
+    const cls = className || "Class 10";
+    const go = (route: string) => (navigation as any).navigate(route, { className: cls });
+    const tools = [
+      { key: "progress", emoji: "📊", label: "My Progress", style: styles.toolProgress, color: "#FFD54F", route: "Progress" },
+      ...(MISTAKE_CLASSES.includes(cls)
+        ? [
+            { key: "mistakes", emoji: "📕", label: "My Mistakes", style: styles.toolMistakes, color: "#FF8A80", route: "Mistakes" },
+            { key: "exam", emoji: "⏱️", label: "Exam Mode", style: styles.toolExam, color: "#B39DFF", route: "Exam" },
+          ]
+        : []),
+    ];
+    const rows = Math.ceil(menuSubjects.length / 2);
+    const free = menuH - TOOLS_H - MENU_GAP - (rows - 1) * GRID_GAP;
+    const tileH = Math.max(44, Math.min(TILE_MAX, Math.floor(free / Math.max(rows, 1))));
+    const compact = tileH < TILE_COMPACT;
+    return (
+      <View style={styles.menuFill} onLayout={(e) => setMenuH(e.nativeEvent.layout.height)}>
+        {menuH > 0 && (
+          <View style={styles.menuInner}>
+            <View style={styles.toolRow}>
+              {tools.map((t) => (
                 <Pressable
-                  key={m.subject}
-                  testID={`button-quiz-${m.subject}`}
-                  style={({ pressed }) => [
-                    styles.subjectButton,
-                    styles.gridTile,
-                    full && styles.gridTileFull,
-                    pressed && { transform: [{ scale: 0.97 }] },
-                  ]}
-                  onPress={() => openQuizMenu(m.subject)}
+                  key={t.key}
+                  testID={`button-quiz-${t.key}`}
+                  style={({ pressed }) => [styles.toolTile, t.style, pressed && { transform: [{ scale: 0.96 }] }]}
+                  onPress={() => go(t.route)}
+                  accessibilityRole="button"
+                  accessibilityLabel={t.key === "mistakes" && mistakeTotal > 0 ? `${t.label}, ${mistakeTotal}` : t.label}
                 >
-                  <LinearGradient
-                    colors={SUBJECT_THEME[m.subject].colors as any}
-                    start={{ x: 0, y: 0 }}
-                    end={{ x: 1, y: 1 }}
-                    style={[styles.gridButton, full && styles.gridButtonFull]}
-                  >
-                    <ThemedText style={styles.gridEmoji}>{SUBJECT_THEME[m.subject].emoji}</ThemedText>
-                    <ThemedText style={styles.gridText} numberOfLines={1} adjustsFontSizeToFit>
-                      {m.label}
-                    </ThemedText>
-                  </LinearGradient>
+                  <ThemedText style={styles.toolEmoji}>{t.emoji}</ThemedText>
+                  <ThemedText style={[styles.toolText, { color: t.color }]} numberOfLines={1} adjustsFontSizeToFit>
+                    {t.label}
+                  </ThemedText>
+                  {t.key === "mistakes" && mistakeTotal > 0 && (
+                    <View style={styles.toolBadge}>
+                      <ThemedText style={styles.toolBadgeText}>{mistakeTotal > 99 ? "99+" : mistakeTotal}</ThemedText>
+                    </View>
+                  )}
                 </Pressable>
-              );
-            })}
+              ))}
+            </View>
+
+            <View style={styles.subjectGrid}>
+              {menuSubjects.map((m, i) => {
+                const full = i === menuSubjects.length - 1 && menuSubjects.length % 2 === 1;
+                // a compact half-width tile on a very narrow phone has no room for "Mathematics"
+                const label = compact && !full && m.subject === "Mathematics" ? "Maths" : senior ? m.label : m.subject;
+                return (
+                  <Pressable
+                    key={m.subject}
+                    testID={`button-quiz-${m.subject}`}
+                    style={({ pressed }) => [
+                      styles.subjectButton,
+                      styles.gridTile,
+                      full && styles.gridTileFull,
+                      pressed && { transform: [{ scale: 0.97 }] },
+                    ]}
+                    onPress={() => openQuizMenu(m.subject)}
+                  >
+                    <LinearGradient
+                      colors={SUBJECT_THEME[m.subject].colors as any}
+                      start={{ x: 0, y: 0 }}
+                      end={{ x: 1, y: 1 }}
+                      style={[styles.gridButton, { height: tileH }, (full || compact) && styles.gridButtonRow]}
+                    >
+                      <ThemedText style={compact ? styles.gridEmojiSmall : styles.gridEmoji}>
+                        {SUBJECT_THEME[m.subject].emoji}
+                      </ThemedText>
+                      <ThemedText
+                        style={[styles.gridText, compact && !full && styles.gridTextSmall]}
+                        numberOfLines={1}
+                        adjustsFontSizeToFit
+                      >
+                        {label}
+                      </ThemedText>
+                    </LinearGradient>
+                  </Pressable>
+                );
+              })}
+            </View>
           </View>
-        ) : (
-          menuSubjects.map((m) => (
-            <Pressable key={m.subject} style={styles.subjectButton} onPress={() => openQuizMenu(m.subject)}>
-              <LinearGradient
-                colors={SUBJECT_THEME[m.subject].colors as any}
-                start={{ x: 0, y: 0 }}
-                end={{ x: 1, y: 0 }}
-                style={styles.startButton}
-              >
-                <ThemedText style={styles.startButtonText}>{m.label}</ThemedText>
-              </LinearGradient>
-            </Pressable>
-          ))
         )}
       </View>
-    </View>
-  );
+    );
+  };
 
   const renderActiveQuiz = () => {
     const question = questions[currentQuestionIndex];
@@ -1031,12 +1045,14 @@ export default function QuizScreen() {
     >
       {viewState === "active" ? (
         renderActiveQuiz()
+      ) : viewState === "menu" && !mixed && !quizBook ? (
+        renderMenu()
       ) : (
       <ScrollView
         contentContainerStyle={styles.scrollView}
         showsVerticalScrollIndicator={false}
       >
-        {viewState === "menu" && !mixed && (quizBook ? renderBookMenu() : renderMenu())}
+        {viewState === "menu" && !mixed && quizBook && renderBookMenu()}
         {viewState === "menu" && mixed && (
           <View style={{ flex: 1, alignItems: "center", justifyContent: "center", paddingVertical: 80 }}>
             <ActivityIndicator size="large" color="#FF6D00" />
@@ -1055,10 +1071,16 @@ const styles = StyleSheet.create({
     paddingVertical: Spacing.md,
     flexGrow: 1,
   },
-  // subject buttons centred vertically in the space between header and footer
-  menuContainer: {
+  // Quiz menu: fills the space between header and footer, content centred, no scrolling
+  menuFill: {
+    flex: 1,
+    paddingHorizontal: Spacing.xl,
+    paddingVertical: Spacing.md,
+  },
+  menuInner: {
     flex: 1,
     justifyContent: "center",
+    gap: MENU_GAP,
   },
   menuHeader: {
     marginBottom: Spacing.xl,
@@ -1084,7 +1106,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     flexWrap: "wrap",
     justifyContent: "space-between",
-    rowGap: Spacing.md,
+    rowGap: GRID_GAP,
   },
   gridTile: {
     width: "48%",
@@ -1092,21 +1114,29 @@ const styles = StyleSheet.create({
   gridTileFull: {
     width: "100%",
   },
+  // height comes from the space the screen has (see renderMenu)
   gridButton: {
     alignItems: "center",
     justifyContent: "center",
-    paddingVertical: Spacing.md,
     paddingHorizontal: Spacing.sm,
     gap: 2,
   },
-  gridButtonFull: {
+  // full-width last tile, or every tile on a short screen: emoji beside the name
+  gridButtonRow: {
     flexDirection: "row",
     gap: Spacing.sm,
-    paddingVertical: Spacing.lg,
   },
   gridEmoji: {
     fontSize: 22,
     lineHeight: 30,
+  },
+  gridTextSmall: {
+    fontSize: 14.5,
+    letterSpacing: 0,
+  },
+  gridEmojiSmall: {
+    fontSize: 18,
+    lineHeight: 24,
   },
   gridText: {
     ...Typography.button,
@@ -1346,52 +1376,49 @@ const styles = StyleSheet.create({
   urStatLabel: { fontFamily: URDU_FONT, writingDirection: "rtl", ...urduTextBox(13, 28, 1.5, 0.5) },
   resultPrimaryUr: { paddingVertical: 0, height: 54, flexDirection: "row-reverse" },
   urButtonText: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl", ...urduTextBox(15, 32) },
-  progressButton: {
+  // Quiz menu tools row: My Progress · My Mistakes · Exam Mode
+  toolRow: {
     flexDirection: "row",
+    gap: Spacing.sm,
+    height: TOOLS_H,
+  },
+  toolTile: {
+    flex: 1,
     alignItems: "center",
     justifyContent: "center",
-    gap: 8,
-    paddingVertical: 12,
+    gap: 2,
+    paddingHorizontal: 4,
     borderRadius: BorderRadius.lg,
     borderWidth: 1.5,
-    borderColor: "#FFD54F",
-    backgroundColor: "rgba(255, 213, 79, 0.10)",
   },
-  mistakeButton: {
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "center",
-    gap: 8,
-    paddingVertical: 12,
-    borderRadius: BorderRadius.lg,
-    borderWidth: 1.5,
-    borderColor: "#FF6B6B",
-    backgroundColor: "rgba(255, 107, 107, 0.10)",
+  toolProgress: { borderColor: "#FFD54F", backgroundColor: "rgba(255, 213, 79, 0.10)" },
+  toolMistakes: { borderColor: "#FF6B6B", backgroundColor: "rgba(255, 107, 107, 0.10)" },
+  toolExam: { borderColor: "#7C4DFF", backgroundColor: "rgba(124, 77, 255, 0.12)" },
+  toolEmoji: {
+    fontSize: 19,
+    lineHeight: 24,
   },
-  examButton: {
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "center",
-    gap: 8,
-    paddingVertical: 12,
-    borderRadius: BorderRadius.lg,
-    borderWidth: 1.5,
-    borderColor: "#7C4DFF",
-    backgroundColor: "rgba(124, 77, 255, 0.12)",
-  },
-  examButtonText: {
-    color: "#B3A6FF",
-    fontSize: 16,
+  toolText: {
+    fontSize: 12.5,
+    lineHeight: 16,
     fontFamily: "NotoSans_700Bold",
   },
-  mistakeButtonText: {
-    color: "#FF8A80",
-    fontSize: 16,
-    fontFamily: "NotoSans_700Bold",
+  toolBadge: {
+    position: "absolute",
+    top: 5,
+    right: 6,
+    minWidth: 20,
+    height: 20,
+    borderRadius: 10,
+    paddingHorizontal: 5,
+    alignItems: "center",
+    justifyContent: "center",
+    backgroundColor: "#FF5252",
   },
-  progressButtonText: {
-    color: "#FFD54F",
-    fontSize: 16,
+  toolBadgeText: {
+    color: "#FFF",
+    fontSize: 11,
+    lineHeight: 14,
     fontFamily: "NotoSans_700Bold",
   },
   bestLine: {
