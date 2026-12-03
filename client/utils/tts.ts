@@ -433,7 +433,6 @@ function finish() {
 
 // TEMPORARY TEST SWITCH (see playCard); __DEV__ is false in Play Store builds
 const TTS_TEST_POPUPS = __DEV__ && true;
-const TEST_ORDER: ("ur" | "none" | "en")[] = ["ur", "none", "en"];
 let testStep = 0;
 
 /** Read one card. Tapping the card that is already playing stops it. */
@@ -443,10 +442,11 @@ export async function playCard(
   text: string,
   l: TtsLang,
 ) {
-  // TEMPORARY TEST SWITCH (owner test, remove after): in Expo Go each speaker tap shows the next
-  // missing-voice popup (Urdu, no voice at all, English) instead of reading. Off in release builds.
+  // TEMPORARY TEST SWITCH (owner test, remove after): in Expo Go a speaker tap shows a missing-voice
+  // popup instead of reading, alternating: this page's language (Urdu or English), then "no voice at
+  // all". Off in release builds.
   if (TTS_TEST_POPUPS) {
-    showVoiceHelp(TEST_ORDER[testStep++ % TEST_ORDER.length]);
+    showVoiceHelp(testStep++ % 2 === 0 ? l : "none");
     return;
   }
   if (state.cardKey === cardKey && state.status !== "idle") {
