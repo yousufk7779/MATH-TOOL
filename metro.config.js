@@ -17,7 +17,7 @@ module.exports = (() => {
   };
   config.resolver = {
     ...resolver,
-    assetExts: [...resolver.assetExts.filter((ext) => ext !== "svg"), "html"],
+    assetExts: [...resolver.assetExts.filter((ext) => ext !== "svg"), "html", "jgz"],
     sourceExts: [...resolver.sourceExts, "svg"],
   };
 

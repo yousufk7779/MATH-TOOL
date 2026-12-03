@@ -17,7 +17,9 @@
     "format": "prettier --write \"**/*.{js,ts,tsx,css,json}\"",
     "android": "expo run:android",
     "ios": "expo run:ios",
-    "sync": "node scripts/compileContent.js"
+    "sync": "node scripts/compileContent.js",
+    "content:build": "tsx scripts/build-content.ts",
+    "content:check": "tsx scripts/build-content.ts --check"
   },
   "dependencies": {
     "@expo-google-fonts/inter": "^0.4.1",
@@ -59,6 +61,7 @@
     "openai": "^6.16.0",
     "p-limit": "^7.2.0",
     "p-retry": "^7.1.1",
+    "pako": "^1.0.11",
     "pdf-to-png-converter": "^4.1.1",
     "pg": "^8.16.3",
     "react": "19.3.0",

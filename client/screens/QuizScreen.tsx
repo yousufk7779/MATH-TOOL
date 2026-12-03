@@ -239,7 +239,7 @@ export default function QuizScreen() {
         // Urdu for Class 8-10, Social Science for Class 7-8), otherwise from the subject quiz banks
         const cls = className || "Class 10";
         const newQuestions = hasChapterQuiz(cls, subject)
-          ? generateChapterQuiz(subject, cls, 10, chapterId)
+          ? await generateChapterQuiz(subject, cls, 10, chapterId)
           : await generateQuizAsync(10, subject, cls);
         if (newQuestions.length === 0) {
           Alert.alert("Error", "No questions available to generate a quiz.");
