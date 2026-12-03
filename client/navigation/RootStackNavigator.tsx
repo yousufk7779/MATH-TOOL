@@ -14,6 +14,7 @@ import ScienceTopicsScreen from "@/screens/ScienceTopicsScreen";
 import { Note } from "@/utils/storage";
 import NoteEditorScreen from "@/screens/NoteEditorScreen";
 import QuizScreen from "@/screens/QuizScreen";
+import MistakeBookScreen from "@/screens/MistakeBookScreen";
 import ProgressScreen from "@/screens/ProgressScreen";
 
 import ClassSelectorScreen from "@/screens/ClassSelectorScreen";
@@ -81,7 +82,8 @@ export type RootStackParamList = {
   QuickNotes: { className?: string } | undefined;
   NoteEditor: { note?: Note; className?: string } | undefined;
   /** quizBook: "all" = book picker of a class's English or Urdu quiz, or a book's key = that book's chapter picker */
-  Quiz: { className?: string; quizBook?: string; quizSubject?: "English" | "Urdu"; daily?: boolean } | undefined;
+  Quiz: { className?: string; quizBook?: string; quizSubject?: "English" | "Urdu"; daily?: boolean; mistakes?: string } | undefined;
+  Mistakes: { className: string };
   Progress: { className?: string } | undefined;
   NewsEvents: { className?: string } | undefined;
   AboutEducator: { className?: string } | undefined;
@@ -141,6 +143,7 @@ export default function RootStackNavigator() {
       <Stack.Screen name="ChapterList" component={ChapterListScreen} />
       <Stack.Screen name="Solution" component={SolutionScreen} />
       <Stack.Screen name="Quiz" component={QuizScreen} />
+      <Stack.Screen name="Mistakes" component={MistakeBookScreen} />
       <Stack.Screen name="Progress" component={ProgressScreen} />
       <Stack.Screen name="QuickNotes" component={QuickNotesScreen} />
       <Stack.Screen

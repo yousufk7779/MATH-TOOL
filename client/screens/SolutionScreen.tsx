@@ -46,6 +46,12 @@ import { useChapterContent } from "@/data/contentStore";
 import { getHomeRoute } from "@/utils/navigation-utils";
 import { ListenPlayer, ListenSpacer } from "@/components/ListenPlayer";
 import {
+  addMistakes,
+  chapterMcqToQuestion,
+  classOfChapter,
+  subjectOfChapter,
+} from "@/utils/mistake-book";
+import {
   playCard,
   stop as stopListening,
   warmUpTts,
@@ -468,6 +474,16 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
   const [quizId, setQuizId] = useState(0);
 
   const chapter = React.useMemo(() => getChapter(chapterId), [chapterId]);
+  // a wrong answer in the MCQ tab goes into My Mistake Book (Class 7–10)
+  const saveMcqMistake = useCallback(
+    (mcq: any) => {
+      const cls = classOfChapter(chapterId);
+      if (!cls) return;
+      const q = chapterMcqToQuestion(mcq, chapterId, chapter?.name || "");
+      if (q) addMistakes(cls, [{ subject: subjectOfChapter(chapterId), q }]);
+    },
+    [chapterId, chapter],
+  );
   const chapterGradient = React.useMemo(
     () => getChapterGradient(chapterId),
     [chapterId],
@@ -1092,6 +1108,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                                   [mcq.id]: opt,
                                 }));
                                 if (opt !== correctOptionText) {
+                                  saveMcqMistake(mcq);
                                   Animated.sequence([
                                     Animated.timing(
                                       shakeAnimRefs.current[mcq.id],
