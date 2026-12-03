@@ -36,7 +36,8 @@ import {
   PracticeQuestion,
   MISTAKE_CLASSES,
 } from "@/utils/mistake-book";
-import { SUBJECT_THEME, quizSubjectsFor } from "@/utils/quizSubjects";
+import { SUBJECT_THEME, baseClass, isSeniorClass, quizSubjectsFor } from "@/utils/quizSubjects";
+import { stripOptionLabels } from "@/utils/option-labels";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 import { generateChapterQuiz, hasChapterQuiz, quizBooksFor } from "@/utils/languageQuiz";
 import { URDU_FONT, URDU_FONT_BOLD, toUrduDigits, urduTextBox, useUrduFonts } from "@/utils/urduFont";
@@ -129,8 +130,8 @@ const plainText = (s: string) =>
     .replace(/&gt;/g, ">")
     .replace(/\s+/g, " ")
     .trim();
-// The bank stores options as "(A) Oxygen"; the letter is shown in its own badge, so drop it from the text
-const stripOptionLabel = (s: string) => s.replace(/^\s*\(?[A-Da-d]\)\s*/, "");
+// Assertion–Reason and Match-the-list questions keep their line breaks (the question is shown as HTML)
+const withBreaks = (s: string) => (s || "").replace(/\n/g, "<br/>");
 
 // 100% celebration: party-popper emoji falling over the result card once (~3–4 s). React Native Animated
 // + the phone's emoji font only — fully offline, nothing loaded from anywhere.
@@ -246,10 +247,7 @@ export default function QuizScreen() {
 
       if (
         className &&
-        className !== "Class 10" &&
-        className !== "Class 9" &&
-        className !== "Class 8" &&
-        className !== "Class 7"
+        !["Class 7", "Class 8", "Class 9", "Class 10", "Class 11", "Class 12"].includes(className)
       ) {
         Alert.alert(
           "Quiz Coming Soon",
@@ -261,7 +259,8 @@ export default function QuizScreen() {
       setLoading(true);
       try {
         // 10 random questions: from every chapter's MCQs where the class has them (English and
-        // Urdu for Class 8-10, Social Science for Class 7-8), otherwise from the subject quiz banks
+        // Urdu for Class 7-10, Social Science for Class 7-8, every Class 11-12 subject), otherwise
+        // from the subject quiz banks
         const cls = className || "Class 10";
         const newQuestions = hasChapterQuiz(cls, subject)
           ? await generateChapterQuiz(subject, cls, 10, chapterId)
@@ -403,7 +402,7 @@ export default function QuizScreen() {
     if (daily) {
       setMistakesAdded(
         await addMistakes(
-          className || "",
+          baseClass(className || ""),
           wrongQs.map((q) => ({ subject: (q as DailyQuestion).quizSubject, q })),
         ),
       );
@@ -446,7 +445,9 @@ export default function QuizScreen() {
   };
 
   // Subjects top to bottom: English, Mathematics, Urdu, Science, Social Science — each only where the class has it
+  // (Class 11–12: English, Mathematics, Physics, Chemistry, Biology, Education, Political Science)
   const menuSubjects = quizSubjectsFor(className || "Class 10");
+  const senior = isSeniorClass(className || "");
 
   const openQuizMenu = (subject: string) => {
     if (quizBooksFor(className || "Class 10", subject).length > 0)
@@ -548,18 +549,52 @@ export default function QuizScreen() {
             <ThemedText style={styles.examButtonText}>⏱️ Exam Mode</ThemedText>
           </Pressable>
         )}
-        {menuSubjects.map((m) => (
-          <Pressable key={m.subject} style={styles.subjectButton} onPress={() => openQuizMenu(m.subject)}>
-            <LinearGradient
-              colors={SUBJECT_THEME[m.subject].colors as any}
-              start={{ x: 0, y: 0 }}
-              end={{ x: 1, y: 0 }}
-              style={styles.startButton}
-            >
-              <ThemedText style={styles.startButtonText}>{m.label}</ThemedText>
-            </LinearGradient>
-          </Pressable>
-        ))}
+        {senior ? (
+          // Class 11–12: seven subjects in two columns (an odd last one spans the row)
+          <View style={styles.subjectGrid}>
+            {menuSubjects.map((m, i) => {
+              const full = i === menuSubjects.length - 1 && menuSubjects.length % 2 === 1;
+              return (
+                <Pressable
+                  key={m.subject}
+                  testID={`button-quiz-${m.subject}`}
+                  style={({ pressed }) => [
+                    styles.subjectButton,
+                    styles.gridTile,
+                    full && styles.gridTileFull,
+                    pressed && { transform: [{ scale: 0.97 }] },
+                  ]}
+                  onPress={() => openQuizMenu(m.subject)}
+                >
+                  <LinearGradient
+                    colors={SUBJECT_THEME[m.subject].colors as any}
+                    start={{ x: 0, y: 0 }}
+                    end={{ x: 1, y: 1 }}
+                    style={[styles.gridButton, full && styles.gridButtonFull]}
+                  >
+                    <ThemedText style={styles.gridEmoji}>{SUBJECT_THEME[m.subject].emoji}</ThemedText>
+                    <ThemedText style={styles.gridText} numberOfLines={1} adjustsFontSizeToFit>
+                      {m.label}
+                    </ThemedText>
+                  </LinearGradient>
+                </Pressable>
+              );
+            })}
+          </View>
+        ) : (
+          menuSubjects.map((m) => (
+            <Pressable key={m.subject} style={styles.subjectButton} onPress={() => openQuizMenu(m.subject)}>
+              <LinearGradient
+                colors={SUBJECT_THEME[m.subject].colors as any}
+                start={{ x: 0, y: 0 }}
+                end={{ x: 1, y: 0 }}
+                style={styles.startButton}
+              >
+                <ThemedText style={styles.startButtonText}>{m.label}</ThemedText>
+              </LinearGradient>
+            </Pressable>
+          ))
+        )}
       </View>
     </View>
   );
@@ -570,13 +605,14 @@ export default function QuizScreen() {
     const theme = SUBJECT_THEME[dailySubject || quizSubject] || SUBJECT_THEME.Mathematics;
     const correctLetter = (question.correctAnswer || "").trim().toUpperCase();
     const correctIdx = correctLetter.charCodeAt(0) - 65;
+    const opts = stripOptionLabels(question.options);
     const lastAnswerCorrect = showAnswer && selectedIndex === correctIdx;
     const isLast = currentQuestionIndex === questions.length - 1;
     const explanation = question.explanation ? plainText(question.explanation) : "";
     const letterOf = (i: number) => (isUrdu ? URDU_LETTERS[i] || "" : String.fromCharCode(65 + i));
     const correctText =
       correctIdx >= 0 && correctIdx < question.options.length
-        ? `${letterOf(correctIdx)}${isUrdu ? ")" : "."} ${plainText(stripOptionLabel(question.options[correctIdx]))}`
+        ? `${letterOf(correctIdx)}${isUrdu ? ")" : "."} ${plainText(opts[correctIdx])}`
         : "";
     const middleScrolls = midContentH > midBoxH + 1;
     const num = (n: number) => (isUrdu ? toUrduDigits(n) : String(n));
@@ -657,7 +693,7 @@ export default function QuizScreen() {
                 {isUrdu ? (
                   <ThemedText style={styles.urQuestion}>{edgeSafe(plainText(question.question))}</ThemedText>
                 ) : (
-                  <ParsedText style={styles.questionText}>{question.question}</ParsedText>
+                  <ParsedText style={styles.questionText}>{withBreaks(question.question)}</ParsedText>
                 )}
               </View>
             </LinearGradient>
@@ -702,7 +738,7 @@ export default function QuizScreen() {
                     </View>
                     <View style={styles.optionTextWrap}>
                       {isUrdu ? (
-                        <ThemedText style={styles.urOption}>{edgeSafe(plainText(stripOptionLabel(option)))}</ThemedText>
+                        <ThemedText style={styles.urOption}>{edgeSafe(plainText(opts[index]))}</ThemedText>
                       ) : (
                         <ParsedText
                           style={styles.optionText}
@@ -711,7 +747,7 @@ export default function QuizScreen() {
                             span: { margin: 0, padding: 0, color: JiguuColors.textPrimary },
                           }}
                         >
-                          {stripOptionLabel(option)}
+                          {opts[index]}
                         </ParsedText>
                       )}
                     </View>
@@ -1043,6 +1079,41 @@ const styles = StyleSheet.create({
   subjectButtonsContainer: {
     gap: Spacing.lg,
     width: "100%",
+  },
+  subjectGrid: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    justifyContent: "space-between",
+    rowGap: Spacing.md,
+  },
+  gridTile: {
+    width: "48%",
+  },
+  gridTileFull: {
+    width: "100%",
+  },
+  gridButton: {
+    alignItems: "center",
+    justifyContent: "center",
+    paddingVertical: Spacing.md,
+    paddingHorizontal: Spacing.sm,
+    gap: 2,
+  },
+  gridButtonFull: {
+    flexDirection: "row",
+    gap: Spacing.sm,
+    paddingVertical: Spacing.lg,
+  },
+  gridEmoji: {
+    fontSize: 22,
+    lineHeight: 30,
+  },
+  gridText: {
+    ...Typography.button,
+    fontSize: 17,
+    lineHeight: 22,
+    letterSpacing: 0.3,
+    color: "#FFF",
   },
   subjectButton: {
     width: "100%",

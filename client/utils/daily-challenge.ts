@@ -1,6 +1,7 @@
 /**
- * Daily Challenge: 10 MCQs a day from the student's class (Class 7–10), mixed across that class's
- * quiz subjects, and a day streak. Everything stays on this phone (AsyncStorage), no network.
+ * Daily Challenge: 10 MCQs a day from the student's class (Class 7–10) or Class 11/12 stream
+ * (Science or Arts), mixed across its quiz subjects, and a day streak. Everything stays on this phone
+ * (AsyncStorage), no network.
  *
  * - The day's set is made once (first open of the day) and saved, so it stays the same all day.
  * - Only the first finish of a day counts: score saved, streak +1 if yesterday was done too, else 1.
@@ -9,9 +10,19 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { generateQuizAsync, QuizQuestion } from "@/utils/quiz-engine";
 import { generateChapterQuiz, hasChapterQuiz } from "@/utils/languageQuiz";
-import { quizSubjectsFor } from "@/utils/quizSubjects";
+import { baseClass, streamSubjects } from "@/utils/quizSubjects";
 
-export const DAILY_CLASSES = ["Class 7", "Class 8", "Class 9", "Class 10"];
+/** What the student can choose: a class, or for Class 11 and 12 a class + stream */
+export const DAILY_CLASSES = [
+  "Class 7",
+  "Class 8",
+  "Class 9",
+  "Class 10",
+  "Class 11 Science",
+  "Class 11 Arts",
+  "Class 12 Science",
+  "Class 12 Arts",
+];
 const KEY = "@jiguu_daily_v1";
 const QUESTIONS = 10;
 
@@ -109,9 +120,10 @@ const shuffle = <T>(a: T[]): T[] => {
   return s;
 };
 
-/** 10 questions spread over the class's subjects (2 each for 5 subjects) */
-async function makeSet(cls: string): Promise<DailyQuestion[]> {
-  const subjects = quizSubjectsFor(cls).map((m) => m.subject);
+/** 10 questions spread over the class's (or stream's) subjects, e.g. 2 each for 5 subjects */
+async function makeSet(choice: string): Promise<DailyQuestion[]> {
+  const cls = baseClass(choice);
+  const subjects = streamSubjects(choice);
   if (!subjects.length) return [];
   const per = Math.ceil(QUESTIONS / subjects.length);
   // a few spare questions per subject, so a subject that has too few still leaves 10 in all

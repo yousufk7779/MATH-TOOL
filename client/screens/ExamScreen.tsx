@@ -25,6 +25,7 @@ import Feather from "@expo/vector-icons/Feather";
 import { ScreenWrapper } from "@/components/ScreenWrapper";
 import { ThemedText } from "@/components/ThemedText";
 import { ParsedText } from "@/components/ParsedText";
+import { stripOptionLabels } from "@/utils/option-labels";
 import { JiguuColors, Spacing, BorderRadius } from "@/constants/theme";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 import { SUBJECT_THEME, quizSubjectsFor } from "@/utils/quizSubjects";
@@ -65,11 +66,8 @@ const plain = (h: string) =>
     .replace(/&#39;/g, "'")
     .replace(/\s+/g, " ")
     .trim();
-const stripLabel = (o: string) =>
-  (o || "").replace(
-    /^\s*(?:\(?[A-Da-d]\)|[A-Da-d]\.|الف\)|ب\)|ج\)|د\))\s*:?\s*/,
-    "",
-  );
+// Assertion–Reason and Match-the-list questions keep their line breaks (the question is shown as HTML)
+const withBreaks = (s: string) => (s || "").replace(/\n/g, "<br/>");
 const mmss = (s: number) => {
   const m = Math.floor(Math.max(0, s) / 60);
   const r = Math.max(0, s) % 60;
@@ -494,12 +492,12 @@ export default function ExamScreen() {
               {isUrdu ? (
                 <ThemedText style={styles.urQ}>{plain(q.question)}</ThemedText>
               ) : (
-                <ParsedText style={styles.qText}>{q.question}</ParsedText>
+                <ParsedText style={styles.qText}>{withBreaks(q.question)}</ParsedText>
               )}
             </View>
           </LinearGradient>
 
-          {q.options.map((o, i) => {
+          {stripOptionLabels(q.options).map((o, i) => {
             const on = answers[current] === i;
             return (
               <Pressable
@@ -535,11 +533,11 @@ export default function ExamScreen() {
                 <View style={{ flex: 1 }}>
                   {isUrdu ? (
                     <ThemedText style={styles.urOption}>
-                      {plain(stripLabel(o))}
+                      {plain(o)}
                     </ThemedText>
                   ) : (
                     <ParsedText style={styles.optionText}>
-                      {stripLabel(o)}
+                      {o}
                     </ParsedText>
                   )}
                 </View>
@@ -723,7 +721,8 @@ export default function ExamScreen() {
             {review.map(({ q, i }) => {
               const ci = correctIndex(q);
               const mine = answers[i];
-              const opt = (k: number) => plain(stripLabel(q.options[k] || ""));
+              const opts = stripOptionLabels(q.options);
+              const opt = (k: number) => plain(opts[k] || "");
               return (
                 <View key={i} style={styles.revCard}>
                   <ThemedText style={styles.revNum}>
@@ -734,7 +733,7 @@ export default function ExamScreen() {
                       {plain(q.question)}
                     </ThemedText>
                   ) : (
-                    <ParsedText style={styles.revQ}>{q.question}</ParsedText>
+                    <ParsedText style={styles.revQ}>{withBreaks(q.question)}</ParsedText>
                   )}
                   <ThemedText
                     style={[

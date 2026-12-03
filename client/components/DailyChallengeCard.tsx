@@ -21,6 +21,16 @@ const CLASS_COLOURS: Record<string, string[]> = {
   "Class 9": ["#00b09b", "#96c93d"],
   "Class 8": ["#FF8A65", "#FF3D00"],
   "Class 7": ["#E040FB", "#7B1FA2"],
+  // Class 11 and 12: same colours as their buttons on the first screen
+  "Class 11 Science": ["#00C6FF", "#0072FF"],
+  "Class 11 Arts": ["#00C6FF", "#0072FF"],
+  "Class 12 Science": ["#ec008c", "#fc6767"],
+  "Class 12 Arts": ["#ec008c", "#fc6767"],
+};
+// "Class 11 Science" -> ["Class 11", "Science"]; "Class 9" -> ["Class 9"]
+const splitChoice = (c: string) => {
+  const m = c.match(/^(Class \d+) (.+)$/);
+  return m ? [m[1], m[2]] : [c];
 };
 
 /** Daily Challenge card on the first screen: streak, today's state, and the class picker */
@@ -128,7 +138,7 @@ export const DailyChallengeCard = memo(function DailyChallengeCard({
                     style={styles.classChipText}
                     maxFontSizeMultiplier={1.1}
                   >
-                    {status.cls.replace("Class ", "")}
+                    {status.cls.replace("Class ", "").replace("Science", "Sci")}
                   </ThemedText>
                   <Feather
                     name="chevron-down"
@@ -170,7 +180,7 @@ export const DailyChallengeCard = memo(function DailyChallengeCard({
                   Choose Your Class
                 </ThemedText>
                 <ThemedText style={styles.pickerSub}>
-                  Your daily questions come from this class
+                  Your daily questions come from this class or stream
                 </ThemedText>
                 <View style={styles.pickerGrid}>
                   {DAILY_CLASSES.map((c) => (
@@ -189,8 +199,13 @@ export const DailyChallengeCard = memo(function DailyChallengeCard({
                         ]}
                       >
                         <ThemedText style={styles.pickerItemText}>
-                          {c}
+                          {splitChoice(c)[0]}
                         </ThemedText>
+                        {splitChoice(c)[1] ? (
+                          <ThemedText style={styles.pickerItemSub}>
+                            {splitChoice(c)[1]}
+                          </ThemedText>
+                        ) : null}
                       </LinearGradient>
                     </Pressable>
                   ))}
@@ -352,6 +367,12 @@ const styles = StyleSheet.create({
   pickerItemOn: {
     borderColor: "#FFFFFF",
     borderWidth: 2.5,
+  },
+  pickerItemSub: {
+    fontFamily: "NotoSans_600SemiBold",
+    fontSize: 12,
+    lineHeight: 16,
+    color: "rgba(255,255,255,0.9)",
   },
   pickerItemText: {
     fontFamily: "NotoSans_700Bold",

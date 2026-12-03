@@ -1,5 +1,5 @@
 /**
- * Exam Mode (Class 7–10): a timed test of 10, 20 or 30 MCQs from one chapter or a whole subject,
+ * Exam Mode (Class 7–12): a timed test of 10, 20 or 30 MCQs from one chapter or a whole subject,
  * built from the chapters' own MCQs (Class 7 English/Urdu and Class 8 English from their quiz banks).
  * 1 minute per question. The last 10 results are kept on this phone (AsyncStorage).
  */
@@ -13,6 +13,7 @@ import {
   subjectOfChapter,
 } from "@/utils/mistake-book";
 import type { QuizQuestion } from "@/utils/quiz-engine";
+import { stripOptionLabels } from "@/utils/option-labels";
 
 export const EXAM_SIZES = [10, 20, 30];
 export const SECONDS_PER_QUESTION = 60;
@@ -63,6 +64,20 @@ const shuffle = <T>(a: T[]): T[] => {
   return s;
 };
 
+/** Options in a random order (the answer letter follows), so the right answer is not always in one place */
+function shuffleOptions(q: QuizQuestion): QuizQuestion {
+  const correct = (q.correctAnswer || "").trim().toUpperCase().charCodeAt(0) - 65;
+  if (correct < 0 || correct >= q.options.length) return q;
+  // the stored letters ("A):   …") would be wrong after shuffling: drop them first
+  const opts = stripOptionLabels(q.options);
+  const order = shuffle(opts.map((_, i) => i));
+  return {
+    ...q,
+    options: order.map((i) => opts[i]),
+    correctAnswer: String.fromCharCode(65 + order.indexOf(correct)),
+  };
+}
+
 /** All MCQs of the given chapters, in quiz form, grouped per chapter */
 async function pools(chapters: ExamChapter[]): Promise<QuizQuestion[][]> {
   const all = await Promise.all(
@@ -101,7 +116,7 @@ export async function buildExam(
       if (g[round]) out.push(g[round]);
     }
   }
-  return shuffle(out);
+  return shuffle(out).map(shuffleOptions);
 }
 
 // ---- history ---------------------------------------------------------------------------------

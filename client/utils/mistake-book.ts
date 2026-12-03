@@ -1,5 +1,5 @@
 /**
- * My Mistake Book (Class 7–10): every MCQ answered wrong in a Quiz, the Daily Challenge, Exam Mode
+ * My Mistake Book (Class 7–12): every MCQ answered wrong in a Quiz, the Daily Challenge, Exam Mode
  * or a chapter's MCQ tab is kept here, per class and subject, so the student can practise only
  * those. A question answered right twice in a row in practice leaves the book; a wrong answer
  * starts its count again. Stored on this phone only (AsyncStorage).
@@ -13,7 +13,7 @@ export { classOfChapter, subjectOfChapter };
 const KEY = "@jiguu_mistakes_v1";
 const KEEP_PER_CLASS = 300;
 const RIGHT_TO_CLEAR = 2;
-export const MISTAKE_CLASSES = ["Class 7", "Class 8", "Class 9", "Class 10"];
+export const MISTAKE_CLASSES = ["Class 7", "Class 8", "Class 9", "Class 10", "Class 11", "Class 12"];
 
 export interface Mistake {
   key: string;

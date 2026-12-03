@@ -7,7 +7,7 @@ import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { ScreenWrapper } from "@/components/ScreenWrapper";
 import { ColorButton } from "@/components/ColorButton";
 import { ImportantButton } from "@/components/ImportantButton";
-import { Spacing } from "@/constants/theme";
+import { JiguuColors, Spacing } from "@/constants/theme";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 
 type Class11ScreenNavigationProp = NativeStackNavigationProp<
@@ -98,6 +98,16 @@ function Class11Screen() {
                   className: "Class 11",
                 })
               }
+            />
+          </View>
+
+          <View style={styles.buttonWrapper}>
+            <ColorButton
+              testID="button-quiz"
+              title="START QUIZ"
+              icon="🎯"
+              colors={JiguuColors.gradients.brightBlue}
+              onPress={() => navigation.navigate("Quiz", { className: "Class 11" })}
             />
           </View>
 

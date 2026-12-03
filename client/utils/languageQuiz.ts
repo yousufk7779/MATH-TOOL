@@ -1,6 +1,7 @@
 /**
  * Chapter quizzes, built offline from the MCQs already inside every chapter:
- * English (Class 7–10), Urdu (Class 7–10) and Social Science (Class 7 & 8).
+ * English (Class 7–10), Urdu (Class 7–10), Social Science (Class 7 & 8) and every Class 11 and 12 subject
+ * (English, Mathematics, Physics, Chemistry, Biology = Botany + Zoology, Education, Political Science).
  * Class 8 English units have no MCQs of their own: their quiz MCQs are in data/c8EnglishQuiz.
  * Class 7 English and Class 7 Urdu quiz MCQs are in data/c7EnglishQuiz and data/c7UrduQuiz, one set per chapter
  * or poem; the Quiz screen can start a mixed quiz or a quiz of one chapter.
@@ -24,6 +25,7 @@ import { C9_URDU } from "@/data/c9Urdu";
 import { C10_URDU } from "@/data/c10Urdu";
 import { otherSubjectsData } from "@/data/chapters";
 import type { QuizQuestion } from "@/utils/quiz-engine";
+import { stripOptionLabels } from "@/utils/option-labels";
 
 export type LanguageQuizSubject = "English" | "Urdu";
 
@@ -34,6 +36,22 @@ const sstChapters = (key: string): ChapterRef[] =>
     .flat()
     .filter((c) => /-(hist|geo|civ)-\d+$/.test(c.id))
     .map((c) => ({ id: c.id, name: c.name }));
+
+/** One Class 11 or 12 subject's chapters, in book order, from the class's chapter lists */
+const seniorChapters = (key: string, ...topics: string[]): ChapterRef[] =>
+  (topics.length
+    ? topics.flatMap((t) => otherSubjectsData[key]?.[t] || [])
+    : Object.values(otherSubjectsData[key] || {}).flat()
+  ).map((c) => ({ id: c.id, name: c.name }));
+const seniorLists = (cls: string): Record<string, ChapterRef[]> => ({
+  English: seniorChapters(`${cls} English`),
+  Mathematics: seniorChapters(`${cls} Science`, "Mathematics"),
+  Physics: seniorChapters(`${cls} Science`, "Physics"),
+  Chemistry: seniorChapters(`${cls} Science`, "Chemistry"),
+  Biology: seniorChapters(`${cls} Science`, "Botany", "Zoology"),
+  Education: seniorChapters(`${cls} Arts`, "Education"),
+  "Political Science": seniorChapters(`${cls} Arts`, "Political Science"),
+});
 
 const CHAPTER_LISTS: Record<string, Record<string, ChapterRef[]>> = {
   "Class 7": {
@@ -48,6 +66,8 @@ const CHAPTER_LISTS: Record<string, Record<string, ChapterRef[]>> = {
   },
   "Class 9": { English: C9_ENGLISH, Urdu: C9_URDU },
   "Class 10": { English: C10_ENGLISH, Urdu: C10_URDU },
+  "Class 11": seniorLists("Class 11"),
+  "Class 12": seniorLists("Class 12"),
 };
 
 /** true when this class + subject quiz is built from chapter MCQs */
@@ -95,8 +115,6 @@ export function quizBooksFor(className: string, subject: string): QuizBook[] {
   return books.filter((b) => b.chapters.length > 0);
 }
 
-// Chapter MCQ options are stored as "A):   text" (English) or "الف)   text" (Urdu); the quiz shows its own badge
-const OPTION_LABEL = /^\s*(?:[A-Da-d]|الف|ب|ج|د)\)\s*:?\s*/;
 
 const shuffle = <T>(arr: T[]): T[] => {
   const a = [...arr];
@@ -133,11 +151,13 @@ function toQuizQuestion(
     correctOld >= m.options.length
   )
     return null;
-  const order = shuffle(m.options.map((_, i) => i));
+  // the stored letters ("A):   …", "الف)   …") would be wrong after shuffling: drop them first
+  const opts = stripOptionLabels(m.options);
+  const order = shuffle(opts.map((_, i) => i));
   return {
     id: m.id || `${chapterId}-mcq`,
     question: m.question,
-    options: order.map((i) => m.options[i].replace(OPTION_LABEL, "")),
+    options: order.map((i) => opts[i]),
     correctAnswer: String.fromCharCode(65 + order.indexOf(correctOld)),
     chapterId,
     chapterTitle,
@@ -154,7 +174,7 @@ export function generateLanguageQuiz(
   return generateChapterQuiz(subject, className, count);
 }
 
-/** English / Urdu (Class 7–10) and Social Science (Class 7–8) chapters of a class, in book order */
+/** Chapters of a class's subject that has chapter quizzes (see CHAPTER_LISTS), in book order */
 export function languageChapters(className: string, subject: string): { id: string; name: string }[] {
   return CHAPTER_LISTS[className]?.[subject] || [];
 }

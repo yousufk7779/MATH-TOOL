@@ -486,7 +486,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
   const [quizId, setQuizId] = useState(0);
 
   const chapter = React.useMemo(() => getChapter(chapterId), [chapterId]);
-  // a wrong answer in the MCQ tab goes into My Mistake Book (Class 7–10)
+  // a wrong answer in the MCQ tab goes into My Mistake Book (Class 7–12)
   const saveMcqMistake = useCallback(
     (mcq: any) => {
       const cls = classOfChapter(chapterId);

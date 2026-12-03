@@ -32,10 +32,15 @@ export const JiguuLogo = memo(function JiguuLogo({
 
   let subtitleSuffix = "Class 10";
   const params = route.params as any;
+  // "Class 11 Science" (Daily Challenge stream) -> "Class 11"
+  const cls =
+    typeof params?.className === "string"
+      ? (params.className.match(/^Class \d+/) || [])[0]
+      : undefined;
 
   const isClass12 =
     route.name.startsWith("Class12") ||
-    params?.className === "Class 12" ||
+    cls === "Class 12" ||
     (typeof params?.subject === "string" &&
       params.subject.includes("Class 12")) ||
     (typeof params?.chapterId === "string" &&
@@ -43,7 +48,7 @@ export const JiguuLogo = memo(function JiguuLogo({
 
   const isClass11 =
     route.name.startsWith("Class11") ||
-    params?.className === "Class 11" ||
+    cls === "Class 11" ||
     (typeof params?.subject === "string" &&
       params.subject.includes("Class 11")) ||
     (typeof params?.chapterId === "string" &&
@@ -51,7 +56,7 @@ export const JiguuLogo = memo(function JiguuLogo({
 
   const isClass9 =
     route.name.startsWith("Class9") || // Class9, Class9English, Class9SocialScience, Class9Urdu
-    params?.className === "Class 9" ||
+    cls === "Class 9" ||
     (typeof params?.subject === "string" &&
       params.subject.includes("Class 9")) ||
     (typeof params?.chapterId === "string" &&
@@ -62,7 +67,7 @@ export const JiguuLogo = memo(function JiguuLogo({
     route.name === "Class8SocialScience" ||
     route.name === "Class8English" ||
     route.name === "Class8Urdu" ||
-    params?.className === "Class 8" ||
+    cls === "Class 8" ||
     (typeof params?.subject === "string" &&
       params.subject.includes("Class 8")) ||
     (typeof params?.chapterId === "string" &&
@@ -73,7 +78,7 @@ export const JiguuLogo = memo(function JiguuLogo({
     route.name === "Class7SocialScience" ||
     route.name === "Class7English" ||
     route.name === "Class7Urdu" ||
-    params?.className === "Class 7" ||
+    cls === "Class 7" ||
     (typeof params?.subject === "string" &&
       params.subject.includes("Class 7")) ||
     (typeof params?.chapterId === "string" &&
