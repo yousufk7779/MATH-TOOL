@@ -99,7 +99,7 @@ export default function BookmarksScreen() {
           >
             <ThemedText style={styles.badgeStar}>⭐</ThemedText>
           </LinearGradient>
-          <ThemedText style={styles.title}>My Important</ThemedText>
+          <ThemedText style={styles.title}>My Imp. Questions</ThemedText>
           <ThemedText style={styles.sub}>
             {items && items.length > 0
               ? `${items.length} saved · ${className}`
@@ -217,7 +217,7 @@ export default function BookmarksScreen() {
                       onPress={() => remove(b)}
                       hitSlop={10}
                       style={styles.starBtn}
-                      accessibilityLabel="Remove from My Important"
+                      accessibilityLabel="Remove from My Imp. Questions"
                     >
                       <ThemedText style={styles.starOn}>★</ThemedText>
                     </Pressable>

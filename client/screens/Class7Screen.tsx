@@ -9,6 +9,7 @@ import { ColorButton } from "@/components/ColorButton";
 import { ImportantButton } from "@/components/ImportantButton";
 import { JiguuColors, Spacing } from "@/constants/theme";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
+import { C7_URDU_TOPIC } from "@/data/c7Urdu";
 
 type Class7ScreenNavigationProp = NativeStackNavigationProp<
   RootStackParamList,
@@ -59,7 +60,14 @@ function Class7Screen() {
                 title="URDU"
                 icon="📚"
                 colors={["#43CEA2", "#185A9D"]}
-                onPress={() => navigation.navigate("Class7Urdu")}
+                // every lesson and poem on one screen, in the book's serial order
+                onPress={() =>
+                  navigation.navigate("ChapterList", {
+                    subject: "Class 7 Urdu",
+                    topic: C7_URDU_TOPIC,
+                    className: "Class 7",
+                  })
+                }
               />
             </View>
 

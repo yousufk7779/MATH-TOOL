@@ -43,13 +43,20 @@ export const C7_URDU: C7UrduEntry[] = [
   { id: "c7-urdu-18", number: 18, name: "آدمی نامہ", category: "Nazms", genre: "نظم", page: 112, gradient: ["#F472B6", "#9D174D"] },
 ];
 
-/** Chapter lists per category, in the shape ChapterListScreen expects (otherSubjectsData["Class 7 Urdu"]). */
+/** Topic key of the single Class 7 Urdu chapter list (every lesson and poem on one screen) */
+export const C7_URDU_TOPIC = "Lessons";
+
+/**
+ * The chapter list in the shape ChapterListScreen expects (otherSubjectsData["Class 7 Urdu"]): one list of
+ * all lessons and poems in the book's order (سبق ۱، ۲، ۳ …), so young students see them in serial order
+ * instead of split into نثر / نظم.
+ */
 export function c7UrduTopics(): Record<string, Chapter[]> {
-  const out: Record<string, Chapter[]> = {};
-  for (const e of C7_URDU) {
-    (out[e.category] ||= []).push({ id: e.id, number: e.number, name: e.name, color: e.gradient[0] });
-  }
-  return out;
+  return {
+    [C7_URDU_TOPIC]: [...C7_URDU]
+      .sort((a, b) => a.number - b.number)
+      .map((e) => ({ id: e.id, number: e.number, name: e.name, color: e.gradient[0] })),
+  };
 }
 
 export const C7_URDU_GRADIENTS: Record<string, string[]> = Object.fromEntries(

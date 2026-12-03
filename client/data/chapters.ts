@@ -151,7 +151,7 @@ export const otherSubjectsData: Record<string, Record<string, Chapter[]>> = {
   "Class 8 English": c8EnglishTopics(),
   // Class 7 English (JKBOSE): Book 1 Melody, Book 2 Let's Read
   "Class 7 English": c7EnglishTopics(),
-  // Class 7 Urdu (JKBOSE بہارستانِ اردو، اُردو کی ساتویں کتاب): Prose, Nazms
+  // Class 7 Urdu (JKBOSE بہارستانِ اردو، اُردو کی ساتویں کتاب): one list, lessons and poems in serial order
   "Class 7 Urdu": c7UrduTopics(),
   // Class 8 Urdu (JKBOSE بہارستانِ اردو، اُردو کی آٹھویں کتاب): Prose, Nazms
   "Class 8 Urdu": c8UrduTopics(),

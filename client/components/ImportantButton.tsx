@@ -1,13 +1,13 @@
 import React, { memo, useCallback, useState } from "react";
-import { Pressable, StyleSheet } from "react-native";
 import { useNavigation, useFocusEffect } from "@react-navigation/native";
 
-import { ThemedText } from "@/components/ThemedText";
-import { Spacing, BorderRadius } from "@/constants/theme";
+import { ColorButton } from "@/components/ColorButton";
 import { getBookmarks } from "@/utils/bookmarks";
-import { lightImpact } from "@/utils/haptics";
 
-/** Slim gold button on a class screen: opens ⭐ My Important, with how many are saved */
+// golden amber, like the ⭐ it opens; the same full-colour button as the subjects above it
+const GOLD = ["#FFB300", "#FF6F00"];
+
+/** Class screen button: opens ⭐ My Important (the student's starred questions), with how many are saved */
 export const ImportantButton = memo(function ImportantButton({ className }: { className: string }) {
   const navigation = useNavigation<any>();
   const [count, setCount] = useState(0);
@@ -23,37 +23,12 @@ export const ImportantButton = memo(function ImportantButton({ className }: { cl
   );
 
   return (
-    <Pressable
-      onPress={() => {
-        lightImpact();
-        navigation.navigate("Bookmarks", { className });
-      }}
-      style={({ pressed }) => [styles.button, pressed && { transform: [{ scale: 0.97 }], opacity: 0.9 }]}
-      accessibilityRole="button"
-      accessibilityLabel={`My Important, ${count} saved`}
-    >
-      <ThemedText style={styles.text} maxFontSizeMultiplier={1.15}>
-        {count > 0 ? `⭐ My Important · ${count}` : "⭐ My Important"}
-      </ThemedText>
-    </Pressable>
+    <ColorButton
+      testID="button-important"
+      title={count > 0 ? `My Imp. Questions · ${count}` : "My Imp. Questions"}
+      icon="⭐"
+      colors={GOLD}
+      onPress={() => navigation.navigate("Bookmarks", { className })}
+    />
   );
-});
-
-const styles = StyleSheet.create({
-  button: {
-    alignItems: "center",
-    justifyContent: "center",
-    paddingVertical: Spacing.md,
-    borderRadius: BorderRadius.xl,
-    borderWidth: 1.5,
-    borderColor: "#FFC107",
-    backgroundColor: "rgba(255, 193, 7, 0.10)",
-  },
-  text: {
-    fontFamily: "NotoSans_700Bold",
-    fontSize: 16,
-    lineHeight: 22,
-    color: "#FFD54F",
-    letterSpacing: 0.3,
-  },
 });
