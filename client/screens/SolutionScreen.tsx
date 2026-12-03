@@ -11,7 +11,7 @@ import {
   ActivityIndicator,
 } from "react-native";
 import { useRoute, RouteProp, useFocusEffect } from "@react-navigation/native";
-import { Feather } from "@expo/vector-icons";
+import Feather from "@expo/vector-icons/Feather";
 import RenderHtml, { defaultSystemFonts } from "react-native-render-html";
 import { WebView } from "react-native-webview";
 import {

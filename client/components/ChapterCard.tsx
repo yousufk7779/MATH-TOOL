@@ -2,7 +2,7 @@ import React, { memo, useState, useCallback } from "react";
 import { StyleSheet, Pressable, View } from "react-native";
 import { lightImpact } from "@/utils/haptics";
 import { URDU_FONT, urduTextBox } from "@/utils/urduFont";
-import { Feather } from "@expo/vector-icons";
+import Feather from "@expo/vector-icons/Feather";
 import { LinearGradient } from "expo-linear-gradient";
 
 import { ThemedText } from "@/components/ThemedText";
