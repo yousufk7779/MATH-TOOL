@@ -344,7 +344,7 @@ function toChunks(text: string, l: TtsLang): string[] {
 // ---- help when a voice is missing ---------------------------------------------
 const GOOGLE_TTS = "com.google.android.tts";
 
-/** Google's "download voices" screen; else the phone's text-to-speech settings; else the Play Store */
+/** Google's voice list (download icon next to missing voices); else the phone's text-to-speech settings; else the Play Store */
 async function openVoiceDownload() {
   const tries = [
     () => Linking.sendIntent("android.speech.tts.engine.INSTALL_TTS_DATA"),
@@ -389,11 +389,11 @@ function showVoiceHelp(missing: "none" | "ur" | "en") {
   // that app is missing or old, or another engine (e.g. Samsung's) is the phone's default.
   Alert.alert(
     `${missing === "ur" ? "Urdu" : "English"} voice not installed`,
-    `To listen to these lessons, download the ${lang} voice once.\n\n1. Tap Download Voice, choose ${lang} in the list and tap the download button.\n\n2. If ${lang} is not in the list, tap Get Voice App to install or update "Speech Services by Google". Then set it as the preferred engine: Settings → Text-to-speech output → Preferred engine.\n\nInternet is needed only for this download. After that, listening works offline.`,
+    `This phone needs the ${lang} voice once.\n\n1. Tap Voice Settings. If ${lang} shows a download icon (⬇), tap it. You don't need to change the selected language: JiGUU picks the right voice by itself.\n\n2. If ${lang} is not there, tap Get Voice App to install or update "Speech Services by Google", and set it as the preferred engine (Settings → Text-to-speech output → Preferred engine).\n\nInternet is needed only for this download. After that, listening works offline.`,
     [
       { text: "Not now", style: "cancel" },
       { text: "Get Voice App", onPress: openVoiceApp },
-      { text: "Download Voice", onPress: openVoiceDownload },
+      { text: "Voice Settings", onPress: openVoiceDownload },
     ],
   );
 }
