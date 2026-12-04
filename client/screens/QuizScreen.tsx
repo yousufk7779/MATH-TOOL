@@ -24,7 +24,7 @@ import { ParsedText } from "@/components/ParsedText";
 import { generateQuizAsync, QuizQuestion } from "@/utils/quiz-engine";
 import { getHomeRoute } from "@/utils/navigation-utils";
 import { recordQuiz } from "@/utils/progress-storage";
-import { getTodaySet, finishToday, DailyQuestion } from "@/utils/daily-challenge";
+import { getTodaySet, finishToday, followClass, DailyQuestion } from "@/utils/daily-challenge";
 import {
   addMistakes,
   getMistakes,
@@ -358,6 +358,8 @@ export default function QuizScreen() {
     setMistakesAdded(
       await addMistakes(className || "Class 10", wrongQs.map((q) => ({ subject: quizSubject, q }))),
     );
+    // the Daily Challenge card follows the class (and Class 11/12 stream) of this quiz
+    followClass(className || "Class 10", quizSubject);
     const wrong = questions.filter((_, i) => answers[i] === false).map(weakLabel).filter(Boolean);
     const { previousBest } = await recordQuiz({
       s: quizSubject,

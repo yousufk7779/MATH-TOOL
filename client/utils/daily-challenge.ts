@@ -199,3 +199,26 @@ export async function finishToday(
   await save(d);
   return { ...statusOf(d), counted: true };
 }
+
+const SCIENCE_SUBJECTS = ["Mathematics", "Physics", "Chemistry", "Biology"];
+const ARTS_SUBJECTS = ["Education", "Political Science"];
+
+/**
+ * The card follows the class the student is using: opening a class on the first screen or finishing
+ * one of its quizzes makes it the Daily Challenge class (the class chip can still change it by hand).
+ * Class 11/12: the stream comes from the quiz subject; with no subject (or English) the current
+ * stream of that class is kept, else Science.
+ */
+export async function followClass(className: string, subject?: string): Promise<void> {
+  const cls = baseClass(className || "");
+  if (!["Class 7", "Class 8", "Class 9", "Class 10", "Class 11", "Class 12"].includes(cls)) return;
+  const d = await load();
+  let target = cls;
+  if (cls === "Class 11" || cls === "Class 12") {
+    if (subject && SCIENCE_SUBJECTS.includes(subject)) target = `${cls} Science`;
+    else if (subject && ARTS_SUBJECTS.includes(subject)) target = `${cls} Arts`;
+    else target = d.cls && baseClass(d.cls) === cls ? d.cls : `${cls} Science`;
+  }
+  if (d.cls === target) return;
+  await setDailyClass(target);
+}

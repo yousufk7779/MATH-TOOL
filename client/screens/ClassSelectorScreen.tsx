@@ -11,6 +11,7 @@ import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { ScreenWrapper } from "@/components/ScreenWrapper";
 import { ColorButton } from "@/components/ColorButton";
 import { DailyChallengeCard } from "@/components/DailyChallengeCard";
+import { followClass } from "@/utils/daily-challenge";
 import { JiguuColors, Spacing } from "@/constants/theme";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 
@@ -23,6 +24,11 @@ function ClassSelectorScreen() {
   const navigation = useNavigation<ClassSelectorNavigationProp>();
   // short screens (old 16:9 phones): a slimmer Daily Challenge card and tighter gaps keep all six classes in view
   const compact = useWindowDimensions().height < 720;
+  // the Daily Challenge card follows the class the student opens
+  const openClass = (cls: string, route: keyof RootStackParamList) => {
+    followClass(cls);
+    navigation.navigate(route as any);
+  };
 
   return (
     <ScreenWrapper search="All">
@@ -48,7 +54,7 @@ function ClassSelectorScreen() {
               testID="button-class-12"
               title="Class 12"
               colors={["#ec008c", "#fc6767"]}
-              onPress={() => navigation.navigate("Class12")}
+              onPress={() => openClass("Class 12", "Class12")}
             />
           </View>
 
@@ -57,7 +63,7 @@ function ClassSelectorScreen() {
               testID="button-class-11"
               title="Class 11"
               colors={["#00C6FF", "#0072FF"]}
-              onPress={() => navigation.navigate("Class11")}
+              onPress={() => openClass("Class 11", "Class11")}
             />
           </View>
 
@@ -66,7 +72,7 @@ function ClassSelectorScreen() {
               testID="button-class-10"
               title="Class 10"
               colors={["#F39C12", "#D35400"]}
-              onPress={() => navigation.navigate("Home")}
+              onPress={() => openClass("Class 10", "Home")}
             />
           </View>
 
@@ -75,7 +81,7 @@ function ClassSelectorScreen() {
               testID="button-class-9"
               title="Class 9"
               colors={["#00b09b", "#96c93d"]}
-              onPress={() => navigation.navigate("Class9")}
+              onPress={() => openClass("Class 9", "Class9")}
             />
           </View>
 
@@ -84,7 +90,7 @@ function ClassSelectorScreen() {
               testID="button-class-8"
               title="Class 8"
               colors={["#FF8A65", "#FF3D00"]}
-              onPress={() => navigation.navigate("Class8")}
+              onPress={() => openClass("Class 8", "Class8")}
             />
           </View>
 
@@ -93,7 +99,7 @@ function ClassSelectorScreen() {
               testID="button-class-7"
               title="Class 7"
               colors={["#E040FB", "#7B1FA2"]}
-              onPress={() => navigation.navigate("Class7")}
+              onPress={() => openClass("Class 7", "Class7")}
             />
           </View>
         </View>
