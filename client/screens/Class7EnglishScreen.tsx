@@ -1,4 +1,5 @@
 import React, { memo } from "react";
+import { useMenuGrid } from "@/hooks/useMenuGrid";
 import { StyleSheet, View, ScrollView } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
@@ -20,6 +21,8 @@ const BOOKS: { topic: string; title: string; icon: string; colors: string[] }[] 
 ];
 
 function Class7EnglishScreen() {
+  // landscape: menu buttons side by side
+  const grid = useMenuGrid();
   const navigation = useNavigation<Class7EnglishScreenNavigationProp>();
 
   return (
@@ -29,9 +32,9 @@ function Class7EnglishScreen() {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
-        <View style={styles.buttonsContainer}>
+        <View style={[styles.buttonsContainer, grid.container]}>
           {BOOKS.map((c) => (
-            <View key={c.topic} style={styles.buttonWrapper}>
+            <View key={c.topic} style={[styles.buttonWrapper, grid.cell]}>
               <ColorButton
                 centerLabel
                 testID={`button-c7-eng-${c.topic.toLowerCase().replace(/[^a-z]+/g, "-")}`}

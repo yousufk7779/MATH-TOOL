@@ -1,4 +1,5 @@
 import React, { memo } from "react";
+import { useMenuGrid } from "@/hooks/useMenuGrid";
 import { StyleSheet, View, ScrollView, ActivityIndicator } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
@@ -22,6 +23,8 @@ const CATEGORIES: { topic: string; title: string; icon: string; colors: string[]
 ];
 
 function Class8UrduScreen() {
+  // landscape: menu buttons side by side
+  const grid = useMenuGrid(2, true);
   const navigation = useNavigation<Class8UrduScreenNavigationProp>();
   const fontsReady = useUrduFonts(true);
 
@@ -37,9 +40,9 @@ function Class8UrduScreen() {
           contentContainerStyle={styles.content}
           showsVerticalScrollIndicator={false}
         >
-          <View style={styles.buttonsContainer}>
+          <View style={[styles.buttonsContainer, grid.container]}>
             {CATEGORIES.map((c) => (
-              <View key={c.topic} style={styles.buttonWrapper}>
+              <View key={c.topic} style={[styles.buttonWrapper, grid.cell]}>
                 <ColorButton
                   centerLabel
                   urdu

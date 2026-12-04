@@ -43,6 +43,7 @@ import { isQuizVoiceOn, questionSpeech, sayQuiz, stopQuizVoice } from "@/utils/q
 import { QuizVoiceButton } from "@/components/QuizVoiceButton";
 import { ConfettiRain, CountUp, PopIn, Pulse, StarRow } from "@/components/ResultFx";
 import { caretToSup, supToRaised } from "@/utils/math-text";
+import { useIsLandscape } from "@/hooks/useIsLandscape";
 import {
   EXAM_SIZES,
   SECONDS_PER_QUESTION,
@@ -88,6 +89,8 @@ export default function ExamScreen() {
   const navigation = useNavigation<any>();
   const route = useRoute<RouteProp<RootStackParamList, "Exam">>();
   const className = route.params?.className || "Class 10";
+  // landscape: answer options two by two, so a question and its options fit the short screen
+  const land = useIsLandscape();
   const subjects = quizSubjectsFor(className).map((m) => m.subject);
 
   // ---- setup ----
@@ -524,9 +527,9 @@ export default function ExamScreen() {
             colors={theme.colors as any}
             start={{ x: 0, y: 0 }}
             end={{ x: 1, y: 1 }}
-            style={styles.qFrame}
+            style={[styles.qFrame, land && { marginBottom: 0 }]}
           >
-            <View style={styles.qCard}>
+            <View style={[styles.qCard, land && styles.qCardLand]}>
               <ThemedText style={styles.qNum}>
                 Question {current + 1}
               </ThemedText>
@@ -538,6 +541,7 @@ export default function ExamScreen() {
             </View>
           </LinearGradient>
 
+          <View style={[styles.optList, land && styles.optGrid, land && isUrdu && styles.rowReverse]}>
           {stripOptionLabels(q.options).map((o, i) => {
             const on = answers[current] === i;
             return (
@@ -550,6 +554,8 @@ export default function ExamScreen() {
                 }
                 style={[
                   styles.option,
+                  land && styles.optHalf,
+                  land && styles.optionLand,
                   isUrdu && styles.rowReverse,
                   on && {
                     borderColor: theme.colors[0],
@@ -585,13 +591,14 @@ export default function ExamScreen() {
               </Pressable>
             );
           })}
+          </View>
         </ScrollView>
 
-        <View style={styles.navRow}>
+        <View style={[styles.navRow, land && styles.navRowLand]}>
           <Pressable
             onPress={() => setCurrent((c) => Math.max(0, c - 1))}
             disabled={current === 0}
-            style={[styles.navBtn, current === 0 && { opacity: 0.35 }]}
+            style={[styles.navBtn, land && styles.navTight, current === 0 && { opacity: 0.35 }]}
           >
             <Feather name="arrow-left" size={18} color="#FFFFFF" />
             <ThemedText style={styles.navText}>Previous</ThemedText>
@@ -605,7 +612,7 @@ export default function ExamScreen() {
                 colors={theme.colors as any}
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 0 }}
-                style={styles.navGrad}
+                style={[styles.navGrad, land && styles.navTight]}
               >
                 <ThemedText style={styles.navText}>Next</ThemedText>
                 <Feather name="arrow-right" size={18} color="#FFFFFF" />
@@ -617,7 +624,7 @@ export default function ExamScreen() {
                 colors={EXAM as any}
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 0 }}
-                style={styles.navGrad}
+                style={[styles.navGrad, land && styles.navTight]}
               >
                 <Feather name="check" size={18} color="#FFFFFF" />
                 <ThemedText style={styles.navText}>Submit Exam</ThemedText>
@@ -844,6 +851,7 @@ export default function ExamScreen() {
       showBackButton
       homeRoute={getHomeRoute(className)}
       confirmLeave={confirmLeave}
+      focusLandscape={phase === "exam"}
     >
       {phase === "setup"
         ? renderSetup()
@@ -1085,6 +1093,10 @@ const styles = StyleSheet.create({
     color: "#FFFFFF",
   },
   examBody: { paddingBottom: Spacing.lg, gap: Spacing.sm },
+  optList: { gap: Spacing.sm },
+  optGrid: { flexDirection: "row", flexWrap: "wrap" },
+  // two per row; with an odd count the last one takes the whole row
+  optHalf: { flexGrow: 1, flexBasis: "45%" },
   qFrame: {
     borderRadius: BorderRadius.md,
     padding: 1.5,
@@ -1173,6 +1185,11 @@ const styles = StyleSheet.create({
     borderColor: JiguuColors.border,
   },
   navBtnMain: { flex: 1 },
+  // landscape: slimmer rows, so the question and its options get more of the short screen
+  navRowLand: { paddingVertical: Spacing.xs + 2 },
+  navTight: { paddingVertical: Spacing.sm },
+  qCardLand: { paddingVertical: Spacing.sm + 2, paddingHorizontal: Spacing.md },
+  optionLand: { paddingVertical: Spacing.sm },
   navGrad: {
     flexDirection: "row",
     alignItems: "center",

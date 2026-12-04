@@ -5,7 +5,9 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { StaticHeader } from "@/components/StaticHeader";
 import { NavigationButtons } from "@/components/NavigationButtons";
 import { CreatorCredit } from "@/components/CreatorCredit";
+import { FontSizeButton } from "@/components/FontSizeButton";
 import { JiguuColors } from "@/constants/theme";
+import { useIsLandscape } from "@/hooks/useIsLandscape";
 
 interface ScreenWrapperProps {
   children: ReactNode;
@@ -22,6 +24,9 @@ interface ScreenWrapperProps {
   search?: string;
   /** Chapter pages: show the "Aa" font-size button in the header */
   fontSize?: boolean;
+  /** Reading and answering pages: in landscape the About/Share footer steps aside, so the short screen
+   *  is left for the page itself (it shows again in portrait) */
+  focusLandscape?: boolean;
 }
 
 export const ScreenWrapper = memo(function ScreenWrapper({
@@ -35,11 +40,15 @@ export const ScreenWrapper = memo(function ScreenWrapper({
   urdu,
   search,
   fontSize,
+  focusLandscape,
 }: ScreenWrapperProps) {
   // Edge-to-edge: top/bottom insets are applied by StaticHeader and
   // CreatorCredit; left/right insets keep content clear of a display
   // cutout or the navigation bar in landscape (0 in portrait).
   const insets = useSafeAreaInsets();
+  const hideCredit = useIsLandscape() && !!focusLandscape;
+  // landscape reading pages: the logo header and the Back/Home bar become one slim bar
+  const oneBar = hideCredit && showBackButton;
   return (
     <View
       style={[
@@ -47,8 +56,23 @@ export const ScreenWrapper = memo(function ScreenWrapper({
         { paddingLeft: insets.left, paddingRight: insets.right },
       ]}
     >
-      <StaticHeader search={search} fontSize={fontSize} />
-      {showBackButton ? (
+      {oneBar ? (
+        <View style={[styles.oneBar, { paddingTop: insets.top }]}>
+          <NavigationButtons
+            title={title}
+            titleColor={titleColor}
+            hideHomeButton={hideHomeButton}
+            homeRoute={homeRoute}
+            confirmLeave={confirmLeave}
+            urdu={urdu}
+            asHeader
+            extra={fontSize ? <FontSizeButton small style={styles.aaButton} /> : null}
+          />
+        </View>
+      ) : (
+        <StaticHeader search={search} fontSize={fontSize} />
+      )}
+      {showBackButton && !oneBar ? (
         <NavigationButtons
           title={title}
           titleColor={titleColor}
@@ -58,8 +82,10 @@ export const ScreenWrapper = memo(function ScreenWrapper({
           urdu={urdu}
         />
       ) : null}
-      <View style={styles.content}>{children}</View>
-      <CreatorCredit />
+      <View style={[styles.content, hideCredit && { paddingBottom: insets.bottom }]}>
+        {children}
+      </View>
+      {hideCredit ? null : <CreatorCredit />}
     </View>
   );
 });
@@ -71,5 +97,20 @@ const styles = StyleSheet.create({
   },
   content: {
     flex: 1,
+  },
+  oneBar: {
+    borderBottomWidth: 1,
+    borderBottomColor: JiguuColors.border,
+    marginBottom: 4,
+  },
+  aaButton: {
+    width: 36,
+    height: 36,
+    borderRadius: 18,
+    alignItems: "center",
+    justifyContent: "center",
+    backgroundColor: "rgba(0, 198, 255, 0.12)",
+    borderWidth: 1,
+    borderColor: "rgba(0, 198, 255, 0.45)",
   },
 });

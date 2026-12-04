@@ -51,6 +51,7 @@ import {
 import { QuizVoiceButton } from "@/components/QuizVoiceButton";
 import { ConfettiRain, CountUp, PopIn, Pulse, StarRow } from "@/components/ResultFx";
 import { caretToSup, supToRaised } from "@/utils/math-text";
+import { useIsLandscape } from "@/hooks/useIsLandscape";
 
 type QuizState = "menu" | "active" | "result";
 
@@ -104,6 +105,8 @@ export default function QuizScreen() {
   const navigation = useNavigation();
   const route = useRoute<RouteProp<RootStackParamList, "Quiz">>();
   const className = route.params?.className;
+  // landscape: options two by two, and the answer feedback beside the Next button, so a question fits
+  const land = useIsLandscape();
   // Daily Challenge (from the first screen): today's 10 mixed-subject questions, no subject menu
   const daily = !!route.params?.daily;
   // Mistake practice (from My Mistake Book): one subject's mistakes, or "all"
@@ -610,7 +613,7 @@ export default function QuizScreen() {
             </LinearGradient>
 
             {/* Options: letter badge + text; after answering, green = correct, red = the wrong pick */}
-            <View style={styles.optionsContainer}>
+            <View style={[styles.optionsContainer, land && styles.optionsGrid, land && isUrdu && styles.rowReverse]}>
               {question.options.map((option, index) => {
                 const isSelected = selectedIndex === index;
                 const isCorrect = index === correctIdx;
@@ -629,6 +632,7 @@ export default function QuizScreen() {
                     key={index}
                     style={({ pressed }) => [
                       styles.optionButton,
+                      land && styles.optionHalf,
                       isUrdu && styles.rowReverse,
                       state === "correct" && styles.optionCorrect,
                       state === "wrong" && styles.optionWrong,
@@ -672,8 +676,8 @@ export default function QuizScreen() {
         {/* Bottom panel: appears only after an answer (feedback + Next). It takes room from the bottom of the
             question area, which scrolls internally only if it no longer fits — the page itself never scrolls. */}
         {showAnswer && (
-          <View style={styles.bottomPanel}>
-              <View style={[styles.feedbackCard, lastAnswerCorrect ? styles.feedbackGood : styles.feedbackBad]}>
+          <View style={[styles.bottomPanel, land && styles.bottomPanelLand, land && isUrdu && styles.rowReverse]}>
+              <View style={[styles.feedbackCard, land && styles.feedbackLand, lastAnswerCorrect ? styles.feedbackGood : styles.feedbackBad]}>
                 {feedbackHtml ? (
                   <>
                     <ThemedText style={[styles.feedbackTitle, { color: lastAnswerCorrect ? QUIZ_GREEN : QUIZ_RED }]}>
@@ -705,7 +709,7 @@ export default function QuizScreen() {
                 )}
               </View>
               <Pressable
-                style={({ pressed }) => [styles.nextWrap, pressed && { opacity: 0.85 }]}
+                style={({ pressed }) => [styles.nextWrap, land && styles.nextWrapLand, pressed && { opacity: 0.85 }]}
                 onPress={handleNext}
               >
                 <LinearGradient
@@ -979,6 +983,7 @@ export default function QuizScreen() {
       showBackButton
       homeRoute={homeRoute}
       confirmLeave={confirmLeave}
+      focusLandscape={viewState === "active"}
     >
       {viewState === "active" ? (
         renderActiveQuiz()
@@ -1086,6 +1091,16 @@ const styles = StyleSheet.create({
     gap: 8,
     paddingTop: Spacing.sm,
   },
+  bottomPanelLand: {
+    flexDirection: "row",
+    alignItems: "center",
+  },
+  feedbackLand: {
+    flex: 1,
+  },
+  nextWrapLand: {
+    width: 220,
+  },
   quizHeader: {
     flexDirection: "row",
     alignItems: "center",
@@ -1146,6 +1161,15 @@ const styles = StyleSheet.create({
   },
   optionsContainer: {
     gap: 8,
+  },
+  optionsGrid: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+  },
+  // two per row; with an odd count the last one takes the whole row
+  optionHalf: {
+    flexGrow: 1,
+    flexBasis: "45%",
   },
   optionButton: {
     flexDirection: "row",

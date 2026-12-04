@@ -13,6 +13,7 @@ import {
   getDailyStatus,
   setDailyClass,
 } from "@/utils/daily-challenge";
+import { useIsLandscape } from "@/hooks/useIsLandscape";
 
 // warm "fire" colours, so the card stands apart from the class buttons below it
 const FIRE = ["#FFB300", "#FF6D00", "#FF1744"];
@@ -44,6 +45,8 @@ export const DailyChallengeCard = memo(function DailyChallengeCard({
 }) {
   const [status, setStatus] = useState<DailyStatus | null>(null);
   const [picker, setPicker] = useState(false);
+  // landscape: a wider class picker, four classes per row, so it fits the short screen
+  const land = useIsLandscape();
 
   // refresh whenever the screen comes back (after finishing a challenge)
   useFocusEffect(
@@ -175,11 +178,11 @@ export const DailyChallengeCard = memo(function DailyChallengeCard({
               end={{ x: 1, y: 1 }}
               style={styles.pickerFrame}
             >
-              <View style={styles.picker}>
+              <View style={[styles.picker, land && styles.pickerLand]}>
                 <ThemedText style={styles.pickerTitle}>
                   Choose Your Class
                 </ThemedText>
-                <ThemedText style={styles.pickerSub}>
+                <ThemedText style={[styles.pickerSub, land && styles.pickerSubLand]}>
                   Your daily questions come from this class or stream
                 </ThemedText>
                 <View style={styles.pickerGrid}>
@@ -187,7 +190,7 @@ export const DailyChallengeCard = memo(function DailyChallengeCard({
                     <Pressable
                       key={c}
                       onPress={() => choose(c)}
-                      style={styles.pickerItemWrap}
+                      style={[styles.pickerItemWrap, land && styles.pickerItemWrapLand]}
                     >
                       <LinearGradient
                         colors={CLASS_COLOURS[c] as any}
@@ -195,6 +198,7 @@ export const DailyChallengeCard = memo(function DailyChallengeCard({
                         end={{ x: 0.5, y: 1 }}
                         style={[
                           styles.pickerItem,
+                          land && styles.pickerItemLand,
                           status?.cls === c && styles.pickerItemOn,
                         ]}
                       >
@@ -332,6 +336,19 @@ const styles = StyleSheet.create({
     borderRadius: BorderRadius.md,
     padding: Spacing.xl,
     alignItems: "center",
+  },
+  pickerLand: {
+    width: 560,
+    paddingVertical: Spacing.lg,
+  },
+  pickerSubLand: {
+    marginBottom: Spacing.md,
+  },
+  pickerItemWrapLand: {
+    width: "22%",
+  },
+  pickerItemLand: {
+    paddingVertical: Spacing.sm,
   },
   pickerTitle: {
     fontFamily: "NotoSans_700Bold",

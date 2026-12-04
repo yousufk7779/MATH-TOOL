@@ -1,4 +1,5 @@
 import React, { memo } from "react";
+import { useMenuGrid } from "@/hooks/useMenuGrid";
 import { StyleSheet, View, ScrollView } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
@@ -14,6 +15,8 @@ type Class11EnglishScreenNavigationProp = NativeStackNavigationProp<
 >;
 
 function Class11EnglishScreen() {
+  // landscape: menu buttons side by side
+  const grid = useMenuGrid();
   const navigation = useNavigation<Class11EnglishScreenNavigationProp>();
 
   return (
@@ -23,9 +26,9 @@ function Class11EnglishScreen() {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
-        <View style={styles.buttonsContainer}>
+        <View style={[styles.buttonsContainer, grid.container]}>
           {/* 1. HORNBILL (MAIN TEXTBOOK) */}
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
                 centerLabel
               testID="button-hornbill"
@@ -43,7 +46,7 @@ function Class11EnglishScreen() {
           </View>
 
           {/* 2. SNAPSHOTS (SUPPLEMENTARY READER) */}
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
                 centerLabel
               testID="button-snapshots"
@@ -61,7 +64,7 @@ function Class11EnglishScreen() {
           </View>
 
           {/* 3. WRITING SKILLS & GRAMMAR */}
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
                 centerLabel
               testID="button-writing-grammar"

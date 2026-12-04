@@ -1,4 +1,5 @@
 import React, { memo } from "react";
+import { useMenuGrid } from "@/hooks/useMenuGrid";
 import {
   StyleSheet,
   View,
@@ -21,6 +22,8 @@ type ClassSelectorNavigationProp = NativeStackNavigationProp<
 >;
 
 function ClassSelectorScreen() {
+  // landscape: menu buttons side by side
+  const grid = useMenuGrid(3);
   const navigation = useNavigation<ClassSelectorNavigationProp>();
   // short screens (old 16:9 phones): a slimmer Daily Challenge card and tighter gaps keep all six classes in view
   const compact = useWindowDimensions().height < 720;
@@ -47,9 +50,9 @@ function ClassSelectorScreen() {
         </View>
 
         <View
-          style={[styles.buttonsContainer, compact && styles.buttonsCompact]}
+          style={[styles.buttonsContainer, compact && styles.buttonsCompact, grid.container]}
         >
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-class-12"
               title="Class 12"
@@ -58,7 +61,7 @@ function ClassSelectorScreen() {
             />
           </View>
 
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-class-11"
               title="Class 11"
@@ -67,7 +70,7 @@ function ClassSelectorScreen() {
             />
           </View>
 
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-class-10"
               title="Class 10"
@@ -76,7 +79,7 @@ function ClassSelectorScreen() {
             />
           </View>
 
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-class-9"
               title="Class 9"
@@ -85,7 +88,7 @@ function ClassSelectorScreen() {
             />
           </View>
 
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-class-8"
               title="Class 8"
@@ -94,7 +97,7 @@ function ClassSelectorScreen() {
             />
           </View>
 
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-class-7"
               title="Class 7"

@@ -10,6 +10,8 @@ import { ThemedText } from "@/components/ThemedText";
 import { Spacing, JiguuColors, BorderRadius } from "@/constants/theme";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 import { URDU_FONT, URDU_FONT_BOLD, urduTextBox } from "@/utils/urduFont";
+import { useIsLandscape } from "@/hooks/useIsLandscape";
+import { JiguuLogo } from "@/components/JiguuLogo";
 
 type NavigationProp = NativeStackNavigationProp<RootStackParamList>;
 
@@ -23,6 +25,10 @@ interface NavigationButtonsProps {
   confirmLeave?: (proceed: () => void) => void;
   /** No longer used for Home (Home always opens the class selector); kept so existing callers still compile. */
   homeRoute?: keyof RootStackParamList;
+  /** Landscape reading pages: this bar also stands in for the logo header (small logo in the centre when
+   *  there is no title) and carries an extra button (e.g. "Aa") beside Home. */
+  asHeader?: boolean;
+  extra?: React.ReactNode;
 }
 
 export const NavigationButtons = memo(function NavigationButtons({
@@ -31,8 +37,14 @@ export const NavigationButtons = memo(function NavigationButtons({
   hideHomeButton,
   confirmLeave,
   urdu,
+  asHeader,
+  extra,
 }: NavigationButtonsProps) {
   const navigation = useNavigation<NavigationProp>();
+  // landscape: a slimmer bar leaves more of the short screen for the page itself
+  // (Urdu keeps the full height: its Nastaliq captions need it)
+  const land = useIsLandscape();
+  const slim = land && !urdu;
 
   const handleBack = useCallback(() => {
     lightImpact();
@@ -55,11 +67,12 @@ export const NavigationButtons = memo(function NavigationButtons({
   }, [navigation, confirmLeave]);
 
   return (
-    <View style={styles.container}>
+    <View style={[styles.container, land && styles.containerLand]}>
       <Pressable
         testID="button-back"
         style={({ pressed }) => [
           styles.buttonContainer,
+          slim && styles.buttonLand,
           pressed && styles.cardPressed,
         ]}
         onPress={handleBack}
@@ -86,8 +99,14 @@ export const NavigationButtons = memo(function NavigationButtons({
         </LinearGradient>
       </Pressable>
 
+      {asHeader && !title ? (
+        <View style={[styles.headerTitleContainer, styles.logoCenter]} pointerEvents="none">
+          <JiguuLogo size="small" />
+        </View>
+      ) : null}
+
       {title && (
-        <View style={[styles.headerTitleContainer, urdu && styles.urduTitleContainer]} pointerEvents="none">
+        <View style={[styles.headerTitleContainer, slim && styles.titleLand, urdu && styles.urduTitleContainer]} pointerEvents="none">
           <ThemedText
             style={[
               styles.headerTitle,
@@ -105,11 +124,14 @@ export const NavigationButtons = memo(function NavigationButtons({
         </View>
       )}
 
+      <View style={styles.rightGroup}>
+      {extra}
       {!hideHomeButton && (
         <Pressable
           testID="button-home"
           style={({ pressed }) => [
             styles.buttonContainer,
+            slim && styles.buttonLand,
             pressed && styles.cardPressed,
           ]}
           onPress={handleHome}
@@ -133,6 +155,7 @@ export const NavigationButtons = memo(function NavigationButtons({
           </LinearGradient>
         </Pressable>
       )}
+      </View>
     </View>
   );
 });
@@ -144,6 +167,25 @@ const styles = StyleSheet.create({
     paddingHorizontal: Spacing.lg,
     marginTop: Spacing.md,
     marginBottom: Spacing.sm,
+  },
+  rightGroup: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: Spacing.sm,
+  },
+  logoCenter: {
+    top: 0,
+    bottom: 0,
+  },
+  containerLand: {
+    marginTop: Spacing.xs,
+    marginBottom: Spacing.xs,
+  },
+  buttonLand: {
+    height: 36,
+  },
+  titleLand: {
+    top: 4,
   },
   // Back and Home share one fixed size (never shrink, so "Home" can't be cut to "Ho"); content centred
   buttonContainer: {

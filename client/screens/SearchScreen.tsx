@@ -171,6 +171,7 @@ export default function SearchScreen() {
     <ScreenWrapper
       showBackButton
       homeRoute={startClass ? getHomeRoute(startClass) : "ClassSelector"}
+      focusLandscape
     >
       <View style={styles.top}>
         <LinearGradient

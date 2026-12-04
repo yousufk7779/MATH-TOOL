@@ -1,4 +1,5 @@
 import React, { memo } from "react";
+import { useMenuGrid } from "@/hooks/useMenuGrid";
 import { StyleSheet, View, ScrollView } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
@@ -14,6 +15,8 @@ type Class11ScienceScreenNavigationProp = NativeStackNavigationProp<
 >;
 
 function Class11ScienceScreen() {
+  // landscape: menu buttons side by side
+  const grid = useMenuGrid();
   const navigation = useNavigation<Class11ScienceScreenNavigationProp>();
 
   return (
@@ -25,9 +28,9 @@ function Class11ScienceScreen() {
       >
         <View style={styles.centerWrapper}>
 
-        <View style={styles.buttonsContainer}>
+        <View style={[styles.buttonsContainer, grid.container]}>
           {/* 1. PHYSICS BUTTON */}
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-physics"
               title="PHYSICS"
@@ -44,7 +47,7 @@ function Class11ScienceScreen() {
           </View>
 
           {/* 2. CHEMISTRY BUTTON */}
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-chemistry"
               title="CHEMISTRY"
@@ -61,7 +64,7 @@ function Class11ScienceScreen() {
           </View>
 
           {/* 3. BOTANY BUTTON */}
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-botany"
               title="BOTANY"
@@ -78,7 +81,7 @@ function Class11ScienceScreen() {
           </View>
 
           {/* 4. ZOOLOGY BUTTON */}
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-zoology"
               title="ZOOLOGY"

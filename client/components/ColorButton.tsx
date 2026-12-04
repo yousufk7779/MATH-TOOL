@@ -3,6 +3,7 @@ import { StyleSheet, Pressable, ViewStyle, View } from "react-native";
 import { lightImpact } from "@/utils/haptics";
 import { URDU_FONT_BOLD, urduTextBox } from "@/utils/urduFont";
 import { LinearGradient } from "expo-linear-gradient";
+import { useIsLandscape } from "@/hooks/useIsLandscape";
 
 import { ThemedText } from "@/components/ThemedText";
 import {
@@ -40,6 +41,9 @@ export const ColorButton = memo(function ColorButton({
   urdu = false,
 }: ColorButtonProps) {
   const [isPressed, setIsPressed] = useState(false);
+  // landscape: a little shorter, with the icon closer to the edge, so menus fit the short screen
+  // and labels have more room in side-by-side buttons (Urdu keeps its height for tall Nastaliq letters)
+  const slim = useIsLandscape() && !urdu;
 
   const handlePressIn = useCallback(() => {
     setIsPressed(true);
@@ -73,6 +77,7 @@ export const ColorButton = memo(function ColorButton({
       onPressOut={handlePressOut}
       style={({ pressed }) => [
         styles.buttonContainer,
+        slim && styles.buttonSlim,
         {
           shadowColor: isGlossy
             ? backgroundColors[0]
@@ -105,14 +110,14 @@ export const ColorButton = memo(function ColorButton({
             ]}
           >
             {icon ? (
-              <View style={[styles.iconWrapper, centerLabel && styles.iconWrapperCentered]}>
+              <View style={[styles.iconWrapper, slim && styles.iconWrapperSlim, centerLabel && styles.iconWrapperCentered]}>
                 <ThemedText style={[styles.iconText, centerLabel && styles.labelCentered]} maxFontSizeMultiplier={1.12}>
                   {icon}
                 </ThemedText>
               </View>
             ) : null}
             <ThemedText
-              style={[styles.buttonText, icon ? { paddingHorizontal: 36 } : null, centerLabel && styles.labelCentered, urdu && styles.urduLabel]}
+              style={[styles.buttonText, icon ? { paddingHorizontal: slim ? 30 : 36 } : null, centerLabel && styles.labelCentered, urdu && styles.urduLabel]}
               numberOfLines={1}
               adjustsFontSizeToFit
               minimumFontScale={0.72}
@@ -158,6 +163,8 @@ const styles = StyleSheet.create({
     zIndex: 1,
   },
   iconWrapperCentered: { top: 0, bottom: 0 },
+  buttonSlim: { minHeight: 50 },
+  iconWrapperSlim: { left: 8 },
   labelCentered: { includeFontPadding: false, textAlignVertical: "center" },
   urduLabel: {
     fontFamily: URDU_FONT_BOLD,

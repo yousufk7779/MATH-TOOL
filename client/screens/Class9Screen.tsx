@@ -1,4 +1,5 @@
 import React, { memo } from "react";
+import { useMenuGrid } from "@/hooks/useMenuGrid";
 import { StyleSheet, View, ScrollView } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
@@ -16,6 +17,8 @@ type Class9ScreenNavigationProp = NativeStackNavigationProp<
 >;
 
 function Class9Screen() {
+  // landscape: menu buttons side by side
+  const grid = useMenuGrid(3);
   const navigation = useNavigation<Class9ScreenNavigationProp>();
 
   return (
@@ -27,8 +30,8 @@ function Class9Screen() {
       >
         <View style={styles.centerWrapper}>
 
-          <View style={styles.buttonsContainer}>
-            <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonsContainer, grid.container]}>
+            <View style={[styles.buttonWrapper, grid.cell]}>
               <ColorButton
                 testID="button-english"
                 title="ENGLISH"
@@ -38,7 +41,7 @@ function Class9Screen() {
               />
             </View>
 
-            <View style={styles.buttonWrapper}>
+            <View style={[styles.buttonWrapper, grid.cell]}>
               <ColorButton
                 testID="button-math"
                 title="MATHEMATICS"
@@ -53,7 +56,7 @@ function Class9Screen() {
               />
             </View>
 
-            <View style={styles.buttonWrapper}>
+            <View style={[styles.buttonWrapper, grid.cell]}>
               <ColorButton
                 testID="button-urdu"
                 title="URDU"
@@ -63,7 +66,7 @@ function Class9Screen() {
               />
             </View>
 
-            <View style={styles.buttonWrapper}>
+            <View style={[styles.buttonWrapper, grid.cell]}>
               <ColorButton
                 testID="button-science"
                 title="SCIENCE"
@@ -75,7 +78,7 @@ function Class9Screen() {
               />
             </View>
 
-            <View style={styles.buttonWrapper}>
+            <View style={[styles.buttonWrapper, grid.cell]}>
               <ColorButton
                 testID="button-social-science"
                 title="SOCIAL SCIENCE"
@@ -85,7 +88,7 @@ function Class9Screen() {
               />
             </View>
 
-            <View style={styles.buttonWrapper}>
+            <View style={[styles.buttonWrapper, grid.cell]}>
               <ColorButton
                 testID="button-quiz"
                 title="START QUIZ"
@@ -97,7 +100,7 @@ function Class9Screen() {
               />
             </View>
 
-            <View style={styles.buttonWrapper}>
+            <View style={[styles.buttonWrapper, grid.cell]}>
               <ImportantButton className="Class 9" />
             </View>
           </View>

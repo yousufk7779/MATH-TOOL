@@ -18,10 +18,14 @@ import {
 } from "@/data/chapters";
 import { getHomeRoute } from "@/utils/navigation-utils";
 import { isUrduSubject, useUrduFonts } from "@/utils/urduFont";
+import { useIsLandscape } from "@/hooks/useIsLandscape";
 
 type NavigationProp = NativeStackNavigationProp<RootStackParamList>;
 
 const Separator = memo(() => <View style={styles.separator} />);
+
+// first chapters of Political Science Part A / Part B (a banner shows above them)
+const BANNER_IDS = ["c12-pol-1", "c12-pol-8", "c11-pol-1", "c11-pol-11"];
 
 function ChapterListScreen() {
   const navigation = useNavigation<NavigationProp>();
@@ -48,6 +52,12 @@ function ChapterListScreen() {
     displayChapters = otherSubjectsData[subject][topic];
   }
 
+  // landscape: chapters in two columns (in reading order, 1 2 / 3 4 …; Urdu right to left), so more of the
+  // list fits the short screen. Lists with Part A / Part B banners stay one column.
+  const land = useIsLandscape();
+  const hasBanners = displayChapters.some((c) => BANNER_IDS.includes(c.id));
+  const cols = land && !hasBanners ? 2 : 1;
+
   const renderItem = useCallback(
     ({ item }: { item: Chapter }) => {
       const available = !item.locked;
@@ -60,7 +70,7 @@ function ChapterListScreen() {
 
 
       return (
-        <View>
+        <View style={cols > 1 ? styles.cell : undefined}>
           {(isPolScience12PartA || isPolScience11PartA) && (
             <View style={styles.sectionBanner}>
               <View style={[styles.sectionBadge, styles.badgePartA]}>
@@ -99,6 +109,7 @@ function ChapterListScreen() {
             centerLabel={subject.includes("English") || isUrdu}
             urdu={isUrdu}
             isAvailable={available}
+            fill={cols > 1}
             onPress={() => {
               console.log("Chapter clicked:", item.id);
               navigation.navigate("Solution", {
@@ -111,7 +122,7 @@ function ChapterListScreen() {
         </View>
       );
     },
-    [navigation, subject, className],
+    [navigation, subject, className, cols],
   );
 
   const displayTopic =
@@ -143,6 +154,9 @@ function ChapterListScreen() {
         </View>
       ) : (
       <FlatList
+        key={cols}
+        numColumns={cols}
+        columnWrapperStyle={cols > 1 ? [styles.columnRow, isUrdu && styles.columnRowRtl] : undefined}
         data={displayChapters}
         renderItem={renderItem}
         keyExtractor={(item) => item.id}
@@ -190,6 +204,16 @@ const styles = StyleSheet.create({
 
   separator: {
     height: Spacing.md,
+  },
+  columnRow: {
+    justifyContent: "center",
+    columnGap: Spacing.md,
+  },
+  columnRowRtl: {
+    flexDirection: "row-reverse",
+  },
+  cell: {
+    width: "48.5%",
   },
   sectionBanner: {
     backgroundColor: "rgba(15, 23, 42, 0.75)",

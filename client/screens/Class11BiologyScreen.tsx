@@ -1,4 +1,5 @@
 import React, { memo } from "react";
+import { useMenuGrid } from "@/hooks/useMenuGrid";
 import { StyleSheet, View, ScrollView } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
@@ -14,6 +15,8 @@ type Class11BiologyScreenNavigationProp = NativeStackNavigationProp<
 >;
 
 function Class11BiologyScreen() {
+  // landscape: menu buttons side by side
+  const grid = useMenuGrid();
   const navigation = useNavigation<Class11BiologyScreenNavigationProp>();
 
   return (
@@ -23,9 +26,9 @@ function Class11BiologyScreen() {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
-        <View style={styles.buttonsContainer}>
+        <View style={[styles.buttonsContainer, grid.container]}>
           {/* 1. BOTANY FIRST */}
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-botany"
               title="BOTANY"
@@ -42,7 +45,7 @@ function Class11BiologyScreen() {
           </View>
 
           {/* 2. ZOOLOGY SECOND */}
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-zoology"
               title="ZOOLOGY"

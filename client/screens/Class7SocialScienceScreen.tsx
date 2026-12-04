@@ -1,4 +1,5 @@
 import React, { memo } from "react";
+import { useMenuGrid } from "@/hooks/useMenuGrid";
 import {
   StyleSheet,
   View,
@@ -17,6 +18,8 @@ import { getHomeRoute } from "@/utils/navigation-utils";
 type NavigationProp = NativeStackNavigationProp<RootStackParamList>;
 
 function Class7SocialScienceScreen() {
+  // landscape: menu buttons side by side
+  const grid = useMenuGrid();
   const navigation = useNavigation<NavigationProp>();
   const route =
     useRoute<RouteProp<RootStackParamList, "Class7SocialScience">>();
@@ -35,8 +38,8 @@ function Class7SocialScienceScreen() {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
-        <View style={styles.buttonsContainer}>
-          <View style={styles.buttonWrapper}>
+        <View style={[styles.buttonsContainer, grid.container]}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-history"
               title="HISTORY"
@@ -51,7 +54,7 @@ function Class7SocialScienceScreen() {
             />
           </View>
 
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-geography"
               title="GEOGRAPHY"
@@ -66,7 +69,7 @@ function Class7SocialScienceScreen() {
             />
           </View>
 
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-civics"
               title="CIVICS"

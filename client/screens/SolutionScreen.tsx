@@ -47,6 +47,7 @@ import type { ChapterContent } from "@/data/types";
 import { useChapterContent } from "@/data/contentStore";
 import { getHomeRoute } from "@/utils/navigation-utils";
 import { ListenPlayer, ListenSpacer } from "@/components/ListenPlayer";
+import { useIsLandscape } from "@/hooks/useIsLandscape";
 import { pageBookmarks, toggleBookmark } from "@/utils/bookmarks";
 import { loadFontSize, useFontSize } from "@/utils/font-size";
 import {
@@ -457,6 +458,8 @@ function SolutionScreen() {
 
 function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | undefined }) {
   const route = useRoute<SolutionRouteProp>();
+  // landscape: slimmer tab rows, so more of the short screen is left for reading (Urdu keeps its tall tabs)
+  const land = useIsLandscape();
   const { chapterId, className } = route.params;
   const scrollViewRef = useRef<any>(null);
   // Aa font size (one app-wide setting) and where the page is scrolled to, so a size change keeps the reading spot
@@ -1408,9 +1411,10 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
       homeRoute={homeRoute}
       urdu={isUrdu}
       fontSize
+      focusLandscape
     >
       <View style={styles.staticContainer}>
-        <View style={[styles.tabContainer, isUrdu && { height: 48 }]}>
+        <View style={[styles.tabContainer, land && !isUrdu && styles.tabContainerLand, isUrdu && { height: 48 }]}>
           <TabButton
             title={tab1Title}
             isActive={activeSection === "overview"}
@@ -1442,7 +1446,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
         </View>
 
         {activeSection === "exercises" && exerciseParts.length > 1 && (
-          <View style={{ height: isUrdu ? 48 : 42, marginBottom: Spacing.sm }}>
+          <View style={{ height: isUrdu ? 48 : land ? 36 : 42, marginBottom: land ? 4 : Spacing.sm }}>
             <View style={[styles.subTabRow, isUrdu && styles.rtlRow]}>
               {exerciseParts.map((part) => (
                 <SubTabButton
@@ -1516,7 +1520,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                 );
               });
           return (
-            <View style={{ height: isUrdu ? 48 : 42, marginBottom: Spacing.sm }}>
+            <View style={{ height: isUrdu ? 48 : land ? 36 : 42, marginBottom: land ? 4 : Spacing.sm }}>
               {useRow ? (
                 <View style={[styles.subTabRow, isUrdu && styles.rtlRow]}>{tabs}</View>
               ) : (
@@ -2690,6 +2694,18 @@ const MathWebView = memo(
       window.ReactNativeWebView.postMessage(h.toString());
     });
     observer.observe(document.body, { attributes: true, childList: true, subtree: true });
+    // turning the phone re-wraps the text: send the new height, or the page would be cut off (portrait)
+    // or leave empty space below it (landscape). Only a width change counts, so a new height set by the
+    // app never loops back here.
+    var lastW = window.innerWidth;
+    window.addEventListener("resize", function() {
+      if (window.innerWidth === lastW) return;
+      lastW = window.innerWidth;
+      setTimeout(function() {
+        var h = document.body.offsetHeight || document.documentElement.offsetHeight || document.body.scrollHeight;
+        window.ReactNativeWebView.postMessage(h.toString());
+      }, 150);
+    });
     ${fontSizeJS(Platform.OS === "ios" ? zoom : 0)}
     ${listen || star ? cardToolsJS(skipNumericals, !!listen, !!star) : ""}
     true;
@@ -2807,6 +2823,10 @@ const styles = StyleSheet.create({
     lineHeight: 22,
     color: JiguuColors.textPrimary,
     textAlign: "center",
+  },
+  tabContainerLand: {
+    height: 38,
+    marginBottom: 4,
   },
   tabContainer: {
     flexDirection: "row",

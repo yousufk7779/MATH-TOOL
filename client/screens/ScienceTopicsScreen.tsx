@@ -1,4 +1,5 @@
 import React, { memo } from "react";
+import { useMenuGrid } from "@/hooks/useMenuGrid";
 import {
   StyleSheet,
   View,
@@ -17,6 +18,8 @@ import { getHomeRoute } from "@/utils/navigation-utils";
 type NavigationProp = NativeStackNavigationProp<RootStackParamList>;
 
 function ScienceTopicsScreen() {
+  // landscape: menu buttons side by side
+  const grid = useMenuGrid();
   const navigation = useNavigation<NavigationProp>();
   const route = useRoute<RouteProp<RootStackParamList, "ScienceTopics">>();
   const { width, height } = useWindowDimensions();
@@ -34,8 +37,8 @@ function ScienceTopicsScreen() {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
-        <View style={styles.buttonsContainer}>
-          <View style={styles.buttonWrapper}>
+        <View style={[styles.buttonsContainer, grid.container]}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-physics"
               title="PHYSICS"
@@ -49,7 +52,7 @@ function ScienceTopicsScreen() {
             />
           </View>
 
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-chemistry"
               title="CHEMISTRY"
@@ -63,7 +66,7 @@ function ScienceTopicsScreen() {
             />
           </View>
 
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-biology"
               title="LIFE SCIENCE"

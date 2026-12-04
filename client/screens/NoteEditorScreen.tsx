@@ -61,7 +61,7 @@ export default function NoteEditorScreen() {
   }, [title, content, existingNote, navigation]);
 
   return (
-    <ScreenWrapper showBackButton>
+    <ScreenWrapper showBackButton focusLandscape>
       <KeyboardAvoidingView
         behavior={Platform.OS === "ios" ? "padding" : "height"}
         style={styles.container}

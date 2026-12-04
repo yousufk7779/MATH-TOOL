@@ -23,6 +23,7 @@ import {
 // @ts-ignore
 import sameerPhoto from "../../assets/images/sameer-photo.jpg";
 import { JiguuLogo } from "@/components/JiguuLogo";
+import { useIsLandscape } from "@/hooks/useIsLandscape";
 
 const OFFLINE_TITLE = "You're Currently Offline";
 const OFFLINE_MESSAGE =
@@ -150,6 +151,8 @@ async function isOnline(): Promise<boolean> {
 
 function AboutEducatorScreen() {
   const [offlineVisible, setOfflineVisible] = useState(false);
+  // landscape: the feature list in two columns
+  const land = useIsLandscape();
 
   // Checks the connection first; opens the website or email app only when online.
   const openLink = useCallback(async (url: string) => {
@@ -269,13 +272,16 @@ function AboutEducatorScreen() {
         {/* 3. Why JiGUU? */}
         <Section title="Why JiGUU?" colors={SECTION.why}>
           <Card colors={SECTION.why} tight>
-            {FEATURES.map((f, i) => (
-              <FeatureRow
-                key={f.title}
-                {...f}
-                last={i === FEATURES.length - 1}
-              />
-            ))}
+            <View style={land ? styles.featureGrid : undefined}>
+              {FEATURES.map((f, i) => (
+                <FeatureRow
+                  key={f.title}
+                  {...f}
+                  half={land}
+                  last={i >= FEATURES.length - (land ? 2 : 1)}
+                />
+              ))}
+            </View>
           </Card>
         </Section>
 
@@ -389,14 +395,16 @@ const FeatureRow = ({
   title,
   text,
   last,
+  half,
 }: {
   icon: string;
   colors: Pair;
   title: string;
   text: string;
   last?: boolean;
+  half?: boolean;
 }) => (
-  <View style={[styles.row, !last && styles.rowLine]}>
+  <View style={[styles.row, half && styles.rowHalf, !last && styles.rowLine]}>
     <LinearGradient
       colors={colors as any}
       start={{ x: 0, y: 0 }}
@@ -587,6 +595,14 @@ const styles = StyleSheet.create({
   rowLine: {
     borderBottomWidth: StyleSheet.hairlineWidth,
     borderBottomColor: "rgba(255,255,255,0.12)",
+  },
+  featureGrid: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    justifyContent: "space-between",
+  },
+  rowHalf: {
+    width: "48%",
   },
   rowPressed: {
     opacity: 0.7,

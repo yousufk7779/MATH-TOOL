@@ -1,4 +1,5 @@
 import React, { memo } from "react";
+import { useMenuGrid } from "@/hooks/useMenuGrid";
 import { StyleSheet, View, ScrollView } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
@@ -16,6 +17,8 @@ type Class12ScreenNavigationProp = NativeStackNavigationProp<
 >;
 
 function Class12Screen() {
+  // landscape: menu buttons side by side
+  const grid = useMenuGrid(3);
   const navigation = useNavigation<Class12ScreenNavigationProp>();
 
   return (
@@ -27,9 +30,9 @@ function Class12Screen() {
       >
         <View style={styles.centerWrapper}>
 
-        <View style={styles.buttonsContainer}>
+        <View style={[styles.buttonsContainer, grid.container]}>
           {/* 1. ENGLISH BUTTON */}
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-english-12"
               title="ENGLISH"
@@ -40,7 +43,7 @@ function Class12Screen() {
           </View>
 
           {/* 2. MATHEMATICS BUTTON */}
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-mathematics"
               title="MATHEMATICS"
@@ -57,7 +60,7 @@ function Class12Screen() {
           </View>
 
           {/* 3. SCIENCE BUTTON (LEADS TO PHYSICS, CHEMISTRY, BOTANY, ZOOLOGY) */}
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-science-12"
               title="SCIENCE"
@@ -68,7 +71,7 @@ function Class12Screen() {
           </View>
 
           {/* 4. EDUCATION BUTTON */}
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-education"
               title="EDUCATION"
@@ -85,7 +88,7 @@ function Class12Screen() {
           </View>
 
           {/* 5. POLITICAL SCIENCE BUTTON */}
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-political-science"
               title="POLITICAL SCIENCE"
@@ -101,7 +104,7 @@ function Class12Screen() {
             />
           </View>
 
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ColorButton
               testID="button-quiz"
               title="START QUIZ"
@@ -111,7 +114,7 @@ function Class12Screen() {
             />
           </View>
 
-          <View style={styles.buttonWrapper}>
+          <View style={[styles.buttonWrapper, grid.cell]}>
             <ImportantButton className="Class 12" />
           </View>
         </View>

@@ -25,6 +25,8 @@ interface ChapterCardProps {
   centerLabel?: boolean;
   /** Urdu chapter: Nastaliq title, right-to-left row (number on the right). Font must be loaded by the screen. */
   urdu?: boolean;
+  /** Grid cell (landscape lists): fill the row, so cards side by side are the same height */
+  fill?: boolean;
 }
 
 const HONORIFIC = "ﷺ";
@@ -39,6 +41,7 @@ export const ChapterCard = memo(function ChapterCard({
   isAvailable = true,
   centerLabel = false,
   urdu = false,
+  fill = false,
 }: ChapterCardProps) {
   const [isPressed, setIsPressed] = useState(false);
   const hasHonorific = urdu && name.includes(HONORIFIC);
@@ -76,6 +79,7 @@ export const ChapterCard = memo(function ChapterCard({
       onPressOut={isAvailable ? handlePressOut : undefined}
       style={({ pressed }) => [
         styles.cardContainer,
+        fill && styles.fill,
         !isAvailable && styles.cardDisabled,
         pressed && styles.cardPressed,
         isGlossy && {
@@ -86,7 +90,7 @@ export const ChapterCard = memo(function ChapterCard({
         },
       ]}
     >
-      <View style={styles.cardWrapper}>
+      <View style={[styles.cardWrapper, fill && styles.fill]}>
         <LinearGradient
           colors={backgroundColors as any}
           start={{ x: 0.5, y: 0 }}
@@ -152,6 +156,9 @@ const styles = StyleSheet.create({
     borderRadius: BorderRadius.xl - 2,
     borderWidth: 1.5,
     borderColor: "rgba(255,255,255,0.3)", // Subtle white inner border like SS
+  },
+  fill: {
+    flex: 1,
   },
   cardPressed: {
     opacity: 0.9,
