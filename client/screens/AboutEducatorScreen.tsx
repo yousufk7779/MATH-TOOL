@@ -257,7 +257,9 @@ function AboutEducatorScreen() {
             <ThemedText style={styles.bodyText}>
               JiGUU is an ultra-lightweight, 100% offline, and completely free &
               ad-free Android learning platform designed for students of Classes
-              7 to 12 (aligned with JKBOSE & NCERT curricula).
+              7 to 12 (aligned with JKBOSE & NCERT curricula). As its chapters
+              follow the NCERT textbooks, JiGUU is just as helpful for CBSE
+              students.
             </ThemedText>
             <ThemedText style={[styles.bodyText, styles.paragraphGap]}>
               Built with a focus on clarity and consistency, JiGUU works without
