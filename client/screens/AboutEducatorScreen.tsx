@@ -9,6 +9,8 @@ import {
   Pressable,
   Modal,
 } from "react-native";
+import { LinearGradient } from "expo-linear-gradient";
+import Feather from "@expo/vector-icons/Feather";
 import { ScreenWrapper } from "@/components/ScreenWrapper";
 import { ThemedText } from "@/components/ThemedText";
 import {
@@ -25,6 +27,108 @@ import { JiguuLogo } from "@/components/JiguuLogo";
 const OFFLINE_TITLE = "You're Currently Offline";
 const OFFLINE_MESSAGE =
   "JiGUU works 100% offline for studying, but visiting external websites or sending emails requires an internet connection. Please turn on mobile data or Wi-Fi and try again.";
+
+// one bright colour pair per section: header underline, card border and icons
+const SECTION = {
+  educator: ["#00C6FF", "#0072FF"],
+  about: ["#FF4DA6", "#FFA64D"],
+  why: ["#43E97B", "#38F9D7"],
+  portals: ["#B06AB3", "#4568DC"],
+  thanks: ["#FDC830", "#F37335"],
+} as const;
+
+// "Why JiGUU?" points: icon, its colours, title and one short line
+const FEATURES: {
+  icon: string;
+  colors: readonly [string, string];
+  title: string;
+  text: string;
+}[] = [
+  {
+    icon: "📚",
+    colors: ["#00C6FF", "#0072FF"],
+    title: "Classes 7 to 12",
+    text: "Every subject, aligned with JKBOSE & NCERT, including English and Urdu",
+  },
+  {
+    icon: "📴",
+    colors: ["#11998E", "#38EF7D"],
+    title: "100% Offline & Ultra-Light",
+    text: "Works smoothly even in zero-connectivity areas",
+  },
+  {
+    icon: "🚫",
+    colors: ["#FF416C", "#FF4B2B"],
+    title: "Zero Ads, Zero Cost",
+    text: "No login walls, no paywalls and no distractions",
+  },
+  {
+    icon: "📝",
+    colors: ["#F7971E", "#FFD200"],
+    title: "Exam-Focused Content",
+    text: "Concise notes, step-by-step solutions and chapter-wise MCQs",
+  },
+  {
+    icon: "🔥",
+    colors: ["#FFB300", "#FF1744"],
+    title: "Daily Challenge",
+    text: "10 fresh questions every day from your class, with a day streak",
+  },
+  {
+    icon: "🎯",
+    colors: ["#8E2DE2", "#4A00E0"],
+    title: "Quizzes for Every Class",
+    text: "Chapter-wise MCQs, a read-aloud voice and a result card with six levels",
+  },
+  {
+    icon: "🔊",
+    colors: ["#00B4DB", "#0083B0"],
+    title: "Listen to Chapters",
+    text: "Answers read aloud in the phone's own offline voice, in English and Urdu",
+  },
+  {
+    icon: "⏱️",
+    colors: ["#FF512F", "#DD2476"],
+    title: "Exam Mode",
+    text: "Timed tests, one minute per question, submitted when time is up",
+  },
+  {
+    icon: "📕",
+    colors: ["#EC008C", "#FC6767"],
+    title: "My Mistake Book",
+    text: "Every wrong answer is saved, so you can practise it until you get it right",
+  },
+  {
+    icon: "⭐",
+    colors: ["#FDC830", "#F37335"],
+    title: "My Important Questions",
+    text: "Star any question and revise them all in one place before exams",
+  },
+  {
+    icon: "📊",
+    colors: ["#43E97B", "#00A8A8"],
+    title: "My Progress",
+    text: "Your quiz scores for every subject, kept on your phone",
+  },
+  {
+    icon: "🔍",
+    colors: ["#2979FF", "#00B0FF"],
+    title: "Smart Search",
+    text: "Find any chapter, topic or question in a moment",
+  },
+  {
+    icon: "🔠",
+    colors: ["#E040FB", "#7B1FA2"],
+    title: "Font Size A- / A+",
+    text: "Make chapter text bigger or smaller for comfortable reading",
+  },
+  {
+    icon: "🌟",
+    colors: ["#F09819", "#EDDE5D"],
+    title: "Global Learner Trust",
+    text: "Rated 5.0 ★ on Google Play by learners across India and abroad",
+  },
+];
 
 // Lightweight connectivity check: a quick request to google.com with a short timeout.
 async function isOnline(): Promise<boolean> {
@@ -74,7 +178,7 @@ function AboutEducatorScreen() {
         onRequestClose={() => setOfflineVisible(false)}
       >
         <View style={styles.modalOverlay}>
-          <View style={[styles.card, styles.modalCard]}>
+          <Card colors={SECTION.educator} style={styles.modalCard}>
             <ThemedText style={styles.modalTitle}>{OFFLINE_TITLE}</ThemedText>
             <ThemedText style={styles.modalMessage}>
               {OFFLINE_MESSAGE}
@@ -86,7 +190,7 @@ function AboutEducatorScreen() {
             >
               <ThemedText style={styles.modalButtonText}>Got It</ThemedText>
             </Pressable>
-          </View>
+          </Card>
         </View>
       </Modal>
       <ScrollView
@@ -94,20 +198,28 @@ function AboutEducatorScreen() {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
-        <View style={styles.section}>
-          <ThemedText style={styles.sectionHeader}>About Educator</ThemedText>
-          <View style={styles.card}>
-            <View style={styles.photoContainer}>
-              <Image
-                source={sameerPhoto}
-                style={styles.photo}
-                resizeMode="contain"
-              />
-            </View>
+        {/* 1. About Educator */}
+        <Section title="About Educator" colors={SECTION.educator}>
+          <Card colors={SECTION.educator}>
+            <LinearGradient
+              colors={SECTION.educator as any}
+              start={{ x: 0, y: 0 }}
+              end={{ x: 1, y: 1 }}
+              style={styles.photoRing}
+            >
+              <View style={styles.photoContainer}>
+                <Image
+                  source={sameerPhoto}
+                  style={styles.photo}
+                  resizeMode="contain"
+                />
+              </View>
+            </LinearGradient>
             <ThemedText style={styles.name}>Sameer Sir</ThemedText>
             <ThemedText style={styles.role}>
               {"Founder & Lead Educator, JiGUU EdTech\nTechnology Educator, Author and Mentor"}
             </ThemedText>
+            <Divider colors={SECTION.educator} />
             <ThemedText style={styles.bodyText}>
               Sameer Sir (Sameer Khan / Sumeer Yousaf Khan) is a Technology
               Educator, Author and Mentor with over a decade of
@@ -119,18 +231,18 @@ function AboutEducatorScreen() {
               he bridges classroom pedagogy with software engineering to make
               complex concepts simple, visual, and exam-ready.
             </ThemedText>
-            <ThemedText style={[styles.bodyText, { marginTop: Spacing.md }]}>
+            <ThemedText style={[styles.bodyText, styles.paragraphGap]}>
               Beyond the classroom, he has authored 12 published books—ranging
               from JKBOSE & CBSE Class 11 and 12 Computer Science with Python
               textbooks to global guides on programming, competitive exams, and
               AI—reaching readers across 60+ countries.
             </ThemedText>
-          </View>
-        </View>
+          </Card>
+        </Section>
 
-        <View style={styles.section}>
-          <ThemedText style={styles.sectionHeader}>About JiGUU</ThemedText>
-          <View style={styles.card}>
+        {/* 2. About JiGUU */}
+        <Section title="About JiGUU" colors={SECTION.about}>
+          <Card colors={SECTION.about}>
             <View style={styles.logoCenter}>
               <JiguuLogo
                 size="medium"
@@ -138,112 +250,180 @@ function AboutEducatorScreen() {
                 subtitleSuffix="Study Smarter"
               />
             </View>
+            <Divider colors={SECTION.about} />
             <ThemedText style={styles.bodyText}>
               JiGUU is an ultra-lightweight, 100% offline, and completely free &
               ad-free Android learning platform designed for students of Classes
               7 to 12 (aligned with JKBOSE & NCERT curricula).
             </ThemedText>
-            <ThemedText style={[styles.bodyText, { marginTop: Spacing.md }]}>
+            <ThemedText style={[styles.bodyText, styles.paragraphGap]}>
               Built with a focus on clarity and consistency, JiGUU works without
               internet connectivity, sign-ups, or subscriptions—turning any
               smartphone into a distraction-free digital library with concise
               reference notes, step-by-step solved questions, crisp diagrams,
               and chapter-wise MCQs.
             </ThemedText>
-          </View>
-        </View>
+          </Card>
+        </Section>
 
-        <View style={styles.section}>
-          <ThemedText style={styles.sectionHeader}>Why JiGUU?</ThemedText>
-          <View style={styles.card}>
-            <FeatureItem
-              label="Classes 7 to 12 Coverage:"
-              text="Comprehensive JKBOSE & NCERT-aligned subjects"
-            />
-            <FeatureItem
-              label="100% Offline & Ultra-Light:"
-              text="Works smoothly even in zero-connectivity areas"
-            />
-            <FeatureItem
-              label="Zero Ads, Zero Cost:"
-              text="No login walls, no paywalls, and no distractions"
-            />
-            <FeatureItem
-              label="Exam-Focused Content:"
-              text="Concise reference notes, step-by-step solutions, and chapter-wise MCQs"
-            />
-            <FeatureItem label="Global Learner Trust:">
-              Rated <ThemedText style={styles.bold}>5.0 ★</ThemedText> on Google
-              Play with active learners across India and abroad
-            </FeatureItem>
-          </View>
-        </View>
+        {/* 3. Why JiGUU? */}
+        <Section title="Why JiGUU?" colors={SECTION.why}>
+          <Card colors={SECTION.why} tight>
+            {FEATURES.map((f, i) => (
+              <FeatureRow
+                key={f.title}
+                {...f}
+                last={i === FEATURES.length - 1}
+              />
+            ))}
+          </Card>
+        </Section>
 
-        <View style={styles.section}>
-          <ThemedText style={styles.sectionHeader}>
-            Official Portals & Connect
-          </ThemedText>
-          <View style={styles.card}>
+        {/* 4. Official Portals & Connect */}
+        <Section title="Official Portals & Connect" colors={SECTION.portals}>
+          <Card colors={SECTION.portals} tight>
             <PortalLink
+              icon="globe"
+              colors={["#00C6FF", "#0072FF"]}
               label="Official EdTech & App Portal"
               value="www.jiguuedtech.com"
               onPress={() => openLink("https://www.jiguuedtech.com")}
             />
             <PortalLink
+              icon="book-open"
+              colors={["#FF4DA6", "#FFA64D"]}
               label="Author Profile & Books Library"
               value="www.sameersir.com"
               onPress={() => openLink("https://www.sameersir.com")}
             />
             <PortalLink
+              icon="mail"
+              colors={["#43E97B", "#00A8A8"]}
               label="Support & Guidance"
               value="support@jiguuedtech.com"
               onPress={() => openLink("mailto:support@jiguuedtech.com")}
               last
             />
-          </View>
-        </View>
+          </Card>
+        </Section>
 
-        <View style={styles.section}>
-          <ThemedText style={styles.sectionHeader}>Note of Thanks</ThemedText>
-          <View style={styles.card}>
+        {/* 5. Note of Thanks */}
+        <Section title="Note of Thanks" colors={SECTION.thanks} last>
+          <Card colors={SECTION.thanks}>
+            <ThemedText style={styles.quoteMark}>“</ThemedText>
             <ThemedText style={styles.quoteText}>
-              "I am sincerely grateful to my students, fellow educators, and
+              I am sincerely grateful to my students, fellow educators, and
               readers worldwide for their trust and encouragement. JiGUU was
               built with a simple belief: a student's location or internet
               access should never limit their right to quality education. Keep
-              learning, stay curious, and give your best every day."
+              learning, stay curious, and give your best every day.
             </ThemedText>
             <ThemedText style={styles.signature}>— Sameer Sir</ThemedText>
-          </View>
-        </View>
+          </Card>
+        </Section>
       </ScrollView>
     </ScreenWrapper>
   );
 }
 
-const FeatureItem = ({
-  label,
-  text,
+type Pair = readonly [string, string] | readonly string[];
+
+/** Centred section title with a short colour bar under it */
+const Section = ({
+  title,
+  colors,
+  last,
   children,
 }: {
-  label: string;
-  text?: string;
-  children?: React.ReactNode;
+  title: string;
+  colors: Pair;
+  last?: boolean;
+  children: React.ReactNode;
 }) => (
-  <View style={styles.featureItem}>
-    <View style={styles.featureBullet} />
-    <ThemedText style={styles.featureText}>
-      <ThemedText style={styles.bold}>{label}</ThemedText> {text ?? children}
-    </ThemedText>
+  <View style={[styles.section, last && styles.sectionLast]}>
+    <ThemedText style={styles.sectionHeader}>{title}</ThemedText>
+    <LinearGradient
+      colors={colors as any}
+      start={{ x: 0, y: 0 }}
+      end={{ x: 1, y: 0 }}
+      style={styles.headerBar}
+    />
+    {children}
+  </View>
+);
+
+/** Dark card inside a thin bright gradient border */
+const Card = ({
+  colors,
+  tight,
+  style,
+  children,
+}: {
+  colors: Pair;
+  tight?: boolean;
+  style?: object;
+  children: React.ReactNode;
+}) => (
+  <LinearGradient
+    colors={colors as any}
+    start={{ x: 0, y: 0 }}
+    end={{ x: 1, y: 1 }}
+    style={[styles.cardFrame, style]}
+  >
+    <View style={[styles.card, tight && styles.cardTight]}>{children}</View>
+  </LinearGradient>
+);
+
+const Divider = ({ colors }: { colors: Pair }) => (
+  <LinearGradient
+    colors={colors as any}
+    start={{ x: 0, y: 0 }}
+    end={{ x: 1, y: 0 }}
+    style={styles.divider}
+  />
+);
+
+const FeatureRow = ({
+  icon,
+  colors,
+  title,
+  text,
+  last,
+}: {
+  icon: string;
+  colors: Pair;
+  title: string;
+  text: string;
+  last?: boolean;
+}) => (
+  <View style={[styles.row, !last && styles.rowLine]}>
+    <LinearGradient
+      colors={colors as any}
+      start={{ x: 0, y: 0 }}
+      end={{ x: 1, y: 1 }}
+      style={styles.badge}
+    >
+      <ThemedText style={styles.badgeEmoji} maxFontSizeMultiplier={1.1}>
+        {icon}
+      </ThemedText>
+    </LinearGradient>
+    <View style={styles.rowBody}>
+      <ThemedText style={styles.rowTitle}>{title}</ThemedText>
+      <ThemedText style={styles.rowText}>{text}</ThemedText>
+    </View>
   </View>
 );
 
 const PortalLink = ({
+  icon,
+  colors,
   label,
   value,
   onPress,
   last,
 }: {
+  icon: React.ComponentProps<typeof Feather>["name"];
+  colors: Pair;
   label: string;
   value: string;
   onPress: () => void;
@@ -251,12 +431,36 @@ const PortalLink = ({
 }) => {
   const handlePress = useCallback(() => onPress(), [onPress]);
   return (
-    <View style={[styles.portalItem, last && { marginBottom: 0 }]}>
-      <ThemedText style={styles.portalLabel}>{label}</ThemedText>
-      <Pressable onPress={handlePress} accessibilityRole="link" hitSlop={8}>
-        <ThemedText style={styles.portalLink}>{value}</ThemedText>
-      </Pressable>
-    </View>
+    <Pressable
+      onPress={handlePress}
+      accessibilityRole="link"
+      accessibilityLabel={`${label}: ${value}`}
+      style={({ pressed }) => [
+        styles.row,
+        !last && styles.rowLine,
+        pressed && styles.rowPressed,
+      ]}
+    >
+      <LinearGradient
+        colors={colors as any}
+        start={{ x: 0, y: 0 }}
+        end={{ x: 1, y: 1 }}
+        style={styles.badge}
+      >
+        <Feather name={icon} size={20} color="#FFFFFF" />
+      </LinearGradient>
+      <View style={styles.rowBody}>
+        <ThemedText style={styles.rowTitle}>{label}</ThemedText>
+        <ThemedText style={styles.portalLink} numberOfLines={1}>
+          {value}
+        </ThemedText>
+      </View>
+      <Feather
+        name="chevron-right"
+        size={20}
+        color={JiguuColors.textSecondary}
+      />
+    </Pressable>
   );
 };
 
@@ -267,43 +471,63 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   content: {
-    paddingHorizontal: Spacing.xl,
+    paddingHorizontal: Spacing.lg,
     paddingTop: Spacing.lg,
     paddingBottom: 100,
   },
   section: {
-    marginBottom: Spacing["2xl"],
+    marginBottom: Spacing["3xl"],
+  },
+  sectionLast: {
+    marginBottom: 0,
   },
   sectionHeader: {
     ...Typography.h4,
     color: JiguuColors.textPrimary,
-    marginBottom: Spacing.lg,
     textAlign: "center",
     textTransform: "uppercase",
     letterSpacing: 2,
-    fontFamily: "NotoSans_400Regular",
+    fontFamily: "NotoSans_700Bold",
+  },
+  headerBar: {
+    alignSelf: "center",
+    width: 56,
+    height: 4,
+    borderRadius: 2,
+    marginTop: Spacing.xs + 2,
+    marginBottom: Spacing.lg,
+  },
+  cardFrame: {
+    borderRadius: BorderRadius.lg,
+    padding: 1.5,
+    elevation: 4,
+    shadowColor: "#000",
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.3,
+    shadowRadius: 8,
   },
   card: {
     backgroundColor: JiguuColors.surface,
+    borderRadius: BorderRadius.lg - 1.5,
     padding: Spacing.xl,
-    borderRadius: BorderRadius.lg,
-    borderLeftWidth: 4,
-    borderLeftColor: JiguuColors.accent1,
-    elevation: 2,
-    shadowColor: "#000",
-    shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.1,
-    shadowRadius: 4,
+  },
+  // list cards: rows carry their own padding
+  cardTight: {
+    paddingVertical: Spacing.xs,
+    paddingHorizontal: Spacing.lg,
+  },
+  photoRing: {
+    width: 148,
+    height: 148,
+    borderRadius: 74,
+    padding: 4,
+    alignSelf: "center",
+    marginBottom: Spacing.lg,
   },
   photoContainer: {
-    width: 140,
-    height: 140,
+    flex: 1,
     borderRadius: 70,
     overflow: "hidden",
-    alignSelf: "center",
-    marginBottom: Spacing.md,
-    borderWidth: 3,
-    borderColor: JiguuColors.accent1,
     backgroundColor: "#FFFFFF",
     alignItems: "center",
     justifyContent: "center",
@@ -314,23 +538,31 @@ const styles = StyleSheet.create({
   },
   logoCenter: {
     alignItems: "center",
-    marginBottom: Spacing.lg,
   },
   name: {
     ...Typography.h3,
     color: JiguuColors.textPrimary,
     textAlign: "center",
     marginBottom: Spacing.xs,
-    fontFamily: "NotoSans_400Regular",
+    fontFamily: "NotoSans_700Bold",
   },
   role: {
     ...Typography.body,
-    color: JiguuColors.accent1,
+    fontSize: 15,
+    lineHeight: 23,
+    color: "#4FC3F7",
     textAlign: "center",
-    marginBottom: Spacing.lg,
-    fontFamily: "NotoSans_400Regular",
+    fontFamily: "NotoSans_600SemiBold",
     // small side buffer so Android never drops the last word of the centred line ("…Author and Mentor")
     paddingHorizontal: 4,
+  },
+  divider: {
+    alignSelf: "center",
+    width: "40%",
+    height: 2,
+    borderRadius: 1,
+    opacity: 0.8,
+    marginVertical: Spacing.lg,
   },
   bodyText: {
     ...Typography.body,
@@ -339,48 +571,83 @@ const styles = StyleSheet.create({
     lineHeight: 26,
     fontFamily: "NotoSans_400Regular",
   },
-  // inline highlights inside the existing text styles (no change to the card design)
-  bold: {
-    fontFamily: "NotoSans_700Bold",
-    color: JiguuColors.textPrimary,
+  paragraphGap: {
+    marginTop: Spacing.md,
   },
   italic: {
     fontStyle: "italic",
   },
-  featureItem: {
+  // feature and portal rows: badge · text · (chevron)
+  row: {
     flexDirection: "row",
-    alignItems: "flex-start",
-    marginBottom: Spacing.md,
+    alignItems: "center",
+    gap: Spacing.md,
+    paddingVertical: Spacing.md + 2,
   },
-  featureBullet: {
-    width: 6,
-    height: 6,
-    borderRadius: 3,
-    backgroundColor: JiguuColors.accent1,
-    marginRight: Spacing.md,
-    marginTop: 9,
+  rowLine: {
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: "rgba(255,255,255,0.12)",
   },
-  featureText: {
-    ...Typography.body,
-    color: JiguuColors.textPrimary,
-    fontFamily: "NotoSans_400Regular",
+  rowPressed: {
+    opacity: 0.7,
+  },
+  badge: {
+    width: 44,
+    height: 44,
+    borderRadius: 14,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  badgeEmoji: {
+    fontSize: 20,
+    lineHeight: 26,
+  },
+  rowBody: {
     flex: 1,
   },
-  portalItem: {
-    marginBottom: Spacing.lg,
-  },
-  portalLabel: {
-    ...Typography.body,
-    color: JiguuColors.textPrimary,
+  rowTitle: {
     fontFamily: "NotoSans_700Bold",
+    fontSize: 15.5,
+    lineHeight: 22,
+    color: JiguuColors.textPrimary,
+  },
+  rowText: {
+    fontFamily: "NotoSans_400Regular",
+    fontSize: 14,
+    lineHeight: 20,
+    color: JiguuColors.textSecondary,
+    marginTop: 1,
   },
   portalLink: {
-    ...Typography.body,
-    color: JiguuColors.accent1,
     fontFamily: "NotoSans_400Regular",
-    textDecorationLine: "underline",
+    fontSize: 14.5,
+    lineHeight: 21,
+    color: JiguuColors.accent1,
+    marginTop: 1,
   },
-  // offline popup: same dark card + cyan left border, centred over a dimmed screen
+  quoteMark: {
+    fontFamily: "NotoSans_700Bold",
+    fontSize: 56,
+    lineHeight: 56,
+    color: "#FDC830",
+    marginBottom: -Spacing.md,
+  },
+  quoteText: {
+    ...Typography.body,
+    color: JiguuColors.textSecondary,
+    textAlign: "justify",
+    fontStyle: "italic",
+    lineHeight: 28,
+    marginBottom: Spacing.lg,
+    fontFamily: "NotoSans_400Regular",
+  },
+  signature: {
+    ...Typography.h4,
+    color: "#FDC830",
+    textAlign: "right",
+    fontFamily: "NotoSans_700Bold",
+  },
+  // offline popup: same gradient-bordered card, centred over a dimmed screen
   modalOverlay: {
     flex: 1,
     backgroundColor: "rgba(0,0,0,0.65)",
@@ -417,21 +684,5 @@ const styles = StyleSheet.create({
     ...Typography.body,
     color: "#0B0F1A",
     fontFamily: "NotoSans_700Bold",
-  },
-  quoteText: {
-    ...Typography.body,
-    color: JiguuColors.textSecondary,
-    textAlign: "justify",
-    fontStyle: "italic",
-    lineHeight: 28,
-    opacity: 0.85,
-    marginBottom: Spacing.lg,
-    fontFamily: "NotoSans_400Regular",
-  },
-  signature: {
-    ...Typography.h4,
-    color: JiguuColors.textPrimary,
-    textAlign: "right",
-    fontFamily: "NotoSans_400Regular",
   },
 });
