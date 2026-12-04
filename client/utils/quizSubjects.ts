@@ -11,11 +11,12 @@ export const SUBJECT_THEME: Record<string, { colors: string[]; emoji: string }> 
   "Social Science": { colors: JiguuColors.gradients.purple as string[], emoji: "🌍" },
   English: { colors: JiguuColors.gradients.green as string[], emoji: "📖" },
   Urdu: { colors: JiguuColors.gradients.teal as string[], emoji: "✒️" },
-  // Class 11–12
+  // Class 11–12: with English and Mathematics above, seven different colours (green, pink, blue,
+  // orange-red, teal, amber, purple), so no two subject tiles look alike
   Physics: { colors: JiguuColors.gradients.blue as string[], emoji: "🧲" },
   Chemistry: { colors: JiguuColors.gradients.deepOrange as string[], emoji: "⚗️" },
-  Biology: { colors: ["#00C853", "#00897B", "#004D40"], emoji: "🧬" },
-  Education: { colors: JiguuColors.gradients.indigo as string[], emoji: "🎓" },
+  Biology: { colors: JiguuColors.gradients.teal as string[], emoji: "🧬" },
+  Education: { colors: ["#FFCA28", "#FFA000", "#FF6F00"], emoji: "🎓" },
   "Political Science": { colors: JiguuColors.gradients.purple as string[], emoji: "🏛️" },
 };
 

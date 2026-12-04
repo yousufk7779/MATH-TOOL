@@ -62,6 +62,8 @@ const QUIZ_RED = "#EF4444";
 const LETTER_COLORS = ["#F59E0B", "#14B8A6", "#8B5CF6", "#EC4899"];
 // Quiz menu sizes: tools row, gaps, and the tallest a subject tile gets (below TILE_COMPACT it turns compact)
 const TOOLS_H = 64;
+const TOOLS_H_LAND = 44;
+const MENU_PAD = Spacing.md;
 const MENU_GAP = Spacing.lg;
 const GRID_GAP = Spacing.md;
 const TILE_MAX = 88;
@@ -429,20 +431,32 @@ export default function QuizScreen() {
         route: "",
       },
     ];
-    const rows = Math.ceil(menuSubjects.length / 2);
-    const free = menuH - TOOLS_H - MENU_GAP - (rows - 1) * GRID_GAP;
+    // landscape: a slim tools row and subjects three to a row, so the menu fits the short screen; if it
+    // still does not, it scrolls (never spreads over the Back / Home bar)
+    const toolsH = land ? TOOLS_H_LAND : TOOLS_H;
+    const menuGap = land ? GRID_GAP : MENU_GAP;
+    // landscape columns: 3 (Class 7–10, five subjects) or 4 (Class 11–12, seven), so it is two rows
+    const cols = land ? (menuSubjects.length > 6 ? 4 : 3) : 2;
+    const rows = Math.ceil(menuSubjects.length / cols);
+    // menuH includes the menu's own top and bottom padding
+    const free = menuH - 2 * MENU_PAD - toolsH - menuGap - (rows - 1) * GRID_GAP;
     const tileH = Math.max(44, Math.min(TILE_MAX, Math.floor(free / Math.max(rows, 1))));
     const compact = tileH < TILE_COMPACT;
     return (
       <View style={styles.menuFill} onLayout={(e) => setMenuH(e.nativeEvent.layout.height)}>
         {menuH > 0 && (
-          <View style={styles.menuInner}>
-            <View style={styles.toolRow}>
+          <ScrollView
+            style={styles.menuScroll}
+            contentContainerStyle={[styles.menuInner, { gap: menuGap }]}
+            showsVerticalScrollIndicator={false}
+            bounces={false}
+          >
+            <View style={[styles.toolRow, { height: toolsH }]}>
               {tools.map((t) => (
                 <Pressable
                   key={t.key}
                   testID={`button-quiz-${t.key}`}
-                  style={({ pressed }) => [styles.toolTile, t.style, pressed && { transform: [{ scale: 0.96 }] }]}
+                  style={({ pressed }) => [styles.toolTile, land && styles.toolTileLand, t.style, pressed && { transform: [{ scale: 0.96 }] }]}
                   onPress={() => (t.key === "voice" ? setQuizVoice(!voiceOn) : go(t.route))}
                   accessibilityRole="button"
                   accessibilityLabel={t.key === "mistakes" && mistakeTotal > 0 ? `${t.label}, ${mistakeTotal}` : t.label}
@@ -460,9 +474,9 @@ export default function QuizScreen() {
               ))}
             </View>
 
-            <View style={styles.subjectGrid}>
+            <View style={[styles.subjectGrid, land && styles.subjectGridLand]}>
               {menuSubjects.map((m, i) => {
-                const full = i === menuSubjects.length - 1 && menuSubjects.length % 2 === 1;
+                const full = !land && i === menuSubjects.length - 1 && menuSubjects.length % 2 === 1;
                 // a compact half-width tile on a very narrow phone has no room for "Mathematics"
                 const label = compact && !full && m.subject === "Mathematics" ? "Maths" : senior ? m.label : m.subject;
                 return (
@@ -472,6 +486,7 @@ export default function QuizScreen() {
                     style={({ pressed }) => [
                       styles.subjectButton,
                       styles.gridTile,
+                      land && (cols === 4 ? styles.gridTileLand4 : styles.gridTileLand),
                       full && styles.gridTileFull,
                       pressed && { transform: [{ scale: 0.97 }] },
                     ]}
@@ -481,7 +496,7 @@ export default function QuizScreen() {
                       colors={SUBJECT_THEME[m.subject].colors as any}
                       start={{ x: 0, y: 0 }}
                       end={{ x: 1, y: 1 }}
-                      style={[styles.gridButton, { height: tileH }, (full || compact) && styles.gridButtonRow]}
+                      style={[styles.gridButton, { height: tileH }, (full || compact || land) && styles.gridButtonRow]}
                     >
                       <ThemedText style={compact ? styles.gridEmojiSmall : styles.gridEmoji}>
                         {SUBJECT_THEME[m.subject].emoji}
@@ -498,7 +513,7 @@ export default function QuizScreen() {
                 );
               })}
             </View>
-          </View>
+          </ScrollView>
         )}
       </View>
     );
@@ -1016,12 +1031,33 @@ const styles = StyleSheet.create({
   menuFill: {
     flex: 1,
     paddingHorizontal: Spacing.xl,
-    paddingVertical: Spacing.md,
+    paddingVertical: MENU_PAD,
+  },
+  menuScroll: {
+    flex: 1,
   },
   menuInner: {
-    flex: 1,
+    flexGrow: 1,
     justifyContent: "center",
     gap: MENU_GAP,
+  },
+  subjectGridLand: {
+    columnGap: GRID_GAP,
+  },
+  // three to a row; a shorter last row stretches to the full width
+  gridTileLand: {
+    width: undefined,
+    flexBasis: "30%",
+    flexGrow: 1,
+  },
+  gridTileLand4: {
+    width: undefined,
+    flexBasis: "22%",
+    flexGrow: 1,
+  },
+  toolTileLand: {
+    flexDirection: "row",
+    gap: 6,
   },
   subjectGrid: {
     flexDirection: "row",

@@ -22,7 +22,7 @@ function Class11Screen() {
   const navigation = useNavigation<Class11ScreenNavigationProp>();
 
   return (
-    <ScreenWrapper showBackButton hideHomeButton homeRoute="ClassSelector" search="Class 11">
+    <ScreenWrapper showBackButton homeRoute="ClassSelector" search="Class 11">
       <ScrollView
         style={styles.scrollView}
         contentContainerStyle={styles.content}
@@ -37,7 +37,7 @@ function Class11Screen() {
               testID="button-english"
               title="ENGLISH"
               icon="📖"
-              colors={["#ec008c", "#fc6767"]}
+              colors={["#00B09B", "#96C93D"]}
               onPress={() => navigation.navigate("Class11English")}
             />
           </View>
@@ -48,7 +48,7 @@ function Class11Screen() {
               testID="button-mathematics"
               title="MATHEMATICS"
               icon="📐"
-              colors={["#2979FF", "#00B0FF"]}
+              colors={JiguuColors.gradients.pink}
               onPress={() =>
                 navigation.navigate("ChapterList", {
                   subject: "Class 11 Science",
@@ -65,7 +65,7 @@ function Class11Screen() {
               testID="button-science"
               title="SCIENCE"
               icon="🔬"
-              colors={["#11998e", "#38ef7d"]}
+              colors={JiguuColors.gradients.purple}
               onPress={() => navigation.navigate("Class11Science")}
             />
           </View>
@@ -76,7 +76,7 @@ function Class11Screen() {
               testID="button-education"
               title="EDUCATION"
               icon="🎓"
-              colors={["#F39C12", "#D35400"]}
+              colors={["#43CEA2", "#185A9D"]}
               onPress={() =>
                 navigation.navigate("ChapterList", {
                   subject: "Class 11 Arts",
@@ -93,7 +93,7 @@ function Class11Screen() {
               testID="button-political-science"
               title="POLITICAL SCIENCE"
               icon="🏛️"
-              colors={["#0083B0", "#00B4DB"]}
+              colors={JiguuColors.gradients.deepOrange}
               onPress={() =>
                 navigation.navigate("ChapterList", {
                   subject: "Class 11 Arts",

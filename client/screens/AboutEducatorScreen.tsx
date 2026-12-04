@@ -202,7 +202,7 @@ function AboutEducatorScreen() {
         showsVerticalScrollIndicator={false}
       >
         {/* 1. About Educator */}
-        <Section title="About Educator" colors={SECTION.educator}>
+        <Section title="ABOUT EDUCATOR" colors={SECTION.educator}>
           <Card colors={SECTION.educator}>
             <LinearGradient
               colors={SECTION.educator as any}
@@ -244,7 +244,7 @@ function AboutEducatorScreen() {
         </Section>
 
         {/* 2. About JiGUU */}
-        <Section title="About JiGUU" colors={SECTION.about}>
+        <Section title="ABOUT JiGUU" colors={SECTION.about}>
           <Card colors={SECTION.about}>
             <View style={styles.logoCenter}>
               <JiguuLogo
@@ -270,7 +270,7 @@ function AboutEducatorScreen() {
         </Section>
 
         {/* 3. Why JiGUU? */}
-        <Section title="Why JiGUU?" colors={SECTION.why}>
+        <Section title="WHY JiGUU?" colors={SECTION.why}>
           <Card colors={SECTION.why} tight>
             <View style={land ? styles.featureGrid : undefined}>
               {FEATURES.map((f, i) => (
@@ -286,7 +286,7 @@ function AboutEducatorScreen() {
         </Section>
 
         {/* 4. Official Portals & Connect */}
-        <Section title="Official Portals & Connect" colors={SECTION.portals}>
+        <Section title="OFFICIAL PORTALS & CONNECT" colors={SECTION.portals}>
           <Card colors={SECTION.portals} tight>
             <PortalLink
               icon="globe"
@@ -314,7 +314,7 @@ function AboutEducatorScreen() {
         </Section>
 
         {/* 5. Note of Thanks */}
-        <Section title="Note of Thanks" colors={SECTION.thanks} last>
+        <Section title="NOTE OF THANKS" colors={SECTION.thanks} last>
           <Card colors={SECTION.thanks}>
             <ThemedText style={styles.quoteMark}>“</ThemedText>
             <ThemedText style={styles.quoteText}>
@@ -493,7 +493,7 @@ const styles = StyleSheet.create({
     ...Typography.h4,
     color: JiguuColors.textPrimary,
     textAlign: "center",
-    textTransform: "uppercase",
+    // titles are written in capitals, all but the brand: "JiGUU" keeps its small i
     letterSpacing: 2,
     fontFamily: "NotoSans_700Bold",
   },
