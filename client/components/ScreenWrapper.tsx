@@ -20,6 +20,8 @@ interface ScreenWrapperProps {
   urdu?: boolean;
   /** Show the 🔍 Search button in the header ("All", or the class to search in first) */
   search?: string;
+  /** Chapter pages: show the "Aa" font-size button in the header */
+  fontSize?: boolean;
 }
 
 export const ScreenWrapper = memo(function ScreenWrapper({
@@ -32,6 +34,7 @@ export const ScreenWrapper = memo(function ScreenWrapper({
   confirmLeave,
   urdu,
   search,
+  fontSize,
 }: ScreenWrapperProps) {
   // Edge-to-edge: top/bottom insets are applied by StaticHeader and
   // CreatorCredit; left/right insets keep content clear of a display
@@ -44,7 +47,7 @@ export const ScreenWrapper = memo(function ScreenWrapper({
         { paddingLeft: insets.left, paddingRight: insets.right },
       ]}
     >
-      <StaticHeader search={search} />
+      <StaticHeader search={search} fontSize={fontSize} />
       {showBackButton ? (
         <NavigationButtons
           title={title}

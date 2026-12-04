@@ -10,6 +10,8 @@ import {
   Animated,
   ActivityIndicator,
   AppState,
+  PixelRatio,
+  Platform,
 } from "react-native";
 import { useRoute, RouteProp, useFocusEffect } from "@react-navigation/native";
 import Feather from "@expo/vector-icons/Feather";
@@ -46,6 +48,7 @@ import { useChapterContent } from "@/data/contentStore";
 import { getHomeRoute } from "@/utils/navigation-utils";
 import { ListenPlayer, ListenSpacer } from "@/components/ListenPlayer";
 import { pageBookmarks, toggleBookmark } from "@/utils/bookmarks";
+import { loadFontSize, useFontSize } from "@/utils/font-size";
 import {
   addMistakes,
   chapterMcqToQuestion,
@@ -436,6 +439,10 @@ function SolutionScreen() {
   const route = useRoute<SolutionRouteProp>();
   const { chapterId, className } = route.params;
   const { loading, data } = useChapterContent(chapterId);
+  // read the saved font size while the chapter loads, so the page opens at that size
+  useEffect(() => {
+    loadFontSize();
+  }, []);
   if (loading) {
     return (
       <ScreenWrapper showBackButton urdu={isUrduChapter(chapterId)} homeRoute={getHomeRoute(className, chapterId)}>
@@ -452,6 +459,12 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
   const route = useRoute<SolutionRouteProp>();
   const { chapterId, className } = route.params;
   const scrollViewRef = useRef<any>(null);
+  // Aa font size (one app-wide setting) and where the page is scrolled to, so a size change keeps the reading spot
+  const fontLevel = useFontSize();
+  const scrollYRef = useRef(0);
+  const onKeepY = useCallback((y: number) => {
+    scrollViewRef.current?.scrollTo({ y: Math.max(0, y), animated: false });
+  }, []);
   const bmRef = useRef<any>(null);
   // a bookmarked card was found on the page: scroll to it once the page has its full height
   const onCardY = useCallback((y: number) => {
@@ -576,56 +589,65 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
     ...(isUrdu ? urduTextBox(mainTabFont, Math.round(mainTabFont * 2), 1.2, 0.45) : {}),
   };
 
-  const scaledBody = {
+  // Aa font size: native text on the page grows/shrinks with the chosen size (normal = unchanged)
+  const fz = <T extends { fontSize?: number; lineHeight?: number }>(s: T): T =>
+    fontLevel === 1
+      ? s
+      : {
+          ...s,
+          ...(s.fontSize ? { fontSize: Math.round(s.fontSize * fontLevel * 10) / 10 } : {}),
+          ...(s.lineHeight ? { lineHeight: Math.round(s.lineHeight * fontLevel) } : {}),
+        };
+  const scaledBody = fz({
     ...Typography.body,
     fontFamily: "NotoSans_400Regular",
     ...(isScienceSection || isMathSection
       ? { textAlign: "justify" as const, lineHeight: 26 }
       : { lineHeight: 24 }),
-  };
-  const scaledH3 = {
+  });
+  const scaledH3 = fz({
     ...Typography.h3,
     fontFamily: "NotoSans_400Regular",
     ...(isScienceSection || isMathSection
       ? { textAlign: "justify" as const }
       : {}),
-  };
-  const scaledH4 = {
+  });
+  const scaledH4 = fz({
     ...Typography.h4,
     fontFamily: "NotoSans_400Regular",
     ...(isScienceSection || isMathSection
       ? { textAlign: "justify" as const }
       : {}),
-  };
+  });
   const scaledButton = { ...Typography.button, fontFamily: "NotoSans_700Bold" };
-  const scaledQuestionTitle = {
+  const scaledQuestionTitle = fz({
     ...Typography.h4,
     fontFamily: "NotoSans_400Regular",
     ...(isScienceSection || isMathSection
       ? { textAlign: "justify" as const, lineHeight: 28 }
       : { lineHeight: 24 }),
-  };
-  const scaledSmall = {
+  });
+  const scaledSmall = fz({
     ...Typography.small,
     fontFamily: "NotoSans_400Regular",
     ...(isScienceSection || isMathSection
       ? { textAlign: "justify" as const, lineHeight: 22 }
       : { lineHeight: 20 }),
-  };
-  const scaledMcqQuestionTitle = {
+  });
+  const scaledMcqQuestionTitle = fz({
     ...Typography.body,
     fontFamily: "NotoSans_400Regular",
     fontSize: 16,
     lineHeight: 22,
     textAlign: "justify" as const,
-  };
-  const scaledMcqOptionText = {
+  });
+  const scaledMcqOptionText = fz({
     ...Typography.small,
     fontFamily: "NotoSans_400Regular",
     fontSize: 14,
     lineHeight: 20,
     textAlign: "justify" as const,
-  };
+  });
 
   const exerciseSubSections = React.useMemo(() => {
     const subs: string[] = [];
@@ -822,6 +844,9 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
               bmRef={bmRef}
               jumpRef={jumpRef}
               onCardY={onCardY}
+              fontLevel={fontLevel}
+              scrollYRef={scrollYRef}
+              onKeepY={onKeepY}
               onScrollTop={() =>
                 scrollViewRef.current?.scrollTo({ y: 0, animated: true })
               }
@@ -1382,6 +1407,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
       titleColor={accentColor}
       homeRoute={homeRoute}
       urdu={isUrdu}
+      fontSize
     >
       <View style={styles.staticContainer}>
         <View style={[styles.tabContainer, isUrdu && { height: 48 }]}>
@@ -1523,6 +1549,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
           key={`${chapterId}-${quizId}`}
           ref={scrollViewRef}
           contentContainerStyle={{ paddingBottom: 40 }}
+          onScroll={(e: any) => (scrollYRef.current = e.nativeEvent.contentOffset.y)}
         >
           {renderSectionContent()}
           <ListenSpacer />
@@ -1943,6 +1970,54 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
 export default memo(SolutionScreen);
 
 /**
+ * Script for the Aa font size. Android zooms the text natively (WebView textZoom); iOS gets
+ * -webkit-text-size-adjust (iosZoom > 0). Before a size change, __fsCap(y) notes the element at the
+ * top of the screen (y = page offset); after it, __fsRestore(z) waits for the new layout, then sends
+ * the new page height and where that element's line now sits, so the reading spot stays on top.
+ */
+const fontSizeJS = (iosZoom: number) => `
+(function () {
+  var post = function (m) { window.ReactNativeWebView.postMessage(JSON.stringify(m)); };
+  var setIos = function (z) { if (z > 0) document.documentElement.style.webkitTextSizeAdjust = z + '%'; };
+  setIos(${iosZoom});
+  window.__fsCap = function (y) {
+    var a = null;
+    if (y > 0) {
+      var el = document.elementFromPoint(Math.round(window.innerWidth / 2), y);
+      while (el && el !== document.body && el.getBoundingClientRect().height < 4) el = el.parentElement;
+      if (el && el !== document.body && el !== document.documentElement) {
+        var r = el.getBoundingClientRect();
+        a = { el: el, f: r.height ? (y - r.top) / r.height : 0 };
+      }
+    }
+    window.__fsA = a;
+    window.__fsH = document.body.offsetHeight;
+    post({ fsCap: 1 });
+  };
+  window.__fsRestore = function (z) {
+    if (${iosZoom > 0 ? "true" : "false"}) setIos(z);
+    var t0 = Date.now();
+    var done = function () {
+      var h = document.body.offsetHeight || document.documentElement.scrollHeight;
+      var m = { fsH: h }, a = window.__fsA;
+      if (a && a.el.isConnected) {
+        var r = a.el.getBoundingClientRect();
+        m.fsY = Math.round(r.top + a.f * r.height);
+      }
+      window.__fsA = null;
+      post(m);
+      // late reflow (fonts, maths): send the final height once more
+      setTimeout(function () { post({ fsH: document.body.offsetHeight || document.documentElement.scrollHeight }); }, 600);
+    };
+    (function wait() {
+      if (document.body.offsetHeight === window.__fsH && Date.now() - t0 < 900) return setTimeout(wait, 40);
+      setTimeout(done, 80);
+    })();
+  };
+})();
+`;
+
+/**
  * Script added to a chapter page for the card tools: a small toolbar pinned to the top corner of
  * every card with a ☆ (star the card for My Important; every subject, Maths too) and, where Listen
  * applies, a speaker icon pinned to the top corner
@@ -2173,11 +2248,35 @@ const cardToolsJS = (skipNumericals: boolean, listen: boolean, star: boolean) =>
 `;
 
 const MathWebView = memo(
-  ({ chapterData, activeSection, activeSubSection, onScrollTop, listen, star, bmRef, jumpRef, onCardY }: any) => {
+  ({ chapterData, activeSection, activeSubSection, onScrollTop, listen, star, bmRef, jumpRef, onCardY, fontLevel = 1, scrollYRef, onKeepY }: any) => {
     const [height, setHeight] = useState(500);
     const webRef = useRef<any>(null);
     // where this page sits in the chapter's scroll view (to scroll to a bookmarked card)
     const topRef = useRef(0);
+
+    // Aa font size → the WebView's own text zoom (all text, maths and tables grow; layout reflows).
+    // 100% = the phone's font setting, exactly as the page looked before this feature.
+    const wantZoom = Math.round(fontLevel * 100 * PixelRatio.getFontScale());
+    const [zoom, setZoom] = useState(wantZoom);
+    const wantZoomRef = useRef(wantZoom);
+    wantZoomRef.current = wantZoom;
+    const zoomedRef = useRef(false);
+    useEffect(() => {
+      if (wantZoom === zoom) return;
+      // 1) the page notes which line is at the top of the screen, 2) the size changes, 3) that line is put back on top
+      const y = (scrollYRef?.current ?? 0) - topRef.current;
+      webRef.current?.injectJavaScript(`window.__fsCap ? window.__fsCap(${Math.round(y)}) : window.ReactNativeWebView.postMessage('{"fsCap":1}'); true;`);
+      const t = setTimeout(() => setZoom(wantZoomRef.current), 400); // page did not answer: change size anyway
+      return () => clearTimeout(t);
+      // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [wantZoom]);
+    useEffect(() => {
+      if (!zoomedRef.current) {
+        zoomedRef.current = true;
+        return;
+      }
+      webRef.current?.injectJavaScript(`window.__fsRestore && window.__fsRestore(${zoom}); true;`);
+    }, [zoom]);
     const sendStars = useCallback(() => {
       const b = bmRef?.current;
       if (!b) return;
@@ -2591,6 +2690,7 @@ const MathWebView = memo(
       window.ReactNativeWebView.postMessage(h.toString());
     });
     observer.observe(document.body, { attributes: true, childList: true, subtree: true });
+    ${fontSizeJS(Platform.OS === "ios" ? zoom : 0)}
     ${listen || star ? cardToolsJS(skipNumericals, !!listen, !!star) : ""}
     true;
   `;
@@ -2626,6 +2726,7 @@ const MathWebView = memo(
           mixedContentMode="always"
           source={{ html: fullHtml, baseUrl: isUrduPage ? urduBaseUrl : "" }}
           ref={webRef}
+          textZoom={zoom}
           injectedJavaScript={injectedJS}
           onMessage={(event) => {
             if (event.nativeEvent.data) {
@@ -2645,6 +2746,14 @@ const MathWebView = memo(
                     toggleBookmark({ ...bmRef.current, cid: m.c, title: m.title || "", snippet: m.snippet || "" }).then(sendStars);
                   } else if (typeof m.cardY === "number" && onCardY) {
                     onCardY(topRef.current + m.cardY);
+                  } else if (m.fsCap) {
+                    setZoom(wantZoomRef.current);
+                  } else if (typeof m.fsH === "number") {
+                    if (m.fsH > 0) setHeight(m.fsH);
+                    if (typeof m.fsY === "number" && onKeepY) {
+                      const y = topRef.current + m.fsY;
+                      setTimeout(() => onKeepY(y), 80);
+                    }
                   }
                 } catch {}
               } else if (event.nativeEvent.data === "scroll_to_top") {

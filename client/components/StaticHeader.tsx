@@ -5,13 +5,17 @@ import { useRoute, useNavigation } from "@react-navigation/native";
 import Feather from "@expo/vector-icons/Feather";
 
 import { JiguuLogo } from "@/components/JiguuLogo";
+import { FontSizeButton } from "@/components/FontSizeButton";
 import { Spacing, JiguuColors } from "@/constants/theme";
 
 /** search: show the 🔍 button ("All", or a class to start Search with that class chosen) */
 export const StaticHeader = memo(function StaticHeader({
   search,
+  fontSize,
 }: {
   search?: string;
+  /** chapter pages: show the "Aa" font-size button in the same spot */
+  fontSize?: boolean;
 }) {
   const navigation = useNavigation<any>();
   const insets = useSafeAreaInsets();
@@ -61,6 +65,11 @@ export const StaticHeader = memo(function StaticHeader({
         >
           <Feather name="search" size={isLandscape ? 17 : 19} color="#FFFFFF" />
         </Pressable>
+      ) : fontSize ? (
+        <FontSizeButton
+          small={isLandscape}
+          style={[styles.search, isLandscape ? styles.searchLandscape : { bottom: 30 }]}
+        />
       ) : null}
     </View>
   );

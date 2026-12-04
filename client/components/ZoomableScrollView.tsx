@@ -10,10 +10,12 @@ import Animated, {
 interface Props {
   children: React.ReactNode;
   contentContainerStyle?: any;
+  /** scroll position updates (throttled) */
+  onScroll?: (e: any) => void;
 }
 
 export const ZoomableScrollView = React.forwardRef<any, Props>(
-  ({ children, contentContainerStyle }, ref) => {
+  ({ children, contentContainerStyle, onScroll }, ref) => {
     const scale = useSharedValue(1);
     const savedScale = useSharedValue(1);
 
@@ -77,6 +79,8 @@ export const ZoomableScrollView = React.forwardRef<any, Props>(
           ref={ref}
           style={styles.container}
           contentContainerStyle={contentContainerStyle}
+          onScroll={onScroll}
+          scrollEventThrottle={onScroll ? 100 : undefined}
           bounces={true}
           showsVerticalScrollIndicator={false}
         >
