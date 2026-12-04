@@ -329,8 +329,9 @@ function speakableUrdu(t: string): string {
     .replace(/ؒ/g, " رحمۃ اللہ علیہ ") // ؒ
     .replace(/ؓ/g, " رضی اللہ عنہ ") // ؓ
     // year marks: ۲۰۲۶ء -> "۲۰۲۶ عیسوی", ۷۱۴ھ -> "۷۱۴ ہجری" (a lone ء was read as "hamza")
-    .replace(/([0-9۰-۹٠-٩])\s?ء(?![ء-ۿ])/g, "$1 عیسوی")
-    .replace(/([0-9۰-۹٠-٩])\s?ھ(?![ء-ۿ])/g, "$1 ہجری")
+    // (the full stop ۔ U+06D4 may follow: "۱۹۳۳ء۔" in quiz options)
+    .replace(/([0-9۰-۹٠-٩])\s?ء(?![ء-ۓە-ۿ])/g, "$1 عیسوی")
+    .replace(/([0-9۰-۹٠-٩])\s?ھ(?![ء-ۓە-ۿ])/g, "$1 ہجری")
     .replace(/ +/g, " ");
 }
 

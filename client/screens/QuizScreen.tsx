@@ -50,6 +50,7 @@ import {
 } from "@/utils/quiz-voice";
 import { QuizVoiceButton } from "@/components/QuizVoiceButton";
 import { ConfettiRain, CountUp, PopIn, Pulse, StarRow } from "@/components/ResultFx";
+import { caretToSup, supToRaised } from "@/utils/math-text";
 
 type QuizState = "menu" | "active" | "result";
 
@@ -90,6 +91,7 @@ const plainText = (s: string) =>
   s
     .replace(/<[^>]+>/g, "")
     .replace(/&nbsp;/g, " ")
+    .replace(/&int;/g, "∫")
     .replace(/&amp;/g, "&")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
@@ -139,14 +141,20 @@ export default function QuizScreen() {
   // 🔊 Quiz voice (one ON/OFF setting for every quiz): reads each question with its options, says if the
   // answer was right, and reads the result card
   const voiceOn = useQuizVoice();
+  // no voice in Maths (owner's rule, same as the chapter Listen button): no button, nothing read out
+  const isMathsQ = (dailySubject || quizSubject) === "Mathematics";
   const readQuestion = useCallback(() => {
     const q = questions[currentQuestionIndex];
     if (!q) return;
+    if (isMathsQ) {
+      stopQuizVoice();
+      return;
+    }
     sayQuiz(
       questionSpeech(currentQuestionIndex + 1, q.question, stripOptionLabels(q.options), isUrdu),
       isUrdu ? "ur" : "en",
     );
-  }, [questions, currentQuestionIndex, isUrdu]);
+  }, [questions, currentQuestionIndex, isUrdu, isMathsQ]);
   useEffect(() => {
     if (viewState === "active" && isQuizVoiceOn()) readQuestion();
     // a new question is read when it appears (turning the voice on reads the current one: see the button)
@@ -157,6 +165,7 @@ export default function QuizScreen() {
   // result card opens: the voice reads the result (a moment later, once the card has popped in)
   useEffect(() => {
     if (viewState !== "result" || !questions.length) return;
+    if (!mixed && quizSubject === "Mathematics") return; // Maths quiz: no voice
     const pct = Math.round((score / questions.length) * 100);
     const t = setTimeout(
       () => sayQuiz(resultSpeech(tierFor(pct), score, questions.length, isUrdu), isUrdu ? "ur" : "en"),
@@ -304,7 +313,7 @@ export default function QuizScreen() {
       setPraise(p);
     }
     const correctIdx = (currentQ.correctAnswer || "").trim().toUpperCase().charCodeAt(0) - 65;
-    sayQuiz(
+    if (!isMathsQ) sayQuiz(
       answerSpeech(isCorrect, p, correctIdx, stripOptionLabels(currentQ.options)[correctIdx] || "", isUrdu),
       isUrdu ? "ur" : "en",
     );
@@ -499,12 +508,20 @@ export default function QuizScreen() {
     const opts = stripOptionLabels(question.options);
     const lastAnswerCorrect = showAnswer && selectedIndex === correctIdx;
     const isLast = currentQuestionIndex === questions.length - 1;
-    const explanation = question.explanation ? plainText(question.explanation) : "";
+    // maths as in a notebook: powers raised (x², e^(∫ P dx) → e with a raised ∫ P dx), never "^"
+    const mathPlain = (s: string) => {
+      if (isUrdu) return { text: plainText(s), html: false };
+      const r = supToRaised(caretToSup(s));
+      return r.html ? r : { text: plainText(r.text), html: false };
+    };
+    const ex = question.explanation ? mathPlain(question.explanation) : { text: "", html: false };
+    const explanation = ex.text;
     const letterOf = (i: number) => (isUrdu ? URDU_LETTERS[i] || "" : String.fromCharCode(65 + i));
-    const correctText =
-      correctIdx >= 0 && correctIdx < question.options.length
-        ? `${letterOf(correctIdx)}${isUrdu ? ")" : "."} ${plainText(opts[correctIdx])}`
-        : "";
+    const ct =
+      correctIdx >= 0 && correctIdx < question.options.length ? mathPlain(opts[correctIdx]) : { text: "", html: false };
+    const correctText = ct.text ? `${letterOf(correctIdx)}${isUrdu ? ")" : "."} ${ct.text}` : "";
+    // a power that has no raised characters (e.g. ∫) is shown as HTML instead of plain text
+    const feedbackHtml = ex.html || ct.html;
     const middleScrolls = midContentH > midBoxH + 1;
     const num = (n: number) => (isUrdu ? toUrduDigits(n) : String(n));
 
@@ -540,7 +557,7 @@ export default function QuizScreen() {
             </ThemedText>
           </View>
           <View style={[styles.headerRight, isUrdu && styles.rowReverse]}>
-            <QuizVoiceButton onTurnOn={readQuestion} />
+            {!isMathsQ && <QuizVoiceButton onTurnOn={readQuestion} />}
             <View style={[styles.chip, styles.starChip]}>
               <ThemedText style={styles.chipText}>⭐ {num(score)}</ThemedText>
             </View>
@@ -585,7 +602,7 @@ export default function QuizScreen() {
                 {isUrdu ? (
                   <ThemedText style={styles.urQuestion}>{edgeSafe(plainText(question.question))}</ThemedText>
                 ) : (
-                  <ParsedText style={styles.questionText}>{withBreaks(question.question)}</ParsedText>
+                  <ParsedText style={styles.questionText}>{caretToSup(withBreaks(question.question))}</ParsedText>
                 )}
               </View>
             </LinearGradient>
@@ -639,7 +656,7 @@ export default function QuizScreen() {
                             span: { margin: 0, padding: 0, color: JiguuColors.textPrimary },
                           }}
                         >
-                          {opts[index]}
+                          {caretToSup(opts[index])}
                         </ParsedText>
                       )}
                     </View>
@@ -655,6 +672,19 @@ export default function QuizScreen() {
         {showAnswer && (
           <View style={styles.bottomPanel}>
               <View style={[styles.feedbackCard, lastAnswerCorrect ? styles.feedbackGood : styles.feedbackBad]}>
+                {feedbackHtml ? (
+                  <>
+                    <ThemedText style={[styles.feedbackTitle, { color: lastAnswerCorrect ? QUIZ_GREEN : QUIZ_RED }]}>
+                      {verdict}
+                    </ThemedText>
+                    <ParsedText
+                      style={styles.feedbackText}
+                      tagsStyles={{ body: { fontSize: 14, lineHeight: 20, color: JiguuColors.textPrimary } }}
+                    >
+                      {detail}
+                    </ParsedText>
+                  </>
+                ) : (
                 <ThemedText
                   style={[styles.feedbackText, isUrdu && styles.urFeedback]}
                   numberOfLines={isUrdu ? 2 : explanationQuiz ? 3 : 2}
@@ -670,6 +700,7 @@ export default function QuizScreen() {
                   </ThemedText>
                   {detail}
                 </ThemedText>
+                )}
               </View>
               <Pressable
                 style={({ pressed }) => [styles.nextWrap, pressed && { opacity: 0.85 }]}

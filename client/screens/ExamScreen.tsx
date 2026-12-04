@@ -42,6 +42,7 @@ import { tierFor, resultSpeech } from "@/utils/result-tiers";
 import { isQuizVoiceOn, questionSpeech, sayQuiz, stopQuizVoice } from "@/utils/quiz-voice";
 import { QuizVoiceButton } from "@/components/QuizVoiceButton";
 import { ConfettiRain, CountUp, PopIn, Pulse, StarRow } from "@/components/ResultFx";
+import { caretToSup, supToRaised } from "@/utils/math-text";
 import {
   EXAM_SIZES,
   SECONDS_PER_QUESTION,
@@ -63,6 +64,7 @@ const plain = (h: string) =>
     .replace(/<br\s*\/?>/gi, " ")
     .replace(/<[^>]+>/g, "")
     .replace(/&nbsp;/g, " ")
+    .replace(/&int;/g, "∫")
     .replace(/&amp;/g, "&")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
@@ -221,13 +223,15 @@ export default function ExamScreen() {
   );
 
   // 🔊 Quiz voice: reads each question with its options (no right/wrong in an exam); reads the result
+  // no voice in Maths (owner rule, as for the chapter Listen button)
+  const noVoice = subject === "Mathematics";
   const readQuestion = useCallback(() => {
     const q = questions[current];
     if (!q) return;
     sayQuiz(questionSpeech(current + 1, q.question, stripOptionLabels(q.options), isUrdu), isUrdu ? "ur" : "en");
   }, [questions, current, isUrdu]);
   useEffect(() => {
-    if (phase === "exam" && isQuizVoiceOn()) readQuestion();
+    if (phase === "exam" && isQuizVoiceOn() && !noVoice) readQuestion();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [phase, current, questions]);
   useEffect(() => {
@@ -237,6 +241,7 @@ export default function ExamScreen() {
     }
     const total = Math.max(1, questions.length);
     const pct = Math.round((result.score / total) * 100);
+    if (noVoice) return;
     const t = setTimeout(() => sayQuiz(resultSpeech(tierFor(pct), result.score, questions.length, false), "en"), 450);
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -398,10 +403,12 @@ export default function ExamScreen() {
       </View>
 
       {/* 🔊 Quiz voice: set it before starting (the same setting as in every quiz) */}
+      {!noVoice && (
       <View style={styles.voiceRow}>
         <ThemedText style={styles.voiceText}>🔊 Read questions aloud</ThemedText>
         <QuizVoiceButton />
       </View>
+      )}
 
       <Pressable
         onPress={start}
@@ -481,7 +488,7 @@ export default function ExamScreen() {
           <ThemedText style={styles.examCount}>
             {answered}/{questions.length} answered
           </ThemedText>
-          <QuizVoiceButton onTurnOn={readQuestion} />
+          {!noVoice && <QuizVoiceButton onTurnOn={readQuestion} />}
           <Pressable onPress={askSubmit} style={styles.submitSmall}>
             <ThemedText style={styles.submitSmallText}>Submit</ThemedText>
           </Pressable>
@@ -526,7 +533,7 @@ export default function ExamScreen() {
               {isUrdu ? (
                 <ThemedText style={styles.urQ}>{plain(q.question)}</ThemedText>
               ) : (
-                <ParsedText style={styles.qText}>{withBreaks(q.question)}</ParsedText>
+                <ParsedText style={styles.qText}>{caretToSup(withBreaks(q.question))}</ParsedText>
               )}
             </View>
           </LinearGradient>
@@ -571,7 +578,7 @@ export default function ExamScreen() {
                     </ThemedText>
                   ) : (
                     <ParsedText style={styles.optionText}>
-                      {o}
+                      {caretToSup(o)}
                     </ParsedText>
                   )}
                 </View>
@@ -767,7 +774,28 @@ export default function ExamScreen() {
               const ci = correctIndex(q);
               const mine = answers[i];
               const opts = stripOptionLabels(q.options);
-              const opt = (k: number) => plain(opts[k] || "");
+              // maths as in a notebook: powers raised; a power with no raised characters stays HTML
+              const ansLine = (label: string, k: number | null, color: string) => {
+                if (k === null)
+                  return (
+                    <ThemedText style={[styles.revLine, { color }, isUrdu && styles.urRevLine]}>
+                      {`${label}: not answered`}
+                    </ThemedText>
+                  );
+                const r = supToRaised(caretToSup(opts[k] || ""));
+                return !isUrdu && r.html ? (
+                  <ParsedText
+                    style={styles.revLine}
+                    tagsStyles={{ body: { color, fontSize: 13.5, lineHeight: 19 } }}
+                  >
+                    {`${label}: ${r.text}`}
+                  </ParsedText>
+                ) : (
+                  <ThemedText style={[styles.revLine, { color }, isUrdu && styles.urRevLine]}>
+                    {`${label}: ${plain(r.text)}`}
+                  </ThemedText>
+                );
+              };
               return (
                 <View key={i} style={styles.revCard}>
                   <ThemedText style={styles.revNum}>
@@ -778,28 +806,10 @@ export default function ExamScreen() {
                       {plain(q.question)}
                     </ThemedText>
                   ) : (
-                    <ParsedText style={styles.revQ}>{withBreaks(q.question)}</ParsedText>
+                    <ParsedText style={styles.revQ}>{caretToSup(withBreaks(q.question))}</ParsedText>
                   )}
-                  <ThemedText
-                    style={[
-                      styles.revLine,
-                      { color: RED },
-                      isUrdu && styles.urRevLine,
-                    ]}
-                  >
-                    {mine === null
-                      ? "Your answer: not answered"
-                      : `Your answer: ${opt(mine)}`}
-                  </ThemedText>
-                  <ThemedText
-                    style={[
-                      styles.revLine,
-                      { color: GREEN },
-                      isUrdu && styles.urRevLine,
-                    ]}
-                  >
-                    Correct answer: {opt(ci)}
-                  </ThemedText>
+                  {ansLine("Your answer", mine, RED)}
+                  {ansLine("Correct answer", ci, GREEN)}
                 </View>
               );
             })}
