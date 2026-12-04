@@ -1,4 +1,4 @@
-import React, { memo, useState, useCallback, useEffect, useRef } from "react";
+import React, { useState, useCallback, useEffect, useRef } from "react";
 import {
   StyleSheet,
   View,
@@ -6,9 +6,6 @@ import {
   Pressable,
   Alert,
   Modal,
-  Animated,
-  Easing,
-  useWindowDimensions,
   ActivityIndicator,
 } from "react-native";
 import { useNavigation, useRoute, RouteProp, useFocusEffect } from "@react-navigation/native";
@@ -41,6 +38,18 @@ import { stripOptionLabels } from "@/utils/option-labels";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 import { generateChapterQuiz, hasChapterQuiz } from "@/utils/languageQuiz";
 import { URDU_FONT, URDU_FONT_BOLD, toUrduDigits, urduTextBox, useUrduFonts } from "@/utils/urduFont";
+import { tierFor, resultSpeech } from "@/utils/result-tiers";
+import {
+  answerSpeech,
+  isQuizVoiceOn,
+  questionSpeech,
+  sayQuiz,
+  setQuizVoice,
+  stopQuizVoice,
+  useQuizVoice,
+} from "@/utils/quiz-voice";
+import { QuizVoiceButton } from "@/components/QuizVoiceButton";
+import { ConfettiRain, CountUp, PopIn, Pulse, StarRow } from "@/components/ResultFx";
 
 type QuizState = "menu" | "active" | "result";
 
@@ -70,62 +79,12 @@ const weakLabel = (q: QuizQuestion) => {
   if (t && !/basics$/i.test(t)) return t;
   return AREA_LABEL[(q.subject || "").toLowerCase()] || "";
 };
-// Urdu quiz: option letters, praise and result-card words (same tiers as RESULT_TIERS below)
+// Urdu quiz: option letters and praise (result-card words: utils/result-tiers.ts)
 const URDU_LETTERS = ["الف", "ب", "ج", "د"];
 const URDU_PRAISE = ["شاباش!", "بہت خوب!", "زبردست!", "عمدہ!", "کمال کر دیا!"];
-const URDU_TIER_TEXT = [
-  { title: "سو فیصد! کمال!", message: "ہر جواب درست — بے مثال! آپ سچے چیمپئن ہیں! 🏆" },
-  { title: "شاندار کارکردگی!", message: "بہت خوب! آپ نے یہ مضمون پوری مہارت سے سیکھ لیا ہے۔ ✨" },
-  { title: "بہت عمدہ!", message: "آپ کی سمجھ مضبوط ہے۔ تھوڑی سی مشق اور، تو پورے نمبر آپ کے ہوں گے۔" },
-  { title: "اچھی کوشش!", message: "آپ صحیح راستے پر ہیں۔ مشکل سوالوں کو دُہرا کر پھر کوشش کیجیے۔" },
-  { title: "مشق جاری رکھیے!", message: "ہر کوشش آپ کو مضبوط بناتی ہے۔ سبق دوبارہ پڑھیے اور پھر کھیلیے۔" },
-];
 // Nastaliq ک / گ at the start of right-aligned text reaches past the box edge: no-break spaces give it room
 const edgeSafe = (t: string) => (/^[کگ]/.test(t) ? "\u00A0\u00A0\u00A0\u00A0" + t : t);
 const PRAISE = ["Great work!", "Well done!", "Excellent!", "Super!", "Brilliant!", "Nicely done!"];
-// Result card: first tier whose `min` the percentage reaches
-const RESULT_TIERS = [
-  {
-    min: 100,
-    emoji: "🥳",
-    title: "Perfect Score!",
-    message: "Every answer right — flawless! You're a true champion! 🏆",
-    color: "#FFD700",
-    confetti: "🎉 🎊 🥳 🎊 🎉",
-  },
-  {
-    min: 90,
-    emoji: "🏆",
-    title: "Quiz Champion!",
-    message: "Outstanding! You really know this subject — keep shining!",
-    color: "#FFD700",
-    confetti: "🎉 🎊 ✨ 🎉",
-  },
-  {
-    min: 70,
-    emoji: "🌟",
-    title: "Great Job!",
-    message: "Strong work! A little more practice and you'll hit 100%.",
-    color: "#00E5FF",
-    confetti: "✨ 👏 ✨",
-  },
-  {
-    min: 50,
-    emoji: "👍",
-    title: "Good Effort!",
-    message: "You're on the right track. Revise the tricky ones and try again!",
-    color: "#FFA726",
-    confetti: "💪 📈",
-  },
-  {
-    min: 0,
-    emoji: "📚",
-    title: "Keep Practising!",
-    message: "Every try makes you stronger. Read the chapter again and have another go!",
-    color: "#FF6B6B",
-    confetti: "🌱 💡",
-  },
-];
 // Feedback line is plain text: drop HTML tags and the common entities
 const plainText = (s: string) =>
   s
@@ -138,66 +97,6 @@ const plainText = (s: string) =>
     .trim();
 // Assertion–Reason and Match-the-list questions keep their line breaks (the question is shown as HTML)
 const withBreaks = (s: string) => (s || "").replace(/\n/g, "<br/>");
-
-// 100% celebration: party-popper emoji falling over the result card once (~3–4 s). React Native Animated
-// + the phone's emoji font only — fully offline, nothing loaded from anywhere.
-const CONFETTI_PIECES = ["🎉", "🎊", "✨", "⭐", "🎈", "🥳"];
-const ConfettiRain = memo(function ConfettiRain() {
-  const { width, height } = useWindowDimensions();
-  const pieces = useRef(
-    Array.from({ length: 28 }, (_, i) => ({
-      emoji: CONFETTI_PIECES[i % CONFETTI_PIECES.length],
-      x: Math.random() * Math.max(width - 30, 1),
-      size: 18 + Math.random() * 14,
-      delay: Math.random() * 900,
-      duration: 2400 + Math.random() * 1400,
-      turns: (Math.random() < 0.5 ? -1 : 1) * (0.5 + Math.random()),
-      fall: new Animated.Value(0),
-    })),
-  ).current;
-
-  useEffect(() => {
-    const anims = pieces.map((p) =>
-      Animated.timing(p.fall, {
-        toValue: 1,
-        duration: p.duration,
-        delay: p.delay,
-        easing: Easing.in(Easing.quad),
-        useNativeDriver: true,
-      }),
-    );
-    Animated.parallel(anims).start();
-    return () => anims.forEach((a) => a.stop());
-  }, [pieces]);
-
-  return (
-    <View pointerEvents="none" style={StyleSheet.absoluteFill}>
-      {pieces.map((p, i) => (
-        <Animated.Text
-          key={i}
-          style={{
-            position: "absolute",
-            left: p.x,
-            top: -40,
-            fontSize: p.size,
-            opacity: p.fall.interpolate({ inputRange: [0, 0.85, 1], outputRange: [1, 1, 0] }),
-            transform: [
-              { translateY: p.fall.interpolate({ inputRange: [0, 1], outputRange: [0, height + 60] }) },
-              {
-                rotate: p.fall.interpolate({
-                  inputRange: [0, 1],
-                  outputRange: ["0deg", `${Math.round(p.turns * 360)}deg`],
-                }),
-              },
-            ],
-          }}
-        >
-          {p.emoji}
-        </Animated.Text>
-      ))}
-    </View>
-  );
-});
 
 export default function QuizScreen() {
   const navigation = useNavigation();
@@ -236,6 +135,36 @@ export default function QuizScreen() {
   // quizzes built from chapter MCQs carry explanations: give the feedback line room for 3 lines
   const explanationQuiz = questions.some((q) => !!q.explanation);
   useUrduFonts(isUrdu || mixed);
+
+  // 🔊 Quiz voice (one ON/OFF setting for every quiz): reads each question with its options, says if the
+  // answer was right, and reads the result card
+  const voiceOn = useQuizVoice();
+  const readQuestion = useCallback(() => {
+    const q = questions[currentQuestionIndex];
+    if (!q) return;
+    sayQuiz(
+      questionSpeech(currentQuestionIndex + 1, q.question, stripOptionLabels(q.options), isUrdu),
+      isUrdu ? "ur" : "en",
+    );
+  }, [questions, currentQuestionIndex, isUrdu]);
+  useEffect(() => {
+    if (viewState === "active" && isQuizVoiceOn()) readQuestion();
+    // a new question is read when it appears (turning the voice on reads the current one: see the button)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [viewState, currentQuestionIndex, questions]);
+  // leaving the screen stops the voice
+  useEffect(() => () => stopQuizVoice(), []);
+  // result card opens: the voice reads the result (a moment later, once the card has popped in)
+  useEffect(() => {
+    if (viewState !== "result" || !questions.length) return;
+    const pct = Math.round((score / questions.length) * 100);
+    const t = setTimeout(
+      () => sayQuiz(resultSpeech(tierFor(pct), score, questions.length, isUrdu), isUrdu ? "ur" : "en"),
+      450,
+    );
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [viewState]);
   // question/options area: scrolls only if its content is taller than the space it has
   const midScrollRef = useRef<any>(null);
   const [midBoxH, setMidBoxH] = useState(0);
@@ -368,11 +297,17 @@ export default function QuizScreen() {
     setSelectedIndex(optionIndex);
     setShowAnswer(true);
     setAnswers((a) => [...a, isCorrect]);
+    const list = isUrdu ? URDU_PRAISE : PRAISE;
+    const p = list[Math.floor(Math.random() * list.length)];
     if (isCorrect) {
       setScore((s) => s + 1);
-      const list = isUrdu ? URDU_PRAISE : PRAISE;
-      setPraise(list[Math.floor(Math.random() * list.length)]);
+      setPraise(p);
     }
+    const correctIdx = (currentQ.correctAnswer || "").trim().toUpperCase().charCodeAt(0) - 65;
+    sayQuiz(
+      answerSpeech(isCorrect, p, correctIdx, stripOptionLabels(currentQ.options)[correctIdx] || "", isUrdu),
+      isUrdu ? "ur" : "en",
+    );
   };
 
   const handleNext = () => {
@@ -438,7 +373,11 @@ export default function QuizScreen() {
         {
           text: "Quit",
           style: "destructive",
-          onPress: () => (mixed ? navigation.goBack() : setViewState("menu")),
+          onPress: () => {
+            stopQuizVoice();
+            if (mixed) navigation.goBack();
+            else setViewState("menu");
+          },
         },
       ],
     );
@@ -466,6 +405,15 @@ export default function QuizScreen() {
             { key: "exam", emoji: "⏱️", label: "Exam Mode", style: styles.toolExam, color: "#B39DFF", route: "Exam" },
           ]
         : []),
+      // 🔊 Quiz voice ON/OFF (set it here before starting; also on every question screen)
+      {
+        key: "voice",
+        emoji: voiceOn ? "🔊" : "🔇",
+        label: voiceOn ? "Voice On" : "Voice Off",
+        style: voiceOn ? styles.toolVoiceOn : styles.toolVoice,
+        color: voiceOn ? "#00E5FF" : "#CBD5E1",
+        route: "",
+      },
     ];
     const rows = Math.ceil(menuSubjects.length / 2);
     const free = menuH - TOOLS_H - MENU_GAP - (rows - 1) * GRID_GAP;
@@ -481,7 +429,7 @@ export default function QuizScreen() {
                   key={t.key}
                   testID={`button-quiz-${t.key}`}
                   style={({ pressed }) => [styles.toolTile, t.style, pressed && { transform: [{ scale: 0.96 }] }]}
-                  onPress={() => go(t.route)}
+                  onPress={() => (t.key === "voice" ? setQuizVoice(!voiceOn) : go(t.route))}
                   accessibilityRole="button"
                   accessibilityLabel={t.key === "mistakes" && mistakeTotal > 0 ? `${t.label}, ${mistakeTotal}` : t.label}
                 >
@@ -592,6 +540,7 @@ export default function QuizScreen() {
             </ThemedText>
           </View>
           <View style={[styles.headerRight, isUrdu && styles.rowReverse]}>
+            <QuizVoiceButton onTurnOn={readQuestion} />
             <View style={[styles.chip, styles.starChip]}>
               <ThemedText style={styles.chipText}>⭐ {num(score)}</ThemedText>
             </View>
@@ -751,6 +700,7 @@ export default function QuizScreen() {
   };
 
   const resetQuiz = () => {
+    stopQuizVoice();
     if (mixed) {
       navigation.goBack();
       return;
@@ -773,25 +723,30 @@ export default function QuizScreen() {
       : practice
         ? { colors: ["#FF5252", "#D32F2F", "#8E0000"], emoji: "📕" }
         : SUBJECT_THEME[quizSubject] || SUBJECT_THEME.Mathematics;
-    const tierIdx = Math.max(0, RESULT_TIERS.findIndex((t) => percentage >= t.min));
     const perfect = percentage === 100 && questions.length > 0;
-    const tier = RESULT_TIERS[tierIdx];
-    const words = isUrdu ? URDU_TIER_TEXT[tierIdx] : tier;
+    const tier = tierFor(percentage);
+    const words = isUrdu ? { title: tier.urTitle, message: tier.urMessage } : tier;
     const num = (n: number) => (isUrdu ? toUrduDigits(n) : String(n));
     const pct = isUrdu ? `${toUrduDigits(percentage)}٪` : `${percentage}%`;
+    const fmtPct = (n: number) => (isUrdu ? `${toUrduDigits(n)}٪` : `${n}%`);
+    // frame: the level's two colours (100%: shining gold)
+    const frame = perfect ? ["#FFF59D", "#FFD700", "#FF8F00"] : [tier.color, tier.color2];
 
     return (
       <Modal transparent visible={viewState === "result"} animationType="fade" onRequestClose={resetQuiz}>
         <View style={styles.modalOverlay}>
           {/* scrolls only where the card is taller than the screen (small phones) */}
           <ScrollView style={styles.resultScroll} contentContainerStyle={styles.resultScrollContent} bounces={false}>
+          <PopIn style={[styles.resultGlow, { shadowColor: tier.color }]}>
           <LinearGradient
-            colors={[tier.color, theme.colors[theme.colors.length - 1]] as any}
+            colors={frame as any}
             start={{ x: 0, y: 0 }}
             end={{ x: 1, y: 1 }}
-            style={styles.resultFrame}
+            style={[styles.resultFrame, perfect && styles.resultFramePerfect]}
           >
             <View style={styles.resultPopup}>
+              {/* soft colour halo behind the badge */}
+              <View pointerEvents="none" style={[styles.resultHalo, { backgroundColor: tier.color + "1F" }]} />
               {perfect && (
                 <View style={styles.perfectBanner}>
                   <ThemedText style={[styles.perfectBannerText, isUrdu && styles.urPerfectBanner]}>
@@ -800,13 +755,40 @@ export default function QuizScreen() {
                 </View>
               )}
               <ThemedText style={styles.resultConfetti}>{tier.confetti}</ThemedText>
-              <View style={[styles.resultEmojiBadge, { borderColor: tier.color, backgroundColor: tier.color + "26" }]}>
-                <ThemedText style={styles.resultEmoji}>{tier.emoji}</ThemedText>
-              </View>
-              <ThemedText style={[styles.resultTitle, isUrdu && styles.urResultTitle, { color: tier.color }]}>
+              <Pulse strong={perfect}>
+                <View
+                  style={[
+                    styles.resultEmojiBadge,
+                    perfect && styles.resultEmojiBadgePerfect,
+                    { borderColor: tier.color, backgroundColor: tier.color + "2E", shadowColor: tier.color },
+                  ]}
+                >
+                  <ThemedText style={[styles.resultEmoji, perfect && styles.resultEmojiPerfect]}>{tier.emoji}</ThemedText>
+                </View>
+              </Pulse>
+              <ThemedText
+                style={[
+                  styles.resultTitle,
+                  perfect && styles.resultTitlePerfect,
+                  isUrdu && styles.urResultTitle,
+                  { color: tier.color, textShadowColor: tier.color + "88" },
+                ]}
+              >
                 {words.title}
               </ThemedText>
+              <StarRow count={tier.stars} color={tier.color} />
               <ThemedText style={[styles.resultMessage, isUrdu && styles.urResultMessage]}>{words.message}</ThemedText>
+
+              {/* Score ring: the percentage counts up */}
+              <View style={[styles.scoreRing, { borderColor: tier.color, shadowColor: tier.color }]}>
+                <View style={[styles.scoreRingInner, { borderColor: tier.color + "40" }]}>
+                  <CountUp value={percentage} format={fmtPct} style={styles.scoreRingPct} />
+                  <ThemedText style={styles.scoreRingSub}>
+                    {num(score)} / {num(questions.length)}
+                  </ThemedText>
+                </View>
+              </View>
+
               {daily && dailyResult && (
                 <ThemedText style={styles.bestLine}>
                   {dailyResult.counted
@@ -839,14 +821,6 @@ export default function QuizScreen() {
                       : `🏅 Your best in ${quizSubject}: ${bestInfo.best}/${questions.length}`}
                 </ThemedText>
               )}
-
-              {/* Score ring */}
-              <View style={[styles.scoreRing, { borderColor: tier.color }]}>
-                <ThemedText style={styles.scoreRingPct}>{pct}</ThemedText>
-                <ThemedText style={styles.scoreRingSub}>
-                  {num(score)} / {num(questions.length)}
-                </ThemedText>
-              </View>
 
               {/* Stats (right to left for Urdu) */}
               <View style={[styles.statsRow, isUrdu && styles.rowReverse]}>
@@ -946,6 +920,7 @@ export default function QuizScreen() {
               )}
             </View>
           </LinearGradient>
+          </PopIn>
           </ScrollView>
           {perfect && <ConfettiRain />}
         </View>
@@ -1278,6 +1253,8 @@ const styles = StyleSheet.create({
   toolProgress: { borderColor: "#FFD54F", backgroundColor: "rgba(255, 213, 79, 0.10)" },
   toolMistakes: { borderColor: "#FF6B6B", backgroundColor: "rgba(255, 107, 107, 0.10)" },
   toolExam: { borderColor: "#7C4DFF", backgroundColor: "rgba(124, 77, 255, 0.12)" },
+  toolVoice: { borderColor: "rgba(203, 213, 225, 0.5)", backgroundColor: "rgba(255, 255, 255, 0.05)" },
+  toolVoiceOn: { borderColor: "#00E5FF", backgroundColor: "rgba(0, 229, 255, 0.14)" },
   toolEmoji: {
     fontSize: 19,
     lineHeight: 24,
@@ -1343,18 +1320,35 @@ const styles = StyleSheet.create({
     alignItems: "center",
     padding: Spacing.lg,
   },
-  resultFrame: {
+  // pop-in wrapper; on iOS it also casts a soft glow in the level's colour
+  resultGlow: {
     width: "100%",
     maxWidth: 380,
+    shadowOffset: { width: 0, height: 0 },
+    shadowOpacity: 0.55,
+    shadowRadius: 22,
+  },
+  resultFrame: {
+    width: "100%",
     borderRadius: BorderRadius.xl + 2,
     padding: 2.5,
   },
+  resultFramePerfect: { padding: 3.5 },
   resultPopup: {
     backgroundColor: "#0F172A",
     borderRadius: BorderRadius.xl,
     paddingVertical: Spacing.xl,
     paddingHorizontal: Spacing.lg,
     alignItems: "center",
+    overflow: "hidden",
+  },
+  resultHalo: {
+    position: "absolute",
+    top: -150,
+    alignSelf: "center",
+    width: 340,
+    height: 340,
+    borderRadius: 170,
   },
   resultConfetti: {
     fontSize: 22,
@@ -1369,18 +1363,26 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     marginBottom: Spacing.sm,
+    shadowOffset: { width: 0, height: 0 },
+    shadowOpacity: 0.8,
+    shadowRadius: 14,
   },
+  resultEmojiBadgePerfect: { width: 100, height: 100, borderRadius: 50, borderWidth: 3 },
   resultEmoji: {
     fontSize: 42,
     lineHeight: 52,
   },
+  resultEmojiPerfect: { fontSize: 52, lineHeight: 64 },
   resultTitle: {
-    fontSize: 22,
-    lineHeight: 30,
+    fontSize: 23,
+    lineHeight: 31,
     fontFamily: "NotoSans_700Bold",
     textAlign: "center",
-    marginBottom: 4,
+    marginBottom: 6,
+    textShadowOffset: { width: 0, height: 0 },
+    textShadowRadius: 10,
   },
+  resultTitlePerfect: { fontSize: 26, lineHeight: 34, letterSpacing: 1 },
   resultMessage: {
     color: "#CBD5E1",
     fontSize: 14.5,
@@ -1390,14 +1392,25 @@ const styles = StyleSheet.create({
     paddingHorizontal: 4,
   },
   scoreRing: {
-    width: 116,
-    height: 116,
-    borderRadius: 58,
+    width: 122,
+    height: 122,
+    borderRadius: 61,
     borderWidth: 6,
     alignItems: "center",
     justifyContent: "center",
-    marginBottom: Spacing.lg,
+    marginBottom: Spacing.md,
     backgroundColor: "rgba(255,255,255,0.04)",
+    shadowOffset: { width: 0, height: 0 },
+    shadowOpacity: 0.7,
+    shadowRadius: 12,
+  },
+  scoreRingInner: {
+    width: 98,
+    height: 98,
+    borderRadius: 49,
+    borderWidth: 2,
+    alignItems: "center",
+    justifyContent: "center",
   },
   scoreRingPct: {
     color: "#FFFFFF",

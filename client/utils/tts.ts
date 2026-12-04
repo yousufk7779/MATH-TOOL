@@ -396,7 +396,12 @@ async function openVoiceApp() {
   }
 }
 
+// the quiz voice reads every question: show the same help popup at most once a minute
+const helpShownAt: Partial<Record<string, number>> = {};
 function showVoiceHelp(missing: "none" | "ur" | "en") {
+  const now = Date.now();
+  if (now - (helpShownAt[missing] || 0) < 60000) return;
+  helpShownAt[missing] = now;
   if (missing === "none") {
     Alert.alert(
       "Voice not available",

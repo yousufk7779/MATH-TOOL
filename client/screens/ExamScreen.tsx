@@ -38,6 +38,10 @@ import {
 } from "@/utils/urduFont";
 import type { QuizQuestion } from "@/utils/quiz-engine";
 import { addMistakes } from "@/utils/mistake-book";
+import { tierFor, resultSpeech } from "@/utils/result-tiers";
+import { isQuizVoiceOn, questionSpeech, sayQuiz, stopQuizVoice } from "@/utils/quiz-voice";
+import { QuizVoiceButton } from "@/components/QuizVoiceButton";
+import { ConfettiRain, CountUp, PopIn, Pulse, StarRow } from "@/components/ResultFx";
 import {
   EXAM_SIZES,
   SECONDS_PER_QUESTION,
@@ -216,6 +220,29 @@ export default function ExamScreen() {
     [questions, answers, startAt, className, subject, chapterId, chapters],
   );
 
+  // 🔊 Quiz voice: reads each question with its options (no right/wrong in an exam); reads the result
+  const readQuestion = useCallback(() => {
+    const q = questions[current];
+    if (!q) return;
+    sayQuiz(questionSpeech(current + 1, q.question, stripOptionLabels(q.options), isUrdu), isUrdu ? "ur" : "en");
+  }, [questions, current, isUrdu]);
+  useEffect(() => {
+    if (phase === "exam" && isQuizVoiceOn()) readQuestion();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase, current, questions]);
+  useEffect(() => {
+    if (phase !== "result" || !result) {
+      if (phase !== "exam") stopQuizVoice();
+      return;
+    }
+    const total = Math.max(1, questions.length);
+    const pct = Math.round((result.score / total) * 100);
+    const t = setTimeout(() => sayQuiz(resultSpeech(tierFor(pct), result.score, questions.length, false), "en"), 450);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase, result]);
+  useEffect(() => () => stopQuizVoice(), []);
+
   // timer (from the end time, so it stays right if the app was in the background)
   useEffect(() => {
     if (phase !== "exam") return;
@@ -370,6 +397,12 @@ export default function ExamScreen() {
         })}
       </View>
 
+      {/* 🔊 Quiz voice: set it before starting (the same setting as in every quiz) */}
+      <View style={styles.voiceRow}>
+        <ThemedText style={styles.voiceText}>🔊 Read questions aloud</ThemedText>
+        <QuizVoiceButton />
+      </View>
+
       <Pressable
         onPress={start}
         disabled={!supply || available === 0 || loading}
@@ -448,6 +481,7 @@ export default function ExamScreen() {
           <ThemedText style={styles.examCount}>
             {answered}/{questions.length} answered
           </ThemedText>
+          <QuizVoiceButton onTurnOn={readQuestion} />
           <Pressable onPress={askSubmit} style={styles.submitSmall}>
             <ThemedText style={styles.submitSmallText}>Submit</ThemedText>
           </Pressable>
@@ -595,15 +629,10 @@ export default function ExamScreen() {
     const pct = Math.round((result.score / Math.max(1, total)) * 100);
     const blank = answers.filter((a) => a === null).length;
     const wrong = total - result.score - blank;
-    const tone = pct >= 80 ? GREEN : pct >= 50 ? "#FFB300" : RED;
-    const verdict =
-      pct >= 90
-        ? "Outstanding! 🏆"
-        : pct >= 75
-          ? "Excellent! 🌟"
-          : pct >= 50
-            ? "Good effort! 👍"
-            : "Keep practising! 💪";
+    // same six result levels as every quiz
+    const tier = tierFor(pct);
+    const tone = tier.color;
+    const perfect = pct === 100 && total > 0;
     // chapter-wise report
     const byChapter: Record<string, { right: number; total: number }> = {};
     questions.forEach((q, i) => {
@@ -617,20 +646,35 @@ export default function ExamScreen() {
       .filter(({ q, i }) => answers[i] !== correctIndex(q));
 
     return (
+      <View style={{ flex: 1 }}>
       <ScrollView
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
+        <PopIn>
         <LinearGradient
-          colors={[tone, EXAM[1]] as any}
+          colors={(perfect ? ["#FFF59D", "#FFD700", "#FF8F00"] : [tier.color, tier.color2]) as any}
           start={{ x: 0, y: 0 }}
           end={{ x: 1, y: 1 }}
           style={styles.resFrame}
         >
           <View style={styles.resCard}>
-            <ThemedText style={[styles.resTitle, { color: tone }]}>
-              {verdict}
+            <View pointerEvents="none" style={[styles.resHalo, { backgroundColor: tone + "1F" }]} />
+            {perfect && (
+              <View style={styles.perfectBanner}>
+                <ThemedText style={styles.perfectBannerText}>🎊 Congratulations! 🎊</ThemedText>
+              </View>
+            )}
+            <Pulse strong={perfect}>
+              <View style={[styles.resBadge, { borderColor: tone, backgroundColor: tone + "2E" }]}>
+                <ThemedText style={styles.resBadgeEmoji}>{tier.emoji}</ThemedText>
+              </View>
+            </Pulse>
+            <ThemedText style={[styles.resTitle, { color: tone, textShadowColor: tone + "88" }]}>
+              {tier.title}
             </ThemedText>
+            <StarRow count={tier.stars} color={tone} />
+            <ThemedText style={styles.resMessage}>{tier.message}</ThemedText>
             <ThemedText style={styles.resSub}>
               {subject}
               {chapterId === "all"
@@ -638,7 +682,7 @@ export default function ExamScreen() {
                 : ` · ${chapters.find((c) => c.id === chapterId)?.name || ""}`}
             </ThemedText>
             <View style={[styles.ring, { borderColor: tone }]}>
-              <ThemedText style={styles.ringPct}>{pct}%</ThemedText>
+              <CountUp value={pct} format={(n) => `${n}%`} style={styles.ringPct} />
               <ThemedText style={styles.ringSub}>
                 {result.score} / {total}
               </ThemedText>
@@ -676,6 +720,7 @@ export default function ExamScreen() {
             )}
           </View>
         </LinearGradient>
+        </PopIn>
 
         {Object.keys(byChapter).length > 1 && (
           <View style={styles.section}>
@@ -779,6 +824,8 @@ export default function ExamScreen() {
           </LinearGradient>
         </Pressable>
       </ScrollView>
+      {perfect && <ConfettiRain />}
+      </View>
     );
   };
 
@@ -804,6 +851,19 @@ const styles = StyleSheet.create({
     paddingBottom: Spacing["3xl"],
   },
   header: { alignItems: "center", marginBottom: Spacing.lg },
+  voiceRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    paddingVertical: 8,
+    paddingHorizontal: 14,
+    marginBottom: Spacing.md,
+    borderRadius: BorderRadius.lg,
+    borderWidth: 1,
+    borderColor: "rgba(0, 229, 255, 0.35)",
+    backgroundColor: "rgba(0, 229, 255, 0.07)",
+  },
+  voiceText: { color: "#FFFFFF", fontSize: 14.5, fontFamily: "NotoSans_700Bold" },
   title: {
     fontFamily: "NotoSans_700Bold",
     fontSize: 22,
@@ -1118,14 +1178,59 @@ const styles = StyleSheet.create({
     color: "#FFFFFF",
   },
 
-  resFrame: { borderRadius: BorderRadius.md + 2, padding: 2 },
+  resFrame: { borderRadius: BorderRadius.md + 2, padding: 2.5 },
   resCard: {
     backgroundColor: JiguuColors.surface,
     borderRadius: BorderRadius.md,
     padding: Spacing.xl,
     alignItems: "center",
+    overflow: "hidden",
   },
-  resTitle: { fontFamily: "NotoSans_700Bold", fontSize: 22, lineHeight: 30 },
+  resHalo: {
+    position: "absolute",
+    top: -150,
+    alignSelf: "center",
+    width: 340,
+    height: 340,
+    borderRadius: 170,
+  },
+  perfectBanner: {
+    backgroundColor: "rgba(255, 215, 0, 0.16)",
+    borderColor: "#FFD700",
+    borderWidth: 1.5,
+    borderRadius: BorderRadius.full,
+    paddingHorizontal: 16,
+    paddingVertical: 4,
+    marginBottom: 8,
+  },
+  perfectBannerText: { color: "#FFD700", fontSize: 15, fontFamily: "NotoSans_700Bold", textAlign: "center" },
+  resBadge: {
+    width: 84,
+    height: 84,
+    borderRadius: 42,
+    borderWidth: 2.5,
+    alignItems: "center",
+    justifyContent: "center",
+    marginBottom: Spacing.sm,
+  },
+  resBadgeEmoji: { fontSize: 42, lineHeight: 52 },
+  resTitle: {
+    fontFamily: "NotoSans_700Bold",
+    fontSize: 23,
+    lineHeight: 31,
+    textAlign: "center",
+    marginBottom: 6,
+    textShadowOffset: { width: 0, height: 0 },
+    textShadowRadius: 10,
+  },
+  resMessage: {
+    color: "#CBD5E1",
+    fontSize: 14.5,
+    lineHeight: 21,
+    textAlign: "center",
+    marginBottom: 8,
+    paddingHorizontal: 4,
+  },
   resSub: {
     fontFamily: "NotoSans_400Regular",
     fontSize: 13.5,
