@@ -14,8 +14,8 @@ import {
   setDailyClass,
 } from "@/utils/daily-challenge";
 
-// warm "fire" colours, so the card stands apart from the class buttons below it
-const FIRE = ["#FFB300", "#FF6D00", "#FF1744"];
+// fresh green-to-teal colours, so the card stands apart from the class buttons below it
+const FIRE = ["#43E97B", "#1DD3B0", "#00B4A6"];
 const CLASS_COLOURS: Record<string, string[]> = {
   "Class 10": ["#F39C12", "#D35400"],
   "Class 9": ["#00b09b", "#96c93d"],
@@ -222,7 +222,7 @@ export const DailyChallengeCard = memo(function DailyChallengeCard({
 const styles = StyleSheet.create({
   shadow: {
     borderRadius: BorderRadius.lg,
-    shadowColor: "#FF6D00",
+    shadowColor: "#1DD3B0",
     shadowOpacity: 0.55,
     shadowRadius: 12,
     shadowOffset: { width: 0, height: 4 },
@@ -280,7 +280,7 @@ const styles = StyleSheet.create({
     fontFamily: "NotoSans_400Regular",
     fontSize: 12.5,
     lineHeight: 17,
-    color: "#FFD0A8",
+    color: "#B9F6E4",
   },
   right: {
     flexDirection: "row",
@@ -309,10 +309,10 @@ const styles = StyleSheet.create({
     borderRadius: 17,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#FF6D00",
+    backgroundColor: "#00BFA5",
   },
   goDone: {
-    backgroundColor: "#43A047",
+    backgroundColor: "#2E9E4F",
   },
   overlay: {
     flex: 1,
