@@ -2310,6 +2310,8 @@ const MathWebView = memo(
 
     // Urdu pages: point the page at the bundled Nastaliq font files (loaded once, then cached)
     const isUrduPage = isUrduChapter(chapterData?.id);
+    // Maths method captions take the chapter's own theme colour (MATHS_STYLE_RULEBOOK.md).
+    const methodColour = chapterData?.id ? getChapterGradient(chapterData.id)[0] : "#FFFFFF";
     const [urduFonts, setUrduFonts] = useState<{ regular?: string; bold?: string } | null>(null);
     useEffect(() => {
       if (!isUrduPage) return;
@@ -2585,11 +2587,12 @@ const MathWebView = memo(
           html body .solution {
             color: #FFFFFF !important;
           }
-          /* Maths method captions ("By splitting the middle term:", "Taking common factor:"), amber in every
-             class (MATHS_STYLE_RULEBOOK.md). */
+          /* Maths method captions ("By splitting the middle term:", "Taking common factor:"): chapter theme
+             colour, normal weight, a little smaller than the steps (MATHS_STYLE_RULEBOOK.md). */
           html body .method {
-            color: #FFC107 !important;
-            font-weight: 600 !important;
+            color: ${methodColour} !important;
+            font-weight: 400 !important;
+            font-size: 0.88em !important;
           }
         </style>
         ${urduCss ? `<style>${urduCss}</style>` : ""}

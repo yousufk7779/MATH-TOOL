@@ -42,10 +42,10 @@ function checkTab(tab: string, html: string, out: Problem[]) {
         .map((raw) => ({ raw, text: stripTags(raw) }))
         .filter((l) => l.text);
       for (const l of lines) {
-        // question-part labels, the Solution heading and amber captions are not steps
+        // question-part labels, the Solution heading and method captions are not steps
         if (/class="subpart"|Solution:|class="method"/.test(l.raw)) continue;
         // caption not marked as method
-        if (/:\s*$/.test(l.text)) add(where, "caption not in amber .method", l.text);
+        if (/:\s*$/.test(l.text)) add(where, "caption not marked as .method", l.text);
         // two steps on one line. A list of values ("a = 1, b = 2 and c = 3") is not a chain,
         // and a trailing "= LHS"/"= RHS" is allowed.
         const segments = l.text.replace(/=\s*(LHS|RHS)\s*$/, "").split(/,\s|\sand\s|;\s/);

@@ -11,11 +11,11 @@ It applies to every question of every Maths chapter in Classes 7, 8, 9, 10, 11 a
 ```
 (i) 12x² − 7x + 1
 Solution:
-By splitting the middle term:          ← method caption (amber)
+By splitting the middle term:          ← method caption (theme colour)
 = 12x² − 4x − 3x + 1
 = (12x² − 4x) − (3x − 1)               ← grouping / sign-change step, never skipped
 = 4x(3x − 1) − 1(3x − 1)
-Taking common factor:                  ← method caption (amber)
+Taking common factor:                  ← method caption (theme colour)
 = (3x − 1)(4x − 1)
 ✓ Final Answer: (3x − 1)(4x − 1)
 ```
@@ -23,7 +23,7 @@ Taking common factor:                  ← method caption (amber)
 ## Rules
 
 1. **Restate the question part first** (`(i) 12x² − 7x + 1`), then **Solution:**.
-2. **Method caption** before the step it introduces, in amber: `<span class="method">By splitting the middle term:</span><br/>`.
+2. **Method caption** before the step it introduces, in the chapter theme colour, normal weight (not bold), slightly smaller: `<span class="method">By splitting the middle term:</span><br/>`.
    Examples: "By splitting the middle term:", "Using identity (a + b)² = a² + 2ab + b²:", "Taking common factor:",
    "Putting x = 2:", "Transposing 5 to RHS:", "By Factor Theorem:", "Using product rule:", "Dividing both sides by 3:".
    Short, one line, ends with a colon. Only where the method changes, not on every line.
@@ -48,7 +48,7 @@ Taking common factor:                  ← method caption (amber)
 | Question line | chapter theme colour |
 | "Solution:" | chapter theme colour |
 | Steps | pure white `#FFFFFF` |
-| Method caption `.method` | amber `#FFC107` |
+| Method caption `.method` | chapter theme colour, not bold, 0.88em |
 | Final Answer box | green |
 
 ## Checks before a chapter is called done
