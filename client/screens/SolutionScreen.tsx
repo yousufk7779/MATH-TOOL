@@ -2585,6 +2585,12 @@ const MathWebView = memo(
           html body .solution {
             color: #FFFFFF !important;
           }
+          /* Maths method captions ("By splitting the middle term:", "Taking common factor:"), amber in every
+             class (MATHS_STYLE_RULEBOOK.md). */
+          html body .method {
+            color: #FFC107 !important;
+            font-weight: 600 !important;
+          }
         </style>
         ${urduCss ? `<style>${urduCss}</style>` : ""}
       </head>
