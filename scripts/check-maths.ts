@@ -48,7 +48,8 @@ function checkTab(tab: string, html: string, out: Problem[]) {
         for (const l of lines) {
           if (/class="method"|class="sol-title"|class="diagram-caption"/.test(l.raw)) continue;
           if (/:\s*$/.test(l.text)) add(where, "caption not marked as .method", l.text);
-          const segments = l.text.replace(/=\s*(LHS|RHS)\s*$/, "").split(/,\s|\sand\s|\sor\s|;\s/);
+          // the "=" inside P(X = r), P(Z = r) is notation, not a step
+          const segments = l.text.replace(/\bP\([A-Z]\s*[=≤≥<>]\s*[^()]*\)/g, "P(·)").replace(/=\s*(LHS|RHS)\s*$/, "").split(/,\s|\sand\s|\sor\s|;\s/);
           if (segments.some((s) => (s.match(/=/g) || []).length >= 2)) add(where, "two steps on one line", l.text);
         }
       });
@@ -85,8 +86,8 @@ function checkTab(tab: string, html: string, out: Problem[]) {
         // caption not marked as method
         if (/:\s*$/.test(l.text)) add(where, "caption not marked as .method", l.text);
         // two steps on one line. A list of values ("a = 1, b = 2 and c = 3") is not a chain,
-        // and a trailing "= LHS"/"= RHS" is allowed.
-        const segments = l.text.replace(/=\s*(LHS|RHS)\s*$/, "").split(/,\s|\sand\s|\sor\s|;\s/);
+        // and a trailing "= LHS"/"= RHS" is allowed. The "=" inside P(X = r), P(Z = r) is notation, not a step.
+        const segments = l.text.replace(/\bP\([A-Z]\s*[=≤≥<>]\s*[^()]*\)/g, "P(·)").replace(/=\s*(LHS|RHS)\s*$/, "").split(/,\s|\sand\s|\sor\s|;\s/);
         if (segments.some((s) => (s.match(/=/g) || []).length >= 2)) add(where, "two steps on one line", l.text);
       }
     }
