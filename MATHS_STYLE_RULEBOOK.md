@@ -35,6 +35,7 @@ Taking common factor:                  ← method caption (theme colour)
 6. **Every answer ends in the green box**: `<div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">…</span></div>`.
 7. **Notebook notation**: powers raised (x², y³), never `^`; true minus `−`; stacked fractions with `.frac`; `×` not `*`.
 8. **Geometry / proofs**: Given / To prove / Proof, one statement per line, reason in brackets: `AB = DE  (Given)`.
+   Lines like "In ΔABC and ΔABD:" are method captions (`.method`). Keep every figure (svg) exactly as it is.
    End with the result in the Final Answer box (or "Hence proved").
 9. **Word problems**: "Let … = x" on its own line, then the equation, then solve one step per line, then answer with units.
 10. **Verify questions**: LHS = … on its own lines, RHS = … on its own lines, then `∴ LHS = RHS`.

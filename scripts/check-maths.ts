@@ -21,13 +21,15 @@ function checkTab(tab: string, html: string, out: Problem[]) {
   if (/\b(Note|Tip|Remember|Summary|Shortcut)\s*:/i.test(stripTags(body))) add("tab", "has a Note/Tip/Summary line", "");
 
   // Each question block
-  const qRe = /<div class="question">([\s\S]*?)<\/div>\s*<div class="solution">([\s\S]*?)<\/div>\s*(?=<div class="question">|<\/div>\s*$)/g;
+  // A figure (svg / image) may sit between the question and its solution.
+  const qRe =
+    /<div class="question">([\s\S]*?)<\/div>((?:(?!<div class="question">)[\s\S])*?)<div class="solution">([\s\S]*?)<\/div>\s*(?=<div class="question">|<\/div>\s*$)/g;
   let m: RegExpExecArray | null;
   let qCount = 0;
   while ((m = qRe.exec(body))) {
     qCount++;
     const qLabel = stripTags(m[1]).slice(0, 12);
-    const sol = m[2];
+    const sol = m[3];
     // sub-parts: split on subpart spans that start a part "(i)", "(ii)" ...
     const parts = sol.split(/(?=<span class="subpart">\s*\([ivx]+\))/);
     for (const part of parts) {
@@ -53,7 +55,9 @@ function checkTab(tab: string, html: string, out: Problem[]) {
       }
     }
   }
+  const allQ = (body.match(/<div class="question">/g) || []).length;
   if (qCount === 0) add("tab", "no questions found (layout not recognised)", "");
+  else if (qCount !== allQ) add("tab", `only ${qCount} of ${allQ} questions could be checked (layout not recognised)`, "");
 }
 
 async function main() {
