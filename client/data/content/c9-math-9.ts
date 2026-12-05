@@ -101,77 +101,183 @@ export const c9Math9: ChapterContent = {
         <svg class="ex-img" viewBox="0 0 240 190"><path fill="rgba(156,204,101,0.12)" stroke="#9CCC65" stroke-width="2.5" d="M40 165h160L120 26.44Z"/><text x="116.5" y="187" fill="#fff" font-size="13">a</text><text x="59.15" y="92.22" fill="#fff" font-size="13">a</text><text x="173.85" y="92.22" fill="#fff" font-size="13">a</text><text x="92" y="118" fill="#fff" font-size="13">SCHOOL</text><text x="97" y="137" fill="#fff" font-size="13">AHEAD</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          Sides: a, a, a<br/>
-          s = <span class='frac'><span class='num'>a + a + a</span><span class='den'>2</span></span> = <span class='frac'><span class='num'>3a</span><span class='den'>2</span></span><br/>
-          Area = √[s(s − a)(s − b)(s − c)] (Heron's formula)<br/>
-          = √[<span class='frac'><span class='num'>3a</span><span class='den'>2</span></span> × <span class='frac'><span class='num'>a</span><span class='den'>2</span></span> × <span class='frac'><span class='num'>a</span><span class='den'>2</span></span> × <span class='frac'><span class='num'>a</span><span class='den'>2</span></span>] = √[<span class='frac'><span class='num'>3a⁴</span><span class='den'>16</span></span>] = <span class='frac'><span class='num'>√3</span><span class='den'>4</span></span>a²<br/>
-          Perimeter = 180 cm, so 3a = 180 and a = 60 cm<br/>
-          Area = <span class='frac'><span class='num'>√3</span><span class='den'>4</span></span> × 60² = <span class='frac'><span class='num'>√3</span><span class='den'>4</span></span> × 3600 = 900√3 cm²<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Area = <span class='frac'><span class='num'>√3</span><span class='den'>4</span></span>a²; for perimeter 180 cm, area = 900√3 cm²</span></div>
+          Each side of the equilateral triangle = a<br/>
+          <span class="method">Using Heron's formula, Area = √[s(s − a)(s − b)(s − c)]:</span><br/>
+          s = <span class='frac'><span class='num'>a + b + c</span><span class='den'>2</span></span><br/>
+          s = <span class='frac'><span class='num'>a + a + a</span><span class='den'>2</span></span><br/>
+          s = <span class='frac'><span class='num'>3a</span><span class='den'>2</span></span><br/>
+          s − a = <span class='frac'><span class='num'>3a</span><span class='den'>2</span></span> − a<br/>
+          s − a = <span class='frac'><span class='num'>3a − 2a</span><span class='den'>2</span></span><br/>
+          s − a = <span class='frac'><span class='num'>a</span><span class='den'>2</span></span><br/>
+          s − b = <span class='frac'><span class='num'>3a</span><span class='den'>2</span></span> − a<br/>
+          s − b = <span class='frac'><span class='num'>3a − 2a</span><span class='den'>2</span></span><br/>
+          s − b = <span class='frac'><span class='num'>a</span><span class='den'>2</span></span><br/>
+          s − c = <span class='frac'><span class='num'>3a</span><span class='den'>2</span></span> − a<br/>
+          s − c = <span class='frac'><span class='num'>3a − 2a</span><span class='den'>2</span></span><br/>
+          s − c = <span class='frac'><span class='num'>a</span><span class='den'>2</span></span><br/>
+          Area = √[s(s − a)(s − b)(s − c)]<br/>
+          Area = √[<span class='frac'><span class='num'>3a</span><span class='den'>2</span></span> × <span class='frac'><span class='num'>a</span><span class='den'>2</span></span> × <span class='frac'><span class='num'>a</span><span class='den'>2</span></span> × <span class='frac'><span class='num'>a</span><span class='den'>2</span></span>]<br/>
+          Area = √[<span class='frac'><span class='num'>3a⁴</span><span class='den'>16</span></span>]<br/>
+          Area = <span class='frac'><span class='num'>√3 × √a⁴</span><span class='den'>√16</span></span><br/>
+          Area = <span class='frac'><span class='num'>√3</span><span class='den'>4</span></span>a²<br/>
+          <span class="method">When perimeter = 180 cm:</span><br/>
+          a + a + a = 180<br/>
+          3a = 180<br/>
+          a = <span class='frac'><span class='num'>180</span><span class='den'>3</span></span><br/>
+          a = 60 cm<br/>
+          <span class="method">Putting a = 60 cm:</span><br/>
+          Area = <span class='frac'><span class='num'>√3</span><span class='den'>4</span></span> × (60)²<br/>
+          Area = <span class='frac'><span class='num'>√3</span><span class='den'>4</span></span> × 3600<br/>
+          Area = 900√3 cm²<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Area = <span class='frac'><span class='num'>√3</span><span class='den'>4</span></span>a²; for perimeter 180 cm, Area = 900√3 cm²</span></div><br/>
         </div>
 
-        <div class="question">2. Triangular side walls of a flyover have sides 122m, 22m and 120m. Rent is Rs 5000 per m&sup2; per year. Company hired it for 3 months. Find total rent.</div>
+        <div class="question">2. The triangular side walls of a flyover have been used for advertisements. The sides of the walls are 122 m, 22 m and 120 m. The advertisements yield an earning of ₹5000 per m² per year. A company hired one of its walls for 3 months. How much rent did it pay?</div>
         <svg class="ex-img" viewBox="0 0 240 100"><path fill="rgba(156,204,101,0.12)" stroke="#9CCC65" stroke-width="2.5" d="M15 70h174V38.1Z"/><path fill="none" stroke="#fff" d="M182 70v-7h7"/><text x="84.5" y="92" fill="#fff" font-size="13">120 m</text><text x="80.87" y="42.33" fill="#fff" font-size="13">122 m</text><text x="195" y="59.05" fill="#fff" font-size="13">22 m</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          a = 122 m, b = 22 m, c = 120 m<br/>
-          s = <span class='frac'><span class='num'>122 + 22 + 120</span><span class='den'>2</span></span> = 132 m<br/>
-          Area = √[132(132 − 122)(132 − 22)(132 − 120)]<br/>
-          = √[132 × 10 × 110 × 12]<br/>
-          = √[(11 × 12) × 10 × (11 × 10) × 12] = 11 × 12 × 10 = 1320 m²<br/>
-          Rent for 1 year = 1320 × 5000 = Rs 66,00,000<br/>
-          Rent for 3 months = <span class='frac'><span class='num'>3</span><span class='den'>12</span></span> × 66,00,000 = Rs 16,50,000<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Total rent = Rs 16,50,000</span></div>
+          a = 122 m, b = 22 m and c = 120 m<br/>
+          <span class="method">Using Heron's formula, Area = √[s(s − a)(s − b)(s − c)]:</span><br/>
+          s = <span class='frac'><span class='num'>a + b + c</span><span class='den'>2</span></span><br/>
+          s = <span class='frac'><span class='num'>122 + 22 + 120</span><span class='den'>2</span></span><br/>
+          s = <span class='frac'><span class='num'>264</span><span class='den'>2</span></span><br/>
+          s = 132 m<br/>
+          s − a = 132 − 122<br/>
+          s − a = 10 m<br/>
+          s − b = 132 − 22<br/>
+          s − b = 110 m<br/>
+          s − c = 132 − 120<br/>
+          s − c = 12 m<br/>
+          Area = √[132 × 10 × 110 × 12]<br/>
+          Area = √[(11 × 12) × 10 × (11 × 10) × 12]<br/>
+          Area = √[11 × 11 × 12 × 12 × 10 × 10]<br/>
+          Area = 11 × 12 × 10<br/>
+          Area = 1320 m²<br/>
+          <span class="method">Rent for 1 year:</span><br/>
+          Rent = ₹(1320 × 5000)<br/>
+          Rent = ₹66,00,000<br/>
+          <span class="method">Rent for 3 months:</span><br/>
+          Rent = <span class='frac'><span class='num'>3</span><span class='den'>12</span></span> × 66,00,000<br/>
+          Rent = <span class='frac'><span class='num'>1</span><span class='den'>4</span></span> × 66,00,000<br/>
+          Rent = ₹16,50,000<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Total rent = ₹16,50,000</span></div><br/>
         </div>
 
-        <div class="question">3. There is a slide in a park. One side wall is painted with message "KEEP THE PARK GREEN AND CLEAN". Sides are 15m, 11m and 6m. Find area.</div>
+        <div class="question">3. There is a slide in a park. One of its side walls has been painted in some colour with a message "KEEP THE PARK GREEN AND CLEAN". If the sides of the wall are 15 m, 11 m and 6 m, find the area painted in colour.</div>
         <svg class="ex-img" viewBox="0 0 240 115"><path fill="rgba(156,204,101,0.12)" stroke="#9CCC65" stroke-width="2.5" d="M22 75h195l-60.67-49.03Z"/><text x="105.5" y="97" fill="#fff" font-size="13">15 m</text><text x="67.7" y="39.52" fill="#fff" font-size="13">11 m</text><text x="188.49" y="45.38" fill="#fff" font-size="13">6 m</text><text x="22" y="110" fill="#9CCC65" font-size="10">KEEP THE PARK GREEN AND CLEAN</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          a = 15 m, b = 11 m, c = 6 m<br/>
-          s = <span class='frac'><span class='num'>15 + 11 + 6</span><span class='den'>2</span></span> = 16 m<br/>
-          Area = √[16(16 − 15)(16 − 11)(16 − 6)]<br/>
-          = √[16 × 1 × 5 × 10] = √800<br/>
-          = √(400 × 2) = 20√2 m²<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Area = 20√2 m²</span></div>
+          a = 15 m, b = 11 m and c = 6 m<br/>
+          <span class="method">Using Heron's formula, Area = √[s(s − a)(s − b)(s − c)]:</span><br/>
+          s = <span class='frac'><span class='num'>a + b + c</span><span class='den'>2</span></span><br/>
+          s = <span class='frac'><span class='num'>15 + 11 + 6</span><span class='den'>2</span></span><br/>
+          s = <span class='frac'><span class='num'>32</span><span class='den'>2</span></span><br/>
+          s = 16 m<br/>
+          s − a = 16 − 15<br/>
+          s − a = 1 m<br/>
+          s − b = 16 − 11<br/>
+          s − b = 5 m<br/>
+          s − c = 16 − 6<br/>
+          s − c = 10 m<br/>
+          Area = √[16 × 1 × 5 × 10]<br/>
+          Area = √800<br/>
+          Area = √(400 × 2)<br/>
+          Area = 20√2 m²<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Area painted in colour = 20√2 m²</span></div><br/>
         </div>
 
         <div class="question">4. Find the area of a triangle two sides of which are 18cm and 10cm and the perimeter is 42cm.</div>
         <svg class="ex-img" viewBox="0 0 240 130"><path fill="rgba(156,204,101,0.12)" stroke="#9CCC65" stroke-width="2.5" d="M38 105h162l-57-69.65Z"/><text x="101.5" y="127" fill="#fff" font-size="13">18 cm</text><text x="58.26" y="61.01" fill="#fff" font-size="13">14 cm</text><text x="174.54" y="66.95" fill="#fff" font-size="13">10 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          Third side = 42 − (18 + 10) = 14 cm<br/>
-          s = <span class='frac'><span class='num'>42</span><span class='den'>2</span></span> = 21 cm<br/>
-          Area = √[21(21 − 18)(21 − 10)(21 − 14)]<br/>
-          = √[21 × 3 × 11 × 7]<br/>
-          = √[21 × 21 × 11] = 21√11 cm²<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Area = 21√11 cm²</span></div>
+          a = 18 cm and b = 10 cm<br/>
+          Let the third side = c cm<br/>
+          a + b + c = 42<br/>
+          18 + 10 + c = 42<br/>
+          28 + c = 42<br/>
+          c = 42 − 28<br/>
+          c = 14 cm<br/>
+          <span class="method">Using Heron's formula, Area = √[s(s − a)(s − b)(s − c)]:</span><br/>
+          s = <span class='frac'><span class='num'>a + b + c</span><span class='den'>2</span></span><br/>
+          s = <span class='frac'><span class='num'>18 + 10 + 14</span><span class='den'>2</span></span><br/>
+          s = <span class='frac'><span class='num'>42</span><span class='den'>2</span></span><br/>
+          s = 21 cm<br/>
+          s − a = 21 − 18<br/>
+          s − a = 3 cm<br/>
+          s − b = 21 − 10<br/>
+          s − b = 11 cm<br/>
+          s − c = 21 − 14<br/>
+          s − c = 7 cm<br/>
+          Area = √[21 × 3 × 11 × 7]<br/>
+          Area = √[(3 × 7) × 3 × 11 × 7]<br/>
+          Area = √[3 × 3 × 7 × 7 × 11]<br/>
+          Area = 3 × 7√11<br/>
+          Area = 21√11 cm²<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Area = 21√11 cm²</span></div><br/>
         </div>
 
         <div class="question">5. Sides of a triangle are in the ratio of 12 : 17 : 25 and its perimeter is 540cm. Find its area.</div>
         <svg class="ex-img" viewBox="0 0 240 110"><path fill="rgba(156,204,101,0.12)" stroke="#9CCC65" stroke-width="2.5" d="M30 85h180L99.12 33.16Z"/><text x="99" y="107" fill="#fff" font-size="13">250 cm</text><text x="25.8" y="50.48" fill="#fff" font-size="13">120 cm</text><text x="142.83" y="52.3" fill="#fff" font-size="13">170 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          Let the sides be 12x, 17x and 25x.<br/>
-          12x + 17x + 25x = 540, so 54x = 540 and x = 10<br/>
-          Sides: 120 cm, 170 cm, 250 cm<br/>
-          s = <span class='frac'><span class='num'>540</span><span class='den'>2</span></span> = 270 cm<br/>
-          Area = √[270(270 − 120)(270 − 170)(270 − 250)]<br/>
-          = √[270 × 150 × 100 × 20]<br/>
-          = √[9000 × 9000] = 9000 cm²<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Area = 9000 cm²</span></div>
+          Let the sides be 12x cm, 17x cm and 25x cm<br/>
+          12x + 17x + 25x = 540<br/>
+          54x = 540<br/>
+          x = <span class='frac'><span class='num'>540</span><span class='den'>54</span></span><br/>
+          x = 10<br/>
+          a = 12 × 10<br/>
+          a = 120 cm<br/>
+          b = 17 × 10<br/>
+          b = 170 cm<br/>
+          c = 25 × 10<br/>
+          c = 250 cm<br/>
+          <span class="method">Using Heron's formula, Area = √[s(s − a)(s − b)(s − c)]:</span><br/>
+          s = <span class='frac'><span class='num'>a + b + c</span><span class='den'>2</span></span><br/>
+          s = <span class='frac'><span class='num'>120 + 170 + 250</span><span class='den'>2</span></span><br/>
+          s = <span class='frac'><span class='num'>540</span><span class='den'>2</span></span><br/>
+          s = 270 cm<br/>
+          s − a = 270 − 120<br/>
+          s − a = 150 cm<br/>
+          s − b = 270 − 170<br/>
+          s − b = 100 cm<br/>
+          s − c = 270 − 250<br/>
+          s − c = 20 cm<br/>
+          Area = √[270 × 150 × 100 × 20]<br/>
+          Area = √[(270 × 20) × (150 × 100)]<br/>
+          Area = √[5400 × 15000]<br/>
+          Area = √81000000<br/>
+          Area = √(9000 × 9000)<br/>
+          Area = 9000 cm²<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Area = 9000 cm²</span></div><br/>
         </div>
 
         <div class="question">6. An isosceles triangle has perimeter 30 cm and each of the equal sides is 12 cm. Find the area of the triangle.</div>
         <svg class="ex-img" viewBox="0 0 240 175"><path fill="rgba(156,204,101,0.12)" stroke="#9CCC65" stroke-width="2.5" d="M87 150h66L120 22.19Z"/><text x="106" y="172" fill="#fff" font-size="13">6 cm</text><text x="53.13" y="86.85" fill="#fff" font-size="13">12 cm</text><text x="147.99" y="87.85" fill="#fff" font-size="13">12 cm</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          Third side = 30 − (12 + 12) = 6 cm<br/>
-          s = <span class='frac'><span class='num'>30</span><span class='den'>2</span></span> = 15 cm<br/>
-          Area = √[15(15 − 12)(15 − 12)(15 − 6)]<br/>
-          = √[15 × 3 × 3 × 9]<br/>
-          = √[81 × 15] = 9√15 cm²<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Area = 9√15 cm²</span></div>
+          a = 12 cm and b = 12 cm<br/>
+          Let the third side = c cm<br/>
+          a + b + c = 30<br/>
+          12 + 12 + c = 30<br/>
+          24 + c = 30<br/>
+          c = 30 − 24<br/>
+          c = 6 cm<br/>
+          <span class="method">Using Heron's formula, Area = √[s(s − a)(s − b)(s − c)]:</span><br/>
+          s = <span class='frac'><span class='num'>a + b + c</span><span class='den'>2</span></span><br/>
+          s = <span class='frac'><span class='num'>12 + 12 + 6</span><span class='den'>2</span></span><br/>
+          s = <span class='frac'><span class='num'>30</span><span class='den'>2</span></span><br/>
+          s = 15 cm<br/>
+          s − a = 15 − 12<br/>
+          s − a = 3 cm<br/>
+          s − b = 15 − 12<br/>
+          s − b = 3 cm<br/>
+          s − c = 15 − 6<br/>
+          s − c = 9 cm<br/>
+          Area = √[15 × 3 × 3 × 9]<br/>
+          Area = √[15 × 81]<br/>
+          Area = √81 × √15<br/>
+          Area = 9√15 cm²<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Area = 9√15 cm²</span></div><br/>
         </div>
       </div>
 `,
