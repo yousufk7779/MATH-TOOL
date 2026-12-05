@@ -109,7 +109,7 @@ export const c9Math6: ChapterContent = {
           AB = AB &nbsp;(Common)<br/>
           ∴ ΔABC ≅ ΔABD &nbsp;(SAS rule)<br/>
           ∴ BC = BD &nbsp;(CPCT)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABC ≅ ΔABD and BC = BD</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABC ≅ ΔABD and BC = BD (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">2. ABCD is a quadrilateral in which AD = BC and &ang;DAB = &ang;CBA. Prove that: (i) &Delta;ABD &cong; &Delta;BAC (ii) BD = AC (iii) &ang;ABD = &ang;BAC.</div>
@@ -125,7 +125,7 @@ export const c9Math6: ChapterContent = {
           ∠DAB = ∠CBA &nbsp;(Given)<br/>
           AB = BA &nbsp;(Common)<br/>
           ∴ ΔABD ≅ ΔBAC &nbsp;(SAS rule)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABD ≅ ΔBAC</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABD ≅ ΔBAC (Hence proved)</span></div><br/>
           <br/>
           <span class="subpart">(ii) BD = AC</span><br/>
           <strong>Solution:</strong><br/>
@@ -133,7 +133,7 @@ export const c9Math6: ChapterContent = {
           <span class="method">Proof:</span><br/>
           ΔABD ≅ ΔBAC &nbsp;(Proved in (i))<br/>
           ∴ BD = AC &nbsp;(CPCT)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">BD = AC</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">BD = AC (Hence proved)</span></div><br/>
           <br/>
           <span class="subpart">(iii) ∠ABD = ∠BAC</span><br/>
           <strong>Solution:</strong><br/>
@@ -141,7 +141,7 @@ export const c9Math6: ChapterContent = {
           <span class="method">Proof:</span><br/>
           ΔABD ≅ ΔBAC &nbsp;(Proved in (i))<br/>
           ∴ ∠ABD = ∠BAC &nbsp;(CPCT)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠ABD = ∠BAC</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠ABD = ∠BAC (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">3. AD and BC are equal perpendiculars to a line segment AB. Show that CD bisects AB.</div>
@@ -159,7 +159,7 @@ export const c9Math6: ChapterContent = {
           ∴ ΔBOC ≅ ΔAOD &nbsp;(AAS rule)<br/>
           ∴ OB = OA &nbsp;(CPCT)<br/>
           ∴ CD bisects AB at O<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">CD bisects AB at O</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">CD bisects AB at O (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">4. l and m are two parallel lines intersected by another pair of parallel lines p and q. Show that &Delta;ABC &cong; &Delta;CDA.</div>
@@ -174,7 +174,7 @@ export const c9Math6: ChapterContent = {
           AC = CA &nbsp;(Common)<br/>
           ∠BCA = ∠DAC &nbsp;(Alternate angles, l ∥ m)<br/>
           ∴ ΔABC ≅ ΔCDA &nbsp;(ASA rule)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABC ≅ ΔCDA</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABC ≅ ΔCDA (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">5. Line l is the bisector of an angle &ang;A and B is any point on l. BP and BQ are perpendiculars from B to the arms of &ang;A. Show that: (i) &Delta;APB &cong; &Delta;AQB (ii) BP = BQ.</div>
@@ -190,7 +190,7 @@ export const c9Math6: ChapterContent = {
           ∠PAB = ∠QAB &nbsp;(l bisects ∠A)<br/>
           AB = AB &nbsp;(Common)<br/>
           ∴ ΔAPB ≅ ΔAQB &nbsp;(AAS rule)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔAPB ≅ ΔAQB</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔAPB ≅ ΔAQB (Hence proved)</span></div><br/>
           <br/>
           <span class="subpart">(ii) BP = BQ</span><br/>
           <strong>Solution:</strong><br/>
@@ -198,7 +198,7 @@ export const c9Math6: ChapterContent = {
           <span class="method">Proof:</span><br/>
           ΔAPB ≅ ΔAQB &nbsp;(Proved in (i))<br/>
           ∴ BP = BQ &nbsp;(CPCT)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">BP = BQ</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">BP = BQ (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">6. In Fig. 6.21, AC = AE, AB = AD and &ang;BAD = &ang;EAC. Show that BC = DE.</div>
@@ -218,7 +218,7 @@ export const c9Math6: ChapterContent = {
           AC = AE &nbsp;(Given)<br/>
           ∴ ΔABC ≅ ΔADE &nbsp;(SAS rule)<br/>
           ∴ BC = DE &nbsp;(CPCT)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">BC = DE</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">BC = DE (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">7. AB is a line segment and P is its mid-point. D and E are points on the same side of AB such that &ang;BAD = &ang;ABE and &ang;EPA = &ang;DPB. Show that: (i) &Delta;DAP &cong; &Delta;EBP (ii) AD = BE</div>
@@ -238,7 +238,7 @@ export const c9Math6: ChapterContent = {
           AP = BP &nbsp;(P is the mid-point of AB)<br/>
           ∠DPA = ∠EPB &nbsp;(Proved above)<br/>
           ∴ ΔDAP ≅ ΔEBP &nbsp;(ASA rule)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔDAP ≅ ΔEBP</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔDAP ≅ ΔEBP (Hence proved)</span></div><br/>
           <br/>
           <span class="subpart">(ii) AD = BE</span><br/>
           <strong>Solution:</strong><br/>
@@ -246,7 +246,7 @@ export const c9Math6: ChapterContent = {
           <span class="method">Proof:</span><br/>
           ΔDAP ≅ ΔEBP &nbsp;(Proved in (i))<br/>
           ∴ AD = BE &nbsp;(CPCT)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AD = BE</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AD = BE (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">8. In right triangle ABC, right angled at C, M is the mid-point of hypotenuse AB. C is joined to M and produced to a point D such that DM = CM. Point D is joined to point B. Show that: (i) &Delta;AMC &cong; &Delta;BMD (ii) &ang;DBC = 90&deg; (iii) &Delta;DBC &cong; &Delta;ACB (iv) CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> AB</div>
@@ -262,7 +262,7 @@ export const c9Math6: ChapterContent = {
           ∠AMC = ∠BMD &nbsp;(Vertically opposite angles)<br/>
           CM = DM &nbsp;(Given)<br/>
           ∴ ΔAMC ≅ ΔBMD &nbsp;(SAS rule)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔAMC ≅ ΔBMD</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔAMC ≅ ΔBMD (Hence proved)</span></div><br/>
           <br/>
           <span class="subpart">(ii) ∠DBC = 90°</span><br/>
           <strong>Solution:</strong><br/>
@@ -275,7 +275,7 @@ export const c9Math6: ChapterContent = {
           ∠DBC + 90° = 180°<br/>
           ∠DBC = 180° − 90°<br/>
           ∠DBC = 90°<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠DBC = 90°</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠DBC = 90° (Hence proved)</span></div><br/>
           <br/>
           <span class="subpart">(iii) ΔDBC ≅ ΔACB</span><br/>
           <strong>Solution:</strong><br/>
@@ -286,7 +286,7 @@ export const c9Math6: ChapterContent = {
           ∠DBC = ∠ACB &nbsp;(Each 90°)<br/>
           BC = CB &nbsp;(Common)<br/>
           ∴ ΔDBC ≅ ΔACB &nbsp;(SAS rule)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔDBC ≅ ΔACB</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔDBC ≅ ΔACB (Hence proved)</span></div><br/>
           <br/>
           <span class="subpart">(iv) CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> AB</span><br/>
           <strong>Solution:</strong><br/>
@@ -297,7 +297,7 @@ export const c9Math6: ChapterContent = {
           ∴ CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> DC &nbsp;(M is the mid-point of DC)<br/>
           <span class="method">Putting DC = AB:</span><br/>
           ∴ CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> AB<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> AB</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> AB (Hence proved)</span></div><br/>
         </div>
       </div>
 `,
@@ -354,7 +354,7 @@ export const c9Math6: ChapterContent = {
           <span class="method">In ΔOBC:</span><br/>
           ∠OCB = ∠OBC &nbsp;(Proved above)<br/>
           ∴ OB = OC &nbsp;(Sides opposite equal angles)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">OB = OC</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">OB = OC (Hence proved)</span></div><br/>
           <br/>
           <span class="subpart">(ii) AO bisects ∠A</span><br/>
           <strong>Solution:</strong><br/>
@@ -367,7 +367,7 @@ export const c9Math6: ChapterContent = {
           ∴ ΔOAB ≅ ΔOAC &nbsp;(SSS rule)<br/>
           ∴ ∠OAB = ∠OAC &nbsp;(CPCT)<br/>
           ∴ AO bisects ∠A<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AO bisects ∠A</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AO bisects ∠A (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">2. In &Delta;ABC, AD is the perpendicular bisector of BC. Show that &Delta;ABC is an isosceles triangle in which AB = AC.</div>
@@ -384,7 +384,7 @@ export const c9Math6: ChapterContent = {
           ∴ ΔABD ≅ ΔACD &nbsp;(SAS rule)<br/>
           ∴ AB = AC &nbsp;(CPCT)<br/>
           ∴ ΔABC is an isosceles triangle<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AB = AC, so ΔABC is an isosceles triangle</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AB = AC, so ΔABC is an isosceles triangle (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">3. ABC is an isosceles triangle in which altitudes BE and CF are drawn to equal sides AC and AB respectively. Show that these altitudes are equal.</div>
@@ -400,7 +400,7 @@ export const c9Math6: ChapterContent = {
           AB = AC &nbsp;(Given)<br/>
           ∴ ΔABE ≅ ΔACF &nbsp;(AAS rule)<br/>
           ∴ BE = CF &nbsp;(CPCT)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">BE = CF, so the altitudes are equal</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">BE = CF, so the altitudes are equal (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">4. ABC is a triangle in which altitudes BE and CF to sides AC and AB are equal. Show that: (i) &Delta;ABE &cong; &Delta;ACF (ii) AB = AC.</div>
@@ -416,7 +416,7 @@ export const c9Math6: ChapterContent = {
           ∠BAE = ∠CAF &nbsp;(Common angle ∠A)<br/>
           BE = CF &nbsp;(Given)<br/>
           ∴ ΔABE ≅ ΔACF &nbsp;(AAS rule)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABE ≅ ΔACF</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABE ≅ ΔACF (Hence proved)</span></div><br/>
           <br/>
           <span class="subpart">(ii) AB = AC</span><br/>
           <strong>Solution:</strong><br/>
@@ -424,7 +424,7 @@ export const c9Math6: ChapterContent = {
           <span class="method">Proof:</span><br/>
           ΔABE ≅ ΔACF &nbsp;(Proved in (i))<br/>
           ∴ AB = AC &nbsp;(CPCT)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AB = AC</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AB = AC (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">5. ABC and DBC are two isosceles triangles on the same base BC. Show that &ang;ABD = &ang;ACD.</div>
@@ -443,7 +443,7 @@ export const c9Math6: ChapterContent = {
           <span class="method">Adding (1) and (2):</span><br/>
           ∠ABC + ∠DBC = ∠ACB + ∠DCB<br/>
           ∴ ∠ABD = ∠ACD<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠ABD = ∠ACD</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠ABD = ∠ACD (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">6. &Delta;ABC is an isosceles triangle in which AB = AC. Side BA is produced to D such that AD = AB. Show that &ang;BCD is a right angle.</div>
@@ -471,7 +471,7 @@ export const c9Math6: ChapterContent = {
           2∠BCD = 180°<br/>
           ∠BCD = <span class='frac'><span class='num'>180°</span><span class='den'>2</span></span><br/>
           ∠BCD = 90°<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠BCD = 90°, so ∠BCD is a right angle</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠BCD = 90°, so ∠BCD is a right angle (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">7. ABC is a right angled triangle in which &ang;A = 90&deg; and AB = AC. Find &ang;B and &ang;C.</div>
@@ -515,7 +515,7 @@ export const c9Math6: ChapterContent = {
           ∠A = <span class='frac'><span class='num'>180°</span><span class='den'>3</span></span><br/>
           ∠A = 60°<br/>
           ∴ ∠B = 60° and ∠C = 60°<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠A = 60°, ∠B = 60° and ∠C = 60°</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠A = 60°, ∠B = 60° and ∠C = 60° (Hence proved)</span></div><br/>
         </div>
       </div>
 `,
@@ -568,7 +568,7 @@ export const c9Math6: ChapterContent = {
           BD = CD &nbsp;(Given)<br/>
           AD = AD &nbsp;(Common)<br/>
           ∴ ΔABD ≅ ΔACD &nbsp;(SSS rule)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABD ≅ ΔACD</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABD ≅ ΔACD (Hence proved)</span></div><br/>
           <br/>
           <span class="subpart">(ii) ΔABP ≅ ΔACP</span><br/>
           <strong>Solution:</strong><br/>
@@ -579,7 +579,7 @@ export const c9Math6: ChapterContent = {
           ∠BAP = ∠CAP &nbsp;(CPCT from (i))<br/>
           AP = AP &nbsp;(Common)<br/>
           ∴ ΔABP ≅ ΔACP &nbsp;(SAS rule)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABP ≅ ΔACP</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABP ≅ ΔACP (Hence proved)</span></div><br/>
           <br/>
           <span class="subpart">(iii) AP bisects ∠A as well as ∠D</span><br/>
           <strong>Solution:</strong><br/>
@@ -592,7 +592,7 @@ export const c9Math6: ChapterContent = {
           180° − ∠BDA = 180° − ∠CDA<br/>
           ∠BDP = ∠CDP &nbsp;(Linear pairs)<br/>
           ∴ AP bisects ∠D<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AP bisects ∠A and ∠D</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AP bisects ∠A and ∠D (Hence proved)</span></div><br/>
           <br/>
           <span class="subpart">(iv) AP is the perpendicular bisector of BC</span><br/>
           <strong>Solution:</strong><br/>
@@ -608,7 +608,7 @@ export const c9Math6: ChapterContent = {
           ∠BPA = 90°<br/>
           ∴ AP ⊥ BC<br/>
           ∴ AP is the perpendicular bisector of BC<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AP is the perpendicular bisector of BC</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AP is the perpendicular bisector of BC (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">2. AD is an altitude of an isosceles triangle ABC in which AB = AC. Show that: (i) AD bisects BC (ii) AD bisects &ang;A.</div>
@@ -626,7 +626,7 @@ export const c9Math6: ChapterContent = {
           ∴ ΔABD ≅ ΔACD &nbsp;(RHS rule)<br/>
           ∴ BD = CD &nbsp;(CPCT)<br/>
           ∴ AD bisects BC<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AD bisects BC</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AD bisects BC (Hence proved)</span></div><br/>
           <br/>
           <span class="subpart">(ii) AD bisects ∠A</span><br/>
           <strong>Solution:</strong><br/>
@@ -635,7 +635,7 @@ export const c9Math6: ChapterContent = {
           ΔABD ≅ ΔACD &nbsp;(Proved in (i))<br/>
           ∴ ∠BAD = ∠CAD &nbsp;(CPCT)<br/>
           ∴ AD bisects ∠A<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AD bisects ∠A</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AD bisects ∠A (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">3. Two sides AB and BC and median AM of one triangle ABC are respectively equal to sides PQ and QR and median PN of &Delta;PQR. Show that: (i) &Delta;ABM &cong; &Delta;PQN (ii) &Delta;ABC &cong; &Delta;PQR.</div>
@@ -655,7 +655,7 @@ export const c9Math6: ChapterContent = {
           BM = QN &nbsp;(Proved above)<br/>
           AM = PN &nbsp;(Given)<br/>
           ∴ ΔABM ≅ ΔPQN &nbsp;(SSS rule)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABM ≅ ΔPQN</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABM ≅ ΔPQN (Hence proved)</span></div><br/>
           <br/>
           <span class="subpart">(ii) ΔABC ≅ ΔPQR</span><br/>
           <strong>Solution:</strong><br/>
@@ -666,7 +666,7 @@ export const c9Math6: ChapterContent = {
           ∠B = ∠Q &nbsp;(CPCT from (i))<br/>
           BC = QR &nbsp;(Given)<br/>
           ∴ ΔABC ≅ ΔPQR &nbsp;(SAS rule)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABC ≅ ΔPQR</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABC ≅ ΔPQR (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">4. BE and CF are two equal altitudes of a triangle ABC. Using RHS congruence rule, prove that the triangle ABC is isosceles.</div>
@@ -686,7 +686,7 @@ export const c9Math6: ChapterContent = {
           ∠B = ∠C &nbsp;(Proved above)<br/>
           ∴ AB = AC &nbsp;(Sides opposite equal angles)<br/>
           ∴ ΔABC is isosceles<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AB = AC, so ΔABC is isosceles</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AB = AC, so ΔABC is isosceles (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">5. ABC is an isosceles triangle with AB = AC. Draw AP &perp; BC to show that &ang;B = &ang;C.</div>
@@ -702,7 +702,7 @@ export const c9Math6: ChapterContent = {
           AP = AP &nbsp;(Common)<br/>
           ∴ ΔAPB ≅ ΔAPC &nbsp;(RHS rule)<br/>
           ∴ ∠B = ∠C &nbsp;(CPCT)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠B = ∠C</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠B = ∠C (Hence proved)</span></div><br/>
         </div>
       </div>
 `,
