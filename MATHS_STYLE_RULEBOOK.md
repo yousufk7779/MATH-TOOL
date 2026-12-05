@@ -42,6 +42,24 @@ Taking common factor:                  ← method caption (theme colour)
 11. Maths has **no voice** anywhere.
 12. Do not change the question text, numbering, tabs, MCQs or the Overview unless asked.
 
+## Card layout (Classes 10–12 chapter files `math-ch*.ts`, `c11-math-*.ts`, `c12-math-*.ts`)
+
+Keep the existing card structure; only the lines inside `sol-step` change:
+
+```html
+<div class="sol-box">
+  <div class="sol-title">💡 Solution:</div>
+  <div class="sol-step">
+    <div><span class="method">By splitting the middle term:</span></div>
+    <div>= 12x² − 4x − 3x + 1</div>
+    <div>= (12x² − 4x) − (3x − 1)</div>
+  </div>
+  <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">…</span></div>
+</div>
+```
+
+One `<div>` per step. Powers may be `<sup>`. Every sol-box ends with an ans-box. Examples and Theorems tabs follow the same rules as the exercises.
+
 ## Colours (fixed, every class)
 
 | Part | Colour |
