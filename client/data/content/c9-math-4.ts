@@ -213,28 +213,26 @@ export const c9Math4: ChapterContent = {
         <div class="question">1. How will you describe the position of a table lamp on your study table to another person?</div>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          Take the table top as a plane.<br/>
           Take two perpendicular edges of the table as the two axes.<br/>
           Distance of the lamp from the first edge = x cm<br/>
           Distance of the lamp from the second edge = y cm<br/>
-          Example: 15 cm from one edge and 25 cm from the other ⇒ position (15, 25)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">The position of the lamp is (x, y).</span></div>
+          Position of the lamp = (x, y)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Position of the lamp = (x, y)</span></div><br/>
         </div>
         
-        <div class="question">2. (Street Plan) : A city has two main roads which cross each other at the centre of the city. These two roads are along the North-South direction and East-West direction. All the other streets of the city run parallel to these roads and are 200 m apart. There are about 5 streets in each direction. Using 1cm = 200 m, draw a model of the city on your notebook. Represent the roads/streets by single lines. There are many cross-streets in your model. A particular cross-street is made by two streets, one running in the North - South direction and another in the East - West direction. Each cross street is referred to in the following manner : If the 2nd street running in the North - South direction and 5th in the East - West direction meet at some crossing, then we will call this cross-street (2, 5). Using this convention, find:</div>
+        <div class="question">2. (Street Plan) : A city has two main roads which cross each other at the centre of the city. These two roads are along the North-South direction and East-West direction. All the other streets of the city run parallel to these roads and are 200 m apart. There are about 5 streets in each direction. Using 1 cm = 200 m, draw a model of the city on your notebook. Represent the roads/streets by single lines. There are many cross-streets in your model. A particular cross-street is made by two streets, one running in the North-South direction and another in the East-West direction. Each cross street is referred to in the following manner : If the 2nd street running in the North-South direction and 5th in the East-West direction meet at some crossing, then we will call this cross-street (2, 5). Using this convention, find:</div>
         <div class="solution">
-          <span class="subpart">(i) how many cross - streets can be referred to as (4, 3).</span><br/>
+          <span class="subpart">(i) how many cross-streets can be referred to as (4, 3).</span><br/>
           <strong>Solution:</strong><br/>
-          (4, 3) means: 4th street running North–South and 3rd street running East–West.<br/>
+          (4, 3) = 4th North–South street and 3rd East–West street<br/>
           These two streets meet at only one point.<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Only one cross-street can be referred to as (4, 3).</span></div><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Only one cross-street can be referred to as (4, 3)</span></div><br/>
           <br/>
-          <span class="subpart">(ii) how many cross - streets can be referred to as (3, 4).</span><br/>
+          <span class="subpart">(ii) how many cross-streets can be referred to as (3, 4).</span><br/>
           <strong>Solution:</strong><br/>
-          (3, 4) means: 3rd street running North–South and 4th street running East–West.<br/>
+          (3, 4) = 3rd North–South street and 4th East–West street<br/>
           These two streets meet at only one point.<br/>
-          (3, 4) and (4, 3) are different cross-streets.<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Only one cross-street can be referred to as (3, 4).</span></div>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Only one cross-street can be referred to as (3, 4)</span></div><br/>
         </div>
       </div>
 `,
@@ -292,7 +290,7 @@ export const c9Math4: ChapterContent = {
           <strong>Solution:</strong><br/>
           The x-axis and the y-axis meet at the point (0, 0).<br/>
           This point is called the origin.<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Origin</span></div>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Origin</span></div><br/>
         </div>
 
         <div class="question">2. See Fig. 4.14, and write the following:</div>
@@ -301,53 +299,63 @@ export const c9Math4: ChapterContent = {
         <div class="solution">
           <span class="subpart">(i) The coordinates of B.</span><br/>
           <strong>Solution:</strong><br/>
-          B is 5 units to the left of the y-axis ⇒ x = −5<br/>
-          B is 2 units above the x-axis ⇒ y = 2<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(−5, 2)</span></div><br/>
+          B is 5 units to the left of the y-axis.<br/>
+          x = −5<br/>
+          B is 2 units above the x-axis.<br/>
+          y = 2<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">B(−5, 2)</span></div><br/>
           <br/>
           <span class="subpart">(ii) The coordinates of C.</span><br/>
           <strong>Solution:</strong><br/>
-          C is 5 units to the right of the y-axis ⇒ x = 5<br/>
-          C is 5 units below the x-axis ⇒ y = −5<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(5, −5)</span></div><br/>
+          C is 5 units to the right of the y-axis.<br/>
+          x = 5<br/>
+          C is 5 units below the x-axis.<br/>
+          y = −5<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">C(5, −5)</span></div><br/>
           <br/>
-          <span class="subpart">(iii) The point identified by the coordinates (-3, -5).</span><br/>
+          <span class="subpart">(iii) The point identified by the coordinates (−3, −5).</span><br/>
           <strong>Solution:</strong><br/>
-          x = −3: 3 units to the left of the y-axis<br/>
-          y = −5: 5 units below the x-axis<br/>
+          x = −3 means 3 units to the left of the y-axis.<br/>
+          y = −5 means 5 units below the x-axis.<br/>
           The point at this position is E.<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">E</span></div><br/>
           <br/>
-          <span class="subpart">(iv) The point identified by the coordinates (2, -4).</span><br/>
+          <span class="subpart">(iv) The point identified by the coordinates (2, −4).</span><br/>
           <strong>Solution:</strong><br/>
-          x = 2: 2 units to the right of the y-axis<br/>
-          y = −4: 4 units below the x-axis<br/>
+          x = 2 means 2 units to the right of the y-axis.<br/>
+          y = −4 means 4 units below the x-axis.<br/>
           The point at this position is G.<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">G</span></div><br/>
           <br/>
           <span class="subpart">(v) The abscissa of the point D.</span><br/>
           <strong>Solution:</strong><br/>
           Abscissa = x-coordinate<br/>
-          D is 6 units to the right of the y-axis ⇒ x = 6<br/>
+          D is 6 units to the right of the y-axis.<br/>
+          x = 6<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">6</span></div><br/>
           <br/>
           <span class="subpart">(vi) The ordinate of the point H.</span><br/>
           <strong>Solution:</strong><br/>
           Ordinate = y-coordinate<br/>
-          H is 3 units below the x-axis ⇒ y = −3<br/>
+          H is 3 units below the x-axis.<br/>
+          y = −3<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">−3</span></div><br/>
           <br/>
           <span class="subpart">(vii) The coordinates of the point L.</span><br/>
           <strong>Solution:</strong><br/>
-          L lies on the y-axis ⇒ x = 0<br/>
-          L is 5 units above the x-axis ⇒ y = 5<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(0, 5)</span></div><br/>
+          L lies on the y-axis.<br/>
+          x = 0<br/>
+          L is 5 units above the x-axis.<br/>
+          y = 5<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">L(0, 5)</span></div><br/>
           <br/>
           <span class="subpart">(viii) The coordinates of the point M.</span><br/>
           <strong>Solution:</strong><br/>
-          M lies on the x-axis ⇒ y = 0<br/>
-          M is 3 units to the left of the y-axis ⇒ x = −3<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(−3, 0)</span></div>
+          M is 3 units to the left of the y-axis.<br/>
+          x = −3<br/>
+          M lies on the x-axis.<br/>
+          y = 0<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">M(−3, 0)</span></div><br/>
         </div>
       </div>
 `,

@@ -221,77 +221,91 @@ export const c9Math3: ChapterContent = {
         svg rect { stroke: rgba(255, 255, 255, 0.8); stroke-width: 0.5px; }
       </style>
 <div class="container">
-        <div class="question">Q1. The cost of a notebook is twice the cost of a pen. Write a linear equation in two variables to represent this statement.</div>
+        <div class="question">Q1. The cost of a notebook is twice the cost of a pen. Write a linear equation in two variables to represent this statement. (Take the cost of a notebook to be ₹x and that of a pen to be ₹y.)</div>
         <div class="solution">
           <strong>Solution:</strong><br/>
           Let the cost of a notebook = ₹x<br/>
           Let the cost of a pen = ₹y<br/>
-          According to the question:<br/>
+          <span class="method">According to the question:</span><br/>
           x = 2y<br/>
+          <span class="method">Transposing 2y to LHS:</span><br/>
           x − 2y = 0<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">x − 2y = 0</span></div>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">x − 2y = 0</span></div><br/>
         </div>
 
         <div class="question">Q2. Express the following linear equations in the form ax + by + c = 0 and indicate the values of a, b and c in each case:</div>
         <div class="solution">
-          <span class="subpart">(i) 2x + 3y = 9.355... :</span><br/>
+          <span class="subpart">(i) 2x + 3y = 9.3<span style="text-decoration: overline;">5</span></span><br/>
           <strong>Solution:</strong><br/>
-          2x + 3y = 9.355...<br/>
-          2x + 3y − 9.355... = 0<br/>
-          Comparing with ax + by + c = 0:<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">a = 2, b = 3, c = −9.355...</span></div><br/>
+          2x + 3y = 9.3<span style="text-decoration: overline;">5</span><br/>
+          <span class="method">Transposing 9.3<span style="text-decoration: overline;">5</span> to LHS:</span><br/>
+          2x + 3y − 9.3<span style="text-decoration: overline;">5</span> = 0<br/>
+          <span class="method">Comparing with ax + by + c = 0:</span><br/>
+          a = 2, b = 3, c = −9.3<span style="text-decoration: overline;">5</span><br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">2x + 3y − 9.3<span style="text-decoration: overline;">5</span> = 0; a = 2, b = 3, c = −9.3<span style="text-decoration: overline;">5</span></span></div><br/>
           <br/>
-          <span class="subpart">(ii) x - y/5 - 10 = 0 :</span><br/>
+          <span class="subpart">(ii) x − <span class='frac'><span class='num'>y</span><span class='den'>5</span></span> − 10 = 0</span><br/>
           <strong>Solution:</strong><br/>
           x − <span class='frac'><span class='num'>y</span><span class='den'>5</span></span> − 10 = 0<br/>
           x − <span class='frac'><span class='num'>1</span><span class='den'>5</span></span>y − 10 = 0<br/>
-          Comparing with ax + by + c = 0:<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">a = 1, b = −<span class='frac'><span class='num'>1</span><span class='den'>5</span></span>, c = −10</span></div><br/>
+          <span class="method">Comparing with ax + by + c = 0:</span><br/>
+          a = 1, b = −<span class='frac'><span class='num'>1</span><span class='den'>5</span></span>, c = −10<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">x − <span class='frac'><span class='num'>1</span><span class='den'>5</span></span>y − 10 = 0; a = 1, b = −<span class='frac'><span class='num'>1</span><span class='den'>5</span></span>, c = −10</span></div><br/>
           <br/>
-          <span class="subpart">(iii) -2x + 3y = 6 :</span><br/>
+          <span class="subpart">(iii) −2x + 3y = 6</span><br/>
           <strong>Solution:</strong><br/>
           −2x + 3y = 6<br/>
+          <span class="method">Transposing 6 to LHS:</span><br/>
           −2x + 3y − 6 = 0<br/>
-          Comparing with ax + by + c = 0:<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">a = −2, b = 3, c = −6</span></div><br/>
+          <span class="method">Comparing with ax + by + c = 0:</span><br/>
+          a = −2, b = 3, c = −6<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">−2x + 3y − 6 = 0; a = −2, b = 3, c = −6</span></div><br/>
           <br/>
-          <span class="subpart">(iv) x = 3y :</span><br/>
+          <span class="subpart">(iv) x = 3y</span><br/>
           <strong>Solution:</strong><br/>
           x = 3y<br/>
+          <span class="method">Transposing 3y to LHS:</span><br/>
           x − 3y = 0<br/>
           x − 3y + 0 = 0<br/>
-          Comparing with ax + by + c = 0:<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">a = 1, b = −3, c = 0</span></div><br/>
+          <span class="method">Comparing with ax + by + c = 0:</span><br/>
+          a = 1, b = −3, c = 0<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">x − 3y + 0 = 0; a = 1, b = −3, c = 0</span></div><br/>
           <br/>
-          <span class="subpart">(v) 2x = -5y :</span><br/>
+          <span class="subpart">(v) 2x = −5y</span><br/>
           <strong>Solution:</strong><br/>
           2x = −5y<br/>
+          <span class="method">Transposing −5y to LHS:</span><br/>
           2x + 5y = 0<br/>
           2x + 5y + 0 = 0<br/>
-          Comparing with ax + by + c = 0:<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">a = 2, b = 5, c = 0</span></div><br/>
+          <span class="method">Comparing with ax + by + c = 0:</span><br/>
+          a = 2, b = 5, c = 0<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">2x + 5y + 0 = 0; a = 2, b = 5, c = 0</span></div><br/>
           <br/>
-          <span class="subpart">(vi) 3x + 2 = 0 :</span><br/>
+          <span class="subpart">(vi) 3x + 2 = 0</span><br/>
           <strong>Solution:</strong><br/>
           3x + 2 = 0<br/>
           3x + 0y + 2 = 0<br/>
-          Comparing with ax + by + c = 0:<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">a = 3, b = 0, c = 2</span></div><br/>
+          <span class="method">Comparing with ax + by + c = 0:</span><br/>
+          a = 3, b = 0, c = 2<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">3x + 0y + 2 = 0; a = 3, b = 0, c = 2</span></div><br/>
           <br/>
-          <span class="subpart">(vii) y - 2 = 0 :</span><br/>
+          <span class="subpart">(vii) y − 2 = 0</span><br/>
           <strong>Solution:</strong><br/>
           y − 2 = 0<br/>
           0x + 1y − 2 = 0<br/>
-          Comparing with ax + by + c = 0:<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">a = 0, b = 1, c = −2</span></div><br/>
+          <span class="method">Comparing with ax + by + c = 0:</span><br/>
+          a = 0, b = 1, c = −2<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">0x + 1y − 2 = 0; a = 0, b = 1, c = −2</span></div><br/>
           <br/>
-          <span class="subpart">(viii) 5 = 2x :</span><br/>
+          <span class="subpart">(viii) 5 = 2x</span><br/>
           <strong>Solution:</strong><br/>
           5 = 2x<br/>
+          <span class="method">Transposing 2x to LHS:</span><br/>
           5 − 2x = 0<br/>
           −2x + 0y + 5 = 0<br/>
-          Comparing with ax + by + c = 0:<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">a = −2, b = 0, c = 5 (or a = 2, b = 0, c = −5)</span></div>
+          <span class="method">Comparing with ax + by + c = 0:</span><br/>
+          a = −2, b = 0, c = 5<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">−2x + 0y + 5 = 0; a = −2, b = 0, c = 5</span></div><br/>
         </div>
       </div>
 `,
@@ -331,107 +345,158 @@ export const c9Math3: ChapterContent = {
         svg rect { stroke: rgba(255, 255, 255, 0.8); stroke-width: 0.5px; }
       </style>
 <div class="container">
-        <div class="question">Q1. Which one of the following options is true, and why?<br/> y = 3x + 5 has:</div>
+        <div class="question">Q1. Which one of the following options is true, and why?<br/> y = 3x + 5 has (i) a unique solution, (ii) only two solutions, (iii) infinitely many solutions</div>
         <div class="solution">
           <strong>Solution:</strong><br/>
           y = 3x + 5<br/>
-          Putting x = 0: y = 3(0) + 5 = 5<br/>
-          Putting x = 1: y = 3(1) + 5 = 8<br/>
-          Putting x = 2: y = 3(2) + 5 = 11<br/>
-          <span class="subpart">Reason:</span> Every value of x gives a value of y.<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(iii) Infinitely many solutions</span></div>
+          <span class="method">Putting x = 0:</span><br/>
+          y = 3(0) + 5<br/>
+          = 0 + 5<br/>
+          = 5<br/>
+          <span class="method">Putting x = 1:</span><br/>
+          y = 3(1) + 5<br/>
+          = 3 + 5<br/>
+          = 8<br/>
+          <span class="method">Putting x = 2:</span><br/>
+          y = 3(2) + 5<br/>
+          = 6 + 5<br/>
+          = 11<br/>
+          For every value of x, we get a value of y.<br/>
+          So, y = 3x + 5 has infinitely many solutions.<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(iii) infinitely many solutions</span></div><br/>
         </div>
 
         <div class="question">Q2. Write four solutions for each of the following equations:</div>
         <div class="solution">
-          <span class="subpart">(i) 2x + y = 7 :</span><br/>
+          <span class="subpart">(i) 2x + y = 7</span><br/>
           <strong>Solution:</strong><br/>
           2x + y = 7<br/>
+          <span class="method">Transposing 2x to RHS:</span><br/>
           y = 7 − 2x<br/>
-          Putting x = 0: y = 7 − 2(0) = 7<br/>
-          Putting x = 1: y = 7 − 2(1) = 5<br/>
-          Putting x = 2: y = 7 − 2(2) = 3<br/>
-          Putting x = 3: y = 7 − 2(3) = 1<br/>
+          <span class="method">Putting x = 0:</span><br/>
+          y = 7 − 2(0)<br/>
+          = 7 − 0<br/>
+          = 7<br/>
+          <span class="method">Putting x = 1:</span><br/>
+          y = 7 − 2(1)<br/>
+          = 7 − 2<br/>
+          = 5<br/>
+          <span class="method">Putting x = 2:</span><br/>
+          y = 7 − 2(2)<br/>
+          = 7 − 4<br/>
+          = 3<br/>
+          <span class="method">Putting x = 3:</span><br/>
+          y = 7 − 2(3)<br/>
+          = 7 − 6<br/>
+          = 1<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(0, 7), (1, 5), (2, 3), (3, 1)</span></div><br/>
           <br/>
-          <span class="subpart">(ii) πx + y = 9 :</span><br/>
+          <span class="subpart">(ii) πx + y = 9</span><br/>
           <strong>Solution:</strong><br/>
           πx + y = 9<br/>
+          <span class="method">Transposing πx to RHS:</span><br/>
           y = 9 − πx<br/>
-          Putting x = 0: y = 9 − π(0) = 9<br/>
-          Putting x = 1: y = 9 − π(1) = 9 − π<br/>
-          Putting y = 0: πx = 9 ⇒ x = <span class='frac'><span class='num'>9</span><span class='den'>π</span></span><br/>
-          Putting x = −1: y = 9 − π(−1) = 9 + π<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(0, 9), (1, 9 − π), (<span class='frac'><span class='num'>9</span><span class='den'>π</span></span>, 0), (−1, 9 + π)</span></div><br/>
+          <span class="method">Putting x = 0:</span><br/>
+          y = 9 − π(0)<br/>
+          = 9 − 0<br/>
+          = 9<br/>
+          <span class="method">Putting x = 1:</span><br/>
+          y = 9 − π(1)<br/>
+          = 9 − π<br/>
+          <span class="method">Putting x = 2:</span><br/>
+          y = 9 − π(2)<br/>
+          = 9 − 2π<br/>
+          <span class="method">Putting x = −1:</span><br/>
+          y = 9 − π(−1)<br/>
+          = 9 + π<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(0, 9), (1, 9 − π), (2, 9 − 2π), (−1, 9 + π)</span></div><br/>
           <br/>
-          <span class="subpart">(iii) x = 4y :</span><br/>
+          <span class="subpart">(iii) x = 4y</span><br/>
           <strong>Solution:</strong><br/>
           x = 4y<br/>
-          Putting y = 0: x = 4(0) = 0<br/>
-          Putting y = 1: x = 4(1) = 4<br/>
-          Putting y = 2: x = 4(2) = 8<br/>
-          Putting y = 3: x = 4(3) = 12<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(0, 0), (4, 1), (8, 2), (12, 3)</span></div>
+          <span class="method">Putting y = 0:</span><br/>
+          x = 4(0)<br/>
+          = 0<br/>
+          <span class="method">Putting y = 1:</span><br/>
+          x = 4(1)<br/>
+          = 4<br/>
+          <span class="method">Putting y = 2:</span><br/>
+          x = 4(2)<br/>
+          = 8<br/>
+          <span class="method">Putting y = 3:</span><br/>
+          x = 4(3)<br/>
+          = 12<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(0, 0), (4, 1), (8, 2), (12, 3)</span></div><br/>
         </div>
 
-        <div class="question">Q3. Check which of the following are solutions of the equation x - 2y = 4 and which are not:</div>
+        <div class="question">Q3. Check which of the following are solutions of the equation x − 2y = 4 and which are not:</div>
         <div class="solution">
-          <span class="subpart">(i) (0, 2) :</span><br/>
+          <span class="subpart">(i) (0, 2)</span><br/>
           <strong>Solution:</strong><br/>
-          Putting x = 0, y = 2 in x − 2y = 4:<br/>
-          LHS = 0 − 2(2)<br/>
+          <span class="method">Putting x = 0, y = 2 in x − 2y = 4:</span><br/>
+          LHS = x − 2y<br/>
+          = 0 − 2(2)<br/>
+          = 0 − 4<br/>
           = −4<br/>
           RHS = 4<br/>
-          LHS ≠ RHS<br/>
+          ∴ LHS ≠ RHS<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(0, 2) is not a solution</span></div><br/>
           <br/>
-          <span class="subpart">(ii) (2, 0) :</span><br/>
+          <span class="subpart">(ii) (2, 0)</span><br/>
           <strong>Solution:</strong><br/>
-          Putting x = 2, y = 0 in x − 2y = 4:<br/>
-          LHS = 2 − 2(0)<br/>
+          <span class="method">Putting x = 2, y = 0 in x − 2y = 4:</span><br/>
+          LHS = x − 2y<br/>
+          = 2 − 2(0)<br/>
+          = 2 − 0<br/>
           = 2<br/>
           RHS = 4<br/>
-          LHS ≠ RHS<br/>
+          ∴ LHS ≠ RHS<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(2, 0) is not a solution</span></div><br/>
           <br/>
-          <span class="subpart">(iii) (4, 0) :</span><br/>
+          <span class="subpart">(iii) (4, 0)</span><br/>
           <strong>Solution:</strong><br/>
-          Putting x = 4, y = 0 in x − 2y = 4:<br/>
-          LHS = 4 − 2(0)<br/>
+          <span class="method">Putting x = 4, y = 0 in x − 2y = 4:</span><br/>
+          LHS = x − 2y<br/>
+          = 4 − 2(0)<br/>
+          = 4 − 0<br/>
           = 4<br/>
           RHS = 4<br/>
-          LHS = RHS<br/>
+          ∴ LHS = RHS<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(4, 0) is a solution</span></div><br/>
           <br/>
-          <span class="subpart">(iv) (√2, 4√2) :</span><br/>
+          <span class="subpart">(iv) (√2, 4√2)</span><br/>
           <strong>Solution:</strong><br/>
-          Putting x = √2, y = 4√2 in x − 2y = 4:<br/>
-          LHS = √2 − 2(4√2)<br/>
+          <span class="method">Putting x = √2, y = 4√2 in x − 2y = 4:</span><br/>
+          LHS = x − 2y<br/>
+          = √2 − 2(4√2)<br/>
           = √2 − 8√2<br/>
           = −7√2<br/>
           RHS = 4<br/>
-          LHS ≠ RHS<br/>
+          ∴ LHS ≠ RHS<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(√2, 4√2) is not a solution</span></div><br/>
           <br/>
-          <span class="subpart">(v) (1, 1) :</span><br/>
+          <span class="subpart">(v) (1, 1)</span><br/>
           <strong>Solution:</strong><br/>
-          Putting x = 1, y = 1 in x − 2y = 4:<br/>
-          LHS = 1 − 2(1)<br/>
+          <span class="method">Putting x = 1, y = 1 in x − 2y = 4:</span><br/>
+          LHS = x − 2y<br/>
+          = 1 − 2(1)<br/>
+          = 1 − 2<br/>
           = −1<br/>
           RHS = 4<br/>
-          LHS ≠ RHS<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(1, 1) is not a solution</span></div>
+          ∴ LHS ≠ RHS<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(1, 1) is not a solution</span></div><br/>
         </div>
 
         <div class="question">Q4. Find the value of k, if x = 2, y = 1 is a solution of the equation 2x + 3y = k.</div>
         <div class="solution">
           <strong>Solution:</strong><br/>
           2x + 3y = k<br/>
-          Putting x = 2, y = 1:<br/>
+          <span class="method">Putting x = 2, y = 1:</span><br/>
           2(2) + 3(1) = k<br/>
           4 + 3 = k<br/>
+          7 = k<br/>
           k = 7<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">k = 7</span></div>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">k = 7</span></div><br/>
         </div>
       </div>
 `,
