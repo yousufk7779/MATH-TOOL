@@ -215,6 +215,7 @@ export const c9Math7: ChapterContent = {
           ∠ABD + ∠ADB + ∠BAD = 180° &nbsp;(Angle sum property)<br/>
           ∠ABD + ∠ABD + 90° = 180°<br/>
           2∠ABD + 90° = 180°<br/>
+          <span class="method">Transposing 90° to RHS:</span><br/>
           2∠ABD = 180° − 90°<br/>
           2∠ABD = 90°<br/>
           ∠ABD = <span class='frac'><span class='num'>90°</span><span class='den'>2</span></span><br/>
@@ -332,7 +333,9 @@ export const c9Math7: ChapterContent = {
           ∠ABC + ∠CBE = 180° &nbsp;(Linear pair) ...(3)<br/>
           <span class="method">From (2) and (3):</span><br/>
           ∠A + ∠CEB = ∠ABC + ∠CBE<br/>
-          <span class="method">Using (1):</span><br/>
+          <span class="method">Putting ∠CEB = ∠CBE from (1):</span><br/>
+          ∠A + ∠CBE = ∠ABC + ∠CBE<br/>
+          <span class="method">Subtracting ∠CBE from both sides:</span><br/>
           ∠A = ∠ABC<br/>
           ∴ ∠A = ∠B<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠A = ∠B (Hence proved)</span></div><br/>
@@ -345,7 +348,9 @@ export const c9Math7: ChapterContent = {
           ∠B + ∠C = 180° &nbsp;(Co-interior angles, AB ∥ DC) ...(5)<br/>
           <span class="method">From (4) and (5):</span><br/>
           ∠A + ∠D = ∠B + ∠C<br/>
-          <span class="method">Using ∠A = ∠B from (i):</span><br/>
+          <span class="method">Putting ∠A = ∠B from (i):</span><br/>
+          ∠B + ∠D = ∠B + ∠C<br/>
+          <span class="method">Subtracting ∠B from both sides:</span><br/>
           ∠D = ∠C<br/>
           ∴ ∠C = ∠D<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠C = ∠D (Hence proved)</span></div><br/>
@@ -531,6 +536,7 @@ export const c9Math7: ChapterContent = {
           <span class="method">Proof:</span><br/>
           Let AF meet BD at P and EC meet BD at Q.<br/>
           AB = DC &nbsp;(Opposite sides of a parallelogram)<br/>
+          <span class="method">Dividing both sides by 2:</span><br/>
           <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>AB = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>DC<br/>
           AE = FC &nbsp;(E and F are mid-points)<br/>
           AE ∥ FC &nbsp;(AB ∥ DC)<br/>

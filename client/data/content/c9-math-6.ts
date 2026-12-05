@@ -467,6 +467,7 @@ export const c9Math6: ChapterContent = {
           ∠DBC + ∠BCD + ∠BDC = 180°<br/>
           ∠ABC + ∠BCD + ∠ADC = 180° &nbsp;(A lies on BD)<br/>
           ∠ACB + ∠BCD + ∠ACD = 180° &nbsp;(Using (1) and (2))<br/>
+          (∠ACB + ∠ACD) + ∠BCD = 180°<br/>
           ∠BCD + ∠BCD = 180° &nbsp;(Using (3))<br/>
           2∠BCD = 180°<br/>
           ∠BCD = <span class='frac'><span class='num'>180°</span><span class='den'>2</span></span><br/>

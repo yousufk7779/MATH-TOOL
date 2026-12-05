@@ -188,14 +188,18 @@ export const c9Math8: ChapterContent = {
           <span class="method">In right ΔO′MP:</span><br/>
           PM² = O′P² − O′M²<br/>
           PM² = 3² − (4 − x)²<br/>
+          <span class="method">Using (a − b)² = a² − 2ab + b²:</span><br/>
           PM² = 9 − (16 − 8x + x²)<br/>
           PM² = 9 − 16 + 8x − x²<br/>
           PM² = −7 + 8x − x²  ...(2)<br/>
           <span class="method">From (1) and (2):</span><br/>
           25 − x² = −7 + 8x − x²<br/>
+          <span class="method">Adding x² to both sides:</span><br/>
           25 = −7 + 8x<br/>
+          <span class="method">Transposing −7 to LHS:</span><br/>
           25 + 7 = 8x<br/>
           32 = 8x<br/>
+          x = <span class='frac'><span class='num'>32</span><span class='den'>8</span></span><br/>
           x = 4<br/>
           <span class="method">Putting x = 4 in (1):</span><br/>
           PM² = 25 − (4)²<br/>
@@ -289,14 +293,18 @@ export const c9Math8: ChapterContent = {
           <span class="method">In right ΔSPR:</span><br/>
           RP² = RS² − PS²<br/>
           RP² = 6² − (5 − x)²<br/>
+          <span class="method">Using (a − b)² = a² − 2ab + b²:</span><br/>
           RP² = 36 − (25 − 10x + x²)<br/>
           RP² = 36 − 25 + 10x − x²<br/>
           RP² = 11 + 10x − x²  ...(2)<br/>
           <span class="method">From (1) and (2):</span><br/>
           25 − x² = 11 + 10x − x²<br/>
+          <span class="method">Adding x² to both sides:</span><br/>
           25 = 11 + 10x<br/>
+          <span class="method">Transposing 11 to LHS:</span><br/>
           25 − 11 = 10x<br/>
           14 = 10x<br/>
+          x = <span class='frac'><span class='num'>14</span><span class='den'>10</span></span><br/>
           x = 1.4<br/>
           <span class="method">Putting x = 1.4 in (1):</span><br/>
           RP² = 25 − (1.4)²<br/>
@@ -320,9 +328,9 @@ export const c9Math8: ChapterContent = {
           ∴ ΔASD is equilateral<br/>
           Let each side = a m<br/>
           Construction: Draw AP ⊥ SD.<br/>
-          AP is a median and O lies on AP  (In an equilateral triangle, the altitude is the median and passes through the centre)<br/>
+          AP is a median and O lies on AP  (ΔASD is equilateral)<br/>
           SP = <span class='frac'><span class='num'>a</span><span class='den'>2</span></span> m  (P is the mid-point of SD)<br/>
-          O is the centroid of ΔASD  (In an equilateral triangle, the circumcentre is the centroid)<br/>
+          O is the centroid of ΔASD  (ΔASD is equilateral)<br/>
           OA : OP = 2 : 1  (Centroid divides the median in the ratio 2 : 1)<br/>
           OP = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> × OA<br/>
           OP = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> × 20<br/>
@@ -334,6 +342,7 @@ export const c9Math8: ChapterContent = {
           AS² = AP² + SP²  (Pythagoras theorem)<br/>
           a² = 30² + (<span class='frac'><span class='num'>a</span><span class='den'>2</span></span>)²<br/>
           a² = 900 + <span class='frac'><span class='num'>a²</span><span class='den'>4</span></span><br/>
+          <span class="method">Transposing <span class='frac'><span class='num'>a²</span><span class='den'>4</span></span> to LHS:</span><br/>
           a² − <span class='frac'><span class='num'>a²</span><span class='den'>4</span></span> = 900<br/>
           <span class='frac'><span class='num'>4a² − a²</span><span class='den'>4</span></span> = 900<br/>
           <span class='frac'><span class='num'>3a²</span><span class='den'>4</span></span> = 900<br/>
@@ -389,7 +398,7 @@ export const c9Math8: ChapterContent = {
           ∠AOC = ∠AOB + ∠BOC<br/>
           ∠AOC = 60° + 30°<br/>
           ∠AOC = 90°<br/>
-          ∠ADC = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>∠AOC  (Angle subtended by an arc at the centre is double the angle at any point on the remaining part of the circle)<br/>
+          ∠ADC = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>∠AOC  (Angle at the centre is double the angle at the circle)<br/>
           ∠ADC = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> × 90°<br/>
           ∠ADC = 45°<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠ADC = 45°</span></div><br/>
@@ -433,8 +442,10 @@ export const c9Math8: ChapterContent = {
           ∠OPR + ∠ORP + ∠POR = 180°  (Angle sum property)<br/>
           ∠OPR + ∠OPR + 160° = 180°<br/>
           2∠OPR + 160° = 180°<br/>
+          <span class="method">Transposing 160° to RHS:</span><br/>
           2∠OPR = 180° − 160°<br/>
           2∠OPR = 20°<br/>
+          ∠OPR = <span class='frac'><span class='num'>20°</span><span class='den'>2</span></span><br/>
           ∠OPR = 10°<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠OPR = 10°</span></div><br/>
         </div>
@@ -585,8 +596,9 @@ export const c9Math8: ChapterContent = {
           <span class="method">Putting (1) in (2):</span><br/>
           ∠A + ∠A = 180°<br/>
           2∠A = 180°<br/>
+          ∠A = <span class='frac'><span class='num'>180°</span><span class='den'>2</span></span><br/>
           ∠A = 90°<br/>
-          ∴ ABCD is a rectangle  (A parallelogram with one angle 90° is a rectangle)<br/>
+          ∴ ABCD is a rectangle  (Parallelogram with one angle 90°)<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ABCD is a rectangle (Hence proved)</span></div><br/>
         </div>
       </div>

@@ -258,6 +258,7 @@ export const c9Math2: ChapterContent = {
           <br/>
           <span class="subpart">(iii) 3√t + t√2</span><br/>
           <strong>Solution:</strong><br/>
+          3√t = 3t<sup>½</sup><br/>
           Power of t in 3√t is ½.<br/>
           ½ is not a whole number.<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Not a polynomial</span></div><br/>
@@ -557,11 +558,13 @@ export const c9Math2: ChapterContent = {
           <strong>Solution:</strong><br/>
           <span class="method">Putting x = −<span class='frac'><span class='num'>1</span><span class='den'>√3</span></span>:</span><br/>
           p(−<span class='frac'><span class='num'>1</span><span class='den'>√3</span></span>) = 3(−<span class='frac'><span class='num'>1</span><span class='den'>√3</span></span>)² − 1<br/>
+          = 3 × <span class='frac'><span class='num'>(−1)²</span><span class='den'>(√3)²</span></span> − 1<br/>
           = 3 × <span class='frac'><span class='num'>1</span><span class='den'>3</span></span> − 1<br/>
           = 1 − 1<br/>
           = 0<br/>
           <span class="method">Putting x = <span class='frac'><span class='num'>2</span><span class='den'>√3</span></span>:</span><br/>
           p(<span class='frac'><span class='num'>2</span><span class='den'>√3</span></span>) = 3(<span class='frac'><span class='num'>2</span><span class='den'>√3</span></span>)² − 1<br/>
+          = 3 × <span class='frac'><span class='num'>2²</span><span class='den'>(√3)²</span></span> − 1<br/>
           = 3 × <span class='frac'><span class='num'>4</span><span class='den'>3</span></span> − 1<br/>
           = 4 − 1<br/>
           = 3<br/>
@@ -737,6 +740,7 @@ export const c9Math2: ChapterContent = {
           x = −2<br/>
           <span class="method">Putting x = −2 in p(x):</span><br/>
           p(−2) = (−2)³ + 3(−2)² + 3(−2) + 1<br/>
+          = −8 + 3(4) − 6 + 1<br/>
           = −8 + 12 − 6 + 1<br/>
           = −1<br/>
           p(−2) ≠ 0<br/>
@@ -748,6 +752,7 @@ export const c9Math2: ChapterContent = {
           x = 3<br/>
           <span class="method">Putting x = 3 in p(x):</span><br/>
           p(3) = (3)³ − 4(3)² + 3 + 6<br/>
+          = 27 − 4(9) + 3 + 6<br/>
           = 27 − 36 + 3 + 6<br/>
           = 0<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Yes, g(x) is a factor of p(x)</span></div><br/>
