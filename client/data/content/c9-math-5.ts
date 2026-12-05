@@ -212,38 +212,51 @@ export const c9Math5: ChapterContent = {
         <svg class="ex-img" viewBox="0 0 200 120"><line x1="20" x2="180" y1="60" y2="60" stroke="#fff" stroke-width="2"/><line x1="50" x2="150" y1="20" y2="100" stroke="#fff" stroke-width="2"/><line x1="100" x2="160" y1="60" y2="20" stroke="#fff" stroke-width="2"/><text x="15" y="65" fill="#fff" font-size="12">A</text><text x="185" y="65" fill="#fff" font-size="12">B</text><text x="40" y="20" fill="#fff" font-size="12">C</text><text x="150" y="115" fill="#fff" font-size="12">D</text><text x="165" y="20" fill="#fff" font-size="12">E</text><text x="95" y="75" fill="#fff" font-size="12">O</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          ∠AOC + ∠BOE = 70° and ∠BOD = 40°<br/>
-          Vertically opposite angles are equal:<br/>
-          ∠AOC = ∠BOD = 40°<br/>
+          Given: ∠AOC + ∠BOE = 70° and ∠BOD = 40°<br/>
+          ∠AOC = ∠BOD &nbsp;(Vertically opposite angles)<br/>
+          ∠AOC = 40°<br/>
+          <span class="method">Putting ∠AOC = 40° in ∠AOC + ∠BOE = 70°:</span><br/>
           40° + ∠BOE = 70°<br/>
-          ∠BOE = 70° − 40° = 30°<br/>
-          Angles on the straight line AB add up to 180°:<br/>
-          ∠AOC + ∠COE + ∠BOE = 180°<br/>
+          ∠BOE = 70° − 40°<br/>
+          ∠BOE = 30°<br/>
+          <span class="method">On line AB:</span><br/>
+          ∠AOC + ∠COE + ∠BOE = 180° &nbsp;(Angles on a straight line)<br/>
           40° + ∠COE + 30° = 180°<br/>
-          ∠COE = 180° − 70° = 110°<br/>
+          70° + ∠COE = 180°<br/>
+          ∠COE = 180° − 70°<br/>
+          ∠COE = 110°<br/>
           Reflex ∠COE = 360° − ∠COE<br/>
-          = 360° − 110° = 250°<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠BOE = 30°, reflex ∠COE = 250°</span></div>
+          Reflex ∠COE = 360° − 110°<br/>
+          Reflex ∠COE = 250°<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠BOE = 30° and reflex ∠COE = 250°</span></div><br/>
         </div>
 
         <div class="question">2. In Fig. 5.24, lines XY and MN intersect at O. If &ang;POY = 90&deg; and a : b = 2 : 3, find c.</div>
         <svg class="ex-img" viewBox="0 0 200 150"><line x1="20" x2="180" y1="95" y2="95" stroke="#fff" stroke-width="2"/><line x1="55.92" x2="132.33" y1="34.32" y2="139.5" stroke="#fff" stroke-width="2"/><line x1="100" x2="100" y1="95" y2="20" stroke="#fff" stroke-width="2"/><rect width="10" height="10" x="100" y="85" fill="none" stroke="#fff"/><text x="8" y="99" fill="#fff" font-size="12">X</text><text x="184" y="99" fill="#fff" font-size="12">Y</text><text x="43.92" y="34.32" fill="#fff" font-size="12">M</text><text x="136.33" y="149.5" fill="#fff" font-size="12">N</text><text x="96" y="16" fill="#fff" font-size="12">P</text><text x="114" y="111" fill="#fff" font-size="12">O</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M100 73a22 22 0 0 0-12.93 4.2"/><text x="86.11" y="68.57" fill="#E040FB" font-size="12">a</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M90.6 82.06A16 16 0 0 0 84 95"/><text x="72.83" y="87.2" fill="#E040FB" font-size="12">b</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M88 95a12 12 0 0 0 19.05 9.71"/><text x="85.1" y="120.38" fill="#E040FB" font-size="12">c</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          ∠POY = 90°<br/>
-          Angles on the straight line XY add up to 180°:<br/>
-          ∠POX = 180° − 90° = 90°<br/>
+          Given: ∠POY = 90° and a : b = 2 : 3<br/>
+          <span class="method">On line XY:</span><br/>
+          ∠POX + ∠POY = 180° &nbsp;(Linear pair)<br/>
+          ∠POX + 90° = 180°<br/>
+          ∠POX = 180° − 90°<br/>
+          ∠POX = 90°<br/>
+          a + b = ∠POX<br/>
           a + b = 90°<br/>
-          a : b = 2 : 3, so let a = 2k and b = 3k<br/>
+          <span class="method">Let a = 2k and b = 3k:</span><br/>
           2k + 3k = 90°<br/>
           5k = 90°<br/>
+          k = <span class='frac'><span class='num'>90°</span><span class='den'>5</span></span><br/>
           k = 18°<br/>
-          a = 2 × 18° = 36°, b = 3 × 18° = 54°<br/>
-          b and c form a linear pair on line MN:<br/>
-          b + c = 180°<br/>
+          b = 3k<br/>
+          b = 3 × 18°<br/>
+          b = 54°<br/>
+          <span class="method">On line MN:</span><br/>
+          b + c = 180° &nbsp;(Linear pair)<br/>
           54° + c = 180°<br/>
-          c = 180° − 54° = 126°<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">c = 126°</span></div>
+          c = 180° − 54°<br/>
+          c = 126°<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">c = 126°</span></div><br/>
         </div>
 
         <div class="question">3. In Fig. 5.25, &ang;PQR = &ang;PRQ, then prove that &ang;PQS = &ang;PRT.</div>
@@ -251,63 +264,85 @@ export const c9Math5: ChapterContent = {
         <div class="solution">
           <strong>Solution:</strong><br/>
           Given: ∠PQR = ∠PRQ<br/>
-          Linear pair at Q:<br/>
-          ∠PQS + ∠PQR = 180° ...(1)<br/>
-          Linear pair at R:<br/>
-          ∠PRT + ∠PRQ = 180° ...(2)<br/>
-          From (1) and (2):<br/>
-          ∠PQS + ∠PQR = ∠PRT + ∠PRQ<br/>
-          Since ∠PQR = ∠PRQ, remove them from both sides:<br/>
-          ∠PQS = ∠PRT<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠PQS = ∠PRT (Hence proved)</span></div>
+          To prove: ∠PQS = ∠PRT<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">On line ST:</span><br/>
+          ∠PQS + ∠PQR = 180° &nbsp;(Linear pair)<br/>
+          ∠PQS = 180° − ∠PQR ...(1)<br/>
+          ∠PRT + ∠PRQ = 180° &nbsp;(Linear pair)<br/>
+          ∠PRT = 180° − ∠PRQ<br/>
+          <span class="method">Putting ∠PRQ = ∠PQR (Given):</span><br/>
+          ∠PRT = 180° − ∠PQR ...(2)<br/>
+          <span class="method">From (1) and (2):</span><br/>
+          ∴ ∠PQS = ∠PRT<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠PQS = ∠PRT (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">4. In Fig. 5.26, if x + y = w + z, then prove that AOB is a line.</div>
         <svg class="ex-img" viewBox="0 0 200 150"><line x1="100" x2="20" y1="75" y2="75" stroke="#fff" stroke-width="2"/><line x1="100" x2="180" y1="75" y2="75" stroke="#fff" stroke-width="2"/><line x1="100" x2="79.48" y1="75" y2="18.62" stroke="#fff" stroke-width="2"/><line x1="100" x2="79.48" y1="75" y2="131.38" stroke="#fff" stroke-width="2"/><text x="8" y="79" fill="#fff" font-size="12">A</text><text x="184" y="79" fill="#fff" font-size="12">B</text><text x="75.48" y="14.62" fill="#fff" font-size="12">C</text><text x="75.48" y="145.38" fill="#fff" font-size="12">D</text><text x="104" y="89" fill="#fff" font-size="12">O</text><text x="76.34" y="65.23" fill="#E040FB" font-size="12">x</text><text x="109.77" y="59.34" fill="#E040FB" font-size="12">y</text><text x="109.77" y="98.66" fill="#E040FB" font-size="12">z</text><text x="76.34" y="92.77" fill="#E040FB" font-size="12">w</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          Angles around point O add up to 360°:<br/>
-          x + y + z + w = 360°<br/>
           Given: x + y = w + z<br/>
+          To prove: AOB is a line<br/>
+          <span class="method">Proof:</span><br/>
+          x + y + z + w = 360° &nbsp;(Angles around a point)<br/>
+          (x + y) + (w + z) = 360°<br/>
+          <span class="method">Putting w + z = x + y:</span><br/>
           (x + y) + (x + y) = 360°<br/>
           2(x + y) = 360°<br/>
+          x + y = <span class='frac'><span class='num'>360°</span><span class='den'>2</span></span><br/>
           x + y = 180°<br/>
-          ∠AOC + ∠COB = 180°<br/>
-          Two adjacent angles adding up to 180° form a linear pair, so OA and OB are opposite rays.<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AOB is a line (Hence proved)</span></div>
+          <span class="method">Putting x = ∠AOC and y = ∠BOC:</span><br/>
+          ∠AOC + ∠BOC = 180°<br/>
+          ∴ AOB is a line &nbsp;(Adjacent angles ∠AOC and ∠BOC add up to 180°)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AOB is a line (Hence proved)</span></div><br/>
         </div>
 
-        <div class="question">5. In Fig. 5.27, POQ is a line. Ray OR is perpendicular to line PQ. OS is another ray lying between rays OP and OR. Prove that &ang;ROS = 1/2 (&ang;QOS - &ang;POS).</div>
+        <div class="question">5. In Fig. 5.27, POQ is a line. Ray OR is perpendicular to line PQ. OS is another ray lying between rays OP and OR. Prove that &ang;ROS = 1/2 (&ang;QOS − &ang;POS).</div>
         <svg class="ex-img" viewBox="0 0 200 120"><line x1="20" x2="180" y1="100" y2="100" stroke="#fff" stroke-width="2"/><line x1="100" x2="100" y1="100" y2="20" stroke="#fff" stroke-width="2"/><line x1="100" x2="50" y1="100" y2="30" stroke="#fff" stroke-width="2"/><text x="15" y="115" fill="#fff" font-size="12">P</text><text x="185" y="115" fill="#fff" font-size="12">Q</text><text x="95" y="15" fill="#fff" font-size="12">R</text><text x="45" y="25" fill="#fff" font-size="12">S</text><text x="95" y="115" fill="#fff" font-size="12">O</text><rect width="10" height="10" x="100" y="90" fill="none" stroke="#fff"/></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          OR ⊥ PQ, so ∠POR = 90° and ∠QOR = 90°<br/>
-          ∠QOS = ∠QOR + ∠ROS = 90° + ∠ROS ...(1)<br/>
-          ∠POS = ∠POR − ∠ROS = 90° − ∠ROS ...(2)<br/>
-          Subtracting (2) from (1):<br/>
+          Given: POQ is a line, OR ⊥ PQ and OS lies between OP and OR<br/>
+          To prove: ∠ROS = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>(∠QOS − ∠POS)<br/>
+          <span class="method">Proof:</span><br/>
+          ∠POR = 90° &nbsp;(OR ⊥ PQ)<br/>
+          ∠QOR = 90° &nbsp;(OR ⊥ PQ)<br/>
+          ∠QOS = ∠QOR + ∠ROS<br/>
+          ∠QOS = 90° + ∠ROS ...(1)<br/>
+          ∠POS = ∠POR − ∠ROS<br/>
+          ∠POS = 90° − ∠ROS ...(2)<br/>
+          <span class="method">Subtracting (2) from (1):</span><br/>
           ∠QOS − ∠POS = (90° + ∠ROS) − (90° − ∠ROS)<br/>
+          ∠QOS − ∠POS = 90° + ∠ROS − 90° + ∠ROS<br/>
           ∠QOS − ∠POS = 2∠ROS<br/>
-          ∠ROS = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>(∠QOS − ∠POS)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠ROS = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>(∠QOS − ∠POS) (Hence proved)</span></div>
+          <span class="method">Dividing both sides by 2:</span><br/>
+          <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>(∠QOS − ∠POS) = ∠ROS<br/>
+          ∴ ∠ROS = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>(∠QOS − ∠POS)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠ROS = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>(∠QOS − ∠POS) (Hence proved)</span></div><br/>
         </div>
 
         <div class="question">6. It is given that &ang;XYZ = 64&deg; and XY is produced to point P. Draw a figure from the given information. If ray YQ bisects &ang;ZYP, find &ang;XYQ and reflex &ang;QYP.</div>
         <svg class="ex-img" viewBox="0 0 200 120"><line x1="20" x2="180" y1="100" y2="100" stroke="#fff" stroke-width="2"/><line x1="100" x2="132.88" y1="100" y2="32.59" stroke="#fff" stroke-width="2"/><line x1="100" x2="60.26" y1="100" y2="36.4" stroke="#fff" stroke-width="2"/><text x="8" y="104" fill="#fff" font-size="12">P</text><text x="184" y="104" fill="#fff" font-size="12">X</text><text x="96" y="116" fill="#fff" font-size="12">Y</text><text x="134.88" y="30.59" fill="#fff" font-size="12">Z</text><text x="50.26" y="34.4" fill="#fff" font-size="12">Q</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M118 100a18 18 0 0 0-10.11-16.18"/><text x="121.44" y="88.1" fill="#E040FB" font-size="12">64°</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M105.26 89.21a12 12 0 0 0-11.62.61"/><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M93.64 89.82A12 12 0 0 0 88 100"/></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          Figure: draw ∠XYZ = 64°, produce XY to P, and draw ray YQ bisecting ∠ZYP (see the figure).<br/>
-          XY is produced to P, so XYP is a straight line.<br/>
-          Linear pair:<br/>
-          ∠XYZ + ∠ZYP = 180°<br/>
+          Given: ∠XYZ = 64°, XY is produced to P and YQ bisects ∠ZYP<br/>
+          The figure is drawn above.<br/>
+          <span class="method">On line XP:</span><br/>
+          ∠XYZ + ∠ZYP = 180° &nbsp;(Linear pair)<br/>
           64° + ∠ZYP = 180°<br/>
+          ∠ZYP = 180° − 64°<br/>
           ∠ZYP = 116°<br/>
-          YQ bisects ∠ZYP:<br/>
-          ∠ZYQ = ∠QYP = <span class='frac'><span class='num'>116°</span><span class='den'>2</span></span> = 58°<br/>
+          ∠QYP = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>∠ZYP &nbsp;(YQ bisects ∠ZYP)<br/>
+          ∠QYP = <span class='frac'><span class='num'>116°</span><span class='den'>2</span></span><br/>
+          ∠QYP = 58°<br/>
+          ∠ZYQ = 58° &nbsp;(YQ bisects ∠ZYP)<br/>
           ∠XYQ = ∠XYZ + ∠ZYQ<br/>
-          = 64° + 58° = 122°<br/>
+          ∠XYQ = 64° + 58°<br/>
+          ∠XYQ = 122°<br/>
           Reflex ∠QYP = 360° − ∠QYP<br/>
-          = 360° − 58° = 302°<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠XYQ = 122°, reflex ∠QYP = 302°</span></div>
+          Reflex ∠QYP = 360° − 58°<br/>
+          Reflex ∠QYP = 302°<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠XYQ = 122° and reflex ∠QYP = 302°</span></div><br/>
         </div>
       </div>
 `,
@@ -351,97 +386,100 @@ export const c9Math5: ChapterContent = {
         <svg class="ex-img" viewBox="0 0 200 140"><line x1="20" x2="180" y1="30" y2="30" stroke="#fff" stroke-width="2"/><line x1="20" x2="180" y1="70" y2="70" stroke="#fff" stroke-width="2"/><line x1="20" x2="180" y1="110" y2="110" stroke="#fff" stroke-width="2"/><line x1="55.47" x2="142.65" y1="10" y2="130" stroke="#fff" stroke-width="2"/><text x="8" y="34" fill="#fff" font-size="12">A</text><text x="184" y="34" fill="#fff" font-size="12">B</text><text x="8" y="74" fill="#fff" font-size="12">C</text><text x="184" y="74" fill="#fff" font-size="12">D</text><text x="8" y="114" fill="#fff" font-size="12">E</text><text x="184" y="114" fill="#fff" font-size="12">F</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M58 30a12 12 0 0 0 19.05 9.71"/><text x="56.01" y="53.6" fill="#E040FB" font-size="12">x</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M107.29 81.33A14 14 0 0 0 113.06 70"/><text x="116.44" y="84.9" fill="#E040FB" font-size="12">y</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M140.12 110a12 12 0 0 0-19.05-9.71"/><text x="134.11" y="94.4" fill="#E040FB" font-size="12">z</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          AB ∥ CD and CD ∥ EF<br/>
-          Lines parallel to the same line are parallel to each other:<br/>
-          AB ∥ EF<br/>
-          y : z = 3 : 7, so let y = 3k and z = 7k<br/>
-          Interior angles on the same side of the transversal (CD ∥ EF) add up to 180°:<br/>
-          y + z = 180°<br/>
+          Given: AB ∥ CD, CD ∥ EF and y : z = 3 : 7<br/>
+          AB ∥ EF &nbsp;(Lines parallel to the same line)<br/>
+          y + z = 180° &nbsp;(Co-interior angles, CD ∥ EF)<br/>
+          <span class="method">Let y = 3k and z = 7k:</span><br/>
           3k + 7k = 180°<br/>
           10k = 180°<br/>
+          k = <span class='frac'><span class='num'>180°</span><span class='den'>10</span></span><br/>
           k = 18°<br/>
-          y = 3 × 18° = 54°<br/>
-          z = 7 × 18° = 126°<br/>
-          Alternate interior angles are equal (AB ∥ EF):<br/>
-          x = z<br/>
+          z = 7k<br/>
+          z = 7 × 18°<br/>
+          z = 126°<br/>
+          x = z &nbsp;(Alternate interior angles, AB ∥ EF)<br/>
           x = 126°<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">x = 126°</span></div>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">x = 126°</span></div><br/>
         </div>
 
         <div class="question">2. In Fig. 5.32, if AB ∥ CD, EF ⊥ CD and ∠GED = 126°, find ∠AGE, ∠GEF and ∠FGE.</div>
         <svg class="ex-img" viewBox="0 0 200 140"><line x1="20" x2="180" y1="30" y2="30" stroke="#fff" stroke-width="2"/><line x1="20" x2="180" y1="110" y2="110" stroke="#fff" stroke-width="2"/><line x1="120" x2="120" y1="110" y2="30" stroke="#fff" stroke-width="2"/><line x1="61.88" x2="120" y1="30" y2="110" stroke="#fff" stroke-width="2"/><rect width="10" height="10" x="120" y="100" fill="none" stroke="#fff"/><text x="8" y="34" fill="#fff" font-size="12">A</text><text x="57.88" y="24" fill="#fff" font-size="12">G</text><text x="116" y="24" fill="#fff" font-size="12">F</text><text x="184" y="34" fill="#fff" font-size="12">B</text><text x="8" y="114" fill="#fff" font-size="12">C</text><text x="116" y="126" fill="#fff" font-size="12">E</text><text x="184" y="114" fill="#fff" font-size="12">D</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M142 110a22 22 0 0 0-34.93-17.8"/><text x="99.52" y="73.2" fill="#E040FB" font-size="12">126°</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          Alternate interior angles are equal (AB ∥ CD, transversal GE):<br/>
-          ∠AGE = ∠GED<br/>
+          Given: AB ∥ CD, EF ⊥ CD and ∠GED = 126°<br/>
+          ∠AGE = ∠GED &nbsp;(Alternate interior angles, AB ∥ CD)<br/>
           ∠AGE = 126°<br/>
-          EF ⊥ CD, so ∠FED = 90°<br/>
+          ∠FED = 90° &nbsp;(EF ⊥ CD)<br/>
           ∠GEF = ∠GED − ∠FED<br/>
-          = 126° − 90°<br/>
-          = 36°<br/>
-          Linear pair on line AB:<br/>
-          ∠AGE + ∠FGE = 180°<br/>
+          ∠GEF = 126° − 90°<br/>
+          ∠GEF = 36°<br/>
+          <span class="method">On line AB:</span><br/>
+          ∠AGE + ∠FGE = 180° &nbsp;(Linear pair)<br/>
           126° + ∠FGE = 180°<br/>
-          ∠FGE = 180° − 126° = 54°<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠AGE = 126°, ∠GEF = 36°, ∠FGE = 54°</span></div>
+          ∠FGE = 180° − 126°<br/>
+          ∠FGE = 54°<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠AGE = 126°, ∠GEF = 36° and ∠FGE = 54°</span></div><br/>
         </div>
 
         <div class="question">3. In Fig. 5.33, if PQ ∥ ST, ∠PQR = 110° and ∠RST = 130°, find ∠QRS. [Hint : Draw a line parallel to ST through point R.]</div>
         <svg class="ex-img" viewBox="0 0 200 140"><line x1="30" x2="76.06" y1="44.22" y2="44.22" stroke="#fff" stroke-width="2"/><line x1="157.85" x2="190" y1="41.06" y2="41.06" stroke="#fff" stroke-width="2"/><line x1="76.06" x2="100" y1="44.22" y2="110" stroke="#fff" stroke-width="2"/><line x1="100" x2="157.85" y1="110" y2="41.06" stroke="#fff" stroke-width="2"/><line x1="30" x2="180" y1="110" y2="110" stroke="#fff" stroke-dasharray="4" stroke-width="2"/><text x="18" y="48.22" fill="#fff" font-size="12">P</text><text x="74.06" y="38.22" fill="#fff" font-size="12">Q</text><text x="153.85" y="35.06" fill="#fff" font-size="12">S</text><text x="184" y="35.06" fill="#fff" font-size="12">T</text><text x="96" y="126" fill="#fff" font-size="12">R</text><text x="18" y="114" fill="#fff" font-size="12">X</text><text x="184" y="114" fill="#fff" font-size="12">Y</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M64.06 44.22a12 12 0 0 0 16.1 11.28"/><text x="58.29" y="67.88" fill="#E040FB" font-size="12">110°</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M150.14 50.25a12 12 0 0 0 19.71-9.19"/><text x="166.85" y="67.58" fill="#E040FB" font-size="12">130°</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          Draw a line XY through R, parallel to ST (dotted line in the figure).<br/>
-          XY ∥ ST and PQ ∥ ST, so XY ∥ PQ<br/>
-          Interior angles on the same side add up to 180° (PQ ∥ XY, transversal QR):<br/>
-          ∠PQR + ∠QRX = 180°<br/>
+          Given: PQ ∥ ST, ∠PQR = 110° and ∠RST = 130°<br/>
+          Construction: Draw a line XY through R parallel to ST (dotted line).<br/>
+          XY ∥ PQ &nbsp;(Lines parallel to the same line ST)<br/>
+          ∠PQR + ∠QRX = 180° &nbsp;(Co-interior angles, PQ ∥ XY)<br/>
           110° + ∠QRX = 180°<br/>
+          ∠QRX = 180° − 110°<br/>
           ∠QRX = 70°<br/>
-          Interior angles on the same side add up to 180° (ST ∥ XY, transversal SR):<br/>
-          ∠RST + ∠SRY = 180°<br/>
+          ∠RST + ∠SRY = 180° &nbsp;(Co-interior angles, ST ∥ XY)<br/>
           130° + ∠SRY = 180°<br/>
+          ∠SRY = 180° − 130°<br/>
           ∠SRY = 50°<br/>
-          Angles on the straight line XY add up to 180°:<br/>
-          ∠QRX + ∠QRS + ∠SRY = 180°<br/>
+          <span class="method">On line XY:</span><br/>
+          ∠QRX + ∠QRS + ∠SRY = 180° &nbsp;(Angles on a straight line)<br/>
           70° + ∠QRS + 50° = 180°<br/>
-          ∠QRS = 180° − 120° = 60°<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠QRS = 60°</span></div>
+          120° + ∠QRS = 180°<br/>
+          ∠QRS = 180° − 120°<br/>
+          ∠QRS = 60°<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠QRS = 60°</span></div><br/>
         </div>
 
         <div class="question">4. In Fig. 5.34, if AB ∥ CD, ∠APQ = 50° and ∠PRD = 127°, find x and y.</div>
         <svg class="ex-img" viewBox="0 0 200 130"><line x1="10" x2="190" y1="25" y2="25" stroke="#fff" stroke-width="2"/><line x1="10" x2="190" y1="105" y2="105" stroke="#fff" stroke-width="2"/><line x1="100" x2="32.87" y1="25" y2="105" stroke="#fff" stroke-width="2"/><line x1="100" x2="160.28" y1="25" y2="105" stroke="#fff" stroke-width="2"/><text y="21" fill="#fff" font-size="12">A</text><text x="96" y="19" fill="#fff" font-size="12">P</text><text x="184" y="19" fill="#fff" font-size="12">B</text><text y="121" fill="#fff" font-size="12">C</text><text x="28.87" y="121" fill="#fff" font-size="12">Q</text><text x="156.28" y="121" fill="#fff" font-size="12">R</text><text x="184" y="121" fill="#fff" font-size="12">D</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M86 25a14 14 0 0 0 5 10.72"/><text x="59.47" y="39.47" fill="#E040FB" font-size="12">50°</text><text x="95.23" y="50.99" fill="#E040FB" font-size="12">y</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M44.87 105a12 12 0 0 0-4.29-9.19"/><text x="48.81" y="99.7" fill="#E040FB" font-size="12">x</text><path fill="none" stroke="#E040FB" stroke-width="1.5" d="M172.28 105a12 12 0 0 0-19.22-9.58"/><text x="169.28" y="86.48" fill="#E040FB" font-size="12">127°</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          Alternate interior angles are equal (AB ∥ CD, transversal PQ):<br/>
-          x = ∠APQ<br/>
+          Given: AB ∥ CD, ∠APQ = 50° and ∠PRD = 127°<br/>
+          x = ∠APQ &nbsp;(Alternate interior angles, AB ∥ CD)<br/>
           x = 50°<br/>
-          Alternate interior angles are equal (AB ∥ CD, transversal PR):<br/>
-          ∠APR = ∠PRD<br/>
+          ∠APR = ∠PRD &nbsp;(Alternate interior angles, AB ∥ CD)<br/>
           ∠APR = 127°<br/>
-          ∠APR = ∠APQ + ∠QPR<br/>
-          127° = 50° + y<br/>
-          y = 127° − 50° = 77°<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">x = 50°, y = 77°</span></div>
+          ∠APQ + ∠QPR = ∠APR<br/>
+          50° + y = 127°<br/>
+          y = 127° − 50°<br/>
+          y = 77°<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">x = 50° and y = 77°</span></div><br/>
         </div>
 
         <div class="question">5. In Fig. 5.35, PQ and RS are two mirrors placed parallel to each other. An incident ray AB strikes the mirror PQ at B, the reflected ray moves along the path BC and strikes the mirror RS at C and again reflects back along CD. Prove that AB ∥ CD.</div>
         <svg class="ex-img" viewBox="0 0 200 140"><line x1="15" x2="195" y1="25" y2="25" stroke="#fff" stroke-width="2"/><line x1="15" x2="195" y1="115" y2="115" stroke="#fff" stroke-width="2"/><line x1="20" x2="26" y1="25" y2="19" stroke="#fff"/><line x1="36" x2="42" y1="25" y2="19" stroke="#fff"/><line x1="52" x2="58" y1="25" y2="19" stroke="#fff"/><line x1="68" x2="74" y1="25" y2="19" stroke="#fff"/><line x1="84" x2="90" y1="25" y2="19" stroke="#fff"/><line x1="100" x2="106" y1="25" y2="19" stroke="#fff"/><line x1="116" x2="122" y1="25" y2="19" stroke="#fff"/><line x1="132" x2="138" y1="25" y2="19" stroke="#fff"/><line x1="148" x2="154" y1="25" y2="19" stroke="#fff"/><line x1="164" x2="170" y1="25" y2="19" stroke="#fff"/><line x1="180" x2="186" y1="25" y2="19" stroke="#fff"/><line x1="20" x2="26" y1="115" y2="121" stroke="#fff"/><line x1="36" x2="42" y1="115" y2="121" stroke="#fff"/><line x1="52" x2="58" y1="115" y2="121" stroke="#fff"/><line x1="68" x2="74" y1="115" y2="121" stroke="#fff"/><line x1="84" x2="90" y1="115" y2="121" stroke="#fff"/><line x1="100" x2="106" y1="115" y2="121" stroke="#fff"/><line x1="116" x2="122" y1="115" y2="121" stroke="#fff"/><line x1="132" x2="138" y1="115" y2="121" stroke="#fff"/><line x1="148" x2="154" y1="115" y2="121" stroke="#fff"/><line x1="164" x2="170" y1="115" y2="121" stroke="#fff"/><line x1="180" x2="186" y1="115" y2="121" stroke="#fff"/><line x1="55.59" x2="90" y1="74.15" y2="25" stroke="#fff" stroke-width="2"/><line x1="90" x2="153.02" y1="25" y2="115" stroke="#fff" stroke-width="2"/><line x1="153.02" x2="187.43" y1="115" y2="65.85" stroke="#fff" stroke-width="2"/><line x1="90" x2="90" y1="25" y2="70" stroke="#fff" stroke-dasharray="4" stroke-width="2"/><line x1="153.02" x2="153.02" y1="115" y2="70" stroke="#fff" stroke-dasharray="4" stroke-width="2"/><text x="5" y="41" fill="#fff" font-size="12">P</text><text x="86" y="16" fill="#fff" font-size="12">B</text><text x="187" y="41" fill="#fff" font-size="12">Q</text><text x="5" y="109" fill="#fff" font-size="12">R</text><text x="149.02" y="131" fill="#fff" font-size="12">C</text><text x="187" y="109" fill="#fff" font-size="12">S</text><text x="43.59" y="78.15" fill="#fff" font-size="12">A</text><text x="191.43" y="65.85" fill="#fff" font-size="12">D</text><text x="78" y="74" fill="#fff" font-size="12">M</text><text x="157.02" y="74" fill="#fff" font-size="12">N</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          Draw BM ⊥ PQ and CN ⊥ RS (the normals, dotted in the figure).<br/>
-          PQ ∥ RS, and lines perpendicular to parallel lines are parallel:<br/>
-          BM ∥ CN<br/>
-          Alternate interior angles are equal (BM ∥ CN, transversal BC):<br/>
-          ∠MBC = ∠BCN ...(1)<br/>
-          Angle of incidence = angle of reflection:<br/>
-          ∠ABM = ∠MBC ...(2)<br/>
-          ∠BCN = ∠NCD ...(3)<br/>
-          From (1), (2) and (3):<br/>
+          Given: PQ ∥ RS; AB is the incident ray, BC and CD are the reflected rays<br/>
+          To prove: AB ∥ CD<br/>
+          Construction: Draw BM ⊥ PQ and CN ⊥ RS (normals, dotted lines).<br/>
+          <span class="method">Proof:</span><br/>
+          BM ∥ CN &nbsp;(Perpendiculars to parallel lines PQ and RS)<br/>
+          ∠MBC = ∠BCN &nbsp;(Alternate interior angles, BM ∥ CN) ...(1)<br/>
+          ∠ABM = ∠MBC &nbsp;(Laws of reflection) ...(2)<br/>
+          ∠BCN = ∠NCD &nbsp;(Laws of reflection) ...(3)<br/>
+          <span class="method">From (1), (2) and (3):</span><br/>
           ∠ABM = ∠NCD ...(4)<br/>
-          Adding (1) and (4):<br/>
-          ∠ABM + ∠MBC = ∠BCN + ∠NCD<br/>
+          <span class="method">Adding (1) and (4):</span><br/>
+          ∠MBC + ∠ABM = ∠BCN + ∠NCD<br/>
           ∠ABC = ∠BCD<br/>
-          ∠ABC and ∠BCD are alternate interior angles for lines AB and CD with transversal BC, and they are equal.<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AB ∥ CD (Hence proved)</span></div>
+          ∴ AB ∥ CD &nbsp;(Alternate interior angles ∠ABC and ∠BCD are equal)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AB ∥ CD (Hence proved)</span></div><br/>
         </div>
       </div>
 `,
