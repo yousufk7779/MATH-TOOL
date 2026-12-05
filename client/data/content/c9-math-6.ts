@@ -100,128 +100,204 @@ export const c9Math6: ChapterContent = {
         <svg class="ex-img" viewBox="0 0 240 140"><path fill="none" stroke="#fff" stroke-width="2.5" d="m40 70 80-50 80 50-80 50Z"/><line x1="40" x2="200" y1="70" y2="70" stroke="#FEDB9C" stroke-width="2.5"/><text x="15" y="75" fill="#fff" font-size="14">A</text><text x="115" y="15" fill="#fff" font-size="14">C</text><text x="210" y="75" fill="#fff" font-size="14">B</text><text x="115" y="138" fill="#fff" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          In ΔABC and ΔABD:<br/>
-          AC = AD (Given)<br/>
-          ∠CAB = ∠DAB (AB bisects ∠A)<br/>
-          AB = AB (Common side)<br/>
-          So, ΔABC ≅ ΔABD (SAS rule)<br/>
-          BC = BD (CPCT: corresponding parts of congruent triangles)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABC ≅ ΔABD, and BC = BD</span></div>
+          Given: AC = AD and AB bisects ∠A<br/>
+          To prove: ΔABC ≅ ΔABD<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔABC and ΔABD:</span><br/>
+          AC = AD &nbsp;(Given)<br/>
+          ∠CAB = ∠DAB &nbsp;(AB bisects ∠A)<br/>
+          AB = AB &nbsp;(Common)<br/>
+          ∴ ΔABC ≅ ΔABD &nbsp;(SAS rule)<br/>
+          ∴ BC = BD &nbsp;(CPCT)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABC ≅ ΔABD and BC = BD</span></div><br/>
         </div>
 
         <div class="question">2. ABCD is a quadrilateral in which AD = BC and &ang;DAB = &ang;CBA. Prove that: (i) &Delta;ABD &cong; &Delta;BAC (ii) BD = AC (iii) &ang;ABD = &ang;BAC.</div>
         <svg class="ex-img" viewBox="0 0 240 160"><path fill="none" stroke="#fff" stroke-width="2.5" d="m50 130 20-90h100l20 90Z"/><line x1="50" x2="170" y1="130" y2="40" stroke="#FEDB9C" stroke-dasharray="5,3" stroke-width="1.5"/><line x1="70" x2="190" y1="40" y2="130" stroke="#FEDB9C" stroke-dasharray="5,3" stroke-width="1.5"/><text x="30" y="145" fill="#fff" font-size="14">A</text><text x="195" y="145" fill="#fff" font-size="14">B</text><text x="175" y="30" fill="#fff" font-size="14">C</text><text x="55" y="30" fill="#fff" font-size="14">D</text></svg>
         <div class="solution">
+          <span class="subpart">(i) ΔABD ≅ ΔBAC</span><br/>
           <strong>Solution:</strong><br/>
-          In ΔABD and ΔBAC:<br/>
-          AD = BC (Given)<br/>
-          ∠DAB = ∠CBA (Given)<br/>
-          AB = BA (Common side)<br/>
-          So, ΔABD ≅ ΔBAC (SAS rule) ...(i)<br/>
-          BD = AC (CPCT) ...(ii)<br/>
-          ∠ABD = ∠BAC (CPCT) ...(iii)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(i) ΔABD ≅ ΔBAC (ii) BD = AC (iii) ∠ABD = ∠BAC</span></div>
+          Given: AD = BC and ∠DAB = ∠CBA<br/>
+          To prove: ΔABD ≅ ΔBAC<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔABD and ΔBAC:</span><br/>
+          AD = BC &nbsp;(Given)<br/>
+          ∠DAB = ∠CBA &nbsp;(Given)<br/>
+          AB = BA &nbsp;(Common)<br/>
+          ∴ ΔABD ≅ ΔBAC &nbsp;(SAS rule)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABD ≅ ΔBAC</span></div><br/>
+          <br/>
+          <span class="subpart">(ii) BD = AC</span><br/>
+          <strong>Solution:</strong><br/>
+          To prove: BD = AC<br/>
+          <span class="method">Proof:</span><br/>
+          ΔABD ≅ ΔBAC &nbsp;(Proved in (i))<br/>
+          ∴ BD = AC &nbsp;(CPCT)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">BD = AC</span></div><br/>
+          <br/>
+          <span class="subpart">(iii) ∠ABD = ∠BAC</span><br/>
+          <strong>Solution:</strong><br/>
+          To prove: ∠ABD = ∠BAC<br/>
+          <span class="method">Proof:</span><br/>
+          ΔABD ≅ ΔBAC &nbsp;(Proved in (i))<br/>
+          ∴ ∠ABD = ∠BAC &nbsp;(CPCT)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠ABD = ∠BAC</span></div><br/>
         </div>
 
         <div class="question">3. AD and BC are equal perpendiculars to a line segment AB. Show that CD bisects AB.</div>
         <svg class="ex-img" viewBox="0 0 240 160"><line x1="120" x2="120" y1="30" y2="130" stroke="#fff" stroke-width="2.5"/><line x1="40" x2="120" y1="30" y2="30" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="200" y1="130" y2="130" stroke="#fff" stroke-width="2.5"/><line x1="40" x2="200" y1="30" y2="130" stroke="#FEDB9C" stroke-width="2.5"/><text x="125" y="25" fill="#fff" font-size="14">B</text><text x="125" y="145" fill="#fff" font-size="14">A</text><text x="25" y="30" fill="#fff" font-size="14">C</text><text x="205" y="145" fill="#fff" font-size="14">D</text><text x="102" y="100" fill="#FEDB9C" font-size="14">O</text><rect width="10" height="10" x="110" y="30" fill="none" stroke="#fff"/><rect width="10" height="10" x="120" y="120" fill="none" stroke="#fff"/></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
+          Given: AD ⊥ AB, BC ⊥ AB and AD = BC<br/>
+          To prove: CD bisects AB<br/>
+          <span class="method">Proof:</span><br/>
           Let CD meet AB at O.<br/>
-          In ΔBOC and ΔAOD:<br/>
-          ∠OBC = ∠OAD = 90° (BC ⊥ AB and AD ⊥ AB)<br/>
-          ∠BOC = ∠AOD (Vertically opposite angles)<br/>
-          BC = AD (Given)<br/>
-          So, ΔBOC ≅ ΔAOD (AAS rule)<br/>
-          OB = OA (CPCT)<br/>
-          So, O is the mid-point of AB.<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">CD bisects AB</span></div>
+          <span class="method">In ΔBOC and ΔAOD:</span><br/>
+          ∠OBC = ∠OAD &nbsp;(Each 90°)<br/>
+          ∠BOC = ∠AOD &nbsp;(Vertically opposite angles)<br/>
+          BC = AD &nbsp;(Given)<br/>
+          ∴ ΔBOC ≅ ΔAOD &nbsp;(AAS rule)<br/>
+          ∴ OB = OA &nbsp;(CPCT)<br/>
+          ∴ CD bisects AB at O<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">CD bisects AB at O</span></div><br/>
         </div>
 
         <div class="question">4. l and m are two parallel lines intersected by another pair of parallel lines p and q. Show that &Delta;ABC &cong; &Delta;CDA.</div>
         <svg class="ex-img" viewBox="0 0 240 160"><line x1="30" x2="210" y1="50" y2="50" stroke="#fff" stroke-width="1.5"/><line x1="30" x2="210" y1="110" y2="110" stroke="#fff" stroke-width="1.5"/><line x1="80" x2="40" y1="20" y2="140" stroke="#fff" stroke-width="1.5"/><line x1="180" x2="140" y1="20" y2="140" stroke="#fff" stroke-width="1.5"/><line x1="170" x2="50" y1="50" y2="110" stroke="#FEDB9C" stroke-width="2.5"/><text x="215" y="55" fill="#fff" font-size="14">l</text><text x="215" y="115" fill="#fff" font-size="14">m</text><text x="85" y="15" fill="#fff" font-size="14">p</text><text x="185" y="15" fill="#fff" font-size="14">q</text><text x="55" y="44" fill="#fff" font-size="14">D</text><text x="156" y="44" fill="#fff" font-size="14">A</text><text x="28" y="128" fill="#fff" font-size="14">C</text><text x="152" y="128" fill="#fff" font-size="14">B</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          In ΔABC and ΔCDA:<br/>
-          ∠BAC = ∠DCA (Alternate interior angles, p ∥ q, transversal AC)<br/>
-          AC = CA (Common side)<br/>
-          ∠BCA = ∠DAC (Alternate interior angles, l ∥ m, transversal AC)<br/>
-          So, ΔABC ≅ ΔCDA (ASA rule)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABC ≅ ΔCDA</span></div>
+          Given: l ∥ m and p ∥ q<br/>
+          To prove: ΔABC ≅ ΔCDA<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔABC and ΔCDA:</span><br/>
+          ∠BAC = ∠DCA &nbsp;(Alternate angles, p ∥ q)<br/>
+          AC = CA &nbsp;(Common)<br/>
+          ∠BCA = ∠DAC &nbsp;(Alternate angles, l ∥ m)<br/>
+          ∴ ΔABC ≅ ΔCDA &nbsp;(ASA rule)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABC ≅ ΔCDA</span></div><br/>
         </div>
 
         <div class="question">5. Line l is the bisector of an angle &ang;A and B is any point on l. BP and BQ are perpendiculars from B to the arms of &ang;A. Show that: (i) &Delta;APB &cong; &Delta;AQB (ii) BP = BQ.</div>
         <svg class="ex-img" viewBox="0 0 240 160"><line x1="30" x2="220" y1="130" y2="130" stroke="#fff" stroke-width="2.5"/><line x1="30" x2="175.55" y1="130" y2="7.87" stroke="#fff" stroke-width="2.5"/><line x1="30" x2="217.94" y1="130" y2="61.6" stroke="#FEDB9C" stroke-width="2.5"/><line x1="156.86" x2="156.86" y1="83.83" y2="130" stroke="#fff" stroke-dasharray="3" stroke-width="1.5"/><line x1="156.86" x2="127.18" y1="83.83" y2="48.46" stroke="#fff" stroke-dasharray="3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M148.86 130v-8h8"/><path fill="none" stroke="#fff" d="m121.05 53.6 5.14 6.13 6.13-5.14"/><text x="12" y="136" fill="#fff" font-size="14">A</text><text x="152.86" y="75.83" fill="#fff" font-size="14">B</text><text x="152.86" y="146" fill="#fff" font-size="14">P</text><text x="113.18" y="44.46" fill="#fff" font-size="14">Q</text><text x="221.94" y="65.6" fill="#FEDB9C" font-size="14">l</text></svg>
         <div class="solution">
+          <span class="subpart">(i) ΔAPB ≅ ΔAQB</span><br/>
           <strong>Solution:</strong><br/>
-          In ΔAPB and ΔAQB:<br/>
-          ∠APB = ∠AQB = 90° (BP and BQ are perpendiculars)<br/>
-          ∠PAB = ∠QAB (l bisects ∠A)<br/>
-          AB = AB (Common side)<br/>
-          So, ΔAPB ≅ ΔAQB (AAS rule) ...(i)<br/>
-          BP = BQ (CPCT) ...(ii)<br/>
-          So, B is at the same distance from both arms of ∠A.<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(i) ΔAPB ≅ ΔAQB (ii) BP = BQ</span></div>
+          Given: ∠PAB = ∠QAB, BP ⊥ AP and BQ ⊥ AQ<br/>
+          To prove: ΔAPB ≅ ΔAQB<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔAPB and ΔAQB:</span><br/>
+          ∠APB = ∠AQB &nbsp;(Each 90°)<br/>
+          ∠PAB = ∠QAB &nbsp;(l bisects ∠A)<br/>
+          AB = AB &nbsp;(Common)<br/>
+          ∴ ΔAPB ≅ ΔAQB &nbsp;(AAS rule)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔAPB ≅ ΔAQB</span></div><br/>
+          <br/>
+          <span class="subpart">(ii) BP = BQ</span><br/>
+          <strong>Solution:</strong><br/>
+          To prove: BP = BQ<br/>
+          <span class="method">Proof:</span><br/>
+          ΔAPB ≅ ΔAQB &nbsp;(Proved in (i))<br/>
+          ∴ BP = BQ &nbsp;(CPCT)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">BP = BQ</span></div><br/>
         </div>
 
         <div class="question">6. In Fig. 6.21, AC = AE, AB = AD and &ang;BAD = &ang;EAC. Show that BC = DE.</div>
         <svg class="ex-img" viewBox="0 0 240 180"><line x1="120" x2="46.39" y1="160" y2="117.5" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="77.5" y1="160" y2="86.39" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="182.5" y1="160" y2="51.75" stroke="#fff" stroke-width="2.5"/><line x1="120" x2="228.25" y1="160" y2="97.5" stroke="#fff" stroke-width="2.5"/><line x1="46.39" x2="182.5" y1="117.5" y2="51.75" stroke="#FEDB9C" stroke-width="2"/><line x1="77.5" x2="228.25" y1="86.39" y2="97.5" stroke="#FEDB9C" stroke-width="2"/><text x="116" y="176" fill="#fff" font-size="14">A</text><text x="32.39" y="117.5" fill="#fff" font-size="14">B</text><text x="65.5" y="82.39" fill="#fff" font-size="14">D</text><text x="178.5" y="45.75" fill="#fff" font-size="14">C</text><text x="232.25" y="97.5" fill="#fff" font-size="14">E</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          ∠BAD = ∠EAC (Given)<br/>
-          Adding ∠DAC to both sides:<br/>
+          Given: AC = AE, AB = AD and ∠BAD = ∠EAC<br/>
+          To prove: BC = DE<br/>
+          <span class="method">Proof:</span><br/>
+          ∠BAD = ∠EAC &nbsp;(Given)<br/>
+          <span class="method">Adding ∠DAC to both sides:</span><br/>
           ∠BAD + ∠DAC = ∠EAC + ∠DAC<br/>
-          ∠BAC = ∠DAE<br/>
-          In ΔABC and ΔADE:<br/>
-          AB = AD (Given)<br/>
-          ∠BAC = ∠DAE (Proved above)<br/>
-          AC = AE (Given)<br/>
-          So, ΔABC ≅ ΔADE (SAS rule)<br/>
-          BC = DE (CPCT)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">BC = DE</span></div>
+          ∴ ∠BAC = ∠DAE<br/>
+          <span class="method">In ΔABC and ΔADE:</span><br/>
+          AB = AD &nbsp;(Given)<br/>
+          ∠BAC = ∠DAE &nbsp;(Proved above)<br/>
+          AC = AE &nbsp;(Given)<br/>
+          ∴ ΔABC ≅ ΔADE &nbsp;(SAS rule)<br/>
+          ∴ BC = DE &nbsp;(CPCT)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">BC = DE</span></div><br/>
         </div>
 
         <div class="question">7. AB is a line segment and P is its mid-point. D and E are points on the same side of AB such that &ang;BAD = &ang;ABE and &ang;EPA = &ang;DPB. Show that: (i) &Delta;DAP &cong; &Delta;EBP (ii) AD = BE</div>
         <svg class="ex-img" viewBox="0 0 240 140"><line x1="40" x2="200" y1="110" y2="110" stroke="#fff" stroke-width="2.5"/><path fill="none" stroke="#fff" stroke-width="2.5" d="m40 110 40-80 40 80 40-80 40 80"/><text x="25" y="125" fill="#fff" font-size="14">A</text><text x="205" y="125" fill="#fff" font-size="14">B</text><text x="115" y="125" fill="#FEDB9C" font-size="14">P</text><text x="70" y="25" fill="#fff" font-size="14">D</text><text x="165" y="25" fill="#fff" font-size="14">E</text></svg>
         <div class="solution">
+          <span class="subpart">(i) ΔDAP ≅ ΔEBP</span><br/>
           <strong>Solution:</strong><br/>
-          ∠EPA = ∠DPB (Given)<br/>
-          Subtracting ∠DPE from both sides:<br/>
+          Given: AP = BP, ∠BAD = ∠ABE and ∠EPA = ∠DPB<br/>
+          To prove: ΔDAP ≅ ΔEBP<br/>
+          <span class="method">Proof:</span><br/>
+          ∠EPA = ∠DPB &nbsp;(Given)<br/>
+          <span class="method">Subtracting ∠DPE from both sides:</span><br/>
           ∠EPA − ∠DPE = ∠DPB − ∠DPE<br/>
-          ∠DPA = ∠EPB<br/>
-          In ΔDAP and ΔEBP:<br/>
-          ∠DAP = ∠EBP (Given: ∠BAD = ∠ABE)<br/>
-          AP = BP (P is the mid-point of AB)<br/>
-          ∠DPA = ∠EPB (Proved above)<br/>
-          So, ΔDAP ≅ ΔEBP (ASA rule) ...(i)<br/>
-          AD = BE (CPCT) ...(ii)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(i) ΔDAP ≅ ΔEBP (ii) AD = BE</span></div>
+          ∴ ∠DPA = ∠EPB<br/>
+          <span class="method">In ΔDAP and ΔEBP:</span><br/>
+          ∠DAP = ∠EBP &nbsp;(Given)<br/>
+          AP = BP &nbsp;(P is the mid-point of AB)<br/>
+          ∠DPA = ∠EPB &nbsp;(Proved above)<br/>
+          ∴ ΔDAP ≅ ΔEBP &nbsp;(ASA rule)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔDAP ≅ ΔEBP</span></div><br/>
+          <br/>
+          <span class="subpart">(ii) AD = BE</span><br/>
+          <strong>Solution:</strong><br/>
+          To prove: AD = BE<br/>
+          <span class="method">Proof:</span><br/>
+          ΔDAP ≅ ΔEBP &nbsp;(Proved in (i))<br/>
+          ∴ AD = BE &nbsp;(CPCT)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AD = BE</span></div><br/>
         </div>
 
-        <div class="question">8. In right triangle ABC, right angled at C, M is the mid-point of hypotenuse AB. C is joined to M and produced to a point D such that DM = CM. Point D is joined to point B. Show that: (i) &Delta;AMC &cong; &Delta;BMD (ii) &ang;DBC = 90&deg; (iii) &Delta;DBC &cong; &Delta;ACB (iv) CM = 1/2 AB</div>
+        <div class="question">8. In right triangle ABC, right angled at C, M is the mid-point of hypotenuse AB. C is joined to M and produced to a point D such that DM = CM. Point D is joined to point B. Show that: (i) &Delta;AMC &cong; &Delta;BMD (ii) &ang;DBC = 90&deg; (iii) &Delta;DBC &cong; &Delta;ACB (iv) CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> AB</div>
         <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M60 40v100h120Z"/><line x1="180" x2="180" y1="140" y2="40" stroke="#fff" stroke-width="2.5"/><line x1="60" x2="180" y1="140" y2="40" stroke="#FEDB9C" stroke-width="2"/><line x1="60" x2="180" y1="40" y2="40" stroke="#fff" stroke-dasharray="4,2" stroke-width="1.5"/><text x="185" y="155" fill="#fff" font-size="14">B</text><text x="45" y="155" fill="#fff" font-size="14">C</text><text x="185" y="35" fill="#fff" font-size="14">D</text><text x="45" y="35" fill="#fff" font-size="14">A</text><text x="134" y="95" fill="#fff" font-size="14">M</text></svg>
         <div class="solution">
+          <span class="subpart">(i) ΔAMC ≅ ΔBMD</span><br/>
           <strong>Solution:</strong><br/>
-          (i) In ΔAMC and ΔBMD:<br/>
-          AM = BM (M is the mid-point of AB)<br/>
-          ∠AMC = ∠BMD (Vertically opposite angles)<br/>
-          CM = DM (Given)<br/>
-          So, ΔAMC ≅ ΔBMD (SAS rule)<br/>
-          (ii) ∠ACM = ∠BDM (CPCT)<br/>
-          These are alternate interior angles for AC and BD (transversal CD), so AC ∥ BD.<br/>
-          Interior angles on the same side add up to 180° (AC ∥ BD, transversal BC):<br/>
-          ∠DBC + ∠ACB = 180°<br/>
+          Given: ∠ACB = 90°, AM = BM and DM = CM<br/>
+          To prove: ΔAMC ≅ ΔBMD<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔAMC and ΔBMD:</span><br/>
+          AM = BM &nbsp;(M is the mid-point of AB)<br/>
+          ∠AMC = ∠BMD &nbsp;(Vertically opposite angles)<br/>
+          CM = DM &nbsp;(Given)<br/>
+          ∴ ΔAMC ≅ ΔBMD &nbsp;(SAS rule)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔAMC ≅ ΔBMD</span></div><br/>
+          <br/>
+          <span class="subpart">(ii) ∠DBC = 90°</span><br/>
+          <strong>Solution:</strong><br/>
+          To prove: ∠DBC = 90°<br/>
+          <span class="method">Proof:</span><br/>
+          ∠ACM = ∠BDM &nbsp;(CPCT from (i))<br/>
+          ∴ AC ∥ BD &nbsp;(Alternate angles are equal)<br/>
+          <span class="method">AC ∥ BD and BC is a transversal:</span><br/>
+          ∠DBC + ∠ACB = 180° &nbsp;(Co-interior angles)<br/>
           ∠DBC + 90° = 180°<br/>
+          ∠DBC = 180° − 90°<br/>
           ∠DBC = 90°<br/>
-          (iii) In ΔDBC and ΔACB:<br/>
-          DB = AC (CPCT from (i))<br/>
-          ∠DBC = ∠ACB = 90°<br/>
-          BC = CB (Common side)<br/>
-          So, ΔDBC ≅ ΔACB (SAS rule)<br/>
-          (iv) DC = AB (CPCT from (iii))<br/>
-          CM = DM, so CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> DC<br/>
-          CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> AB<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(i) ΔAMC ≅ ΔBMD (ii) ∠DBC = 90° (iii) ΔDBC ≅ ΔACB (iv) CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> AB</span></div>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠DBC = 90°</span></div><br/>
+          <br/>
+          <span class="subpart">(iii) ΔDBC ≅ ΔACB</span><br/>
+          <strong>Solution:</strong><br/>
+          To prove: ΔDBC ≅ ΔACB<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔDBC and ΔACB:</span><br/>
+          DB = AC &nbsp;(CPCT from (i))<br/>
+          ∠DBC = ∠ACB &nbsp;(Each 90°)<br/>
+          BC = CB &nbsp;(Common)<br/>
+          ∴ ΔDBC ≅ ΔACB &nbsp;(SAS rule)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔDBC ≅ ΔACB</span></div><br/>
+          <br/>
+          <span class="subpart">(iv) CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> AB</span><br/>
+          <strong>Solution:</strong><br/>
+          To prove: CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> AB<br/>
+          <span class="method">Proof:</span><br/>
+          DC = AB &nbsp;(CPCT from (iii))<br/>
+          CM = DM &nbsp;(Given)<br/>
+          ∴ CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> DC &nbsp;(M is the mid-point of DC)<br/>
+          <span class="method">Putting DC = AB:</span><br/>
+          ∴ CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> AB<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">CM = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span> AB</span></div><br/>
         </div>
       </div>
 `,
@@ -264,123 +340,182 @@ export const c9Math6: ChapterContent = {
         <div class="question">1. In an isosceles triangle ABC, with AB = AC, the bisectors of &ang;B and &ang;C intersect each other at O. Join A to O. Show that: (i) OB = OC (ii) AO bisects &ang;A</div>
         <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 30 60 150h120Z"/><line x1="60" x2="120" y1="150" y2="112.92" stroke="#FEDB9C" stroke-width="1.5"/><line x1="180" x2="120" y1="150" y2="112.92" stroke="#FEDB9C" stroke-width="1.5"/><line x1="120" x2="120" y1="30" y2="112.92" stroke="#fff" stroke-dasharray="3" stroke-width="1.5"/><text x="116" y="24" fill="#fff" font-size="14">A</text><text x="44" y="164" fill="#fff" font-size="14">B</text><text x="184" y="164" fill="#fff" font-size="14">C</text><text x="126" y="108.92" fill="#FEDB9C" font-size="14">O</text></svg>
         <div class="solution">
+          <span class="subpart">(i) OB = OC</span><br/>
           <strong>Solution:</strong><br/>
-          AB = AC (Given)<br/>
-          Angles opposite equal sides are equal:<br/>
-          ∠ACB = ∠ABC<br/>
+          Given: AB = AC, OB bisects ∠B and OC bisects ∠C<br/>
+          To prove: OB = OC<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔABC:</span><br/>
+          AB = AC &nbsp;(Given)<br/>
+          ∴ ∠ACB = ∠ABC &nbsp;(Angles opposite equal sides)<br/>
+          <span class="method">Dividing both sides by 2:</span><br/>
           <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>∠ACB = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>∠ABC<br/>
-          ∠OCB = ∠OBC (OB and OC are the bisectors)<br/>
-          Sides opposite equal angles are equal (in ΔOBC):<br/>
-          OB = OC ...(i)<br/>
-          In ΔOAB and ΔOAC:<br/>
-          AB = AC (Given)<br/>
-          OB = OC (Proved above)<br/>
-          OA = OA (Common side)<br/>
-          So, ΔOAB ≅ ΔOAC (SSS rule)<br/>
-          ∠OAB = ∠OAC (CPCT)<br/>
-          So, AO bisects ∠A ...(ii)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(i) OB = OC (ii) AO bisects ∠A</span></div>
+          ∴ ∠OCB = ∠OBC &nbsp;(OB and OC are bisectors)<br/>
+          <span class="method">In ΔOBC:</span><br/>
+          ∠OCB = ∠OBC &nbsp;(Proved above)<br/>
+          ∴ OB = OC &nbsp;(Sides opposite equal angles)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">OB = OC</span></div><br/>
+          <br/>
+          <span class="subpart">(ii) AO bisects ∠A</span><br/>
+          <strong>Solution:</strong><br/>
+          To prove: AO bisects ∠A<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔOAB and ΔOAC:</span><br/>
+          AB = AC &nbsp;(Given)<br/>
+          OB = OC &nbsp;(Proved in (i))<br/>
+          OA = OA &nbsp;(Common)<br/>
+          ∴ ΔOAB ≅ ΔOAC &nbsp;(SSS rule)<br/>
+          ∴ ∠OAB = ∠OAC &nbsp;(CPCT)<br/>
+          ∴ AO bisects ∠A<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AO bisects ∠A</span></div><br/>
         </div>
 
         <div class="question">2. In &Delta;ABC, AD is the perpendicular bisector of BC. Show that &Delta;ABC is an isosceles triangle in which AB = AC.</div>
         <svg class="ex-img" viewBox="0 0 240 160"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 20 60 130h120Z"/><line x1="120" x2="120" y1="20" y2="130" stroke="#FEDB9C" stroke-width="2.5"/><text x="115" y="15" fill="#fff" font-size="14">A</text><text x="45" y="145" fill="#fff" font-size="14">B</text><text x="185" y="145" fill="#fff" font-size="14">C</text><text x="125" y="145" fill="#FEDB9C" font-size="14">D</text><rect width="10" height="10" x="120" y="120" fill="none" stroke="#FEDB9C"/></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          In ΔABD and ΔACD:<br/>
-          BD = CD (AD bisects BC)<br/>
-          ∠ADB = ∠ADC = 90° (AD ⊥ BC)<br/>
-          AD = AD (Common side)<br/>
-          So, ΔABD ≅ ΔACD (SAS rule)<br/>
-          AB = AC (CPCT)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AB = AC, so ΔABC is isosceles</span></div>
+          Given: AD ⊥ BC and BD = CD<br/>
+          To prove: AB = AC<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔABD and ΔACD:</span><br/>
+          BD = CD &nbsp;(AD bisects BC)<br/>
+          ∠ADB = ∠ADC &nbsp;(Each 90°)<br/>
+          AD = AD &nbsp;(Common)<br/>
+          ∴ ΔABD ≅ ΔACD &nbsp;(SAS rule)<br/>
+          ∴ AB = AC &nbsp;(CPCT)<br/>
+          ∴ ΔABC is an isosceles triangle<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AB = AC, so ΔABC is an isosceles triangle</span></div><br/>
         </div>
 
         <div class="question">3. ABC is an isosceles triangle in which altitudes BE and CF are drawn to equal sides AC and AB respectively. Show that these altitudes are equal.</div>
         <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 30 60 150h120Z"/><line x1="60" x2="156" y1="150" y2="102" stroke="#FEDB9C" stroke-width="2"/><line x1="180" x2="84" y1="150" y2="102" stroke="#FEDB9C" stroke-width="2"/><path fill="none" stroke="#fff" d="m152.42 94.84-7.15 3.58 3.57 7.16"/><path fill="none" stroke="#fff" d="m87.58 94.84 7.15 3.58-3.57 7.16"/><text x="116" y="24" fill="#fff" font-size="14">A</text><text x="44" y="164" fill="#fff" font-size="14">B</text><text x="184" y="164" fill="#fff" font-size="14">C</text><text x="162" y="104" fill="#FEDB9C" font-size="14">E</text><text x="68" y="104" fill="#FEDB9C" font-size="14">F</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          In ΔABE and ΔACF:<br/>
-          ∠AEB = ∠AFC = 90° (BE and CF are altitudes)<br/>
-          ∠A = ∠A (Common angle)<br/>
-          AB = AC (Given)<br/>
-          So, ΔABE ≅ ΔACF (AAS rule)<br/>
-          BE = CF (CPCT)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">BE = CF, so the altitudes are equal</span></div>
+          Given: AB = AC, BE ⊥ AC and CF ⊥ AB<br/>
+          To prove: BE = CF<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔABE and ΔACF:</span><br/>
+          ∠AEB = ∠AFC &nbsp;(Each 90°)<br/>
+          ∠BAE = ∠CAF &nbsp;(Common angle ∠A)<br/>
+          AB = AC &nbsp;(Given)<br/>
+          ∴ ΔABE ≅ ΔACF &nbsp;(AAS rule)<br/>
+          ∴ BE = CF &nbsp;(CPCT)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">BE = CF, so the altitudes are equal</span></div><br/>
         </div>
 
         <div class="question">4. ABC is a triangle in which altitudes BE and CF to sides AC and AB are equal. Show that: (i) &Delta;ABE &cong; &Delta;ACF (ii) AB = AC.</div>
         <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 30 60 150h120Z"/><line x1="60" x2="156" y1="150" y2="102" stroke="#FEDB9C" stroke-width="2"/><line x1="180" x2="84" y1="150" y2="102" stroke="#FEDB9C" stroke-width="2"/><path fill="none" stroke="#fff" d="m152.42 94.84-7.15 3.58 3.57 7.16"/><path fill="none" stroke="#fff" d="m87.58 94.84 7.15 3.58-3.57 7.16"/><text x="116" y="24" fill="#fff" font-size="14">A</text><text x="44" y="164" fill="#fff" font-size="14">B</text><text x="184" y="164" fill="#fff" font-size="14">C</text><text x="162" y="104" fill="#FEDB9C" font-size="14">E</text><text x="68" y="104" fill="#FEDB9C" font-size="14">F</text></svg>
         <div class="solution">
+          <span class="subpart">(i) ΔABE ≅ ΔACF</span><br/>
           <strong>Solution:</strong><br/>
-          In ΔABE and ΔACF:<br/>
-          ∠AEB = ∠AFC = 90° (BE and CF are altitudes)<br/>
-          ∠A = ∠A (Common angle)<br/>
-          BE = CF (Given)<br/>
-          So, ΔABE ≅ ΔACF (AAS rule) ...(i)<br/>
-          AB = AC (CPCT) ...(ii)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(i) ΔABE ≅ ΔACF (ii) AB = AC</span></div>
+          Given: BE ⊥ AC, CF ⊥ AB and BE = CF<br/>
+          To prove: ΔABE ≅ ΔACF<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔABE and ΔACF:</span><br/>
+          ∠AEB = ∠AFC &nbsp;(Each 90°)<br/>
+          ∠BAE = ∠CAF &nbsp;(Common angle ∠A)<br/>
+          BE = CF &nbsp;(Given)<br/>
+          ∴ ΔABE ≅ ΔACF &nbsp;(AAS rule)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABE ≅ ΔACF</span></div><br/>
+          <br/>
+          <span class="subpart">(ii) AB = AC</span><br/>
+          <strong>Solution:</strong><br/>
+          To prove: AB = AC<br/>
+          <span class="method">Proof:</span><br/>
+          ΔABE ≅ ΔACF &nbsp;(Proved in (i))<br/>
+          ∴ AB = AC &nbsp;(CPCT)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AB = AC</span></div><br/>
         </div>
 
         <div class="question">5. ABC and DBC are two isosceles triangles on the same base BC. Show that &ang;ABD = &ang;ACD.</div>
         <svg class="ex-img" viewBox="0 0 240 200"><path fill="none" stroke="#fff" stroke-width="2.5" d="m60 100 60-70 60 70-60 70Z"/><line x1="60" x2="180" y1="100" y2="100" stroke="#fff" stroke-dasharray="4,2" stroke-width="1.5"/><text x="115" y="25" fill="#fff" font-size="14">A</text><text x="40" y="105" fill="#fff" font-size="14">B</text><text x="185" y="105" fill="#fff" font-size="14">C</text><text x="115" y="188" fill="#FEDB9C" font-size="14">D</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          In ΔABC: AB = AC (Given)<br/>
-          Angles opposite equal sides are equal:<br/>
-          ∠ABC = ∠ACB ...(1)<br/>
-          In ΔDBC: DB = DC (Given)<br/>
-          ∠DBC = ∠DCB ...(2)<br/>
-          Adding (1) and (2):<br/>
+          Given: AB = AC and DB = DC<br/>
+          To prove: ∠ABD = ∠ACD<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔABC:</span><br/>
+          AB = AC &nbsp;(Given)<br/>
+          ∴ ∠ABC = ∠ACB &nbsp;(Angles opposite equal sides) ...(1)<br/>
+          <span class="method">In ΔDBC:</span><br/>
+          DB = DC &nbsp;(Given)<br/>
+          ∴ ∠DBC = ∠DCB &nbsp;(Angles opposite equal sides) ...(2)<br/>
+          <span class="method">Adding (1) and (2):</span><br/>
           ∠ABC + ∠DBC = ∠ACB + ∠DCB<br/>
-          ∠ABD = ∠ACD<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠ABD = ∠ACD</span></div>
+          ∴ ∠ABD = ∠ACD<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠ABD = ∠ACD</span></div><br/>
         </div>
 
         <div class="question">6. &Delta;ABC is an isosceles triangle in which AB = AC. Side BA is produced to D such that AD = AB. Show that &ang;BCD is a right angle.</div>
         <svg class="ex-img" viewBox="0 0 200 240"><path fill="none" stroke="#fff" stroke-width="2.5" d="M50 210h90V50Z"/><line x1="140" x2="95" y1="210" y2="130" stroke="#FEDB9C" stroke-width="2.5"/><text x="40" y="228" fill="#fff" font-size="14">B</text><text x="145" y="228" fill="#fff" font-size="14">C</text><text x="145" y="45" fill="#fff" font-size="14">D</text><text x="78" y="126" fill="#FEDB9C" font-size="14">A</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          AB = AC and AD = AB, so AD = AC<br/>
-          In ΔABC: AB = AC, so ∠ACB = ∠ABC ...(1) (angles opposite equal sides)<br/>
-          In ΔACD: AC = AD, so ∠ACD = ∠ADC ...(2)<br/>
+          Given: AB = AC and AD = AB<br/>
+          To prove: ∠BCD = 90°<br/>
+          <span class="method">Proof:</span><br/>
+          AD = AB &nbsp;(Given)<br/>
+          AB = AC &nbsp;(Given)<br/>
+          ∴ AD = AC<br/>
+          <span class="method">In ΔABC:</span><br/>
+          AB = AC &nbsp;(Given)<br/>
+          ∴ ∠ACB = ∠ABC &nbsp;(Angles opposite equal sides) ...(1)<br/>
+          <span class="method">In ΔACD:</span><br/>
+          AC = AD &nbsp;(Proved above)<br/>
+          ∴ ∠ACD = ∠ADC &nbsp;(Angles opposite equal sides) ...(2)<br/>
           ∠BCD = ∠ACB + ∠ACD ...(3)<br/>
-          Angle sum of ΔBCD:<br/>
+          <span class="method">In ΔBCD, by angle sum property:</span><br/>
           ∠DBC + ∠BCD + ∠BDC = 180°<br/>
-          ∠ACB + ∠BCD + ∠ACD = 180° (using (1) and (2))<br/>
-          ∠BCD + ∠BCD = 180° (using (3))<br/>
+          ∠ABC + ∠BCD + ∠ADC = 180° &nbsp;(A lies on BD)<br/>
+          ∠ACB + ∠BCD + ∠ACD = 180° &nbsp;(Using (1) and (2))<br/>
+          ∠BCD + ∠BCD = 180° &nbsp;(Using (3))<br/>
           2∠BCD = 180°<br/>
+          ∠BCD = <span class='frac'><span class='num'>180°</span><span class='den'>2</span></span><br/>
           ∠BCD = 90°<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠BCD = 90°, a right angle</span></div>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠BCD = 90°, so ∠BCD is a right angle</span></div><br/>
         </div>
 
         <div class="question">7. ABC is a right angled triangle in which &ang;A = 90&deg; and AB = AC. Find &ang;B and &ang;C.</div>
         <svg class="ex-img" viewBox="0 0 200 160"><path fill="none" stroke="#fff" stroke-width="2.5" d="M60 40v90h90Z"/><rect width="10" height="10" x="60" y="120" fill="none" stroke="#fff"/><text x="45" y="145" fill="#fff" font-size="14">A</text><text x="45" y="35" fill="#fff" font-size="14">B</text><text x="155" y="145" fill="#fff" font-size="14">C</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          AB = AC, so ∠C = ∠B (angles opposite equal sides)<br/>
-          Angle sum of ΔABC:<br/>
+          Given: ∠A = 90° and AB = AC<br/>
+          To find: ∠B and ∠C<br/>
+          <span class="method">In ΔABC:</span><br/>
+          AB = AC &nbsp;(Given)<br/>
+          ∴ ∠C = ∠B &nbsp;(Angles opposite equal sides)<br/>
+          <span class="method">By angle sum property:</span><br/>
           ∠A + ∠B + ∠C = 180°<br/>
           90° + ∠B + ∠B = 180°<br/>
+          90° + 2∠B = 180°<br/>
+          <span class="method">Transposing 90° to RHS:</span><br/>
+          2∠B = 180° − 90°<br/>
           2∠B = 90°<br/>
+          ∠B = <span class='frac'><span class='num'>90°</span><span class='den'>2</span></span><br/>
           ∠B = 45°<br/>
-          ∠C = ∠B = 45°<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠B = 45°, ∠C = 45°</span></div>
+          ∴ ∠C = 45°<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠B = 45° and ∠C = 45°</span></div><br/>
         </div>
 
         <div class="question">8. Show that the angles of an equilateral triangle are 60&deg; each.</div>
         <svg class="ex-img" viewBox="0 0 200 150"><path fill="none" stroke="#fff" stroke-width="2.5" d="M100 26.08 40 130h120Z"/><text x="96" y="20.08" fill="#fff" font-size="14">A</text><text x="26" y="144" fill="#fff" font-size="14">B</text><text x="164" y="144" fill="#fff" font-size="14">C</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          Let ΔABC be equilateral: AB = BC = CA<br/>
-          Angles opposite equal sides are equal:<br/>
-          AB = AC, so ∠C = ∠B<br/>
-          AB = BC, so ∠C = ∠A<br/>
-          So, ∠A = ∠B = ∠C<br/>
-          Angle sum of ΔABC:<br/>
+          Given: ΔABC is an equilateral triangle<br/>
+          To prove: ∠A = 60°, ∠B = 60° and ∠C = 60°<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔABC:</span><br/>
+          AB = AC &nbsp;(Sides of an equilateral triangle)<br/>
+          ∴ ∠C = ∠B &nbsp;(Angles opposite equal sides) ...(1)<br/>
+          AB = BC &nbsp;(Sides of an equilateral triangle)<br/>
+          ∴ ∠C = ∠A &nbsp;(Angles opposite equal sides) ...(2)<br/>
+          <span class="method">By angle sum property:</span><br/>
           ∠A + ∠B + ∠C = 180°<br/>
+          ∠A + ∠A + ∠A = 180° &nbsp;(Using (1) and (2))<br/>
           3∠A = 180°<br/>
+          ∠A = <span class='frac'><span class='num'>180°</span><span class='den'>3</span></span><br/>
           ∠A = 60°<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠A = ∠B = ∠C = 60°</span></div>
+          ∴ ∠B = 60° and ∠C = 60°<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠A = 60°, ∠B = 60° and ∠C = 60°</span></div><br/>
         </div>
       </div>
 `,
@@ -423,92 +558,151 @@ export const c9Math6: ChapterContent = {
         <div class="question">1. &Delta;ABC and &Delta;DBC are two isosceles triangles on the same base BC and vertices A and D are on the same side of BC. If AD is extended to intersect BC at P, show that: (i) &Delta;ABD &cong; &Delta;ACD (ii) &Delta;ABP &cong; &Delta;ACP (iii) AP bisects &ang;A as well as &ang;D (iv) AP is the perpendicular bisector of BC.</div>
         <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 20 60 150h120Z"/><path fill="none" stroke="#FEDB9C" stroke-width="2.5" d="m120 100-60 50h120Z"/><line x1="120" x2="120" y1="20" y2="150" stroke="#fff" stroke-dasharray="5,3" stroke-width="1.5"/><text x="115" y="15" fill="#fff" font-size="14">A</text><text x="45" y="165" fill="#fff" font-size="14">B</text><text x="185" y="165" fill="#fff" font-size="14">C</text><text x="127" y="96" fill="#FEDB9C" font-size="14">D</text><text x="125" y="168" fill="#fff" font-size="14">P</text></svg>
         <div class="solution">
+          <span class="subpart">(i) ΔABD ≅ ΔACD</span><br/>
           <strong>Solution:</strong><br/>
-          (i) In ΔABD and ΔACD:<br/>
-          AB = AC (ΔABC is isosceles)<br/>
-          BD = CD (ΔDBC is isosceles)<br/>
-          AD = AD (Common side)<br/>
-          So, ΔABD ≅ ΔACD (SSS rule)<br/>
-          ∠BAD = ∠CAD (CPCT) ...(1)<br/>
-          ∠BDA = ∠CDA (CPCT) ...(2)<br/>
-          (ii) In ΔABP and ΔACP:<br/>
-          AB = AC (Given)<br/>
-          ∠BAP = ∠CAP (from (1))<br/>
-          AP = AP (Common side)<br/>
-          So, ΔABP ≅ ΔACP (SAS rule)<br/>
-          (iii) From (1), ∠BAP = ∠CAP, so AP bisects ∠A.<br/>
-          Linear pairs at D: ∠BDP = 180° − ∠BDA and ∠CDP = 180° − ∠CDA<br/>
-          From (2): ∠BDP = ∠CDP, so AP bisects ∠D.<br/>
-          (iv) From (ii): BP = CP and ∠BPA = ∠CPA (CPCT)<br/>
-          ∠BPA + ∠CPA = 180° (Linear pair)<br/>
+          Given: AB = AC and DB = DC<br/>
+          To prove: ΔABD ≅ ΔACD<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔABD and ΔACD:</span><br/>
+          AB = AC &nbsp;(Given)<br/>
+          BD = CD &nbsp;(Given)<br/>
+          AD = AD &nbsp;(Common)<br/>
+          ∴ ΔABD ≅ ΔACD &nbsp;(SSS rule)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABD ≅ ΔACD</span></div><br/>
+          <br/>
+          <span class="subpart">(ii) ΔABP ≅ ΔACP</span><br/>
+          <strong>Solution:</strong><br/>
+          To prove: ΔABP ≅ ΔACP<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔABP and ΔACP:</span><br/>
+          AB = AC &nbsp;(Given)<br/>
+          ∠BAP = ∠CAP &nbsp;(CPCT from (i))<br/>
+          AP = AP &nbsp;(Common)<br/>
+          ∴ ΔABP ≅ ΔACP &nbsp;(SAS rule)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABP ≅ ΔACP</span></div><br/>
+          <br/>
+          <span class="subpart">(iii) AP bisects ∠A as well as ∠D</span><br/>
+          <strong>Solution:</strong><br/>
+          To prove: AP bisects ∠A and ∠D<br/>
+          <span class="method">Proof:</span><br/>
+          ∠BAP = ∠CAP &nbsp;(CPCT from (i))<br/>
+          ∴ AP bisects ∠A<br/>
+          ∠BDA = ∠CDA &nbsp;(CPCT from (i))<br/>
+          <span class="method">Subtracting both from 180°:</span><br/>
+          180° − ∠BDA = 180° − ∠CDA<br/>
+          ∠BDP = ∠CDP &nbsp;(Linear pairs)<br/>
+          ∴ AP bisects ∠D<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AP bisects ∠A and ∠D</span></div><br/>
+          <br/>
+          <span class="subpart">(iv) AP is the perpendicular bisector of BC</span><br/>
+          <strong>Solution:</strong><br/>
+          To prove: BP = CP and AP ⊥ BC<br/>
+          <span class="method">Proof:</span><br/>
+          BP = CP &nbsp;(CPCT from (ii))<br/>
+          ∠BPA = ∠CPA &nbsp;(CPCT from (ii))<br/>
+          ∠BPA + ∠CPA = 180° &nbsp;(Linear pair)<br/>
+          <span class="method">Putting ∠CPA = ∠BPA:</span><br/>
+          ∠BPA + ∠BPA = 180°<br/>
           2∠BPA = 180°<br/>
+          ∠BPA = <span class='frac'><span class='num'>180°</span><span class='den'>2</span></span><br/>
           ∠BPA = 90°<br/>
-          So, AP ⊥ BC and BP = CP.<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(i) ΔABD ≅ ΔACD (ii) ΔABP ≅ ΔACP (iii) AP bisects ∠A and ∠D (iv) AP is the perpendicular bisector of BC</span></div>
+          ∴ AP ⊥ BC<br/>
+          ∴ AP is the perpendicular bisector of BC<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AP is the perpendicular bisector of BC</span></div><br/>
         </div>
 
         <div class="question">2. AD is an altitude of an isosceles triangle ABC in which AB = AC. Show that: (i) AD bisects BC (ii) AD bisects &ang;A.</div>
         <svg class="ex-img" viewBox="0 0 240 160"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 20 60 130h120Z"/><line x1="120" x2="120" y1="20" y2="130" stroke="#FEDB9C" stroke-width="2.5"/><rect width="10" height="10" x="120" y="120" fill="none" stroke="#FEDB9C" stroke-width="1.5"/><text x="115" y="15" fill="#fff" font-size="14">A</text><text x="45" y="145" fill="#fff" font-size="14">B</text><text x="185" y="145" fill="#fff" font-size="14">C</text><text x="125" y="145" fill="#FEDB9C" font-size="14">D</text></svg>
         <div class="solution">
+          <span class="subpart">(i) AD bisects BC</span><br/>
           <strong>Solution:</strong><br/>
-          In ΔABD and ΔACD:<br/>
-          ∠ADB = ∠ADC = 90° (AD is an altitude)<br/>
-          AB = AC (Hypotenuse, given)<br/>
-          AD = AD (Common side)<br/>
-          So, ΔABD ≅ ΔACD (RHS rule)<br/>
-          BD = CD (CPCT) ...(i)<br/>
-          ∠BAD = ∠CAD (CPCT) ...(ii)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(i) AD bisects BC (ii) AD bisects ∠A</span></div>
+          Given: AB = AC and AD ⊥ BC<br/>
+          To prove: BD = CD<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔABD and ΔACD:</span><br/>
+          ∠ADB = ∠ADC &nbsp;(Each 90°)<br/>
+          AB = AC &nbsp;(Hypotenuse, given)<br/>
+          AD = AD &nbsp;(Common)<br/>
+          ∴ ΔABD ≅ ΔACD &nbsp;(RHS rule)<br/>
+          ∴ BD = CD &nbsp;(CPCT)<br/>
+          ∴ AD bisects BC<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AD bisects BC</span></div><br/>
+          <br/>
+          <span class="subpart">(ii) AD bisects ∠A</span><br/>
+          <strong>Solution:</strong><br/>
+          To prove: ∠BAD = ∠CAD<br/>
+          <span class="method">Proof:</span><br/>
+          ΔABD ≅ ΔACD &nbsp;(Proved in (i))<br/>
+          ∴ ∠BAD = ∠CAD &nbsp;(CPCT)<br/>
+          ∴ AD bisects ∠A<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AD bisects ∠A</span></div><br/>
         </div>
 
         <div class="question">3. Two sides AB and BC and median AM of one triangle ABC are respectively equal to sides PQ and QR and median PN of &Delta;PQR. Show that: (i) &Delta;ABM &cong; &Delta;PQN (ii) &Delta;ABC &cong; &Delta;PQR.</div>
         <svg class="ex-img" viewBox="0 0 320 140"><path fill="none" stroke="#fff" stroke-width="2.5" d="m55 25-35 90h120Z"/><line x1="55" x2="80" y1="25" y2="115" stroke="#FEDB9C" stroke-width="2"/><path fill="none" stroke="#fff" stroke-width="2.5" d="m220 25-35 90h120Z"/><line x1="220" x2="245" y1="25" y2="115" stroke="#FEDB9C" stroke-width="2"/><text x="51" y="19" fill="#fff" font-size="14">A</text><text x="8" y="131" fill="#fff" font-size="14">B</text><text x="142" y="131" fill="#fff" font-size="14">C</text><text x="76" y="131" fill="#FEDB9C" font-size="14">M</text><text x="216" y="19" fill="#fff" font-size="14">P</text><text x="173" y="131" fill="#fff" font-size="14">Q</text><text x="307" y="131" fill="#fff" font-size="14">R</text><text x="241" y="131" fill="#FEDB9C" font-size="14">N</text></svg>
         <div class="solution">
+          <span class="subpart">(i) ΔABM ≅ ΔPQN</span><br/>
           <strong>Solution:</strong><br/>
-          BC = QR (Given)<br/>
+          Given: AB = PQ, BC = QR and AM = PN (AM and PN are medians)<br/>
+          To prove: ΔABM ≅ ΔPQN<br/>
+          <span class="method">Proof:</span><br/>
+          BC = QR &nbsp;(Given)<br/>
+          <span class="method">Dividing both sides by 2:</span><br/>
           <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>BC = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>QR<br/>
-          BM = QN (M and N are mid-points)<br/>
-          (i) In ΔABM and ΔPQN:<br/>
-          AB = PQ (Given)<br/>
-          BM = QN (Proved above)<br/>
-          AM = PN (Given)<br/>
-          So, ΔABM ≅ ΔPQN (SSS rule)<br/>
-          ∠ABM = ∠PQN (CPCT), i.e. ∠ABC = ∠PQR<br/>
-          (ii) In ΔABC and ΔPQR:<br/>
-          AB = PQ (Given)<br/>
-          ∠ABC = ∠PQR (Proved above)<br/>
-          BC = QR (Given)<br/>
-          So, ΔABC ≅ ΔPQR (SAS rule)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">(i) ΔABM ≅ ΔPQN (ii) ΔABC ≅ ΔPQR</span></div>
+          ∴ BM = QN &nbsp;(M and N are mid-points of BC and QR)<br/>
+          <span class="method">In ΔABM and ΔPQN:</span><br/>
+          AB = PQ &nbsp;(Given)<br/>
+          BM = QN &nbsp;(Proved above)<br/>
+          AM = PN &nbsp;(Given)<br/>
+          ∴ ΔABM ≅ ΔPQN &nbsp;(SSS rule)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABM ≅ ΔPQN</span></div><br/>
+          <br/>
+          <span class="subpart">(ii) ΔABC ≅ ΔPQR</span><br/>
+          <strong>Solution:</strong><br/>
+          To prove: ΔABC ≅ ΔPQR<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔABC and ΔPQR:</span><br/>
+          AB = PQ &nbsp;(Given)<br/>
+          ∠B = ∠Q &nbsp;(CPCT from (i))<br/>
+          BC = QR &nbsp;(Given)<br/>
+          ∴ ΔABC ≅ ΔPQR &nbsp;(SAS rule)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">ΔABC ≅ ΔPQR</span></div><br/>
         </div>
 
         <div class="question">4. BE and CF are two equal altitudes of a triangle ABC. Using RHS congruence rule, prove that the triangle ABC is isosceles.</div>
         <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 30 60 150h120Z"/><line x1="60" x2="156" y1="150" y2="102" stroke="#FEDB9C" stroke-width="2"/><line x1="180" x2="84" y1="150" y2="102" stroke="#FEDB9C" stroke-width="2"/><path fill="none" stroke="#fff" d="m152.42 94.84-7.15 3.58 3.57 7.16"/><path fill="none" stroke="#fff" d="m87.58 94.84 7.15 3.58-3.57 7.16"/><text x="116" y="24" fill="#fff" font-size="14">A</text><text x="44" y="164" fill="#fff" font-size="14">B</text><text x="184" y="164" fill="#fff" font-size="14">C</text><text x="162" y="104" fill="#FEDB9C" font-size="14">E</text><text x="68" y="104" fill="#FEDB9C" font-size="14">F</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          In ΔBEC and ΔCFB:<br/>
-          ∠BEC = ∠CFB = 90° (BE and CF are altitudes)<br/>
-          BC = CB (Common hypotenuse)<br/>
-          BE = CF (Given)<br/>
-          So, ΔBEC ≅ ΔCFB (RHS rule)<br/>
-          ∠BCE = ∠CBF (CPCT), i.e. ∠C = ∠B<br/>
-          Sides opposite equal angles are equal:<br/>
-          AB = AC<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AB = AC, so ΔABC is isosceles</span></div>
+          Given: BE ⊥ AC, CF ⊥ AB and BE = CF<br/>
+          To prove: ΔABC is isosceles<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔBEC and ΔCFB:</span><br/>
+          ∠BEC = ∠CFB &nbsp;(Each 90°)<br/>
+          BC = CB &nbsp;(Common hypotenuse)<br/>
+          BE = CF &nbsp;(Given)<br/>
+          ∴ ΔBEC ≅ ΔCFB &nbsp;(RHS rule)<br/>
+          ∴ ∠C = ∠B &nbsp;(CPCT)<br/>
+          <span class="method">In ΔABC:</span><br/>
+          ∠B = ∠C &nbsp;(Proved above)<br/>
+          ∴ AB = AC &nbsp;(Sides opposite equal angles)<br/>
+          ∴ ΔABC is isosceles<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AB = AC, so ΔABC is isosceles</span></div><br/>
         </div>
 
         <div class="question">5. ABC is an isosceles triangle with AB = AC. Draw AP &perp; BC to show that &ang;B = &ang;C.</div>
         <svg class="ex-img" viewBox="0 0 240 160"><path fill="none" stroke="#fff" stroke-width="2.5" d="M120 20 50 140h140Z"/><line x1="120" x2="120" y1="20" y2="140" stroke="#FEDB9C" stroke-width="2.5"/><text x="115" y="15" fill="#fff" font-size="14">A</text><text x="35" y="155" fill="#fff" font-size="14">B</text><text x="195" y="155" fill="#fff" font-size="14">C</text><text x="115" y="155" fill="#FEDB9C" font-size="14">P</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
-          Draw AP ⊥ BC.<br/>
-          In ΔAPB and ΔAPC:<br/>
-          ∠APB = ∠APC = 90° (AP ⊥ BC)<br/>
-          AB = AC (Hypotenuse, given)<br/>
-          AP = AP (Common side)<br/>
-          So, ΔAPB ≅ ΔAPC (RHS rule)<br/>
-          ∠B = ∠C (CPCT)<br/>
-          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠B = ∠C</span></div>
+          Given: AB = AC and AP ⊥ BC<br/>
+          To prove: ∠B = ∠C<br/>
+          <span class="method">Proof:</span><br/>
+          <span class="method">In ΔAPB and ΔAPC:</span><br/>
+          ∠APB = ∠APC &nbsp;(Each 90°)<br/>
+          AB = AC &nbsp;(Hypotenuse, given)<br/>
+          AP = AP &nbsp;(Common)<br/>
+          ∴ ΔAPB ≅ ΔAPC &nbsp;(RHS rule)<br/>
+          ∴ ∠B = ∠C &nbsp;(CPCT)<br/>
+          <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">∠B = ∠C</span></div><br/>
         </div>
       </div>
 `,
