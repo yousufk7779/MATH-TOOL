@@ -269,6 +269,7 @@ export const c9Math10: ChapterContent = {
           <span class="method">Curved surface area of cone = πrl:</span><br/>
           πrl = 308<br/>
           <span class='frac'><span class='num'>22</span><span class='den'>7</span></span> × r × 14 = 308<br/>
+          22 × r × 2 = 308<br/>
           44r = 308<br/>
           r = <span class='frac'><span class='num'>308</span><span class='den'>44</span></span><br/>
           r = 7 cm<br/>
@@ -742,6 +743,7 @@ export const c9Math10: ChapterContent = {
           = <span class='frac'><span class='num'>2200</span><span class='den'>7</span></span> cm³<br/>
           <span class="method">Converting to litres (1000 cm³ = 1 litre):</span><br/>
           Capacity = <span class='frac'><span class='num'>2200</span><span class='den'>7 × 1000</span></span> litre<br/>
+          = <span class='frac'><span class='num'>2200</span><span class='den'>7000</span></span> litre<br/>
           = <span class='frac'><span class='num'>22</span><span class='den'>70</span></span> litre<br/>
           = <span class='frac'><span class='num'>11</span><span class='den'>35</span></span> litre<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Capacity = <span class='frac'><span class='num'>11</span><span class='den'>35</span></span> litre</span></div><br/>
@@ -956,6 +958,7 @@ export const c9Math10: ChapterContent = {
           <span class="method">Volume of sphere = <span class='frac'><span class='num'>4</span><span class='den'>3</span></span>πr³:</span><br/>
           V = <span class='frac'><span class='num'>4</span><span class='den'>3</span></span> × <span class='frac'><span class='num'>22</span><span class='den'>7</span></span> × 0.63 × 0.63 × 0.63<br/>
           = 4 × 22 × 0.03 × 0.63 × 0.63<br/>
+          = 2.64 × 0.3969<br/>
           = 1.047816 m³<br/>
           = 1.05 m³ (approx.)<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Volume = 1.05 m³ (approx.)</span></div><br/>

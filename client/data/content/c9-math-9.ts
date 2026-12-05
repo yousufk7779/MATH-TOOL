@@ -119,6 +119,7 @@ export const c9Math9: ChapterContent = {
           Area = √[<span class='frac'><span class='num'>3a</span><span class='den'>2</span></span> × <span class='frac'><span class='num'>a</span><span class='den'>2</span></span> × <span class='frac'><span class='num'>a</span><span class='den'>2</span></span> × <span class='frac'><span class='num'>a</span><span class='den'>2</span></span>]<br/>
           Area = √[<span class='frac'><span class='num'>3a⁴</span><span class='den'>16</span></span>]<br/>
           Area = <span class='frac'><span class='num'>√3 × √a⁴</span><span class='den'>√16</span></span><br/>
+          Area = <span class='frac'><span class='num'>√3 × a²</span><span class='den'>4</span></span><br/>
           Area = <span class='frac'><span class='num'>√3</span><span class='den'>4</span></span>a²<br/>
           <span class="method">When perimeter = 180 cm:</span><br/>
           a + a + a = 180<br/>
@@ -128,6 +129,7 @@ export const c9Math9: ChapterContent = {
           <span class="method">Putting a = 60 cm:</span><br/>
           Area = <span class='frac'><span class='num'>√3</span><span class='den'>4</span></span> × (60)²<br/>
           Area = <span class='frac'><span class='num'>√3</span><span class='den'>4</span></span> × 3600<br/>
+          Area = √3 × 900<br/>
           Area = 900√3 cm²<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Area = <span class='frac'><span class='num'>√3</span><span class='den'>4</span></span>a²; for perimeter 180 cm, Area = 900√3 cm²</span></div><br/>
         </div>
@@ -157,8 +159,8 @@ export const c9Math9: ChapterContent = {
           Rent = ₹(1320 × 5000)<br/>
           Rent = ₹66,00,000<br/>
           <span class="method">Rent for 3 months:</span><br/>
-          Rent = <span class='frac'><span class='num'>3</span><span class='den'>12</span></span> × 66,00,000<br/>
-          Rent = <span class='frac'><span class='num'>1</span><span class='den'>4</span></span> × 66,00,000<br/>
+          Rent = ₹(<span class='frac'><span class='num'>3</span><span class='den'>12</span></span> × 66,00,000)<br/>
+          Rent = ₹(<span class='frac'><span class='num'>1</span><span class='den'>4</span></span> × 66,00,000)<br/>
           Rent = ₹16,50,000<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Total rent = ₹16,50,000</span></div><br/>
         </div>
@@ -182,6 +184,7 @@ export const c9Math9: ChapterContent = {
           Area = √[16 × 1 × 5 × 10]<br/>
           Area = √800<br/>
           Area = √(400 × 2)<br/>
+          Area = √400 × √2<br/>
           Area = 20√2 m²<br/>
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">Area painted in colour = 20√2 m²</span></div><br/>
         </div>
