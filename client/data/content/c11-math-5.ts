@@ -121,7 +121,7 @@ export const c11Math5: ChapterContent = {
         "A):   {−3, −2, −1, 0, 1, ...}",
         "B):   {3, 4, 5, 6, ...}",
         "C):   {..., −5, −4, −3}",
-        "D):   {−3, −4, −5, ...}"
+        "D):   {..., −6, −5, −4}"
       ],
       "correctAnswer": "C",
       "explanation": "Dividing by −4 reverses the inequality: x ≤ 12 / (−4) ⇒ x ≤ −3. As integers, the set is {..., −5, −4, −3}."

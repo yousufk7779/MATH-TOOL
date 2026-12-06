@@ -184,8 +184,8 @@ export const c11Math7: ChapterContent = {
       "id": "c11-math-7-mcq-9",
       "question": "For any positive integer n, 9ⁿ⁺¹ − 8n − 9 is always divisible by:",
       "options": [
-        "A):   16",
-        "B):   32",
+        "A):   9",
+        "B):   72",
         "C):   128",
         "D):   64"
       ],
@@ -197,7 +197,7 @@ export const c11Math7: ChapterContent = {
       "question": "The value of ∑ᵣ₌₀ⁿ 3ʳ ⁿCᵣ is identically equal to:",
       "options": [
         "A):   3ⁿ",
-        "B):   2²ⁿ",
+        "B):   2ⁿ",
         "C):   4ⁿ",
         "D):   3ⁿ⁺¹"
       ],
@@ -358,7 +358,7 @@ export const c11Math7: ChapterContent = {
         "D):   10"
       ],
       "correctAnswer": "D",
-      "explanation": "The ratio of the two terms is 6⁽ⁿ⁻⁸⁾ᐟ⁴, and √6 = 6¹ᐟ². So (n − 8)/4 = 1/2, which gives n − 8 = 2 and n = 10."
+      "explanation": "The ratio of the two terms is 6 to the power (n − 8)/4, and √6 = 6 to the power 1/2. So (n − 8)/4 = 1/2, which gives n − 8 = 2 and n = 10."
     },
     {
       "id": "c11-math-7-mcq-24",
