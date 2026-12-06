@@ -10,7 +10,7 @@ export const c12Math2: ChapterContent = {
     "Trigonometric functions are periodic and not bijective over their full natural domains. Restricting their domains yields one-one and onto functions which possess inverses.",
     "The designated principal value branches are: sin⁻¹: [−1, 1] → [−π/2, π/2], cos⁻¹: [−1, 1] → [0, π], tan⁻¹: ℝ → (−π/2, π/2).",
     "Self-inversion: f(f⁻¹(x)) = x for all x in the domain, and f⁻¹(f(θ)) = θ if and only if θ lies within the principal value branch.",
-    "Complementary sum identities: sin⁻¹ x + cos⁻¹ x = π/2, tan⁻¹ x + cot⁻¹ x = π/2, sec⁻¹ x + cosec⁻¹ x = π/2."
+    "Complementary sum identities: sin⁻¹ x + cos⁻¹ x = π/2 (|x| ≤ 1), tan⁻¹ x + cot⁻¹ x = π/2 (x ∈ ℝ), sec⁻¹ x + cosec⁻¹ x = π/2 (|x| ≥ 1)."
   ],
   "definitions": [
     {
@@ -37,15 +37,15 @@ export const c12Math2: ChapterContent = {
     },
     {
       "name": "tan⁻¹ x + tan⁻¹ y",
-      "formula": "tan⁻¹((x + y)/(1 − xy))"
+      "formula": "tan⁻¹((x + y)/(1 − xy)), xy < 1"
     },
     {
       "name": "2 tan⁻¹ x (in terms of sin)",
-      "formula": "sin⁻¹(2x / (1 + x²))"
+      "formula": "sin⁻¹(2x / (1 + x²)), |x| ≤ 1"
     },
     {
       "name": "2 tan⁻¹ x (in terms of cos)",
-      "formula": "cos⁻¹((1 − x²) / (1 + x²))"
+      "formula": "cos⁻¹((1 − x²) / (1 + x²)), x ≥ 0"
     }
   ],
   "exercises": [
@@ -190,7 +190,7 @@ export const c12Math2: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "B",
-      "explanation": "tan⁻¹(1) = π/4. For tan⁻¹(2) + tan⁻¹(3), since 2·3 = 6 > 1, the sum is π + tan⁻¹((2+3)/(1-6)) = π + tan⁻¹(−1) = π − π/4. Adding tan⁻¹(1) gives π/4 + π − π/4 = π."
+      "explanation": "tan⁻¹(1) = π/4. For tan⁻¹(2) + tan⁻¹(3), since 2·3 = 6 > 1, the sum is π + tan⁻¹((2 + 3)/(1 − 6)) = π + tan⁻¹(−1) = π − π/4. Adding tan⁻¹(1) gives π/4 + π − π/4 = π."
     },
     {
       "id": "c12-math-2-mcq-11",
@@ -230,7 +230,7 @@ export const c12Math2: ChapterContent = {
     },
     {
       "id": "c12-math-2-mcq-14",
-      "question": "The expression tan⁻¹(cos x / (1 − sin x)) simplifies to:",
+      "question": "For −3π/2 < x < π/2, the expression tan⁻¹(cos x / (1 − sin x)) simplifies to:",
       "options": [
         "A):   π/4 + x/2",
         "B):   π/4 − x/2",
@@ -238,7 +238,7 @@ export const c12Math2: ChapterContent = {
         "D):   π/2 − x"
       ],
       "correctAnswer": "A",
-      "explanation": "cos x / (1 − sin x) = sin(π/2 − x) / (1 − cos(π/2 − x)) = cot(π/4 − x/2) = tan(π/4 + x/2). Thus tan⁻¹(tan(π/4 + x/2)) = π/4 + x/2, for −π/2 < x < π/2."
+      "explanation": "cos x / (1 − sin x) = sin(π/2 − x) / (1 − cos(π/2 − x)) = cot(π/4 − x/2) = tan(π/4 + x/2). Thus tan⁻¹(tan(π/4 + x/2)) = π/4 + x/2, because π/4 + x/2 lies in (−π/2, π/2) for −3π/2 < x < π/2."
     },
     {
       "id": "c12-math-2-mcq-15",
@@ -314,7 +314,7 @@ export const c12Math2: ChapterContent = {
     },
     {
       "id": "c12-math-2-mcq-21",
-      "question": "The value of tan⁻¹(x/y) − tan⁻¹((x − y)/(x + y)) is:",
+      "question": "For x, y > 0, the value of tan⁻¹(x/y) − tan⁻¹((x − y)/(x + y)) is:",
       "options": [
         "A):   π/2",
         "B):   π/4",

@@ -222,15 +222,15 @@ export const c12Math4: ChapterContent = {
     },
     {
       "id": "c12-math-4-mcq-10",
-      "question": "The relation between a minor M_ij and its cofactor A_ij is given by:",
+      "question": "The relation between a minor Mᵢⱼ and its cofactor Aᵢⱼ is given by:",
       "options": [
-        "A):   A_ij = (−1)ⁱ M_ij",
-        "B):   A_ij = (−1)ʲ M_ij",
-        "C):   A_ij = (−1)^(i+j) M_ij",
-        "D):   A_ij = M_ij"
+        "A):   Aᵢⱼ = (−1)ⁱ Mᵢⱼ",
+        "B):   Aᵢⱼ = (−1)ʲ Mᵢⱼ",
+        "C):   Aᵢⱼ = (−1)ⁱ⁺ʲ Mᵢⱼ",
+        "D):   Aᵢⱼ = Mᵢⱼ"
       ],
       "correctAnswer": "C",
-      "explanation": "Cofactor A_ij incorporates the checkerboard sign factor (−1)^(i+j) multiplied by the minor M_ij."
+      "explanation": "Cofactor Aᵢⱼ is the minor Mᵢⱼ multiplied by the sign factor (−1)ⁱ⁺ʲ."
     },
     {
       "id": "c12-math-4-mcq-11",
@@ -366,7 +366,7 @@ export const c12Math4: ChapterContent = {
     },
     {
       "id": "c12-math-4-mcq-22",
-      "question": "The value of the cyclic determinant |1 a a²; 1 b b²; 1 c c²| is equal to:",
+      "question": "The value of the determinant |1 a a²; 1 b b²; 1 c c²| is equal to:",
       "options": [
         "A):   (a + b)(b + c)(c + a)",
         "B):   (a − b)(b − c)(c − a)",
@@ -383,10 +383,10 @@ export const c12Math4: ChapterContent = {
         "A):   256",
         "B):   512",
         "C):   1024",
-        "D):   2048"
+        "D):   8192"
       ],
       "correctAnswer": "D",
-      "explanation": "|2A| = 2³|A| = 8 × 4 = 32. |adj(2A)| = |2A|² = 32² = 1024. Then |2 adj(2A)| = 2³ × 1024 = 8 × 1024 = 2048."
+      "explanation": "|2A| = 2³|A| = 8 × 4 = 32. |adj(2A)| = |2A|² = 32² = 1024. Then |2 adj(2A)| = 2³ × 1024 = 8 × 1024 = 8192."
     },
     {
       "id": "c12-math-4-mcq-24",

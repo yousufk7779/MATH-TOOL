@@ -46,7 +46,7 @@ export const c12Math3: ChapterContent = {
     },
     {
       "name": "Total Matrices with entries 0 or 1",
-      "formula": "2^(mn)"
+      "formula": "2ᵐⁿ (order m × n)"
     }
   ],
   "exercises": [
@@ -251,7 +251,7 @@ export const c12Math3: ChapterContent = {
         "D):   3"
       ],
       "correctAnswer": "A",
-      "explanation": "A² = [1 −2; 4 −4]. kA − 2I = [3k-2 −2k; 4k −2k-2]. Equating gives −2k = −2 ⇒ k = 1."
+      "explanation": "A² = [1 −2; 4 −4]. kA − 2I = [3k − 2 −2k; 4k −2k − 2]. Equating gives −2k = −2 ⇒ k = 1."
     },
     {
       "id": "c12-math-3-mcq-15",
