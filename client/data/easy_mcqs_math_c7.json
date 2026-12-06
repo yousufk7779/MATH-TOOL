@@ -9,24 +9,24 @@
   },
   {
     "id": "mq7-2",
-    "question": "What is -10 + 10 equal to?",
-    "options": ["(A) 20", "(B) -20", "(C) 0", "(D) 1"],
+    "question": "What is −10 + 10 equal to?",
+    "options": ["(A) 20", "(B) −20", "(C) 0", "(D) 1"],
     "correctAnswer": "C",
     "chapterId": "math7-mix",
     "chapterTitle": "Integers"
   },
   {
     "id": "mq7-3",
-    "question": "The additive inverse of -5 is:",
-    "options": ["(A) -5", "(B) 5", "(C) 0", "(D) 1"],
+    "question": "The additive inverse of −5 is:",
+    "options": ["(A) −5", "(B) 5", "(C) 0", "(D) 1"],
     "correctAnswer": "B",
     "chapterId": "math7-mix",
     "chapterTitle": "Integers"
   },
   {
     "id": "mq7-4",
-    "question": "Product of -3 and -4 is:",
-    "options": ["(A) -12", "(B) 12", "(C) -7", "(D) 7"],
+    "question": "Product of −3 and −4 is:",
+    "options": ["(A) −12", "(B) 12", "(C) −7", "(D) 7"],
     "correctAnswer": "B",
     "chapterId": "math7-mix",
     "chapterTitle": "Integers"
@@ -34,7 +34,7 @@
   {
     "id": "mq7-5",
     "question": "Which of the following is the identity for addition of integers?",
-    "options": ["(A) 1", "(B) 0", "(C) -1", "(D) None"],
+    "options": ["(A) 1", "(B) 0", "(C) −1", "(D) None"],
     "correctAnswer": "B",
     "chapterId": "math7-mix",
     "chapterTitle": "Integers"
@@ -50,14 +50,14 @@
   {
     "id": "mq7-7",
     "question": "The reciprocal of 2/3 is:",
-    "options": ["(A) 3/2", "(B) -2/3", "(C) 1", "(D) 0"],
+    "options": ["(A) 3/2", "(B) −2/3", "(C) 1", "(D) 0"],
     "correctAnswer": "A",
     "chapterId": "math7-mix",
     "chapterTitle": "Fractions and Decimals"
   },
   {
     "id": "mq7-8",
-    "question": "0.1 x 0.1 is equal to:",
+    "question": "0.1 × 0.1 is equal to:",
     "options": ["(A) 0.1", "(B) 0.01", "(C) 1.1", "(D) 0.11"],
     "correctAnswer": "B",
     "chapterId": "math7-mix",
@@ -145,7 +145,7 @@
   },
   {
     "id": "mq7-19",
-    "question": "If 3n - 2 = 46, then n is:",
+    "question": "If 3n − 2 = 46, then n is:",
     "options": ["(A) 14", "(B) 15", "(C) 16", "(D) 18"],
     "correctAnswer": "C",
     "chapterId": "math7-mix",
@@ -305,7 +305,7 @@
   },
   {
     "id": "mq7-34",
-    "question": "Profit = Selling Price - ______.",
+    "question": "Profit = Selling Price − ______.",
     "options": ["(A) Loss", "(B) Cost Price", "(C) Discount", "(D) Principal"],
     "correctAnswer": "B",
     "chapterId": "math7-mix",
@@ -322,7 +322,7 @@
   {
     "id": "mq7-36",
     "question": "Which of these is a rational number?",
-    "options": ["(A) 0", "(B) 5", "(C) -3/4", "(D) All of these"],
+    "options": ["(A) 0", "(B) 5", "(C) −3/4", "(D) All of these"],
     "correctAnswer": "D",
     "chapterId": "math7-mix",
     "chapterTitle": "Rational Numbers"
@@ -330,15 +330,15 @@
   {
     "id": "mq7-37",
     "question": "The additive inverse of 2/3 is:",
-    "options": ["(A) 3/2", "(B) -2/3", "(C) 1", "(D) 0"],
+    "options": ["(A) 3/2", "(B) −2/3", "(C) 1", "(D) 0"],
     "correctAnswer": "B",
     "chapterId": "math7-mix",
     "chapterTitle": "Rational Numbers"
   },
   {
     "id": "mq7-38",
-    "question": "Standard form of -18/45 is:",
-    "options": ["(A) -2/5", "(B) -9/15", "(C) 2/5", "(D) -6/15"],
+    "question": "Standard form of −18/45 is:",
+    "options": ["(A) −2/5", "(B) −9/15", "(C) 2/5", "(D) −6/15"],
     "correctAnswer": "A",
     "chapterId": "math7-mix",
     "chapterTitle": "Rational Numbers"
@@ -353,8 +353,8 @@
   },
   {
     "id": "mq7-40",
-    "question": "Product of 2/3 and -3/2 is:",
-    "options": ["(A) 1", "(B) -1", "(C) 0", "(D) 4/9"],
+    "question": "Product of 2/3 and −3/2 is:",
+    "options": ["(A) 1", "(B) −1", "(C) 0", "(D) 4/9"],
     "correctAnswer": "B",
     "chapterId": "math7-mix",
     "chapterTitle": "Rational Numbers"
@@ -363,10 +363,10 @@
     "id": "mq7-41",
     "question": "Area of a rectangle is:",
     "options": [
-      "(A) Side x Side",
-      "(B) Length x Breadth",
+      "(A) Side × Side",
+      "(B) Length × Breadth",
       "(C) 2(L+B)",
-      "(D) 1/2 x B x H"
+      "(D) 1/2 × B × H"
     ],
     "correctAnswer": "B",
     "chapterId": "math7-mix",
@@ -454,7 +454,7 @@
   {
     "id": "mq7-50",
     "question": "Sum of x and y is written as:",
-    "options": ["(A) xy", "(B) x-y", "(C) x+y", "(D) x/y"],
+    "options": ["(A) xy", "(B) x−y", "(C) x+y", "(D) x/y"],
     "correctAnswer": "C",
     "chapterId": "math7-mix",
     "chapterTitle": "Algebraic Expressions"
@@ -477,7 +477,7 @@
   },
   {
     "id": "mq7-53",
-    "question": "a\u1d50 x a\u207f is equal to:",
+    "question": "a\u1d50 × a\u207f is equal to:",
     "options": [
       "(A) a\u1d50\u207f",
       "(B) a\u1d50\u207a\u207f",
@@ -492,10 +492,10 @@
     "id": "mq7-54",
     "question": "Standard form of 5000 is:",
     "options": [
-      "(A) 5 x 10\u00b3",
-      "(B) 50 x 10\u00b2",
-      "(C) 0.5 x 10\u2074",
-      "(D) 500 x 10\u00b9"
+      "(A) 5 × 10\u00b3",
+      "(B) 50 × 10\u00b2",
+      "(C) 0.5 × 10\u2074",
+      "(D) 500 × 10\u00b9"
     ],
     "correctAnswer": "A",
     "chapterId": "math7-mix",
@@ -535,7 +535,7 @@
   },
   {
     "id": "mq7-59",
-    "question": "Angle of rotation for a regular hexagon is:",
+    "question": "The smallest angle of rotation for a regular hexagon is:",
     "options": [
       "(A) 90\u00b0",
       "(B) 60\u00b0",
@@ -588,8 +588,8 @@
   },
   {
     "id": "mq7-65",
-    "question": "Euler's formula is F + V - E = ______.",
-    "options": ["(A) 0", "(B) 1", "(C) 2", "(D) -1"],
+    "question": "Euler's formula is F + V − E = ______.",
+    "options": ["(A) 0", "(B) 1", "(C) 2", "(D) −1"],
     "correctAnswer": "C",
     "chapterId": "math7-mix",
     "chapterTitle": "Visualising Solid Shapes"

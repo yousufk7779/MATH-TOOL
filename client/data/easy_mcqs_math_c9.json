@@ -52,7 +52,7 @@
   {
     "id": "mq9-6",
     "question": "Which is the smallest natural number?",
-    "options": ["(A) 0", "(B) 1", "(C) -1", "(D) None"],
+    "options": ["(A) 0", "(B) 1", "(C) −1", "(D) None"],
     "correctAnswer": "B",
     "chapterId": "math9-mix",
     "chapterTitle": "Number Systems"
@@ -60,7 +60,7 @@
   {
     "id": "mq9-7",
     "question": "Which is the smallest whole number?",
-    "options": ["(A) 0", "(B) 1", "(C) -1", "(D) None"],
+    "options": ["(A) 0", "(B) 1", "(C) −1", "(D) None"],
     "correctAnswer": "A",
     "chapterId": "math9-mix",
     "chapterTitle": "Number Systems"
@@ -150,7 +150,7 @@
   {
     "id": "mq9-17",
     "question": "The zero of the polynomial p(x) = 2x + 5 is:",
-    "options": ["(A) 2/5", "(B) 5/2", "(C) -5/2", "(D) -2/5"],
+    "options": ["(A) 2/5", "(B) 5/2", "(C) −5/2", "(D) −2/5"],
     "correctAnswer": "C",
     "chapterId": "math9-mix",
     "chapterTitle": "Polynomials"
@@ -173,16 +173,16 @@
   },
   {
     "id": "mq9-20",
-    "question": "The value of p(x) = 5x - 4x² + 3 at x = 0 is:",
-    "options": ["(A) 3", "(B) 5", "(C) -4", "(D) 0"],
+    "question": "The value of p(x) = 5x − 4x² + 3 at x = 0 is:",
+    "options": ["(A) 3", "(B) 5", "(C) −4", "(D) 0"],
     "correctAnswer": "A",
     "chapterId": "math9-mix",
     "chapterTitle": "Polynomials"
   },
   {
     "id": "mq9-21",
-    "question": "If x + 1 is a factor of p(x), then p(-1) is:",
-    "options": ["(A) 1", "(B) -1", "(C) 0", "(D) None"],
+    "question": "If x + 1 is a factor of p(x), then p(−1) is:",
+    "options": ["(A) 1", "(B) −1", "(C) 0", "(D) None"],
     "correctAnswer": "C",
     "chapterId": "math9-mix",
     "chapterTitle": "Polynomials"
@@ -192,9 +192,9 @@
     "question": "(a + b)² is equal to:",
     "options": [
       "(A) a² + b²",
-      "(B) a² - b² + 2ab",
+      "(B) a² − b² + 2ab",
       "(C) a² + b² + 2ab",
-      "(D) a² + b² - 2ab"
+      "(D) a² + b² − 2ab"
     ],
     "correctAnswer": "C",
     "chapterId": "math9-mix",
@@ -255,12 +255,12 @@
   },
   {
     "id": "mq9-29",
-    "question": "Factor of x² - 4 is:",
+    "question": "Factor of x² − 4 is:",
     "options": [
-      "(A) (x-2)(x-2)",
-      "(B) (x+2)(x+2)",
-      "(C) (x-2)(x+2)",
-      "(D) (x-4)(x+1)"
+      "(A) (x − 2)(x − 2)",
+      "(B) (x + 2)(x + 2)",
+      "(C) (x − 2)(x + 2)",
+      "(D) (x − 4)(x + 1)"
     ],
     "correctAnswer": "C",
     "chapterId": "math9-mix",
@@ -284,7 +284,7 @@
   },
   {
     "id": "mq9-32",
-    "question": "The point (-3, 0) lies on:",
+    "question": "The point (−3, 0) lies on:",
     "options": [
       "(A) X-axis",
       "(B) Y-axis",
@@ -298,7 +298,7 @@
   {
     "id": "mq9-33",
     "question": "Abscissa of all points on the Y-axis is:",
-    "options": ["(A) 1", "(B) Any number", "(C) 0", "(D) -1"],
+    "options": ["(A) 1", "(B) Any number", "(C) 0", "(D) −1"],
     "correctAnswer": "C",
     "chapterId": "math9-mix",
     "chapterTitle": "Coordinate Geometry"
@@ -314,7 +314,7 @@
   {
     "id": "mq9-35",
     "question": "The signs of coordinates in the second quadrant are:",
-    "options": ["(A) (+, +)", "(B) (-, +)", "(C) (-, -)", "(D) (+, -)"],
+    "options": ["(A) (+, +)", "(B) (−, +)", "(C) (−, −)", "(D) (+, −)"],
     "correctAnswer": "B",
     "chapterId": "math9-mix",
     "chapterTitle": "Coordinate Geometry"
@@ -382,7 +382,7 @@
   },
   {
     "id": "mq9-43",
-    "question": "Point (2, -3) lies in which quadrant?",
+    "question": "Point (2, −3) lies in which quadrant?",
     "options": ["(A) I", "(B) II", "(C) III", "(D) IV"],
     "correctAnswer": "D",
     "chapterId": "math9-mix",
@@ -390,7 +390,7 @@
   },
   {
     "id": "mq9-44",
-    "question": "Point (-1, 4) lies in which quadrant?",
+    "question": "Point (−1, 4) lies in which quadrant?",
     "options": ["(A) I", "(B) II", "(C) III", "(D) IV"],
     "correctAnswer": "B",
     "chapterId": "math9-mix",
@@ -420,7 +420,7 @@
   {
     "id": "mq9-47",
     "question": "Any point on the line y = x is of the form:",
-    "options": ["(A) (a, a)", "(B) (0, a)", "(C) (a, 0)", "(D) (a, -a)"],
+    "options": ["(A) (a, a)", "(B) (0, a)", "(C) (a, 0)", "(D) (a, −a)"],
     "correctAnswer": "A",
     "chapterId": "math9-mix",
     "chapterTitle": "Linear Equations"
@@ -459,7 +459,7 @@
     "question": "The point (1, 2) lies on the graph of:",
     "options": [
       "(A) x + y = 3",
-      "(B) x - y = 1",
+      "(B) x − y = 1",
       "(C) 2x + y = 5",
       "(D) x + 2y = 4"
     ],
@@ -482,7 +482,7 @@
       "(A) x + 0y = 7",
       "(B) 0x + y = 7",
       "(C) x + y = 7",
-      "(D) x = 7"
+      "(D) 0x + 0y = 7"
     ],
     "correctAnswer": "A",
     "chapterId": "math9-mix",
@@ -491,7 +491,7 @@
   {
     "id": "mq9-54",
     "question": "The graph of the linear equation x + y = 0 passes through:",
-    "options": ["(A) (1, 1)", "(B) (0, 0)", "(C) (-1, 1)", "(D) Both B and C"],
+    "options": ["(A) (1, 1)", "(B) (0, 0)", "(C) (−1, 1)", "(D) Both B and C"],
     "correctAnswer": "D",
     "chapterId": "math9-mix",
     "chapterTitle": "Linear Equations"
@@ -499,7 +499,7 @@
   {
     "id": "mq9-55",
     "question": "A linear equation in two variables is of the form ax + by + c = 0 where:",
-    "options": ["(A) a=0, b=0", "(B) a≠0, b≠0", "(C) a=1, b=1", "(D) None"],
+    "options": ["(A) a=0, b=0", "(B) a and b are not both zero", "(C) a=1, b=1", "(D) None"],
     "correctAnswer": "B",
     "chapterId": "math9-mix",
     "chapterTitle": "Linear Equations"
@@ -533,7 +533,7 @@
   {
     "id": "mq9-58",
     "question": "The graph of y = mx passes through:",
-    "options": ["(A) X-axis", "(B) Y-axis", "(C) Origin", "(D) None"],
+    "options": ["(A) (0, 1)", "(B) (0, −1)", "(C) Origin", "(D) None"],
     "correctAnswer": "C",
     "chapterId": "math9-mix",
     "chapterTitle": "Linear Equations"
@@ -554,7 +554,7 @@
   {
     "id": "mq9-60",
     "question": "The solution of 2x + 5 = 0 is:",
-    "options": ["(A) 2.5", "(B) -2.5", "(C) 5", "(D) 2"],
+    "options": ["(A) 2.5", "(B) −2.5", "(C) 5", "(D) 2"],
     "correctAnswer": "B",
     "chapterId": "math9-mix",
     "chapterTitle": "Linear Equations"
@@ -636,7 +636,7 @@
   {
     "id": "mq9-69",
     "question": "An acute angle is:",
-    "options": ["(A) < 90°", "(B) > 90°", "(C) = 90°", "(D) 180°"],
+    "options": ["(A) > 0° and < 90°", "(B) > 90°", "(C) = 90°", "(D) 180°"],
     "correctAnswer": "A",
     "chapterId": "math9-mix",
     "chapterTitle": "Lines and Angles"
@@ -680,7 +680,7 @@
   },
   {
     "id": "mq9-74",
-    "question": "Interior angles on the same side of transversal are:",
+    "question": "If two parallel lines are cut by a transversal, interior angles on the same side of the transversal are:",
     "options": [
       "(A) Equal",
       "(B) Supplementary",
@@ -911,9 +911,9 @@
     "id": "mq9-97",
     "question": "A diagonal of a parallelogram divides it into two:",
     "options": [
-      "(A) Equal triangles",
+      "(A) Unequal triangles",
       "(B) Congruent triangles",
-      "(C) Similar triangles",
+      "(C) Equilateral triangles",
       "(D) None"
     ],
     "correctAnswer": "B",
@@ -1024,7 +1024,7 @@
     "id": "mq9-108",
     "question": "Equal chords of a circle subtend equal angles at:",
     "options": [
-      "(A) The circumference",
+      "(A) Any point outside the circle",
       "(B) The center",
       "(C) The minor arc",
       "(D) None"
@@ -1154,8 +1154,8 @@
     "id": "mq9-123",
     "question": "Heron's formula for area is:",
     "options": [
-      "(A) √s(s-a)(s-b)(s-c)",
-      "(B) s(s-a)(s-b)",
+      "(A) √[s(s − a)(s − b)(s − c)]",
+      "(B) s(s − a)(s − b)",
       "(C) 1/2 ab",
       "(D) abc/s"
     ],
@@ -1394,7 +1394,7 @@
     "question": "Class mark is:",
     "options": [
       "(A) (Upper+Lower)/2",
-      "(B) Upper-Lower",
+      "(B) Upper − Lower",
       "(C) Frequency",
       "(D) Cumulative frequency"
     ],
@@ -1481,7 +1481,7 @@
   },
   {
     "id": "mq9-161",
-    "question": "Mid-point of class 10-20 is:",
+    "question": "Mid-point of class 10–20 is:",
     "options": ["(A) 10", "(B) 15", "(C) 20", "(D) 30"],
     "correctAnswer": "B",
     "chapterId": "math9-mix",
@@ -1489,7 +1489,7 @@
   },
   {
     "id": "mq9-162",
-    "question": "Width of class 10-20 is:",
+    "question": "Width of class 10–20 is:",
     "options": ["(A) 5", "(B) 10", "(C) 15", "(D) 20"],
     "correctAnswer": "B",
     "chapterId": "math9-mix",
@@ -1497,7 +1497,7 @@
   },
   {
     "id": "mq9-163",
-    "question": "Upper limit of class 0-10 is:",
+    "question": "Upper limit of class 0–10 is:",
     "options": ["(A) 0", "(B) 5", "(C) 10", "(D) 15"],
     "correctAnswer": "C",
     "chapterId": "math9-mix",
@@ -1505,7 +1505,7 @@
   },
   {
     "id": "mq9-164",
-    "question": "Lower limit of class 20-30 is:",
+    "question": "Lower limit of class 20–30 is:",
     "options": ["(A) 20", "(B) 25", "(C) 30", "(D) 50"],
     "correctAnswer": "A",
     "chapterId": "math9-mix",
@@ -1521,7 +1521,7 @@
   },
   {
     "id": "mq9-166",
-    "question": "The sum of probabilities of all events is:",
+    "question": "The sum of the probabilities of all the outcomes of an experiment is:",
     "options": ["(A) 0", "(B) 0.5", "(C) 1", "(D) None"],
     "correctAnswer": "C",
     "chapterId": "math9-mix",
@@ -1563,7 +1563,7 @@
     "id": "mq9-171",
     "question": "In a single throw of a dice, P(getting 6) is:",
     "options": ["(A) 1/6", "(B) 1", "(C) 0", "(D) 1/2"],
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "chapterId": "math9-mix",
     "chapterTitle": "Probability"
   },
@@ -1654,7 +1654,7 @@
   },
   {
     "id": "mq9-182",
-    "question": "Upper limit of class 0-10 is:",
+    "question": "Upper limit of class 0–10 is:",
     "options": ["(A) 0", "(B) 5", "(C) 10", "(D) 15"],
     "correctAnswer": "C",
     "chapterId": "math9-mix",
@@ -1680,7 +1680,7 @@
     "id": "mq9-185",
     "question": "Equal chords of a circle subtend equal angles at:",
     "options": [
-      "(A) The circumference",
+      "(A) Any point outside the circle",
       "(B) The center",
       "(C) The minor arc",
       "(D) None"
@@ -1718,7 +1718,7 @@
     "question": "Class mark is:",
     "options": [
       "(A) (Upper+Lower)/2",
-      "(B) Upper-Lower",
+      "(B) Upper − Lower",
       "(C) Frequency",
       "(D) Cumulative frequency"
     ],
@@ -1731,9 +1731,9 @@
     "question": "(a + b)² is equal to:",
     "options": [
       "(A) a² + b²",
-      "(B) a² - b² + 2ab",
+      "(B) a² − b² + 2ab",
       "(C) a² + b² + 2ab",
-      "(D) a² + b² - 2ab"
+      "(D) a² + b² − 2ab"
     ],
     "correctAnswer": "C",
     "chapterId": "math9-mix",

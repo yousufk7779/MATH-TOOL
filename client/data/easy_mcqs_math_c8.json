@@ -2,7 +2,7 @@
   {
     "id": "mq8-1",
     "question": "Which of the following is a rational number?",
-    "options": ["(A) 0", "(B) 1", "(C) -5", "(D) All of these"],
+    "options": ["(A) 0", "(B) 1", "(C) −5", "(D) All of these"],
     "correctAnswer": "D",
     "chapterId": "math8-mix",
     "chapterTitle": "Rational Numbers"
@@ -10,15 +10,15 @@
   {
     "id": "mq8-2",
     "question": "The additive inverse of 2/8 is:",
-    "options": ["(A) -2/8", "(B) 8/2", "(C) 0", "(D) 1"],
+    "options": ["(A) −2/8", "(B) 8/2", "(C) 0", "(D) 1"],
     "correctAnswer": "A",
     "chapterId": "math8-mix",
     "chapterTitle": "Rational Numbers"
   },
   {
     "id": "mq8-3",
-    "question": "The multiplicative inverse of -13 is:",
-    "options": ["(A) 13", "(B) 1/-13", "(C) 1", "(D) 0"],
+    "question": "The multiplicative inverse of −13 is:",
+    "options": ["(A) 13", "(B) −1/13", "(C) 1", "(D) 0"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Rational Numbers"
@@ -47,15 +47,15 @@
   {
     "id": "mq8-6",
     "question": "The numbers ______ and ______ are their own reciprocals.",
-    "options": ["(A) 0, 1", "(B) 1, -1", "(C) 0, -1", "(D) 2, -2"],
+    "options": ["(A) 0, 1", "(B) 1, −1", "(C) 0, −1", "(D) 2, −2"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Rational Numbers"
   },
   {
     "id": "mq8-7",
-    "question": "The reciprocal of -5 is:",
-    "options": ["(A) 5", "(B) 1/5", "(C) -1/5", "(D) 0"],
+    "question": "The reciprocal of −5 is:",
+    "options": ["(A) 5", "(B) 1/5", "(C) −1/5", "(D) 0"],
     "correctAnswer": "C",
     "chapterId": "math8-mix",
     "chapterTitle": "Rational Numbers"
@@ -63,7 +63,7 @@
   {
     "id": "mq8-8",
     "question": "Reciprocal of 1/x, where x ≠ 0 is:",
-    "options": ["(A) 1", "(B) x", "(C) 0", "(D) -x"],
+    "options": ["(A) 1", "(B) x", "(C) 0", "(D) −x"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Rational Numbers"
@@ -71,7 +71,7 @@
   {
     "id": "mq8-9",
     "question": "The product of a rational number and its reciprocal is:",
-    "options": ["(A) 0", "(B) 1", "(C) -1", "(D) None"],
+    "options": ["(A) 0", "(B) 1", "(C) −1", "(D) None"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Rational Numbers"
@@ -92,7 +92,7 @@
   {
     "id": "mq8-11",
     "question": "Which is the identity for addition of rational numbers?",
-    "options": ["(A) 1", "(B) 0", "(C) -1", "(D) None"],
+    "options": ["(A) 1", "(B) 0", "(C) −1", "(D) None"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Rational Numbers"
@@ -100,7 +100,7 @@
   {
     "id": "mq8-12",
     "question": "Which is the identity for multiplication of rational numbers?",
-    "options": ["(A) 1", "(B) 0", "(C) -1", "(D) None"],
+    "options": ["(A) 1", "(B) 0", "(C) −1", "(D) None"],
     "correctAnswer": "A",
     "chapterId": "math8-mix",
     "chapterTitle": "Rational Numbers"
@@ -136,7 +136,7 @@
   },
   {
     "id": "mq8-16",
-    "question": "The solution of 2x - 3 = 7 is:",
+    "question": "The solution of 2x − 3 = 7 is:",
     "options": ["(A) 2", "(B) 5", "(C) 10", "(D) 4"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
@@ -153,7 +153,7 @@
   {
     "id": "mq8-18",
     "question": "If x/3 + 1 = 7/15, then x is:",
-    "options": ["(A) -8/5", "(B) 8/5", "(C) 5/8", "(D) None"],
+    "options": ["(A) −8/5", "(B) 8/5", "(C) 5/8", "(D) None"],
     "correctAnswer": "A",
     "chapterId": "math8-mix",
     "chapterTitle": "Linear Equations"
@@ -169,7 +169,7 @@
   {
     "id": "mq8-20",
     "question": "Solution of 5x + 9 = 5 + 3x is:",
-    "options": ["(A) 2", "(B) -2", "(C) 4", "(D) -4"],
+    "options": ["(A) 2", "(B) −2", "(C) 4", "(D) −4"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Linear Equations"
@@ -232,7 +232,7 @@
   },
   {
     "id": "mq8-28",
-    "question": "The solution of 7x - 9 = 16 is:",
+    "question": "The solution of 7x − 9 = 16 is:",
     "options": ["(A) 25/7", "(B) 7/25", "(C) 16/7", "(D) None"],
     "correctAnswer": "A",
     "chapterId": "math8-mix",
@@ -249,7 +249,7 @@
   {
     "id": "mq8-30",
     "question": "The value of p in 17 + 6p = 9 is:",
-    "options": ["(A) -4/3", "(B) 4/3", "(C) 3/4", "(D) -3/4"],
+    "options": ["(A) −4/3", "(B) 4/3", "(C) 3/4", "(D) −3/4"],
     "correctAnswer": "A",
     "chapterId": "math8-mix",
     "chapterTitle": "Linear Equations"
@@ -352,7 +352,7 @@
   {
     "id": "mq8-41",
     "question": "Diagonals of a square ______ each other at right angles.",
-    "options": ["(A) Intersect", "(B) Bisect", "(C) Parallel", "(D) None"],
+    "options": ["(A) Coincide with", "(B) Bisect", "(C) Parallel", "(D) None"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Understanding Quadrilaterals"
@@ -375,7 +375,7 @@
   },
   {
     "id": "mq8-44",
-    "question": "Which quadrilateral has all sides equal but not necessarily all angles?",
+    "question": "Which quadrilateral has all sides equal but not necessarily all angles equal?",
     "options": [
       "(A) Square",
       "(B) Rectangle",
@@ -417,7 +417,7 @@
   },
   {
     "id": "mq8-48",
-    "question": "The data organized in groups like 0-10, 10-20 are called:",
+    "question": "The data organized in groups like 0–10, 10–20 are called:",
     "options": [
       "(A) Raw data",
       "(B) Grouped data",
@@ -481,7 +481,7 @@
   {
     "id": "mq8-54",
     "question": "Probability of an event always lies between:",
-    "options": ["(A) 0 and 1", "(B) 1 and 2", "(C) -1 and 0", "(D) None"],
+    "options": ["(A) 0 and 1", "(B) 1 and 2", "(C) −1 and 0", "(D) None"],
     "correctAnswer": "A",
     "chapterId": "math8-mix",
     "chapterTitle": "Data Handling"
@@ -538,7 +538,7 @@
     "id": "mq8-61",
     "question": "Square of an odd number is always:",
     "options": ["(A) Odd", "(B) Even", "(C) Prime", "(D) None"],
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "chapterId": "math8-mix",
     "chapterTitle": "Squares and Square Roots"
   },
@@ -584,8 +584,8 @@
   },
   {
     "id": "mq8-67",
-    "question": "Square root of 1 is:",
-    "options": ["(A) 1", "(B) 0", "(C) -1", "(D) None"],
+    "question": "Value of √1 is:",
+    "options": ["(A) 1", "(B) 0", "(C) −1", "(D) None"],
     "correctAnswer": "A",
     "chapterId": "math8-mix",
     "chapterTitle": "Squares and Square Roots"
@@ -720,8 +720,8 @@
   },
   {
     "id": "mq8-84",
-    "question": "Cube of -1 is:",
-    "options": ["(A) 1", "(B) -1", "(C) 0", "(D) None"],
+    "question": "Cube of −1 is:",
+    "options": ["(A) 1", "(B) −1", "(C) 0", "(D) None"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Cubes and Cube Roots"
@@ -768,7 +768,7 @@
   },
   {
     "id": "mq8-90",
-    "question": "Discount = ______ - SP",
+    "question": "Discount = ______ − SP",
     "options": ["(A) CP", "(B) MP", "(C) Profit", "(D) Loss"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
@@ -935,23 +935,23 @@
   {
     "id": "mq8-107",
     "question": "Value of (a+b)² is:",
-    "options": ["(A) a²+b²", "(B) a²+b²+2ab", "(C) a²+b²-2ab", "(D) None"],
+    "options": ["(A) a²+b²", "(B) a²+b²+2ab", "(C) a²+b²−2ab", "(D) None"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Algebraic Expressions"
   },
   {
     "id": "mq8-108",
-    "question": "Value of (a-b)² is:",
-    "options": ["(A) a²+b²", "(B) a²+b²+2ab", "(C) a²+b²-2ab", "(D) None"],
+    "question": "Value of (a−b)² is:",
+    "options": ["(A) a²+b²", "(B) a²+b²+2ab", "(C) a²+b²−2ab", "(D) None"],
     "correctAnswer": "C",
     "chapterId": "math8-mix",
     "chapterTitle": "Algebraic Expressions"
   },
   {
     "id": "mq8-109",
-    "question": "Value of (a+b)(a-b) is:",
-    "options": ["(A) a²+b²", "(B) a²-b²", "(C) 2ab", "(D) None"],
+    "question": "Value of (a+b)(a−b) is:",
+    "options": ["(A) a²+b²", "(B) a²−b²", "(C) 2ab", "(D) None"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Algebraic Expressions"
@@ -959,7 +959,7 @@
   {
     "id": "mq8-110",
     "question": "Product of x and y is:",
-    "options": ["(A) x+y", "(B) xy", "(C) x-y", "(D) x/y"],
+    "options": ["(A) x+y", "(B) xy", "(C) x−y", "(D) x/y"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Algebraic Expressions"
@@ -983,7 +983,7 @@
   {
     "id": "mq8-113",
     "question": "Subtract 2a from 5a:",
-    "options": ["(A) 7a", "(B) 3a", "(C) -3a", "(D) 0"],
+    "options": ["(A) 7a", "(B) 3a", "(C) −3a", "(D) 0"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Algebraic Expressions"
@@ -1127,7 +1127,7 @@
   {
     "id": "mq8-131",
     "question": "Value of 2⁰ is:",
-    "options": ["(A) 2", "(B) 1", "(C) 0", "(D) -1"],
+    "options": ["(A) 2", "(B) 1", "(C) 0", "(D) −1"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Exponents and Powers"
@@ -1135,7 +1135,7 @@
   {
     "id": "mq8-132",
     "question": "Value of 2⁻¹ is:",
-    "options": ["(A) -2", "(B) 1/2", "(C) 2", "(D) 0"],
+    "options": ["(A) −2", "(B) 1/2", "(C) 2", "(D) 0"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Exponents and Powers"
@@ -1174,16 +1174,16 @@
   },
   {
     "id": "mq8-137",
-    "question": "Value of (-1)¹⁰⁰ is:",
-    "options": ["(A) 1", "(B) -1", "(C) 0", "(D) 100"],
+    "question": "Value of (−1)¹⁰⁰ is:",
+    "options": ["(A) 1", "(B) −1", "(C) 0", "(D) 100"],
     "correctAnswer": "A",
     "chapterId": "math8-mix",
     "chapterTitle": "Exponents and Powers"
   },
   {
     "id": "mq8-138",
-    "question": "Value of (-1)¹⁰¹ is:",
-    "options": ["(A) 1", "(B) -1", "(C) 0", "(D) 101"],
+    "question": "Value of (−1)¹⁰¹ is:",
+    "options": ["(A) 1", "(B) −1", "(C) 0", "(D) 101"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Exponents and Powers"
@@ -1199,7 +1199,7 @@
   {
     "id": "mq8-140",
     "question": "Value of (2/3)⁻² is:",
-    "options": ["(A) 4/9", "(B) 9/4", "(C) -4/9", "(D) -9/4"],
+    "options": ["(A) 4/9", "(B) 9/4", "(C) −4/9", "(D) −9/4"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Exponents and Powers"
@@ -1215,7 +1215,7 @@
   {
     "id": "mq8-142",
     "question": "3⁻² is equal to:",
-    "options": ["(A) 9", "(B) 1/9", "(C) -9", "(D) -1/9"],
+    "options": ["(A) 9", "(B) 1/9", "(C) −9", "(D) −1/9"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Exponents and Powers"
@@ -1231,7 +1231,7 @@
   {
     "id": "mq8-144",
     "question": "Value of (1/2)⁻⁵ is:",
-    "options": ["(A) 32", "(B) 1/32", "(C) -32", "(D) 10"],
+    "options": ["(A) 32", "(B) 1/32", "(C) −32", "(D) 10"],
     "correctAnswer": "A",
     "chapterId": "math8-mix",
     "chapterTitle": "Exponents and Powers"
@@ -1247,7 +1247,7 @@
   {
     "id": "mq8-146",
     "question": "If x and y are in direct proportion, then:",
-    "options": ["(A) x/y = k", "(B) xy = k", "(C) x+y = k", "(D) x-y = k"],
+    "options": ["(A) x/y = k", "(B) xy = k", "(C) x+y = k", "(D) x−y = k"],
     "correctAnswer": "A",
     "chapterId": "math8-mix",
     "chapterTitle": "Direct and Inverse Proportions"
@@ -1255,7 +1255,7 @@
   {
     "id": "mq8-147",
     "question": "If x and y are in inverse proportion, then:",
-    "options": ["(A) x/y = k", "(B) xy = k", "(C) x+y = k", "(D) x-y = k"],
+    "options": ["(A) x/y = k", "(B) xy = k", "(C) x+y = k", "(D) x−y = k"],
     "correctAnswer": "B",
     "chapterId": "math8-mix",
     "chapterTitle": "Direct and Inverse Proportions"
@@ -1374,7 +1374,7 @@
   },
   {
     "id": "mq8-162",
-    "question": "Common factor of 12a²b and 15ab² is:",
+    "question": "Highest common factor of 12a²b and 15ab² is:",
     "options": ["(A) 3ab", "(B) ab", "(C) 3", "(D) None"],
     "correctAnswer": "A",
     "chapterId": "math8-mix",
@@ -1390,11 +1390,11 @@
   },
   {
     "id": "mq8-164",
-    "question": "Factors of x² - 9 are:",
+    "question": "Factors of x² − 9 are:",
     "options": [
-      "(A) (x-3)(x-3)",
+      "(A) (x−3)(x−3)",
       "(B) (x+3)(x+3)",
-      "(C) (x-3)(x+3)",
+      "(C) (x−3)(x+3)",
       "(D) None"
     ],
     "correctAnswer": "C",
@@ -1406,8 +1406,8 @@
     "question": "Factors of a² + 2ab + b² are:",
     "options": [
       "(A) (a+b)(a+b)",
-      "(B) (a-b)(a-b)",
-      "(C) (a+b)(a-b)",
+      "(B) (a−b)(a−b)",
+      "(C) (a+b)(a−b)",
       "(D) None"
     ],
     "correctAnswer": "A",
@@ -1416,11 +1416,11 @@
   },
   {
     "id": "mq8-166",
-    "question": "Factors of a² - 2ab + b² are:",
+    "question": "Factors of a² − 2ab + b² are:",
     "options": [
       "(A) (a+b)(a+b)",
-      "(B) (a-b)(a-b)",
-      "(C) (a+b)(a-b)",
+      "(B) (a−b)(a−b)",
+      "(C) (a+b)(a−b)",
       "(D) None"
     ],
     "correctAnswer": "B",
@@ -1429,8 +1429,8 @@
   },
   {
     "id": "mq8-167",
-    "question": "Factorise 10x - 25:",
-    "options": ["(A) 5(2x-5)", "(B) 2(5x-10)", "(C) 10(x-2.5)", "(D) None"],
+    "question": "Factorise 10x − 25:",
+    "options": ["(A) 5(2x−5)", "(B) 2(5x−10)", "(C) 10(x−5)", "(D) None"],
     "correctAnswer": "A",
     "chapterId": "math8-mix",
     "chapterTitle": "Factorisation"
@@ -1440,7 +1440,7 @@
     "question": "Factors of x² + 5x + 6 are:",
     "options": [
       "(A) (x+2)(x+3)",
-      "(B) (x-2)(x-3)",
+      "(B) (x−2)(x−3)",
       "(C) (x+1)(x+6)",
       "(D) None"
     ],
@@ -1466,11 +1466,11 @@
   },
   {
     "id": "mq8-171",
-    "question": "Factors of y² - 7y + 12 are:",
+    "question": "Factors of y² − 7y + 12 are:",
     "options": [
-      "(A) (y-3)(y-4)",
+      "(A) (y−3)(y−4)",
       "(B) (y+3)(y+4)",
-      "(C) (y-2)(y-6)",
+      "(C) (y−2)(y−6)",
       "(D) None"
     ],
     "correctAnswer": "A",
@@ -1479,7 +1479,7 @@
   },
   {
     "id": "mq8-172",
-    "question": "Is (x-1) a factor of x² - 1?",
+    "question": "Is (x−1) a factor of x² − 1?",
     "options": ["(A) Yes", "(B) No", "(C) Maybe", "(D) None"],
     "correctAnswer": "A",
     "chapterId": "math8-mix",
@@ -1487,11 +1487,11 @@
   },
   {
     "id": "mq8-173",
-    "question": "Factorise z² - 4z - 12:",
+    "question": "Factorise z² − 4z − 12:",
     "options": [
-      "(A) (z-6)(z+2)",
-      "(B) (z+6)(z-2)",
-      "(C) (z-4)(z-3)",
+      "(A) (z−6)(z+2)",
+      "(B) (z+6)(z−2)",
+      "(C) (z−4)(z−3)",
       "(D) None"
     ],
     "correctAnswer": "A",
@@ -1500,7 +1500,7 @@
   },
   {
     "id": "mq8-174",
-    "question": "Common factor of 14pq and 28p²q² is:",
+    "question": "Highest common factor of 14pq and 28p²q² is:",
     "options": ["(A) 14pq", "(B) 7pq", "(C) 2pq", "(D) None"],
     "correctAnswer": "A",
     "chapterId": "math8-mix",

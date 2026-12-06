@@ -18,7 +18,7 @@
   {
     "id": "em-3",
     "question": "If the sum of zeros of ax\u00b2 + bx + c is 0, then b is:",
-    "options": ["(A) 1", "(B) -1", "(C) 0", "(D) a"],
+    "options": ["(A) 1", "(B) \u22121", "(C) 0", "(D) a"],
     "correctAnswer": "C",
     "chapterId": "easy",
     "chapterTitle": "Maths Basics"
@@ -171,7 +171,7 @@
   },
   {
     "id": "em-21",
-    "question": "An equation of the form ax + by + c = 0 represents a:",
+    "question": "An equation of the form ax + by + c = 0 (a, b not both zero) represents a:",
     "options": ["(A) Circle", "(B) Straight line", "(C) Parabola", "(D) Point"],
     "correctAnswer": "B",
     "chapterId": "easy",
@@ -201,7 +201,7 @@
   {
     "id": "em-24",
     "question": "Sum of first n natural numbers is:",
-    "options": ["(A) n(n+1)/2", "(B) n\u00b2/2", "(C) n(n-1)/2", "(D) 2n"],
+    "options": ["(A) n(n+1)/2", "(B) n\u00b2/2", "(C) n(n\u22121)/2", "(D) 2n"],
     "correctAnswer": "A",
     "chapterId": "easy",
     "chapterTitle": "Maths Basics"
@@ -209,7 +209,7 @@
   {
     "id": "em-25",
     "question": "The value of sin\u00b2\u03b8 + cos\u00b2\u03b8 is:",
-    "options": ["(A) 0", "(B) 1", "(C) -1", "(D) sin \u03b8"],
+    "options": ["(A) 0", "(B) 1", "(C) \u22121", "(D) sin \u03b8"],
     "correctAnswer": "B",
     "chapterId": "easy",
     "chapterTitle": "Maths Basics"
@@ -217,7 +217,7 @@
   {
     "id": "em-26",
     "question": "Which is the smallest natural number?",
-    "options": ["(A) 0", "(B) 1", "(C) -1", "(D) None"],
+    "options": ["(A) 0", "(B) 1", "(C) \u22121", "(D) None"],
     "correctAnswer": "B",
     "chapterId": "easy",
     "chapterTitle": "Maths Basics"
@@ -284,9 +284,9 @@
     "id": "em-33",
     "question": "The empirical relation between Mean, Median, Mode is:",
     "options": [
-      "(A) Mode = 3 Median - 2 Mean",
-      "(B) Median = 3 Mode - 2 Mean",
-      "(C) Mean = 3 Median - 2 Mode",
+      "(A) Mode = 3 Median \u2212 2 Mean",
+      "(B) Median = 3 Mode \u2212 2 Mean",
+      "(C) Mean = 3 Median \u2212 2 Mode",
       "(D) None"
     ],
     "correctAnswer": "A",
@@ -311,7 +311,7 @@
   },
   {
     "id": "em-36",
-    "question": "The product of a rational and irrational number is always:",
+    "question": "The product of a non-zero rational number and an irrational number is always:",
     "options": ["(A) Rational", "(B) Irrational", "(C) Zero", "(D) One"],
     "correctAnswer": "B",
     "chapterId": "easy",
@@ -332,8 +332,8 @@
   },
   {
     "id": "em-38",
-    "question": "The value of sec\u00b2\u03b8 - tan\u00b2\u03b8 is:",
-    "options": ["(A) 0", "(B) 1", "(C) -1", "(D) sin \u03b8"],
+    "question": "The value of sec\u00b2\u03b8 \u2212 tan\u00b2\u03b8 is:",
+    "options": ["(A) 0", "(B) 1", "(C) \u22121", "(D) sin \u03b8"],
     "correctAnswer": "B",
     "chapterId": "easy",
     "chapterTitle": "Maths Basics"
@@ -348,7 +348,7 @@
   },
   {
     "id": "em-40",
-    "question": "If sin A = cos A, what is the value of A?",
+    "question": "If sin A = cos A for an acute angle A, what is the value of A?",
     "options": ["(A) 30\u00b0", "(B) 45\u00b0", "(C) 60\u00b0", "(D) 90\u00b0"],
     "correctAnswer": "B",
     "chapterId": "easy",
@@ -357,7 +357,7 @@
   {
     "id": "em-41",
     "question": "Which number is neither prime nor composite?",
-    "options": ["(A) 2", "(B) 1", "(C) 3", "(D) 0"],
+    "options": ["(A) 2", "(B) 1", "(C) 3", "(D) 9"],
     "correctAnswer": "B",
     "chapterId": "easy",
     "chapterTitle": "Maths Basics"
@@ -414,7 +414,7 @@
   },
   {
     "id": "em-47",
-    "question": "Which axis is called abscissa?",
+    "question": "The abscissa of a point is its coordinate along which axis?",
     "options": ["(A) X-axis", "(B) Y-axis", "(C) Z-axis", "(D) None"],
     "correctAnswer": "A",
     "chapterId": "easy",
@@ -430,7 +430,7 @@
   },
   {
     "id": "em-49",
-    "question": "Sin (90 - \u03b8) is equal to:",
+    "question": "sin (90\u00b0 \u2212 \u03b8) is equal to:",
     "options": [
       "(A) cos \u03b8",
       "(B) sin \u03b8",
@@ -467,7 +467,7 @@
   },
   {
     "id": "em-53",
-    "question": "A dice is thrown. Probability of getting 7 is:",
+    "question": "A die is thrown. Probability of getting 7 is:",
     "options": ["(A) 1/6", "(B) 1", "(C) 0", "(D) 1/2"],
     "correctAnswer": "C",
     "chapterId": "easy",
@@ -541,8 +541,8 @@
   },
   {
     "id": "em-61",
-    "question": "Root of the equation x - 5 = 0 is:",
-    "options": ["(A) 5", "(B) -5", "(C) 0", "(D) 1"],
+    "question": "Root of the equation x \u2212 5 = 0 is:",
+    "options": ["(A) 5", "(B) \u22125", "(C) 0", "(D) 1"],
     "correctAnswer": "A",
     "chapterId": "easy",
     "chapterTitle": "Maths Basics"
@@ -581,7 +581,7 @@
   },
   {
     "id": "em-66",
-    "question": "If x + y = 10 and x - y = 2, then x is:",
+    "question": "If x + y = 10 and x \u2212 y = 2, then x is:",
     "options": ["(A) 4", "(B) 5", "(C) 6", "(D) 8"],
     "correctAnswer": "C",
     "chapterId": "easy",
@@ -732,7 +732,7 @@
   },
   {
     "id": "em-83",
-    "question": "Angle of a semicircle is:",
+    "question": "The angle in a semicircle is:",
     "options": [
       "(A) 45\u00b0",
       "(B) 90\u00b0",
@@ -746,7 +746,7 @@
   {
     "id": "em-84",
     "question": "Range of probability is:",
-    "options": ["(A) -1 to 1", "(B) 0 to 1", "(C) 1 to 100", "(D) 0 to 100"],
+    "options": ["(A) \u22121 to 1", "(B) 0 to 1", "(C) 1 to 100", "(D) 0 to 100"],
     "correctAnswer": "B",
     "chapterId": "easy",
     "chapterTitle": "Maths Basics"
@@ -757,8 +757,8 @@
     "options": [
       "(A) a\u00b2+b\u00b2",
       "(B) a\u00b2+2ab+b\u00b2",
-      "(C) a\u00b2-b\u00b2",
-      "(D) a-b"
+      "(C) a\u00b2\u2212b\u00b2",
+      "(D) a\u2212b"
     ],
     "correctAnswer": "B",
     "chapterId": "easy",
@@ -766,7 +766,7 @@
   },
   {
     "id": "em-86",
-    "question": "What is 7 * 8?",
+    "question": "What is 7 \u00d7 8?",
     "options": ["(A) 49", "(B) 56", "(C) 64", "(D) 54"],
     "correctAnswer": "B",
     "chapterId": "easy",
@@ -782,7 +782,7 @@
   },
   {
     "id": "em-88",
-    "question": "Diameter is equal to:",
+    "question": "Diameter of a circle of radius R is equal to:",
     "options": ["(A) R\u00b2", "(B) 2R", "(C) R/2", "(D) \u03c0R"],
     "correctAnswer": "B",
     "chapterId": "easy",
@@ -790,7 +790,7 @@
   },
   {
     "id": "em-89",
-    "question": "Curved surface area of a cone is:",
+    "question": "Curved surface area of a cone (radius r, slant height l) is:",
     "options": [
       "(A) \u03c0rl",
       "(B) \u03c0r\u00b2",
@@ -811,7 +811,7 @@
   },
   {
     "id": "em-91",
-    "question": "Value of sin\u00b230 + cos\u00b230 is:",
+    "question": "Value of sin\u00b230\u00b0 + cos\u00b230\u00b0 is:",
     "options": ["(A) 1/2", "(B) 1", "(C) 1/4", "(D) 0"],
     "correctAnswer": "B",
     "chapterId": "easy",
@@ -867,23 +867,23 @@
   },
   {
     "id": "em-98",
-    "question": "Product of roots of x\u00b2 - 5x + 6 = 0:",
-    "options": ["(A) 5", "(B) -5", "(C) 6", "(D) 1"],
+    "question": "Product of roots of x\u00b2 \u2212 5x + 6 = 0:",
+    "options": ["(A) 5", "(B) \u22125", "(C) 6", "(D) 1"],
     "correctAnswer": "C",
     "chapterId": "easy",
     "chapterTitle": "Maths Basics"
   },
   {
     "id": "em-99",
-    "question": "Sum of roots of x\u00b2 - 5x + 6 = 0:",
-    "options": ["(A) 5", "(B) -5", "(C) 6", "(D) 1"],
+    "question": "Sum of roots of x\u00b2 \u2212 5x + 6 = 0:",
+    "options": ["(A) 5", "(B) \u22125", "(C) 6", "(D) 1"],
     "correctAnswer": "A",
     "chapterId": "easy",
     "chapterTitle": "Maths Basics"
   },
   {
     "id": "em-100",
-    "question": "What is the degree of a constant polynomial?",
+    "question": "What is the degree of a non-zero constant polynomial?",
     "options": ["(A) 1", "(B) 0", "(C) Not defined", "(D) Infinite"],
     "correctAnswer": "B",
     "chapterId": "easy",
