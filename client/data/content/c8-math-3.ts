@@ -243,7 +243,7 @@ export const c8Math3: ChapterContent = {
 ],
   summary: [
     "Polygons are classified by number of sides, convexity, and regularity.",
-    "Angle sum of an n-sided polygon is (n - 2) × 180°.",
+    "Angle sum of an n-sided polygon is (n − 2) × 180°.",
     "Sum of exterior angles of any polygon is always 360°.",
     "Parallelograms, rhombuses, rectangles, and squares have distinctive side, angle, and diagonal properties.",
   ],

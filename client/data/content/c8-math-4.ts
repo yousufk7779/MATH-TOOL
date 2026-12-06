@@ -192,7 +192,7 @@ export const c8Math4: ChapterContent = {
   },
   {
     "id": "c8-m4-q13",
-    "question": "To construct quadrilateral MORE where OR = 6 cm, RE = 4.5 cm, EO = 7.5 cm, what type of quadrilateral is it?",
+    "question": "Quadrilateral MORE has OR = 6 cm, RE = 4.5 cm, EO = 7.5 cm, ME = OR and MO = RE. What type of quadrilateral is it?",
     "options": [
       "A):   Trapezium",
       "B):   Kite",
@@ -200,7 +200,7 @@ export const c8Math4: ChapterContent = {
       "D):   Square"
     ],
     "correctAnswer": "C",
-    "explanation": "MORE is a parallelogram with ME = OR = 6 cm, MO = RE = 4.5 cm and diagonal EO = 7.5 cm."
+    "explanation": "Both pairs of opposite sides are equal (ME = OR = 6 cm and MO = RE = 4.5 cm), so MORE is a parallelogram."
   },
   {
     "id": "c8-m4-q14",
