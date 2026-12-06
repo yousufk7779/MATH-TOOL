@@ -159,7 +159,7 @@ export const c11Math4: ChapterContent = {
         "D):   2π/3"
       ],
       "correctAnswer": "A",
-      "explanation": "x = −√3 0 (Quadrant II). Reference angle α = tan⁻¹(1/√3) = π/6. In Q II, θ = π − π/6 = 5π/6."
+      "explanation": "x = −√3 < 0 and y = 1 > 0 (Quadrant II). Reference angle α = tan⁻¹(1/√3) = π/6. In Q II, θ = π − π/6 = 5π/6."
     },
     {
       "id": "c11-math-ch4-mcq-7",
@@ -219,7 +219,7 @@ export const c11Math4: ChapterContent = {
         "D):   4"
       ],
       "correctAnswer": "C",
-      "explanation": "(1+i)/(1-i) = i and (1-i)/(1+i) = −i. Their difference is i − (−i) = 2i. Modulus |2i| = 2."
+      "explanation": "(1 + i)/(1 − i) = i and (1 − i)/(1 + i) = −i. Their difference is i − (−i) = 2i. Modulus |2i| = 2."
     },
     {
       "id": "c11-math-ch4-mcq-12",
@@ -275,7 +275,7 @@ export const c11Math4: ChapterContent = {
       "options": [
         "A):   3 (cos 0 + i sin 0)",
         "B):   3 (cos(π/2) + i sin(π/2))",
-        "C):   3 [cos(−π) + i sin(−π)]",
+        "C):   3 [cos(−π/2) + i sin(−π/2)]",
         "D):   3 (cos π + i sin π)"
       ],
       "correctAnswer": "D",
