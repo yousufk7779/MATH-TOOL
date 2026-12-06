@@ -26,7 +26,7 @@ export const mathCh9: ChapterContent = {
   keyPoints: [
     "The angle of depression of a point on the ground from the top of a tower is numerically equal to the angle of elevation of the top of the tower from that point on the ground due to alternate interior angles.",
     "If the observer moves towards the base of a vertical object, the angle of elevation of its top increases; if moving away, it decreases.",
-    "When the observer has an explicit height h (e.g. 1.5 m boy), the effective vertical opposite side of the triangle is (Total Height - h).",
+    "When the observer has an explicit height h (e.g. 1.5 m boy), the effective vertical opposite side of the triangle is (Total Height − h).",
     "tan θ = Perpendicular / Base is the most frequently deployed ratio in heights and distances problems.",
     "For standard angles 30°, 45°, and 60°, memorize: tan 30° = 1/√3, tan 45° = 1, tan 60° = √3."
   ],
@@ -41,11 +41,11 @@ export const mathCh9: ChapterContent = {
     },
     {
       name: "Complementary Angles Formula",
-      formula: "For elevations θ and (90° - θ) at distances a and b: h² = a × b  =>  h = √(ab)"
+      formula: "For elevations θ and (90° − θ) at distances a and b: h² = a × b  =>  h = √(ab)"
     },
     {
       name: "Two Angles Same Side Formula",
-      formula: "h = (d · tan α · tan β) / (tan β - tan α), where d is the distance between the two observation points"
+      formula: "h = (d · tan α · tan β) / (tan β − tan α), where d is the distance between the two observation points"
     }
   ],
   crux: [
@@ -136,7 +136,7 @@ export const mathCh9: ChapterContent = {
       "D):   7.5√3 m"
     ],
     "correctAnswer": "B",
-    "explanation": "The angle with the wall is 60°, so the angle with the ground is 90° - 60° = 30°. Height of wall = 15 × sin 30° = 15 × (1/2) = 7.5 m. (Or cos 60° = h / 15 ⇒ h = 15 × 0.5 = 7.5 m)."
+    "explanation": "The angle with the wall is 60°, so the angle with the ground is 90° − 60° = 30°. Height of wall = 15 × sin 30° = 15 × (1/2) = 7.5 m. (Or cos 60° = h / 15 ⇒ h = 15 × 0.5 = 7.5 m)."
   },
   {
     "id": "ch9-mcq-7",
@@ -144,11 +144,11 @@ export const mathCh9: ChapterContent = {
     "options": [
       "A):   st",
       "B):   s / t",
-      "C):   √st",
+      "C):   √(st)",
       "D):   s²t²"
     ],
     "correctAnswer": "C",
-    "explanation": "tan θ = h/s and tan(90° - θ) = cot θ = h/t. Multiplying: tan θ · cot θ = (h/s)(h/t) ⇒ 1 = h² / (st) ⇒ h = √st."
+    "explanation": "tan θ = h/s and tan(90° − θ) = cot θ = h/t. Multiplying: tan θ · cot θ = (h/s)(h/t) ⇒ 1 = h² / (st) ⇒ h = √(st)."
   },
   {
     "id": "ch9-mcq-8",
@@ -232,7 +232,7 @@ export const mathCh9: ChapterContent = {
       "D):   8 m"
     ],
     "correctAnswer": "B",
-    "explanation": "Let standing part be h, broken part is (30 - h). sin 30° = h / (30 - h) ⇒ 1/2 = h / (30 - h) ⇒ 30 - h = 2h ⇒ 3h = 30 ⇒ h = 10 m."
+    "explanation": "Let standing part be h, broken part is (30 − h). sin 30° = h / (30 − h) ⇒ 1/2 = h / (30 − h) ⇒ 30 − h = 2h ⇒ 3h = 30 ⇒ h = 10 m."
   },
   {
     "id": "ch9-mcq-15",
@@ -256,19 +256,19 @@ export const mathCh9: ChapterContent = {
       "D):   20 m"
     ],
     "correctAnswer": "B",
-    "explanation": "Let the point be at distance x from the 60° pole: h = x√3 and h = (80 - x)/√3 ⇒ 3x = 80 - x ⇒ x = 20 m. Height h = 20√3 m."
+    "explanation": "Let the point be at distance x from the 60° pole: h = x√3 and h = (80 − x)/√3 ⇒ 3x = 80 − x ⇒ x = 20 m. Height h = 20√3 m."
   },
   {
     "id": "ch9-mcq-17",
     "question": "If a flagstaff of 7 m height mounted on a building of height h subtends 45° and the top of building subtends 30° at a point on the ground, then h is:",
     "options": [
-      "A):   7 / (√3 - 1) m",
+      "A):   7 / (√3 − 1) m",
       "B):   7(√3 + 1) m",
       "C):   7√3 m",
       "D):   14 m"
     ],
     "correctAnswer": "A",
-    "explanation": "tan 30° = h / d ⇒ d = h√3. tan 45° = (h + 7) / d ⇒ d = h + 7. Equating: h√3 = h + 7 ⇒ h(√3 - 1) = 7 ⇒ h = 7 / (√3 - 1) m."
+    "explanation": "tan 30° = h / d ⇒ d = h√3. tan 45° = (h + 7) / d ⇒ d = h + 7. Equating: h√3 = h + 7 ⇒ h(√3 − 1) = 7 ⇒ h = 7 / (√3 − 1) m."
   },
   {
     "id": "ch9-mcq-18",
@@ -276,18 +276,18 @@ export const mathCh9: ChapterContent = {
     "options": [
       "A):   4(3 + √3) m",
       "B):   8(√3 + 1) m",
-      "C):   4(3 - √3) m",
-      "D):   8(√3 - 1) m"
+      "C):   4(3 − √3) m",
+      "D):   8(√3 − 1) m"
     ],
     "correctAnswer": "A",
-    "explanation": "tan 45° = H / d ⇒ H = d. tan 30° = (H - 8)/d = (d - 8)/d ⇒ d / √3 = d - 8 ⇒ d(1 - 1/√3) = 8 ⇒ d(√3 - 1) = 8√3 ⇒ d = 4(3 + √3) m."
+    "explanation": "tan 45° = H / d ⇒ H = d. tan 30° = (H − 8)/d = (d − 8)/d ⇒ d / √3 = d − 8 ⇒ d(1 − 1/√3) = 8 ⇒ d(√3 − 1) = 8√3 ⇒ d = 4(3 + √3) m."
   },
   {
     "id": "ch9-mcq-19",
     "question": "A bridge across a river is at height 3 m. The angles of depression of opposite banks are 30° and 45°. The width of the river is:",
     "options": [
       "A):   6 m",
-      "B):   3(√3 - 1) m",
+      "B):   3(√3 − 1) m",
       "C):   3(√3 + 1) m",
       "D):   3√3 m"
     ],
@@ -325,7 +325,7 @@ export const mathCh9: ChapterContent = {
       "A):   7√3 m",
       "B):   7(√3 + 1) m",
       "C):   14 m",
-      "D):   7(√3 - 1) m"
+      "D):   7(√3 − 1) m"
     ],
     "correctAnswer": "B",
     "explanation": "Horizontal distance = 7 / tan 45° = 7 m. Height above building = 7 × tan 60° = 7√3 m. Total height = 7 + 7√3 = 7(√3 + 1) m."

@@ -305,7 +305,7 @@ export const mathCh6: ChapterContent = {
     },
     {
       "id": "ch6-mcq-17",
-      "question": "In the figure, if ∆ABC ~ ∆EDC, where ∠ABC = 70° and ∠BCA = 60°, then the measure of ∠CED is:",
+      "question": "If ∆ABC ~ ∆EDC, where ∠ABC = 70° and ∠BCA = 60°, then the measure of ∠CED is:",
       "options": [
         "A):   70°",
         "B):   50°",

@@ -55,19 +55,19 @@ export const mathCh8: ChapterContent = {
     },
     {
       name: "Primary Pythagorean Identity",
-      formula: "sin² θ + cos² θ = 1  =>  sin² θ = 1 - cos² θ,  cos² θ = 1 - sin² θ"
+      formula: "sin² θ + cos² θ = 1  =>  sin² θ = 1 − cos² θ,  cos² θ = 1 − sin² θ"
     },
     {
       name: "Secant-Tangent Identity",
-      formula: "sec² θ - tan² θ = 1  =>  sec² θ = 1 + tan² θ,  tan² θ = sec² θ - 1"
+      formula: "sec² θ − tan² θ = 1  =>  sec² θ = 1 + tan² θ,  tan² θ = sec² θ − 1"
     },
     {
       name: "Cosecant-Cotangent Identity",
-      formula: "cosec² θ - cot² θ = 1  =>  cosec² θ = 1 + cot² θ,  cot² θ = cosec² θ - 1"
+      formula: "cosec² θ − cot² θ = 1  =>  cosec² θ = 1 + cot² θ,  cot² θ = cosec² θ − 1"
     },
     {
       name: "Conjugate Identity Shortcut",
-      formula: "sec θ - tan θ = 1 / (sec θ + tan θ),  cosec θ - cot θ = 1 / (cosec θ + cot θ)"
+      formula: "sec θ − tan θ = 1 / (sec θ + tan θ),  cosec θ − cot θ = 1 / (cosec θ + cot θ)"
     }
   ],
   crux: [
@@ -92,7 +92,7 @@ export const mathCh8: ChapterContent = {
   mcqs: [
   {
     "id": "ch8-mcq-1",
-    "question": "The value of 9 sec² A &minus; 9 tan² A is:",
+    "question": "The value of 9 sec² A − 9 tan² A is:",
     "options": [
       "A):   1",
       "B):   9",
@@ -100,23 +100,23 @@ export const mathCh8: ChapterContent = {
       "D):   0"
     ],
     "correctAnswer": "B",
-    "explanation": "Factoring out 9 gives 9(sec² A - tan² A). Using the standard identity sec² A - tan² A = 1, we get 9 × 1 = 9."
+    "explanation": "Factoring out 9 gives 9(sec² A − tan² A). Using the standard identity sec² A − tan² A = 1, we get 9 × 1 = 9."
   },
   {
     "id": "ch8-mcq-2",
-    "question": "The value of (1 + tan θ + sec θ)(1 + cot θ &minus; cosec θ) is equal to:",
+    "question": "The value of (1 + tan θ + sec θ)(1 + cot θ − cosec θ) is equal to:",
     "options": [
       "A):   0",
       "B):   1",
       "C):   2",
-      "D):   -1"
+      "D):   −1"
     ],
     "correctAnswer": "C",
-    "explanation": "Converting to sin θ and cos θ: ((cos θ + sin θ + 1)/cos θ) × ((sin θ + cos θ - 1)/sin θ) = ((sin θ + cos θ)² - 1) / (sin θ cos θ) = (1 + 2 sin θ cos θ - 1) / (sin θ cos θ) = 2."
+    "explanation": "Converting to sin θ and cos θ: ((cos θ + sin θ + 1)/cos θ) × ((sin θ + cos θ − 1)/sin θ) = ((sin θ + cos θ)² − 1) / (sin θ cos θ) = (1 + 2 sin θ cos θ − 1) / (sin θ cos θ) = 2."
   },
   {
     "id": "ch8-mcq-3",
-    "question": "(sec A + tan A)(1 &minus; sin A) is identically equal to:",
+    "question": "(sec A + tan A)(1 − sin A) is identically equal to:",
     "options": [
       "A):   sec A",
       "B):   sin A",
@@ -124,7 +124,7 @@ export const mathCh8: ChapterContent = {
       "D):   cos A"
     ],
     "correctAnswer": "D",
-    "explanation": "(sec A + tan A)(1 - sin A) = ((1 + sin A)/cos A)(1 - sin A) = (1 - sin² A)/cos A = cos² A / cos A = cos A."
+    "explanation": "(sec A + tan A)(1 − sin A) = ((1 + sin A)/cos A)(1 − sin A) = (1 − sin² A)/cos A = cos² A / cos A = cos A."
   },
   {
     "id": "ch8-mcq-4",
@@ -132,7 +132,7 @@ export const mathCh8: ChapterContent = {
     "options": [
       "A):   sec² A",
       "B):   cot² A",
-      "C):   -1",
+      "C):   −1",
       "D):   tan² A"
     ],
     "correctAnswer": "D",
@@ -148,11 +148,11 @@ export const mathCh8: ChapterContent = {
       "D):   √7/3"
     ],
     "correctAnswer": "B",
-    "explanation": "cos A = √(1 - sin² A) = √(1 - (3/4)²) = √(1 - 9/16) = √(7/16) = √7/4."
+    "explanation": "cos A = √(1 − sin² A) = √(1 − (3/4)²) = √(1 − 9/16) = √(7/16) = √7/4."
   },
   {
     "id": "ch8-mcq-6",
-    "question": "If 4 tan θ = 3, then the value of (4 sin θ &minus; cos θ) / (4 sin θ + cos θ) is:",
+    "question": "If 4 tan θ = 3, then the value of (4 sin θ − cos θ) / (4 sin θ + cos θ) is:",
     "options": [
       "A):   2/3",
       "B):   1/3",
@@ -160,7 +160,7 @@ export const mathCh8: ChapterContent = {
       "D):   3/4"
     ],
     "correctAnswer": "C",
-    "explanation": "Divide numerator and denominator by cos θ: (4 tan θ - 1) / (4 tan θ + 1). Given 4 tan θ = 3, this becomes (3 - 1)/(3 + 1) = 2/4 = 1/2."
+    "explanation": "Divide numerator and denominator by cos θ: (4 tan θ − 1) / (4 tan θ + 1). Given 4 tan θ = 3, this becomes (3 − 1)/(3 + 1) = 2/4 = 1/2."
   },
   {
     "id": "ch8-mcq-7",
@@ -188,27 +188,27 @@ export const mathCh8: ChapterContent = {
   },
   {
     "id": "ch8-mcq-9",
-    "question": "The value of (sin² 30° + cos² 30°) &minus; (sec² 45° &minus; tan² 45°) is:",
+    "question": "The value of (sin² 30° + cos² 30°) − (sec² 45° − tan² 45°) is:",
     "options": [
       "A):   0",
       "B):   1",
-      "C):   -1",
+      "C):   −1",
       "D):   2"
     ],
     "correctAnswer": "A",
-    "explanation": "By standard trigonometric identities, sin² θ + cos² θ = 1 and sec² θ - tan² θ = 1. Therefore, 1 - 1 = 0."
+    "explanation": "By standard trigonometric identities, sin² θ + cos² θ = 1 and sec² θ − tan² θ = 1. Therefore, 1 − 1 = 0."
   },
   {
     "id": "ch8-mcq-10",
     "question": "If sin θ + sin² θ = 1, then the value of cos² θ + cos⁴ θ is:",
     "options": [
-      "A):   -1",
+      "A):   −1",
       "B):   1",
       "C):   0",
       "D):   2"
     ],
     "correctAnswer": "B",
-    "explanation": "sin θ = 1 - sin² θ = cos² θ. Squaring both sides: sin² θ = cos⁴ θ. Therefore, cos² θ + cos⁴ θ = sin θ + sin² θ = 1."
+    "explanation": "sin θ = 1 − sin² θ = cos² θ. Squaring both sides: sin² θ = cos⁴ θ. Therefore, cos² θ + cos⁴ θ = sin θ + sin² θ = 1."
   },
   {
     "id": "ch8-mcq-11",
@@ -220,11 +220,11 @@ export const mathCh8: ChapterContent = {
       "D):   4/3"
     ],
     "correctAnswer": "C",
-    "explanation": "sin A = √(1 - cos² A) = √(1 - 16/25) = 3/5. Therefore, tan A = sin A / cos A = (3/5) / (4/5) = 3/4."
+    "explanation": "sin A = √(1 − cos² A) = √(1 − 16/25) = 3/5. Therefore, tan A = sin A / cos A = (3/5) / (4/5) = 3/4."
   },
   {
     "id": "ch8-mcq-12",
-    "question": "The maximum value of 1/cosec θ (for 0° ≤ θ ≤ 90°) is:",
+    "question": "The maximum value of 1/cosec θ (for 0° < θ ≤ 90°) is:",
     "options": [
       "A):   1",
       "B):   0",
@@ -232,7 +232,7 @@ export const mathCh8: ChapterContent = {
       "D):   √3/2"
     ],
     "correctAnswer": "A",
-    "explanation": "1/cosec θ = sin θ. For acute angles 0° ≤ θ ≤ 90°, the maximum value of sin θ is 1 (attained at θ = 90°)."
+    "explanation": "1/cosec θ = sin θ. For 0° < θ ≤ 90°, the maximum value of sin θ is 1 (attained at θ = 90°)."
   },
   {
     "id": "ch8-mcq-13",
@@ -248,7 +248,7 @@ export const mathCh8: ChapterContent = {
   },
   {
     "id": "ch8-mcq-14",
-    "question": "If sin θ &minus; cos θ = 0, then the value of (sin⁴ θ + cos⁴ θ) is:",
+    "question": "If sin θ − cos θ = 0, then the value of (sin⁴ θ + cos⁴ θ) is:",
     "options": [
       "A):   1",
       "B):   1/2",
@@ -272,31 +272,31 @@ export const mathCh8: ChapterContent = {
   },
   {
     "id": "ch8-mcq-16",
-    "question": "If sec θ + tan θ = x, then the value of sec θ &minus; tan θ is:",
+    "question": "If sec θ + tan θ = x, then the value of sec θ − tan θ is:",
     "options": [
       "A):   x²",
-      "B):   -x",
+      "B):   −x",
       "C):   1/x",
       "D):   1/x²"
     ],
     "correctAnswer": "C",
-    "explanation": "sec² θ - tan² θ = 1 ⇒ (sec θ + tan θ)(sec θ - tan θ) = 1. Since sec θ + tan θ = x, sec θ - tan θ = 1/x."
+    "explanation": "sec² θ − tan² θ = 1 ⇒ (sec θ + tan θ)(sec θ − tan θ) = 1. Since sec θ + tan θ = x, sec θ − tan θ = 1/x."
   },
   {
     "id": "ch8-mcq-17",
-    "question": "If tan θ = a/b, then the value of (a sin θ &minus; b cos θ) / (a sin θ + b cos θ) is:",
+    "question": "If tan θ = a/b, then the value of (a sin θ − b cos θ) / (a sin θ + b cos θ) is:",
     "options": [
-      "A):   (a² - b²)/(a² + b²)",
-      "B):   (b² - a²)/(b² + a²)",
+      "A):   (a² − b²)/(a² + b²)",
+      "B):   (b² − a²)/(b² + a²)",
       "C):   a²/(a² + b²)",
       "D):   b²/(a² + b²)"
     ],
     "correctAnswer": "A",
-    "explanation": "Dividing numerator and denominator by cos θ gives (a tan θ - b) / (a tan θ + b) = (a(a/b) - b) / (a(a/b) + b) = (a² - b²)/(a² + b²)."
+    "explanation": "Dividing numerator and denominator by cos θ gives (a tan θ − b) / (a tan θ + b) = (a(a/b) − b) / (a(a/b) + b) = (a² − b²)/(a² + b²)."
   },
   {
     "id": "ch8-mcq-18",
-    "question": "The value of (cosec² 45° &minus; cot² 45°) is:",
+    "question": "The value of (cosec² 45° − cot² 45°) is:",
     "options": [
       "A):   2",
       "B):   0",
@@ -304,19 +304,19 @@ export const mathCh8: ChapterContent = {
       "D):   1"
     ],
     "correctAnswer": "D",
-    "explanation": "cosec 45° = √2 and cot 45° = 1. (√2)² - 1² = 2 - 1 = 1 (or by identity cosec² θ - cot² θ = 1)."
+    "explanation": "cosec 45° = √2 and cot 45° = 1. (√2)² − 1² = 2 − 1 = 1 (or by identity cosec² θ − cot² θ = 1)."
   },
   {
     "id": "ch8-mcq-19",
-    "question": "In right triangle ABC right-angled at B, if tan A = √3, then the value of cos A cos C &minus; sin A sin C is:",
+    "question": "In right triangle ABC right-angled at B, if tan A = √3, then the value of cos A cos C − sin A sin C is:",
     "options": [
       "A):   1",
       "B):   0",
-      "C):   -1",
+      "C):   −1",
       "D):   1/2"
     ],
     "correctAnswer": "B",
-    "explanation": "Since ∠B = 90°, ∠A + ∠C = 90°. The expression cos A cos C - sin A sin C = cos(A + C) = cos 90° = 0."
+    "explanation": "Since ∠B = 90°, ∠A + ∠C = 90°. The expression cos A cos C − sin A sin C = cos(A + C) = cos 90° = 0."
   },
   {
     "id": "ch8-mcq-20",
@@ -344,15 +344,15 @@ export const mathCh8: ChapterContent = {
   },
   {
     "id": "ch8-mcq-22",
-    "question": "If cosec A &minus; cot A = 1/5, then the value of cosec A + cot A is:",
+    "question": "If cosec A − cot A = 1/5, then the value of cosec A + cot A is:",
     "options": [
       "A):   1/5",
-      "B):   -5",
+      "B):   −5",
       "C):   25",
       "D):   5"
     ],
     "correctAnswer": "D",
-    "explanation": "Using cosec² A - cot² A = 1 ⇒ (cosec A - cot A)(cosec A + cot A) = 1 ⇒ cosec A + cot A = 1/(1/5) = 5."
+    "explanation": "Using cosec² A − cot² A = 1 ⇒ (cosec A − cot A)(cosec A + cot A) = 1 ⇒ cosec A + cot A = 1/(1/5) = 5."
   },
   {
     "id": "ch8-mcq-23",
@@ -370,13 +370,13 @@ export const mathCh8: ChapterContent = {
     "id": "ch8-mcq-24",
     "question": "The expression (sin θ / (1 + cos θ)) is identically equal to:",
     "options": [
-      "A):   (1 &minus; cos θ) / sin θ",
+      "A):   (1 − cos θ) / sin θ",
       "B):   (1 + cos θ) / sin θ",
-      "C):   (1 &minus; sin θ) / cos θ",
-      "D):   cos θ / (1 &minus; sin θ)"
+      "C):   (1 − sin θ) / cos θ",
+      "D):   cos θ / (1 − sin θ)"
     ],
     "correctAnswer": "A",
-    "explanation": "Multiply numerator and denominator by (1 - cos θ): sin θ(1 - cos θ) / (1 - cos² θ) = sin θ(1 - cos θ) / sin² θ = (1 - cos θ) / sin θ."
+    "explanation": "Multiply numerator and denominator by (1 − cos θ): sin θ(1 − cos θ) / (1 − cos² θ) = sin θ(1 − cos θ) / sin² θ = (1 − cos θ) / sin θ."
   },
   {
     "id": "ch8-mcq-25",

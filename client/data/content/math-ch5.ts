@@ -75,7 +75,7 @@ export const mathCh5: ChapterContent = {
   ],
   "crux": [
     "A sequence is an AP if and only if the difference between any term and its preceding term is constant.",
-    "In any AP, aₙ depends linearly on n (aₙ = An + B), and Sₙ is a quadratic in n without constant term (Sₙ = An² + Bn).",
+    "In any AP, aₙ depends linearly on n (aₙ = An + B), and Sₙ has the form Sₙ = An² + Bn (no constant term).",
     "When selecting 3 terms in AP, choose a − d, a, a + d (common diff d).",
     "When selecting 4 terms in AP, choose a − 3d, a − d, a + d, a + 3d (common diff 2d).",
     "If a, b, c are in AP, then 2b = a + c."
