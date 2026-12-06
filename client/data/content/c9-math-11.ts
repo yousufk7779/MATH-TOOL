@@ -42,7 +42,7 @@ export const c9Math11: ChapterContent = {
     },
     {
       id: "m5",
-      question: "The class mark of the class 90-120 is:",
+      question: "The class mark of the class 90 – 120 is:",
       options: ["90", "105", "115", "120"],
       correctAnswer: "B",
     },

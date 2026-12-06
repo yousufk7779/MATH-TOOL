@@ -53,7 +53,7 @@ export const c9Math9: ChapterContent = {
       <div class="formula-box">s = (a + b + c) / 2</div>
 
       <h3>2. Heron's Formula for Area:</h3>
-      <div class="formula-box">Area = &radic;[s(s - a)(s - b)(s - c)]</div>
+      <div class="formula-box">Area = &radic;[s(s − a)(s − b)(s − c)]</div>
 
       <h3>Applications:</h3>
       <div class="step">1. Finding the area of any triangle when height is not given.</div>
@@ -291,7 +291,7 @@ export const c9Math9: ChapterContent = {
       question: "Heron's Formula for area of a triangle is:",
       options: [
         "1/2 × b × h",
-        "√[s(s-a)(s-b)(s-c)]",
+        "√[s(s − a)(s − b)(s − c)]",
         "a + b + c",
         "None of these",
       ],
@@ -348,8 +348,8 @@ export const c9Math9: ChapterContent = {
     },
     {
       id: "m9",
-      question: "If a=b=c, then s-a is:",
-      options: ["a/2", "s/3", "0", "a"],
+      question: "If a = b = c, then s − a is:",
+      options: ["a/2", "s/2", "0", "a"],
       correctAnswer: "A",
     },
     {

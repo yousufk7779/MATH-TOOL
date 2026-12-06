@@ -83,7 +83,7 @@ export const c9Math10: ChapterContent = {
     {
       id: "m5",
       question: "The volume of a sphere of radius 2r is:",
-      options: ["(4/3)πr³", "32/3 πr³", "8/3 πr³", "4/3 π(2r)³"],
+      options: ["(4/3)πr³", "32/3 πr³", "8/3 πr³", "16/3 πr³"],
       correctAnswer: "B",
     },
     {
