@@ -141,7 +141,7 @@ export const c7Math11: ChapterContent = {
         "D):   4"
       ],
       "correctAnswer": "B",
-      "explanation": "A negative number raised to an even power yields positive 1."
+      "explanation": "(−1) raised to an even power gives 1."
     },
     {
       "id": "c7m11-mcq-7",
@@ -153,7 +153,7 @@ export const c7Math11: ChapterContent = {
         "D):   5"
       ],
       "correctAnswer": "A",
-      "explanation": "A negative number raised to an odd power yields −1."
+      "explanation": "(−1) raised to an odd power gives −1."
     },
     {
       "id": "c7m11-mcq-8",
@@ -165,7 +165,7 @@ export const c7Math11: ChapterContent = {
         "D):   4⁶"
       ],
       "correctAnswer": "B",
-      "explanation": "Using power law (aᵐ)ⁿ = aᵐⁿ: 2³ˣ² = 2⁶."
+      "explanation": "Using power law (aᵐ)ⁿ = aᵐⁿ: (2³)² = 2⁶, since 3 × 2 = 6."
     },
     {
       "id": "c7m11-mcq-9",
