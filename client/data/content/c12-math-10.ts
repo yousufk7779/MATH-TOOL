@@ -40,15 +40,15 @@ export const c12Math10: ChapterContent = {
     },
     {
       "name": "Unit Vector",
-      "formula": "a&#770; = a⃗|a⃗|"
+      "formula": "a&#770; = a⃗ / |a⃗|"
     },
     {
       "name": "Dot Product & Angle",
-      "formula": "a⃗ &sdot; b⃗ = a₁b₁ + a₂b₂ + a₃b₃ &rArr; cos &theta; = a⃗ &sdot; b⃗|a⃗||b⃗|"
+      "formula": "a⃗ &sdot; b⃗ = a₁b₁ + a₂b₂ + a₃b₃ &rArr; cos &theta; = (a⃗ &sdot; b⃗) / (|a⃗||b⃗|)"
     },
     {
       "name": "Projection of a⃗ on b⃗",
-      "formula": "Proj = a⃗ &sdot; b⃗|b⃗|"
+      "formula": "Proj = (a⃗ &sdot; b⃗) / |b⃗|"
     },
     {
       "name": "Cross Product Determinant",
@@ -60,7 +60,7 @@ export const c12Math10: ChapterContent = {
     },
     {
       "name": "Area of Triangle",
-      "formula": "Area = 12 |a⃗ × b⃗|"
+      "formula": "Area = (1/2) |a⃗ × b⃗|"
     }
   ],
   "exercises": [

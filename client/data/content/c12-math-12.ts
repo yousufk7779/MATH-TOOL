@@ -9,7 +9,7 @@ export const c12Math12: ChapterContent = {
   "summary": [
     "Linear Programming Problem (LPP): Optimizes a linear objective function Z = ax + by subject to linear resource constraints and non-negativity restrictions x ≥ 0, y ≥ 0.",
     "Feasible Region (Convex Set): The common region satisfying all constraints simultaneously. The line segment joining any two points in the region lies entirely inside it.",
-    "Fundamental Theorem 1 (Extreme Point Theorem): The optimal (maximum or minimum) value of Z must occur at a corner point (vertex) of the feasible region.",
+    "Fundamental Theorem 1 (Extreme Point Theorem): If Z has an optimal (maximum or minimum) value, it must occur at a corner point (vertex) of the feasible region.",
     "Fundamental Theorem 2 (Bounded Region): A bounded feasible region always guarantees the existence of both a maximum and a minimum value at corner points.",
     "Unbounded Feasible Region Test: For minimum m, test open half-plane ax + by < m. If it has no common points with the region, m is the minimum. For maximum M, test ax + by > M. If it has common points, Z has no maximum value.",
     "Multiple Optimal Solutions: If two adjacent corner points yield the same optimal value of Z, every point on the line segment connecting them also yields the same optimal value.",
@@ -321,7 +321,7 @@ export const c12Math12: ChapterContent = {
     },
     {
       "id": "c12-m12-mcq-21",
-      "question": "In a diet problem, foods F₁ and F₂ cost Rs 4 and Rs 6 per unit. The constraints are 3x + 6y ≥ 80, 4x + 3y ≥ 100, x, y ≥ 0. The minimum cost is:",
+      "question": "In a diet problem, x units of food F₁ (Rs 4 per unit) and y units of food F₂ (Rs 6 per unit) are mixed. The constraints are 3x + 6y ≥ 80, 4x + 3y ≥ 100, x, y ≥ 0. The minimum cost is:",
       "options": [
         "A):   Rs 104",
         "B):   Rs 106.67",
@@ -357,7 +357,7 @@ export const c12Math12: ChapterContent = {
     },
     {
       "id": "c12-m12-mcq-24",
-      "question": "Two types of fertilisers F₁ (Rs 6/kg) and F₂ (Rs 5/kg) satisfy 2x + y ≥ 280 and 3x + 5y ≥ 700 with x, y ≥ 0. The minimum cost of fertilisers is:",
+      "question": "x kg of fertiliser F₁ (Rs 6/kg) and y kg of fertiliser F₂ (Rs 5/kg) satisfy 2x + y ≥ 280 and 3x + 5y ≥ 700 with x, y ≥ 0. The minimum cost of fertilisers is:",
       "options": [
         "A):   Rs 1400",
         "B):   Rs 1000",
@@ -377,7 +377,7 @@ export const c12Math12: ChapterContent = {
         "D):   An empty set"
       ],
       "correctAnswer": "A",
-      "explanation": "x + y ≤ 1 and x − y ≥ 1 with x, y ≥ 0: Adding gives 2x ≤ 2 and subtracting gives 2y ≤ 0 ⇒ y = 0. Then x ≤ 1 and x ≥ 1 ⇒ x = 1. The region reduces to the single point (1, 0)."
+      "explanation": "From x − y ≥ 1, x ≥ 1 + y. Putting this in x + y ≤ 1 gives 1 + 2y ≤ 1 ⇒ y ≤ 0. With y ≥ 0, y = 0. Then x ≤ 1 and x ≥ 1 ⇒ x = 1. The region reduces to the single point (1, 0)."
     }
   ]
 };

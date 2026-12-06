@@ -45,7 +45,7 @@ export const c12Math13: ChapterContent = {
   "formulas": [
     {
       "name": "Conditional Probability",
-      "formula": "P(A|B) = P(A &cap; B)P(B) (P(B) > 0)"
+      "formula": "P(A|B) = P(A &cap; B) / P(B) (P(B) > 0)"
     },
     {
       "name": "Multiplication Rule",
@@ -61,7 +61,7 @@ export const c12Math13: ChapterContent = {
     },
     {
       "name": "Bayes' Theorem",
-      "formula": "P(Ei|A) = P(Ei) &sdot; P(A|Ei)&sum; P(Ej) &sdot; P(A|Ej)"
+      "formula": "P(Ei|A) = [P(Ei) &sdot; P(A|Ei)] / [&sum; P(Ej) &sdot; P(A|Ej)]"
     },
     {
       "name": "Mathematical Expectation (Mean)",
@@ -73,7 +73,7 @@ export const c12Math13: ChapterContent = {
     },
     {
       "name": "Binomial Distribution",
-      "formula": "P(X = x) = ⁿCx &sdot; qⁿ&ᵐiⁿus;x px (x = 0, 1, ..., n)"
+      "formula": "P(X = x) = ⁿCₓ &sdot; qⁿ⁻ˣ pˣ (x = 0, 1, ..., n)"
     }
   ],
   "exercises": [
@@ -144,7 +144,7 @@ export const c12Math13: ChapterContent = {
     },
     {
       "id": "c12-m13-mcq-3",
-      "question": "If A and B are two events such that P(A|B) = P(B|A) with P(A), P(B) > 0, then:",
+      "question": "If A and B are two events such that P(A|B) = P(B|A) with P(A ∩ B) ≠ 0, then:",
       "options": [
         "A):   A ⊂ B",
         "B):   A = B",
@@ -152,7 +152,7 @@ export const c12Math13: ChapterContent = {
         "D):   P(A) = P(B)"
       ],
       "correctAnswer": "D",
-      "explanation": "P(A|B) = P(B|A) ⇒ P(A ∩ B)/P(B) = P(A ∩ B)/P(A) ⇒ P(A) = P(B)."
+      "explanation": "P(A|B) = P(B|A) ⇒ P(A ∩ B)/P(B) = P(A ∩ B)/P(A). Since P(A ∩ B) ≠ 0, P(A) = P(B)."
     },
     {
       "id": "c12-m13-mcq-4",

@@ -36,15 +36,15 @@ export const c12Math11: ChapterContent = {
   "formulas": [
     {
       "name": "Direction Cosines Identity",
-      "formula": "l² + m² + n² = 1 | l = &plusmn; a&radic;(a² + b² + c²)"
+      "formula": "l² + m² + n² = 1 | l = &plusmn; a / &radic;(a² + b² + c²)"
     },
     {
       "name": "Equation of Line (Point & Vector)",
-      "formula": "r⃗ = a⃗ + &lambda;b⃗ &rArr; x − x₁a = y − y₁b = z − z₁c"
+      "formula": "r⃗ = a⃗ + &lambda;b⃗ &rArr; (x − x₁)/a = (y − y₁)/b = (z − z₁)/c"
     },
     {
       "name": "Shortest Distance (Skew Lines)",
-      "formula": "d = |(b₁⃗ × b₂⃗) &sdot; (a₂⃗ − a₁⃗)||b₁⃗ × b₂⃗|"
+      "formula": "d = |(b₁⃗ × b₂⃗) &sdot; (a₂⃗ − a₁⃗)| / |b₁⃗ × b₂⃗|"
     },
     {
       "name": "Equation of Plane (Normal Form)",
@@ -52,11 +52,11 @@ export const c12Math11: ChapterContent = {
     },
     {
       "name": "Distance from Point to Plane",
-      "formula": "d = |Ax₁ + By₁ + Cz₁ − D|&radic;(A² + B² + C²)"
+      "formula": "d = |Ax₁ + By₁ + Cz₁ − D| / &radic;(A² + B² + C²)"
     },
     {
       "name": "Distance Between Parallel Planes",
-      "formula": "d = |d₁ − d₂|&radic;(A² + B² + C²)"
+      "formula": "d = |d₁ − d₂| / &radic;(A² + B² + C²)"
     }
   ],
   "exercises": [
@@ -214,7 +214,7 @@ export const c12Math11: ChapterContent = {
       "question": "If a line has direction ratios −18, 12, −4, then its direction cosines are:",
       "options": [
         "A):   (−9/11, 6/11, −2/11)",
-        "B):   (9/11, −6/11, 2/11)",
+        "B):   (9/11, 6/11, 2/11)",
         "C):   (−18/22, 12/22, 4/22)",
         "D):   (−3/11, 2/11, −1/11)"
       ],
