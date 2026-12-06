@@ -30,7 +30,7 @@ export const c9Math4: ChapterContent = {
   ],
   formulas: [],
   crux: [
-    "Quadrant I: (+, +), Quadrant II: (-, +), Quadrant III: (-, -), Quadrant IV: (+, -).",
+    "Quadrant I: (+, +), Quadrant II: (−, +), Quadrant III: (−, −), Quadrant IV: (+, −).",
   ],
   exercises: [
     { id: "ex4-1", name: "Ex 4.1", questions: [] },
@@ -113,7 +113,7 @@ export const c9Math4: ChapterContent = {
   summary: [
     "The Cartesian plane is formed by two perpendicular lines.",
     "Every point is represented by (x, y).",
-    "Signs in quadrants: I(+,+), II(-,+), III(-,-), IV(+,-).",
+    "Signs in quadrants: I(+,+), II(−,+), III(−,−), IV(+,−).",
   ],
   isHtmlView: true,
   htmlOverview: `

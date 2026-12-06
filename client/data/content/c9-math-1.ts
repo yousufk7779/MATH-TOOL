@@ -193,6 +193,7 @@ export const c9Math1: ChapterContent = {
         
         <div class="sub-header">Laws of Exponents</div>
         <div class="formula-box">
+            (a > 0, b > 0 are real numbers; p, q are rational numbers; n is a positive integer)<br>
             1. a<sup>p</sup> × a<sup>q</sup> = a<sup>p + q</sup><br>
             2. (a<sup>p</sup>)<sup>q</sup> = a<sup>pq</sup><br>
             3. <span class='frac'><span class='num'>a<sup>p</sup></span><span class='den'>a<sup>q</sup></span></span> = a<sup>p − q</sup><br>

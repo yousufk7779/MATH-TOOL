@@ -31,13 +31,13 @@ export const c9Math2: ChapterContent = {
   ],
   formulas: [
     { name: "Identity I", formula: "(x + y)² = x² + 2xy + y²" },
-    { name: "Identity II", formula: "(x - y)² = x² - 2xy + y²" },
-    { name: "Identity III", formula: "x² - y² = (x + y)(x - y)" },
+    { name: "Identity II", formula: "(x − y)² = x² − 2xy + y²" },
+    { name: "Identity III", formula: "x² − y² = (x + y)(x − y)" },
     { name: "Identity IV", formula: "(x + a)(x + b) = x² + (a + b)x + ab" },
   ],
   crux: [
-    "Remainder Theorem: If p(x) is divided by (x - a), the remainder is p(a).",
-    "Factor Theorem: (x - a) is a factor of p(x) if p(a) = 0.",
+    "Remainder Theorem: If p(x) is divided by (x − a), the remainder is p(a).",
+    "Factor Theorem: (x − a) is a factor of p(x) if p(a) = 0.",
     "Splitting the middle term is a key method for factorising quadratic polynomials.",
   ],
   exercises: [
@@ -173,7 +173,7 @@ export const c9Math2: ChapterContent = {
             <ul>
                 <li><strong>Linear:</strong> Degree is 1. (e.g., x + 5)</li>
                 <li><strong>Quadratic:</strong> Degree is 2. (e.g., x² + 2)</li>
-                <li><strong>Cubic:</strong> Degree is 3. (e.g., x³ + x - 1)</li>
+                <li><strong>Cubic:</strong> Degree is 3. (e.g., x³ + x − 1)</li>
             </ul>
         </div>
     </div>
@@ -181,10 +181,10 @@ export const c9Math2: ChapterContent = {
     <div class="content-box">
         <div class="section-title">3. Important Theorems</div>
         <div class="sub-header">Remainder Theorem:</div>
-        <div class="step">When a polynomial p(x) is divided by (x - a), the remainder is simply the value of <strong>p(a)</strong>.</div>
+        <div class="step">When a polynomial p(x) is divided by (x − a), the remainder is simply the value of <strong>p(a)</strong>.</div>
         
         <div class="sub-header">Factor Theorem:</div>
-        <div class="step">If the value of <strong>p(a) = 0</strong>, then (x - a) is a <strong>factor</strong> of the polynomial p(x).</div>
+        <div class="step">If the value of <strong>p(a) = 0</strong>, then (x − a) is a <strong>factor</strong> of the polynomial p(x).</div>
     </div>
 
     <div class="content-box">

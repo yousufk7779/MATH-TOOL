@@ -10,7 +10,7 @@ export const c9Math3: ChapterContent = {
     {
       term: "Linear Equation",
       description:
-        "An equation which can be put in the form ax + by + c = 0, where a, b and c are real numbers.",
+        "An equation which can be put in the form ax + by + c = 0, where a, b and c are real numbers, and a and b are not both zero.",
     },
     {
       term: "Solution",
@@ -162,7 +162,7 @@ export const c9Math3: ChapterContent = {
 
     <div class="content-box">
         <div class="section-title">2. Basic Concepts</div>
-        <div class="step"><strong>Linear Equation:</strong> An equation that can be written as <strong>ax + by + c = 0</strong>, where a, b, and c are numbers and at least one of a or b is not zero.</div>
+        <div class="step"><strong>Linear Equation:</strong> An equation that can be written as <strong>ax + by + c = 0</strong>, where a, b, and c are real numbers and at least one of a or b is not zero.</div>
         <div class="step"><strong>Solutions:</strong> A linear equation in two variables always has <strong>infinitely many solutions</strong>. Each solution is written as a pair of numbers (x, y).</div>
         <div class="step"><strong>Graph:</strong> When we plot all the solutions of a linear equation on a graph paper, we always get a <strong>Straight Line</strong>.</div>
     </div>
