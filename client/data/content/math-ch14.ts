@@ -264,7 +264,7 @@ export const mathCh14: ChapterContent = {
     "options": [
       "A):   P(E) < 0",
       "B):   P(E) > 1",
-      "C):   -1 ≤ P(E) ≤ 1",
+      "C):   −1 ≤ P(E) ≤ 1",
       "D):   0 ≤ P(E) ≤ 1"
     ],
     "correctAnswer": "D",

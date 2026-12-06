@@ -28,7 +28,7 @@ export const mathCh12: ChapterContent = {
     }
   ],
   keyPoints: [
-    "TSA of a combination of solids = Sum of visible curved surface areas of constituent solids (internal interface boundaries are hidden and not included).",
+    "TSA of a combination of solids = Sum of the visible (exposed) surface areas of the constituent solids, curved and flat (the joined faces are hidden and not included).",
     "Volume of a combination of solids = Pure algebraic sum of individual volumes: V(Total) = V₁ + V₂.",
     "When a cavity or depression is scooped out of a solid, its volume decreases, but its surface area increases because new inner surfaces are exposed.",
     "Slant height of a right circular cone: l = √(r² + h²).",
@@ -92,7 +92,7 @@ export const mathCh12: ChapterContent = {
   ],
   crux: [
     "Never add individual TSAs when combining solids! Always identify the exposed surfaces and add their CSAs plus any uncovered bases.",
-    "When scooping out a depression from a cube or cylinder, add the curved area of the scoop (2πr²) and subtract the circular opening (πr²).",
+    "When scooping out a hemispherical depression from a cube or cylinder, add the curved area of the scoop (2πr²) and subtract the circular opening (πr²).",
     "Always check units: ensure dimensions are consistently in cm or m before multiplying. 1 m³ = 1,000,000 cm³ = 1000 liters.",
     "In melting-recasting problems: Number of small objects n = Total initial volume / Volume of 1 small object."
   ],
@@ -130,11 +130,11 @@ export const mathCh12: ChapterContent = {
   },
   {
     "id": "mcq-12-2",
-    "question": "A conical cavity is scooped out of a solid cylinder of height h and radius r. The total surface area of the remaining solid includes:",
+    "question": "A conical cavity of the same base radius r is scooped out from one end of a solid cylinder of height h and radius r. The total surface area of the remaining solid is:",
     "options": [
       "A):   CSA of cylinder + CSA of cone",
       "B):   CSA of cylinder + Base circle area + CSA of cone",
-      "C):   TSA of cylinder - TSA of cone",
+      "C):   TSA of cylinder − TSA of cone",
       "D):   CSA of cylinder + 2 × (Base circle area)"
     ],
     "correctAnswer": "B",
@@ -174,7 +174,7 @@ export const mathCh12: ChapterContent = {
       "D):   616 cm²"
     ],
     "correctAnswer": "A",
-    "explanation": "Height of cylinder h = Total height - radius = 17 - 7 = 10 cm. CSA of cylinder = 2πrh = 2 × (22/7) × 7 × 10 = 44 × 10 = 440 cm²."
+    "explanation": "Height of cylinder h = Total height − radius = 17 − 7 = 10 cm. CSA of cylinder = 2πrh = 2 × (22/7) × 7 × 10 = 44 × 10 = 440 cm²."
   },
   {
     "id": "mcq-12-6",
@@ -241,7 +241,7 @@ export const mathCh12: ChapterContent = {
     "question": "The formula for the slant height (l) of a cone in terms of its height (h) and base radius (r) is:",
     "options": [
       "A):   l = h² + r²",
-      "B):   l = √(h² - r²)",
+      "B):   l = √(h² − r²)",
       "C):   l = √(h² + r²)",
       "D):   l = √(2h² + r²)"
     ],
@@ -258,7 +258,7 @@ export const mathCh12: ChapterContent = {
       "D):   700%"
     ],
     "correctAnswer": "D",
-    "explanation": "New radius r' = 2r. New volume V' = (4/3)π(2r)³ = 8 × [(4/3)πr³] = 8V. Increase in volume = 8V - V = 7V. Percentage increase = (7V / V) × 100% = 700%."
+    "explanation": "New radius r' = 2r. New volume V' = (4/3)π(2r)³ = 8 × [(4/3)πr³] = 8V. Increase in volume = 8V − V = 7V. Percentage increase = (7V / V) × 100% = 700%."
   },
   {
     "id": "mcq-12-13",
@@ -342,7 +342,7 @@ export const mathCh12: ChapterContent = {
       "D):   251.2 cm²"
     ],
     "correctAnswer": "A",
-    "explanation": "Base radius r = √(l² - h²) = √(10² - 8²) = √(100 - 64) = √36 = 6 cm. CSA = πrl = 3.14 × 6 × 10 = 188.4 cm²."
+    "explanation": "Base radius r = √(l² − h²) = √(10² − 8²) = √(100 − 64) = √36 = 6 cm. CSA = πrl = 3.14 × 6 × 10 = 188.4 cm²."
   },
   {
     "id": "mcq-12-20",

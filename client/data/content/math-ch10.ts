@@ -268,7 +268,7 @@ export const mathCh10: ChapterContent = {
             "D):   AD + CD"
         ],
         "correctAnswer": "A",
-        "explanation": "By Theorem 10.2, the sum of lengths of opposite sides of any circumscribed quadrilateral is equal: AB + CD = AD + BC."
+        "explanation": "The tangents drawn from each vertex to the circle are equal (Theorem 10.2). Adding these equal tangent lengths gives: AB + CD = AD + BC."
     },
     {
         "id": "ch10-mcq-15",

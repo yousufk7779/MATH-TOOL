@@ -16,7 +16,7 @@ export const mathCh13: ChapterContent = {
     },
     {
       term: "Mode",
-      description: "The value of the variable inside the modal class that has the highest frequency of occurrence."
+      description: "The value of the observation that occurs most often (has the highest frequency); for grouped data it lies in the modal class."
     },
     {
       term: "Median",
@@ -33,7 +33,7 @@ export const mathCh13: ChapterContent = {
     "The empirical relationship between the three measures is: 3 Median = Mode + 2 Mean.",
     "The modal class is the class interval having the highest frequency.",
     "The median class is the first class interval whose cumulative frequency is greater than or equal to n/2.",
-    "For inclusive (non-continuous) intervals, adjust class limits by subtracting 0.5 from lower limits and adding 0.5 to upper limits."
+    "For inclusive (non-continuous) intervals, subtract half the gap between classes from lower limits and add it to upper limits (0.5 when the gap is 1)."
   ],
   formulas: [
     {
@@ -96,13 +96,13 @@ export const mathCh13: ChapterContent = {
     "id": "ch13-mcq-1",
     "question": "The empirical relationship between Mean, Median and Mode for a moderately skewed distribution is:",
     "options": [
-      "A):   Mode = 3 Median - 2 Mean",
-      "B):   Mode = Median - 2 Mean",
-      "C):   Mode = 2 Median - 3 Mean",
-      "D):   Mode = 2 Mean - 3 Median"
+      "A):   Mode = 3 Median − 2 Mean",
+      "B):   Mode = Median − 2 Mean",
+      "C):   Mode = 2 Median − 3 Mean",
+      "D):   Mode = 2 Mean − 3 Median"
     ],
     "correctAnswer": "A",
-    "explanation": "Karl Pearson's empirical formula states that 3 Median = Mode + 2 Mean. Rearranging gives Mode = 3 Median - 2 Mean."
+    "explanation": "Karl Pearson's empirical formula states that 3 Median = Mode + 2 Mean. Rearranging gives Mode = 3 Median − 2 Mean."
   },
   {
     "id": "ch13-mcq-2",
@@ -138,19 +138,19 @@ export const mathCh13: ChapterContent = {
       "D):   Equal to total frequency"
     ],
     "correctAnswer": "C",
-    "explanation": "By the fundamental mathematical property of arithmetic mean, Σfi(xi - x̄) = Σfixi - x̄Σfi = Nx̄ - Nx̄ = 0."
+    "explanation": "By the fundamental mathematical property of arithmetic mean, Σfi(xi − x̄) = Σfixi − x̄Σfi = Nx̄ − Nx̄ = 0."
   },
   {
     "id": "ch13-mcq-5",
     "question": "In the step-deviation formula x̄ = a + [(Σfiui)/(Σfi)] × h, ui is defined as:",
     "options": [
-      "A):   xi - a",
-      "B):   h(xi - a)",
-      "C):   (a - xi) / h",
-      "D):   (xi - a) / h"
+      "A):   xi − a",
+      "B):   h(xi − a)",
+      "C):   (a − xi) / h",
+      "D):   (xi − a) / h"
     ],
     "correctAnswer": "D",
-    "explanation": "In the step-deviation method, ui represents the reduced deviation of class mark xi from assumed mean a divided by the common class size h, i.e., ui = (xi - a)/h."
+    "explanation": "In the step-deviation method, ui represents the reduced deviation of class mark xi from assumed mean a divided by the common class size h, i.e., ui = (xi − a)/h."
   },
   {
     "id": "ch13-mcq-6",
@@ -178,15 +178,15 @@ export const mathCh13: ChapterContent = {
   },
   {
     "id": "ch13-mcq-8",
-    "question": "Which of the following measures of central tendency cannot be determined graphically from an ogive curve?",
+    "question": "Which of the following cannot be read directly from an ogive (cumulative frequency curve)?",
     "options": [
       "A):   Mean",
       "B):   Median",
-      "C):   Mode",
+      "C):   Total frequency (n)",
       "D):   Quartiles"
     ],
     "correctAnswer": "A",
-    "explanation": "Median can be determined from the intersection of less-than and more-than ogives. Mode can be found from a histogram. Mean cannot be obtained directly from these graphical curves."
+    "explanation": "The median is the abscissa where the less-than and more-than ogives intersect, the total frequency n is the last cumulative frequency, and quartiles are read at n/4 and 3n/4. The mean cannot be read directly from an ogive."
   },
   {
     "id": "ch13-mcq-9",
@@ -226,7 +226,7 @@ export const mathCh13: ChapterContent = {
   },
   {
     "id": "ch13-mcq-12",
-    "question": "For the following distribution (Class: 0-5, 5-10, 10-15, 15-20, 20-25 with f: 10, 15, 12, 20, 9), the sum of lower limits of median and modal class is:",
+    "question": "For the following distribution (Class: 0–5, 5–10, 10–15, 15–20, 20–25 with f: 10, 15, 12, 20, 9), the sum of lower limits of median and modal class is:",
     "options": [
       "A):   15",
       "B):   20",
@@ -234,7 +234,7 @@ export const mathCh13: ChapterContent = {
       "D):   25"
     ],
     "correctAnswer": "D",
-    "explanation": "Modal class has max frequency (20) ⇒ Modal class = 15-20 (lower limit = 15). Total frequency n = 66, n/2 = 33. cf: 10, 25, 37. cf ≥ 33 is 37 ⇒ Median class = 10-15 (lower limit = 10). Sum = 15 + 10 = 25."
+    "explanation": "Modal class has max frequency (20) ⇒ Modal class = 15–20 (lower limit = 15). Total frequency n = 66, n/2 = 33. cf: 10, 25, 37. cf ≥ 33 is 37 ⇒ Median class = 10–15 (lower limit = 10). Sum = 15 + 10 = 25."
   },
   {
     "id": "ch13-mcq-13",
@@ -246,7 +246,7 @@ export const mathCh13: ChapterContent = {
       "D):   30"
     ],
     "correctAnswer": "B",
-    "explanation": "Lower limit = Class mark - (Class size / 2) = 25 - (10 / 2) = 25 - 5 = 20."
+    "explanation": "Lower limit = Class mark − (Class size / 2) = 25 − (10 / 2) = 25 − 5 = 20."
   },
   {
     "id": "ch13-mcq-14",
@@ -274,7 +274,7 @@ export const mathCh13: ChapterContent = {
   },
   {
     "id": "ch13-mcq-16",
-    "question": "In the formula for mode of grouped data: Mode = l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × h, f₀ represents the:",
+    "question": "In the formula for mode of grouped data: Mode = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h, f₀ represents the:",
     "options": [
       "A):   Frequency of the modal class",
       "B):   Frequency of the class succeeding the modal class",
@@ -312,13 +312,13 @@ export const mathCh13: ChapterContent = {
     "id": "ch13-mcq-19",
     "question": "The modal class for the distribution: Below 10: 3, Below 20: 12, Below 30: 20, Below 40: 25 is:",
     "options": [
-      "A):   10 - 20",
-      "B):   0 - 10",
-      "C):   20 - 30",
-      "D):   30 - 40"
+      "A):   10–20",
+      "B):   0–10",
+      "C):   20–30",
+      "D):   30–40"
     ],
     "correctAnswer": "A",
-    "explanation": "Frequencies: 0-10: 3; 10-20: 12 - 3 = 9; 20-30: 20 - 12 = 8; 30-40: 25 - 20 = 5. The highest frequency is 9 in the interval 10 - 20, so 10 - 20 is the modal class."
+    "explanation": "Frequencies: 0–10: 3; 10–20: 12 − 3 = 9; 20–30: 20 − 12 = 8; 30–40: 25 − 20 = 5. The highest frequency is 9 in the interval 10–20, so 10–20 is the modal class."
   },
   {
     "id": "ch13-mcq-20",
@@ -342,11 +342,11 @@ export const mathCh13: ChapterContent = {
       "D):   25.0"
     ],
     "correctAnswer": "D",
-    "explanation": "Median = l + [(n/2 - cf)/f] × h = 20 + [(25 - 18)/14] × 10 = 20 + [7/14] × 10 = 20 + (1/2) × 10 = 20 + 5 = 25.0."
+    "explanation": "Median = l + [(n/2 − cf)/f] × h = 20 + [(25 − 18)/14] × 10 = 20 + [7/14] × 10 = 20 + (1/2) × 10 = 20 + 5 = 25.0."
   },
   {
     "id": "ch13-mcq-22",
-    "question": "The class mark of the class interval 37.5 - 42.5 is:",
+    "question": "The class mark of the class interval 37.5–42.5 is:",
     "options": [
       "A):   39.5",
       "B):   40.0",
@@ -366,7 +366,7 @@ export const mathCh13: ChapterContent = {
       "D):   24"
     ],
     "correctAnswer": "B",
-    "explanation": "By empirical formula: Mode = 3 Median - 2 Mean ⇒ Mode - Median = 2 Median - 2 Mean = 2(Median - Mean). Given Mode - Median = 24 ⇒ 2(Median - Mean) = 24 ⇒ Median - Mean = 12."
+    "explanation": "By empirical formula: Mode = 3 Median − 2 Mean ⇒ Mode − Median = 2 Median − 2 Mean = 2(Median − Mean). Given Mode − Median = 24 ⇒ 2(Median − Mean) = 24 ⇒ Median − Mean = 12."
   },
   {
     "id": "ch13-mcq-24",
@@ -390,7 +390,7 @@ export const mathCh13: ChapterContent = {
       "D):   36"
     ],
     "correctAnswer": "D",
-    "explanation": "Initial sum = 20 × 35 = 700. Correct sum = 700 - 25 + 45 = 720. Correct mean = 720 / 20 = 36."
+    "explanation": "Initial sum = 20 × 35 = 700. Correct sum = 700 − 25 + 45 = 720. Correct mean = 720 / 20 = 36."
   }
 ],
   isHtmlView: true,
