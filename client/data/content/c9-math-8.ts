@@ -669,7 +669,7 @@ export const c9Math8: ChapterContent = {
     {
       id: "m10",
       question:
-        "If <AOB = 100° is the angle at the centre, then the angle at the circumference is:",
+        "If arc AB subtends ∠AOB = 100° at the centre O, then the angle it subtends at any point on the remaining part of the circle is:",
       options: ["50°", "100°", "200°", "80°"],
       correctAnswer: "A",
     },

@@ -298,7 +298,7 @@ export const c9Math5: ChapterContent = {
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AOB is a line (Hence proved)</span></div><br/>
         </div>
 
-        <div class="question">5. In Fig. 5.27, POQ is a line. Ray OR is perpendicular to line PQ. OS is another ray lying between rays OP and OR. Prove that &ang;ROS = 1/2 (&ang;QOS − &ang;POS).</div>
+        <div class="question">5. In Fig. 5.27, POQ is a line. Ray OR is perpendicular to line PQ. OS is another ray lying between rays OP and OR. Prove that &ang;ROS = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>(&ang;QOS − &ang;POS).</div>
         <svg class="ex-img" viewBox="0 0 200 120"><line x1="20" x2="180" y1="100" y2="100" stroke="#fff" stroke-width="2"/><line x1="100" x2="100" y1="100" y2="20" stroke="#fff" stroke-width="2"/><line x1="100" x2="50" y1="100" y2="30" stroke="#fff" stroke-width="2"/><text x="15" y="115" fill="#fff" font-size="12">P</text><text x="185" y="115" fill="#fff" font-size="12">Q</text><text x="95" y="15" fill="#fff" font-size="12">R</text><text x="45" y="25" fill="#fff" font-size="12">S</text><text x="95" y="115" fill="#fff" font-size="12">O</text><rect width="10" height="10" x="100" y="90" fill="none" stroke="#fff"/></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>

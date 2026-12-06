@@ -412,7 +412,7 @@ export const c9Math7: ChapterContent = {
         svg rect { stroke: rgba(255, 255, 255, 0.8); stroke-width: 0.5px; }
       </style>
 <div class="ch-content">
-        <div class="question">1. ABCD is a quadrilateral in which P, Q, R and S are mid-points of the sides AB, BC, CD and DA. AC is a diagonal. Show that : </br> (i) SR || AC and SR = 1/2 AC </br> (ii) PQ = SR  </br>(iii) PQRS is a parallelogram.</div>
+        <div class="question">1. ABCD is a quadrilateral in which P, Q, R and S are mid-points of the sides AB, BC, CD and DA. AC is a diagonal. Show that : </br> (i) SR ∥ AC and SR = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>AC </br> (ii) PQ = SR  </br>(iii) PQRS is a parallelogram.</div>
         <svg class="ex-img" viewBox="0 0 240 170"><path fill="none" stroke="#fff" stroke-width="2.5" d="m30 140 160 10 25-110L80 25Z"/><path fill="none" stroke="#39A2D8" stroke-width="2" d="m110 145 92.5-50-55-62.5-92.5 50Z"/><line x1="30" x2="215" y1="140" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><text x="16" y="152" fill="#fff" font-size="14">A</text><text x="192" y="166" fill="#fff" font-size="14">B</text><text x="219" y="40" fill="#fff" font-size="14">C</text><text x="74" y="19" fill="#fff" font-size="14">D</text><text x="106" y="161" fill="#39A2D8" font-size="14">P</text><text x="208.5" y="99" fill="#39A2D8" font-size="14">Q</text><text x="145.5" y="26.5" fill="#39A2D8" font-size="14">R</text><text x="39" y="82.5" fill="#39A2D8" font-size="14">S</text></svg>
         <div class="solution">
           <span class="subpart">(i) SR ∥ AC and SR = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>AC</span><br/>
@@ -508,7 +508,7 @@ export const c9Math7: ChapterContent = {
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">PQRS is a rhombus (Hence proved)</span></div><br/>
         </div>
 
-        <div class="question">4. ABCD is a trapezium in which AB || DC, BD is a diagonal and E is the mid-point of AD. A line is drawn through E parallel to AB intersecting BC at F. Show that F is the mid-point of BC.</div>
+        <div class="question">4. ABCD is a trapezium in which AB ∥ DC, BD is a diagonal and E is the mid-point of AD. A line is drawn through E parallel to AB intersecting BC at F. Show that F is the mid-point of BC.</div>
         <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M20 150h200L170 40H60Z"/><line x1="220" x2="60" y1="150" y2="40" stroke="#fff" stroke-dasharray="4,3" stroke-width="1.5"/><line x1="40" x2="195" y1="95" y2="95" stroke="#39A2D8" stroke-width="2"/><text x="4" y="164" fill="#fff" font-size="14">A</text><text x="224" y="164" fill="#fff" font-size="14">B</text><text x="174" y="36" fill="#fff" font-size="14">C</text><text x="44" y="36" fill="#fff" font-size="14">D</text><text x="24" y="99" fill="#39A2D8" font-size="14">E</text><text x="201" y="99" fill="#39A2D8" font-size="14">F</text><text x="136" y="111" fill="#39A2D8" font-size="14">G</text></svg>
         <div class="solution">
           <strong>Solution:</strong><br/>
@@ -558,7 +558,7 @@ export const c9Math7: ChapterContent = {
           <div class="ans-box"><span class="ans-label">✓ Final Answer: </span><span class="ans-val">AF and EC trisect the diagonal BD (Hence proved)</span></div><br/>
         </div>
 
-        <div class="question">6. ABC is a triangle right angled at C. A line through the mid-point M of hypotenuse AB and parallel to BC intersects AC at D. Show that </br> (i) D is the mid-point of AC </br> (ii) MD &perp; AC </br> (iii) CM = MA = 1/2 AB.</div>
+        <div class="question">6. ABC is a triangle right angled at C. A line through the mid-point M of hypotenuse AB and parallel to BC intersects AC at D. Show that </br> (i) D is the mid-point of AC </br> (ii) MD &perp; AC </br> (iii) CM = MA = <span class='frac'><span class='num'>1</span><span class='den'>2</span></span>AB.</div>
         <svg class="ex-img" viewBox="0 0 240 180"><path fill="none" stroke="#fff" stroke-width="2.5" d="M210 150 40 30v120Z"/><line x1="125" x2="125" y1="90" y2="150" stroke="#39A2D8" stroke-width="2"/><line x1="40" x2="125" y1="150" y2="90" stroke="#39A2D8" stroke-dasharray="4,3" stroke-width="1.5"/><path fill="none" stroke="#fff" d="M48 150v-8h-8"/><path fill="none" stroke="#fff" d="M132 150v-7h-7"/><text x="214" y="164" fill="#fff" font-size="14">A</text><text x="36" y="24" fill="#fff" font-size="14">B</text><text x="24" y="164" fill="#fff" font-size="14">C</text><text x="131" y="86" fill="#39A2D8" font-size="14">M</text><text x="121" y="166" fill="#39A2D8" font-size="14">D</text></svg>
         <div class="solution">
           <span class="subpart">(i) D is the mid-point of AC</span><br/>
@@ -656,7 +656,7 @@ export const c9Math7: ChapterContent = {
       id: "m8",
       question: "A diagonal of a parallelogram divides it into two:",
       options: [
-        "Similar triangles",
+        "Isosceles triangles",
         "Congruent triangles",
         "Equilateral triangles",
         "Right triangles",
