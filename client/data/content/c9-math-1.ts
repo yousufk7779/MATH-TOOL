@@ -39,7 +39,7 @@ export const c9Math1: ChapterContent = {
       id: "c9-m1-q1",
       question: "Which of the following is an irrational number?",
       options: ["√4", "√9", "√7", "0.25"],
-      correctAnswer: "√7",
+      correctAnswer: "C",
     },
     {
       id: "c9-m1-q2",
@@ -51,13 +51,13 @@ export const c9Math1: ChapterContent = {
         "non-terminating, non-repeating",
         "None of these",
       ],
-      correctAnswer: "terminating, repeating",
+      correctAnswer: "B",
     },
     {
       id: "c9-m1-q3",
       question: "Every whole number is a natural number.",
       options: ["True", "False"],
-      correctAnswer: "False",
+      correctAnswer: "B",
     },
     {
       id: "c9-m1-q4",
@@ -68,19 +68,19 @@ export const c9Math1: ChapterContent = {
         "Always an integer",
         "Sometimes rational, sometimes irrational",
       ],
-      correctAnswer: "Sometimes rational, sometimes irrational",
+      correctAnswer: "D",
     },
     {
       id: "c9-m1-q5",
       question: "The value of 125¹/³ is:",
       options: ["5", "25", "1", "15"],
-      correctAnswer: "5",
+      correctAnswer: "A",
     },
     {
       id: "c9-m1-q6",
       question: "Is zero a rational number?",
       options: ["Yes", "No"],
-      correctAnswer: "Yes",
+      correctAnswer: "A",
     },
     {
       id: "c9-m1-q7",
@@ -91,26 +91,26 @@ export const c9Math1: ChapterContent = {
         "Non-terminating non-repeating",
         "None of these",
       ],
-      correctAnswer: "Non-terminating non-repeating",
+      correctAnswer: "C",
     },
     {
       id: "c9-m1-q8",
       question:
         "Between two rational numbers, there are ________ rational numbers.",
       options: ["One", "Finite", "Infinitely many", "Zero"],
-      correctAnswer: "Infinitely many",
+      correctAnswer: "C",
     },
     {
       id: "c9-m1-q9",
       question: "π (Pi) is an ________ number.",
       options: ["Rational", "Irrational", "Integer", "Whole"],
-      correctAnswer: "Irrational",
+      correctAnswer: "B",
     },
     {
       id: "c9-m1-q10",
       question: "The rationalised form of 1/√2 is:",
       options: ["√2", "√2/2", "2", "1/2"],
-      correctAnswer: "√2/2",
+      correctAnswer: "B",
     },
   ],
   summary: [
