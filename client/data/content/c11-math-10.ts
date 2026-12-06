@@ -122,7 +122,7 @@ export const c11Math10: ChapterContent = {
     },
     {
       "id": "c11-math-10-mcq-4",
-      "question": "For an ellipse with semi-major axis a, semi-minor axis b, and focal distance c, the correct relation is:",
+      "question": "For an ellipse with semi-major axis a, semi-minor axis b, and distance c from the centre to each focus, the correct relation is:",
       "options": [
         "A):   c² = a² + b²",
         "B):   a² = b² + c²",
@@ -194,7 +194,7 @@ export const c11Math10: ChapterContent = {
     },
     {
       "id": "c11-math-10-mcq-10",
-      "question": "For a hyperbola x²/a² − y²/b² = 1, the relation connecting a, b, and focal distance c is:",
+      "question": "For a hyperbola x²/a² − y²/b² = 1, the relation connecting a, b, and the distance c from the centre to each focus is:",
       "options": [
         "A):   c² = a² − b²",
         "B):   b² = a² + c²",
@@ -302,7 +302,7 @@ export const c11Math10: ChapterContent = {
     },
     {
       "id": "c11-math-10-mcq-19",
-      "question": "If a parabolic reflector is 20 cm in diameter and 5 cm deep, its focus is situated at:",
+      "question": "A parabolic reflector is 20 cm in diameter and 5 cm deep. Taking its vertex at the origin and its axis along the positive x‑axis, its focus is at:",
       "options": [
         "A):   (10, 0)",
         "B):   (5, 0)",
