@@ -10,7 +10,7 @@ export const c12Math5: ChapterContent = {
     "A real-valued function f is continuous at x = c if lim(x→c) f(x) = f(c), requiring LHL = RHL = f(c).",
     "A function f is differentiable at x = c if Rf'(c) = Lf'(c). Differentiability strictly implies continuity, but the converse is not always true (e.g. sharp corners like |x| at 0).",
     "Chain Rule: If y = f(u) and u = g(x), then dy/dx = (dy/du) · (du/dx).",
-    "Logarithmic Differentiation is used for functions of the form y = [u(x)]^[v(x)] or complicated products/quotients: log y = v(x) log u(x).",
+    "Logarithmic Differentiation is used for functions of the form y = [u(x)]ᵛ⁽ˣ⁾ or complicated products/quotients: log y = v(x) log u(x).",
     "Parametric Differentiation: If x = f(t) and y = g(t), then dy/dx = (dy/dt) / (dx/dt), provided dx/dt ≠ 0.",
     "Rolle's Theorem: If f is continuous on [a, b], differentiable on (a, b), and f(a) = f(b), then there exists c ∈ (a, b) such that f'(c) = 0.",
     "Mean Value Theorem: If f is continuous on [a, b] and differentiable on (a, b), then there exists c ∈ (a, b) such that f'(c) = [f(b) − f(a)] / (b − a)."
@@ -48,7 +48,7 @@ export const c12Math5: ChapterContent = {
     },
     {
       "name": "Logarithmic Derivative",
-      "formula": "d/dx[u^v] = u^v [ (v/u) u' + v' log u ]"
+      "formula": "d/dx[uᵛ] = uᵛ [ (v/u) u' + v' log u ]"
     },
     {
       "name": "LMVT Slope Formula",
