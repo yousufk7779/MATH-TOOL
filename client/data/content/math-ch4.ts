@@ -16,20 +16,20 @@ export const mathCh4: ChapterContent = {
     },
     {
       "term": "Discriminant (D)",
-      "description": "The algebraic expression D = b² - 4ac that determines the nature of the roots of a quadratic equation."
+      "description": "The algebraic expression D = b² − 4ac that determines the nature of the roots of a quadratic equation."
     },
     {
       "term": "Quadratic Formula",
-      "description": "The formula x = (-b ± √(b² - 4ac)) / (2a) to find the roots of any quadratic equation with real coefficients."
+      "description": "The formula x = (−b ± √(b² − 4ac)) / (2a) to find the roots of any quadratic equation with real coefficients."
     }
   ],
   "keyPoints": [
     "Standard form: ax² + bx + c = 0 (a ≠ 0).",
     "A real number α is a root if aα² + bα + c = 0.",
     "Solving by factorisation: split the middle term bx into px + qx where p + q = b and pq = ac.",
-    "Quadratic formula: x = (-b ± √D) / (2a) where D = b² - 4ac.",
+    "Quadratic formula: x = (−b ± √D) / (2a) where D = b² − 4ac.",
     "If D > 0: two distinct real roots.",
-    "If D = 0: two equal real roots x = -b / (2a).",
+    "If D = 0: two equal real roots x = −b / (2a).",
     "If D < 0: no real roots."
   ],
   "formulas": [
@@ -39,23 +39,23 @@ export const mathCh4: ChapterContent = {
     },
     {
       "name": "Discriminant",
-      "formula": "D = b² - 4ac"
+      "formula": "D = b² − 4ac"
     },
     {
       "name": "Quadratic Formula",
-      "formula": "x = (-b ± √(b² - 4ac)) / 2a"
+      "formula": "x = (−b ± √(b² − 4ac)) / (2a)"
     },
     {
       "name": "Equal Roots Condition",
-      "formula": "D = 0  =>  b² = 4ac"
+      "formula": "D = 0  ⇒  b² = 4ac"
     }
   ],
   "crux": [
     "ax² + bx + c = 0 is quadratic only when a ≠ 0.",
     "Roots of equation = zeroes of corresponding polynomial.",
-    "D > 0 => 2 distinct real roots.",
-    "D = 0 => 2 equal real roots (-b/2a).",
-    "D < 0 => no real roots.",
+    "D > 0 ⇒ 2 distinct real roots.",
+    "D = 0 ⇒ 2 equal real roots, each −b/(2a).",
+    "D < 0 ⇒ no real roots.",
     "Factorisation: find numbers whose product is ac and sum is b."
   ],
   "exercises": [
@@ -111,29 +111,29 @@ export const mathCh4: ChapterContent = {
       "id": "ch4-mcq-3",
       "question": "Which of the following is NOT a quadratic equation?",
       "options": [
-        "A):   (x - 2)² + 1 = 2x - 3",
+        "A):   (x − 2)² + 1 = 2x − 3",
         "B):   x(2x + 3) = x² + 1",
-        "C):   (x + 2)³ = x³ - 4",
-        "D):   (x - 2)(x + 1) = (x - 1)(x + 3)"
+        "C):   (x + 2)³ = x³ − 4",
+        "D):   (x − 2)(x + 1) = (x − 1)(x + 3)"
       ],
       "correctAnswer": "D",
-      "explanation": "Expanding (x - 2)(x + 1) gives x² - x - 2, and (x - 1)(x + 3) gives x² + 2x - 3. Equating them cancels x² on both sides, leaving -3x + 1 = 0, which is a linear equation (degree 1)."
+      "explanation": "Expanding (x − 2)(x + 1) gives x² − x − 2, and (x − 1)(x + 3) gives x² + 2x − 3. Equating them cancels x² on both sides, leaving −3x + 1 = 0, which is a linear equation (degree 1)."
     },
     {
       "id": "ch4-mcq-4",
       "question": "For the quadratic equation ax² + bx + c = 0, the discriminant D is given by:",
       "options": [
-        "A):   b² - 4ac",
+        "A):   b² − 4ac",
         "B):   b² + 4ac",
-        "C):   4ac - b²",
-        "D):   b - 4ac"
+        "C):   4ac − b²",
+        "D):   b − 4ac"
       ],
       "correctAnswer": "A",
-      "explanation": "The discriminant D of the quadratic equation ax² + bx + c = 0 is defined as D = b² - 4ac."
+      "explanation": "The discriminant D of the quadratic equation ax² + bx + c = 0 is defined as D = b² − 4ac."
     },
     {
       "id": "ch4-mcq-5",
-      "question": "If the discriminant b² - 4ac > 0, then the quadratic equation has:",
+      "question": "If the discriminant b² − 4ac > 0, then the quadratic equation has:",
       "options": [
         "A):   two equal real roots",
         "B):   two distinct real roots",
@@ -141,7 +141,7 @@ export const mathCh4: ChapterContent = {
         "D):   more than two real roots"
       ],
       "correctAnswer": "B",
-      "explanation": "When D > 0, the square root of D is a positive real number, yielding two distinct real roots x = (-b ± √D)/(2a)."
+      "explanation": "When D > 0, the square root of D is a positive real number, yielding two distinct real roots x = (−b ± √D)/(2a)."
     },
     {
       "id": "ch4-mcq-6",
@@ -153,19 +153,19 @@ export const mathCh4: ChapterContent = {
         "D):   equal to 1"
       ],
       "correctAnswer": "C",
-      "explanation": "A quadratic equation has two real equal (coincident) roots if and only if its discriminant D = b² - 4ac = 0."
+      "explanation": "A quadratic equation has two real equal (coincident) roots if and only if its discriminant D = b² − 4ac = 0."
     },
     {
       "id": "ch4-mcq-7",
-      "question": "The roots of the pure quadratic equation x² - 16 = 0 are:",
+      "question": "The roots of the pure quadratic equation x² − 16 = 0 are:",
       "options": [
-        "A):   4, -4",
-        "B):   16, -16",
+        "A):   4, −4",
+        "B):   16, −16",
         "C):   4, 4",
         "D):   0, 16"
       ],
       "correctAnswer": "A",
-      "explanation": "x² - 16 = 0 => x² = 16 => x = ±√16 = ±4. Hence, the roots are 4 and -4."
+      "explanation": "x² − 16 = 0 ⇒ x² = 16 ⇒ x = ±√16 = ±4. Hence, the roots are 4 and −4."
     },
     {
       "id": "ch4-mcq-8",
@@ -177,31 +177,31 @@ export const mathCh4: ChapterContent = {
         "D):   ±√6"
       ],
       "correctAnswer": "B",
-      "explanation": "For equal roots, D = b² - 4ac = 0 => k² - 4(2)(3) = 0 => k² - 24 = 0 => k² = 24 => k = ±√24 = ±2√6."
+      "explanation": "For equal roots, D = b² − 4ac = 0 ⇒ k² − 4(2)(3) = 0 ⇒ k² − 24 = 0 ⇒ k² = 24 ⇒ k = ±√24 = ±2√6."
     },
     {
       "id": "ch4-mcq-9",
-      "question": "If one root of the quadratic equation 2x² + kx - 6 = 0 is 2, then the value of k is:",
+      "question": "If one root of the quadratic equation 2x² + kx − 6 = 0 is 2, then the value of k is:",
       "options": [
         "A):   1",
         "B):   2",
-        "C):   -1",
-        "D):   -2"
+        "C):   −1",
+        "D):   −2"
       ],
       "correctAnswer": "C",
-      "explanation": "Substituting x = 2 into the equation: 2(2)² + k(2) - 6 = 0 => 2(4) + 2k - 6 = 0 => 8 + 2k - 6 = 0 => 2k + 2 = 0 => 2k = -2 => k = -1."
+      "explanation": "Substituting x = 2 into the equation: 2(2)² + k(2) − 6 = 0 ⇒ 2(4) + 2k − 6 = 0 ⇒ 8 + 2k − 6 = 0 ⇒ 2k + 2 = 0 ⇒ 2k = −2 ⇒ k = −1."
     },
     {
       "id": "ch4-mcq-10",
-      "question": "The discriminant of the quadratic equation 3x² - 4√3x + 4 = 0 is:",
+      "question": "The discriminant of the quadratic equation 3x² − 4√3x + 4 = 0 is:",
       "options": [
         "A):   0",
         "B):   12",
-        "C):   -12",
+        "C):   −12",
         "D):   48"
       ],
       "correctAnswer": "A",
-      "explanation": "Here a = 3, b = -4√3, c = 4. D = b² - 4ac = (-4√3)² - 4(3)(4) = 16(3) - 48 = 48 - 48 = 0."
+      "explanation": "Here a = 3, b = −4√3, c = 4. D = b² − 4ac = (−4√3)² − 4(3)(4) = 16(3) − 48 = 48 − 48 = 0."
     },
     {
       "id": "ch4-mcq-11",
@@ -225,19 +225,19 @@ export const mathCh4: ChapterContent = {
         "D):   Shreedharacharya"
       ],
       "correctAnswer": "D",
-      "explanation": "The explicit algebraic quadratic formula x = (-b ± √(b² - 4ac))/(2a) is historically credited to the ancient Indian mathematician Shreedharacharya."
+      "explanation": "The explicit algebraic quadratic formula x = (−b ± √(b² − 4ac))/(2a) is historically credited to the ancient Indian mathematician Shreedharacharya."
     },
     {
       "id": "ch4-mcq-13",
-      "question": "If the equation x² - 2x + 1 = 0 is solved, its roots are:",
+      "question": "If the equation x² − 2x + 1 = 0 is solved, its roots are:",
       "options": [
-        "A):   1, -1",
+        "A):   1, −1",
         "B):   1, 1",
-        "C):   -1, -1",
+        "C):   −1, −1",
         "D):   0, 1"
       ],
       "correctAnswer": "B",
-      "explanation": "x² - 2x + 1 = (x - 1)² = 0 => x - 1 = 0 => x = 1, 1. Both roots are equal to 1."
+      "explanation": "x² − 2x + 1 = (x − 1)² = 0 ⇒ x − 1 = 0 ⇒ x = 1, 1. Both roots are equal to 1."
     },
     {
       "id": "ch4-mcq-14",
@@ -249,19 +249,19 @@ export const mathCh4: ChapterContent = {
         "D):   k > 4"
       ],
       "correctAnswer": "B",
-      "explanation": "For real roots, D ≥ 0 => b² - 4ac ≥ 0 => 4² - 4(1)(k) ≥ 0 => 16 - 4k ≥ 0 => 16 ≥ 4k => k ≤ 4."
+      "explanation": "For real roots, D ≥ 0 ⇒ b² − 4ac ≥ 0 ⇒ 4² − 4(1)(k) ≥ 0 ⇒ 16 − 4k ≥ 0 ⇒ 16 ≥ 4k ⇒ k ≤ 4."
     },
     {
       "id": "ch4-mcq-15",
-      "question": "The sum of the roots of the quadratic equation 3x² - 9x + 5 = 0 is:",
+      "question": "The sum of the roots of the quadratic equation 3x² − 9x + 5 = 0 is:",
       "options": [
         "A):   3",
-        "B):   -3",
+        "B):   −3",
         "C):   5/3",
-        "D):   -5/3"
+        "D):   −5/3"
       ],
       "correctAnswer": "A",
-      "explanation": "For ax² + bx + c = 0, the sum of roots is -b/a. Here a = 3, b = -9 => Sum = -(-9)/3 = 9/3 = 3."
+      "explanation": "For ax² + bx + c = 0, the sum of roots is −b/a. Here a = 3, b = −9 ⇒ Sum = −(−9)/3 = 9/3 = 3."
     }
   ],
   "isHtmlView": true,

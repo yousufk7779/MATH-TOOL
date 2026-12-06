@@ -43,7 +43,7 @@ export const mathCh1: ChapterContent = {
     "For any two positive integers a and b: HCF(a, b) × LCM(a, b) = a × b.",
     "If p is a prime number and p divides a², then p divides a (where a is a positive integer).",
     "Numbers of the form 4ⁿ and 6ⁿ cannot end with digit 0 because their prime factorisations do not contain the factor 5.",
-    "The sum, difference, or product of a rational and an irrational number is always irrational.",
+    "The sum or difference of a rational and an irrational number is always irrational; the product of a non-zero rational and an irrational number is always irrational.",
     "The numbers √2, √3, √5, √p (for any prime p) are irrational numbers.",
   ],
   formulas: [
@@ -104,7 +104,7 @@ export const mathCh1: ChapterContent = {
     "question": "For any two positive integers a and b, the relationship between HCF and LCM is:",
     "options": [
       "A):   HCF + LCM = a × b",
-      "B):   HCF - LCM = a × b",
+      "B):   HCF − LCM = a × b",
       "C):   HCF × LCM = a × b",
       "D):   HCF ÷ LCM = a × b"
     ],

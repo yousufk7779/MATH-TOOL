@@ -94,75 +94,75 @@ export const mathCh3: ChapterContent = {
     },
     {
       "id": "ch3-mcq-2",
-      "question": "For what value of k, do the equations 3x - y + 8 = 0 and 6x - ky = -16 represent coincident lines?",
+      "question": "For what value of k, do the equations 3x − y + 8 = 0 and 6x − ky = −16 represent coincident lines?",
       "options": [
         "A):   1/2",
         "B):   2",
-        "C):   -2",
-        "D):   -1/2"
+        "C):   −2",
+        "D):   −1/2"
       ],
       "correctAnswer": "B",
-      "explanation": "Rewriting in standard form: 3x - y + 8 = 0 and 6x - ky + 16 = 0. For coincident lines: a₁/a₂ = b₁/b₂ = c₁/c₂ => 3/6 = (-1)/(-k) = 8/16 => 1/2 = 1/k => k = 2."
+      "explanation": "Rewriting in standard form: 3x − y + 8 = 0 and 6x − ky + 16 = 0. For coincident lines: a₁/a₂ = b₁/b₂ = c₁/c₂ ⇒ 3/6 = (−1)/(−k) = 8/16 ⇒ 1/2 = 1/k ⇒ k = 2."
     },
     {
       "id": "ch3-mcq-3",
       "question": "If the lines given by 3x + 2ky = 2 and 2x + 5y + 1 = 0 are parallel, then the value of k is:",
       "options": [
-        "A):   -5/4",
+        "A):   −5/4",
         "B):   2/5",
         "C):   15/4",
         "D):   3/2"
       ],
       "correctAnswer": "C",
-      "explanation": "For parallel lines: a₁/a₂ = b₁/b₂ ≠ c₁/c₂ => 3/2 = 2k/5 => 4k = 15 => k = 15/4."
+      "explanation": "For parallel lines: a₁/a₂ = b₁/b₂ ≠ c₁/c₂ ⇒ 3/2 = 2k/5 ⇒ 4k = 15 ⇒ k = 15/4."
     },
     {
       "id": "ch3-mcq-4",
-      "question": "The value of c for which the pair of equations cx - y = 2 and 6x - 2y = 3 will have infinitely many solutions is:",
+      "question": "The value of c for which the pair of equations cx − y = 2 and 6x − 2y = 3 will have infinitely many solutions is:",
       "options": [
         "A):   3",
-        "B):   -3",
+        "B):   −3",
         "C):   12",
         "D):   no value"
       ],
       "correctAnswer": "D",
-      "explanation": "For infinitely many solutions: c/6 = (-1)/(-2) = 2/3 => c/6 = 1/2 = 2/3. Since 1/2 ≠ 2/3, there is no real value of c that satisfies this condition."
+      "explanation": "For infinitely many solutions: c/6 = (−1)/(−2) = 2/3 ⇒ c/6 = 1/2 = 2/3. Since 1/2 ≠ 2/3, there is no real value of c that satisfies this condition."
     },
     {
       "id": "ch3-mcq-5",
-      "question": "One equation of a pair of dependent linear equations is -5x + 7y = 2. The second equation can be:",
+      "question": "One equation of a pair of dependent linear equations is −5x + 7y = 2. The second equation can be:",
       "options": [
-        "A):   10x - 14y = -4",
+        "A):   10x − 14y = −4",
         "B):   10x + 14y + 4 = 0",
-        "C):   -10x - 14y + 4 = 0",
-        "D):   -10x + 14y + 4 = 0"
+        "C):   −10x − 14y + 4 = 0",
+        "D):   −10x + 14y + 4 = 0"
       ],
       "correctAnswer": "A",
-      "explanation": "A dependent pair consists of coincident lines. Multiplying -5x + 7y = 2 by -2 gives 10x - 14y = -4."
+      "explanation": "A dependent pair consists of coincident lines. Multiplying −5x + 7y = 2 by −2 gives 10x − 14y = −4."
     },
     {
       "id": "ch3-mcq-6",
-      "question": "A pair of linear equations which has a unique solution x = 2, y = -3 is:",
+      "question": "A pair of linear equations which has a unique solution x = 2, y = −3 is:",
       "options": [
-        "A):   2x + 5y = -11; 4x + 10y = -22",
-        "B):   x - 4y - 14 = 0; 5x - y - 13 = 0",
-        "C):   2x - y = 1; 3x + 2y = 0",
-        "D):   x + y = -1; 2x - 3y = -5"
+        "A):   2x + 5y = −11; 4x + 10y = −22",
+        "B):   x − 4y − 14 = 0; 5x − y − 13 = 0",
+        "C):   2x − y = 1; 3x + 2y = 0",
+        "D):   x + y = −1; 2x − 3y = −5"
       ],
       "correctAnswer": "B",
-      "explanation": "Substituting x = 2, y = -3: In x - 4y - 14: 2 - 4(-3) - 14 = 2 + 12 - 14 = 0 (True). In 5x - y - 13: 5(2) - (-3) - 13 = 10 + 3 - 13 = 0 (True)."
+      "explanation": "Substituting x = 2, y = −3: In x − 4y − 14: 2 − 4(−3) − 14 = 2 + 12 − 14 = 0 (True). In 5x − y − 13: 5(2) − (−3) − 13 = 10 + 3 − 13 = 0 (True)."
     },
     {
       "id": "ch3-mcq-7",
-      "question": "If x = a, y = b is the solution of the equations x - y = 2 and x + y = 4, then the values of a and b are:",
+      "question": "If x = a, y = b is the solution of the equations x − y = 2 and x + y = 4, then the values of a and b are:",
       "options": [
         "A):   3 and 5",
         "B):   5 and 3",
         "C):   3 and 1",
-        "D):   -1 and -3"
+        "D):   −1 and −3"
       ],
       "correctAnswer": "C",
-      "explanation": "Adding both equations: (x - y) + (x + y) = 2 + 4 => 2x = 6 => x = 3. Then y = 4 - 3 = 1. So a = 3 and b = 1."
+      "explanation": "Adding both equations: (x − y) + (x + y) = 2 + 4 ⇒ 2x = 6 ⇒ x = 3. Then y = 4 − 3 = 1. So a = 3 and b = 1."
     },
     {
       "id": "ch3-mcq-8",
@@ -186,11 +186,11 @@ export const mathCh3: ChapterContent = {
         "D):   7 and 42"
       ],
       "correctAnswer": "A",
-      "explanation": "Let son's age be s, then father's age is 6s. Four years hence: 6s + 4 = 4(s + 4) => 6s + 4 = 4s + 16 => 2s = 12 => s = 6 years and father = 6(6) = 36 years."
+      "explanation": "Let son's age be s, then father's age is 6s. Four years hence: 6s + 4 = 4(s + 4) ⇒ 6s + 4 = 4s + 16 ⇒ 2s = 12 ⇒ s = 6 years and father = 6(6) = 36 years."
     },
     {
       "id": "ch3-mcq-10",
-      "question": "Graphically, the pair of equations 6x - 3y + 10 = 0 and 2x - y + 9 = 0 represents two lines which are:",
+      "question": "Graphically, the pair of equations 6x − 3y + 10 = 0 and 2x − y + 9 = 0 represents two lines which are:",
       "options": [
         "A):   intersecting at exactly one point",
         "B):   parallel",
@@ -198,7 +198,7 @@ export const mathCh3: ChapterContent = {
         "D):   intersecting at two points"
       ],
       "correctAnswer": "B",
-      "explanation": "Here a₁/a₂ = 6/2 = 3; b₁/b₂ = (-3)/(-1) = 3; c₁/c₂ = 10/9. Since a₁/a₂ = b₁/b₂ ≠ c₁/c₂, the lines are parallel."
+      "explanation": "Here a₁/a₂ = 6/2 = 3; b₁/b₂ = (−3)/(−1) = 3; c₁/c₂ = 10/9. Since a₁/a₂ = b₁/b₂ ≠ c₁/c₂, the lines are parallel."
     },
     {
       "id": "ch3-mcq-11",
@@ -214,7 +214,7 @@ export const mathCh3: ChapterContent = {
     },
     {
       "id": "ch3-mcq-12",
-      "question": "The pair of equations y = 0 and y = -7 has:",
+      "question": "The pair of equations y = 0 and y = −7 has:",
       "options": [
         "A):   no solution",
         "B):   one solution",
@@ -222,7 +222,7 @@ export const mathCh3: ChapterContent = {
         "D):   infinitely many solutions"
       ],
       "correctAnswer": "A",
-      "explanation": "y = 0 represents the X-axis, and y = -7 is a horizontal line 7 units below the X-axis. The two lines are parallel and never intersect, hence there is no solution."
+      "explanation": "y = 0 represents the X-axis, and y = −7 is a horizontal line 7 units below the X-axis. The two lines are parallel and never intersect, hence there is no solution."
     },
     {
       "id": "ch3-mcq-13",
@@ -243,22 +243,22 @@ export const mathCh3: ChapterContent = {
         "A):   5",
         "B):   10",
         "C):   2/5",
-        "D):   -10"
+        "D):   −10"
       ],
       "correctAnswer": "B",
-      "explanation": "Writing in standard form: x + 2y - 3 = 0 and 5x + ky + 7 = 0. For no solution: a₁/a₂ = b₁/b₂ ≠ c₁/c₂ => 1/5 = 2/k => k = 10 (and 2/10 ≠ -3/7 holds)."
+      "explanation": "Writing in standard form: x + 2y − 3 = 0 and 5x + ky + 7 = 0. For no solution: a₁/a₂ = b₁/b₂ ≠ c₁/c₂ ⇒ 1/5 = 2/k ⇒ k = 10 (and 2/10 ≠ −3/7 holds)."
     },
     {
       "id": "ch3-mcq-15",
-      "question": "If 2x + 3y = 12 and 3x - 2y = 5, then the solution (x, y) is:",
+      "question": "If 2x + 3y = 12 and 3x − 2y = 5, then the solution (x, y) is:",
       "options": [
         "A):   x = 3, y = 2",
         "B):   x = 2, y = 3",
-        "C):   x = 3, y = -2",
-        "D):   x = -3, y = 2"
+        "C):   x = 3, y = −2",
+        "D):   x = −3, y = 2"
       ],
       "correctAnswer": "A",
-      "explanation": "Multiplying (1) by 2 and (2) by 3 gives 4x + 6y = 24 and 9x - 6y = 15. Adding them: 13x = 39 => x = 3. Substituting x = 3 gives 2(3) + 3y = 12 => 3y = 6 => y = 2."
+      "explanation": "Multiplying (1) by 2 and (2) by 3 gives 4x + 6y = 24 and 9x − 6y = 15. Adding them: 13x = 39 ⇒ x = 3. Substituting x = 3 gives 2(3) + 3y = 12 ⇒ 3y = 6 ⇒ y = 2."
     }
   ],
   "isHtmlView": true,

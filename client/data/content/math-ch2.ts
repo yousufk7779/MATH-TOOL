@@ -15,7 +15,7 @@ export const mathCh2: ChapterContent = {
     {
       term: "Zero of a Polynomial",
       description:
-        "A real number k is called a zero of a polynomial p(x) if p(k) = 0. Geometrically, it represents the x-coordinate of the point where the graph crosses the X-axis.",
+        "A real number k is called a zero of a polynomial p(x) if p(k) = 0. Geometrically, it represents the x-coordinate of the point where the graph meets the X-axis.",
     },
     {
       term: "Linear Polynomial",
@@ -37,13 +37,13 @@ export const mathCh2: ChapterContent = {
     "The zeroes of a polynomial y = p(x) are the x-coordinates of the points where its graph intersects the X-axis.",
     "A polynomial of degree n can have at most n real zeroes.",
     "The graph of a quadratic polynomial is a parabola opening upwards if a > 0, and downwards if a < 0.",
-    "For a quadratic polynomial ax² + bx + c: Sum of zeroes (α + β) = -b/a, and Product of zeroes (αβ) = c/a.",
-    "A quadratic polynomial with sum of zeroes S and product of zeroes P is given by k[x² - Sx + P].",
+    "For a quadratic polynomial ax² + bx + c: Sum of zeroes (α + β) = −b/a, and Product of zeroes (αβ) = c/a.",
+    "A quadratic polynomial with sum of zeroes S and product of zeroes P is given by k[x² − Sx + P], where k ≠ 0.",
   ],
   formulas: [
     {
       name: "Sum of Zeroes (Quadratic)",
-      formula: "α + β = -b / a",
+      formula: "α + β = −b / a",
     },
     {
       name: "Product of Zeroes (Quadratic)",
@@ -51,17 +51,17 @@ export const mathCh2: ChapterContent = {
     },
     {
       name: "Formation of Quadratic Polynomial",
-      formula: "p(x) = k[x² - (α + β)x + αβ]",
+      formula: "p(x) = k[x² − (α + β)x + αβ],  k ≠ 0",
     },
   ],
   crux: [
     "Number of zeroes equals number of X-axis intersection points.",
-    "Sum of zeroes: α + β = -b/a.",
+    "Sum of zeroes: α + β = −b/a.",
     "Product of zeroes: αβ = c/a.",
-    "Forming polynomial: k[x² - Sx + P].",
+    "Forming polynomial: k[x² − Sx + P].",
   ],
   summary: [
-    "The zeroes of a polynomial p(x) are the points where the graph intersects the X-axis.",
+    "The zeroes of a polynomial p(x) are the x-coordinates of the points where the graph of y = p(x) intersects the X-axis.",
     "For ax² + bx + c: Sum of zeroes = &minus;<span class='frac'><span class='num'>b</span><span class='den'>a</span></span>, and Product of zeroes = <span class='frac'><span class='num'>c</span><span class='den'>a</span></span>.",
     "A quadratic polynomial can be formed directly using k[x² &minus; Sx + P].",
     "A polynomial of degree n has at most n real zeroes.",
@@ -138,21 +138,21 @@ export const mathCh2: ChapterContent = {
     "question": "If α and β are the zeroes of ax² + bx + c, then the sum of zeroes (α + β) is:",
     "options": [
       "A):   b / a",
-      "B):   -b / a",
+      "B):   −b / a",
       "C):   c / a",
-      "D):   -c / a"
+      "D):   −c / a"
     ],
     "correctAnswer": "B",
-    "explanation": "For any quadratic polynomial ax² + bx + c, the sum of zeroes α + β is equal to -(coefficient of x)/(coefficient of x²) = -b/a."
+    "explanation": "For any quadratic polynomial ax² + bx + c, the sum of zeroes α + β is equal to −(coefficient of x)/(coefficient of x²) = −b/a."
   },
   {
     "id": "ch2-mcq-7",
     "question": "If α and β are the zeroes of ax² + bx + c, then the product of zeroes (αβ) is:",
     "options": [
       "A):   b / a",
-      "B):   -b / a",
+      "B):   −b / a",
       "C):   c / a",
-      "D):   -c / a"
+      "D):   −c / a"
     ],
     "correctAnswer": "C",
     "explanation": "For any quadratic polynomial ax² + bx + c, the product of zeroes αβ = (constant term)/(coefficient of x²) = c/a."
@@ -187,7 +187,7 @@ export const mathCh2: ChapterContent = {
     "options": [
       "A):   2x + 3",
       "B):   x² + 2x + 1",
-      "C):   x³ - 1",
+      "C):   x³ − 1",
       "D):   5"
     ],
     "correctAnswer": "B",
@@ -198,48 +198,48 @@ export const mathCh2: ChapterContent = {
     "question": "If one zero of the quadratic polynomial x² + 3x + k is 2, then the value of k is:",
     "options": [
       "A):   10",
-      "B):   -10",
-      "C):   -7",
-      "D):   -2"
+      "B):   −10",
+      "C):   −7",
+      "D):   −2"
     ],
     "correctAnswer": "B",
-    "explanation": "Since 2 is a zero, p(2) = 0: (2)² + 3(2) + k = 0 => 4 + 6 + k = 0 => k = -10."
+    "explanation": "Since 2 is a zero, p(2) = 0: (2)² + 3(2) + k = 0 ⇒ 4 + 6 + k = 0 ⇒ k = −10."
   },
   {
     "id": "ch2-mcq-12",
-    "question": "The zeroes of the quadratic polynomial x² - 3 are:",
+    "question": "The zeroes of the quadratic polynomial x² − 3 are:",
     "options": [
-      "A):   3, -3",
-      "B):   √3, -√3",
+      "A):   3, −3",
+      "B):   √3, −√3",
       "C):   3, 0",
       "D):   √3, 3"
     ],
     "correctAnswer": "B",
-    "explanation": "x² - 3 = 0 => x² = 3 => x = ±√3. So the zeroes are √3 and -√3."
+    "explanation": "x² − 3 = 0 ⇒ x² = 3 ⇒ x = ±√3. So the zeroes are √3 and −√3."
   },
   {
     "id": "ch2-mcq-13",
     "question": "If the sum of zeroes of the polynomial kx² + 2x + 3k is equal to their product, then k is:",
     "options": [
       "A):   1/3",
-      "B):   -1/3",
+      "B):   −1/3",
       "C):   2/3",
-      "D):   -2/3"
+      "D):   −2/3"
     ],
     "correctAnswer": "D",
-    "explanation": "Sum = -2/k and Product = 3k/k = 3. Given Sum = Product => -2/k = 3 => k = -2/3."
+    "explanation": "Sum = −2/k and Product = 3k/k = 3. Given Sum = Product ⇒ −2/k = 3 ⇒ k = −2/3."
   },
   {
     "id": "ch2-mcq-14",
-    "question": "A quadratic polynomial whose zeroes are -3 and 4 is:",
+    "question": "A quadratic polynomial whose zeroes are −3 and 4 is:",
     "options": [
-      "A):   x² - x + 12",
+      "A):   x² − x + 12",
       "B):   x² + x + 12",
-      "C):   x² - x - 12",
-      "D):   2x² + 2x - 24"
+      "C):   x² − x − 12",
+      "D):   2x² + 2x − 24"
     ],
     "correctAnswer": "C",
-    "explanation": "Sum = (-3) + 4 = 1; Product = (-3)(4) = -12. Polynomial = x² - (Sum)x + Product = x² - x - 12."
+    "explanation": "Sum = (−3) + 4 = 1; Product = (−3)(4) = −12. Polynomial = x² − (Sum)x + Product = x² − x − 12."
   },
   {
     "id": "ch2-mcq-15",
