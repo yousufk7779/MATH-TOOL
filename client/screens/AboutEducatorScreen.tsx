@@ -35,6 +35,7 @@ const SECTION = {
   about: ["#FF4DA6", "#FFA64D"],
   why: ["#43E97B", "#38F9D7"],
   portals: ["#B06AB3", "#4568DC"],
+  sources: ["#00F260", "#0575E6"],
   thanks: ["#FDC830", "#F37335"],
 } as const;
 
@@ -315,7 +316,48 @@ function AboutEducatorScreen() {
           </Card>
         </Section>
 
-        {/* 5. Note of Thanks */}
+        {/* 5. Disclaimer & Official Sources (Google Play: government information policy) */}
+        <Section title="DISCLAIMER & SOURCES" colors={SECTION.sources}>
+          <Card colors={SECTION.sources}>
+            <ThemedText style={styles.bodyText}>
+              JiGUU is an independent, private educational app made by JiGUU
+              EdTech. It does not represent any government entity and is not
+              affiliated with, endorsed by or connected to NCERT, CBSE, JKBOSE
+              or any government body. All notes, solutions and MCQs are
+              prepared independently by JiGUU for study practice.
+            </ThemedText>
+            <ThemedText style={[styles.bodyText, styles.paragraphGap]}>
+              The syllabus and textbooks are published by these official
+              bodies. Visit their websites for the original textbooks and
+              official information:
+            </ThemedText>
+            <Divider colors={SECTION.sources} />
+            <PortalLink
+              icon="book"
+              colors={["#F7971E", "#FFD200"]}
+              label="NCERT Textbooks (Official)"
+              value="ncert.nic.in/textbook.php"
+              onPress={() => openLink("https://ncert.nic.in/textbook.php")}
+            />
+            <PortalLink
+              icon="award"
+              colors={["#00C6FF", "#0072FF"]}
+              label="CBSE (Official Website)"
+              value="www.cbse.gov.in"
+              onPress={() => openLink("https://www.cbse.gov.in")}
+            />
+            <PortalLink
+              icon="globe"
+              colors={["#FF416C", "#FF4B2B"]}
+              label="JKBOSE (Official Website)"
+              value="jkbose.nic.in"
+              onPress={() => openLink("https://jkbose.nic.in")}
+              last
+            />
+          </Card>
+        </Section>
+
+        {/* 6. Note of Thanks */}
         <Section title="NOTE OF THANKS" colors={SECTION.thanks} last>
           <Card colors={SECTION.thanks}>
             <ThemedText style={styles.quoteMark}>“</ThemedText>
