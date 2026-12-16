@@ -27,12 +27,18 @@ import {
   FONT,
   FOOTER_COLOURS,
   FOOTER_COLOURS_LIGHT,
+  PINK,
   Palette,
   READING_BG,
   accentText,
   withAlpha,
 } from "@/new-design/theme";
-import { useStore, lastChapterStore, lastClassStore } from "@/new-design/prefs";
+import {
+  useStore,
+  lastChapterStore,
+  lastClassStore,
+  profileStore,
+} from "@/new-design/prefs";
 import {
   CLASS_ROUTE,
   FooterTab,
@@ -106,6 +112,8 @@ export function Frame({
   const labelColour = follows ? p.label : DARK.label;
   const light = follows && p.mode === "light";
   const text = label ?? routeLabel(route);
+  // Home: "Welcome, <first name>" at the right of the label line ("Welcome" with no name saved)
+  const first = useStore(profileStore).name.trim().split(/\s+/)[0] || "";
 
   return (
     <View style={[styles.root, { backgroundColor: contentBg }]}>
@@ -130,6 +138,19 @@ export function Frame({
         >
           {text}
         </T>
+        {isHome ? (
+          <T
+            numberOfLines={1}
+            adjustsFontSizeToFit
+            minimumFontScale={0.75}
+            maxFontSizeMultiplier={1.1}
+            color={labelColour}
+            style={[styles.label, styles.welcome]}
+          >
+            {first ? "Welcome, " : "Welcome"}
+            {first ? <T color={PINK}>{first}</T> : null}
+          </T>
+        ) : null}
         {fontSize ? (
           <FontSizeButton
             small
@@ -594,6 +615,13 @@ const styles = StyleSheet.create({
     lineHeight: 16,
     letterSpacing: 0.3,
     includeFontPadding: false,
+  },
+  welcome: {
+    flexGrow: 0,
+    flexShrink: 1,
+    flexBasis: "auto",
+    maxWidth: "60%",
+    textAlign: "right",
   },
   aa: {
     width: 32,
