@@ -75,7 +75,6 @@ const LETTER_COLORS = ["#F59E0B", "#14B8A6", "#8B5CF6", "#EC4899"];
 // (plus a small gap) free at the bottom, and let the explanation and Next follow straight after the
 // options instead of sitting at the very bottom behind it.
 const ndQuizRoom = { paddingBottom: 40 };
-const ndQuizMiddle = { flexGrow: 0, flexShrink: 1, flexBasis: "auto" as const };
 // NEW DESIGN trial: secondary result buttons in JiGUU pink (outline)
 const ndSecondary = {
   backgroundColor: "rgba(240,98,181,0.12)",
@@ -220,6 +219,9 @@ export default function QuizScreen() {
   const midScrollRef = useRef<any>(null);
   const [midBoxH, setMidBoxH] = useState(0);
   const [midContentH, setMidContentH] = useState(0);
+  // NEW DESIGN trial: the room for question + bottom panel, and the bottom panel's height (see quizArea)
+  const [areaH, setAreaH] = useState(0);
+  const [bottomH, setBottomH] = useState(0);
   // Quiz menu: height of the space between header and footer (the tiles are sized to fit it)
   const [menuH, setMenuH] = useState(0);
 
@@ -587,6 +589,13 @@ export default function QuizScreen() {
     // a power that has no raised characters (e.g. ∫) is shown as HTML instead of plain text
     const feedbackHtml = ex.html || ct.html;
     const middleScrolls = midContentH > midBoxH + 1;
+    // NEW DESIGN trial: Next follows straight after the options. The question area fills the room (as in
+    // the old design) until its content is measured; then it gets an explicit height: its content, or
+    // what is left above the bottom panel. Never a shrinkable height, which Android can lay out at 0.
+    const midFixed =
+      nd && midContentH > 0 && areaH > 0
+        ? Math.max(80, Math.min(midContentH, areaH - (showAnswer ? bottomH : 0)))
+        : undefined;
     const num = (n: number) => (isUrdu ? toUrduDigits(n) : String(n));
 
     // feedback line: verdict + the chapter's explanation (or the correct answer when there is none)
@@ -653,15 +662,14 @@ export default function QuizScreen() {
           })}
         </View>
 
-        {/* Question + options */}
+        {/* Question + options, then the bottom panel */}
+        <View style={styles.quizArea} onLayout={nd ? (e) => setAreaH(e.nativeEvent.layout.height) : undefined}>
         <View
-          style={[styles.quizMiddle, nd && ndQuizMiddle]}
+          style={midFixed !== undefined ? { height: midFixed } : styles.quizMiddle}
           onLayout={(e) => setMidBoxH(e.nativeEvent.layout.height)}
         >
           <ScrollView
             ref={midScrollRef}
-            // NEW DESIGN trial: as tall as the question and options (scrolls only when they don't fit)
-            style={nd ? ndQuizMiddle : undefined}
             scrollEnabled={middleScrolls}
             showsVerticalScrollIndicator={middleScrolls}
             onContentSizeChange={(_, h) => setMidContentH(h)}
@@ -747,7 +755,10 @@ export default function QuizScreen() {
         {/* Bottom panel: appears only after an answer (feedback + Next). It takes room from the bottom of the
             question area, which scrolls internally only if it no longer fits — the page itself never scrolls. */}
         {showAnswer && (
-          <View style={[styles.bottomPanel, land && styles.bottomPanelLand, land && isUrdu && styles.rowReverse]}>
+          <View
+            style={[styles.bottomPanel, land && styles.bottomPanelLand, land && isUrdu && styles.rowReverse]}
+            onLayout={nd ? (e) => setBottomH(e.nativeEvent.layout.height) : undefined}
+          >
               <View style={[styles.feedbackCard, land && styles.feedbackLand, lastAnswerCorrect ? styles.feedbackGood : styles.feedbackBad]}>
                 {feedbackHtml ? (
                   <>
@@ -803,6 +814,7 @@ export default function QuizScreen() {
               </Pressable>
           </View>
         )}
+        </View>
       </View>
     );
   };
@@ -1176,6 +1188,11 @@ const darkStyles = StyleSheet.create({
     paddingBottom: Spacing.sm,
   },
   quizMiddle: {
+    flex: 1,
+    minHeight: 0,
+  },
+  // question area + bottom panel: the old design's layout (fills the room below the progress bar)
+  quizArea: {
     flex: 1,
     minHeight: 0,
   },

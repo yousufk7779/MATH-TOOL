@@ -29,7 +29,8 @@ export async function choosePhoto(): Promise<string | null> {
     });
     if (res.canceled || !res.assets?.[0]?.uri) return null;
     const dest = new File(Paths.document, `jiguu-profile-${Date.now()}.jpg`);
-    new File(res.assets[0].uri).copy(dest);
+    // copy() is asynchronous: the photo is shown only once the copy is really there
+    await new File(res.assets[0].uri).copy(dest);
     return dest.uri;
   } catch {
     return null;
