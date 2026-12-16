@@ -1,10 +1,11 @@
 /**
- * NEW DESIGN grid tile: two-tone diagonal gradient (the item's own colours), soft shine,
+ * NEW DESIGN grid tile: a clean two-tone diagonal gradient (the item's own colours, no decoration),
  * icon (emoji in an outlined box) or a plain chapter number, white label that never breaks mid-word.
  * TileGrid lays tiles 2 per row (3 in landscape); an odd last tile spans the full row.
- * Owner rules (2026-12-16): every tile on one screen has the SAME height (the height its longest name
- * needs) and the same font size; chapter names are semibold, at most 3 lines; on a short list the tiles
- * grow (up to 1.8×) to fill the screen between the header and the footer.
+ * Owner rules (2026-12-16): every tile on one screen has the SAME height and the same font size.
+ * Heights are fixed, never stretched to fill the screen: class and subject tiles 76 px, chapter tiles
+ * 72 px (84 px for a whole list when one of its names needs 3 lines); chapter names semibold, ≤ 3 lines.
+ * Urdu tiles keep their measured height (the owner likes them as they are).
  */
 import React, { createContext, memo, useContext, useState } from "react";
 import {
@@ -18,8 +19,8 @@ import Animated, { FadeInDown } from "react-native-reanimated";
 
 import { useIsLandscape } from "@/hooks/useIsLandscape";
 import { URDU_FONT_BOLD, toUrduDigits, urduTextBox } from "@/utils/urduFont";
-import { FONT, Radius } from "@/new-design/theme";
-import { Pressy, T } from "@/new-design/ui";
+import { FONT, Radius, strongColour } from "@/new-design/theme";
+import { Pressy, T, usePalette } from "@/new-design/ui";
 
 export interface TileItem {
   key: string;
@@ -33,15 +34,15 @@ export interface TileItem {
   badge?: string | number;
   onPress: () => void;
   testID?: string;
+  /** a tile drawn as an outline (screen colour, coloured border), never like a gradient tile beside it */
+  outline?: boolean;
 }
 
 const GAP = 10;
 const PAD_V = 12;
 const MAX_LINES = 3;
-const GROW = 1.8;
-
-/** the height the tiles of a screen may fill (set by TileScreen; 0 = unknown) */
-export const FillHeight = createContext(0);
+/** tallest tile: a list whose longest name needs 3 lines */
+const TALL = 84;
 
 /** label heights of every tile on the screen (all grids share them, so every tile gets one height) */
 type Group = {
@@ -161,8 +162,11 @@ export const GridTile = memo(function GridTile({
   /** reports the label's own height, so the grid can give every tile the tallest one's height */
   onTextHeight?: (key: string, h: number) => void;
 }) {
+  const p = usePalette();
   const hasNum = item.number !== undefined;
   const dark = item.colors[item.colors.length - 1];
+  const line = item.outline ? strongColour(item.colors, p) : undefined;
+  const ink = item.outline ? p.text : "#FFFFFF";
   const onLayout = (e: LayoutChangeEvent) =>
     onTextHeight?.(item.key, e.nativeEvent.layout.height);
 
@@ -182,17 +186,25 @@ export const GridTile = memo(function GridTile({
           urdu && styles.tileRtl,
           centerLabel && styles.tileCenter,
           { height, shadowColor: dark },
+          item.outline && {
+            backgroundColor: p.surface,
+            borderWidth: 2,
+            borderColor: line,
+            elevation: 0,
+            shadowOpacity: 0,
+          },
         ]}
       >
-        <LinearGradient
-          colors={item.colors as any}
-          start={{ x: 0, y: 0 }}
-          end={{ x: 1, y: 1 }}
-          style={StyleSheet.absoluteFill}
-        />
-        <View style={[styles.shine, urdu && styles.shineRtl]} />
+        {item.outline ? null : (
+          <LinearGradient
+            colors={item.colors as any}
+            start={{ x: 0, y: 0 }}
+            end={{ x: 1, y: 1 }}
+            style={StyleSheet.absoluteFill}
+          />
+        )}
         {item.icon ? (
-          <View style={styles.iconBox}>
+          <View style={[styles.iconBox, line ? { borderColor: line } : null]}>
             <T style={styles.emoji} maxFontSizeMultiplier={1}>
               {item.icon}
             </T>
@@ -208,7 +220,7 @@ export const GridTile = memo(function GridTile({
           </T>
         ) : null}
         <T
-          color="#FFFFFF"
+          color={ink}
           onLayout={onLayout}
           numberOfLines={MAX_LINES + 1}
           textBreakStrategy="simple"
@@ -249,8 +261,6 @@ export function TileGrid({
   centerLabel = false,
   labelSize,
   indexOffset = 0,
-  fill = false,
-  reserve = 0,
 }: {
   items: TileItem[];
   /** the width the grid may use */
@@ -260,13 +270,8 @@ export function TileGrid({
   centerLabel?: boolean;
   labelSize?: number;
   indexOffset?: number;
-  /** short lists: grow the tiles to fill the screen (portrait) */
-  fill?: boolean;
-  /** height of other content on the screen that the tiles must leave room for */
-  reserve?: number;
 }) {
   const land = useIsLandscape();
-  const fillHeight = useContext(FillHeight);
   const group = useContext(TileGroup);
   const heights = group.h;
 
@@ -280,15 +285,11 @@ export function TileGrid({
   const base = labelSize ?? (urdu ? 15 : 14.5);
   const size = urdu ? base : labelSizeFor(items, cell, base);
 
-  // one height for the whole screen: the tallest label, at least the normal height
-  const normal = minHeight ?? (land ? 64 : 80);
+  // one height for the whole screen: the normal height, or TALL when a name needs 3 lines
+  const normal = minHeight ?? (land ? 64 : 76);
   const tallest = Math.max(0, ...Object.values(heights));
-  let h = Math.max(normal, Math.ceil(tallest) + PAD_V * 2);
-  if (fill && !land && fillHeight > 0 && rows.length) {
-    const room = (fillHeight - reserve - GAP * (rows.length - 1)) / rows.length;
-    h = Math.max(h, Math.min(room, h * GROW));
-  }
-  h = Math.floor(h);
+  const need = Math.ceil(tallest) + PAD_V * 2;
+  const h = urdu ? Math.max(normal, need) : need > normal ? TALL : normal;
 
   const onTextHeight = group.report;
 
@@ -343,16 +344,6 @@ const styles = StyleSheet.create({
   },
   tileRtl: { flexDirection: "row-reverse" },
   tileCenter: { justifyContent: "center" },
-  shine: {
-    position: "absolute",
-    right: -30,
-    top: -40,
-    width: 110,
-    height: 110,
-    borderRadius: 55,
-    backgroundColor: "rgba(255,255,255,0.12)",
-  },
-  shineRtl: { right: undefined, left: -30 },
   iconBox: {
     width: 34,
     height: 34,

@@ -61,7 +61,7 @@ function SubjectStep() {
   }));
   return (
     <TileScreen label={`${cls} Exam Mode`}>
-      <TileGrid items={items} width={width} fill />
+      <TileGrid items={items} width={width} />
     </TileScreen>
   );
 }
@@ -110,6 +110,7 @@ function ChapterStep() {
     label: "Whole subject",
     icon: "📚",
     colors: colourOf(subject),
+    outline: true,
     onPress: () => go("all", "Whole subject"),
   };
   const chapters: TileItem[] = (offered || []).map((c) => ({
@@ -126,11 +127,11 @@ function ChapterStep() {
         <ActivityIndicator size="large" color={accentText(pal)} />
       ) : (
         <View style={{ width, gap: 10 }}>
-          <TileGrid items={[whole]} width={width} minHeight={66} />
+          <TileGrid items={[whole]} width={width} minHeight={72} />
           <TileGrid
             items={chapters}
             width={width}
-            minHeight={66}
+            minHeight={72}
             labelSize={13}
             indexOffset={1}
             urdu={urdu}
@@ -223,8 +224,8 @@ const styles = StyleSheet.create({
   },
   boxes: { flexDirection: "row", justifyContent: "center", gap: 14 },
   box: {
-    width: 130,
-    height: 84,
+    width: 124,
+    height: 60,
     borderRadius: 18,
     borderWidth: 1.5,
     alignItems: "center",

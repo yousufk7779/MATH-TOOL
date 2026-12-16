@@ -1,8 +1,12 @@
 /**
  * NEW DESIGN side menu (☰ in the header): slides in from the left. App items only, nothing that
  * repeats the footer, the class screen or About (owner's list, 2026-12-16):
- * photo + name (saved only on this phone) · Light theme · Share app (the EXISTING ShareModal) ·
- * Rate / Update on Play Store · Privacy Policy (jiguuedtech.com) · About (the EXISTING page) · version.
+ *   top:    photo + name, and under it the class and the Daily Challenge streak ("Class 12 · 🔥 5 days")
+ *   middle: Light theme · Share app (the EXISTING ShareModal) · Rate / Update on Play Store ·
+ *           Privacy Policy (jiguuedtech.com), spread evenly
+ *   bottom: About (the EXISTING page, with Sameer Sir's photo) · the JiGUU logo · version
+ * Play Store and Privacy Policy check the internet first; offline, the app stays where it is and a
+ * pop-up asks to connect.
  */
 import React, {
   ReactNode,
@@ -31,17 +35,44 @@ import Feather from "@expo/vector-icons/Feather";
 import Constants from "expo-constants";
 
 import { ShareModal } from "@/components/ShareModal";
+import { getDailyStatus } from "@/utils/daily-challenge";
 import { PINK } from "@/new-design/theme";
-import { useStore, profileStore } from "@/new-design/prefs";
+import { useStore, lastClassStore, profileStore } from "@/new-design/prefs";
 import { pickPhoto } from "@/new-design/photo";
 import { navRef } from "@/new-design/nav";
+import { NdLogo } from "@/new-design/Logo";
 import { Row, ThemeRow } from "@/new-design/Settings";
-import { Avatar, Pressy, T, usePalette } from "@/new-design/ui";
+import {
+  Avatar,
+  PinkButton,
+  Popup,
+  Pressy,
+  T,
+  usePalette,
+} from "@/new-design/ui";
 
 const sameerPhoto = require("../../assets/images/sameer-photo.jpg");
 const PLAY_STORE =
   "https://play.google.com/store/apps/details?id=com.jiguu.mathtool";
 const PRIVACY = "https://jiguuedtech.com/privacy/";
+
+/** quick internet check (as the About page does): a short request with a timeout */
+async function isOnline(): Promise<boolean> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 4000);
+  try {
+    await fetch("https://www.google.com", {
+      method: "HEAD",
+      cache: "no-store",
+      signal: controller.signal,
+    });
+    return true;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
+}
 
 /** Sameer Sir's photo in a small circle: the whole head, centred, with a little of the shoulders */
 function SameerPhoto({ size = 40 }: { size?: number }) {
@@ -76,6 +107,14 @@ export const useSideMenu = () => useContext(Ctx);
 export function SideMenuProvider({ children }: { children: ReactNode }) {
   const [visible, setVisible] = useState(false);
   const [share, setShare] = useState(false);
+  const [offline, setOffline] = useState(false);
+  // a web page outside the app: only with internet; offline the student stays on the same screen
+  const openWeb = async (url: string) => {
+    const ok = await isOnline();
+    setVisible(false);
+    if (!ok) setOffline(true);
+    else Linking.openURL(url).catch(() => {});
+  };
   return (
     <Ctx.Provider value={{ open: () => setVisible(true) }}>
       {children}
@@ -86,8 +125,16 @@ export function SideMenuProvider({ children }: { children: ReactNode }) {
           setVisible(false);
           setShare(true);
         }}
+        onWeb={openWeb}
       />
       <ShareModal visible={share} onClose={() => setShare(false)} />
+      <Popup
+        visible={offline}
+        onClose={() => setOffline(false)}
+        title="Please connect to the internet."
+      >
+        <PinkButton label="OK" onPress={() => setOffline(false)} />
+      </Popup>
     </Ctx.Provider>
   );
 }
@@ -96,13 +143,18 @@ function Drawer({
   visible,
   onClose,
   onShare,
+  onWeb,
 }: {
   visible: boolean;
   onClose: () => void;
   onShare: () => void;
+  onWeb: (url: string) => Promise<void>;
 }) {
   const p = usePalette();
   const { name } = useStore(profileStore);
+  const cls = useStore(lastClassStore);
+  const [streak, setStreak] = useState(0);
+  const [checking, setChecking] = useState<string | null>(null);
   const insets = useSafeAreaInsets();
   const { width } = useWindowDimensions();
   const W = Math.min(310, width * 0.84);
@@ -111,6 +163,17 @@ function Drawer({
   useEffect(() => {
     x.set(visible ? withTiming(0, { duration: 260 }) : -W);
   }, [visible, x, W]);
+  // the Daily Challenge streak, read each time the menu opens
+  useEffect(() => {
+    if (!visible) return;
+    let alive = true;
+    getDailyStatus()
+      .then((s) => alive && setStreak(s.streak || 0))
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, [visible]);
 
   const panel = useAnimatedStyle(() => ({
     transform: [{ translateX: x.get() }],
@@ -121,6 +184,18 @@ function Drawer({
     onClose();
     if (navRef.isReady()) navRef.navigate(route, params);
   };
+  const web = async (url: string) => {
+    if (checking) return;
+    setChecking(url);
+    await onWeb(url);
+    setChecking(null);
+  };
+  const info = [
+    cls,
+    streak > 0 ? `🔥 ${streak} ${streak === 1 ? "day" : "days"}` : null,
+  ]
+    .filter(Boolean)
+    .join(" · ");
 
   return (
     <Modal
@@ -146,13 +221,16 @@ function Drawer({
           panel,
         ]}
       >
-        <View
-          style={[
-            styles.top,
-            { paddingTop: insets.top + 18, borderBottomColor: p.line },
+        <ScrollView
+          contentContainerStyle={[
+            styles.scroll,
+            { paddingTop: insets.top + 18, paddingBottom: insets.bottom + 14 },
           ]}
+          showsVerticalScrollIndicator={false}
+          bounces={false}
         >
-          <View style={styles.who}>
+          {/* top: photo, name, class and streak */}
+          <View style={[styles.top, { borderBottomColor: p.line }]}>
             <Pressy
               onPress={() => pickPhoto()}
               scaleTo={0.94}
@@ -167,58 +245,64 @@ function Drawer({
               onPress={() => go("Profile")}
               style={{ flex: 1 }}
               scaleTo={0.98}
+              accessibilityLabel="My profile"
             >
               <T weight="bold" size={17} color={p.text} numberOfLines={1}>
                 {name || "Your name"}
               </T>
+              {info ? (
+                <T size={13} color={p.text2} numberOfLines={1}>
+                  {info}
+                </T>
+              ) : null}
             </Pressy>
           </View>
-        </View>
 
-        <ScrollView
-          contentContainerStyle={{
-            paddingHorizontal: 18,
-            paddingVertical: 8,
-            paddingBottom: insets.bottom + 18,
-          }}
-          showsVerticalScrollIndicator={false}
-        >
-          <ThemeRow />
-          <View style={[styles.line, { backgroundColor: p.line }]} />
-          <Row
-            icon="share-2"
-            colour="#FF7EB3"
-            label="Share app"
-            onPress={onShare}
-          />
-          <Row
-            icon="star"
-            colour="#FFB300"
-            label="Rate / Update on Play Store"
-            onPress={() => {
-              onClose();
-              Linking.openURL(PLAY_STORE).catch(() => {});
-            }}
-          />
-          <Row
-            icon="shield"
-            colour="#2ED19A"
-            label="Privacy Policy"
-            onPress={() => {
-              onClose();
-              Linking.openURL(PRIVACY).catch(() => {});
-            }}
-          />
-          <Row
-            colour="#00C6FF"
-            label="About"
-            sub="Sameer Sir · Founder & Educator"
-            onPress={() => go("AboutEducator")}
-            left={<SameerPhoto />}
-          />
-          <T size={11.5} color={p.text3} style={styles.version}>
-            {`JiGUU · version ${Constants.expoConfig?.version ?? ""}`}
-          </T>
+          {/* middle: the app items, spread evenly */}
+          <View style={styles.middle}>
+            <ThemeRow tall />
+            <Row
+              tall
+              icon="share-2"
+              colour="#FF7EB3"
+              label="Share app"
+              onPress={onShare}
+            />
+            <Row
+              tall
+              icon="star"
+              colour="#FFB300"
+              label="Rate / Update on Play Store"
+              onPress={() => web(PLAY_STORE)}
+              busy={checking === PLAY_STORE}
+            />
+            <Row
+              tall
+              icon="shield"
+              colour="#2ED19A"
+              label="Privacy Policy"
+              onPress={() => web(PRIVACY)}
+              busy={checking === PRIVACY}
+            />
+          </View>
+
+          {/* bottom: About, logo, version */}
+          <View style={[styles.bottom, { borderTopColor: p.line }]}>
+            <Row
+              tall
+              colour="#00C6FF"
+              label="About"
+              sub="Sameer Sir · Founder & Educator"
+              onPress={() => go("AboutEducator")}
+              left={<SameerPhoto />}
+            />
+            <View style={styles.logo}>
+              <NdLogo p={p} land />
+            </View>
+            <T size={11.5} color={p.text3} style={styles.version}>
+              {`Version ${Constants.expoConfig?.version ?? ""}`}
+            </T>
+          </View>
         </ScrollView>
       </Animated.View>
     </Modal>
@@ -235,8 +319,14 @@ const styles = StyleSheet.create({
     borderBottomRightRadius: 26,
     overflow: "hidden",
   },
-  top: { paddingHorizontal: 18, paddingBottom: 16, borderBottomWidth: 1 },
-  who: { flexDirection: "row", alignItems: "center", gap: 14 },
+  scroll: { flexGrow: 1, paddingHorizontal: 18 },
+  top: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 14,
+    paddingBottom: 18,
+    borderBottomWidth: 1,
+  },
   cam: {
     position: "absolute",
     right: -2,
@@ -249,7 +339,14 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  line: { height: 1, marginVertical: 6 },
+  middle: {
+    flexGrow: 1,
+    justifyContent: "space-evenly",
+    paddingVertical: 10,
+    minHeight: 260,
+  },
+  bottom: { borderTopWidth: 1, paddingTop: 8 },
   sameer: { overflow: "hidden", backgroundColor: "#F2F3F5" },
-  version: { textAlign: "center", marginTop: 16 },
+  logo: { alignItems: "center", marginTop: 14 },
+  version: { textAlign: "center", marginTop: 6 },
 });

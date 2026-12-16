@@ -97,81 +97,81 @@ export const FOOTER_COLOURS_LIGHT: typeof FOOTER_COLOURS = {
 /** Daily Challenge keeps its original warm "fire" colours (owner's choice) */
 export const FIRE = ["#FFB300", "#FF6D00", "#FF1744"];
 
-/* ───────── gradients (no purple, no violet) ───────── */
-const GREEN = ["#00B09B", "#96C93D"];
-const PINKS = JiguuColors.gradients.pink; // #FF4081 → #880E4F
-const RED = ["#FF5252", "#C62828"];
-const ORANGE = JiguuColors.gradients.deepOrange; // #FF8A65 → #BF360C
-const AMBER = ["#F39C12", "#D35400"];
-const GOLD = ["#FFD54F", "#FFB300", "#FF8F00"];
-const SKY = ["#00C6FF", "#0072FF"];
-const TEAL_BLUE = ["#43CEA2", "#185A9D"];
-const DEEP_TEAL = ["#26C6DA", "#006064"];
-const MINT = ["#1DE9B6", "#00A389"];
-const STEEL = ["#4B79A1", "#283E51"];
-const SIENNA = ["#E2A66B", "#A0522D"];
+/* ───────── gradients: bright two-tone, diagonal, no purple or violet ─────────
+ * Checked with a colour-distance script (OKLab): on every screen no two tiles share a colour family.
+ */
+const PINK_G = ["#FF7EB6", "#F0247A"];
+const RED = ["#FF5A4E", "#C0142C"];
+const ORANGE = ["#FFA449", "#F26A1B"];
+const GOLD = ["#FFDA55", "#F2B000"];
+const LIME = ["#D4EF5B", "#8CC63F"];
+const GREEN = ["#5EE07A", "#179E52"];
+const TURQUOISE = ["#2EE8C8", "#00A3A3"];
+const SKY = ["#5CDBFF", "#14A6E0"];
+const BLUE = ["#5B92FF", "#1B5BEA"];
+const BRONZE = ["#E0A060", "#94531C"];
 
-/** First screen: the old capsule colours; Class 8 (was orange like Class 10) and Class 7 (was purple) changed */
+/** First screen: Daily Challenge (orange fire) + six classes, seven different colour families */
 export const CLASS_TILES: { cls: string; label: string; colors: string[] }[] = [
-  { cls: "Class 12", label: "Class 12", colors: ["#ec008c", "#fc6767"] },
-  { cls: "Class 11", label: "Class 11", colors: SKY },
-  { cls: "Class 10", label: "Class 10", colors: AMBER },
-  { cls: "Class 9", label: "Class 9", colors: ["#00b09b", "#96c93d"] },
-  { cls: "Class 8", label: "Class 8", colors: RED },
-  { cls: "Class 7", label: "Class 7", colors: DEEP_TEAL },
+  { cls: "Class 12", label: "Class 12", colors: PINK_G },
+  { cls: "Class 11", label: "Class 11", colors: BLUE },
+  { cls: "Class 10", label: "Class 10", colors: GOLD },
+  { cls: "Class 9", label: "Class 9", colors: GREEN },
+  { cls: "Class 8", label: "Class 8", colors: TURQUOISE },
+  { cls: "Class 7", label: "Class 7", colors: SKY },
 ];
 
 /**
  * One colour per subject for the whole new design (class screens, Quiz, Exam Mode, My Progress,
- * My Mistakes). No two subjects of one class screen look alike:
- *  Class 7–10: English green · Maths pink · Urdu teal-blue · Science red · Social Science orange ·
- *              Start Quiz sky blue · My Imp. Questions gold
- *  Class 11–12: English green · Maths pink · Physics red · Chemistry deep teal · Zoology sienna ·
- *              Botany mint · Education steel blue · Political Science orange · Start Quiz sky blue ·
+ * My Mistakes). No two tiles of one screen alike:
+ *  Class 7–10: English green · Maths pink · Urdu turquoise · Science sky · Social Science orange ·
+ *              Start Quiz blue · My Imp. Questions gold
+ *  Class 11–12: English green · Maths pink · Physics red · Chemistry turquoise · Zoology orange ·
+ *              Botany lime · Education sky · Political Science bronze · Start Quiz blue ·
  *              My Imp. Questions gold
  */
 export const SUBJECT_COLOURS = {
   english: GREEN,
-  maths: PINKS,
-  urdu: TEAL_BLUE,
-  science: RED,
+  maths: PINK_G,
+  urdu: TURQUOISE,
+  science: SKY,
   social: ORANGE,
   physics: RED,
-  chemistry: DEEP_TEAL,
-  zoology: SIENNA,
-  botany: MINT,
-  biology: MINT,
-  education: STEEL,
-  polScience: ORANGE,
-  quiz: SKY,
+  chemistry: TURQUOISE,
+  zoology: ORANGE,
+  botany: LIME,
+  biology: LIME,
+  education: SKY,
+  polScience: BRONZE,
+  quiz: BLUE,
   important: GOLD,
 };
 
 /** the same colours by the app's quiz subject names (Quiz, Exam Mode, My Progress, My Mistakes) */
 export const SUBJECT_BY_NAME: Record<string, string[]> = {
   English: GREEN,
-  Mathematics: PINKS,
-  Urdu: TEAL_BLUE,
-  Science: RED,
+  Mathematics: PINK_G,
+  Urdu: TURQUOISE,
+  Science: SKY,
   "Social Science": ORANGE,
   Physics: RED,
-  Chemistry: DEEP_TEAL,
-  Biology: MINT,
-  Zoology: SIENNA,
-  Botany: MINT,
-  Education: STEEL,
-  "Political Science": ORANGE,
+  Chemistry: TURQUOISE,
+  Biology: LIME,
+  Zoology: ORANGE,
+  Botany: LIME,
+  Education: SKY,
+  "Political Science": BRONZE,
 };
 
 /** Panel (part) colours: the old chooser colours, purple ones replaced */
 export const PART_COLOURS = {
   pink: ["#EC008C", "#FC6767"],
-  sky: SKY,
-  amber: AMBER,
-  green: GREEN,
-  teal: DEEP_TEAL,
+  sky: ["#00C6FF", "#0072FF"],
+  amber: ["#F39C12", "#D35400"],
+  green: ["#00B09B", "#96C93D"],
+  teal: ["#26C6DA", "#006064"],
   red: ["#FF416C", "#FF4B2B"],
-  orange: ORANGE,
+  orange: JiguuColors.gradients.deepOrange,
   greenLeaf: JiguuColors.gradients.green,
   gold: JiguuColors.gradients.gold,
 };

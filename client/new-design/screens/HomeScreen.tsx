@@ -1,7 +1,7 @@
 /**
  * NEW DESIGN Home = the class choosing screen: Daily Challenge tile, then the six classes.
  */
-import React, { useState } from "react";
+import React from "react";
 import { View } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 
@@ -15,8 +15,7 @@ import { TileScreen, useContentWidth } from "@/new-design/screens/TileScreen";
 
 export default function NewHomeScreen() {
   const navigation = useNavigation<any>();
-  const width = useContentWidth(14);
-  const [dailyH, setDailyH] = useState(0);
+  const width = useContentWidth(16);
 
   const items = CLASS_TILES.map((c) => ({
     key: c.cls,
@@ -33,22 +32,18 @@ export default function NewHomeScreen() {
 
   return (
     <TileScreen label="Home">
-      <View style={{ width, gap: 16 }}>
-        <View onLayout={(e) => setDailyH(e.nativeEvent.layout.height)}>
-          <DailyTile
-            onStart={(cls) =>
-              navigation.navigate("Quiz", { daily: true, className: cls })
-            }
-          />
-        </View>
+      <View style={{ width, gap: 12 }}>
+        <DailyTile
+          onStart={(cls) =>
+            navigation.navigate("Quiz", { daily: true, className: cls })
+          }
+        />
         <TileGrid
           items={items}
           width={width}
           centerLabel
           labelSize={20}
-          minHeight={74}
-          fill={dailyH > 0}
-          reserve={dailyH + 16}
+          minHeight={76}
         />
       </View>
     </TileScreen>

@@ -261,7 +261,7 @@ export default function PanelsScreen() {
                 <TileGrid
                   width={inner}
                   urdu={urdu}
-                  minHeight={urdu ? 70 : 66}
+                  minHeight={urdu ? 70 : 72}
                   labelSize={size}
                   indexOffset={offsets[i]}
                   items={items}

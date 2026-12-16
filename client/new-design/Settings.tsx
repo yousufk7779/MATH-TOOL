@@ -4,7 +4,7 @@
  * design switch is on the About page only (trial).
  */
 import React, { ReactNode } from "react";
-import { StyleSheet, Switch, View } from "react-native";
+import { ActivityIndicator, StyleSheet, Switch, View } from "react-native";
 import Feather from "@expo/vector-icons/Feather";
 
 import { lightImpact } from "@/utils/haptics";
@@ -20,6 +20,8 @@ export function Row({
   right,
   onPress,
   left,
+  tall = false,
+  busy = false,
 }: {
   icon?: keyof typeof Feather.glyphMap;
   colour: string;
@@ -29,6 +31,10 @@ export function Row({
   onPress?: () => void;
   /** in place of the icon box (e.g. a photo) */
   left?: ReactNode;
+  /** side menu: a little taller, bigger icon box */
+  tall?: boolean;
+  /** waiting (e.g. checking the internet): a small spinner in place of the arrow */
+  busy?: boolean;
 }) {
   const p = usePalette();
   const body = (
@@ -37,6 +43,7 @@ export function Row({
         <View
           style={[
             styles.ic,
+            tall && styles.icTall,
             {
               backgroundColor: withAlpha(
                 colour,
@@ -49,7 +56,7 @@ export function Row({
         </View>
       )}
       <View style={{ flex: 1 }}>
-        <T weight="semi" size={15} color={p.text} numberOfLines={1}>
+        <T weight="semi" size={15} color={p.text} numberOfLines={2}>
           {label}
         </T>
         {sub ? (
@@ -58,18 +65,26 @@ export function Row({
           </T>
         ) : null}
       </View>
-      {right ??
+      {busy ? (
+        <ActivityIndicator size="small" color={colour} />
+      ) : (
+        (right ??
         (onPress ? (
           <Feather name="chevron-right" size={16} color={p.text3} />
-        ) : null)}
+        ) : null))
+      )}
     </>
   );
   return onPress ? (
-    <Pressy onPress={onPress} scaleTo={0.98} style={styles.row}>
+    <Pressy
+      onPress={onPress}
+      scaleTo={0.98}
+      style={[styles.row, tall && styles.rowTall]}
+    >
       {body}
     </Pressy>
   ) : (
-    <View style={styles.row}>{body}</View>
+    <View style={[styles.row, tall && styles.rowTall]}>{body}</View>
   );
 }
 
@@ -96,10 +111,11 @@ function Toggle({
 }
 
 /** Light theme on / off (dark is the default) */
-export function ThemeRow() {
+export function ThemeRow({ tall = false }: { tall?: boolean }) {
   const p = usePalette();
   return (
     <Row
+      tall={tall}
       icon="sun"
       colour="#FFB300"
       label="Light theme"
@@ -122,6 +138,8 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     minHeight: 54,
   },
+  rowTall: { minHeight: 60, gap: 14 },
+  icTall: { width: 40, height: 40, borderRadius: 12 },
   ic: {
     width: 34,
     height: 34,

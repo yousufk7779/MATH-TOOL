@@ -195,7 +195,7 @@ function Header({
         },
       ]}
     >
-      <View style={[styles.bar, { height: land ? 50 : 58 }]}>
+      <View style={[styles.bar, { height: land ? 52 : 68 }]}>
         <View style={styles.side}>
           <IconBtn name="menu" onPress={menu.open} p={p} label="Menu" />
           {canBack ? (
@@ -214,7 +214,7 @@ function Header({
           accessibilityLabel="JiGUU home"
           style={styles.logoWrap}
         >
-          <NdLogo p={p} />
+          <NdLogo p={p} land={land} />
         </Pressable>
         <View style={[styles.side, styles.sideRight]}>
           <Pressy
@@ -334,6 +334,8 @@ function Footer({
           weight={on ? "bold" : "semi"}
           color={on ? colour : p.text2}
           numberOfLines={1}
+          adjustsFontSizeToFit
+          minimumFontScale={0.75}
           maxFontSizeMultiplier={1}
         >
           {t.label}

@@ -112,7 +112,7 @@ export default function ChapterTilesScreen() {
           <Panel key={t} title={t} colors={colors} palette={p}>
             <TileGrid
               width={inner}
-              minHeight={66}
+              minHeight={72}
               labelSize={size}
               items={list.map(tile)}
               indexOffset={g * 8}
@@ -126,10 +126,9 @@ export default function ChapterTilesScreen() {
       <TileGrid
         width={width}
         urdu={urdu}
-        minHeight={urdu ? 70 : 66}
+        minHeight={urdu ? 70 : 72}
         labelSize={urdu ? 15 : 13}
         items={chapters.map(tile)}
-        fill
       />
     );
   }

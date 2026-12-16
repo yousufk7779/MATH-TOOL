@@ -1,10 +1,9 @@
 /**
  * NEW DESIGN layout for tile screens: the frame (themed) and a scroll area whose content sits in the
  * true centre (vertically and horizontally) between the header and the footer when it is short.
- * It also gives its tiles one height for the whole screen (TileGroup) and the room they may fill
- * (FillHeight).
+ * It also gives its tiles one height for the whole screen (TileGroup).
  */
-import React, { ReactNode, useState } from "react";
+import React, { ReactNode } from "react";
 import {
   ScrollView,
   StyleSheet,
@@ -15,7 +14,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { useIsLandscape } from "@/hooks/useIsLandscape";
 import { Frame } from "@/new-design/Frame";
-import { FillHeight, TileGroup, useTileGroup } from "@/new-design/Tile";
+import { TileGroup, useTileGroup } from "@/new-design/Tile";
 
 const PAD_V = 18;
 
@@ -39,21 +38,15 @@ export function TileScreen({
   children: ReactNode;
 }) {
   const group = useTileGroup();
-  const [room, setRoom] = useState(0);
   return (
     <Frame themed label={label}>
       <ScrollView
         style={styles.flex}
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
-        onLayout={(e) =>
-          setRoom(Math.max(0, e.nativeEvent.layout.height - PAD_V * 2))
-        }
       >
         <TileGroup.Provider value={group}>
-          <FillHeight.Provider value={room}>
-            <View>{children}</View>
-          </FillHeight.Provider>
+          <View>{children}</View>
         </TileGroup.Provider>
       </ScrollView>
     </Frame>

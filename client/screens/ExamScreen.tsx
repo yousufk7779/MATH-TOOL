@@ -39,7 +39,13 @@ import {
 import type { QuizQuestion } from "@/utils/quiz-engine";
 import { addMistakes } from "@/utils/mistake-book";
 import { tierFor, resultSpeech } from "@/utils/result-tiers";
-import { isQuizVoiceOn, questionSpeech, sayQuiz, stopQuizVoice } from "@/utils/quiz-voice";
+import {
+  isQuizVoiceOn,
+  questionSpeech,
+  resetQuizVoice,
+  sayQuiz,
+  stopQuizVoice,
+} from "@/utils/quiz-voice";
 import { QuizVoiceButton } from "@/components/QuizVoiceButton";
 import { ConfettiRain, CountUp, PopIn, Pulse, StarRow } from "@/components/ResultFx";
 import { caretToSup, supToRaised } from "@/utils/math-text";
@@ -273,6 +279,11 @@ export default function ExamScreen() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [phase, result]);
   useEffect(() => () => stopQuizVoice(), []);
+  // every exam starts with the voice off; nothing carries over to the next quiz
+  useEffect(() => {
+    resetQuizVoice();
+    return resetQuizVoice;
+  }, []);
 
   // timer (from the end time, so it stays right if the app was in the background)
   useEffect(() => {

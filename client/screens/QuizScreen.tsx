@@ -45,6 +45,7 @@ import { tierFor, resultSpeech } from "@/utils/result-tiers";
 import {
   answerSpeech,
   isQuizVoiceOn,
+  resetQuizVoice,
   questionSpeech,
   sayQuiz,
   setQuizVoice,
@@ -123,6 +124,11 @@ export default function QuizScreen() {
   const preset = route.params?.subject;
   const direct = mixed || !!preset;
   const nd = useInNewDesign();
+  // every quiz starts with the voice off; nothing carries over to the next quiz
+  useEffect(() => {
+    resetQuizVoice();
+    return resetQuizVoice;
+  }, []);
 
   const [viewState, setViewState] = useState<QuizState>("menu");
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);

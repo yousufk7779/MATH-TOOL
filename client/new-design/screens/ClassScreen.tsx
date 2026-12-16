@@ -224,7 +224,7 @@ export default function NewClassScreen() {
 
   return (
     <TileScreen label={cls}>
-      <TileGrid items={items} width={width} fill />
+      <TileGrid items={items} width={width} />
     </TileScreen>
   );
 }

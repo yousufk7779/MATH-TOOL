@@ -1,7 +1,9 @@
 /**
- * 🔊 Quiz voice: one ON/OFF setting for every quiz (Quiz, Daily Challenge, Mistake practice, Exam Mode),
- * saved on this phone. When ON the quiz reads each question with its options, says whether the answer
- * was right, and reads the result card. Uses the same offline phone voice as the chapter Listen button.
+ * 🔊 Quiz voice for every quiz (Quiz, Daily Challenge, Mistake practice, Exam Mode). When ON the quiz
+ * reads each question with its options, says whether the answer was right, and reads the result card.
+ * Uses the same offline phone voice as the chapter Listen button.
+ * Owner (2026-12-16): every quiz STARTS with the voice OFF. The speaker button turns it on or off for
+ * that quiz only: nothing is saved, and an "on" saved by an older version is ignored (and cleared).
  */
 import { useEffect, useState } from "react";
 import AsyncStorage from "@react-native-async-storage/async-storage";
@@ -14,19 +16,12 @@ let loaded = false;
 const listeners = new Set<(v: boolean) => void>();
 
 export function loadQuizVoice(): Promise<boolean> {
-  if (loaded) return Promise.resolve(on);
-  return AsyncStorage.getItem(KEY)
-    .then((raw) => {
-      if (!loaded && raw === "1") {
-        on = true;
-        listeners.forEach((l) => l(on));
-      }
-    })
-    .catch(() => {})
-    .then(() => {
-      loaded = true;
-      return on;
-    });
+  if (!loaded) {
+    loaded = true;
+    // an older version saved the switch; it is no longer used
+    AsyncStorage.removeItem(KEY).catch(() => {});
+  }
+  return Promise.resolve(on);
 }
 
 export const isQuizVoiceOn = () => on;
@@ -37,8 +32,10 @@ export function setQuizVoice(v: boolean) {
   on = v;
   if (!v) stop();
   listeners.forEach((l) => l(v));
-  AsyncStorage.setItem(KEY, v ? "1" : "0").catch(() => {});
 }
+
+/** A quiz screen opens or closes: the voice goes back to OFF */
+export const resetQuizVoice = () => setQuizVoice(false);
 
 export function useQuizVoice(): boolean {
   const [v, setV] = useState(on);

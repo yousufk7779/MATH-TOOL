@@ -72,7 +72,6 @@ export function DailyTile({ onStart }: { onStart: (cls: string) => void }) {
             end={{ x: 1, y: 1 }}
             style={StyleSheet.absoluteFill}
           />
-          <View style={styles.shine} />
           <View style={styles.flame}>
             <T style={styles.flameEmoji} maxFontSizeMultiplier={1}>
               🔥
@@ -171,13 +170,12 @@ export function DailyTile({ onStart }: { onStart: (cls: string) => void }) {
 
 const styles = StyleSheet.create({
   tile: {
-    minHeight: 76,
+    height: 72,
     borderRadius: Radius.tile,
     flexDirection: "row",
     alignItems: "center",
     gap: 12,
     paddingHorizontal: 12,
-    paddingVertical: 10,
     overflow: "hidden",
     shadowColor: "#FF1744",
     shadowOpacity: 0.4,
@@ -185,18 +183,9 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 4 },
     elevation: 6,
   },
-  shine: {
-    position: "absolute",
-    right: -30,
-    top: -50,
-    width: 130,
-    height: 130,
-    borderRadius: 65,
-    backgroundColor: "rgba(255,255,255,0.12)",
-  },
   flame: {
-    width: 46,
-    height: 46,
+    width: 44,
+    height: 44,
     borderRadius: 12,
     borderWidth: 1.5,
     borderColor: "rgba(255,255,255,0.85)",

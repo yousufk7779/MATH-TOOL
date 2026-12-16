@@ -50,7 +50,7 @@ export default function MistakeBookScreen() {
   return (
     <ScreenWrapper showBackButton homeRoute={getHomeRoute(className)}>
       <ScrollView
-        contentContainerStyle={styles.content}
+        contentContainerStyle={[styles.content, nd && styles.ndCentre]}
         showsVerticalScrollIndicator={false}
       >
         {nd ? (
@@ -83,25 +83,28 @@ export default function MistakeBookScreen() {
 
         {total > 0 && (
           <>
-            <Pressable
-              onPress={() => practise("all")}
-              style={({ pressed }) => [
-                styles.allWrap,
-                pressed && { transform: [{ scale: 0.97 }] },
-              ]}
-            >
-              <LinearGradient
-                colors={BOOK as any}
-                start={{ x: 0, y: 0 }}
-                end={{ x: 1, y: 0 }}
-                style={styles.allButton}
+            {/* new design: each subject's own Practice button only */}
+            {!nd && (
+              <Pressable
+                onPress={() => practise("all")}
+                style={({ pressed }) => [
+                  styles.allWrap,
+                  pressed && { transform: [{ scale: 0.97 }] },
+                ]}
               >
-                <Feather name="play" size={18} color="#FFFFFF" />
-                <ThemedText style={styles.allText}>
-                  Practice All Mistakes
-                </ThemedText>
-              </LinearGradient>
-            </Pressable>
+                <LinearGradient
+                  colors={BOOK as any}
+                  start={{ x: 0, y: 0 }}
+                  end={{ x: 1, y: 0 }}
+                  style={styles.allButton}
+                >
+                  <Feather name="play" size={18} color="#FFFFFF" />
+                  <ThemedText style={styles.allText}>
+                    Practice All Mistakes
+                  </ThemedText>
+                </LinearGradient>
+              </Pressable>
+            )}
 
             <View style={styles.list}>
               {subjects.map((s) => {
@@ -165,6 +168,8 @@ const styles = StyleSheet.create({
     paddingVertical: Spacing.lg,
     flexGrow: 1,
   },
+  // new design: short content sits in the middle; a long list still scrolls from the top
+  ndCentre: { justifyContent: "center" },
   header: {
     alignItems: "center",
     marginBottom: Spacing.xl,

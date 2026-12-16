@@ -40,7 +40,7 @@ function QuizMenu({ className }: { className?: string }) {
 
   return (
     <TileScreen label={`${cls} Quiz`}>
-      <TileGrid items={items} width={width} fill />
+      <TileGrid items={items} width={width} />
     </TileScreen>
   );
 }
