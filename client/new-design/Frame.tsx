@@ -32,7 +32,12 @@ import {
   accentText,
   withAlpha,
 } from "@/new-design/theme";
-import { useStore, lastChapterStore, lastClassStore } from "@/new-design/prefs";
+import {
+  useStore,
+  lastChapterStore,
+  lastClassStore,
+  profileStore,
+} from "@/new-design/prefs";
 import {
   CLASS_ROUTE,
   FooterTab,
@@ -212,6 +217,7 @@ function Header({
 }) {
   const insets = useSafeAreaInsets();
   const menu = useSideMenu();
+  const first = useStore(profileStore).name.trim().split(/\s+/)[0] || "";
   return (
     <View
       style={[
@@ -247,9 +253,21 @@ function Header({
           <NdLogo p={p} land={land} />
         </Pressable>
         <View style={[styles.side, styles.sideRight]}>
-          {/* only shows the photo; it is changed from the side menu */}
-          <View accessibilityLabel="Profile photo">
-            <Avatar size={land ? 32 : 36} />
+          {/* only shows the photo (changed from the side menu), and "Hello, <first name>" under it */}
+          <View accessibilityLabel="Profile photo" style={styles.me}>
+            <Avatar size={land ? 30 : 36} />
+            {first ? (
+              <T
+                numberOfLines={1}
+                adjustsFontSizeToFit
+                minimumFontScale={0.8}
+                maxFontSizeMultiplier={1}
+                color={accentText(p)}
+                style={styles.hello}
+              >
+                {`Hello, ${first}`}
+              </T>
+            ) : null}
           </View>
         </View>
       </View>
@@ -573,6 +591,14 @@ const styles = StyleSheet.create({
   bar: { flexDirection: "row", alignItems: "center" },
   side: { flexDirection: "row", alignItems: "center", minWidth: 84, zIndex: 2 },
   sideRight: { justifyContent: "flex-end" },
+  me: { alignItems: "center", maxWidth: 84 },
+  hello: {
+    marginTop: 1,
+    fontSize: 10.5,
+    lineHeight: 13,
+    maxWidth: 84,
+    includeFontPadding: false,
+  },
   iconBtn: {
     width: 40,
     height: 40,
