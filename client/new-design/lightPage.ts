@@ -16,15 +16,17 @@
 /** goes in the page <head>: the first paint is already light (before the script runs) */
 export const LIGHT_PAGE_CSS = `<style id="nd-light-css">
   html, body { background: transparent !important; color: #1B2333 !important; }
-  /* nothing is shown until the page has been made light (no dark flash); a timer shows it anyway */
+  /* nothing is shown until the first screen has been made light (no dark flash); a short timer
+     shows it anyway */
   html:not(.nd-ready) body { visibility: hidden !important; }
   .tts-btn, .tts-star { background: rgba(14,26,43,0.07) !important; }
   * { text-shadow: none !important; }
 </style>
-<script>setTimeout(function () { document.documentElement.classList.add("nd-ready"); }, 1500);</script>`;
+<script>setTimeout(function () { document.documentElement.classList.add("nd-ready"); }, 150);</script>`;
 
-/** runs at the end of the page body, before the page is first shown (and again from the injected
- * script, where it does nothing the second time) */
+/** runs at the end of the page body (and again from the injected script, where it does nothing the
+ * second time). Before the page is first shown it recolours only what starts in the first screen and
+ * a half; the rest follows in small steps straight after, while it is still below the screen. */
 export const LIGHT_PAGE_JS = String.raw`
 (function () {
   if (window.__ndLight) return;
@@ -239,9 +241,43 @@ export const LIGHT_PAGE_JS = String.raw`
     els.forEach(clear);
     run(el);
   }
-  try { run(document.body); } catch (e) {}
+  // the page in parts: past any lone wrapper (one child holding everything), each block is one part;
+  // the wrappers themselves are recoloured on their own
+  function one(el) { if (!inSvg(el) && el.tagName.toLowerCase() !== "svg") { boxes(el); text(el); } }
+  function parts() {
+    var wrap = [document.body], node = document.body;
+    while (node.children.length === 1 && node.children[0].tagName.toLowerCase() !== "svg") {
+      node = node.children[0];
+      wrap.push(node);
+    }
+    return { wrap: wrap, blocks: Array.prototype.slice.call(node.children) };
+  }
+  function later(list, done) {
+    var i = 0;
+    (function step() {
+      var t0 = Date.now();
+      while (i < list.length && Date.now() - t0 < 12) { try { run(list[i]); } catch (e) {} i++; }
+      if (i < list.length) setTimeout(step, 0);
+      else if (done) done();
+    })();
+  }
+  var first = [], rest = [];
+  try {
+    var p = parts();
+    p.wrap.forEach(one);
+    var limit = (window.screen && screen.height ? screen.height : 800) * 1.5;
+    p.blocks.forEach(function (b) { (b.getBoundingClientRect().top < limit ? first : rest).push(b); });
+    first.forEach(function (b) { try { run(b); } catch (e) {} });
+  } catch (e) {
+    try { run(document.body); } catch (e2) {}
+    rest = [];
+  }
   document.documentElement.classList.add("nd-ready");
-  setTimeout(function () { try { run(document.body); } catch (e) {} }, 400);
+  later(rest);
+  // once more a little later (late fonts, the app's own styles), in the same small steps
+  setTimeout(function () {
+    try { var q = parts(); q.wrap.forEach(one); later(q.blocks); } catch (e) {}
+  }, 400);
   // an answer marked right or wrong (class change) or new parts added: recolour those
   var busy = false;
   new MutationObserver(function (list) {
