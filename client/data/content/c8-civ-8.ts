@@ -28,7 +28,7 @@ export const c8Civ8: ChapterContent = {
         "D):   Article 19"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Article 17 of the Constitution explicitly abolishes untouchability and makes its practice punishable by law.</div>"
+      "explanation": "<div style='text-align: justify;'>Article 17 abolishes untouchability and makes its practice a crime.</div>"
     },
     {
       "id": "c8-civ-8-mcq-2",
@@ -40,7 +40,7 @@ export const c8Civ8: ChapterContent = {
         "D):   2005"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The Prevention of Atrocities Act was passed in 1989 to shield Dalits and Adivasis from caste-based violence, humiliation, and terror.</div>"
+      "explanation": "<div style='text-align: justify;'>The SC and ST (Prevention of Atrocities) Act was passed in 1989.</div>"
     },
     {
       "id": "c8-civ-8-mcq-3",
@@ -52,7 +52,7 @@ export const c8Civ8: ChapterContent = {
         "D):   Article 51A"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Article 15 guarantees non-discrimination and equal access to shops, public restaurants, hotels, and places of entertainment.</div>"
+      "explanation": "<div style='text-align: justify;'>Article 15 bans discrimination on grounds of religion, race, caste, sex or birthplace.</div>"
     },
     {
       "id": "c8-civ-8-mcq-4",
@@ -64,7 +64,7 @@ export const c8Civ8: ChapterContent = {
         "D):   Reservation policy (Affirmative action)"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Reservation is a constitutional affirmative action policy designed to correct centuries of historical deprivation and achieve social justice.</div>"
+      "explanation": "<div style='text-align: justify;'>Reservation keeps seats in education and jobs for SCs, STs and OBCs.</div>"
     },
     {
       "id": "c8-civ-8-mcq-5",
@@ -76,7 +76,7 @@ export const c8Civ8: ChapterContent = {
         "D):   Aruna Roy"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Adivasi activist C.K. Janu asserted that the 1989 Act specifically penalises the wrongful occupation of tribal land.</div>"
+      "explanation": "<div style='text-align: justify;'>C.K. Janu said Adivasis can use the 1989 Act to fight for their land.</div>"
     },
     {
       "id": "c8-civ-8-mcq-6",
@@ -88,7 +88,7 @@ export const c8Civ8: ChapterContent = {
         "D):   He was refused travel on the village bus"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>When Rathnam refused to wash the feet of priests, dominant castes ostracised his family and burned his home, prompting him to seek legal protection.</div>"
+      "explanation": "<div style='text-align: justify;'>After Rathnam refused a degrading ritual, powerful castes burnt his hut.</div>"
     },
     {
       "id": "c8-civ-8-mcq-7",
@@ -100,7 +100,7 @@ export const c8Civ8: ChapterContent = {
         "D):   Hand-weaving khadi cloth on charkhas"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Manual scavenging is the caste-based, hazardous practice of removing human excrement from dry toilets, which was banned in 1993.</div>"
+      "explanation": "<div style='text-align: justify;'>Manual scavenging is removing human waste by hand; it was banned in 1993.</div>"
     },
     {
       "id": "c8-civ-8-mcq-8",
@@ -112,7 +112,7 @@ export const c8Civ8: ChapterContent = {
         "D):   Safai Karamchari Andolan"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>The Safai Karamchari Andolan and other civil society groups filed a PIL showing that manual scavenging continued despite the 1993 law.</div>"
+      "explanation": "<div style='text-align: justify;'>The Safai Karamchari Andolan filed a PIL in 2003 against manual scavenging.</div>"
     },
     {
       "id": "c8-civ-8-mcq-9",
@@ -124,7 +124,7 @@ export const c8Civ8: ChapterContent = {
         "D):   Kalidasa"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Sant Kabir challenged caste and religious rituals, declaring that true spiritual prowess lies in human dignity and love, not high birth.</div>"
+      "explanation": "<div style='text-align: justify;'>Sant Kabir’s poems criticised caste and untouchability.</div>"
     },
     {
       "id": "c8-civ-8-mcq-10",
@@ -136,7 +136,127 @@ export const c8Civ8: ChapterContent = {
         "D):   Foreign trade delegations"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>During the late 1970s and 1980s, organised Dalit and Adivasi movements demanded stern penal laws against upper-caste violence.</div>"
+      "explanation": "<div style='text-align: justify;'>Dalit and Adivasi groups demanded this law to stop violence and humiliation.</div>"
+    },
+    {
+      "id": "c8-civ-8-mcq-11",
+      "question": "<div style='text-align: justify;'>Which Article of the Constitution says that all persons are equal before the law?</div>",
+      "options": [
+        "A):   Article 17",
+        "B):   Article 15",
+        "C):   Article 14",
+        "D):   Article 21"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Article 14 guarantees equality before the law.</div>"
+    },
+    {
+      "id": "c8-civ-8-mcq-12",
+      "question": "<div style='text-align: justify;'>What does the 1989 Prevention of Atrocities Act protect Dalits and Adivasis from?</div>",
+      "options": [
+        "A):   Paying taxes",
+        "B):   Voting",
+        "C):   Going to school",
+        "D):   Violence, humiliation and loss of land"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The 1989 Act protects Dalits and Adivasis from violence and humiliation.</div>"
+    },
+    {
+      "id": "c8-civ-8-mcq-13",
+      "question": "<div style='text-align: justify;'>C.K. Janu uses the 1989 Act to defend tribal land against:</div>",
+      "options": [
+        "A):   timber merchants and mining companies",
+        "B):   school teachers",
+        "C):   village doctors",
+        "D):   the Constitution"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>C.K. Janu defends tribal land against timber merchants, paper mills and miners.</div>"
+    },
+    {
+      "id": "c8-civ-8-mcq-14",
+      "question": "<div style='text-align: justify;'>Under the 1989 Act, what happens to someone who wrongfully occupies land allotted to an Adivasi?</div>",
+      "options": [
+        "A):   He gets a reward",
+        "B):   He is punished",
+        "C):   He gets the land legally",
+        "D):   Nothing happens"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The 1989 Act punishes anyone who wrongfully occupies SC or ST land.</div>"
+    },
+    {
+      "id": "c8-civ-8-mcq-15",
+      "question": "<div style='text-align: justify;'>Can tribal land be sold to non-tribal people?</div>",
+      "options": [
+        "A):   Yes, freely",
+        "B):   Only to companies",
+        "C):   No, such a sale is not valid",
+        "D):   Only in cities"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Tribal land cannot be sold to non-tribal people; such a sale is not valid.</div>"
+    },
+    {
+      "id": "c8-civ-8-mcq-16",
+      "question": "<div style='text-align: justify;'>The policy of reservation is meant to:</div>",
+      "options": [
+        "A):   help the rich get richer",
+        "B):   stop elections",
+        "C):   close schools",
+        "D):   correct past discrimination against SCs, STs and OBCs"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Reservation aims to correct the discrimination of the past.</div>"
+    },
+    {
+      "id": "c8-civ-8-mcq-17",
+      "question": "<div style='text-align: justify;'>Dalits can demand to be treated as equals by using which Fundamental Right?</div>",
+      "options": [
+        "A):   Right to Equality",
+        "B):   Right to Property",
+        "C):   Right to Rule",
+        "D):   Right to Bear Arms"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Right to Equality lets Dalits demand equal treatment and dignity.</div>"
+    },
+    {
+      "id": "c8-civ-8-mcq-18",
+      "question": "<div style='text-align: justify;'>Under Cultural and Educational Rights, every community can:</div>",
+      "options": [
+        "A):   ban other languages",
+        "B):   preserve its own culture, script and language",
+        "C):   stop others from going to school",
+        "D):   rule its own state"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Every community can preserve its own culture, script and language.</div>"
+    },
+    {
+      "id": "c8-civ-8-mcq-19",
+      "question": "<div style='text-align: justify;'>Free or low-cost hostels for Dalit and Adivasi students are an example of:</div>",
+      "options": [
+        "A):   private business",
+        "B):   punishment",
+        "C):   government steps for social justice",
+        "D):   taxation"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Hostels for Dalit and Adivasi students are a government step for social justice.</div>"
+    },
+    {
+      "id": "c8-civ-8-mcq-20",
+      "question": "<div style='text-align: justify;'>Why do marginalised groups use the Constitution in their struggle?</div>",
+      "options": [
+        "A):   To get luxuries",
+        "B):   To avoid all laws",
+        "C):   To leave India",
+        "D):   To demand dignity, equality and justice"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Constitution’s rights help them demand dignity, equality and justice.</div>"
     }
   ],
   "summary": []

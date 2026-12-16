@@ -28,7 +28,7 @@ export const c8Civ9: ChapterContent = {
         "D):   Right to Constitutional Remedies under Article 32"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Supreme Court has repeatedly ruled that access to clean, safe drinking water is a fundamental part of the Right to Life under Article 21.</div>"
+      "explanation": "<div style='text-align: justify;'>The Supreme Court says safe drinking water is part of the Right to Life (Article 21).</div>"
     },
     {
       "id": "c8-civ-9-mcq-2",
@@ -40,7 +40,7 @@ export const c8Civ9: ChapterContent = {
         "D):   It is always manufactured and sold by foreign companies"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>A public facility (like a school, electricity grid, park, or hospital) benefits many people at the same time once it is set up.</div>"
+      "explanation": "<div style='text-align: justify;'>Once a public facility is provided, many people can share its benefits.</div>"
     },
     {
       "id": "c8-civ-9-mcq-3",
@@ -52,7 +52,7 @@ export const c8Civ9: ChapterContent = {
         "D):   Shimla"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>The chapter examines Chennai to show how water availability varies drastically between wealthy neighbourhoods like Anna Nagar and slums like Saidapet.</div>"
+      "explanation": "<div style='text-align: justify;'>The chapter uses Chennai to show unequal water supply between rich and poor areas.</div>"
     },
     {
       "id": "c8-civ-9-mcq-4",
@@ -64,7 +64,7 @@ export const c8Civ9: ChapterContent = {
         "D):   Sulabh International"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Sulabh International has partnered with municipal bodies to provide clean, affordable sanitation complexes across Indian towns and cities.</div>"
+      "explanation": "<div style='text-align: justify;'>Sulabh International builds low-cost public toilets across India.</div>"
     },
     {
       "id": "c8-civ-9-mcq-5",
@@ -76,7 +76,7 @@ export const c8Civ9: ChapterContent = {
         "D):   By printing unlimited paper money without any backing"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The government presents an annual budget in Parliament and uses revenue gathered from direct and indirect taxes to maintain public facilities.</div>"
+      "explanation": "<div style='text-align: justify;'>The government uses money collected from taxes to provide public facilities.</div>"
     },
     {
       "id": "c8-civ-9-mcq-6",
@@ -88,7 +88,7 @@ export const c8Civ9: ChapterContent = {
         "D):   People prefer untreated river water over tap water"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>When private companies took over water supplies, prices skyrocketed steeply, making basic drinking water unaffordable for ordinary citizens and causing riots.</div>"
+      "explanation": "<div style='text-align: justify;'>Private firms raised water prices sharply, so people protested and the plan failed.</div>"
     },
     {
       "id": "c8-civ-9-mcq-7",
@@ -100,7 +100,7 @@ export const c8Civ9: ChapterContent = {
         "D):   They have government water tankers parked permanently at each doorstep"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>In crowded slum areas like Saidapet, more than 20-30 households often depend on a single shared tap that supplies water for just a couple of hours.</div>"
+      "explanation": "<div style='text-align: justify;'>In Saidapet, 20 to 30 families share one municipal tap.</div>"
     },
     {
       "id": "c8-civ-9-mcq-8",
@@ -112,7 +112,7 @@ export const c8Civ9: ChapterContent = {
         "D):   73rd and 74th Amendments"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>The 73rd and 74th Constitutional Amendments decentralised governance, placing local public amenities under Panchayats and Urban Municipalities.</div>"
+      "explanation": "<div style='text-align: justify;'>The 73rd and 74th Amendments gave local duties to Panchayats and Municipalities.</div>"
     },
     {
       "id": "c8-civ-9-mcq-9",
@@ -124,7 +124,7 @@ export const c8Civ9: ChapterContent = {
         "D):   Abolishing all user fees and service charges"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Private businesses operate on the profit motive; hence, they generally do not invest in services where poor people cannot pay profitable rates.</div>"
+      "explanation": "<div style='text-align: justify;'>Private businesses work mainly to earn profit.</div>"
     },
     {
       "id": "c8-civ-9-mcq-10",
@@ -136,7 +136,127 @@ export const c8Civ9: ChapterContent = {
         "D):   25 litres per person per day"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Urban norms recommend about 135 litres (approx. 7 buckets) per person per day for drinking, cooking, washing, and personal hygiene.</div>"
+      "explanation": "<div style='text-align: justify;'>The urban water norm is about 135 litres per person per day.</div>"
+    },
+    {
+      "id": "c8-civ-9-mcq-11",
+      "question": "<div style='text-align: justify;'>Which of these is a public facility?</div>",
+      "options": [
+        "A):   A private car",
+        "B):   A family home",
+        "C):   Public transport",
+        "D):   A personal mobile phone"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Public transport is a facility that many people use and share.</div>"
+    },
+    {
+      "id": "c8-civ-9-mcq-12",
+      "question": "<div style='text-align: justify;'>Who has the main responsibility to provide public facilities to all?</div>",
+      "options": [
+        "A):   Private companies",
+        "B):   Foreign banks",
+        "C):   Rich families",
+        "D):   The government"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The government must provide basic public facilities to all people.</div>"
+    },
+    {
+      "id": "c8-civ-9-mcq-13",
+      "question": "<div style='text-align: justify;'>In which area of Chennai can families buy tanker water and use borewells?</div>",
+      "options": [
+        "A):   Anna Nagar",
+        "B):   Saidapet",
+        "C):   Mamandur",
+        "D):   Palur"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Families in Anna Nagar can buy tanker water and use borewells.</div>"
+    },
+    {
+      "id": "c8-civ-9-mcq-14",
+      "question": "<div style='text-align: justify;'>About how many tankers do water dealers use in Chennai?</div>",
+      "options": [
+        "A):   About 100",
+        "B):   More than 13,000",
+        "C):   Only 10",
+        "D):   About 500"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Water dealers in Chennai use more than 13,000 tankers.</div>"
+    },
+    {
+      "id": "c8-civ-9-mcq-15",
+      "question": "<div style='text-align: justify;'>What has happened to groundwater near Chennai because of its sale to dealers?</div>",
+      "options": [
+        "A):   It has risen",
+        "B):   It became free for all",
+        "C):   Its level has fallen",
+        "D):   It turned into oil"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Too much pumping for sale has lowered the groundwater level.</div>"
+    },
+    {
+      "id": "c8-civ-9-mcq-16",
+      "question": "<div style='text-align: justify;'>Why are most private hospitals and schools located in big cities?</div>",
+      "options": [
+        "A):   Cities have fewer people",
+        "B):   Villages ban them",
+        "C):   Land is free in cities",
+        "D):   People in cities can pay high fees"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Private hospitals and schools work for profit, and city people can pay more.</div>"
+    },
+    {
+      "id": "c8-civ-9-mcq-17",
+      "question": "<div style='text-align: justify;'>How often is the Census conducted in India?</div>",
+      "options": [
+        "A):   Every 10 years",
+        "B):   Every year",
+        "C):   Every 5 years",
+        "D):   Every 25 years"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Census is held every 10 years and also records public facilities.</div>"
+    },
+    {
+      "id": "c8-civ-9-mcq-18",
+      "question": "<div style='text-align: justify;'>Which of these is a good way to increase the water supply?</div>",
+      "options": [
+        "A):   Wasting tap water",
+        "B):   Rainwater harvesting",
+        "C):   Filling lakes with garbage",
+        "D):   Cutting down trees"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Rainwater harvesting collects rain and adds to the water supply.</div>"
+    },
+    {
+      "id": "c8-civ-9-mcq-19",
+      "question": "<div style='text-align: justify;'>Electricity is a public facility because:</div>",
+      "options": [
+        "A):   only one family can use it",
+        "B):   it is sold only abroad",
+        "C):   schools, hospitals and farms can all use it",
+        "D):   nobody needs it"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Electricity supply benefits many users like schools, hospitals and farms.</div>"
+    },
+    {
+      "id": "c8-civ-9-mcq-20",
+      "question": "<div style='text-align: justify;'>If good schools are mostly private and government schools are weak, what will happen?</div>",
+      "options": [
+        "A):   Everyone gets equal education",
+        "B):   Fees will become zero",
+        "C):   The poor will get better schools",
+        "D):   Good education will be only for the rich"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>High private fees mean only the rich get good education, so inequality grows.</div>"
     }
   ],
   "summary": []

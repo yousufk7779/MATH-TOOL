@@ -28,7 +28,7 @@ export const c8Civ1: ChapterContent = {
         "D):   Sardar Vallabhbhai Patel"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Dr. B.R. Ambedkar is revered as the Father of the Indian Constitution and served as Chairman of the Drafting Committee.</div>"
+      "explanation": "<div style='text-align: justify;'>Dr. B.R. Ambedkar chaired the Drafting Committee of the Constitution.</div>"
     },
     {
       "id": "c8-civ-1-mcq-2",
@@ -40,7 +40,7 @@ export const c8Civ1: ChapterContent = {
         "D):   Monarchy"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Federalism refers to having multiple tiers of government: Central, State, and local Panchayati Raj.</div>"
+      "explanation": "<div style='text-align: justify;'>Federalism means more than one level of government: Central, State and Panchayati Raj.</div>"
     },
     {
       "id": "c8-civ-1-mcq-3",
@@ -52,7 +52,7 @@ export const c8Civ1: ChapterContent = {
         "D):   Election Commission"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>The Judiciary refers to the court system responsible for interpreting laws and safeguarding the Constitution.</div>"
+      "explanation": "<div style='text-align: justify;'>The Judiciary, the system of courts, interprets laws and settles disputes.</div>"
     },
     {
       "id": "c8-civ-1-mcq-4",
@@ -64,7 +64,7 @@ export const c8Civ1: ChapterContent = {
         "D):   1946"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>The Constituent Assembly held its very first session in December 1946 to begin drafting the Constitution of independent India.</div>"
+      "explanation": "<div style='text-align: justify;'>The Constituent Assembly first met in December 1946 to draft the Constitution.</div>"
     },
     {
       "id": "c8-civ-1-mcq-5",
@@ -76,7 +76,7 @@ export const c8Civ1: ChapterContent = {
         "D):   Tenth Schedule"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Fundamental Rights protect citizens against state arbitrariness and are termed the 'conscience' of the Indian Constitution.</div>"
+      "explanation": "<div style='text-align: justify;'>Fundamental Rights are called the 'conscience' of the Indian Constitution.</div>"
     },
     {
       "id": "c8-civ-1-mcq-6",
@@ -88,7 +88,7 @@ export const c8Civ1: ChapterContent = {
         "D):   Only majority religions receive government funding"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>A secular state maintains strict neutrality and does not proclaim or promote any official state religion.</div>"
+      "explanation": "<div style='text-align: justify;'>A secular state does not promote any one religion as the state religion.</div>"
     },
     {
       "id": "c8-civ-1-mcq-7",
@@ -100,7 +100,7 @@ export const c8Civ1: ChapterContent = {
         "D):   Exemption from paying taxes"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Universal Adult Suffrage ensures every Indian citizen aged 18 or above has an equal right to vote in democratic elections.</div>"
+      "explanation": "<div style='text-align: justify;'>Universal Adult Suffrage gives every adult citizen an equal right to vote.</div>"
     },
     {
       "id": "c8-civ-1-mcq-8",
@@ -112,7 +112,7 @@ export const c8Civ1: ChapterContent = {
         "D):   Dr. Rajendra Prasad"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Dr. Rajendra Prasad was the elected President of the Constituent Assembly and later India's first President.</div>"
+      "explanation": "<div style='text-align: justify;'>Dr. Rajendra Prasad was the President of the Constituent Assembly.</div>"
     },
     {
       "id": "c8-civ-1-mcq-9",
@@ -124,7 +124,7 @@ export const c8Civ1: ChapterContent = {
         "D):   Cultural and Educational Rights"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Right against Exploitation (Articles 23 and 24) forbids human trafficking, forced labour, and child labour below 14 years.</div>"
+      "explanation": "<div style='text-align: justify;'>The Right against Exploitation bans child labour below 14 years in hazardous work.</div>"
     },
     {
       "id": "c8-civ-1-mcq-10",
@@ -136,7 +136,127 @@ export const c8Civ1: ChapterContent = {
         "D):   2 October 1948"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The Constitution was formally adopted on 26 November 1949 (Constitution Day) and came into effect on 26 January 1950.</div>"
+      "explanation": "<div style='text-align: justify;'>The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950.</div>"
+    },
+    {
+      "id": "c8-civ-1-mcq-11",
+      "question": "<div style='text-align: justify;'>Which organ of government makes laws?</div>",
+      "options": [
+        "A):   Judiciary",
+        "B):   Executive",
+        "C):   Legislature",
+        "D):   Police"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Legislature, made up of elected representatives, makes laws.</div>"
+    },
+    {
+      "id": "c8-civ-1-mcq-12",
+      "question": "<div style='text-align: justify;'>Which organ of government implements the laws and runs the government?</div>",
+      "options": [
+        "A):   Judiciary",
+        "B):   Legislature",
+        "C):   Election Commission",
+        "D):   Executive"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Executive implements the laws and runs the government.</div>"
+    },
+    {
+      "id": "c8-civ-1-mcq-13",
+      "question": "<div style='text-align: justify;'>Which is the local level of government in villages in India?</div>",
+      "options": [
+        "A):   Panchayati Raj",
+        "B):   Rajya Sabha",
+        "C):   Supreme Court",
+        "D):   Lok Sabha"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Panchayati Raj is the local level of government under federalism.</div>"
+    },
+    {
+      "id": "c8-civ-1-mcq-14",
+      "question": "<div style='text-align: justify;'>A Constitution protects citizens against the misuse of power by:</div>",
+      "options": [
+        "A):   foreign tourists",
+        "B):   political leaders",
+        "C):   school teachers",
+        "D):   shopkeepers"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Constitution lays down rules so that leaders do not misuse their power.</div>"
+    },
+    {
+      "id": "c8-civ-1-mcq-15",
+      "question": "<div style='text-align: justify;'>Under the 1990 Constitution of Nepal, the executive power was vested in:</div>",
+      "options": [
+        "A):   the Council of Ministers only",
+        "B):   the Prime Minister only",
+        "C):   the King and the Council of Ministers",
+        "D):   the Supreme Court"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Nepal’s 1990 Constitution gave executive power to the King and the Council of Ministers.</div>"
+    },
+    {
+      "id": "c8-civ-1-mcq-16",
+      "question": "<div style='text-align: justify;'>Under the 2015 Constitution of Nepal, the executive power is vested in:</div>",
+      "options": [
+        "A):   the King",
+        "B):   the army",
+        "C):   the King and the judges",
+        "D):   the Council of Ministers"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The 2015 Constitution gives executive power to the Council of Ministers only.</div>"
+    },
+    {
+      "id": "c8-civ-1-mcq-17",
+      "question": "<div style='text-align: justify;'>When a majority group uses its power against a minority group, it is called:</div>",
+      "options": [
+        "A):   tyranny of the majority",
+        "B):   federalism",
+        "C):   secularism",
+        "D):   suffrage"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Constitution protects minorities against the tyranny of the majority.</div>"
+    },
+    {
+      "id": "c8-civ-1-mcq-18",
+      "question": "<div style='text-align: justify;'>Which Fundamental Right says that all persons are equal before the law?</div>",
+      "options": [
+        "A):   Right to Freedom",
+        "B):   Right to Equality",
+        "C):   Right against Exploitation",
+        "D):   Right to Freedom of Religion"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Right to Equality says that all persons are equal before the law.</div>"
+    },
+    {
+      "id": "c8-civ-1-mcq-19",
+      "question": "<div style='text-align: justify;'>Which Fundamental Right allows citizens to go to court if their rights are violated?</div>",
+      "options": [
+        "A):   Right to Freedom",
+        "B):   Right to Equality",
+        "C):   Right to Constitutional Remedies",
+        "D):   Cultural and Educational Rights"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Right to Constitutional Remedies lets citizens go to court for their rights.</div>"
+    },
+    {
+      "id": "c8-civ-1-mcq-20",
+      "question": "<div style='text-align: justify;'>In a school with 30 teachers, 20 are male. Who is the minority?</div>",
+      "options": [
+        "A):   The 20 male teachers",
+        "B):   All 30 teachers",
+        "C):   The headmaster alone",
+        "D):   The 10 female teachers"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The 10 female teachers are fewer in number, so they are the minority.</div>"
     }
   ],
   "summary": []

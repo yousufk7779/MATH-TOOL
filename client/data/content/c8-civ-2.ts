@@ -28,7 +28,7 @@ export const c8Civ2: ChapterContent = {
         "D):   Forced religious conversion by law"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Secularism refers to separating religious institutions and beliefs from state authority to ensure equal treatment for all citizens.</div>"
+      "explanation": "<div style='text-align: justify;'>Secularism means keeping religion separate from the power of the State.</div>"
     },
     {
       "id": "c8-civ-2-mcq-2",
@@ -40,7 +40,7 @@ export const c8Civ2: ChapterContent = {
         "D):   Two-wheeler laws do not apply in northern states"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The Indian State respects religious diversity and avoids interfering with essential practices like wearing a turban.</div>"
+      "explanation": "<div style='text-align: justify;'>The State respects that wearing a turban (pugri) is central to Sikh religious practice.</div>"
     },
     {
       "id": "c8-civ-2-mcq-3",
@@ -52,7 +52,7 @@ export const c8Civ2: ChapterContent = {
         "D):   Pilgrimage travel"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Article 17 abolished untouchability, banning caste-based discrimination and social exclusion in places of worship.</div>"
+      "explanation": "<div style='text-align: justify;'>Article 17 of the Constitution abolished untouchability.</div>"
     },
     {
       "id": "c8-civ-2-mcq-4",
@@ -64,7 +64,7 @@ export const c8Civ2: ChapterContent = {
         "D):   France"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>France enacted a strict secularism law in 2004 prohibiting public school students from wearing noticeable religious signs.</div>"
+      "explanation": "<div style='text-align: justify;'>In 2004 France banned students from wearing visible religious symbols in schools.</div>"
     },
     {
       "id": "c8-civ-2-mcq-5",
@@ -76,7 +76,7 @@ export const c8Civ2: ChapterContent = {
         "D):   Private clubhouses"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Government institutions cannot celebrate or promote any religion because the State must treat all religions equally.</div>"
+      "explanation": "<div style='text-align: justify;'>Government schools and offices cannot promote or celebrate any religion.</div>"
     },
     {
       "id": "c8-civ-2-mcq-6",
@@ -88,7 +88,7 @@ export const c8Civ2: ChapterContent = {
         "D):   The USA has an official state church"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Unlike American strict non-interference, Indian secularism allows principled state intervention to protect fundamental rights.</div>"
+      "explanation": "<div style='text-align: justify;'>In India the State can intervene in religion to stop injustice like untouchability.</div>"
     },
     {
       "id": "c8-civ-2-mcq-7",
@@ -100,7 +100,7 @@ export const c8Civ2: ChapterContent = {
         "D):   Exempt themselves from criminal laws"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Articles 29 and 30 guarantee minorities the right to establish and administer their own educational institutions.</div>"
+      "explanation": "<div style='text-align: justify;'>Minorities have the right to set up and run their own educational institutions.</div>"
     },
     {
       "id": "c8-civ-2-mcq-8",
@@ -112,7 +112,7 @@ export const c8Civ2: ChapterContent = {
         "D):   Making laws respecting an establishment of religion or prohibiting the free exercise thereof"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>The First Amendment strictly forbids the US Congress from establishing an official religion or curbing religious freedom.</div>"
+      "explanation": "<div style='text-align: justify;'>The First Amendment stops the US Congress from setting up or restricting any religion.</div>"
     },
     {
       "id": "c8-civ-2-mcq-9",
@@ -124,7 +124,7 @@ export const c8Civ2: ChapterContent = {
         "D):   To collect more revenue from temples and mosques"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Separation prevents a religious majority from using state power to persecute, discriminate against, or tyrannise minorities.</div>"
+      "explanation": "<div style='text-align: justify;'>Keeping religion separate from the State prevents the tyranny of the majority.</div>"
     },
     {
       "id": "c8-civ-2-mcq-10",
@@ -136,7 +136,127 @@ export const c8Civ2: ChapterContent = {
         "D):   73rd Amendment Act (1992)"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The 42nd Amendment Act of 1976 explicitly added the words 'Secular' and 'Socialist' to the Preamble of India's Constitution.</div>"
+      "explanation": "<div style='text-align: justify;'>The 42nd Amendment (1976) added the word 'Secular' to the Preamble.</div>"
+    },
+    {
+      "id": "c8-civ-2-mcq-11",
+      "question": "<div style='text-align: justify;'>When the State respects religious feelings and makes exceptions, the strategy is called:</div>",
+      "options": [
+        "A):   intervention",
+        "B):   distance",
+        "C):   non-interference",
+        "D):   domination"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Respecting religious feelings and making exceptions is non-interference.</div>"
+    },
+    {
+      "id": "c8-civ-2-mcq-12",
+      "question": "<div style='text-align: justify;'>Banning untouchability to protect the rights of Dalits is the State’s strategy of:</div>",
+      "options": [
+        "A):   distance",
+        "B):   non-interference",
+        "C):   silence",
+        "D):   intervention"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The State intervenes in religion to end social evils like untouchability.</div>"
+    },
+    {
+      "id": "c8-civ-2-mcq-13",
+      "question": "<div style='text-align: justify;'>When the State is not ruled by a religious group and supports no one religion, the strategy is:</div>",
+      "options": [
+        "A):   distance",
+        "B):   intervention",
+        "C):   non-interference",
+        "D):   reservation"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Under the strategy of distance, the State does not support any one religion.</div>"
+    },
+    {
+      "id": "c8-civ-2-mcq-14",
+      "question": "<div style='text-align: justify;'>Which of these is an objective of a secular State?</div>",
+      "options": [
+        "A):   One religion should rule the country",
+        "B):   One religious community should not dominate another",
+        "C):   Only the majority can follow its religion",
+        "D):   All festivals must be banned"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A secular State ensures that one community does not dominate another.</div>"
+    },
+    {
+      "id": "c8-civ-2-mcq-15",
+      "question": "<div style='text-align: justify;'>Shias and Sunnis are two groups within which religion?</div>",
+      "options": [
+        "A):   Hinduism",
+        "B):   Jainism",
+        "C):   Islam",
+        "D):   Christianity"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Shias and Sunnis are different groups within Islam.</div>"
+    },
+    {
+      "id": "c8-civ-2-mcq-16",
+      "question": "<div style='text-align: justify;'>Digambara and Shvetambara are two sects of:</div>",
+      "options": [
+        "A):   Buddhism",
+        "B):   Sikhism",
+        "C):   Islam",
+        "D):   Jainism"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Digambara and Shvetambara are the two main sects of Jainism.</div>"
+    },
+    {
+      "id": "c8-civ-2-mcq-17",
+      "question": "<div style='text-align: justify;'>Will the government intervene if a religious group says its religion allows infanticide?</div>",
+      "options": [
+        "A):   Yes, because it takes away the right to life",
+        "B):   No, because religion is a private matter",
+        "C):   No, because the State keeps a distance",
+        "D):   Only if the group agrees"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Infanticide is a crime and takes away the right to life, so the State intervenes.</div>"
+    },
+    {
+      "id": "c8-civ-2-mcq-18",
+      "question": "<div style='text-align: justify;'>By intervening in religious law, the State has given daughters what share in ancestral property?</div>",
+      "options": [
+        "A):   No share at all",
+        "B):   An equal share",
+        "C):   Half of a son’s share",
+        "D):   A share only after marriage"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The State intervened to give daughters equal rights in ancestral property.</div>"
+    },
+    {
+      "id": "c8-civ-2-mcq-19",
+      "question": "<div style='text-align: justify;'>In the USA, how are religion and the State related?</div>",
+      "options": [
+        "A):   The President heads the church",
+        "B):   The State funds one church",
+        "C):   Religion and the State are strictly separate",
+        "D):   Courts follow religious law"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>In the USA, religion and the State are strictly separate and do not interfere.</div>"
+    },
+    {
+      "id": "c8-civ-2-mcq-20",
+      "question": "<div style='text-align: justify;'>Secularism protects the freedom of individuals to:</div>",
+      "options": [
+        "A):   force others to change religion",
+        "B):   make one religion the state religion",
+        "C):   stop the festivals of others",
+        "D):   leave their religion or interpret it differently"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>People are free to leave their religion or understand its teachings differently.</div>"
     }
   ],
   "summary": []

@@ -1,6 +1,6 @@
 /**
  * Chapter quizzes, built offline from the MCQs already inside every chapter:
- * English (Class 7–10), Urdu (Class 7–10), Social Science (Class 7 & 8) and every Class 11 and 12 subject
+ * English, Urdu, Mathematics, Science and Social Science (Class 7–10) and every Class 11 and 12 subject
  * (English, Mathematics, Physics, Chemistry, Biology = Botany + Zoology, Education, Political Science).
  * Class 8 English units have no MCQs of their own: their quiz MCQs are in data/c8EnglishQuiz.
  * Class 7 English and Class 7 Urdu quiz MCQs are in data/c7EnglishQuiz and data/c7UrduQuiz, one set per chapter
@@ -23,7 +23,7 @@ import { c7UrduQuizMcqs } from "@/data/c7UrduQuiz";
 import { C8_URDU } from "@/data/c8Urdu";
 import { C9_URDU } from "@/data/c9Urdu";
 import { C10_URDU } from "@/data/c10Urdu";
-import { otherSubjectsData } from "@/data/chapters";
+import { otherSubjectsData, class10Chapters } from "@/data/chapters";
 import type { QuizQuestion } from "@/utils/quiz-engine";
 import { stripOptionLabels } from "@/utils/option-labels";
 
@@ -53,20 +53,48 @@ const seniorLists = (cls: string): Record<string, ChapterRef[]> => ({
   "Political Science": seniorChapters(`${cls} Arts`, "Political Science"),
 });
 
+/** Class 7–10 Maths and Science quizzes use every chapter's own MCQs (each has a short explanation),
+ *  so the feedback panel always says why an answer is right */
+const juniorMaths = (cls: string): ChapterRef[] =>
+  cls === "Class 10" ? class10Chapters.map((c) => ({ id: c.id, name: c.name })) : seniorChapters(cls, "Mathematics");
+const juniorScience = (cls: string): ChapterRef[] =>
+  cls === "Class 10"
+    ? seniorChapters("Science", "Physics", "Chemistry", "Biology")
+    : cls === "Class 9"
+      ? seniorChapters("Class 9 Science", "Physics", "Chemistry", "Biology")
+      : seniorChapters(`${cls} Science`, "Science");
+
 const CHAPTER_LISTS: Record<string, Record<string, ChapterRef[]>> = {
   "Class 7": {
     English: C7_ENGLISH,
+    Mathematics: juniorMaths("Class 7"),
     // lessons and poems in the book's serial order (Exam Mode lists them like this)
     Urdu: [...C7_URDU].sort((a, b) => a.number - b.number),
+    Science: juniorScience("Class 7"),
     "Social Science": sstChapters("Class 7 Social Science"),
   },
   "Class 8": {
     English: C8_ENGLISH,
+    Mathematics: juniorMaths("Class 8"),
     Urdu: C8_URDU,
+    Science: juniorScience("Class 8"),
     "Social Science": sstChapters("Class 8 Social Science"),
   },
-  "Class 9": { English: C9_ENGLISH, Urdu: C9_URDU },
-  "Class 10": { English: C10_ENGLISH, Urdu: C10_URDU },
+  "Class 9": {
+    English: C9_ENGLISH,
+    Mathematics: juniorMaths("Class 9"),
+    Urdu: C9_URDU,
+    Science: juniorScience("Class 9"),
+    // History, Geography, Political Science and Economics, in book order
+    "Social Science": seniorChapters("Class 9 Social Science"),
+  },
+  "Class 10": {
+    English: C10_ENGLISH,
+    Mathematics: juniorMaths("Class 10"),
+    Urdu: C10_URDU,
+    Science: juniorScience("Class 10"),
+    "Social Science": seniorChapters("Class 10 Social Science"),
+  },
   "Class 11": seniorLists("Class 11"),
   "Class 12": seniorLists("Class 12"),
 };

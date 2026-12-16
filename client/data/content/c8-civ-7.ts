@@ -52,7 +52,7 @@ export const c8Civ7: ChapterContent = {
         "D):   Kothari Commission"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>The Justice Rajindar Sachar Committee produced a landmark report documenting the developmental deficits of Indian Muslims.</div>"
+      "explanation": "<div style='text-align: justify;'>The Sachar Committee (2005) studied the condition of Muslims in India.</div>"
     },
     {
       "id": "c8-civ-7-mcq-4",
@@ -64,7 +64,7 @@ export const c8Civ7: ChapterContent = {
         "D):   Over 50%"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Official surveys show that over 50 percent of people displaced by industrial and mining projects are tribal people.</div>"
+      "explanation": "<div style='text-align: justify;'>Over 50% of the people displaced by dams, mines and projects are Adivasis.</div>"
     },
     {
       "id": "c8-civ-7-mcq-5",
@@ -76,7 +76,7 @@ export const c8Civ7: ChapterContent = {
         "D):   Munda"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Santhali has the highest number of tribal speakers and an extensive published literature, including e-magazines.</div>"
+      "explanation": "<div style='text-align: justify;'>Santhali has its own script and the largest number of Adivasi speakers.</div>"
     },
     {
       "id": "c8-civ-7-mcq-6",
@@ -88,7 +88,7 @@ export const c8Civ7: ChapterContent = {
         "D):   Emigrating to foreign countries for higher education"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Ghettoisation refers to a social process where a community is marginalised and pushed to live clustered together in a specific area.</div>"
+      "explanation": "<div style='text-align: justify;'>Ghettoisation is when a marginalised community is pushed to live in one area.</div>"
     },
     {
       "id": "c8-civ-7-mcq-7",
@@ -100,7 +100,7 @@ export const c8Civ7: ChapterContent = {
         "D):   Jains"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>The Sachar Committee highlighted that Muslims had the lowest literacy rate at 59%, comparable to SCs and STs.</div>"
+      "explanation": "<div style='text-align: justify;'>Census data show Muslims had the lowest literacy rate, only 59%.</div>"
     },
     {
       "id": "c8-civ-7-mcq-8",
@@ -112,7 +112,7 @@ export const c8Civ7: ChapterContent = {
         "D):   As exotic, colourful people who are always dancing in traditional tribal headgear"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Adivasis are unfairly stereotyped as exotic, primitive, and colourful dancers, ignoring their real hardships.</div>"
+      "explanation": "<div style='text-align: justify;'>Adivasis are wrongly shown as exotic, colourful dancers, ignoring their real lives.</div>"
     },
     {
       "id": "c8-civ-7-mcq-9",
@@ -124,7 +124,7 @@ export const c8Civ7: ChapterContent = {
         "D):   Diamond"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Dongria Kondhs fought to defend their sacred Niyamgiri hills against a proposed bauxite mining project.</div>"
+      "explanation": "<div style='text-align: justify;'>The Dongria Kondhs fought bauxite mining in their sacred Niyamgiri hills.</div>"
     },
     {
       "id": "c8-civ-7-mcq-10",
@@ -136,7 +136,127 @@ export const c8Civ7: ChapterContent = {
         "D):   Ruling over other social groups"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Marginalisation is the experience of being pushed to the margins of society and denied equal opportunities.</div>"
+      "explanation": "<div style='text-align: justify;'>Marginalisation means being pushed to the edges of society, away from power.</div>"
+    },
+    {
+      "id": "c8-civ-7-mcq-11",
+      "question": "<div style='text-align: justify;'>Adivasis have traditionally lived in close association with:</div>",
+      "options": [
+        "A):   big cities",
+        "B):   the sea",
+        "C):   forests",
+        "D):   deserts"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Adivasis lived, and often still live, in close association with forests.</div>"
+    },
+    {
+      "id": "c8-civ-7-mcq-12",
+      "question": "<div style='text-align: justify;'>Which community had the highest literacy rate (94%) in the census data of the chapter?</div>",
+      "options": [
+        "A):   Muslims",
+        "B):   Hindus",
+        "C):   Sikhs",
+        "D):   Jains"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The census data in the chapter show that Jains had the highest literacy rate, 94%.</div>"
+    },
+    {
+      "id": "c8-civ-7-mcq-13",
+      "question": "<div style='text-align: justify;'>What percentage of India’s population do Muslims form?</div>",
+      "options": [
+        "A):   14.2%",
+        "B):   3%",
+        "C):   59%",
+        "D):   50%"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Muslims form 14.2% of India’s population.</div>"
+    },
+    {
+      "id": "c8-civ-7-mcq-14",
+      "question": "<div style='text-align: justify;'>What is the share of Muslims in the Indian Administrative Service (IAS)?</div>",
+      "options": [
+        "A):   14%",
+        "B):   3%",
+        "C):   25%",
+        "D):   50%"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Muslims form only 3% of the IAS, though they are 14.2% of the population.</div>"
+    },
+    {
+      "id": "c8-civ-7-mcq-15",
+      "question": "<div style='text-align: justify;'>What often happens to Adivasis after they lose their land?</div>",
+      "options": [
+        "A):   They become rich traders",
+        "B):   They get jobs abroad",
+        "C):   They work as poor labourers in cities",
+        "D):   They become landlords"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Displaced Adivasis often move to cities and work as low-paid labourers.</div>"
+    },
+    {
+      "id": "c8-civ-7-mcq-16",
+      "question": "<div style='text-align: justify;'>A minority community is one that is:</div>",
+      "options": [
+        "A):   the largest in number",
+        "B):   ruling the country",
+        "C):   the richest of all",
+        "D):   small in number compared to the rest of the population"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A minority is a community that is small in number compared to the rest.</div>"
+    },
+    {
+      "id": "c8-civ-7-mcq-17",
+      "question": "<div style='text-align: justify;'>What protects religious and linguistic minorities in India from discrimination?</div>",
+      "options": [
+        "A):   Safeguards in the Constitution",
+        "B):   Private companies",
+        "C):   Foreign countries",
+        "D):   Village landlords"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Constitution gives safeguards to protect minorities and cultural diversity.</div>"
+    },
+    {
+      "id": "c8-civ-7-mcq-18",
+      "question": "<div style='text-align: justify;'>Adivasi languages have influenced which Indian languages?</div>",
+      "options": [
+        "A):   English and French",
+        "B):   Bengali and Oriya",
+        "C):   Latin and Greek",
+        "D):   Arabic and Persian"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Adivasi languages have deeply influenced Bengali and Oriya.</div>"
+    },
+    {
+      "id": "c8-civ-7-mcq-19",
+      "question": "<div style='text-align: justify;'>Economic marginalisation and social marginalisation are:</div>",
+      "options": [
+        "A):   not connected",
+        "B):   found only in cities",
+        "C):   linked, each increasing the other",
+        "D):   found only in villages"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Social discrimination causes poverty, and poverty lowers social status further.</div>"
+    },
+    {
+      "id": "c8-civ-7-mcq-20",
+      "question": "<div style='text-align: justify;'>Why are Adivasis losing their forests and lands?</div>",
+      "options": [
+        "A):   They sell land to buy luxuries",
+        "B):   Forests are growing too fast",
+        "C):   They have moved abroad",
+        "D):   Forests are cut for mining, timber and dams"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Mining, timber and dams have taken away Adivasi forests and lands.</div>"
     }
   ],
   "summary": []
