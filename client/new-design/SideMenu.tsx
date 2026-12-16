@@ -107,6 +107,7 @@ const Ctx = createContext<{ open: () => void }>({ open: () => {} });
 export const useSideMenu = () => useContext(Ctx);
 
 export function SideMenuProvider({ children }: { children: ReactNode }) {
+  const pal = usePalette();
   const [visible, setVisible] = useState(false);
   const [share, setShare] = useState(false);
   const [offline, setOffline] = useState(false);
@@ -141,7 +142,12 @@ export function SideMenuProvider({ children }: { children: ReactNode }) {
           setContact(true);
         }}
       />
-      <ShareModal visible={share} onClose={() => setShare(false)} />
+      {/* keyed by theme, so the shared card picks up the light or dark colours */}
+      <ShareModal
+        key={pal.mode}
+        visible={share}
+        onClose={() => setShare(false)}
+      />
       <Popup
         visible={offline}
         onClose={() => setOffline(false)}

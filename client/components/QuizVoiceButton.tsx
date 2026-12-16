@@ -8,6 +8,8 @@ import Feather from "@expo/vector-icons/Feather";
 
 import { lightImpact } from "@/utils/haptics";
 import { setQuizVoice, useQuizVoice } from "@/utils/quiz-voice";
+// NEW DESIGN trial: readable in its light theme
+import { ndStyles, ndText } from "@/new-design/lightStyles";
 
 export const VOICE_ON = "#00E5FF";
 
@@ -37,13 +39,13 @@ export const QuizVoiceButton = memo(function QuizVoiceButton({
       <Feather
         name={on ? "volume-2" : "volume-x"}
         size={18}
-        color={on ? "#0B1220" : "#FFFFFF"}
+        color={on ? "#0B1220" : ndText("#FFFFFF")}
       />
     </Pressable>
   );
 });
 
-const styles = StyleSheet.create({
+const darkStyles = StyleSheet.create({
   btn: {
     width: 36,
     height: 36,
@@ -58,3 +60,4 @@ const styles = StyleSheet.create({
     borderColor: "rgba(255,255,255,0.35)",
   },
 });
+const styles = ndStyles(darkStyles);

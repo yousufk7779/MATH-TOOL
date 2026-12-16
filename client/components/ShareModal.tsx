@@ -14,6 +14,10 @@ import Feather from "@expo/vector-icons/Feather";
 
 import { ThemedText } from "@/components/ThemedText";
 import { JiguuColors, Spacing, BorderRadius } from "@/constants/theme";
+// NEW DESIGN trial: a light card in its light theme
+import { ndStyles, ndText } from "@/new-design/lightStyles";
+import { designStore } from "@/new-design/prefs";
+import { ACCENT as ND_ACCENT } from "@/new-design/theme";
 
 // Only shows the QR on screen: no saving to the gallery, so no photo/storage
 // permission is needed (an earlier "Save QR" option was rejected by Play Store).
@@ -71,7 +75,11 @@ export const ShareModal: React.FC<ShareModalProps> = ({ visible, onClose }) => {
           <Pressable style={styles.scrollContent} onPress={onClose}>
             <Pressable onPress={() => {}}>
               <LinearGradient
-                colors={JiguuColors.primaryGradient as any}
+                colors={
+                  (designStore.get() === "new"
+                    ? ND_ACCENT
+                    : JiguuColors.primaryGradient) as any
+                }
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 1 }}
                 style={styles.frame}
@@ -86,7 +94,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({ visible, onClose }) => {
                     <Feather
                       name="x"
                       size={20}
-                      color={JiguuColors.textSecondary}
+                      color={ndText(JiguuColors.textSecondary)}
                     />
                   </Pressable>
 
@@ -113,7 +121,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({ visible, onClose }) => {
                         <Feather
                           name="arrow-left"
                           size={16}
-                          color={JiguuColors.textPrimary}
+                          color={ndText(JiguuColors.textPrimary)}
                         />
                         <ThemedText style={styles.secondaryText}>
                           Back
@@ -177,7 +185,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({ visible, onClose }) => {
   );
 };
 
-const styles = StyleSheet.create({
+const darkStyles = StyleSheet.create({
   overlay: {
     flex: 1,
     backgroundColor: "rgba(0,0,0,0.7)",
@@ -268,3 +276,4 @@ const styles = StyleSheet.create({
     color: JiguuColors.textPrimary,
   },
 });
+const styles = ndStyles(darkStyles, ["buttonText"]);

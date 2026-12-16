@@ -13,11 +13,12 @@ import Feather from "@expo/vector-icons/Feather";
 import { LinearGradient } from "expo-linear-gradient";
 
 import { ScreenWrapper } from "@/components/ScreenWrapper";
-// NEW DESIGN trial: light theme for everything but the question screen (white HTML text there)
+// NEW DESIGN trial: light theme (light styles, inline colours through ndText / ndBg)
 import {
-  NdLightContext,
-  lightStylesOf,
   isNdLight,
+  lightStylesOf,
+  ndBg,
+  ndText,
 } from "@/new-design/lightStyles";
 import { ThemedText } from "@/components/ThemedText";
 import {
@@ -42,7 +43,7 @@ import {
 import { SUBJECT_THEME, baseClass, isSeniorClass, quizSubjectsFor } from "@/utils/quizSubjects";
 // NEW DESIGN trial: main buttons in JiGUU pink, no purple
 import { useInNewDesign } from "@/new-design/frameContext";
-import { ACCENT as ND_ACCENT, READING_BG } from "@/new-design/theme";
+import { ACCENT as ND_ACCENT } from "@/new-design/theme";
 import { stripOptionLabels } from "@/utils/option-labels";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 import { generateChapterQuiz, hasChapterQuiz } from "@/utils/languageQuiz";
@@ -150,8 +151,8 @@ export default function QuizScreen() {
   }, []);
 
   const [viewState, setViewState] = useState<QuizState>("menu");
-  const styles =
-    ndLight && viewState !== "active" ? quizLightStyles() : darkStyles;
+  // NEW DESIGN trial: in its light theme every part of the quiz is light, the question screen too
+  const styles = ndLight ? quizLightStyles() : darkStyles;
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [score, setScore] = useState(0);
@@ -628,7 +629,11 @@ export default function QuizScreen() {
               <ThemedText style={styles.chipText}>⭐ {num(score)}</ThemedText>
             </View>
             <Pressable onPress={handleQuitQuiz} style={styles.quitButton} hitSlop={8}>
-              <Feather name="x-circle" size={24} color={JiguuColors.textSecondary} />
+              <Feather
+                name="x-circle"
+                size={24}
+                color={ndText(JiguuColors.textSecondary)}
+              />
             </Pressable>
           </View>
         </View>
@@ -643,7 +648,7 @@ export default function QuizScreen() {
                 : QUIZ_RED
               : i === currentQuestionIndex
                 ? theme.colors[0]
-                : "rgba(255,255,255,0.12)";
+                : ndBg("rgba(255,255,255,0.12)");
             return <View key={i} style={[styles.progressSeg, { backgroundColor: bg }]} />;
           })}
         </View>
@@ -724,8 +729,8 @@ export default function QuizScreen() {
                         <ParsedText
                           style={styles.optionText}
                           tagsStyles={{
-                            div: { margin: 0, padding: 0, color: JiguuColors.textPrimary },
-                            span: { margin: 0, padding: 0, color: JiguuColors.textPrimary },
+                            div: { margin: 0, padding: 0, color: ndText(JiguuColors.textPrimary) },
+                            span: { margin: 0, padding: 0, color: ndText(JiguuColors.textPrimary) },
                           }}
                         >
                           {caretToSup(opts[index])}
@@ -746,12 +751,12 @@ export default function QuizScreen() {
               <View style={[styles.feedbackCard, land && styles.feedbackLand, lastAnswerCorrect ? styles.feedbackGood : styles.feedbackBad]}>
                 {feedbackHtml ? (
                   <>
-                    <ThemedText style={[styles.feedbackTitle, { color: lastAnswerCorrect ? QUIZ_GREEN : QUIZ_RED }]}>
+                    <ThemedText style={[styles.feedbackTitle, { color: ndText(lastAnswerCorrect ? QUIZ_GREEN : QUIZ_RED) }]}>
                       {verdict}
                     </ThemedText>
                     <ParsedText
                       style={styles.feedbackText}
-                      tagsStyles={{ body: { fontSize: 14, lineHeight: 20, color: JiguuColors.textPrimary } }}
+                      tagsStyles={{ body: { fontSize: 14, lineHeight: 20, color: ndText(JiguuColors.textPrimary) } }}
                     >
                       {detail}
                     </ParsedText>
@@ -765,7 +770,7 @@ export default function QuizScreen() {
                     style={[
                       styles.feedbackTitle,
                       isUrdu && styles.urFeedbackTitle,
-                      { color: lastAnswerCorrect ? QUIZ_GREEN : QUIZ_RED },
+                      { color: ndText(lastAnswerCorrect ? QUIZ_GREEN : QUIZ_RED) },
                     ]}
                   >
                     {verdict}
@@ -1052,15 +1057,7 @@ export default function QuizScreen() {
       focusLandscape={viewState === "active"}
     >
       {viewState === "active" ? (
-        ndLight ? (
-          <NdLightContext.Provider value={false}>
-            <View style={{ flex: 1, backgroundColor: READING_BG }}>
-              {renderActiveQuiz()}
-            </View>
-          </NdLightContext.Provider>
-        ) : (
-          renderActiveQuiz()
-        )
+        renderActiveQuiz()
       ) : viewState === "menu" && !direct ? (
         renderMenu()
       ) : (

@@ -23,12 +23,8 @@ import { LinearGradient } from "expo-linear-gradient";
 import Feather from "@expo/vector-icons/Feather";
 
 import { ScreenWrapper } from "@/components/ScreenWrapper";
-// NEW DESIGN trial: light theme for everything but the question screen (white HTML text there)
-import {
-  NdLightContext,
-  lightStylesOf,
-  isNdLight,
-} from "@/new-design/lightStyles";
+// NEW DESIGN trial: light theme (light styles, inline colours through ndText)
+import { isNdLight, lightStylesOf, ndText } from "@/new-design/lightStyles";
 import { ThemedText } from "@/components/ThemedText";
 import { ParsedText } from "@/components/ParsedText";
 import { stripOptionLabels } from "@/utils/option-labels";
@@ -69,7 +65,7 @@ import {
 } from "@/utils/exam-engine";
 // NEW DESIGN trial: its Exam Mode steps pick subject, chapter and time, then open this screen to start
 import { useInNewDesign } from "@/new-design/frameContext";
-import { ACCENT as ND_ACCENT, READING_BG } from "@/new-design/theme";
+import { ACCENT as ND_ACCENT } from "@/new-design/theme";
 
 const EXAM = ["#7C4DFF", "#536DFE"];
 const GREEN = "#4CAF50";
@@ -116,7 +112,8 @@ export default function ExamScreen() {
   // ---- setup ----
   const [phase, setPhase] = useState<Phase>("setup");
   // NEW DESIGN trial: light styles in its light theme, except the question screen
-  const styles = ndLight && phase !== "exam" ? examLightStyles() : darkStyles;
+  // NEW DESIGN trial: in its light theme every part of the exam is light, the question screen too
+  const styles = ndLight ? examLightStyles() : darkStyles;
   const [subject, setSubject] = useState(
     preset?.subject || subjects[0] || "Mathematics",
   );
@@ -528,7 +525,7 @@ export default function ExamScreen() {
           <View
             style={[styles.timer, nd && styles.ndTimer, low && styles.timerLow]}
           >
-            <Feather name="clock" size={16} color={low ? RED : "#FFFFFF"} />
+            <Feather name="clock" size={16} color={low ? RED : ndText("#FFFFFF")} />
             <ThemedText style={[styles.timerText, low && { color: RED }]}>
               {mmss(left)}
             </ThemedText>
@@ -663,8 +660,16 @@ export default function ExamScreen() {
               current === 0 && { opacity: 0.35 },
             ]}
           >
-            <Feather name="arrow-left" size={18} color="#FFFFFF" />
-            <ThemedText style={styles.navText}>Previous</ThemedText>
+            <Feather
+              name="arrow-left"
+              size={18}
+              color={ndLight ? ND_ACCENT[1] : "#FFFFFF"}
+            />
+            <ThemedText
+              style={[styles.navText, ndLight && { color: ND_ACCENT[1] }]}
+            >
+              Previous
+            </ThemedText>
           </Pressable>
           {current < questions.length - 1 ? (
             <Pressable
@@ -921,18 +926,6 @@ export default function ExamScreen() {
       renderSetup()
     );
 
-  // NEW DESIGN trial: the question screen stays dark in the light theme (white question HTML)
-  const renderExamPhase = () =>
-    ndLight ? (
-      <NdLightContext.Provider value={false}>
-        <View style={{ flex: 1, backgroundColor: READING_BG }}>
-          {renderExam()}
-        </View>
-      </NdLightContext.Provider>
-    ) : (
-      renderExam()
-    );
-
   return (
     <ScreenWrapper
       showBackButton
@@ -943,7 +936,7 @@ export default function ExamScreen() {
       {phase === "setup"
         ? renderStart()
         : phase === "exam"
-          ? renderExamPhase()
+          ? renderExam()
           : renderResult()}
     </ScreenWrapper>
   );
@@ -1477,7 +1470,6 @@ function examLightStyles() {
       "chipTextOn",
       "startText",
       "submitSmallText",
-      "badgeText",
       "navText",
     ]);
   return lightCopy;
