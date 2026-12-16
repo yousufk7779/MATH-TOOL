@@ -100,7 +100,7 @@ export const c11Math5: ChapterContent = {
         "D):   Multiplying or dividing both sides by a negative real number"
       ],
       "correctAnswer": "D",
-      "explanation": "Multiplying or dividing both sides of an inequality by a negative quantity inverts the order relation (e.g., if 2 < 5, then −2 > −5)."
+      "explanation": "Multiplying or dividing by a negative number reverses the inequality sign."
     },
     {
       "id": "c11-math-5-mcq-2",
@@ -112,7 +112,7 @@ export const c11Math5: ChapterContent = {
         "D):   {1, 2, 3, 4, 5}"
       ],
       "correctAnswer": "A",
-      "explanation": "30x < 200 ⇒ x < 200/30 = 20/3 ≈ 6.67. Since natural numbers are positive integers {1, 2, 3, ...}, the values are {1, 2, 3, 4, 5, 6}."
+      "explanation": "x < 200/30 ≈ 6.67, so the natural numbers are 1, 2, 3, 4, 5, 6."
     },
     {
       "id": "c11-math-5-mcq-3",
@@ -124,7 +124,7 @@ export const c11Math5: ChapterContent = {
         "D):   {..., −6, −5, −4}"
       ],
       "correctAnswer": "C",
-      "explanation": "Dividing by −4 reverses the inequality: x ≤ 12 / (−4) ⇒ x ≤ −3. As integers, the set is {..., −5, −4, −3}."
+      "explanation": "Dividing by −4 reverses the sign: x ≤ −3, so x ∈ {…, −5, −4, −3}."
     },
     {
       "id": "c11-math-5-mcq-4",
@@ -136,7 +136,7 @@ export const c11Math5: ChapterContent = {
         "D):   x ∈ [0, 2]"
       ],
       "correctAnswer": "B",
-      "explanation": "Multiplying by 15: 9(x − 2) ≤ 25(2 − x) ⇒ 9x − 18 ≤ 50 − 25x ⇒ 34x ≤ 68 ⇒ x ≤ 2. Hence x ∈ (−∞, 2]."
+      "explanation": "Multiplying by 15: 9(x − 2) ≤ 25(2 − x) ⇒ 34x ≤ 68 ⇒ x ≤ 2."
     },
     {
       "id": "c11-math-5-mcq-5",
@@ -148,7 +148,7 @@ export const c11Math5: ChapterContent = {
         "D):   The inequality must be slack (≤ or ≥)"
       ],
       "correctAnswer": "C",
-      "explanation": "A hollow circle shows a strict inequality (< or >). The end point a is not part of the solution set."
+      "explanation": "A hollow circle marks a strict inequality, so the point a is not included."
     },
     {
       "id": "c11-math-5-mcq-6",
@@ -160,7 +160,7 @@ export const c11Math5: ChapterContent = {
         "D):   (−∞, 2)"
       ],
       "correctAnswer": "A",
-      "explanation": "4x − 6x < 7 − 3 ⇒ −2x < 4 ⇒ x > 4/(−2) ⇒ x > −2. Thus x ∈ (−2, ∞)."
+      "explanation": "−2x < 4; dividing by −2 reverses the sign, so x is greater than −2: (−2, ∞)."
     },
     {
       "id": "c11-math-5-mcq-7",
@@ -172,7 +172,7 @@ export const c11Math5: ChapterContent = {
         "D):   A double parallel line"
       ],
       "correctAnswer": "B",
-      "explanation": "For strict inequalities (< or >), the points on the boundary line do not satisfy the condition. So the line is drawn dotted or dashed."
+      "explanation": "Points on the line do not satisfy a strict inequality, so it is drawn dotted."
     },
     {
       "id": "c11-math-5-mcq-8",
@@ -184,7 +184,7 @@ export const c11Math5: ChapterContent = {
         "D):   (0, 0)"
       ],
       "correctAnswer": "D",
-      "explanation": "The origin (0, 0) reduces all variable terms ax + by immediately to 0, making the truth check 0 < c or 0 ≥ c instantaneous."
+      "explanation": "At (0, 0) every term ax + by becomes 0, so the check is quickest."
     },
     {
       "id": "c11-math-5-mcq-9",
@@ -196,7 +196,7 @@ export const c11Math5: ChapterContent = {
         "D):   Any point not lying on the line, such as (1, 0) or (0, 1)"
       ],
       "correctAnswer": "D",
-      "explanation": "Since the boundary line already passes through (0,0), testing (0,0) gives 0 = 0 (on the boundary). Any point off the line, like (1, 0), unambiguously reveals which half-plane satisfies the inequality."
+      "explanation": "The line passes through (0, 0), so test any point off it, such as (1, 0)."
     },
     {
       "id": "c11-math-5-mcq-10",
@@ -208,7 +208,7 @@ export const c11Math5: ChapterContent = {
         "D):   The first quadrant only"
       ],
       "correctAnswer": "C",
-      "explanation": "y = −2 is a horizontal line. Since the inequality is y < −2 (strict), it is represented by a dashed line and shaded strictly below it."
+      "explanation": "y < −2 is strict, so the line y = −2 is dashed and the region below is shaded."
     },
     {
       "id": "c11-math-5-mcq-11",
@@ -220,7 +220,7 @@ export const c11Math5: ChapterContent = {
         "D):   (−11/3, 5]"
       ],
       "correctAnswer": "A",
-      "explanation": "Multiplying by 2: −10 ≤ 5 − 3x ≤ 16 ⇒ subtracting 5: −15 ≤ −3x ≤ 11 ⇒ dividing by −3 (reverses sign): 5 ≥ x ≥ −11/3 ⇔ −11/3 ≤ x ≤ 5. Hence x ∈ [−11/3, 5]."
+      "explanation": "Multiply by 2, subtract 5: −15 ≤ −3x ≤ 11; ÷ (−3) flips signs: −11/3 ≤ x ≤ 5."
     },
     {
       "id": "c11-math-5-mcq-12",
@@ -232,7 +232,7 @@ export const c11Math5: ChapterContent = {
         "D):   (1, 3) and (3, 5)"
       ],
       "correctAnswer": "B",
-      "explanation": "Let the integers be x and x + 2. Both < 10 ⇒ x + 2 < 10 ⇒ x < 8. Sum > 11 ⇒ 2x + 2 > 11 ⇒ x > 4.5. Odd integers in (4.5, 8) are 5 and 7, yielding pairs (5, 7) and (7, 9)."
+      "explanation": "For x and x + 2: 2x + 2 > 11 and x + 2 ≤ 9 give x = 5 or 7: (5, 7), (7, 9)."
     },
     {
       "id": "c11-math-5-mcq-13",
@@ -244,7 +244,7 @@ export const c11Math5: ChapterContent = {
         "D):   88"
       ],
       "correctAnswer": "C",
-      "explanation": "(87 + 92 + 94 + 95 + x) / 5 ≥ 90 ⇒ (368 + x) / 5 ≥ 90 ⇒ 368 + x ≥ 450 ⇒ x ≥ 450 − 368 = 82."
+      "explanation": "(368 + x)/5 ≥ 90 ⇒ x ≥ 450 − 368 = 82."
     },
     {
       "id": "c11-math-5-mcq-14",
@@ -256,7 +256,7 @@ export const c11Math5: ChapterContent = {
         "D):   (−4, 4)"
       ],
       "correctAnswer": "D",
-      "explanation": "By the modulus inequality property, |x| < a ⇔ −a < x < a. Therefore, |x| < 4 implies x ∈ (−4, 4)."
+      "explanation": "|x| < a means −a < x < a, so |x| < 4 gives x ∈ (−4, 4)."
     },
     {
       "id": "c11-math-5-mcq-15",
@@ -268,7 +268,7 @@ export const c11Math5: ChapterContent = {
         "D):   (−5, ∞)"
       ],
       "correctAnswer": "A",
-      "explanation": "5x > −25 ⇒ x > −5; and 5x < 25 ⇒ x < 5. Combining gives −5 < x < 5, i.e., open interval (−5, 5)."
+      "explanation": "5x > −25 gives x > −5 and 5x < 25 gives x < 5, so x ∈ (−5, 5)."
     },
     {
       "id": "c11-math-5-mcq-16",
@@ -280,7 +280,7 @@ export const c11Math5: ChapterContent = {
         "D):   a / c > b / c"
       ],
       "correctAnswer": "D",
-      "explanation": "Dividing an inequality by a strictly negative number inverts the direction: a < b and c < 0 implies a/c > b/c."
+      "explanation": "Dividing by a negative c reverses the sign, so a/c > b/c."
     },
     {
       "id": "c11-math-5-mcq-17",
@@ -292,7 +292,7 @@ export const c11Math5: ChapterContent = {
         "D):   Less than 100 litres"
       ],
       "correctAnswer": "A",
-      "explanation": "Let x litres be added. 15% of (600 + x) < 12% of 600 + 30% of x < 18% of (600 + x). Solving gives 120 < x < 300 litres."
+      "explanation": "Acid: 15% of (600 + x) < 72 + 0.3x < 18% of (600 + x) gives 120 < x < 300."
     },
     {
       "id": "c11-math-5-mcq-18",
@@ -304,7 +304,7 @@ export const c11Math5: ChapterContent = {
         "D):   The whole coordinate plane"
       ],
       "correctAnswer": "B",
-      "explanation": "Both coordinates x and y are greater than or equal to zero only in the first quadrant and along the positive axes."
+      "explanation": "x ≥ 0 and y ≥ 0 hold only in the first quadrant and on its boundary axes."
     },
     {
       "id": "c11-math-5-mcq-19",
@@ -316,7 +316,7 @@ export const c11Math5: ChapterContent = {
         "D):   10 cm"
       ],
       "correctAnswer": "C",
-      "explanation": "Perimeter = x + 3x + (3x − 2) = 7x − 2 ≥ 61 ⇒ 7x ≥ 63 ⇒ x ≥ 9 cm. The minimum length is 9 cm."
+      "explanation": "Perimeter 7x − 2 ≥ 61 ⇒ 7x ≥ 63 ⇒ x ≥ 9, so the shortest side is at least 9 cm."
     },
     {
       "id": "c11-math-5-mcq-20",
@@ -328,7 +328,7 @@ export const c11Math5: ChapterContent = {
         "D):   [−2, 2]"
       ],
       "correctAnswer": "A",
-      "explanation": "RHS = (15x − 10 − 8 + 4x) / 20 = (19x − 18) / 20. Cross multiplying: 20(2x − 1) ≥ 3(19x − 18) ⇒ 40x − 20 ≥ 57x − 54 ⇒ 34 ≥ 17x ⇒ x ≤ 2. Hence (−∞, 2]."
+      "explanation": "Clearing fractions: 40x − 20 ≥ 57x − 54 ⇒ 34 ≥ 17x ⇒ x ≤ 2, so (−∞, 2]."
     },
     {
       "id": "c11-math-5-mcq-21",
@@ -340,7 +340,7 @@ export const c11Math5: ChapterContent = {
         "D):   An empty set with no common points"
       ],
       "correctAnswer": "C",
-      "explanation": "Since the lines have equal slope (−1), they are parallel. The region x + y ≥ 4 is above the lower line and x + y ≤ 6 is below the upper line, forming a closed parallel strip."
+      "explanation": "x + y = 4 and x + y = 6 are parallel, so the region between them is a strip."
     },
     {
       "id": "c11-math-5-mcq-22",
@@ -376,7 +376,7 @@ export const c11Math5: ChapterContent = {
         "D):   (−2, 1)"
       ],
       "correctAnswer": "C",
-      "explanation": "For (2, 0.5): 2(2) + 0.5 = 4.5 ≥ 4 (True); 2 + 0.5 = 2.5 ≤ 3 (True); 2(2) − 3(0.5) = 2.5 ≤ 6 (True). All three constraints hold."
+      "explanation": "(2, 0.5) gives 4.5 ≥ 4, 2.5 ≤ 3 and 2.5 ≤ 6, so it satisfies all three."
     },
     {
       "id": "c11-math-5-mcq-25",
@@ -388,7 +388,7 @@ export const c11Math5: ChapterContent = {
         "D):   x ≤ 8 cm"
       ],
       "correctAnswer": "A",
-      "explanation": "x + (x + 3) + 2x ≤ 91 ⇒ 4x ≤ 88 ⇒ x ≤ 22. Also 2x ≥ (x + 3) + 5 ⇒ x ≥ 8. Combining both yields 8 ≤ x ≤ 22 cm."
+      "explanation": "4x + 3 ≤ 91 gives x ≤ 22 and 2x ≥ x + 8 gives x ≥ 8, so 8 ≤ x ≤ 22."
     }
   ]
 };

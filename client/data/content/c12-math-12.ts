@@ -89,7 +89,7 @@ export const c12Math12: ChapterContent = {
         "D):   Extreme function"
       ],
       "correctAnswer": "B",
-      "explanation": "By definition, the linear function Z = ax + by to be maximised or minimised is known as the objective function."
+      "explanation": "The function Z = ax + by to be optimised is the objective function."
     },
     {
       "id": "c12-m12-mcq-2",
@@ -101,7 +101,7 @@ export const c12Math12: ChapterContent = {
         "D):   Optimal boundary"
       ],
       "correctAnswer": "C",
-      "explanation": "The set of all points that satisfy all the given constraints and non-negativity restrictions is called the feasible region."
+      "explanation": "The region satisfying all constraints, including x, y ≥ 0, is the feasible region."
     },
     {
       "id": "c12-m12-mcq-3",
@@ -113,7 +113,7 @@ export const c12Math12: ChapterContent = {
         "D):   Circular disc"
       ],
       "correctAnswer": "A",
-      "explanation": "The feasible region of a linear programming problem is always a convex polygonal set, meaning the line segment joining any two points in the region lies entirely within the region."
+      "explanation": "The feasible region is convex: the segment joining any two of its points lies in it."
     },
     {
       "id": "c12-m12-mcq-4",
@@ -125,7 +125,7 @@ export const c12Math12: ChapterContent = {
         "D):   Outside the feasible region"
       ],
       "correctAnswer": "C",
-      "explanation": "Theorem 1 states that if an LPP has an optimal solution, it must occur at one of the corner points (vertices) of the feasible region."
+      "explanation": "If an optimal value exists, it occurs at a corner point of the feasible region."
     },
     {
       "id": "c12-m12-mcq-5",
@@ -137,7 +137,7 @@ export const c12Math12: ChapterContent = {
         "D):   Has no optimal value"
       ],
       "correctAnswer": "A",
-      "explanation": "Theorem 2 states that if the feasible region is bounded, the objective function Z is guaranteed to attain both a maximum and a minimum value at corner points."
+      "explanation": "On a bounded feasible region, Z has both a maximum and a minimum at corner points."
     },
     {
       "id": "c12-m12-mcq-6",
@@ -149,7 +149,7 @@ export const c12Math12: ChapterContent = {
         "D):   The second quadrant"
       ],
       "correctAnswer": "B",
-      "explanation": "Since negative quantities of manufactured products or resources cannot exist in the real world, x ≥ 0 and y ≥ 0 restricts the feasible region strictly to the first quadrant."
+      "explanation": "x ≥ 0 and y ≥ 0 limit the region to the first quadrant."
     },
     {
       "id": "c12-m12-mcq-7",
@@ -161,7 +161,7 @@ export const c12Math12: ChapterContent = {
         "D):   Only the midpoint is optimal"
       ],
       "correctAnswer": "C",
-      "explanation": "When two distinct corner points yield identical optimal values of Z, every point on the line segment connecting them also yields the same optimal value (infinitely many optimal solutions)."
+      "explanation": "If two corners give the same optimum, every point of the segment joining them does too."
     },
     {
       "id": "c12-m12-mcq-8",
@@ -173,7 +173,7 @@ export const c12Math12: ChapterContent = {
         "D):   Infinitely many bounded regions"
       ],
       "correctAnswer": "C",
-      "explanation": "x − y ≤ −1 means y − x ≥ 1, while −x + y ≤ 0 means y − x ≤ 0. These two disjoint parallel half-planes share no points in common, resulting in no feasible region."
+      "explanation": "x − y ≤ −1 means y − x ≥ 1, but −x + y ≤ 0 means y − x ≤ 0: no common point."
     },
     {
       "id": "c12-m12-mcq-9",
@@ -197,7 +197,7 @@ export const c12Math12: ChapterContent = {
         "D):   Passes through the origin"
       ],
       "correctAnswer": "C",
-      "explanation": "For an unbounded region, m is the minimum value if and only if the open half-plane ax + by < m has no points in common with the feasible region."
+      "explanation": "m is the minimum only if ax + by < m has no point in common with the region."
     },
     {
       "id": "c12-m12-mcq-11",
@@ -209,7 +209,7 @@ export const c12Math12: ChapterContent = {
         "D):   30"
       ],
       "correctAnswer": "A",
-      "explanation": "Z(0, 2) = 12; Z(3, 0) = 12; Z(6, 0) = 24; Z(6, 8) = 72; Z(0, 5) = 30. The minimum value is 12 (occurring at (0, 2) and (3, 0))."
+      "explanation": "Z = 12 at (0, 2) and (3, 0), the smallest corner value (others 24, 72, 30)."
     },
     {
       "id": "c12-m12-mcq-12",
@@ -221,7 +221,7 @@ export const c12Math12: ChapterContent = {
         "D):   16"
       ],
       "correctAnswer": "C",
-      "explanation": "Corner points are (0, 0) → 0, (4, 0) → −12, (2, 3) → 6, (0, 4) → 16. Minimum is −12 at (4, 0)."
+      "explanation": "Corner values 0, −12, 6, 16; the minimum is −12 at (4, 0)."
     },
     {
       "id": "c12-m12-mcq-13",
@@ -233,7 +233,7 @@ export const c12Math12: ChapterContent = {
         "D):   7250"
       ],
       "correctAnswer": "B",
-      "explanation": "Z(0, 0) = 0; Z(20, 0) = 5000; Z(10, 50) = 2500 + 3750 = 6250; Z(0, 60) = 4500. Maximum is 6250 at (10, 50)."
+      "explanation": "Corner values 0, 5000, 6250, 4500; the maximum is 6250 at (10, 50)."
     },
     {
       "id": "c12-m12-mcq-14",
@@ -257,7 +257,7 @@ export const c12Math12: ChapterContent = {
         "D):   21"
       ],
       "correctAnswer": "B",
-      "explanation": "Intersection of x + 2y = 10 and 3x + y = 15 is (4, 3). Z(4, 3) = 3(4) + 2(3) = 18. Corner points (0, 0) → 0, (5, 0) → 15, (0, 5) → 10. Maximum is 18."
+      "explanation": "Corners give 0, 15, 10 and Z(4, 3) = 12 + 6 = 18, the maximum."
     },
     {
       "id": "c12-m12-mcq-16",
@@ -269,7 +269,7 @@ export const c12Math12: ChapterContent = {
         "D):   6"
       ],
       "correctAnswer": "A",
-      "explanation": "Corner points of unbounded region are (3, 0) → 9, (3/2, 1/2) → 7, (0, 2) → 10. Half-plane 3x + 5y < 7 has no common points with region. Minimum is 7."
+      "explanation": "Corners give 9, 7, 10, and 3x + 5y < 7 misses the region, so the minimum is 7."
     },
     {
       "id": "c12-m12-mcq-17",
@@ -281,7 +281,7 @@ export const c12Math12: ChapterContent = {
         "D):   1200"
       ],
       "correctAnswer": "C",
-      "explanation": "Z(60, 0) = 300; Z(120, 0) = 600; Z(60, 30) = 600; Z(40, 20) = 400. Maximum is 600, occurring along the entire line segment connecting (120, 0) and (60, 30)."
+      "explanation": "Z = 600 at (120, 0) and (60, 30), more than 300 and 400, so the maximum is 600."
     },
     {
       "id": "c12-m12-mcq-18",
@@ -293,7 +293,7 @@ export const c12Math12: ChapterContent = {
         "D):   x + y = 200, x = 20, y = 4x"
       ],
       "correctAnswer": "A",
-      "explanation": "Capacity gives x + y ≤ 200; executive reserve gives x ≥ 20; economy preference gives y ≥ 4x; along with x, y ≥ 0."
+      "explanation": "x + y ≤ 200, at least 20 executive (x ≥ 20), economy at least 4 times (y ≥ 4x)."
     },
     {
       "id": "c12-m12-mcq-19",
@@ -305,7 +305,7 @@ export const c12Math12: ChapterContent = {
         "D):   Z has no maximum value"
       ],
       "correctAnswer": "D",
-      "explanation": "The region is unbounded. Corner points give candidate max 1 at (3, 2). But the open half-plane −x + 2y > 1 shares points with the feasible region (e.g. (3, 3) gives 3 > 1), so Z has no maximum value."
+      "explanation": "Candidate 1 at (3, 2), but −x + 2y > 1 meets the region at (3, 3): no maximum."
     },
     {
       "id": "c12-m12-mcq-20",
@@ -317,7 +317,7 @@ export const c12Math12: ChapterContent = {
         "D):   Rs 8,75,000"
       ],
       "correctAnswer": "B",
-      "explanation": "Optimal stock is 200 desktop and 50 portable units: Z = 4500(200) + 5000(50) = 9,00,000 + 2,50,000 = Rs 11,50,000."
+      "explanation": "Best stock is 200 desktops and 50 portables: 4500(200) + 5000(50) = Rs 11,50,000."
     },
     {
       "id": "c12-m12-mcq-21",
@@ -329,7 +329,7 @@ export const c12Math12: ChapterContent = {
         "D):   Rs 200"
       ],
       "correctAnswer": "A",
-      "explanation": "Corner point (24, 4/3) gives Z = 4(24) + 6(4/3) = 96 + 8 = Rs 104. The half-plane 4x + 6y < 104 has no points in common with the feasible region."
+      "explanation": "Corner (24, 4/3) gives 96 + 8 = Rs 104, and 4x + 6y < 104 misses the region."
     },
     {
       "id": "c12-m12-mcq-22",
@@ -341,7 +341,7 @@ export const c12Math12: ChapterContent = {
         "D):   At (0, 200)"
       ],
       "correctAnswer": "D",
-      "explanation": "At (0, 200), Z = 0 + 2(200) = 400, which is the unique maximum value of Z on the feasible region."
+      "explanation": "Corner values are 100, 100, 250 and 400; the maximum 400 is at (0, 200)."
     },
     {
       "id": "c12-m12-mcq-23",
@@ -353,7 +353,7 @@ export const c12Math12: ChapterContent = {
         "D):   40"
       ],
       "correctAnswer": "B",
-      "explanation": "Constraints: 2x + y ≤ 50 and x + 2y ≤ 40. Intersection is (20, 10). Maximum cakes Z = 20 + 10 = 30."
+      "explanation": "2x + y ≤ 50 and x + 2y ≤ 40 meet at (20, 10), giving 20 + 10 = 30 cakes."
     },
     {
       "id": "c12-m12-mcq-24",
@@ -365,7 +365,7 @@ export const c12Math12: ChapterContent = {
         "D):   Rs 800"
       ],
       "correctAnswer": "B",
-      "explanation": "Intersection point (100, 80) gives Z = 6(100) + 5(80) = 600 + 400 = Rs 1000. Half-plane 6x + 5y < 1000 has no common points with region."
+      "explanation": "Corner (100, 80) gives 600 + 400 = Rs 1000, and 6x + 5y < 1000 misses the region."
     },
     {
       "id": "c12-m12-mcq-25",
@@ -377,7 +377,7 @@ export const c12Math12: ChapterContent = {
         "D):   An empty set"
       ],
       "correctAnswer": "A",
-      "explanation": "From x − y ≥ 1, x ≥ 1 + y. Putting this in x + y ≤ 1 gives 1 + 2y ≤ 1 ⇒ y ≤ 0. With y ≥ 0, y = 0. Then x ≤ 1 and x ≥ 1 ⇒ x = 1. The region reduces to the single point (1, 0)."
+      "explanation": "x ≥ 1 + y and x + y ≤ 1 force y = 0 and x = 1: only the point (1, 0)."
     }
   ]
 };

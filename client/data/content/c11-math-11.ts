@@ -89,7 +89,7 @@ export const c11Math11: ChapterContent = {
         "D):   12"
       ],
       "correctAnswer": "B",
-      "explanation": "Three mutually perpendicular coordinate planes (XY, YZ, ZX) divide the entire 3D space into exactly eight distinct octants."
+      "explanation": "The three coordinate planes divide space into 8 octants."
     },
     {
       "id": "c11-math-11-mcq-2",
@@ -101,7 +101,7 @@ export const c11Math11: ChapterContent = {
         "D):   (x, y, 0)"
       ],
       "correctAnswer": "A",
-      "explanation": "On the x-axis, both the y-coordinate and z-coordinate are identically zero, so any point has the coordinates (x, 0, 0)."
+      "explanation": "On the x-axis, y = 0 and z = 0, so a point is (x, 0, 0)."
     },
     {
       "id": "c11-math-11-mcq-3",
@@ -113,7 +113,7 @@ export const c11Math11: ChapterContent = {
         "D):   x + y = 0"
       ],
       "correctAnswer": "C",
-      "explanation": "Every point in the XY-plane has its perpendicular height along the z-axis equal to zero, so the equation is z = 0."
+      "explanation": "Every point of the XY-plane has z = 0, so its equation is z = 0."
     },
     {
       "id": "c11-math-11-mcq-4",
@@ -125,7 +125,7 @@ export const c11Math11: ChapterContent = {
         "D):   Octant VI"
       ],
       "correctAnswer": "B",
-      "explanation": "For (−4, 2, 5), x < 0, y > 0, and z > 0. The sign pattern (−, +, +) corresponds to Octant II."
+      "explanation": "x is negative while y and z are positive: signs (−, +, +) give Octant II."
     },
     {
       "id": "c11-math-11-mcq-5",
@@ -137,7 +137,7 @@ export const c11Math11: ChapterContent = {
         "D):   Octant VIII"
       ],
       "correctAnswer": "D",
-      "explanation": "For (4, −2, −5), x > 0, y < 0, and z < 0. The sign pattern (+, −, −) belongs to Octant VIII."
+      "explanation": "The signs (+, −, −) of (4, −2, −5) belong to Octant VIII."
     },
     {
       "id": "c11-math-11-mcq-6",
@@ -149,7 +149,7 @@ export const c11Math11: ChapterContent = {
         "D):   x² + y² + z²"
       ],
       "correctAnswer": "A",
-      "explanation": "By the 3D distance formula from the origin, OP = √((x − 0)² + (y − 0)² + (z − 0)²) = √(x² + y² + z²)."
+      "explanation": "Distance formula from (0, 0, 0): OP = √(x² + y² + z²)."
     },
     {
       "id": "c11-math-11-mcq-7",
@@ -161,7 +161,7 @@ export const c11Math11: ChapterContent = {
         "D):   ((x₁ + x₂)/3, (y₁ + y₂)/3, (z₁ + z₂)/3)"
       ],
       "correctAnswer": "B",
-      "explanation": "The midpoint formula averages each coordinate pair: ((x₁ + x₂)/2, (y₁ + y₂)/2, (z₁ + z₂)/2)."
+      "explanation": "The midpoint is the average of each pair of coordinates."
     },
     {
       "id": "c11-math-11-mcq-8",
@@ -173,7 +173,7 @@ export const c11Math11: ChapterContent = {
         "D):   5"
       ],
       "correctAnswer": "D",
-      "explanation": "The perpendicular distance of any point (x, y, z) from the XY-plane is given by |z|. Here, |z| = |5| = 5."
+      "explanation": "The distance from the XY-plane is |z| = 5."
     },
     {
       "id": "c11-math-11-mcq-9",
@@ -185,7 +185,7 @@ export const c11Math11: ChapterContent = {
         "D):   √(3² + 4²)"
       ],
       "correctAnswer": "D",
-      "explanation": "The foot of the perpendicular on the x-axis is (2, 0, 0). The distance is √((2−2)² + (3−0)² + (4−0)²) = √(3² + 4²) = √25 = 5."
+      "explanation": "The foot on the x-axis is (2, 0, 0), so the distance is √(3² + 4²) = 5."
     },
     {
       "id": "c11-math-11-mcq-10",
@@ -197,7 +197,7 @@ export const c11Math11: ChapterContent = {
         "D):   ((x₁+x₂)/3, (y₁+y₂)/3, (z₁+z₂)/3)"
       ],
       "correctAnswer": "C",
-      "explanation": "The centroid of a triangle in 3D is the arithmetic mean of the coordinates of its three vertices: ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3, (z₁+z₂+z₃)/3)."
+      "explanation": "The centroid is the average of the coordinates of the three vertices."
     },
     {
       "id": "c11-math-11-mcq-11",
@@ -221,7 +221,7 @@ export const c11Math11: ChapterContent = {
         "D):   √41"
       ],
       "correctAnswer": "C",
-      "explanation": "d = √((2 − (−3))² + (4 − 7)² + (−1 − 2)²) = √(5² + (−3)² + (−3)²) = √(25 + 9 + 9) = √43 units."
+      "explanation": "d = √(5² + (−3)² + (−3)²) = √(25 + 9 + 9) = √43."
     },
     {
       "id": "c11-math-11-mcq-13",
@@ -233,7 +233,7 @@ export const c11Math11: ChapterContent = {
         "D):   3 : 1"
       ],
       "correctAnswer": "B",
-      "explanation": "Using (9k + 3)/(k + 1) = 5 ⇒ 9k + 3 = 5k + 5 ⇒ 4k = 2 ⇒ k = 1/2. Thus Q divides PR in the ratio 1 : 2 internally."
+      "explanation": "(9k + 3)/(k + 1) = 5 gives k = 1/2, so the ratio is 1 : 2."
     },
     {
       "id": "c11-math-11-mcq-14",
@@ -245,7 +245,7 @@ export const c11Math11: ChapterContent = {
         "D):   2 : 3"
       ],
       "correctAnswer": "D",
-      "explanation": "On the YZ-plane, x = 0. Using section formula: (3k − 2)/(k + 1) = 0 ⇒ 3k = 2 ⇒ k = 2/3. The ratio is 2 : 3."
+      "explanation": "On the YZ-plane x = 0: (3k − 2)/(k + 1) = 0 gives k = 2/3, ratio 2 : 3."
     },
     {
       "id": "c11-math-11-mcq-15",
@@ -281,7 +281,7 @@ export const c11Math11: ChapterContent = {
         "D):   Collinear points"
       ],
       "correctAnswer": "A",
-      "explanation": "Distance calculations give AB = √18, BC = √18, and CA = √36 = 6. Since AB = BC ≠ CA, it is an isosceles triangle."
+      "explanation": "AB = BC = √18 and CA = 6, so two sides are equal: isosceles."
     },
     {
       "id": "c11-math-11-mcq-18",
@@ -293,7 +293,7 @@ export const c11Math11: ChapterContent = {
         "D):   x + y + z = 0"
       ],
       "correctAnswer": "C",
-      "explanation": "PA² = PB² ⇒ (x − 1)² + (z − 3)² = (x − 3)² + (z + 1)² ⇒ −2x − 6z = −6x + 2z ⇒ 4x − 8z = 0 ⇒ x − 2z = 0."
+      "explanation": "PA² = PB² simplifies to 4x − 8z = 0, that is x − 2z = 0."
     },
     {
       "id": "c11-math-11-mcq-19",
@@ -305,7 +305,7 @@ export const c11Math11: ChapterContent = {
         "D):   (3, 2, 0)"
       ],
       "correctAnswer": "B",
-      "explanation": "Midpoint of AC = (1, 0, 2). Midpoint of BD = ((1 + x)/2, (2 + y)/2, (−4 + z)/2). Equating gives x = 1, y = −2, z = 8. Hence D(1, −2, 8)."
+      "explanation": "Diagonals bisect: midpoint of AC = (1, 0, 2) = midpoint of BD, so D = (1, −2, 8)."
     },
     {
       "id": "c11-math-11-mcq-20",
@@ -317,7 +317,7 @@ export const c11Math11: ChapterContent = {
         "D):   √34, √34, 7"
       ],
       "correctAnswer": "C",
-      "explanation": "Midpoints are D(3, 2, 0), E(3, 0, 3), F(0, 2, 3). Medians: AD = √(9 + 4 + 36) = 7, BE = √(9 + 16 + 9) = √34, CF = √(36 + 4 + 9) = 7."
+      "explanation": "Medians: AD = √(9 + 4 + 36) = 7, BE = √(9 + 16 + 9) = √34, CF = 7."
     },
     {
       "id": "c11-math-11-mcq-21",
@@ -329,7 +329,7 @@ export const c11Math11: ChapterContent = {
         "D):   (0, 2, 0) and (0, −6, 0)"
       ],
       "correctAnswer": "D",
-      "explanation": "Let A(0, y, 0). 3² + (y + 2)² + 5² = 50 ⇒ (y + 2)² = 16 ⇒ y + 2 = ±4 ⇒ y = 2 or y = −6. Points: (0, 2, 0) and (0, −6, 0)."
+      "explanation": "9 + (y + 2)² + 25 = 50 gives y + 2 = ±4, so y = 2 or y = −6."
     },
     {
       "id": "c11-math-11-mcq-22",
@@ -341,7 +341,7 @@ export const c11Math11: ChapterContent = {
         "D):   (4, 0, 5)"
       ],
       "correctAnswer": "C",
-      "explanation": "Using (8k + 2)/(k + 1) = 4 ⇒ 4k = 2 ⇒ k = 1/2. Then y = −3/(3/2) = −2, z = 9/(3/2) = 6. Point is (4, −2, 6)."
+      "explanation": "(8k + 2)/(k + 1) = 4 gives k = 1/2, so y = −2 and z = 6: R(4, −2, 6)."
     },
     {
       "id": "c11-math-11-mcq-23",
@@ -353,7 +353,7 @@ export const c11Math11: ChapterContent = {
         "D):   A hyperboloid: 9x² − 25y² − 25z² = 225"
       ],
       "correctAnswer": "A",
-      "explanation": "PA + PB = 10 represents an ellipsoid of revolution. Simplification gives 9x² + 25y² + 25z² − 225 = 0."
+      "explanation": "PA + PB = 10 simplifies to 9x² + 25y² + 25z² = 225, an ellipsoid."
     },
     {
       "id": "c11-math-11-mcq-24",
@@ -377,7 +377,7 @@ export const c11Math11: ChapterContent = {
         "D):   x² + y² + z² = k² − 109"
       ],
       "correctAnswer": "A",
-      "explanation": "Expanding (x − 3)² + (y − 4)² + (z − 5)² + (x + 1)² + (y − 3)² + (z + 7)² = k² yields 2x² + 2y² + 2z² − 4x − 14y + 4z + 109 = k²."
+      "explanation": "Expanding PA² + PB² = k² gives 2x² + 2y² + 2z² − 4x − 14y + 4z + 109 = k²."
     }
   ]
 };

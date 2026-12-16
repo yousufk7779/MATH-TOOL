@@ -169,7 +169,7 @@ export const c12Math7: ChapterContent = {
         "D):   log |cos x| + C"
       ],
       "correctAnswer": "C",
-      "explanation": "∫ tan x dx = ∫ (sin x / cos x) dx = −log |cos x| + C = log |1/cos x| + C = log |sec x| + C."
+      "explanation": "∫ tan x dx = −log |cos x| + C = log |sec x| + C."
     },
     {
       "id": "c12-math-7-mcq-4",
@@ -205,7 +205,7 @@ export const c12Math7: ChapterContent = {
         "D):   eˣ + C"
       ],
       "correctAnswer": "B",
-      "explanation": "By definition of logarithm derivative d/dx (log |x|) = 1/x, the antiderivative is log |x| + C."
+      "explanation": "d/dx(log |x|) = 1/x, so ∫ (1/x) dx = log |x| + C."
     },
     {
       "id": "c12-math-7-mcq-7",
@@ -277,7 +277,7 @@ export const c12Math7: ChapterContent = {
         "D):   eˣ (cos x − sin x) + C"
       ],
       "correctAnswer": "C",
-      "explanation": "Here f(x) = sin x and f′(x) = cos x. Using ∫ eˣ [f(x) + f′(x)] dx = eˣ f(x) + C, the integral is eˣ sin x + C."
+      "explanation": "∫ eˣ[f(x) + f′(x)] dx = eˣ f(x) + C with f = sin x gives eˣ sin x + C."
     },
     {
       "id": "c12-math-7-mcq-13",
@@ -313,7 +313,7 @@ export const c12Math7: ChapterContent = {
         "D):   log |sec x + tan x| + C"
       ],
       "correctAnswer": "B",
-      "explanation": "Put tan x = t ⇒ sec² x dx = dt. Then ∫ dt/√(t² + 2²) = log |t + √(t² + 4)| + C = log |tan x + √(tan² x + 4)| + C."
+      "explanation": "Put t = tan x: ∫ dt/√(t² + 4) = log |t + √(t² + 4)| + C."
     },
     {
       "id": "c12-math-7-mcq-16",
@@ -325,7 +325,7 @@ export const c12Math7: ChapterContent = {
         "D):   eˣ − x + C"
       ],
       "correctAnswer": "A",
-      "explanation": "Integrating by parts with u = x, v' = eˣ: ∫ x eˣ dx = x eˣ − ∫ eˣ dx = x eˣ − eˣ + C = eˣ(x − 1) + C."
+      "explanation": "By parts: x eˣ − ∫ eˣ dx = x eˣ − eˣ + C = eˣ(x − 1) + C."
     },
     {
       "id": "c12-math-7-mcq-17",
@@ -337,7 +337,7 @@ export const c12Math7: ChapterContent = {
         "D):   (1/4) tan⁻¹(x/4) + C"
       ],
       "correctAnswer": "B",
-      "explanation": "Using ∫ dx/(x² − a²) = (1/(2a)) log |(x − a)/(x + a)| + C with a = 4, we get (1/8) log |(x − 4)/(x + 4)| + C."
+      "explanation": "∫ dx/(x² − a²) = (1/2a) log |(x − a)/(x + a)| + C with a = 4."
     },
     {
       "id": "c12-math-7-mcq-18",
@@ -361,7 +361,7 @@ export const c12Math7: ChapterContent = {
         "D):   1"
       ],
       "correctAnswer": "B",
-      "explanation": "Using ∫ [0 to a] f(x) dx = ∫ [0 to a] f(a − x) dx and adding, 2I = ∫ [0 to π/2] 1 dx = π/2 ⇒ I = π/4."
+      "explanation": "Replacing x by π/2 − x and adding gives 2I = π/2, so I = π/4."
     },
     {
       "id": "c12-math-7-mcq-20",
@@ -373,7 +373,7 @@ export const c12Math7: ChapterContent = {
         "D):   −π/2 log 2"
       ],
       "correctAnswer": "C",
-      "explanation": "Using ∫ [0 to a] f(x) dx = ∫ [0 to a] f(a − x) dx: I = ∫ [0 to π/2] log(cot x) dx = −∫ [0 to π/2] log(tan x) dx = −I ⇒ 2I = 0 ⇒ I = 0."
+      "explanation": "x → π/2 − x turns log tan x into log cot x = −log tan x, so I = −I = 0."
     },
     {
       "id": "c12-math-7-mcq-21",
@@ -385,7 +385,7 @@ export const c12Math7: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "A",
-      "explanation": "Let I be the integral. Replacing x by π/2 − x and adding, 2I = ∫ [0 to π/2] log((sin 2x)/2) dx = I − (π/2) log 2 ⇒ I = −(π/2) log 2."
+      "explanation": "x → π/2 − x and adding: 2I = I − (π/2) log 2, so I = −(π/2) log 2."
     },
     {
       "id": "c12-math-7-mcq-22",
@@ -397,7 +397,7 @@ export const c12Math7: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "B",
-      "explanation": "Using ∫ [a to b] g(x) dx = ∫ [a to b] g(a + b − x) dx, adding gives 2I = (a + b) ∫ [a to b] f(x) dx ⇒ I = ((a + b)/2) ∫ [a to b] f(x) dx."
+      "explanation": "Adding I to its (a + b − x) form gives 2I = (a + b) ∫ [a to b] f(x) dx."
     },
     {
       "id": "c12-math-7-mcq-23",
@@ -409,7 +409,7 @@ export const c12Math7: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "D",
-      "explanation": "tan⁻¹((2x − 1)/(1 + x(1 − x))) = tan⁻¹ x − tan⁻¹(1 − x). Also ∫ [0 to 1] tan⁻¹(1 − x) dx = ∫ [0 to 1] tan⁻¹ x dx. So the two terms cancel and the value is 0."
+      "explanation": "The integrand is tan⁻¹ x − tan⁻¹(1 − x), whose integrals on [0, 1] are equal: 0."
     },
     {
       "id": "c12-math-7-mcq-24",
@@ -421,7 +421,7 @@ export const c12Math7: ChapterContent = {
         "D):   sin x + x cos x"
       ],
       "correctAnswer": "C",
-      "explanation": "By the first fundamental theorem, d/dx ∫ [0 to x] g(t) dt = g(x). Here g(t) = t sin t, so f′(x) = x sin x."
+      "explanation": "By the fundamental theorem, f′(x) is the integrand at t = x: x sin x."
     },
     {
       "id": "c12-math-7-mcq-25",
@@ -433,7 +433,7 @@ export const c12Math7: ChapterContent = {
         "D):   7/2"
       ],
       "correctAnswer": "A",
-      "explanation": "Split at x = 2: ∫ [1 to 2] −(x − 2) dx + ∫ [2 to 4] (x − 2) dx = [−(x²/2 − 2x)] [1 to 2] + [x²/2 − 2x] [2 to 4] = 1/2 + 2 = 5/2."
+      "explanation": "∫ [1 to 2] (2 − x) dx + ∫ [2 to 4] (x − 2) dx = 1/2 + 2 = 5/2."
     }
   ]
 };

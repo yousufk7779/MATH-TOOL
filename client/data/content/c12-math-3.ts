@@ -95,7 +95,7 @@ export const c12Math3: ChapterContent = {
         "D):   12"
       ],
       "correctAnswer": "B",
-      "explanation": "Factor pairs of 18 are (1,18), (2,9), (3,6), (6,3), (9,2), and (18,1). Thus, there are 6 possible orders."
+      "explanation": "18 = 1 × 18 = 2 × 9 = 3 × 6, each pair in two orders: 6 orders."
     },
     {
       "id": "c12-math-3-mcq-2",
@@ -107,7 +107,7 @@ export const c12Math3: ChapterContent = {
         "D):   m = 1"
       ],
       "correctAnswer": "C",
-      "explanation": "A matrix in which the number of rows equals the number of columns (m = n) is defined as a square matrix."
+      "explanation": "A square matrix has as many rows as columns: m = n."
     },
     {
       "id": "c12-math-3-mcq-3",
@@ -119,7 +119,7 @@ export const c12Math3: ChapterContent = {
         "D):   512"
       ],
       "correctAnswer": "D",
-      "explanation": "A 3 × 3 matrix has 9 elements. Each position has 2 choices (0 or 1). Total possible matrices = 2⁹ = 512."
+      "explanation": "9 entries, each 0 or 1: 2⁹ = 512 matrices."
     },
     {
       "id": "c12-math-3-mcq-4",
@@ -131,7 +131,7 @@ export const c12Math3: ChapterContent = {
         "D):   Any real number"
       ],
       "correctAnswer": "A",
-      "explanation": "For a skew-symmetric matrix, aᵢⱼ = −aⱼᵢ. For diagonal elements where i = j, aᵢᵢ = −aᵢᵢ ⇒ 2aᵢᵢ = 0 ⇒ aᵢᵢ = 0."
+      "explanation": "aᵢᵢ = −aᵢᵢ gives 2aᵢᵢ = 0, so every diagonal element is 0."
     },
     {
       "id": "c12-math-3-mcq-5",
@@ -179,7 +179,7 @@ export const c12Math3: ChapterContent = {
         "D):   Skew-symmetric matrix"
       ],
       "correctAnswer": "D",
-      "explanation": "(AB − BA)' = (AB)' − (BA)' = B'A' − A'B' = BA − AB = −(AB − BA). Hence it is skew-symmetric."
+      "explanation": "(AB − BA)′ = BA − AB = −(AB − BA), so it is skew-symmetric."
     },
     {
       "id": "c12-math-3-mcq-9",
@@ -299,7 +299,7 @@ export const c12Math3: ChapterContent = {
         "D):   Is a diagonal matrix"
       ],
       "correctAnswer": "B",
-      "explanation": "Determinant |A| = 6(1) − (−3)(−2) = 6 − 6 = 0 (singular matrix). Row operations produce a row of zeros, so A⁻¹ does not exist."
+      "explanation": "|A| = 6 − 6 = 0, so A is singular and A⁻¹ does not exist."
     },
     {
       "id": "c12-math-3-mcq-19",
@@ -347,7 +347,7 @@ export const c12Math3: ChapterContent = {
         "D):   2I"
       ],
       "correctAnswer": "A",
-      "explanation": "Characteristic equation of A: λ² − trace(A)λ + det(A) = λ² − 4λ + 5 = 0. By Cayley-Hamilton theorem, A² − 4A + 5I = O."
+      "explanation": "A² = [3 −4; 4 3]; subtracting 4A = [8 −4; 4 8] and adding 5I gives O."
     },
     {
       "id": "c12-math-3-mcq-23",
@@ -359,7 +359,7 @@ export const c12Math3: ChapterContent = {
         "D):   [1 n²; 0 1]"
       ],
       "correctAnswer": "B",
-      "explanation": "By mathematical induction or matrix powers: A² = [1 4; 0 1], A³ = [1 6; 0 1] ⇒ Aⁿ = [1 2n; 0 1]."
+      "explanation": "A² = [1 4; 0 1], A³ = [1 6; 0 1], so the pattern is Aⁿ = [1 2n; 0 1]."
     },
     {
       "id": "c12-math-3-mcq-24",
@@ -371,7 +371,7 @@ export const c12Math3: ChapterContent = {
         "D):   3"
       ],
       "correctAnswer": "C",
-      "explanation": "For an odd-ordered skew-symmetric matrix: |A| = |A'| = |−A| = (−1)³|A| = −|A| ⇒ 2|A| = 0 ⇒ |A| = 0."
+      "explanation": "|A| = |A′| = |−A| = (−1)³|A| = −|A|, so |A| = 0."
     },
     {
       "id": "c12-math-3-mcq-25",
@@ -383,7 +383,7 @@ export const c12Math3: ChapterContent = {
         "D):   q = r and s = p"
       ],
       "correctAnswer": "C",
-      "explanation": "For AB and BA to both be defined and have the same order to be added, A and B must both be square matrices of the identical order (p = q = r = s)."
+      "explanation": "AB needs q = r, BA needs s = p, and equal orders need p = r, q = s: all equal."
     }
   ]
 };

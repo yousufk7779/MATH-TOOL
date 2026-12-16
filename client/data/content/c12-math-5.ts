@@ -125,7 +125,7 @@ export const c12Math5: ChapterContent = {
         "D):   f(c) = 0"
       ],
       "correctAnswer": "A",
-      "explanation": "By definition, a function f is continuous at x = c if the functional limit exists and equals the actual value of the function at that point: lim(x→c) f(x) = f(c)."
+      "explanation": "f is continuous at c when lim(x→c) f(x) = f(c)."
     },
     {
       "id": "c12-math-5-mcq-2",
@@ -137,7 +137,7 @@ export const c12Math5: ChapterContent = {
         "D):   Differentiable but not continuous"
       ],
       "correctAnswer": "B",
-      "explanation": "f(x) = |x| has LHL = RHL = f(0) = 0, so it is continuous everywhere. However, LHD = −1 while RHD = +1 at x = 0; because the left and right derivatives disagree (a sharp corner), it is not differentiable at x = 0."
+      "explanation": "|x| is continuous at 0, but LHD = −1 and RHD = 1, so it is not differentiable."
     },
     {
       "id": "c12-math-5-mcq-3",
@@ -149,19 +149,19 @@ export const c12Math5: ChapterContent = {
         "D):   No points (continuous everywhere)"
       ],
       "correctAnswer": "C",
-      "explanation": "At any integer n, LHL = lim(h→0) [n − h] = n − 1, whereas RHL = lim(h→0) [n + h] = n. Since LHL ≠ RHL, the limit does not exist at any integer. Hence [x] is discontinuous at all integral points."
+      "explanation": "At an integer n, LHL = n − 1 and RHL = n, so [x] is discontinuous there."
     },
     {
       "id": "c12-math-5-mcq-4",
-      "question": "The derivative of e^(sin x) with respect to x is:",
+      "question": "The derivative of e<sup>sin x</sup> with respect to x is:",
       "options": [
-        "A):   e^(cos x)",
-        "B):   −cos x · e^(sin x)",
-        "C):   sin x · e^(cos x)",
-        "D):   cos x · e^(sin x)"
+        "A):   e<sup>cos x</sup>",
+        "B):   −cos x · e<sup>sin x</sup>",
+        "C):   sin x · e<sup>cos x</sup>",
+        "D):   cos x · e<sup>sin x</sup>"
       ],
       "correctAnswer": "D",
-      "explanation": "By chain rule, d/dx[e^(sin x)] = e^(sin x) · d/dx(sin x) = cos x · e^(sin x)."
+      "explanation": "Chain rule: d/dx(e<sup>sin x</sup>) = e<sup>sin x</sup> · cos x."
     },
     {
       "id": "c12-math-5-mcq-5",
@@ -173,7 +173,7 @@ export const c12Math5: ChapterContent = {
         "D):   sec x"
       ],
       "correctAnswer": "A",
-      "explanation": "By chain rule, d/dx[log(cos x)] = (1 / cos x) · d/dx(cos x) = (1 / cos x) · (−sin x) = −tan x."
+      "explanation": "Chain rule: (1/cos x)(−sin x) = −tan x."
     },
     {
       "id": "c12-math-5-mcq-6",
@@ -197,7 +197,7 @@ export const c12Math5: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "C",
-      "explanation": "For continuity at x = 0: k = f(0) = lim(x→0) (sin 3x)/x = lim(x→0) 3 · [(sin 3x)/(3x)] = 3(1) = 3."
+      "explanation": "k = lim (sin 3x)/x = 3 × lim (sin 3x)/(3x) = 3."
     },
     {
       "id": "c12-math-5-mcq-8",
@@ -209,7 +209,7 @@ export const c12Math5: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "B",
-      "explanation": "The modulus expressions |x − 1| and |x − 2| have sharp corners where the inside vanishes, namely at x = 1 and x = 2. At both these points LHD ≠ RHD. Thus there are exactly 2 points of non-differentiability."
+      "explanation": "|x − 1| + |x − 2| has corners at x = 1 and x = 2, so 2 points."
     },
     {
       "id": "c12-math-5-mcq-9",
@@ -245,7 +245,7 @@ export const c12Math5: ChapterContent = {
         "D):   (b/a) cot θ"
       ],
       "correctAnswer": "C",
-      "explanation": "dx/dθ = −a sin θ, dy/dθ = b cos θ. Therefore, dy/dx = (dy/dθ) / (dx/dθ) = (b cos θ) / (−a sin θ) = −(b/a) cot θ."
+      "explanation": "dy/dx = (b cos θ)/(−a sin θ) = −(b/a) cot θ."
     },
     {
       "id": "c12-math-5-mcq-12",
@@ -257,7 +257,7 @@ export const c12Math5: ChapterContent = {
         "D):   1 / (x log x)"
       ],
       "correctAnswer": "D",
-      "explanation": "By chain rule: d/dx[log(log x)] = (1 / log x) · d/dx(log x) = (1 / log x) · (1/x) = 1 / (x log x)."
+      "explanation": "Chain rule: (1/log x) × (1/x) = 1/(x log x)."
     },
     {
       "id": "c12-math-5-mcq-13",
@@ -281,7 +281,7 @@ export const c12Math5: ChapterContent = {
         "D):   f is discontinuous on (a, b)"
       ],
       "correctAnswer": "B",
-      "explanation": "Rolle's theorem requires three conditions: (1) f is continuous on [a, b], (2) f is differentiable on (a, b), and (3) f(a) = f(b)."
+      "explanation": "Rolle's theorem needs continuity on [a, b], differentiability on (a, b), f(a) = f(b)."
     },
     {
       "id": "c12-math-5-mcq-15",
@@ -293,7 +293,7 @@ export const c12Math5: ChapterContent = {
         "D):   [f(a) + f(b)] / 2"
       ],
       "correctAnswer": "C",
-      "explanation": "LMVT states that the instantaneous slope at some c ∈ (a, b) equals the average rate of change (secant slope): f'(c) = [f(b) − f(a)] / (b − a)."
+      "explanation": "LMVT: f′(c) = [f(b) − f(a)]/(b − a), the slope of the chord."
     },
     {
       "id": "c12-math-5-mcq-16",
@@ -305,7 +305,7 @@ export const c12Math5: ChapterContent = {
         "D):   2 / (1 + x²)"
       ],
       "correctAnswer": "D",
-      "explanation": "Substituting x = tan θ gives 2x / (1 + x²) = sin 2θ. Hence y = sin⁻¹(sin 2θ) = 2θ = 2 tan⁻¹ x. Thus dy/dx = 2 / (1 + x²)."
+      "explanation": "x = tan θ gives y = sin⁻¹(sin 2θ) = 2 tan⁻¹ x, so dy/dx = 2/(1 + x²)."
     },
     {
       "id": "c12-math-5-mcq-17",
@@ -317,7 +317,7 @@ export const c12Math5: ChapterContent = {
         "D):   1 / (2a t³)"
       ],
       "correctAnswer": "A",
-      "explanation": "dx/dt = 2at, dy/dt = 2a ⇒ dy/dx = (2a)/(2at) = 1/t. Then d²y/dx² = d/dt(1/t) · (dt/dx) = (−1/t²) · (1 / 2at) = −1 / (2a t³)."
+      "explanation": "dy/dx = 1/t, so d²y/dx² = (−1/t²) × 1/(2at) = −1/(2at³)."
     },
     {
       "id": "c12-math-5-mcq-18",
@@ -329,7 +329,7 @@ export const c12Math5: ChapterContent = {
         "D):   −1"
       ],
       "correctAnswer": "B",
-      "explanation": "Taking log: log y = x log(sin x) ⇒ (1/y) dy/dx = log(sin x) + x cot x. At x = π/2: sin(π/2) = 1, so log 1 = 0, and cot(π/2) = 0. Since y = 1, dy/dx = 1 × (0 + 0) = 0."
+      "explanation": "(1/y) y′ = log sin x + x cot x = 0 + 0 at x = π/2, so dy/dx = 0."
     },
     {
       "id": "c12-math-5-mcq-19",
@@ -341,7 +341,7 @@ export const c12Math5: ChapterContent = {
         "D):   2 / √(1 − x²)"
       ],
       "correctAnswer": "C",
-      "explanation": "Let x = tan θ. Then (1 − tan²θ)/(1 + tan²θ) = cos 2θ. So y = cos⁻¹(cos 2θ) = 2θ = 2 tan⁻¹ x. Thus dy/dx = 2 / (1 + x²)."
+      "explanation": "x = tan θ gives y = cos⁻¹(cos 2θ) = 2 tan⁻¹ x, so dy/dx = 2/(1 + x²)."
     },
     {
       "id": "c12-math-5-mcq-20",
@@ -353,7 +353,7 @@ export const c12Math5: ChapterContent = {
         "D):   cos x / (2y − 1)"
       ],
       "correctAnswer": "D",
-      "explanation": "Squaring both sides: y² = sin x + y. Differentiating w.r.t. x: 2y dy/dx = cos x + dy/dx ⇒ (2y − 1) dy/dx = cos x ⇒ dy/dx = cos x / (2y − 1)."
+      "explanation": "y² = sin x + y gives 2y y′ = cos x + y′, so y′ = cos x/(2y − 1)."
     },
     {
       "id": "c12-math-5-mcq-21",
@@ -365,7 +365,7 @@ export const c12Math5: ChapterContent = {
         "D):   3"
       ],
       "correctAnswer": "A",
-      "explanation": "LHL = f(5) = 5k + 1. RHL = lim(x→5⁺)(3x − 5) = 3(5) − 5 = 10. For continuity: 5k + 1 = 10 ⇒ 5k = 9 ⇒ k = 9/5."
+      "explanation": "5k + 1 must equal 3(5) − 5 = 10, so k = 9/5."
     },
     {
       "id": "c12-math-5-mcq-22",
@@ -377,7 +377,7 @@ export const c12Math5: ChapterContent = {
         "D):   −1"
       ],
       "correctAnswer": "C",
-      "explanation": "Near x = π/4, cos x > 0, so f(x) = cos x. Therefore f'(x) = −sin x. At x = π/4: f'(π/4) = −sin(π/4) = −1/√2."
+      "explanation": "Near π/4, cos x > 0, so f′(x) = −sin x and f′(π/4) = −1/√2."
     },
     {
       "id": "c12-math-5-mcq-23",
@@ -389,7 +389,7 @@ export const c12Math5: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "B",
-      "explanation": "f(1) = 1 − 4 + 3 = 0, f(3) = 9 − 12 + 3 = 0 ⇒ f(1) = f(3). f'(x) = 2x − 4 = 0 ⇒ 2x = 4 ⇒ c = 2 ∈ (1, 3)."
+      "explanation": "f(1) = f(3) = 0 and f′(x) = 2x − 4 = 0 gives c = 2."
     },
     {
       "id": "c12-math-5-mcq-24",
@@ -401,7 +401,7 @@ export const c12Math5: ChapterContent = {
         "D):   (m + n) eˣ"
       ],
       "correctAnswer": "A",
-      "explanation": "dy/dx = mA eᵐˣ + nB eⁿˣ and d²y/dx² = m²A eᵐˣ + n²B eⁿˣ. Putting these in the given expression, all the terms cancel and the value is 0."
+      "explanation": "y′ = mAeᵐˣ + nBeⁿˣ, y″ = m²Aeᵐˣ + n²Beⁿˣ; substituting, all terms cancel: 0."
     },
     {
       "id": "c12-math-5-mcq-25",
@@ -413,7 +413,7 @@ export const c12Math5: ChapterContent = {
         "D):   log x / (1 + log x)²"
       ],
       "correctAnswer": "D",
-      "explanation": "Taking log: y log x = x − y ⇒ y(1 + log x) = x ⇒ y = x / (1 + log x). By quotient rule: dy/dx = [(1 + log x)(1) − x(1/x)] / (1 + log x)² = (1 + log x − 1) / (1 + log x)² = log x / (1 + log x)²."
+      "explanation": "y log x = x − y gives y = x/(1 + log x); quotient rule: log x/(1 + log x)²."
     }
   ]
 };

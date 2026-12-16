@@ -128,7 +128,7 @@ export const c12Math13: ChapterContent = {
         "D):   Exhaustive"
       ],
       "correctAnswer": "B",
-      "explanation": "Since P(A) · P(B) = 0.6 × 0.3 = 0.18 = P(A ∩ B), by definition events A and B are independent."
+      "explanation": "P(A) × P(B) = 0.6 × 0.3 = 0.18 = P(A ∩ B), so A and B are independent."
     },
     {
       "id": "c12-m13-mcq-2",
@@ -140,7 +140,7 @@ export const c12Math13: ChapterContent = {
         "D):   1"
       ],
       "correctAnswer": "C",
-      "explanation": "By definition, P(A|B) = P(A ∩ B)/P(B). Since the denominator P(B) = 0, division by zero is undefined."
+      "explanation": "P(A|B) = P(A ∩ B)/P(B), and P(B) = 0, so it is not defined."
     },
     {
       "id": "c12-m13-mcq-3",
@@ -164,7 +164,7 @@ export const c12Math13: ChapterContent = {
         "D):   P(A|B) = 0"
       ],
       "correctAnswer": "A",
-      "explanation": "If A and B are independent, their complements A′ and B′ are also independent, so P(A′ ∩ B′) = P(A′) · P(B′) = [1 − P(A)][1 − P(B)]."
+      "explanation": "A′ and B′ are also independent, so P(A′ ∩ B′) = [1 − P(A)][1 − P(B)]."
     },
     {
       "id": "c12-m13-mcq-5",
@@ -176,7 +176,7 @@ export const c12Math13: ChapterContent = {
         "D):   Greater than 1"
       ],
       "correctAnswer": "B",
-      "explanation": "The fundamental condition for any valid probability distribution is that all probabilities are non-negative and their sum equals 1."
+      "explanation": "All the probabilities in a distribution add up to 1."
     },
     {
       "id": "c12-m13-mcq-6",
@@ -200,7 +200,7 @@ export const c12Math13: ChapterContent = {
         "D):   Both dependent and exhaustive"
       ],
       "correctAnswer": "A",
-      "explanation": "If mutually exclusive, P(A ∩ B) = 0. If independent, P(A ∩ B) = P(A)P(B) > 0. These two cannot hold simultaneously for non-zero probabilities."
+      "explanation": "Exclusive means P(A ∩ B) = 0, independent means P(A)P(B) > 0: both cannot hold."
     },
     {
       "id": "c12-m13-mcq-8",
@@ -212,7 +212,7 @@ export const c12Math13: ChapterContent = {
         "D):   5/8"
       ],
       "correctAnswer": "C",
-      "explanation": "P(A ∪ B) = 3/8 + 1/2 − 1/4 = 5/8. By De Morgan's Law, P(A′ ∩ B′) = 1 − P(A ∪ B) = 1 − 5/8 = 3/8."
+      "explanation": "P(A ∪ B) = 3/8 + 1/2 − 1/4 = 5/8, so P(A′ ∩ B′) = 1 − 5/8 = 3/8."
     },
     {
       "id": "c12-m13-mcq-9",
@@ -224,7 +224,7 @@ export const c12Math13: ChapterContent = {
         "D):   2/13"
       ],
       "correctAnswer": "B",
-      "explanation": "There are 26 red cards, out of which 13 are diamonds. Hence P(Diamond | Red) = 13/26 = 1/2."
+      "explanation": "13 of the 26 red cards are diamonds, so P = 13/26 = 1/2."
     },
     {
       "id": "c12-m13-mcq-10",
@@ -260,7 +260,7 @@ export const c12Math13: ChapterContent = {
         "D):   1/6"
       ],
       "correctAnswer": "A",
-      "explanation": "The only even prime number is 2. The favourable outcome is only (2, 2). Hence probability = 1/36."
+      "explanation": "The only even prime is 2, so only (2, 2) works: 1/36."
     },
     {
       "id": "c12-m13-mcq-13",
@@ -284,7 +284,7 @@ export const c12Math13: ChapterContent = {
         "D):   3/4"
       ],
       "correctAnswer": "C",
-      "explanation": "By Bayes' theorem: [(1/2)(4/8)]/[(1/2)(4/8) + (1/2)(2/8)] = (1/4)/(1/4 + 1/8) = (1/4)/(3/8) = 2/3."
+      "explanation": "Bayes: (1/2)(4/8) ÷ [(1/2)(4/8) + (1/2)(2/8)] = (1/4) ÷ (3/8) = 2/3."
     },
     {
       "id": "c12-m13-mcq-15",
@@ -368,7 +368,7 @@ export const c12Math13: ChapterContent = {
         "D):   7/16"
       ],
       "correctAnswer": "B",
-      "explanation": "Out of 2⁴ = 16 determinants, only 3 matrices have ad − bc = 1: [[1,0],[0,1]], [[1,1],[0,1]], [[1,0],[1,1]]. Hence 3/16."
+      "explanation": "Of 16 matrices, only 3 give ad − bc = 1 (ad = 1, bc = 0), so P = 3/16."
     },
     {
       "id": "c12-m13-mcq-22",
@@ -392,7 +392,7 @@ export const c12Math13: ChapterContent = {
         "D):   20"
       ],
       "correctAnswer": "C",
-      "explanation": "Mean np = 4, Variance npq = 3 ⇒ q = (npq)/(np) = 3/4 ⇒ p = 1 − 3/4 = 1/4. Thus n = 4/p = 4/(1/4) = 16."
+      "explanation": "q = npq/np = 3/4, so p = 1/4 and n = 4/p = 16."
     },
     {
       "id": "c12-m13-mcq-24",

@@ -94,7 +94,7 @@ export const c11Math10: ChapterContent = {
         "D):   0 < e < 1"
       ],
       "correctAnswer": "B",
-      "explanation": "By definition, a parabola is the locus of a point whose distance from the focus equals its distance from the directrix, giving an eccentricity of exactly e = 1."
+      "explanation": "For a parabola, distance from focus = distance from directrix, so e = 1."
     },
     {
       "id": "c11-math-10-mcq-2",
@@ -106,7 +106,7 @@ export const c11Math10: ChapterContent = {
         "D):   xy = r²"
       ],
       "correctAnswer": "A",
-      "explanation": "With centre (h, k) = (0, 0), the standard equation (x − h)² + (y − k)² = r² simplifies directly to x² + y² = r²."
+      "explanation": "(x − h)² + (y − k)² = r² with centre (0, 0) gives x² + y² = r²."
     },
     {
       "id": "c11-math-10-mcq-3",
@@ -118,7 +118,7 @@ export const c11Math10: ChapterContent = {
         "D):   8a"
       ],
       "correctAnswer": "C",
-      "explanation": "The endpoints of the latus rectum at x = a are (a, 2a) and (a, −2a), so its total length is 2a − (−2a) = 4a."
+      "explanation": "The latus rectum ends are (a, 2a) and (a, −2a), so its length is 4a."
     },
     {
       "id": "c11-math-10-mcq-4",
@@ -130,7 +130,7 @@ export const c11Math10: ChapterContent = {
         "D):   c = a + b"
       ],
       "correctAnswer": "B",
-      "explanation": "In an ellipse, the hypotenuse of the right triangle formed by the semi-minor axis and focal distance is the semi-major axis, so a² = b² + c² (or c² = a² − b²)."
+      "explanation": "For an ellipse, c² = a² − b², that is, a² = b² + c²."
     },
     {
       "id": "c11-math-10-mcq-5",
@@ -142,7 +142,7 @@ export const c11Math10: ChapterContent = {
         "D):   e = 0"
       ],
       "correctAnswer": "D",
-      "explanation": "A circle is an ellipse whose two foci coincide at the centre (c = 0), hence its eccentricity e = c/a = 0."
+      "explanation": "In a circle the foci meet at the centre, so c = 0 and e = c/a = 0."
     },
     {
       "id": "c11-math-10-mcq-6",
@@ -166,7 +166,7 @@ export const c11Math10: ChapterContent = {
         "D):   y = −3"
       ],
       "correctAnswer": "B",
-      "explanation": "Comparing with y² = 4ax gives 4a = 12 ⇒ a = 3. The directrix is perpendicular to the x-axis at distance a behind the vertex: x = −a = −3 (x + 3 = 0)."
+      "explanation": "4a = 12 gives a = 3, so the directrix is x = −a = −3."
     },
     {
       "id": "c11-math-10-mcq-8",
@@ -202,7 +202,7 @@ export const c11Math10: ChapterContent = {
         "D):   a² = b² + c²"
       ],
       "correctAnswer": "C",
-      "explanation": "In a hyperbola, c is greater than both a and b, and the fundamental identity is c² = a² + b²."
+      "explanation": "For a hyperbola, the foci are farther out than the vertices: c² = a² + b²."
     },
     {
       "id": "c11-math-10-mcq-11",
@@ -226,7 +226,7 @@ export const c11Math10: ChapterContent = {
         "D):   (4, 0)"
       ],
       "correctAnswer": "C",
-      "explanation": "Comparing with x² = −4ay gives 4a = 16 ⇒ a = 4. The parabola opens downwards, so the focus is at (0, −a) = (0, −4)."
+      "explanation": "x² = −4ay with 4a = 16 gives a = 4; it opens downward, so the focus is (0, −4)."
     },
     {
       "id": "c11-math-10-mcq-13",
@@ -238,7 +238,7 @@ export const c11Math10: ChapterContent = {
         "D):   5/3"
       ],
       "correctAnswer": "B",
-      "explanation": "Here a² = 25 and b² = 16. Then c² = a² − b² = 25 − 16 = 9 ⇒ c = 3. Eccentricity e = c/a = 3/5."
+      "explanation": "c² = 25 − 16 = 9, so c = 3 and e = c/a = 3/5."
     },
     {
       "id": "c11-math-10-mcq-14",
@@ -262,7 +262,7 @@ export const c11Math10: ChapterContent = {
         "D):   y² = 3x"
       ],
       "correctAnswer": "A",
-      "explanation": "Focus (0, 3) lies on the positive y-axis, so the axis is the y-axis and the parabola opens upwards: x² = 4ay = 4(3)y = 12y."
+      "explanation": "Focus (0, 3) is on the positive y-axis, so x² = 4ay = 12y."
     },
     {
       "id": "c11-math-10-mcq-16",
@@ -274,7 +274,7 @@ export const c11Math10: ChapterContent = {
         "D):   9"
       ],
       "correctAnswer": "D",
-      "explanation": "Dividing by 36 gives y²/4 − x²/9 = 1, so a² = 4 (a = 2) and b² = 9. Length of latus rectum = 2b²/a = 2(9)/2 = 9."
+      "explanation": "y²/4 − x²/9 = 1 gives a = 2, b² = 9, so latus rectum = 2b²/a = 9."
     },
     {
       "id": "c11-math-10-mcq-17",
@@ -286,7 +286,7 @@ export const c11Math10: ChapterContent = {
         "D):   x² + y² = 52"
       ],
       "correctAnswer": "A",
-      "explanation": "A circle passing through (0, 0), (a, 0), and (0, b) has the standard form x² + y² − ax − by = 0. Substituting a = 4, b = 6 gives x² + y² − 4x − 6y = 0."
+      "explanation": "A circle through (0, 0), (4, 0) and (0, 6) is x² + y² − 4x − 6y = 0."
     },
     {
       "id": "c11-math-10-mcq-18",
@@ -298,7 +298,7 @@ export const c11Math10: ChapterContent = {
         "D):   (±2, 0)"
       ],
       "correctAnswer": "C",
-      "explanation": "Since the denominator of y² (25) is greater than that of x² (4), the major axis is along the y-axis. Here a = 5, b = 2, so c = √(25 − 4) = √21. Foci are (0, ±√21)."
+      "explanation": "25 is under y², so the major axis is the y-axis; c = √(25 − 4) = √21: (0, ±√21)."
     },
     {
       "id": "c11-math-10-mcq-19",
@@ -310,7 +310,7 @@ export const c11Math10: ChapterContent = {
         "D):   (0, 5)"
       ],
       "correctAnswer": "B",
-      "explanation": "Using y² = 4ax with point (5, 10): 100 = 4a(5) = 20a ⇒ a = 5. Thus, the focus is at (5, 0), which is exactly at the midpoint of the circular aperture."
+      "explanation": "(5, 10) on y² = 4ax: 100 = 20a, so a = 5 and the focus is (5, 0)."
     },
     {
       "id": "c11-math-10-mcq-20",
@@ -322,7 +322,7 @@ export const c11Math10: ChapterContent = {
         "D):   12 sq units"
       ],
       "correctAnswer": "C",
-      "explanation": "For x² = 12y, a = 3. Endpoints of LR at y = 3 are (−6, 3) and (6, 3). Base = 12, height = 3. Area = (1/2) × 12 × 3 = 18 sq units."
+      "explanation": "a = 3; latus rectum ends (±6, 3), so area = (1/2) × 12 × 3 = 18 sq units."
     },
     {
       "id": "c11-math-10-mcq-21",
@@ -334,7 +334,7 @@ export const c11Math10: ChapterContent = {
         "D):   8√3 a"
       ],
       "correctAnswer": "D",
-      "explanation": "Let the other two vertices be (k, ±2√(ak)). Side length = 4√(ak). Setting OA² = AB² gives k² + 4ak = 16ak ⇒ k = 12a. Side = 4√(12a²) = 8√3 a."
+      "explanation": "Other vertices (k, ±2√(ak)); OA = AB gives k = 12a, so side = 4√(12a²) = 8√3 a."
     },
     {
       "id": "c11-math-10-mcq-22",
@@ -346,7 +346,7 @@ export const c11Math10: ChapterContent = {
         "D):   A hyperbola: x²/81 − y²/9 = 1"
       ],
       "correctAnswer": "C",
-      "explanation": "With AP = 3 and PB = 9, cos θ = x/9 and sin θ = y/3. Using cos² θ + sin² θ = 1 gives the ellipse x²/81 + y²/9 = 1."
+      "explanation": "With AP = 3, PB = 9: x = 9 cos θ, y = 3 sin θ, so x²/81 + y²/9 = 1."
     },
     {
       "id": "c11-math-10-mcq-23",
@@ -358,7 +358,7 @@ export const c11Math10: ChapterContent = {
         "D):   x² + y² = 25"
       ],
       "correctAnswer": "A",
-      "explanation": "The locus is an ellipse with 2a = 10 ⇒ a = 5 and foci at (±4, 0) ⇒ c = 4. Then b² = a² − c² = 25 − 16 = 9. Path is x²/25 + y²/9 = 1."
+      "explanation": "Ellipse with a = 5, c = 4, so b² = 25 − 16 = 9: x²/25 + y²/9 = 1."
     },
     {
       "id": "c11-math-10-mcq-24",
@@ -370,7 +370,7 @@ export const c11Math10: ChapterContent = {
         "D):   1.5"
       ],
       "correctAnswer": "B",
-      "explanation": "For a rectangular hyperbola, b = a. Thus c² = a² + a² = 2a² ⇒ c = √2 a. Hence e = c/a = √2."
+      "explanation": "b = a, so c² = 2a², c = √2 a and e = c/a = √2."
     },
     {
       "id": "c11-math-10-mcq-25",
@@ -382,7 +382,7 @@ export const c11Math10: ChapterContent = {
         "D):   y²/9 − x²/4 = 1"
       ],
       "correctAnswer": "A",
-      "explanation": "With foci on the y-axis, c² = 10 ⇒ b² = 10 − a². Substituting (2, 3) gives 9/a² − 4/(10 − a²) = 1, which factors as (a² − 18)(a² − 5) = 0. Since c² > a², a² = 5 and b² = 5, yielding y²/5 − x²/5 = 1."
+      "explanation": "a² + b² = 10 and 9/a² − 4/b² = 1 give a² = b² = 5: y²/5 − x²/5 = 1."
     }
   ]
 };

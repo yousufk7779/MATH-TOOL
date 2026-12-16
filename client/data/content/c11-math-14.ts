@@ -110,7 +110,7 @@ export const c11Math14: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "D",
-      "explanation": "Mutually exclusive events cannot occur simultaneously, meaning A ∩ B = ∅, hence P(A ∩ B) = 0."
+      "explanation": "Mutually exclusive events cannot happen together, so A ∩ B = ∅ and P = 0."
     },
     {
       "id": "c11-math-14-mcq-3",
@@ -194,7 +194,7 @@ export const c11Math14: ChapterContent = {
         "D):   −0.5"
       ],
       "correctAnswer": "D",
-      "explanation": "By the non-negativity axiom, probability must satisfy 0 ≤ P(E) ≤ 1. Negative probability is impossible."
+      "explanation": "Probability always lies between 0 and 1, so −0.5 is impossible."
     },
     {
       "id": "c11-math-14-mcq-10",
@@ -290,7 +290,7 @@ export const c11Math14: ChapterContent = {
         "D):   Exhaustive"
       ],
       "correctAnswer": "B",
-      "explanation": "A ∩ B is a subset of A, so P(A ∩ B) can never exceed P(A). Since 0.6 > 0.5, the assignment is inconsistent."
+      "explanation": "A ∩ B ⊂ A, so P(A ∩ B) cannot exceed P(A); 0.6 > 0.5 is inconsistent."
     },
     {
       "id": "c11-math-14-mcq-18",
@@ -302,7 +302,7 @@ export const c11Math14: ChapterContent = {
         "D):   5/6"
       ],
       "correctAnswer": "C",
-      "explanation": "Total permutations = 3! = 6. Derangements (0 correct) = 2. Favourable (at least 1 correct) = 6 − 2 = 4. P = 4/6 = 2/3."
+      "explanation": "Of 3! = 6 arrangements, 2 have no letter right, so P = 4/6 = 2/3."
     },
     {
       "id": "c11-math-14-mcq-19",
@@ -374,7 +374,7 @@ export const c11Math14: ChapterContent = {
         "D):   P(E ∪ F) = 0.25"
       ],
       "correctAnswer": "C",
-      "explanation": "P(E′ ∪ F′) = 1 − P(E ∩ F) = 0.25 ⇒ P(E ∩ F) = 0.75 ≠ 0, hence they are NOT mutually exclusive."
+      "explanation": "P(E′ ∪ F′) = 1 − P(E ∩ F) = 0.25, so P(E ∩ F) = 0.75 ≠ 0."
     },
     {
       "id": "c11-math-14-mcq-25",
@@ -386,7 +386,7 @@ export const c11Math14: ChapterContent = {
         "D):   6 / 20"
       ],
       "correctAnswer": "A",
-      "explanation": "Total combinations = ²⁰C₆ = (20 × 19 × 18 × 17 × 16 × 15) / 720 = 38760. Probability = 1/38760."
+      "explanation": "Only 1 of ²⁰C₆ = 38760 equally likely choices wins, so P = 1/38760."
     }
   ]
 };

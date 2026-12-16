@@ -111,7 +111,7 @@ export const c11Math6: ChapterContent = {
         "D):   1"
       ],
       "correctAnswer": "D",
-      "explanation": "0! = 1 is established by the recursive property n! = n × (n − 1)!. For n = 1: 1! = 1 × 0! ⇒ 1 = 0!, and it reflects the single way to arrange an empty set."
+      "explanation": "n! = n × (n − 1)! with n = 1 gives 1 = 1 × 0!, so 0! = 1."
     },
     {
       "id": "c11-math-6-mcq-2",
@@ -123,7 +123,7 @@ export const c11Math6: ChapterContent = {
         "D):   243"
       ],
       "correctAnswer": "A",
-      "explanation": "Each of the hundreds, tens, and units places can be filled by any of the 5 digits: 5 × 5 × 5 = 125 numbers."
+      "explanation": "Each of the 3 places can take any of 5 digits: 5 × 5 × 5 = 125."
     },
     {
       "id": "c11-math-6-mcq-3",
@@ -159,7 +159,7 @@ export const c11Math6: ChapterContent = {
         "D):   190"
       ],
       "correctAnswer": "C",
-      "explanation": "A chord requires joining any 2 distinct points on the circle: ²¹C₂ = (21 × 20) / 2 = 210 chords."
+      "explanation": "A chord joins any 2 of the 21 points: ²¹C₂ = (21 × 20)/2 = 210."
     },
     {
       "id": "c11-math-6-mcq-6",
@@ -183,7 +183,7 @@ export const c11Math6: ChapterContent = {
         "D):   4032"
       ],
       "correctAnswer": "B",
-      "explanation": "Thousands place cannot be 0 (9 choices). Hundreds place has 9 choices, tens has 8 choices, units has 7 choices: 9 × 9 × 8 × 7 = 4536 numbers."
+      "explanation": "First digit cannot be 0 (9 ways), then 9, 8, 7 ways: 9 × 9 × 8 × 7 = 4536."
     },
     {
       "id": "c11-math-6-mcq-8",
@@ -207,7 +207,7 @@ export const c11Math6: ChapterContent = {
         "D):   3"
       ],
       "correctAnswer": "D",
-      "explanation": "5! / (5 − r)! = 2 × 6! / (7 − r)! ⇒ (7 − r)(6 − r) = 12 ⇒ r² − 13r + 30 = 0 ⇒ (r − 3)(r − 10) = 0. Since r ≤ 5, r = 3."
+      "explanation": "This gives (7 − r)(6 − r) = 12, so r = 3 or 10; since r ≤ 5, r = 3."
     },
     {
       "id": "c11-math-6-mcq-10",
@@ -231,7 +231,7 @@ export const c11Math6: ChapterContent = {
         "D):   32400"
       ],
       "correctAnswer": "A",
-      "explanation": "Total permutations = 11!/(4! 4! 2!) = 34650. Permutations with 4 I's together = 8!/(4! 2!) = 840. Permutations where I's are not together = 34650 − 840 = 33810."
+      "explanation": "Total 11!/(4! 4! 2!) = 34650; I's together 8!/(4! 2!) = 840; 34650 − 840 = 33810."
     },
     {
       "id": "c11-math-6-mcq-12",
@@ -279,7 +279,7 @@ export const c11Math6: ChapterContent = {
         "D):   1800"
       ],
       "correctAnswer": "A",
-      "explanation": "DAUGHTER has 3 vowels and 5 consonants. Selection = ³C₂ × ⁵C₃ = 3 × 10 = 30. Arrangement of 5 letters = 5! = 120. Total = 30 × 120 = 3600 words."
+      "explanation": "³C₂ × ⁵C₃ = 30 choices, each arranged in 5! = 120 ways: 30 × 120 = 3600."
     },
     {
       "id": "c11-math-6-mcq-16",
@@ -303,7 +303,7 @@ export const c11Math6: ChapterContent = {
         "D):   5040"
       ],
       "correctAnswer": "A",
-      "explanation": "2! (for the two blocks) × 5! (arranging vowels) × 3! (arranging consonants) = 2 × 120 × 6 = 1440 words."
+      "explanation": "2 blocks (2!) × vowels 5! × consonants 3! = 2 × 120 × 6 = 1440."
     },
     {
       "id": "c11-math-6-mcq-18",
@@ -315,7 +315,7 @@ export const c11Math6: ChapterContent = {
         "D):   576"
       ],
       "correctAnswer": "B",
-      "explanation": "4 women in 4 even places (2, 4, 6, 8) = 4! = 24. 5 men in 5 odd places (1, 3, 5, 7, 9) = 5! = 120. Total = 24 × 120 = 2880."
+      "explanation": "Women in 4 even places: 4! = 24; men in 5 odd places: 5! = 120; 24 × 120 = 2880."
     },
     {
       "id": "c11-math-6-mcq-19",
@@ -339,7 +339,7 @@ export const c11Math6: ChapterContent = {
         "D):   362880"
       ],
       "correctAnswer": "A",
-      "explanation": "Words preceding E start with A. Fixing A in the first place, remaining 10 letters (with 2 I's and 2 N's) arrange in 10! / (2! 2!) = 3628800 / 4 = 907200 words."
+      "explanation": "Words before E start with A; the other 10 letters give 10!/(2! 2!) = 907200."
     },
     {
       "id": "c11-math-6-mcq-21",
@@ -351,7 +351,7 @@ export const c11Math6: ChapterContent = {
         "D):   181440"
       ],
       "correctAnswer": "C",
-      "explanation": "Treat 4 S's as 1 unit. Units to arrange = 10 (with 3 A's, 2 I's, 2 N's). Number of arrangements = 10! / (3! 2! 2!) = 3628800 / 24 = 151200."
+      "explanation": "4 S's as one unit: 10 units with 3 A, 2 I, 2 N: 10!/(3! 2! 2!) = 151200."
     },
     {
       "id": "c11-math-6-mcq-22",
@@ -363,7 +363,7 @@ export const c11Math6: ChapterContent = {
         "D):   84"
       ],
       "correctAnswer": "B",
-      "explanation": "Student must choose (5 − 2) = 3 courses from (9 − 2) = 7 available elective courses: ⁷C₃ = (7 × 6 × 5) / 6 = 35."
+      "explanation": "Choose the other 3 from the 7 remaining courses: ⁷C₃ = 35."
     },
     {
       "id": "c11-math-6-mcq-23",
@@ -375,7 +375,7 @@ export const c11Math6: ChapterContent = {
         "D):   120"
       ],
       "correctAnswer": "D",
-      "explanation": "Units place must be 0 (1 choice). The remaining 5 places can be filled by the remaining 5 non-zero digits in 5! = 120 ways."
+      "explanation": "Units digit must be 0; the other 5 digits fill 5 places in 5! = 120 ways."
     },
     {
       "id": "c11-math-6-mcq-24",
@@ -399,7 +399,7 @@ export const c11Math6: ChapterContent = {
         "D):   3628800"
       ],
       "correctAnswer": "A",
-      "explanation": "5 vowels grouped as 1 block + 7 consonants = 8 units (with 2 T's). Ways = (8! / 2!) × 5! = 20160 × 120 = 2419200."
+      "explanation": "Vowel block + 7 consonants (2 T's) = 8 units: (8!/2!) × 5! = 2419200."
     }
   ]
 };

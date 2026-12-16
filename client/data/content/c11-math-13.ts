@@ -106,7 +106,7 @@ export const c11Math13: ChapterContent = {
         "D):   Standard Deviation"
       ],
       "correctAnswer": "A",
-      "explanation": "Mode is a measure of central tendency, whereas Range, Mean Deviation, and Standard Deviation are measures of dispersion."
+      "explanation": "Mode is a measure of central tendency, not of dispersion."
     },
     {
       "id": "c11-math-13-mcq-2",
@@ -142,7 +142,7 @@ export const c11Math13: ChapterContent = {
         "D):   Remain unchanged"
       ],
       "correctAnswer": "D",
-      "explanation": "Standard deviation is completely independent of a change of origin (adding or subtracting a constant)."
+      "explanation": "Adding a constant shifts every value equally, so the S.D. does not change."
     },
     {
       "id": "c11-math-13-mcq-5",
@@ -226,7 +226,7 @@ export const c11Math13: ChapterContent = {
         "D):   4"
       ],
       "correctAnswer": "A",
-      "explanation": "Mean = 30/5 = 6. Deviations (xᵢ − 6): −4, −2, 0, 2, 4. Squares: 16, 4, 0, 4, 16. Sum = 40. Variance = 40/5 = 8."
+      "explanation": "Mean 6; squared deviations 16, 4, 0, 4, 16 sum to 40; variance = 40/5 = 8."
     },
     {
       "id": "c11-math-13-mcq-12",
@@ -274,7 +274,7 @@ export const c11Math13: ChapterContent = {
         "D):   7"
       ],
       "correctAnswer": "B",
-      "explanation": "The S.D. of y = ax + b is |a| times the S.D. of x. So the S.D. of y is 2 × 4 = 8. Adding 3 does not change it."
+      "explanation": "S.D. of 2x + 3 is |2| × S.D. of x = 2 × 4 = 8; adding 3 has no effect."
     },
     {
       "id": "c11-math-13-mcq-16",
@@ -286,7 +286,7 @@ export const c11Math13: ChapterContent = {
         "D):   3.00"
       ],
       "correctAnswer": "B",
-      "explanation": "Ordered: 4, 6, 7, 8, 10, 12, 12, 13 (n=8). Median = (8+10)/2 = 9. Absolute deviations from 9: 5, 3, 2, 1, 1, 3, 3, 4. Sum = 22. MD = 22/8 = 2.75."
+      "explanation": "Median = (8 + 10)/2 = 9; deviations from 9 sum to 22; MD = 22/8 = 2.75."
     },
     {
       "id": "c11-math-13-mcq-17",
@@ -346,7 +346,7 @@ export const c11Math13: ChapterContent = {
         "D):   Cannot be compared"
       ],
       "correctAnswer": "B",
-      "explanation": "CV_A = (12/42) × 100 = 28.57%, while CV_B = (15/32) × 100 = 46.88%. Since CV_B > CV_A, Group B is more variable."
+      "explanation": "CV of A = 12/42 ≈ 28.6%, CV of B = 15/32 ≈ 46.9%, so B is more variable."
     },
     {
       "id": "c11-math-13-mcq-22",
@@ -382,7 +382,7 @@ export const c11Math13: ChapterContent = {
         "D):   Coefficient of Variation"
       ],
       "correctAnswer": "D",
-      "explanation": "Coefficient of variation is a unitless, percentage ratio (σ/x̄ × 100) designed specifically to compare datasets of different units or magnitudes."
+      "explanation": "C.V. = (σ/x̄) × 100 has no units, so it compares data with different units."
     },
     {
       "id": "c11-math-13-mcq-25",

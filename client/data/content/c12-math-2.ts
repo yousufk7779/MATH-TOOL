@@ -106,7 +106,7 @@ export const c12Math2: ChapterContent = {
         "D):   ℝ − (−1, 1)"
       ],
       "correctAnswer": "D",
-      "explanation": "sec⁻¹(x) is defined for |x| ≥ 1, which represents the real line excluding the open interval (−1, 1), i.e., ℝ − (−1, 1)."
+      "explanation": "sec⁻¹ x needs |x| ≥ 1, so the domain is ℝ − (−1, 1)."
     },
     {
       "id": "c12-math-2-mcq-4",
@@ -130,7 +130,7 @@ export const c12Math2: ChapterContent = {
         "D):   5π/6"
       ],
       "correctAnswer": "B",
-      "explanation": "cot⁻¹(−x) = π − cot⁻¹(x). Hence cot⁻¹(−1/√3) = π − π/3 = 2π/3, which lies in the range (0, π)."
+      "explanation": "cot⁻¹(−x) = π − cot⁻¹ x, so cot⁻¹(−1/√3) = π − π/3 = 2π/3."
     },
     {
       "id": "c12-math-2-mcq-6",
@@ -142,7 +142,7 @@ export const c12Math2: ChapterContent = {
         "D):   π/5"
       ],
       "correctAnswer": "C",
-      "explanation": "3π/5 ∉ [−π/2, π/2]. But sin(3π/5) = sin(π − 2π/5) = sin(2π/5). Since 2π/5 ∈ [−π/2, π/2], the value is 2π/5."
+      "explanation": "sin(3π/5) = sin(2π/5), and 2π/5 lies in [−π/2, π/2], so the value is 2π/5."
     },
     {
       "id": "c12-math-2-mcq-7",
@@ -190,7 +190,7 @@ export const c12Math2: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "B",
-      "explanation": "tan⁻¹(1) = π/4. For tan⁻¹(2) + tan⁻¹(3), since 2·3 = 6 > 1, the sum is π + tan⁻¹((2 + 3)/(1 − 6)) = π + tan⁻¹(−1) = π − π/4. Adding tan⁻¹(1) gives π/4 + π − π/4 = π."
+      "explanation": "tan⁻¹ 2 + tan⁻¹ 3 = π + tan⁻¹(−1) = 3π/4; adding tan⁻¹ 1 = π/4 gives π."
     },
     {
       "id": "c12-math-2-mcq-11",
@@ -226,7 +226,7 @@ export const c12Math2: ChapterContent = {
         "D):   3"
       ],
       "correctAnswer": "D",
-      "explanation": "tan⁻¹(x) + cot⁻¹(x) = π/2. Here tan⁻¹(x) + tan⁻¹(1/3) = π/2 ⇒ tan⁻¹(1/3) = cot⁻¹(x) = tan⁻¹(1/x) ⇒ 1/x = 1/3 ⇒ x = 3."
+      "explanation": "tan⁻¹ x = π/2 − tan⁻¹(1/3) = tan⁻¹ 3, so x = 3."
     },
     {
       "id": "c12-math-2-mcq-14",
@@ -238,7 +238,7 @@ export const c12Math2: ChapterContent = {
         "D):   π/2 − x"
       ],
       "correctAnswer": "A",
-      "explanation": "cos x / (1 − sin x) = sin(π/2 − x) / (1 − cos(π/2 − x)) = cot(π/4 − x/2) = tan(π/4 + x/2). Thus tan⁻¹(tan(π/4 + x/2)) = π/4 + x/2, because π/4 + x/2 lies in (−π/2, π/2) for −3π/2 < x < π/2."
+      "explanation": "cos x/(1 − sin x) = tan(π/4 + x/2), and π/4 + x/2 lies in (−π/2, π/2)."
     },
     {
       "id": "c12-math-2-mcq-15",
@@ -262,7 +262,7 @@ export const c12Math2: ChapterContent = {
         "D):   π − x"
       ],
       "correctAnswer": "B",
-      "explanation": "(1 − cos x)/(1 + cos x) = (2 sin²(x/2))/(2 cos²(x/2)) = tan²(x/2). Taking square root gives tan(x/2). Thus tan⁻¹(tan(x/2)) = x/2."
+      "explanation": "(1 − cos x)/(1 + cos x) = tan²(x/2), so it is tan⁻¹(tan(x/2)) = x/2."
     },
     {
       "id": "c12-math-2-mcq-17",
@@ -298,7 +298,7 @@ export const c12Math2: ChapterContent = {
         "D):   1 / √(1 − x²)"
       ],
       "correctAnswer": "A",
-      "explanation": "Let θ = tan⁻¹ x ⇒ tan θ = x/1. Then opposite = x, hypotenuse = √(1 + x²), so sin θ = x / √(1 + x²)."
+      "explanation": "If tan θ = x, the hypotenuse is √(1 + x²), so sin θ = x/√(1 + x²)."
     },
     {
       "id": "c12-math-2-mcq-20",
@@ -310,7 +310,7 @@ export const c12Math2: ChapterContent = {
         "D):   {1, 1/2}"
       ],
       "correctAnswer": "C",
-      "explanation": "Putting x = 1/2 gives sin⁻¹(1/2) − 2 sin⁻¹(1/2) = −π/6 ≠ π/2. But x = 0 gives sin⁻¹(1) − 0 = π/2. Hence {0} is the only valid solution."
+      "explanation": "x = 0 gives sin⁻¹ 1 − 0 = π/2, but x = 1/2 gives −π/6, so only {0}."
     },
     {
       "id": "c12-math-2-mcq-21",
@@ -322,7 +322,7 @@ export const c12Math2: ChapterContent = {
         "D):   3π/4"
       ],
       "correctAnswer": "B",
-      "explanation": "tan⁻¹((x − y)/(x + y)) = tan⁻¹(((x/y) − 1)/(1 + (x/y))) = tan⁻¹(x/y) − tan⁻¹(1). Subtracting this gives tan⁻¹(1) = π/4."
+      "explanation": "tan⁻¹((x − y)/(x + y)) = tan⁻¹(x/y) − tan⁻¹ 1, so the difference is π/4."
     },
     {
       "id": "c12-math-2-mcq-22",
@@ -334,7 +334,7 @@ export const c12Math2: ChapterContent = {
         "D):   1"
       ],
       "correctAnswer": "A",
-      "explanation": "tan⁻¹((2x + 3x)/(1 − 6x²)) = π/4 ⇒ 5x / (1 − 6x²) = 1 ⇒ 6x² + 5x − 1 = 0 ⇒ (6x − 1)(x + 1) = 0. For positive x, x = 1/6."
+      "explanation": "5x/(1 − 6x²) = 1 gives (6x − 1)(x + 1) = 0, so the positive value is x = 1/6."
     },
     {
       "id": "c12-math-2-mcq-23",

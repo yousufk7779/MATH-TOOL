@@ -109,7 +109,7 @@ export const c12Math10: ChapterContent = {
         "D):   Work done"
       ],
       "correctAnswer": "C",
-      "explanation": "Velocity has both magnitude and a specific direction, making it a vector quantity, whereas mass, speed, and work done are scalars."
+      "explanation": "Velocity has magnitude and direction; mass, speed and work are scalars."
     },
     {
       "id": "c12-m10-mcq-2",
@@ -145,7 +145,7 @@ export const c12Math10: ChapterContent = {
         "D):   Coplanar vectors"
       ],
       "correctAnswer": "B",
-      "explanation": "Two or more vectors having the exact same starting or initial point are called coinitial vectors."
+      "explanation": "Vectors with the same initial point are called coinitial vectors."
     },
     {
       "id": "c12-m10-mcq-5",
@@ -157,7 +157,7 @@ export const c12Math10: ChapterContent = {
         "D):   a⃗ + b⃗ = 0⃗"
       ],
       "correctAnswer": "A",
-      "explanation": "Two vectors are collinear (parallel) if and only if one is a scalar multiple of the other, i.e., b⃗ = λ a⃗."
+      "explanation": "Collinear vectors are scalar multiples of each other: b⃗ = λa⃗."
     },
     {
       "id": "c12-m10-mcq-6",
@@ -217,7 +217,7 @@ export const c12Math10: ChapterContent = {
         "D):   l m n = 1"
       ],
       "correctAnswer": "B",
-      "explanation": "The sum of the squares of the direction cosines of any vector or directed line is always 1: l² + m² + n² = cos²α + cos²β + cos²γ = 1."
+      "explanation": "cos²α + cos²β + cos²γ = 1, so l² + m² + n² = 1."
     },
     {
       "id": "c12-m10-mcq-11",
@@ -229,7 +229,7 @@ export const c12Math10: ChapterContent = {
         "D):   6/√10"
       ],
       "correctAnswer": "B",
-      "explanation": "Projection of a⃗ on b⃗ = (a⃗ · b⃗)/|b⃗| = (2(1) + 3(2) + 2(1))/√(1² + 2² + 1²) = (2 + 6 + 2)/√6 = 10/√6."
+      "explanation": "Projection = (a⃗ · b⃗)/|b⃗| = (2 + 6 + 2)/√6 = 10/√6."
     },
     {
       "id": "c12-m10-mcq-12",
@@ -241,7 +241,7 @@ export const c12Math10: ChapterContent = {
         "D):   î + ĵ + k̂"
       ],
       "correctAnswer": "A",
-      "explanation": "Midpoint position vector = (OP⃗ + OQ⃗)/2 = ((2 + 4)î + (3 + 1)ĵ + (4 − 2)k̂)/2 = (6î + 4ĵ + 2k̂)/2 = 3î + 2ĵ + k̂."
+      "explanation": "Midpoint = ((2 + 4)/2, (3 + 1)/2, (4 − 2)/2) = (3, 2, 1): 3î + 2ĵ + k̂."
     },
     {
       "id": "c12-m10-mcq-13",
@@ -277,7 +277,7 @@ export const c12Math10: ChapterContent = {
         "D):   3"
       ],
       "correctAnswer": "C",
-      "explanation": "ĵ × k̂ = î ⇒ î · î = 1. Next, î × k̂ = −ĵ ⇒ ĵ · (−ĵ) = −1. Next, î × ĵ = k̂ ⇒ k̂ · k̂ = 1. Sum = 1 − 1 + 1 = 1."
+      "explanation": "ĵ × k̂ = î, î × k̂ = −ĵ, î × ĵ = k̂, so the sum is 1 − 1 + 1 = 1."
     },
     {
       "id": "c12-m10-mcq-16",
@@ -289,7 +289,7 @@ export const c12Math10: ChapterContent = {
         "D):   π"
       ],
       "correctAnswer": "B",
-      "explanation": "|a⃗||b⃗||cos θ| = |a⃗||b⃗| sin θ ⇒ |cos θ| = sin θ. Of the given options, this is true only for θ = π/4."
+      "explanation": "|cos θ| = sin θ; among the options this holds only for θ = π/4."
     },
     {
       "id": "c12-m10-mcq-17",
@@ -301,7 +301,7 @@ export const c12Math10: ChapterContent = {
         "D):   √8"
       ],
       "correctAnswer": "A",
-      "explanation": "|a⃗|² − |b⃗|² = 8 ⇒ 64|b⃗|² − |b⃗|² = 8 ⇒ 63|b⃗|² = 8 ⇒ |b⃗|² = 8/63 ⇒ |b⃗| = √(8/63) = 2√2/(3√7)."
+      "explanation": "|a⃗|² − |b⃗|² = 63|b⃗|² = 8, so |b⃗| = √(8/63) = 2√2/(3√7)."
     },
     {
       "id": "c12-m10-mcq-18",
@@ -313,7 +313,7 @@ export const c12Math10: ChapterContent = {
         "D):   (1/√2, 1/√2, 0)"
       ],
       "correctAnswer": "C",
-      "explanation": "If equally inclined, α = β = γ, so cos²α + cos²α + cos²α = 1 ⇒ 3 cos²α = 1 ⇒ cos α = ±1/√3. Hence the direction cosines are (±1/√3, ±1/√3, ±1/√3), all three with the same sign."
+      "explanation": "α = β = γ gives 3 cos²α = 1, so each direction cosine is ±1/√3."
     },
     {
       "id": "c12-m10-mcq-19",
@@ -325,7 +325,7 @@ export const c12Math10: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "C",
-      "explanation": "|a⃗ + b⃗ + c⃗|² = |a⃗|² + |b⃗|² + |c⃗|² + 2(a⃗ · b⃗ + b⃗ · c⃗ + c⃗ · a⃗) = 0 ⇒ 1 + 1 + 1 + 2S = 0 ⇒ 3 + 2S = 0 ⇒ S = −3/2."
+      "explanation": "|a⃗ + b⃗ + c⃗|² = 3 + 2S = 0, so S = −3/2."
     },
     {
       "id": "c12-m10-mcq-20",
@@ -337,7 +337,7 @@ export const c12Math10: ChapterContent = {
         "D):   |a⃗|² − |b⃗|²"
       ],
       "correctAnswer": "C",
-      "explanation": "(a⃗ − b⃗) × (a⃗ + b⃗) = a⃗ × a⃗ + a⃗ × b⃗ − b⃗ × a⃗ − b⃗ × b⃗ = 0⃗ + a⃗ × b⃗ + a⃗ × b⃗ − 0⃗ = 2(a⃗ × b⃗)."
+      "explanation": "a⃗ × a⃗ = b⃗ × b⃗ = 0⃗ and −b⃗ × a⃗ = a⃗ × b⃗, so it is 2(a⃗ × b⃗)."
     },
     {
       "id": "c12-m10-mcq-21",
@@ -349,7 +349,7 @@ export const c12Math10: ChapterContent = {
         "D):   λ = 3, μ = 9"
       ],
       "correctAnswer": "A",
-      "explanation": "Parallel vectors have proportional direction ratios: 2/1 = 6/λ = 27/μ ⇒ 2 = 6/λ ⇒ λ = 3, and 2 = 27/μ ⇒ μ = 27/2."
+      "explanation": "Parallel vectors: 2/1 = 6/λ = 27/μ, so λ = 3 and μ = 27/2."
     },
     {
       "id": "c12-m10-mcq-22",
@@ -361,7 +361,7 @@ export const c12Math10: ChapterContent = {
         "D):   2π/3"
       ],
       "correctAnswer": "D",
-      "explanation": "|a⃗ + b⃗|² = |a⃗|² + |b⃗|² + 2|a⃗||b⃗| cos θ ⇒ 1² = 1² + 1² + 2(1)(1) cos θ ⇒ 1 = 2 + 2 cos θ ⇒ 2 cos θ = −1 ⇒ cos θ = −1/2 ⇒ θ = 2π/3."
+      "explanation": "|a⃗ + b⃗|² = 2 + 2 cos θ = 1 gives cos θ = −1/2, so θ = 2π/3."
     },
     {
       "id": "c12-m10-mcq-23",
@@ -373,7 +373,7 @@ export const c12Math10: ChapterContent = {
         "D):   √450/2 sq units"
       ],
       "correctAnswer": "A",
-      "explanation": "a⃗ × b⃗ = 20î + 5ĵ − 5k̂. Area = |a⃗ × b⃗| = √(20² + 5² + (−5)²) = √(400 + 25 + 25) = √450 = 15√2 sq units."
+      "explanation": "a⃗ × b⃗ = 20î + 5ĵ − 5k̂, so area = √450 = 15√2 sq units."
     },
     {
       "id": "c12-m10-mcq-24",
@@ -385,7 +385,7 @@ export const c12Math10: ChapterContent = {
         "D):   −8"
       ],
       "correctAnswer": "C",
-      "explanation": "a⃗ + λb⃗ = (2 − λ)î + (2 + 2λ)ĵ + (3 + λ)k̂. Orthogonal to c⃗ ⇒ (a⃗ + λb⃗) · c⃗ = 0 ⇒ 3(2 − λ) + 1(2 + 2λ) + 0 = 0 ⇒ 6 − 3λ + 2 + 2λ = 0 ⇒ 8 − λ = 0 ⇒ λ = 8."
+      "explanation": "(a⃗ + λb⃗) · c⃗ = 3(2 − λ) + (2 + 2λ) = 8 − λ = 0, so λ = 8."
     },
     {
       "id": "c12-m10-mcq-25",
@@ -397,7 +397,7 @@ export const c12Math10: ChapterContent = {
         "D):   π/2"
       ],
       "correctAnswer": "B",
-      "explanation": "|a⃗ × b⃗| = |a⃗||b⃗| sin θ = 1 ⇒ (3)(√2/3) sin θ = 1 ⇒ √2 sin θ = 1 ⇒ sin θ = 1/√2 ⇒ θ = π/4."
+      "explanation": "|a⃗||b⃗| sin θ = 3 × (√2/3) sin θ = 1, so sin θ = 1/√2 and θ = π/4."
     }
   ]
 };

@@ -125,7 +125,7 @@ export const c11Math1: ChapterContent = {
         "D):   The collection of best footballers of all time"
       ],
       "correctAnswer": "B",
-      "explanation": "'Natural numbers less than 50' is well-defined with definite elements {1, 2, ..., 49}. The terms 'difficult', 'handsome', and 'best' are subjective."
+      "explanation": "Natural numbers less than 50 are definite; difficult, handsome and best are opinions."
     },
     {
       "id": "c11-math-1-mcq-2",
@@ -161,7 +161,7 @@ export const c11Math1: ChapterContent = {
         "D):   [−3, 5)"
       ],
       "correctAnswer": "C",
-      "explanation": "The strict inequality '<' at −3 gives an open parenthesis '(', and '≤' at 5 gives a closed bracket ']', resulting in (−3, 5]."
+      "explanation": "−3 is excluded (strict <) and 5 is included (≤), so the interval is (−3, 5]."
     },
     {
       "id": "c11-math-1-mcq-5",
@@ -185,7 +185,7 @@ export const c11Math1: ChapterContent = {
         "D):   {x : x + 2 = 5, x ∈ ℤ}"
       ],
       "correctAnswer": "C",
-      "explanation": "x² = 9 gives x = ±3, which are odd integers. No even integer satisfies x² = 9, so this set is empty."
+      "explanation": "x² = 9 gives x = ±3, both odd, so no even integer fits: the set is empty."
     },
     {
       "id": "c11-math-1-mcq-7",
@@ -197,7 +197,7 @@ export const c11Math1: ChapterContent = {
         "D):   (A ∩ B)′"
       ],
       "correctAnswer": "B",
-      "explanation": "De Morgan's First Law states that the complement of a union is the intersection of the complements: (A ∪ B)′ = A′ ∩ B′."
+      "explanation": "De Morgan's law: complement of a union = intersection of complements, A′ ∩ B′."
     },
     {
       "id": "c11-math-1-mcq-8",
@@ -233,7 +233,7 @@ export const c11Math1: ChapterContent = {
         "D):   ∅"
       ],
       "correctAnswer": "A",
-      "explanation": "The complement of the complement of a set A returns the original set A (Law of Double Complementation)."
+      "explanation": "Taking the complement twice gives back the set: (A′)′ = A."
     },
     {
       "id": "c11-math-1-mcq-11",
@@ -281,7 +281,7 @@ export const c11Math1: ChapterContent = {
         "D):   A − B"
       ],
       "correctAnswer": "B",
-      "explanation": "When A is a subset of B, every element of A is already in B, so their intersection is A itself."
+      "explanation": "Every element of A is already in B, so A ∩ B = A."
     },
     {
       "id": "c11-math-1-mcq-15",
@@ -305,7 +305,7 @@ export const c11Math1: ChapterContent = {
         "D):   {1, 2} ∈ A"
       ],
       "correctAnswer": "C",
-      "explanation": "{3, 4} is an element of A. Therefore, the set containing that element, {{3, 4}}, is a subset of A."
+      "explanation": "{3, 4} is an element of A, so the set {{3, 4}} is a subset of A."
     },
     {
       "id": "c11-math-1-mcq-17",
@@ -353,7 +353,7 @@ export const c11Math1: ChapterContent = {
         "D):   ∅"
       ],
       "correctAnswer": "D",
-      "explanation": "Elements of A are 4n − 1, which are all odd numbers {3, 7, 11, ...}. Elements of B are even numbers. Thus A ∩ B = ∅."
+      "explanation": "A = {3, 7, 11, …} has only odd numbers and B only even ones, so A ∩ B = ∅."
     },
     {
       "id": "c11-math-1-mcq-21",

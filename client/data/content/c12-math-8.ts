@@ -95,7 +95,7 @@ export const c12Math8: ChapterContent = {
         "D):   (πab)/4"
       ],
       "correctAnswer": "A",
-      "explanation": "Area of ellipse = 4 × (1st quadrant area) = 4 · (b/a) ∫ [0 to a] √(a² − x²) dx = 4 · (πab/4) = πab."
+      "explanation": "Area = 4 × (b/a) ∫ [0 to a] √(a² − x²) dx = 4 × πab/4 = πab."
     },
     {
       "id": "c12-math-8-mcq-3",
@@ -143,7 +143,7 @@ export const c12Math8: ChapterContent = {
         "D):   2π"
       ],
       "correctAnswer": "A",
-      "explanation": "The area of a full circle is π(2²) = 4π. In the first quadrant, area = (4π)/4 = π sq. units."
+      "explanation": "It is a quarter of the circle of radius 2: (1/4) × 4π = π."
     },
     {
       "id": "c12-math-8-mcq-7",
@@ -155,7 +155,7 @@ export const c12Math8: ChapterContent = {
         "D):   9/2"
       ],
       "correctAnswer": "B",
-      "explanation": "Area = ∫ [0 to 3] x dy = ∫ [0 to 3] (y²/4) dy = (1/4) [y³/3] [0 to 3] = (1/12)(27) = 9/4 sq. units."
+      "explanation": "Area = ∫ [0 to 3] (y²/4) dy = 27/12 = 9/4 sq units."
     },
     {
       "id": "c12-math-8-mcq-8",
@@ -167,7 +167,7 @@ export const c12Math8: ChapterContent = {
         "D):   1"
       ],
       "correctAnswer": "B",
-      "explanation": "Since x³ is negative on [−1, 0], Area = |∫ [−1 to 0] x³ dx| + ∫ [0 to 1] x³ dx = 1/4 + 1/4 = 1/2 sq. units."
+      "explanation": "x³ is negative on [−1, 0], so area = 1/4 + 1/4 = 1/2 sq units."
     },
     {
       "id": "c12-math-8-mcq-9",
@@ -203,7 +203,7 @@ export const c12Math8: ChapterContent = {
         "D):   1/12"
       ],
       "correctAnswer": "B",
-      "explanation": "Intersection points at x = 0, 1. Area = ∫ [0 to 1] (x − x²) dx = [x²/2 − x³/3] [0 to 1] = 1/2 − 1/3 = 1/6 sq. units."
+      "explanation": "Area = ∫ [0 to 1] (x − x²) dx = 1/2 − 1/3 = 1/6."
     },
     {
       "id": "c12-math-8-mcq-12",
@@ -215,7 +215,7 @@ export const c12Math8: ChapterContent = {
         "D):   3/4"
       ],
       "correctAnswer": "B",
-      "explanation": "The curves meet at x = 0 and x = 1. Area = ∫ [0 to 1] (2√x − 2x) dx = 4/3 − 1 = 1/3 sq. units."
+      "explanation": "Area = ∫ [0 to 1] (2√x − 2x) dx = 4/3 − 1 = 1/3."
     },
     {
       "id": "c12-math-8-mcq-13",
@@ -227,7 +227,7 @@ export const c12Math8: ChapterContent = {
         "D):   (16a²)/(3m³)"
       ],
       "correctAnswer": "A",
-      "explanation": "Intersection is at x = 4a/m². Integration gives Area = (32a²)/(3m³) − (8a²)/m³ = (8a²)/(3m³) sq. units."
+      "explanation": "They meet at x = 4a/m²; area = 32a²/(3m³) − 8a²/m³ = 8a²/(3m³)."
     },
     {
       "id": "c12-math-8-mcq-14",
@@ -239,7 +239,7 @@ export const c12Math8: ChapterContent = {
         "D):   2(π + 2)"
       ],
       "correctAnswer": "B",
-      "explanation": "Area = (Quadrant of circle) − (Area of triangle) = π(2²)/4 − (1/2)(2)(2) = π − 2 sq. units."
+      "explanation": "Quarter circle minus triangle: π − (1/2)(2)(2) = π − 2."
     },
     {
       "id": "c12-math-8-mcq-15",
@@ -251,7 +251,7 @@ export const c12Math8: ChapterContent = {
         "D):   2√2"
       ],
       "correctAnswer": "B",
-      "explanation": "The two halves are equal: ∫ [0 to a] √x dx = (1/2) ∫ [0 to 4] √x dx ⇒ a√a = (1/2)(8) = 4 ⇒ a³ = 16 ⇒ a = ∛16, which is the same as 4 to the power 2/3."
+      "explanation": "Half of ∫ [0 to 4] √x dx gives (2/3)a√a = 8/3, so a³ = 16 and a = ∛16."
     },
     {
       "id": "c12-math-8-mcq-16",
@@ -263,7 +263,7 @@ export const c12Math8: ChapterContent = {
         "D):   2π"
       ],
       "correctAnswer": "C",
-      "explanation": "Total geometric area = ∫ [0 to π] sin x dx + |∫ [π to 2π] sin x dx| = 2 + |−2| = 4 sq. units."
+      "explanation": "∫ [0 to π] sin x dx = 2, and the part below the axis adds |−2| = 2: total 4."
     },
     {
       "id": "c12-math-8-mcq-17",
@@ -287,7 +287,7 @@ export const c12Math8: ChapterContent = {
         "D):   16 sq. units"
       ],
       "correctAnswer": "B",
-      "explanation": "Lines are y = 2x + 1 and y = 3x + 1 from x = 0 to 4. Area = ∫ [0 to 4] [ (3x + 1) − (2x + 1) ] dx = [x²/2] [0 to 4] = 8 sq. units."
+      "explanation": "Area = ∫ [0 to 4] [(3x + 1) − (2x + 1)] dx = 16/2 = 8 sq units."
     },
     {
       "id": "c12-math-8-mcq-19",
@@ -299,7 +299,7 @@ export const c12Math8: ChapterContent = {
         "D):   √2"
       ],
       "correctAnswer": "B",
-      "explanation": "Bounded between x = 0 and x = π/4: Area = ∫ [0 to π/4] (cos x − sin x) dx = [sin x + cos x] [0 to π/4] = √2 − 1 sq. units."
+      "explanation": "Area = ∫ [0 to π/4] (cos x − sin x) dx = √2 − 1."
     },
     {
       "id": "c12-math-8-mcq-20",
@@ -311,7 +311,7 @@ export const c12Math8: ChapterContent = {
         "D):   (4/3)(8π + √3)"
       ],
       "correctAnswer": "C",
-      "explanation": "Circle area is 16π. The interior area to the parabola is (16π/3) + (4√3/3). Subtracting gives (4/3)(8π − √3) sq. units."
+      "explanation": "Circle 16π minus the part inside the parabola, (4/3)(4π + √3), is (4/3)(8π − √3)."
     },
     {
       "id": "c12-math-8-mcq-21",
@@ -323,7 +323,7 @@ export const c12Math8: ChapterContent = {
         "D):   16 a²"
       ],
       "correctAnswer": "A",
-      "explanation": "The parabolas meet at (0, 0) and (4a, 4a). Area = ∫ [0 to 4a] (2√(ax) − x²/(4a)) dx = 32a²/3 − 16a²/3 = 16a²/3 sq. units."
+      "explanation": "They meet at (0, 0) and (4a, 4a): area = 32a²/3 − 16a²/3 = 16a²/3."
     },
     {
       "id": "c12-math-8-mcq-22",
@@ -335,7 +335,7 @@ export const c12Math8: ChapterContent = {
         "D):   1/2"
       ],
       "correctAnswer": "B",
-      "explanation": "In 1st quadrant, Area = ∫ [0 to 1] (x − x²) dx = 1/6. By y‑axis symmetry, Total Area = 2 × (1/6) = 1/3 sq. units."
+      "explanation": "Each half is ∫ [0 to 1] (x − x²) dx = 1/6, so the total area is 2 × 1/6 = 1/3."
     },
     {
       "id": "c12-math-8-mcq-23",
@@ -347,7 +347,7 @@ export const c12Math8: ChapterContent = {
         "D):   11 sq. units"
       ],
       "correctAnswer": "A",
-      "explanation": "Area = ∫ [0 to 3] (x² + 2 − x) dx = [x³/3 − x²/2 + 2x] [0 to 3] = 9 − 9/2 + 6 = 21/2 sq. units."
+      "explanation": "Area = ∫ [0 to 3] (x² + 2 − x) dx = 9 − 9/2 + 6 = 21/2."
     },
     {
       "id": "c12-math-8-mcq-24",
@@ -371,7 +371,7 @@ export const c12Math8: ChapterContent = {
         "D):   (ab/2)(π − 1)"
       ],
       "correctAnswer": "A",
-      "explanation": "Area = (Quadrant of ellipse) − (Area of triangle OAB) = (πab/4) − (ab/2) = (ab/4)(π − 2) sq. units."
+      "explanation": "Quarter ellipse minus triangle: πab/4 − ab/2 = (ab/4)(π − 2)."
     }
   ]
 };
