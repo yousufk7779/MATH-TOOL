@@ -58,11 +58,11 @@ export const c11Chem5Mcqs = [
     "question": "According to Mayer's relation, for one mole of an ideal gas:",
     "options": [
       "A):   Cₚ + Cᵥ = R",
-      "B):   Cₚ − Cᵥ = R",
+      "B):   Cₚ / Cᵥ = R",
       "C):   Cᵥ − Cₚ = R",
-      "D):   Cₚ / Cᵥ = R"
+      "D):   Cₚ − Cᵥ = R"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Mayer's equation states that Cₚ − Cᵥ = R for one mole of an ideal gas."
   },
   {
@@ -70,11 +70,11 @@ export const c11Chem5Mcqs = [
     "question": "A Bomb Calorimeter measures heat change at:",
     "options": [
       "A):   Constant pressure (ΔH)",
-      "B):   Constant volume (ΔU)",
+      "B):   Zero pressure",
       "C):   Constant temperature",
-      "D):   Zero pressure"
+      "D):   Constant volume (ΔU)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "A bomb calorimeter is sealed and rigid (ΔV = 0), so it measures qᵥ = ΔU."
   },
   {
@@ -82,23 +82,23 @@ export const c11Chem5Mcqs = [
     "question": "The standard enthalpy of formation (ΔfH°) is zero by convention for which of the following?",
     "options": [
       "A):   C (diamond)",
-      "B):   C (graphite)",
+      "B):   CO₂ (g)",
       "C):   H₂O (l)",
-      "D):   CO₂ (g)"
+      "D):   C (graphite)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Graphite is the most stable form of carbon at 298 K and 1 bar, so its ΔfH° = 0."
   },
   {
     "id": "c11-chem-5-mcq-8",
     "question": "Hess's Law is a direct consequence of:",
     "options": [
-      "A):   Conservation of mass",
-      "B):   First Law of Thermodynamics (Conservation of Energy)",
+      "A):   First Law of Thermodynamics (Conservation of Energy)",
+      "B):   Conservation of mass",
       "C):   Second Law of Thermodynamics",
       "D):   Le Chatelier's Principle"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Enthalpy change does not depend on path; this follows from conservation of energy."
   },
   {
@@ -106,11 +106,11 @@ export const c11Chem5Mcqs = [
     "question": "What is the SI unit of Entropy?",
     "options": [
       "A):   J mol⁻¹",
-      "B):   J K⁻¹ mol⁻¹",
-      "C):   kJ mol⁻¹",
+      "B):   kJ mol⁻¹",
+      "C):   J K⁻¹ mol⁻¹",
       "D):   N m⁻²"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Entropy ΔS = q(rev) / T, giving units of Joules per Kelvin per mole (J K⁻¹ mol⁻¹)."
   },
   {
@@ -130,23 +130,23 @@ export const c11Chem5Mcqs = [
     "question": "For a process to be spontaneous at constant temperature and pressure, the Gibbs Free Energy change must be:",
     "options": [
       "A):   ΔG > 0",
-      "B):   ΔG < 0",
+      "B):   ΔG = ΔH",
       "C):   ΔG = 0",
-      "D):   ΔG = ΔH"
+      "D):   ΔG < 0"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "The criterion for spontaneity at constant T and p is ΔG < 0 (negative)."
   },
   {
     "id": "c11-chem-5-mcq-12",
     "question": "Under what conditions is a reaction spontaneous at all temperatures?",
     "options": [
-      "A):   ΔH > 0 and ΔS > 0",
-      "B):   ΔH < 0 and ΔS > 0",
+      "A):   ΔH < 0 and ΔS > 0",
+      "B):   ΔH > 0 and ΔS > 0",
       "C):   ΔH < 0 and ΔS < 0",
       "D):   ΔH > 0 and ΔS < 0"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "With ΔH < 0 and ΔS > 0, ΔG = ΔH − TΔS is negative at every temperature."
   },
   {
@@ -154,11 +154,11 @@ export const c11Chem5Mcqs = [
     "question": "The Third Law of Thermodynamics states that the entropy of a pure, perfectly crystalline substance is zero at:",
     "options": [
       "A):   0°C",
-      "B):   0 K",
-      "C):   298 K",
+      "B):   298 K",
+      "C):   0 K",
       "D):   100 K"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Third law: a perfect crystal has zero entropy at absolute zero (0 K)."
   },
   {

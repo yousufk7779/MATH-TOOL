@@ -22,23 +22,23 @@ export const c12Zoo1Mcqs = [
     "question": "Which cells in the human testis synthesize and secrete testosterone androgens under LH stimulation?",
     "options": [
       "A):   Sertoli cells",
-      "B):   Leydig cells (Interstitial cells)",
+      "B):   Primary spermatocytes",
       "C):   Spermatogonia",
-      "D):   Primary spermatocytes"
+      "D):   Leydig cells (Interstitial cells)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Leydig cells, between the seminiferous tubules, make testosterone under LH (ICSH)."
   },
   {
     "id": "c12-zoo-1-mcq-3",
     "question": "The structural organ where human spermatozoa acquire physiological maturity and motility is the:",
     "options": [
-      "A):   Rete testis",
-      "B):   Epididymis",
+      "A):   Epididymis",
+      "B):   Rete testis",
       "C):   Seminal vesicle",
       "D):   Vas deferens"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Sperms mature and gain the power to swim while passing through the epididymis."
   },
   {
@@ -58,23 +58,23 @@ export const c12Zoo1Mcqs = [
     "question": "In the human female reproductive tract, fertilization normally occurs in the:",
     "options": [
       "A):   Infundibulum",
-      "B):   Ampulla of Fallopian tube",
+      "B):   Cervix",
       "C):   Uterine cavity",
-      "D):   Cervix"
+      "D):   Ampulla of Fallopian tube"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Fertilization takes place in the ampulla of the fallopian tube (oviduct)."
   },
   {
     "id": "c12-zoo-1-mcq-6",
     "question": "The fluid-filled cavity characteristic of tertiary and mature Graafian follicles is termed the:",
     "options": [
-      "A):   Blastocoel",
-      "B):   Antrum",
+      "A):   Antrum",
+      "B):   Blastocoel",
       "C):   Archenteron",
       "D):   Perivitelline space"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "The antrum is the fluid-filled cavity of tertiary and Graafian follicles."
   },
   {
@@ -82,23 +82,23 @@ export const c12Zoo1Mcqs = [
     "question": "The transformation of non-motile haploid spermatids into motile spermatozoa is specifically termed:",
     "options": [
       "A):   Spermatocytogenesis",
-      "B):   Spermiogenesis",
+      "B):   Insemination",
       "C):   Spermiation",
-      "D):   Insemination"
+      "D):   Spermiogenesis"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Spermiogenesis changes round spermatids into tailed, motile spermatozoa."
   },
   {
     "id": "c12-zoo-1-mcq-8",
     "question": "The hydrolytic enzyme-rich cap covering the anterior half of the sperm nucleus is the:",
     "options": [
-      "A):   Nebenkern",
-      "B):   Acrosome",
+      "A):   Acrosome",
+      "B):   Nebenkern",
       "C):   Centriole",
       "D):   Corona radiata"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "The acrosome is a cap of enzymes that help the sperm digest the egg coverings."
   },
   {
@@ -106,11 +106,11 @@ export const c12Zoo1Mcqs = [
     "question": "In human females, oogenesis is arrested at which specific stage of meiosis in a newborn infant?",
     "options": [
       "A):   Metaphase II",
-      "B):   Diplotene of Prophase I",
-      "C):   Anaphase I",
+      "B):   Anaphase I",
+      "C):   Diplotene of Prophase I",
       "D):   Telophase II"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Primary oocytes start meiosis I before birth and stay arrested in prophase I."
   },
   {
@@ -118,23 +118,23 @@ export const c12Zoo1Mcqs = [
     "question": "Ovulation on Day 14 of the human menstrual cycle is triggered primarily by a sharp surge in:",
     "options": [
       "A):   Progesterone",
-      "B):   Luteinizing Hormone (LH)",
+      "B):   Prolactin",
       "C):   Oxytocin",
-      "D):   Prolactin"
+      "D):   Luteinizing Hormone (LH)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "The mid-cycle LH surge bursts the Graafian follicle and releases the egg (ovulation)."
   },
   {
     "id": "c12-zoo-1-mcq-11",
     "question": "The temporary endocrine structure formed from the ruptured Graafian follicle after ovulation is the:",
     "options": [
-      "A):   Corpus albicans",
-      "B):   Corpus luteum",
+      "A):   Corpus luteum",
+      "B):   Corpus albicans",
       "C):   Corpus callosum",
       "D):   Zona pellucida"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "The ruptured follicle becomes the corpus luteum, which secretes progesterone."
   },
   {
@@ -142,11 +142,11 @@ export const c12Zoo1Mcqs = [
     "question": "The slow block to polyspermy during fertilization is mediated by the:",
     "options": [
       "A):   Capacitation reaction",
-      "B):   Cortical Reaction",
-      "C):   Acrosomal reaction",
+      "B):   Acrosomal reaction",
+      "C):   Cortical Reaction",
       "D):   Foetal ejection reflex"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "The cortical reaction changes the zona pellucida so no more sperms can enter."
   },
   {
@@ -154,23 +154,23 @@ export const c12Zoo1Mcqs = [
     "question": "The solid sphere of 8 to 16 blastomeres produced by cleavage of the zygote is called the:",
     "options": [
       "A):   Blastocyst",
-      "B):   Morula",
+      "B):   Trophoblast",
       "C):   Gastrula",
-      "D):   Trophoblast"
+      "D):   Morula"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "The solid mulberry-like ball of 8–16 blastomeres is termed the Morula."
   },
   {
     "id": "c12-zoo-1-mcq-14",
     "question": "Which cell layer of the blastocyst directly attaches to the endometrial epithelium during Implantation?",
     "options": [
-      "A):   Inner Cell Mass",
-      "B):   Trophoblast",
+      "A):   Trophoblast",
+      "B):   Inner Cell Mass",
       "C):   Corona radiata",
       "D):   Mesoderm"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "The outer trophoblast layer sticks to the endometrium, causing implantation."
   },
   {
@@ -178,11 +178,11 @@ export const c12Zoo1Mcqs = [
     "question": "Which hormone detected in maternal urine serves as the basis for clinical pregnancy test kits?",
     "options": [
       "A):   Estrogen",
-      "B):   human Chorionic Gonadotropin (hCG)",
-      "C):   Prolactin",
+      "B):   Prolactin",
+      "C):   human Chorionic Gonadotropin (hCG)",
       "D):   Oxytocin"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "hCG made by the implanted embryo appears in the mother's urine, confirming pregnancy."
   },
   {

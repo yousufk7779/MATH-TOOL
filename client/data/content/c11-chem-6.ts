@@ -10,11 +10,11 @@ export const c11Chem6Mcqs = [
     "question": "At dynamic chemical equilibrium:",
     "options": [
       "A):   Reactants are completely converted to products",
-      "B):   Rates of forward and reverse reactions are equal",
+      "B):   Reactions stop completely",
       "C):   Concentrations of reactants and products must be equal",
-      "D):   Reactions stop completely"
+      "D):   Rates of forward and reverse reactions are equal"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "At dynamic equilibrium, forward and reverse rates are equal, so concentrations stay fixed."
   },
   {
@@ -22,11 +22,11 @@ export const c11Chem6Mcqs = [
     "question": "For the reaction: H₂(g) + I₂(g) ⇌ 2HI(g), the relation between Kp and Kc is:",
     "options": [
       "A):   Kp = Kc(RT)",
-      "B):   Kp = Kc",
+      "B):   Kp = Kc(RT)²",
       "C):   Kp = Kc(RT)⁻¹",
-      "D):   Kp = Kc(RT)²"
+      "D):   Kp = Kc"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Δn(g) = 2 − (1 + 1) = 0. Therefore, Kp = Kc(RT)⁰ = Kc."
   },
   {
@@ -34,11 +34,11 @@ export const c11Chem6Mcqs = [
     "question": "If Reaction Quotient Qc is less than Equilibrium Constant Kc (Qc < Kc), the reaction will:",
     "options": [
       "A):   Proceed in the reverse direction",
-      "B):   Proceed in the forward direction",
+      "B):   Stop reacting",
       "C):   Remain in equilibrium",
-      "D):   Stop reacting"
+      "D):   Proceed in the forward direction"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Qc < Kc means too few products, so the reaction moves forward to reach equilibrium."
   },
   {
@@ -81,12 +81,12 @@ export const c11Chem6Mcqs = [
     "id": "c11-chem-6-mcq-7",
     "question": "What is the conjugate base of HCO₃⁻?",
     "options": [
-      "A):   H₂CO₃",
-      "B):   CO₃²⁻",
+      "A):   CO₃²⁻",
+      "B):   H₂CO₃",
       "C):   CO₂",
       "D):   H⁺"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "A conjugate base is formed by removing one proton (H⁺) from the acid: HCO₃⁻ − H⁺ = CO₃²⁻."
   },
   {
@@ -106,23 +106,23 @@ export const c11Chem6Mcqs = [
     "question": "The value of the ionic product of water (Kw) at 25°C is:",
     "options": [
       "A):   1.0 × 10⁻⁷",
-      "B):   1.0 × 10⁻¹⁴",
+      "B):   1.0 × 10⁻¹",
       "C):   1.0 × 10⁻¹⁰",
-      "D):   1.0 × 10⁻¹"
+      "D):   1.0 × 10⁻¹⁴"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "At 25°C (298 K), Kw = [H₃O⁺][OH⁻] = (10⁻⁷)(10⁻⁷) = 1.0 × 10⁻¹⁴ mol² L⁻²."
   },
   {
     "id": "c11-chem-6-mcq-10",
     "question": "What is the pH of a 0.001 M NaOH solution at 25°C?",
     "options": [
-      "A):   3",
-      "B):   11",
+      "A):   11",
+      "B):   3",
       "C):   14",
       "D):   7"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "[OH⁻] = 10⁻³ M ⇒ pOH = −log(10⁻³) = 3 ⇒ pH = 14 − pOH = 14 − 3 = 11."
   },
   {

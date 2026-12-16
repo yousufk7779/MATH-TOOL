@@ -10,11 +10,11 @@ export const c12Chem2Mcqs = [
     "question": "The SI unit of specific conductivity (κ − kappa) is:",
     "options": [
       "A):   S cm⁻¹",
-      "B):   S m⁻¹",
+      "B):   Ω m",
       "C):   S m² mol⁻¹",
-      "D):   Ω m"
+      "D):   S m⁻¹"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "The SI unit of κ is siemens per metre, S m⁻¹; S cm⁻¹ is the CGS unit."
   },
   {
@@ -34,11 +34,11 @@ export const c12Chem2Mcqs = [
     "question": "The cell constant (G*) of a conductivity cell is given by:",
     "options": [
       "A):   A/l",
-      "B):   l/A",
+      "B):   κ / R",
       "C):   R · A",
-      "D):   κ / R"
+      "D):   l/A"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Cell constant G* = l/A, where l is the electrode gap and A the electrode area."
   },
   {
@@ -57,12 +57,12 @@ export const c12Chem2Mcqs = [
     "id": "c12-chem-2-mcq-5",
     "question": "Limiting molar conductivity (Λ°m) of weak electrolytes like CH₃COOH is determined using:",
     "options": [
-      "A):   Debye-Hückel equation",
+      "A):   Kohlrausch's law of independent migration",
       "B):   Graphical extrapolation to zero concentration",
-      "C):   Kohlrausch's law of independent migration",
+      "C):   Debye-Hückel equation",
       "D):   Faraday's laws of electrolysis"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "a",
     "explanation": "Weak electrolyte plots cannot be extrapolated to C = 0, so Kohlrausch's law gives Λ°m."
   },
   {
@@ -71,22 +71,22 @@ export const c12Chem2Mcqs = [
     "options": [
       "A):   1 F (96500 C)",
       "B):   2 F (193000 C)",
-      "C):   3 F (289500 C)",
-      "D):   6 F (579000 C)"
+      "C):   6 F (579000 C)",
+      "D):   3 F (289500 C)"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "d",
     "explanation": "Al³⁺ + 3e⁻ → Al, so 1 mol Al needs 3 F = 3 × 96500 = 289500 C."
   },
   {
     "id": "c12-chem-2-mcq-7",
     "question": "During the electrolysis of aqueous NaCl (brine), the gas liberated at the anode is:",
     "options": [
-      "A):   Oxygen (O₂)",
-      "B):   Chlorine (Cl₂)",
+      "A):   Chlorine (Cl₂)",
+      "B):   Oxygen (O₂)",
       "C):   Hydrogen (H₂)",
       "D):   Nitrogen (N₂)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Oxygen has a high overpotential, so Cl⁻ is oxidised and Cl₂ forms at the anode."
   },
   {

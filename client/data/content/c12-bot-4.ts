@@ -10,11 +10,11 @@ export const c12Bot4Mcqs = [
     "question": "The differential equation representing the Verhulst-Pearl Logistic Population Growth model is:",
     "options": [
       "A):   dN/dt = rN",
-      "B):   dN/dt = rN((K-N)/K)",
+      "B):   dN/dt = r/K",
       "C):   Nₜ = N₀ eʳᵗ",
-      "D):   dN/dt = r/K"
+      "D):   dN/dt = rN((K-N)/K)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Logistic growth includes carrying capacity: dN/dt = rN((K-N)/K), an S-shaped curve."
   },
   {
@@ -22,11 +22,11 @@ export const c12Bot4Mcqs = [
     "question": "Gause's Competitive Exclusion Principle states that:",
     "options": [
       "A):   Larger organisms always outcompete smaller organisms",
-      "B):   Two species competing for the same limiting resources cannot coexist indefinitely",
+      "B):   Predation prevents competition among prey",
       "C):   Species always divide resources peacefully",
-      "D):   Predation prevents competition among prey"
+      "D):   Two species competing for the same limiting resources cannot coexist indefinitely"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Two species competing for the same limiting resource cannot live together for long."
   },
   {

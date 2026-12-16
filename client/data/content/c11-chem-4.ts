@@ -10,11 +10,11 @@ export const c11Chem4Mcqs = [
     "question": "Which of the following molecules has an incomplete octet on the central atom?",
     "options": [
       "A):   CH₄",
-      "B):   BF₃",
+      "B):   H₂O",
       "C):   NH₃",
-      "D):   H₂O"
+      "D):   BF₃"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "In BF₃, boron has only 6 valence electrons (3 bond pairs), so its octet is incomplete."
   },
   {
@@ -22,11 +22,11 @@ export const c11Chem4Mcqs = [
     "question": "The formal charge on the central Oxygen atom in an Ozone molecule (O₃) is:",
     "options": [
       "A):   0",
-      "B):   +1",
+      "B):   +2",
       "C):   −1",
-      "D):   +2"
+      "D):   +1"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "For central O: FC = 6 − 2 − 1/2(6) = +1."
   },
   {
@@ -81,12 +81,12 @@ export const c11Chem4Mcqs = [
     "id": "c11-chem-4-mcq-7",
     "question": "Why are the axial bonds longer and weaker than equatorial bonds in PCl₅?",
     "options": [
-      "A):   Axial bonds have greater s-character",
-      "B):   Axial bond pairs experience greater repulsion from equatorial pairs at 90°",
+      "A):   Axial bond pairs experience greater repulsion from equatorial pairs at 90°",
+      "B):   Axial bonds have greater s-character",
       "C):   Equatorial bonds are ionic",
       "D):   Phosphorus has an odd electron"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Axial pairs are repelled by 3 equatorial pairs at 90°, so axial bonds are longer."
   },
   {
@@ -94,11 +94,11 @@ export const c11Chem4Mcqs = [
     "question": "According to Molecular Orbital Theory, which of the following diatomic species is paramagnetic?",
     "options": [
       "A):   N₂",
-      "B):   O₂",
+      "B):   Li₂",
       "C):   C₂",
-      "D):   Li₂"
+      "D):   O₂"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "O₂ has two unpaired electrons in π*2p orbitals, so it is paramagnetic."
   },
   {
@@ -117,12 +117,12 @@ export const c11Chem4Mcqs = [
     "id": "c11-chem-4-mcq-10",
     "question": "Which of the following compounds exhibits intramolecular hydrogen bonding?",
     "options": [
-      "A):   p-Nitrophenol",
-      "B):   o-Nitrophenol",
+      "A):   o-Nitrophenol",
+      "B):   p-Nitrophenol",
       "C):   Water",
       "D):   Ethanol"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "In o-nitrophenol the adjacent −OH and −NO₂ groups form an H-bond inside the molecule."
   },
   {
@@ -130,23 +130,23 @@ export const c11Chem4Mcqs = [
     "question": "The shape of the Triiodide ion (I₃⁻) is:",
     "options": [
       "A):   Bent",
-      "B):   Linear",
+      "B):   Trigonal planar",
       "C):   T-shaped",
-      "D):   Trigonal planar"
+      "D):   Linear"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "I₃⁻: 2 bond pairs, 3 lone pairs (sp³d); lone pairs take equatorial spots, so linear."
   },
   {
     "id": "c11-chem-4-mcq-12",
     "question": "What is the hybridization of the central atom in Chlorine Trifluoride (ClF₃)?",
     "options": [
-      "A):   sp³",
-      "B):   sp³d",
+      "A):   sp³d",
+      "B):   sp³",
       "C):   sp³d²",
       "D):   sp²"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "ClF₃ has 3 bond pairs + 2 lone pairs: steric number 5, so sp³d (T-shaped)."
   },
   {
@@ -166,11 +166,11 @@ export const c11Chem4Mcqs = [
     "question": "Which of the following diatomic species has a Bond Order equal to 3.0?",
     "options": [
       "A):   O₂",
-      "B):   N₂",
+      "B):   B₂",
       "C):   F₂",
-      "D):   B₂"
+      "D):   N₂"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "N₂ (14 electrons) has BO = ½(10 − 4) = 3.0, representing a strong N≡N triple bond."
   },
   {

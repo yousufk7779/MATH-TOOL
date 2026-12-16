@@ -21,12 +21,12 @@ export const c12Zoo3Mcqs = [
     "id": "c12-zoo-3-mcq-2",
     "question": "Graft rejection following allogeneic organ transplantation is primarily mediated by:",
     "options": [
-      "A):   Humoral immunity",
-      "B):   Cell-Mediated Immunity (CMI)",
+      "A):   Cell-Mediated Immunity (CMI)",
+      "B):   Humoral immunity",
       "C):   Innate physical barriers",
       "D):   IgE antibodies"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "T-cells of cell-mediated immunity recognise the donor organ as foreign and reject it."
   },
   {
@@ -34,23 +34,23 @@ export const c12Zoo3Mcqs = [
     "question": "The immunoglobulin class that is a dimer and predominantly found in human Colostrum and saliva is:",
     "options": [
       "A):   IgG",
-      "B):   IgA",
+      "B):   IgM",
       "C):   IgE",
-      "D):   IgM"
+      "D):   IgA"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "IgA is found in colostrum, tears and saliva and protects the newborn."
   },
   {
     "id": "c12-zoo-3-mcq-4",
     "question": "Allergic hypersensitivity reactions are mediated by which antibody class and which inflammatory chemicals from mast cells?",
     "options": [
-      "A):   IgG and Pepsin",
-      "B):   IgE and Histamine/Serotonin",
+      "A):   IgE and Histamine/Serotonin",
+      "B):   IgG and Pepsin",
       "C):   IgM and Renin",
       "D):   IgA and Interferon"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "In allergy, IgE makes mast cells release histamine and serotonin."
   },
   {
@@ -70,23 +70,23 @@ export const c12Zoo3Mcqs = [
     "question": "The diagnostic agglutination test used to confirm Typhoid fever in clinical practice is the:",
     "options": [
       "A):   ELISA test",
-      "B):   Widal test",
+      "B):   Schick test",
       "C):   Western Blot",
-      "D):   Schick test"
+      "D):   Widal test"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "The Widal test confirms typhoid by detecting antibodies against Salmonella typhi."
   },
   {
     "id": "c12-zoo-3-mcq-7",
     "question": "Bacterial Pneumonia is caused by Streptococcus pneumoniae and:",
     "options": [
-      "A):   Salmonella typhi",
-      "B):   Haemophilus influenzae",
+      "A):   Haemophilus influenzae",
+      "B):   Salmonella typhi",
       "C):   Entamoeba histolytica",
       "D):   Wuchereria bancrofti"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Pneumonia is caused by Streptococcus pneumoniae and Haemophilus influenzae."
   },
   {
@@ -94,23 +94,23 @@ export const c12Zoo3Mcqs = [
     "question": "The Common Cold differs clinically from Pneumonia because rhinoviruses:",
     "options": [
       "A):   Infect the pulmonary alveoli",
-      "B):   Infect the nose and upper respiratory tract, but NOT the lungs",
+      "B):   Can be cured with penicillin",
       "C):   Are transmitted only by mosquitoes",
-      "D):   Can be cured with penicillin"
+      "D):   Infect the nose and upper respiratory tract, but NOT the lungs"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Rhinoviruses infect the nose and respiratory passage, not the lungs."
   },
   {
     "id": "c12-zoo-3-mcq-9",
     "question": "In Malaria, the toxic crystalline substance released upon the cyclical rupture of red blood cells is:",
     "options": [
-      "A):   Hirudin",
-      "B):   Haemozoin",
+      "A):   Haemozoin",
+      "B):   Hirudin",
       "C):   Bilirubin",
       "D):   Histamine"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Haemozoin, a toxin released when RBCs burst, causes the chill and high fever."
   },
   {
@@ -130,23 +130,23 @@ export const c12Zoo3Mcqs = [
     "question": "Which larvivorous biological control fish is introduced into freshwater bodies to feed on mosquito larvae?",
     "options": [
       "A):   Catla catla",
-      "B):   Gambusia",
+      "B):   Rohu",
       "C):   Clarias",
-      "D):   Rohu"
+      "D):   Gambusia"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Gambusia fish eat mosquito larvae, so they help control mosquitoes."
   },
   {
     "id": "c12-zoo-3-mcq-12",
     "question": "Amoebic Dysentery (Amoebiasis) in humans is caused by which parasitic protozoan?",
     "options": [
-      "A):   Ascaris lumbricoides",
-      "B):   Entamoeba histolytica",
+      "A):   Entamoeba histolytica",
+      "B):   Ascaris lumbricoides",
       "C):   Plasmodium vivax",
       "D):   Trichomonas vaginalis"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Entamoeba histolytica lives in the large intestine and causes amoebic dysentery."
   },
   {
@@ -166,11 +166,11 @@ export const c12Zoo3Mcqs = [
     "question": "Ringworm is a contagious human skin disease caused by fungi belonging to the genera:",
     "options": [
       "A):   Puccinia and Ustilago",
-      "B):   Microsporum, Trichophyton, and Epidermophyton",
-      "C):   Rhizopus and Mucor",
+      "B):   Rhizopus and Mucor",
+      "C):   Microsporum, Trichophyton, and Epidermophyton",
       "D):   Agaricus and Penicillium"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Ringworm is caused by the fungi Microsporum, Trichophyton and Epidermophyton."
   },
   {
@@ -178,23 +178,23 @@ export const c12Zoo3Mcqs = [
     "question": "Dengue fever is caused by a flavivirus transmitted to humans by which mosquito vector?",
     "options": [
       "A):   Anopheles stephensi",
-      "B):   Aedes aegypti",
+      "B):   Tsetse fly",
       "C):   Culex pipiens",
-      "D):   Tsetse fly"
+      "D):   Aedes aegypti"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "The female Aedes aegypti (yellow fever mosquito) transmits the Dengue virus."
   },
   {
     "id": "c12-zoo-3-mcq-16",
     "question": "The migration of malignant cancer cells to distant sites through the bloodstream to form secondary tumors is termed:",
     "options": [
-      "A):   Contact inhibition",
-      "B):   Metastasis",
+      "A):   Metastasis",
+      "B):   Contact inhibition",
       "C):   Infiltration",
       "D):   Transformation"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Metastasis is the spread of cancer cells through blood to form new tumours elsewhere."
   },
   {
@@ -202,11 +202,11 @@ export const c12Zoo3Mcqs = [
     "question": "Which biological response modifier is clinically administered to cancer patients to activate their immune system?",
     "options": [
       "A):   Histamine",
-      "B):   α-Interferon",
-      "C):   Morphine",
+      "B):   Morphine",
+      "C):   α-Interferon",
       "D):   Penicillin"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "α-Interferon activates the patient's immune system to destroy the tumour."
   },
   {

@@ -10,11 +10,11 @@ export const c12Phy6Mcqs = [
     "question": "A virtual, erect, and magnified image of an object can be formed by which of the following optical elements?",
     "options": [
       "A):   A convex mirror only",
-      "B):   A concave mirror or a convex lens",
+      "B):   A concave lens only",
       "C):   A plane mirror only",
-      "D):   A concave lens only"
+      "D):   A concave mirror or a convex lens"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "An object within the focus of a concave mirror or convex lens gives such an image."
   },
   {
@@ -34,11 +34,11 @@ export const c12Phy6Mcqs = [
     "question": "When a monochromatic light ray travels from glass (refractive index 1.5) into water (refractive index 1.33), its speed:",
     "options": [
       "A):   Decreases",
-      "B):   Increases",
+      "B):   Becomes zero",
       "C):   Remains strictly unchanged",
-      "D):   Becomes zero"
+      "D):   Increases"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Water is optically rarer than glass (1.33 < 1.5), so speed v = c/μ increases."
   },
   {
@@ -46,11 +46,11 @@ export const c12Phy6Mcqs = [
     "question": "Total internal reflection can occur only when a light ray travels:",
     "options": [
       "A):   From a rarer to a denser medium at any angle",
-      "B):   From a denser to a rarer medium with angle of incidence greater than critical angle",
+      "B):   From water to diamond at angle of incidence 90°",
       "C):   In vacuum only",
-      "D):   From water to diamond at angle of incidence 90°"
+      "D):   From a denser to a rarer medium with angle of incidence greater than critical angle"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "TIR needs light going from denser to rarer medium with i greater than the critical angle."
   },
   {
@@ -94,23 +94,23 @@ export const c12Phy6Mcqs = [
     "question": "For a prism of angle A = 60°, the angle of minimum deviation is 30°. The angle of incidence is:",
     "options": [
       "A):   30°",
-      "B):   45°",
+      "B):   90°",
       "C):   60°",
-      "D):   90°"
+      "D):   45°"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "i = (A + D(m))/2 = (60° + 30°)/2 = 90°/2 = 45°."
   },
   {
     "id": "c12-phy-6-mcq-9",
     "question": "The magnifying power of an astronomical telescope in normal adjustment is given by:",
     "options": [
-      "A):   − f(e)/f(o)",
-      "B):   − f(o)/f(e)",
+      "A):   − f(o)/f(e)",
+      "B):   − f(e)/f(o)",
       "C):   f(o) + f(e)",
       "D):   − (f(o) − f(e))"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "In normal adjustment (image at infinity), magnifying power m = − f(o)/f(e)."
   },
   {
@@ -142,23 +142,23 @@ export const c12Phy6Mcqs = [
     "question": "Two sources of light are said to be coherent if they have:",
     "options": [
       "A):   Same amplitude and different frequencies",
-      "B):   Same frequency and constant or zero phase difference",
+      "B):   Randomly fluctuating phases",
       "C):   Different speeds in vacuum",
-      "D):   Randomly fluctuating phases"
+      "D):   Same frequency and constant or zero phase difference"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Coherent sources have the same frequency and a constant (or zero) phase difference."
   },
   {
     "id": "c12-phy-6-mcq-13",
     "question": "In Young's double slit experiment, if the distance between the slits (d) is doubled, the fringe width (β):",
     "options": [
-      "A):   Is doubled",
-      "B):   Is halved",
+      "A):   Is halved",
+      "B):   Is doubled",
       "C):   Remains unchanged",
       "D):   Becomes four times"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "β = λD/d ∝ 1/d, so doubling d halves the fringe width."
   },
   {
@@ -166,11 +166,11 @@ export const c12Phy6Mcqs = [
     "question": "In Young's double slit experiment, the path difference for the 3rd dark fringe is:",
     "options": [
       "A):   3 λ",
-      "B):   5 λ/2",
-      "C):   3 λ/2",
+      "B):   3 λ/2",
+      "C):   5 λ/2",
       "D):   7 λ/2"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Dark fringe condition is Δx = (2n − 1) λ/2. For n = 3: Δx = (2(3) − 1) λ/2 = 5 λ/2."
   },
   {

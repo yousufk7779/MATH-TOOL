@@ -62,12 +62,12 @@ export const c8Math4: ChapterContent = {
     "id": "c8-m4-q2",
     "question": "Can a quadrilateral ABCD be constructed if only the lengths of its four sides are given?",
     "options": [
-      "A):   Yes, always",
-      "B):   No, a fifth measurement (diagonal or angle) is required",
+      "A):   No, a fifth measurement (diagonal or angle) is required",
+      "B):   Yes, always",
       "C):   Yes, if all sides are equal",
       "D):   Yes, if opposite sides are equal"
     ],
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "explanation": "Four sides do not fix the angles, so a diagonal or an angle is also needed."
   },
   {
@@ -75,11 +75,11 @@ export const c8Math4: ChapterContent = {
     "question": "To construct a unique parallelogram, what is the minimum number of measurements needed?",
     "options": [
       "A):   2",
-      "B):   3",
-      "C):   4",
+      "B):   4",
+      "C):   3",
       "D):   5"
     ],
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "explanation": "Two adjacent sides and one diagonal (or the included angle) are enough."
   },
   {

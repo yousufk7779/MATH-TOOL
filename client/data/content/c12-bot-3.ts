@@ -10,11 +10,11 @@ export const c12Bot3Mcqs = [
     "question": "The inherent genetic capacity of a single plant cell to regenerate into a whole complete plant is termed:",
     "options": [
       "A):   Pleiotropy",
-      "B):   Cellular Totipotency",
+      "B):   Apomixis",
       "C):   Parthenogenesis",
-      "D):   Apomixis"
+      "D):   Cellular Totipotency"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Totipotency is the power of one plant cell to grow into a whole new plant."
   },
   {
@@ -70,11 +70,11 @@ export const c12Bot3Mcqs = [
     "question": "The first commercially discovered antibiotic Penicillin was isolated by Alexander Fleming from:",
     "options": [
       "A):   Streptomyces griseus",
-      "B):   Penicillium notatum",
+      "B):   Bacillus subtilis",
       "C):   Aspergillus niger",
-      "D):   Bacillus subtilis"
+      "D):   Penicillium notatum"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Fleming discovered penicillin from the mould Penicillium notatum in 1928."
   },
   {
@@ -118,11 +118,11 @@ export const c12Bot3Mcqs = [
     "question": "Statins, which lower blood cholesterol by competitively inhibiting HMG-CoA reductase, are extracted from the yeast:",
     "options": [
       "A):   Saccharomyces cerevisiae",
-      "B):   Monascus purpureus",
+      "B):   Methanobacterium",
       "C):   Candida albicans",
-      "D):   Methanobacterium"
+      "D):   Monascus purpureus"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Statins from the yeast Monascus purpureus block the enzyme that makes cholesterol."
   },
   {
@@ -130,23 +130,23 @@ export const c12Bot3Mcqs = [
     "question": "During secondary sewage treatment, 'flocs' are structurally composed of:",
     "options": [
       "A):   Anaerobic bacteria and viruses",
-      "B):   Aerobic bacteria intertwined with fungal filaments",
+      "B):   Cyanobacteria and protozoans",
       "C):   Methanogenic bacteria and algae",
-      "D):   Cyanobacteria and protozoans"
+      "D):   Aerobic bacteria intertwined with fungal filaments"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Flocs are masses of aerobic bacteria joined with fungal threads that digest organic waste."
   },
   {
     "id": "c12-bot-3-mcq-12",
     "question": "A high value of Biochemical Oxygen Demand (BOD) in a water sample indicates:",
     "options": [
-      "A):   Water is pure and highly potable",
-      "B):   Water is heavily polluted with organic matter",
+      "A):   Water is heavily polluted with organic matter",
+      "B):   Water is pure and highly potable",
       "C):   Water has high dissolved oxygen concentration",
       "D):   Water contains zero microbial activity"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "High BOD means microbes need much oxygen to break down a lot of organic waste."
   },
   {

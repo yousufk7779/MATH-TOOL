@@ -97,12 +97,12 @@ export const c8Math8: ChapterContent = {
     "id": "c8-m8-q2",
     "question": "Convert the ratio 3 : 4 to a percentage:",
     "options": [
-      "A):   60%",
-      "B):   75%",
+      "A):   75%",
+      "B):   60%",
       "C):   80%",
       "D):   25%"
     ],
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "explanation": "(3/4) × 100% = 75%."
   },
   {
@@ -121,12 +121,12 @@ export const c8Math8: ChapterContent = {
     "id": "c8-m8-q4",
     "question": "A football team won 10 matches which was 40% of the total matches played. How many matches did they play?",
     "options": [
-      "A):   20",
-      "B):   25",
+      "A):   25",
+      "B):   20",
       "C):   30",
       "D):   40"
     ],
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "explanation": "40% of the total = 10, so the total = (10 × 100)/40 = 25."
   },
   {
@@ -158,11 +158,11 @@ export const c8Math8: ChapterContent = {
     "question": "A shopkeeper buys 80 articles for ₹ 2,400 and sells them at 16% profit. What is the selling price of ONE article?",
     "options": [
       "A):   ₹ 32.40",
-      "B):   ₹ 34.80",
-      "C):   ₹ 36.00",
+      "B):   ₹ 36.00",
+      "C):   ₹ 34.80",
       "D):   ₹ 30.00"
     ],
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "explanation": "C.P. of one article = ₹ 30, so S.P. = 30 + 16% of 30 = ₹ 34.80."
   },
   {

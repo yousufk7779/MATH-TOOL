@@ -10,11 +10,11 @@ export const c12Phy7Mcqs = [
     "question": "The rest mass of a photon in vacuum is:",
     "options": [
       "A):   Equal to mass of an electron",
-      "B):   Zero",
+      "B):   Infinity",
       "C):   h/(c λ)",
-      "D):   Infinity"
+      "D):   Zero"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "A photon has zero rest mass (m(0) = 0) and always moves at the vacuum speed of light c."
   },
   {
@@ -22,11 +22,11 @@ export const c12Phy7Mcqs = [
     "question": "The maximum kinetic energy of emitted photoelectrons depends strictly on:",
     "options": [
       "A):   Intensity of incident radiation",
-      "B):   Frequency of incident radiation",
+      "B):   Surface area of collector plate",
       "C):   Distance between source and photosensitive plate",
-      "D):   Surface area of collector plate"
+      "D):   Frequency of incident radiation"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "K(max) = hν − Φ(0), so it depends on frequency (and work function), not on intensity."
   },
   {
@@ -34,11 +34,11 @@ export const c12Phy7Mcqs = [
     "question": "If the frequency of incident radiation is doubled, the stopping potential V(0):",
     "options": [
       "A):   Becomes exactly double",
-      "B):   Becomes more than double",
-      "C):   Becomes half",
+      "B):   Becomes half",
+      "C):   Becomes more than double",
       "D):   Remains unchanged"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "eV(0)′ = 2hν − Φ(0) = 2eV(0) + Φ(0), which is more than double."
   },
   {
@@ -46,11 +46,11 @@ export const c12Phy7Mcqs = [
     "question": "The slope of the stopping potential (V(0)) versus frequency (ν) graph in photoelectric effect represents:",
     "options": [
       "A):   h",
-      "B):   h/e",
+      "B):   Φ(0)/e",
       "C):   e/h",
-      "D):   Φ(0)/e"
+      "D):   h/e"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "From V(0) = (h/e) ν − Φ(0)/e, the slope of the straight line is universally h/e."
   },
   {
@@ -58,23 +58,23 @@ export const c12Phy7Mcqs = [
     "question": "Which of the following metals has the lowest work function?",
     "options": [
       "A):   Zinc (Zn)",
-      "B):   Caesium (Cs)",
-      "C):   Copper (Cu)",
+      "B):   Copper (Cu)",
+      "C):   Caesium (Cs)",
       "D):   Platinum (Pt)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Caesium (Cs) has the lowest work function (≈ 2.14 eV) among all metals."
   },
   {
     "id": "c12-phy-7-mcq-6",
     "question": "The de-Broglie wavelength of an electron accelerated through a potential difference of V volts is:",
     "options": [
-      "A):   1.227/√(V) nm",
+      "A):   1.227 × √(V) nm",
       "B):   12.27/V nm",
       "C):   √(V)/1.227 nm",
-      "D):   1.227 × √(V) nm"
+      "D):   1.227/√(V) nm"
     ],
-    "correctAnswer": "a",
+    "correctAnswer": "d",
     "explanation": "λ(e) = h/√(2 m e V) = 1.227/√(V) nm (or 12.27/√(V) Å)."
   },
   {
@@ -117,12 +117,12 @@ export const c12Phy7Mcqs = [
     "id": "c12-phy-7-mcq-10",
     "question": "The time lag between the incidence of light and emission of photoelectrons is of the order of:",
     "options": [
-      "A):   10⁻⁹ seconds (1 nanosecond) or less",
+      "A):   Several minutes",
       "B):   10⁻³ seconds",
-      "C):   Several minutes",
+      "C):   10⁻⁹ seconds (1 nanosecond) or less",
       "D):   Several hours"
     ],
-    "correctAnswer": "a",
+    "correctAnswer": "c",
     "explanation": "Photoelectric emission is instantaneous, with a time lag under 10⁻⁹ s."
   },
   {

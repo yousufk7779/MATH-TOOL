@@ -10,11 +10,11 @@ export const c12Phy9Mcqs = [
     "question": "At absolute zero temperature (0 K), an intrinsic semiconductor behaves as a:",
     "options": [
       "A):   Superconductor",
-      "B):   Perfect insulator",
+      "B):   Resistor of zero resistance",
       "C):   Good conductor",
-      "D):   Resistor of zero resistance"
+      "D):   Perfect insulator"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "At 0 K no electron can break its bond, so the conduction band is empty: an insulator."
   },
   {
@@ -22,11 +22,11 @@ export const c12Phy9Mcqs = [
     "question": "The forbidden energy gap in Silicon and Germanium are approximately:",
     "options": [
       "A):   5.4 eV and 1.1 eV",
-      "B):   1.1 eV and 0.7 eV",
-      "C):   0.7 eV and 1.1 eV",
+      "B):   0.7 eV and 1.1 eV",
+      "C):   1.1 eV and 0.7 eV",
       "D):   Zero and 3.0 eV"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "E(g) is approximately 1.1 eV for Silicon and 0.7 eV for Germanium at room temperature."
   },
   {
@@ -58,11 +58,11 @@ export const c12Phy9Mcqs = [
     "question": "In a p-type semiconductor, the majority charge carriers are:",
     "options": [
       "A):   Free electrons",
-      "B):   Holes",
+      "B):   Negative ions",
       "C):   Positive ions",
-      "D):   Negative ions"
+      "D):   Holes"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "In p-type semiconductors, holes in the valence band are majority carriers (n(h) >> n(e))."
   },
   {
@@ -82,11 +82,11 @@ export const c12Phy9Mcqs = [
     "question": "The barrier potential of a Silicon p-n junction diode is approximately:",
     "options": [
       "A):   0.3 V",
-      "B):   0.7 V",
-      "C):   1.1 V",
+      "B):   1.1 V",
+      "C):   0.7 V",
       "D):   5.0 V"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "The barrier potential V(0) is approximately 0.7 V for Silicon and 0.3 V for Germanium."
   },
   {
@@ -94,11 +94,11 @@ export const c12Phy9Mcqs = [
     "question": "The maximum theoretical rectification efficiency of a half-wave rectifier is:",
     "options": [
       "A):   50.0%",
-      "B):   40.6%",
+      "B):   100%",
       "C):   81.2%",
-      "D):   100%"
+      "D):   40.6%"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "η(max) = 40.6% for a half-wave rectifier (4/π² ≈ 0.406)."
   },
   {
@@ -106,11 +106,11 @@ export const c12Phy9Mcqs = [
     "question": "The maximum theoretical rectification efficiency of a full-wave rectifier is:",
     "options": [
       "A):   40.6%",
-      "B):   81.2%",
-      "C):   50.0%",
+      "B):   50.0%",
+      "C):   81.2%",
       "D):   90.0%"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "η(max) = 81.2% for a full-wave rectifier (8/π² ≈ 0.812)."
   },
   {
@@ -142,23 +142,23 @@ export const c12Phy9Mcqs = [
     "question": "In a reverse-biased p-n junction diode, the current is primarily due to:",
     "options": [
       "A):   Majority charge carriers",
-      "B):   Thermally generated minority charge carriers",
+      "B):   Immobile ions",
       "C):   Diffusion of electrons",
-      "D):   Immobile ions"
+      "D):   Thermally generated minority charge carriers"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Reverse current is a tiny current of thermally generated minority carriers."
   },
   {
     "id": "c12-phy-9-mcq-13",
     "question": "According to the Mass Action Law for semiconductors under thermal equilibrium:",
     "options": [
-      "A):   n(e) + n(h) = n(i)",
-      "B):   n(e) × n(h) = n(i)²",
+      "A):   n(e) × n(h) = n(i)²",
+      "B):   n(e) + n(h) = n(i)",
       "C):   n(e)/n(h) = n(i)",
       "D):   n(e) × n(h) = n(i)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "The product of electron and hole concentrations is constant: n(e) × n(h) = n(i)²."
   },
   {
@@ -166,11 +166,11 @@ export const c12Phy9Mcqs = [
     "question": "The direction of the built-in electric field in the depletion layer of a p-n junction is:",
     "options": [
       "A):   From p-side to n-side",
-      "B):   From n-side to p-side",
-      "C):   Perpendicular to the junction plane",
+      "B):   Perpendicular to the junction plane",
+      "C):   From n-side to p-side",
       "D):   Alternating"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "The field points from positive donor ions (n-side) to negative acceptor ions (p-side)."
   },
   {

@@ -9,12 +9,12 @@ export const c11Chem8Mcqs = [
     "id": "c11-chem-8-mcq-1",
     "question": "What is the hybridization of carbon in Ethyne (HC≡CH)?",
     "options": [
-      "A):   sp³",
+      "A):   sp",
       "B):   sp²",
-      "C):   sp",
+      "C):   sp³",
       "D):   dsp²"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "a",
     "explanation": "Each carbon in ethyne forms 2 σ and 2 π bonds, so it is sp hybridised (linear)."
   },
   {
@@ -23,10 +23,10 @@ export const c11Chem8Mcqs = [
     "options": [
       "A):   sp³ hybridized carbon",
       "B):   sp² hybridized carbon",
-      "C):   sp hybridized carbon",
-      "D):   All have identical electronegativity"
+      "C):   All have identical electronegativity",
+      "D):   sp hybridized carbon"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "d",
     "explanation": "More s-character means more electronegative: sp (50% s) > sp² (33%) > sp³ (25%)."
   },
   {
@@ -45,12 +45,12 @@ export const c11Chem8Mcqs = [
     "id": "c11-chem-8-mcq-4",
     "question": "Which of the following groups exerts the strongest −I (electron-withdrawing) effect?",
     "options": [
-      "A):   −CH₃",
+      "A):   −NO₂",
       "B):   −COOH",
-      "C):   −NO₂",
+      "C):   −CH₃",
       "D):   −F"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "a",
     "explanation": "The nitro group (−NO₂) has a positive nitrogen, so it is the strongest −I group here."
   },
   {
@@ -58,23 +58,23 @@ export const c11Chem8Mcqs = [
     "question": "What is the order of relative stability of alkyl carbocations?",
     "options": [
       "A):   1° > 2° > 3° > CH₃⁺",
-      "B):   3° > 2° > 1° > CH₃⁺",
+      "B):   2° > 3° > 1° > CH₃⁺",
       "C):   CH₃⁺ > 1° > 2° > 3°",
-      "D):   2° > 3° > 1° > CH₃⁺"
+      "D):   3° > 2° > 1° > CH₃⁺"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "More alkyl groups give more hyperconjugation and +I effect: 3° > 2° > 1° > CH₃⁺."
   },
   {
     "id": "c11-chem-8-mcq-6",
     "question": "The geometry and hybridization of a carbocation are:",
     "options": [
-      "A):   Tetrahedral and sp³",
-      "B):   Trigonal planar and sp²",
+      "A):   Trigonal planar and sp²",
+      "B):   Tetrahedral and sp³",
       "C):   Pyramidal and sp³",
       "D):   Linear and sp"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "A carbocation has 3 σ bonds and an empty p orbital: sp², trigonal planar (120°)."
   },
   {
@@ -94,23 +94,23 @@ export const c11Chem8Mcqs = [
     "question": "What is the geometry and hybridization of a typical Carbanion (e.g., CH₃⁻)?",
     "options": [
       "A):   Trigonal planar and sp²",
-      "B):   Trigonal pyramidal and sp³",
+      "B):   T-shaped",
       "C):   Linear and sp",
-      "D):   T-shaped"
+      "D):   Trigonal pyramidal and sp³"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "A carbanion has 3 σ bonds and one lone pair, so it is sp³ and pyramidal, like NH₃."
   },
   {
     "id": "c11-chem-8-mcq-9",
     "question": "The SN2 mechanism proceeds with:",
     "options": [
-      "A):   100% Retention of configuration",
-      "B):   100% Inversion of configuration (Walden Inversion)",
+      "A):   100% Inversion of configuration (Walden Inversion)",
+      "B):   100% Retention of configuration",
       "C):   Racemization",
       "D):   Carbocation intermediate formation"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "In SN2 the nucleophile attacks from the back, so configuration is fully inverted."
   },
   {
@@ -118,11 +118,11 @@ export const c11Chem8Mcqs = [
     "question": "According to Markownikoff's rule, the addition of HBr to Propene yields primarily:",
     "options": [
       "A):   1-Bromopropane",
-      "B):   2-Bromopropane",
+      "B):   Propane",
       "C):   1,2-Dibromopropane",
-      "D):   Propane"
+      "D):   2-Bromopropane"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "H⁺ adds to CH₂ to give the more stable 2° carbocation, which takes Br⁻: 2-bromopropane."
   },
   {

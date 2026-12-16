@@ -429,11 +429,11 @@ export const sciPhy2: ChapterContent = {
       "question": "The image formed on the retina of the human eye is:",
       "options": [
         "A):   Virtual and erect",
-        "B):   Real and inverted",
+        "B):   Virtual and inverted",
         "C):   Real and erect",
-        "D):   Virtual and inverted"
+        "D):   Real and inverted"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "The eye lens is a convex lens that forms a real, inverted image on the retina."
     },
     {
@@ -476,12 +476,12 @@ export const sciPhy2: ChapterContent = {
       "id": "sp2-mcq-6",
       "question": "The size of the pupil is controlled by the:",
       "options": [
-        "A):   Cornea",
-        "B):   Iris",
+        "A):   Iris",
+        "B):   Cornea",
         "C):   Retina",
         "D):   Optic nerve"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "The iris adjusts the pupil to regulate the light entering the eye."
     },
     {
@@ -513,23 +513,23 @@ export const sciPhy2: ChapterContent = {
       "question": "Myopia is corrected by using a:",
       "options": [
         "A):   Convex lens",
-        "B):   Concave lens",
+        "B):   Cylindrical lens",
         "C):   Bifocal lens",
-        "D):   Cylindrical lens"
+        "D):   Concave lens"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "A concave lens diverges the rays so the image moves back onto the retina."
     },
     {
       "id": "sp2-mcq-10",
       "question": "Hypermetropia is corrected by using a:",
       "options": [
-        "A):   Concave lens",
-        "B):   Convex lens",
+        "A):   Convex lens",
+        "B):   Concave lens",
         "C):   Plane glass",
         "D):   Prism"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "A convex lens adds converging power so near objects are focused on the retina."
     },
     {
@@ -561,23 +561,23 @@ export const sciPhy2: ChapterContent = {
       "question": "The far point of a myopic person is 80 cm. The power of the corrective lens is:",
       "options": [
         "A):   +1.25 D",
-        "B):   −1.25 D",
+        "B):   +0.8 D",
         "C):   −0.8 D",
-        "D):   +0.8 D"
+        "D):   −1.25 D"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "f = −80 cm = −0.8 m, so P = 1/f = −1.25 D."
     },
     {
       "id": "sp2-mcq-14",
       "question": "A person needs a lens of power −5.5 D for distant vision. Its focal length is about:",
       "options": [
-        "A):   +18.2 cm",
-        "B):   −18.2 cm",
+        "A):   −18.2 cm",
+        "B):   +18.2 cm",
         "C):   −5.5 cm",
         "D):   +55 cm"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "f = 1/P = 1/(−5.5) ≈ −0.182 m = −18.2 cm."
     },
     {
@@ -621,11 +621,11 @@ export const sciPhy2: ChapterContent = {
       "question": "For a prism, the angle of deviation D is given by:",
       "options": [
         "A):   D = i + e + A",
-        "B):   D = i + e − A",
-        "C):   D = i − e + A",
+        "B):   D = i − e + A",
+        "C):   D = i + e − A",
         "D):   D = A − i − e"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "Deviation = angle of incidence + angle of emergence − prism angle: D = i + e − A."
     },
     {

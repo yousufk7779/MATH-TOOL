@@ -10,11 +10,11 @@ export const c12Phy5Mcqs = [
     "question": "The displacement current was introduced by Maxwell to resolve the inconsistency in:",
     "options": [
       "A):   Faraday's Law",
-      "B):   Ampere's Circuital Law",
+      "B):   Coulomb's Law",
       "C):   Gauss's Law in Electrostatics",
-      "D):   Coulomb's Law"
+      "D):   Ampere's Circuital Law"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "At a charging capacitor, Ampere's law gave different values for surfaces on one loop."
   },
   {
@@ -70,11 +70,11 @@ export const c12Phy5Mcqs = [
     "question": "The ratio of peak electric field amplitude E(0) to peak magnetic field amplitude B(0) in an EM wave equals:",
     "options": [
       "A):   1/c",
-      "B):   c",
+      "B):   1/c²",
       "C):   c²",
-      "D):   1/c²"
+      "D):   c"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "At every point in an EM wave, E₀ / B₀ = c (the speed of light)."
   },
   {
@@ -118,11 +118,11 @@ export const c12Phy5Mcqs = [
     "question": "Infrared radiation is detected using a:",
     "options": [
       "A):   Geiger-Muller counter",
-      "B):   Thermopile or Bolometer",
+      "B):   Point-contact crystal diode",
       "C):   Photographic paper for UV",
-      "D):   Point-contact crystal diode"
+      "D):   Thermopile or Bolometer"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Infrared radiation causes heating, so thermopiles and bolometers detect it."
   },
   {

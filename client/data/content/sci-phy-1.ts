@@ -715,12 +715,12 @@ export const sciPhy1: ChapterContent = {
       "id": "sp1-mcq-2",
       "question": "The focal length f and radius of curvature R of a spherical mirror are related as:",
       "options": [
-        "A):   f = 2R",
-        "B):   f = R/2",
+        "A):   f = R/2",
+        "B):   f = 2R",
         "C):   f = R/4",
         "D):   f = R²"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "The principal focus lies midway between P and C, so f = R/2."
     },
     {
@@ -739,12 +739,12 @@ export const sciPhy1: ChapterContent = {
       "id": "sp1-mcq-4",
       "question": "An object is placed at the centre of curvature of a concave mirror. The image is:",
       "options": [
-        "A):   At F, diminished",
-        "B):   At C, same size, real and inverted",
+        "A):   At C, same size, real and inverted",
+        "B):   At F, diminished",
         "C):   Beyond C, enlarged",
         "D):   Behind the mirror, virtual"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Object at C gives a real, inverted image of the same size at C."
     },
     {
@@ -764,11 +764,11 @@ export const sciPhy1: ChapterContent = {
       "question": "Convex mirrors are used as rear-view mirrors because they give:",
       "options": [
         "A):   Real, enlarged images",
-        "B):   Erect, diminished images with a wider field of view",
-        "C):   Inverted images",
+        "B):   Inverted images",
+        "C):   Erect, diminished images with a wider field of view",
         "D):   Same-size images"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "A convex mirror always gives an erect, diminished image, showing a wider area behind."
     },
     {
@@ -776,11 +776,11 @@ export const sciPhy1: ChapterContent = {
       "question": "A ray parallel to the principal axis, after reflection from a concave mirror:",
       "options": [
         "A):   Retraces its path",
-        "B):   Passes through the principal focus",
+        "B):   Becomes perpendicular to the axis",
         "C):   Passes through C",
-        "D):   Becomes perpendicular to the axis"
+        "D):   Passes through the principal focus"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Rays parallel to the principal axis converge at F after reflection from a concave mirror."
     },
     {
@@ -799,12 +799,12 @@ export const sciPhy1: ChapterContent = {
       "id": "sp1-mcq-9",
       "question": "According to the New Cartesian sign convention, the object distance u is:",
       "options": [
-        "A):   Always positive",
-        "B):   Always negative",
+        "A):   Always negative",
+        "B):   Always positive",
         "C):   Positive for mirrors only",
         "D):   Zero"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "The object is left of the mirror or lens, against incident light, so u is negative."
     },
     {
@@ -812,11 +812,11 @@ export const sciPhy1: ChapterContent = {
       "question": "The magnification produced by a plane mirror is +1. This means the image is:",
       "options": [
         "A):   Real and same size",
-        "B):   Virtual, erect and same size",
-        "C):   Virtual and enlarged",
+        "B):   Virtual and enlarged",
+        "C):   Virtual, erect and same size",
         "D):   Real and inverted"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "m = +1 means h′ = h (same size), and the positive sign means virtual and erect."
     },
     {
@@ -824,23 +824,23 @@ export const sciPhy1: ChapterContent = {
       "question": "An object is placed 10 cm in front of a convex mirror of focal length 15 cm. The image distance is:",
       "options": [
         "A):   −6 cm",
-        "B):   +6 cm",
+        "B):   −30 cm",
         "C):   +30 cm",
-        "D):   −30 cm"
+        "D):   +6 cm"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "1/v = 1/f − 1/u = 1/15 + 1/10 = 1/6, so v = +6 cm (behind the mirror)."
     },
     {
       "id": "sp1-mcq-12",
       "question": "A ray of light goes from air into glass obliquely. It:",
       "options": [
-        "A):   Bends away from the normal",
-        "B):   Bends towards the normal",
+        "A):   Bends towards the normal",
+        "B):   Bends away from the normal",
         "C):   Goes undeviated",
         "D):   Is reflected back"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Glass is denser than air; light slows down and bends towards the normal."
     },
     {
@@ -848,11 +848,11 @@ export const sciPhy1: ChapterContent = {
       "question": "The refractive index of glass is 1.5. The speed of light in glass is (c = 3 × 10⁸ m/s):",
       "options": [
         "A):   1.5 × 10⁸ m/s",
-        "B):   2 × 10⁸ m/s",
-        "C):   3 × 10⁸ m/s",
+        "B):   3 × 10⁸ m/s",
+        "C):   2 × 10⁸ m/s",
         "D):   4.5 × 10⁸ m/s"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "v = c/n = (3 × 10⁸)/1.5 = 2 × 10⁸ m/s."
     },
     {

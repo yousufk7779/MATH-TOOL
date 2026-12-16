@@ -10,23 +10,23 @@ export const c12Zoo4Mcqs = [
     "question": "The restriction endonuclease enzyme EcoRI cleaves duplex DNA at which specific palindromic sequence?",
     "options": [
       "A):   5'-AAGCTT-3'",
-      "B):   5'-GAATTC-3'",
+      "B):   5'-CTGCAG-3'",
       "C):   5'-GGATCC-3'",
-      "D):   5'-CTGCAG-3'"
+      "D):   5'-GAATTC-3'"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "EcoRI cuts the palindrome 5'-GAATTC-3' between G and A, giving sticky ends."
   },
   {
     "id": "c12-zoo-4-mcq-2",
     "question": "In the cloning vector pBR322, insertional inactivation of the BamHI site disrupts resistance to which antibiotic?",
     "options": [
-      "A):   Ampicillin",
-      "B):   Tetracycline",
+      "A):   Tetracycline",
+      "B):   Ampicillin",
       "C):   Kanamycin",
       "D):   Chloramphenicol"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "The BamHI site lies inside the tetracycline resistance gene, so an insert inactivates it."
   },
   {
@@ -34,23 +34,23 @@ export const c12Zoo4Mcqs = [
     "question": "In Blue-White screening of recombinant plasmids, recombinant colonies appear white because of insertional inactivation of:",
     "options": [
       "A):   The ori sequence",
-      "B):   β-galactosidase gene (lacZ)",
+      "B):   DNA ligase gene",
       "C):   Ampicillin resistance gene",
-      "D):   DNA ligase gene"
+      "D):   β-galactosidase gene (lacZ)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "An insert in lacZ stops β-galactosidase, so X-gal is not broken and colonies stay white."
   },
   {
     "id": "c12-zoo-4-mcq-4",
     "question": "Taq Polymerase used in PCR is isolated from which thermophilic bacterium?",
     "options": [
-      "A):   Bacillus thuringiensis",
-      "B):   Thermus aquaticus",
+      "A):   Thermus aquaticus",
+      "B):   Bacillus thuringiensis",
       "C):   Escherichia coli",
       "D):   Agrobacterium tumefaciens"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Taq polymerase comes from Thermus aquaticus, a bacterium of hot springs."
   },
   {
@@ -58,23 +58,23 @@ export const c12Zoo4Mcqs = [
     "question": "In a PCR thermal cycle, the step where oligonucleotide primers bind to single-stranded DNA at 50–60 °C is termed:",
     "options": [
       "A):   Denaturation",
-      "B):   Annealing",
+      "B):   Elution",
       "C):   Extension",
-      "D):   Elution"
+      "D):   Annealing"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "In annealing (50–60 °C), the primers join the matching parts of single-stranded DNA."
   },
   {
     "id": "c12-zoo-4-mcq-6",
     "question": "During DNA isolation, what is added to precipitate purified genomic DNA as fine spooled threads?",
     "options": [
-      "A):   Ethidium bromide",
-      "B):   Ice-cold ethanol",
+      "A):   Ice-cold ethanol",
+      "B):   Ethidium bromide",
       "C):   Chloroform",
       "D):   Sulfuric acid"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Chilled ethanol makes purified DNA come out as fine threads (spooling)."
   },
   {
@@ -82,11 +82,11 @@ export const c12Zoo4Mcqs = [
     "question": "The method of vectorless gene transfer where plant cells are bombarded with DNA-coated gold or tungsten particles is called:",
     "options": [
       "A):   Micro-injection",
-      "B):   Biolistics / Gene Gun",
-      "C):   Electroporation",
+      "B):   Electroporation",
+      "C):   Biolistics / Gene Gun",
       "D):   Lipofection"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "In biolistics (gene gun), DNA-coated gold or tungsten particles are shot into cells."
   },
   {
@@ -94,11 +94,11 @@ export const c12Zoo4Mcqs = [
     "question": "Mature active human insulin differs structurally from proinsulin in that mature insulin:",
     "options": [
       "A):   Contains an extra C-peptide",
-      "B):   Lacks the C-peptide",
+      "B):   Lacks disulfide bonds",
       "C):   Has only one polypeptide chain",
-      "D):   Lacks disulfide bonds"
+      "D):   Lacks the C-peptide"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Proinsulin has an extra C-peptide, which is removed to give mature insulin."
   },
   {
@@ -117,12 +117,12 @@ export const c12Zoo4Mcqs = [
     "id": "c12-zoo-4-mcq-10",
     "question": "The first clinical gene therapy was conducted in 1990 on a 4-year-old girl to treat:",
     "options": [
-      "A):   Cystic Fibrosis",
-      "B):   Adenosine Deaminase (ADA) deficiency",
+      "A):   Adenosine Deaminase (ADA) deficiency",
+      "B):   Cystic Fibrosis",
       "C):   Phenylketonuria",
       "D):   Thalassemia"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "In 1990, gene therapy was first given to a 4-year-old girl with ADA deficiency."
   },
   {
@@ -130,11 +130,11 @@ export const c12Zoo4Mcqs = [
     "question": "Which vector was utilized to deliver functional ADA cDNA into the patient's cultured lymphocytes in 1990?",
     "options": [
       "A):   Bacteriophage lambda",
-      "B):   Disarmed Retrovirus",
-      "C):   Ti plasmid",
+      "B):   Ti plasmid",
+      "C):   Disarmed Retrovirus",
       "D):   pBR322"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "A disarmed retrovirus carried functional ADA cDNA into the patient's lymphocytes."
   },
   {
@@ -142,11 +142,11 @@ export const c12Zoo4Mcqs = [
     "question": "Stem cells derived from the Inner Cell Mass (ICM) of a human blastocyst are:",
     "options": [
       "A):   Unipotent",
-      "B):   Pluripotent",
+      "B):   Non-dividing",
       "C):   Oligopotent",
-      "D):   Non-dividing"
+      "D):   Pluripotent"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Inner cell mass cells are pluripotent: they can form all cell types of the body."
   },
   {
@@ -165,12 +165,12 @@ export const c12Zoo4Mcqs = [
     "id": "c12-zoo-4-mcq-14",
     "question": "The biological human protein α-1-antitrypsin produced in transgenic animals is used for the treatment of:",
     "options": [
-      "A):   Cancer",
-      "B):   Emphysema",
+      "A):   Emphysema",
+      "B):   Cancer",
       "C):   Diabetes",
       "D):   SCID"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "α-1-antitrypsin from transgenic animals is used to treat emphysema."
   },
   {
@@ -178,11 +178,11 @@ export const c12Zoo4Mcqs = [
     "question": "Rosie, the first transgenic cow produced in 1997, produced milk enriched with which human protein?",
     "options": [
       "A):   Human Insulin",
-      "B):   Human α-lactalbumin (2.4 g/L)",
-      "C):   Human growth hormone",
+      "B):   Human growth hormone",
+      "C):   Human α-lactalbumin (2.4 g/L)",
       "D):   Hemoglobin"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Rosie's milk had 2.4 g/L of human α-lactalbumin, better for human babies."
   },
   {

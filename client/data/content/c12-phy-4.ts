@@ -10,11 +10,11 @@ export const c12Phy4Mcqs = [
     "question": "The SI unit of magnetic flux is:",
     "options": [
       "A):   Tesla (T)",
-      "B):   Weber (Wb)",
+      "B):   Ampere-meter (A m)",
       "C):   Henry (H)",
-      "D):   Ampere-meter (A m)"
+      "D):   Weber (Wb)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Magnetic flux is measured in Weber (Wb) in the SI system, where 1 Wb = 1 Tesla × 1 meter²."
   },
   {
@@ -23,10 +23,10 @@ export const c12Phy4Mcqs = [
     "options": [
       "A):   Charge",
       "B):   Momentum",
-      "C):   Energy",
-      "D):   Magnetic flux"
+      "C):   Magnetic flux",
+      "D):   Energy"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "d",
     "explanation": "Lenz's law obeys energy conservation: work done on the magnet becomes electrical energy."
   },
   {
@@ -45,12 +45,12 @@ export const c12Phy4Mcqs = [
     "id": "c12-phy-4-mcq-4",
     "question": "If a bar magnet is dropped vertically through a long hollow copper tube, its acceleration will:",
     "options": [
-      "A):   Remain equal to g",
+      "A):   Be less than g and eventually become zero (terminal speed)",
       "B):   Be greater than g",
-      "C):   Be less than g and eventually become zero (terminal speed)",
+      "C):   Remain equal to g",
       "D):   Continuously increase without bound"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "a",
     "explanation": "Eddy currents in copper oppose the fall (Lenz's law), so a < g until terminal speed."
   },
   {
@@ -59,22 +59,22 @@ export const c12Phy4Mcqs = [
     "options": [
       "A):   220 V",
       "B):   155 V",
-      "C):   311 V",
-      "D):   440 V"
+      "C):   440 V",
+      "D):   311 V"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "d",
     "explanation": "Peak voltage V₀ = √2 × Vᵣₘₛ = 1.414 × 220 V ≈ 311.1 Volts."
   },
   {
     "id": "c12-phy-4-mcq-6",
     "question": "In a purely inductive AC circuit, the alternating current:",
     "options": [
-      "A):   Leads voltage by 90°",
-      "B):   Lags behind voltage by 90°",
+      "A):   Lags behind voltage by 90°",
+      "B):   Leads voltage by 90°",
       "C):   Is in phase with voltage",
       "D):   Lags behind voltage by 180°"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "In a pure inductor the back EMF makes current lag voltage by π/2 (90°)."
   },
   {
@@ -130,23 +130,23 @@ export const c12Phy4Mcqs = [
     "question": "The core of a transformer is laminated to minimize:",
     "options": [
       "A):   Copper loss",
-      "B):   Eddy current loss",
+      "B):   Flux leakage",
       "C):   Hysteresis loss",
-      "D):   Flux leakage"
+      "D):   Eddy current loss"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Insulated laminations raise resistance to eddy currents, cutting eddy current loss."
   },
   {
     "id": "c12-phy-4-mcq-12",
     "question": "In a step-up transformer, which of the following quantities is stepped DOWN?",
     "options": [
-      "A):   Voltage",
-      "B):   Current",
+      "A):   Current",
+      "B):   Voltage",
       "C):   Power",
       "D):   Frequency"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Voltage goes up (Vₛ > Vₚ), so to keep power P = VI the same, current goes down."
   },
   {
@@ -154,11 +154,11 @@ export const c12Phy4Mcqs = [
     "question": "A choke coil used in fluorescent lamps has:",
     "options": [
       "A):   High resistance and low inductance",
-      "B):   Low resistance and high inductance",
+      "B):   Low resistance and low inductance",
       "C):   High resistance and high inductance",
-      "D):   Low resistance and low inductance"
+      "D):   Low resistance and high inductance"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "High L limits AC by X(L) = ωL, while low R keeps I²R power loss small."
   },
   {

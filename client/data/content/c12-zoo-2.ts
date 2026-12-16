@@ -10,23 +10,23 @@ export const c12Zoo2Mcqs = [
     "question": "In the ZZ-ZW sex determination system found in birds, the sex of the offspring is determined by the:",
     "options": [
       "A):   Male sperm",
-      "B):   Maternal ovum",
+      "B):   Number of autosomes",
       "C):   Incubation temperature",
-      "D):   Number of autosomes"
+      "D):   Maternal ovum"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Female birds are ZW and make two kinds of eggs, so the ovum decides the sex."
   },
   {
     "id": "c12-zoo-2-mcq-2",
     "question": "In honey bees, male drones are produced through:",
     "options": [
-      "A):   Fertilization of diploid eggs",
-      "B):   Parthenogenesis from unfertilized haploid eggs",
+      "A):   Parthenogenesis from unfertilized haploid eggs",
+      "B):   Fertilization of diploid eggs",
       "C):   Somatic hybridization",
       "D):   Mitotic cleavage of sperm"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Drones develop from unfertilised eggs by parthenogenesis and are haploid (16)."
   },
   {
@@ -46,23 +46,23 @@ export const c12Zoo2Mcqs = [
     "question": "Haemophilia is transmitted in families through which classical inheritance mode?",
     "options": [
       "A):   Autosomal dominant",
-      "B):   X-linked recessive (Criss-cross inheritance)",
+      "B):   Mitochondrial maternal",
       "C):   Y-linked holandric",
-      "D):   Mitochondrial maternal"
+      "D):   X-linked recessive (Criss-cross inheritance)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Haemophilia is X-linked recessive: carrier mothers pass it to their sons."
   },
   {
     "id": "c12-zoo-2-mcq-5",
     "question": "In Sickle Cell Anemia, the single base-pair point mutation in the 6th codon of the β-globin gene replaces:",
     "options": [
-      "A):   Valine with Glutamic acid",
-      "B):   Glutamic acid with Valine",
+      "A):   Glutamic acid with Valine",
+      "B):   Valine with Glutamic acid",
       "C):   Lysine with Glycine",
       "D):   Alanine with Aspartic acid"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "A GAG → GUG change puts valine in place of glutamic acid at position 6 of β-globin."
   },
   {
@@ -94,11 +94,11 @@ export const c12Zoo2Mcqs = [
     "question": "Klinefelter's Syndrome (47, XXY) in males is characteristically marked by:",
     "options": [
       "A):   Complete lack of facial hair only",
-      "B):   Gynaecomastia (breast enlargement) and sterility",
-      "C):   Abnormal clotting time",
+      "B):   Abnormal clotting time",
+      "C):   Gynaecomastia (breast enlargement) and sterility",
       "D):   Absence of testes"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "An extra X (47, XXY) gives Klinefelter males breast development and sterility."
   },
   {
@@ -118,23 +118,23 @@ export const c12Zoo2Mcqs = [
     "question": "The largest known gene in the human genome is:",
     "options": [
       "A):   Insulin gene",
-      "B):   Dystrophin gene",
+      "B):   p53 tumor suppressor",
       "C):   β-globin gene",
-      "D):   p53 tumor suppressor"
+      "D):   Dystrophin gene"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Dystrophin is the largest human gene, about 2.4 million bases long."
   },
   {
     "id": "c12-zoo-2-mcq-11",
     "question": "In DNA Fingerprinting, the hypervariable repetitive DNA sequences that serve as molecular markers are:",
     "options": [
-      "A):   ESTs",
-      "B):   VNTRs (Minisatellites)",
+      "A):   VNTRs (Minisatellites)",
+      "B):   ESTs",
       "C):   Exons",
       "D):   tRNA genes"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "VNTRs differ greatly between people, so they give each person a unique DNA pattern."
   },
   {
@@ -142,11 +142,11 @@ export const c12Zoo2Mcqs = [
     "question": "In the landmark Urey-Miller experiment (1953), which gaseous mixture was subjected to spark discharges at 800 °C?",
     "options": [
       "A):   CO₂, O₂, N₂, H₂O",
-      "B):   CH₄, NH₃, H₂, H₂O",
-      "C):   SO₂, NO₂, CH₄, O₂",
+      "B):   SO₂, NO₂, CH₄, O₂",
+      "C):   CH₄, NH₃, H₂, H₂O",
       "D):   CO, NH₃, Cl₂, H₂"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Miller used CH₄, NH₃, H₂ and water vapour with sparks and got amino acids."
   },
   {
@@ -154,23 +154,23 @@ export const c12Zoo2Mcqs = [
     "question": "The forelimbs of a human, cheetah, whale, and bat share a similar skeletal plan but perform different functions. These are:",
     "options": [
       "A):   Analogous organs",
-      "B):   Homologous organs",
+      "B):   Atavistic traits",
       "C):   Vestigial structures",
-      "D):   Atavistic traits"
+      "D):   Homologous organs"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Homologous organs have the same basic structure and origin but different functions."
   },
   {
     "id": "c12-zoo-2-mcq-14",
     "question": "The eye of an octopus and the eye of a mammal represent an example of:",
     "options": [
-      "A):   Divergent evolution",
-      "B):   Convergent evolution (Analogous organs)",
+      "A):   Convergent evolution (Analogous organs)",
+      "B):   Divergent evolution",
       "C):   Homologous evolution",
       "D):   Adaptive radiation"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Octopus and mammal eyes arose separately but do the same job: convergent evolution."
   },
   {
@@ -178,11 +178,11 @@ export const c12Zoo2Mcqs = [
     "question": "The shift from white-winged to dark melanic peppered moths in industrial England is a classic example of:",
     "options": [
       "A):   Stabilizing selection",
-      "B):   Directional natural selection",
-      "C):   Disruptive selection",
+      "B):   Disruptive selection",
+      "C):   Directional natural selection",
       "D):   Artificial breeding"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Soot favoured dark moths over white ones: directional natural selection."
   },
   {
@@ -190,23 +190,23 @@ export const c12Zoo2Mcqs = [
     "question": "Hugo de Vries based his Mutation Theory on experiments conducted on the plant:",
     "options": [
       "A):   Pisum sativum",
-      "B):   Oenothera lamarckiana (Evening Primrose)",
+      "B):   Drosophila melanogaster",
       "C):   Mirabilis jalapa",
-      "D):   Drosophila melanogaster"
+      "D):   Oenothera lamarckiana (Evening Primrose)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "De Vries studied the evening primrose (Oenothera lamarckiana) to propose mutation theory."
   },
   {
     "id": "c12-zoo-2-mcq-17",
     "question": "In a population in Hardy-Weinberg equilibrium, the frequency of heterozygous individuals (Aa) is represented by:",
     "options": [
-      "A):   p²",
-      "B):   2pq",
+      "A):   2pq",
+      "B):   p²",
       "C):   q²",
       "D):   p + q"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "In p² + 2pq + q² = 1, the term 2pq is the frequency of heterozygotes (Aa)."
   },
   {
@@ -214,11 +214,11 @@ export const c12Zoo2Mcqs = [
     "question": "The Sewall Wright Effect is another term for which evolutionary phenomenon?",
     "options": [
       "A):   Natural selection",
-      "B):   Genetic Drift",
-      "C):   Gene flow",
+      "B):   Gene flow",
+      "C):   Genetic Drift",
       "D):   Adaptive radiation"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Genetic drift, a chance change in gene frequency, is called the Sewall Wright effect."
   },
   {

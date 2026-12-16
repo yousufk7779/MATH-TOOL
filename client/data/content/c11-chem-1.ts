@@ -10,23 +10,23 @@ export const c11Chem1Mcqs = [
     "question": "The modern atomic mass unit (u) is defined as exactly 1/12th the mass of which isotope?",
     "options": [
       "A):   Hydrogen-1",
-      "B):   Carbon-12",
+      "B):   Nitrogen-14",
       "C):   Oxygen-16",
-      "D):   Nitrogen-14"
+      "D):   Carbon-12"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Carbon-12 is the reference standard; 1 u is 1/12th the mass of one C-12 atom."
   },
   {
     "id": "c11-chem-1-mcq-2",
     "question": "Which of the following concentration terms is independent of temperature changes?",
     "options": [
-      "A):   Molarity",
-      "B):   Molality",
+      "A):   Molality",
+      "B):   Molarity",
       "C):   Normality",
       "D):   Volume percentage (v/v)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Molality uses mass of solvent (mol/kg), and mass does not change with temperature."
   },
   {
@@ -34,11 +34,11 @@ export const c11Chem1Mcqs = [
     "question": "The number of significant figures in the measurement 0.005080 is:",
     "options": [
       "A):   3",
-      "B):   4",
-      "C):   6",
+      "B):   6",
+      "C):   4",
       "D):   7"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Leading zeros don't count; 5, 0, 8 and the final 0 are significant, so 4 figures."
   },
   {
@@ -46,23 +46,23 @@ export const c11Chem1Mcqs = [
     "question": "At STP (273.15 K and 1 bar), the volume occupied by exactly 1 mole of an ideal gas is:",
     "options": [
       "A):   22.41 L",
-      "B):   22.71 L",
+      "B):   11.20 L",
       "C):   24.45 L",
-      "D):   11.20 L"
+      "D):   22.71 L"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "At 273.15 K and 1 bar, an ideal gas mole fills 22.71 L (22.41 L at 1 atm)."
   },
   {
     "id": "c11-chem-1-mcq-5",
     "question": "Which law states that equal volumes of all gases under identical temperature and pressure contain equal numbers of molecules?",
     "options": [
-      "A):   Boyle's Law",
-      "B):   Avogadro's Law",
+      "A):   Avogadro's Law",
+      "B):   Boyle's Law",
       "C):   Charles's Law",
       "D):   Gay-Lussac's Law"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Avogadro's law: equal gas volumes at same T and P hold equal numbers of molecules."
   },
   {
@@ -70,11 +70,11 @@ export const c11Chem1Mcqs = [
     "question": "The formation of Carbon Monoxide (CO) and Carbon Dioxide (CO₂) illustrates which law of chemical combination?",
     "options": [
       "A):   Law of Conservation of Mass",
-      "B):   Law of Multiple Proportions",
-      "C):   Law of Definite Proportions",
+      "B):   Law of Definite Proportions",
+      "C):   Law of Multiple Proportions",
       "D):   Law of Reciprocal Proportions"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "12 g C joins with 16 g or 32 g O, a simple 1 : 2 ratio: law of multiple proportions."
   },
   {
@@ -82,23 +82,23 @@ export const c11Chem1Mcqs = [
     "question": "What is the molar mass of heavy water (D₂O)?",
     "options": [
       "A):   18.016 g mol⁻¹",
-      "B):   20.028 g mol⁻¹",
+      "B):   22.000 g mol⁻¹",
       "C):   19.020 g mol⁻¹",
-      "D):   22.000 g mol⁻¹"
+      "D):   20.028 g mol⁻¹"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Deuterium has atomic mass about 2.014 u; D₂O molar mass = 2(2.014) + 16 = 20.028 g mol⁻¹."
   },
   {
     "id": "c11-chem-1-mcq-8",
     "question": "The empirical formula of Glucose (C₆H₁₂O₆) is:",
     "options": [
-      "A):   CHO",
-      "B):   CH₂O",
+      "A):   CH₂O",
+      "B):   CHO",
       "C):   C₂H₄O₂",
       "D):   CHO₂"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Dividing 6 : 12 : 6 by 6 gives the simplest ratio 1 : 2 : 1, so CH₂O."
   },
   {
@@ -118,11 +118,11 @@ export const c11Chem1Mcqs = [
     "question": "How many atoms are present in 1 mole of Water (H₂O)?",
     "options": [
       "A):   6.022 × 10²³",
-      "B):   1.8066 × 10²⁴",
-      "C):   1.2044 × 10²⁴",
+      "B):   1.2044 × 10²⁴",
+      "C):   1.8066 × 10²⁴",
       "D):   3.011 × 10²³"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Each H₂O has 3 atoms, so atoms = 3 × 6.022 × 10²³ = 1.8066 × 10²⁴."
   },
   {
@@ -130,23 +130,23 @@ export const c11Chem1Mcqs = [
     "question": "What mass of NaOH is present in 250 mL of a 0.5 M aqueous solution?",
     "options": [
       "A):   2.0 g",
-      "B):   5.0 g",
+      "B):   20.0 g",
       "C):   10.0 g",
-      "D):   20.0 g"
+      "D):   5.0 g"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Moles = M × V(L) = 0.5 × 0.250 = 0.125 mol; Mass = 0.125 × 40.0 g/mol = 5.0 g."
   },
   {
     "id": "c11-chem-1-mcq-12",
     "question": "If 500 mL of 1.0 M HCl is diluted to 1000 mL with water, the new Molarity is:",
     "options": [
-      "A):   2.0 M",
-      "B):   0.5 M",
+      "A):   0.5 M",
+      "B):   2.0 M",
       "C):   0.25 M",
       "D):   0.1 M"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "M₁V₁ = M₂V₂ ⇒ (1.0 × 500) = M₂ × 1000 ⇒ M₂ = 0.5 M."
   },
   {
@@ -166,11 +166,11 @@ export const c11Chem1Mcqs = [
     "question": "The mass of one atom of Carbon-12 is approximately:",
     "options": [
       "A):   1.66 × 10⁻²⁴ g",
-      "B):   1.99 × 10⁻²³ g",
-      "C):   12.00 g",
+      "B):   12.00 g",
+      "C):   1.99 × 10⁻²³ g",
       "D):   6.02 × 10⁻²³ g"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Mass = Molar Mass/NA = 12.00/(6.022 × 10²³) = 1.9926 × 10⁻²³ g."
   },
   {
@@ -178,23 +178,23 @@ export const c11Chem1Mcqs = [
     "question": "A gaseous hydrocarbon has a Vapour Density of 29. Its Molar Mass is:",
     "options": [
       "A):   14.5 g mol⁻¹",
-      "B):   58.0 g mol⁻¹",
+      "B):   87.0 g mol⁻¹",
       "C):   29.0 g mol⁻¹",
-      "D):   87.0 g mol⁻¹"
+      "D):   58.0 g mol⁻¹"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Molar Mass = 2 × Vapour Density = 2 × 29 = 58.0 g mol⁻¹ (Butane, C₄H₁₀)."
   },
   {
     "id": "c11-chem-1-mcq-16",
     "question": "The percentage of Carbon in Methane (CH₄) is approximately:",
     "options": [
-      "A):   25%",
-      "B):   75%",
+      "A):   75%",
+      "B):   25%",
       "C):   50%",
       "D):   80%"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "% C = [12.011/(12.011 + 4(1.008))] × 100 = (12.011/16.043) × 100 = 74.87% ≈ 75%."
   },
   {
@@ -202,11 +202,11 @@ export const c11Chem1Mcqs = [
     "question": "How many moles of electrons are present in 18 mL of liquid water (density = 1.0 g mL⁻¹)?",
     "options": [
       "A):   1 mole",
-      "B):   10 moles",
-      "C):   18 moles",
+      "B):   18 moles",
+      "C):   10 moles",
       "D):   8 moles"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "18 mL water = 18 g = 1 mol H₂O; each H₂O has 10 electrons, so 10 mol electrons."
   },
   {

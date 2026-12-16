@@ -10,11 +10,11 @@ export const c11Chem7Mcqs = [
     "question": "According to the modern electronic concept, oxidation is defined as:",
     "options": [
       "A):   Gain of electrons",
-      "B):   Loss of electrons",
+      "B):   Decrease in positive valency",
       "C):   Addition of hydrogen",
-      "D):   Decrease in positive valency"
+      "D):   Loss of electrons"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Oxidation is the process involving loss of electrons (OIL: Oxidation Is Loss)."
   },
   {
@@ -33,12 +33,12 @@ export const c11Chem7Mcqs = [
     "id": "c11-chem-7-mcq-3",
     "question": "The oxidation state of Chromium in Chromium Peroxide (CrO₅) with a butterfly structure is:",
     "options": [
-      "A):   +10",
-      "B):   +6",
+      "A):   +6",
+      "B):   +10",
       "C):   +4",
       "D):   +3"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "CrO₅ has one O at −2 and four peroxide O at −1: Cr − 2 − 4 = 0, so Cr = +6."
   },
   {
@@ -58,23 +58,23 @@ export const c11Chem7Mcqs = [
     "question": "Why can Fluorine NOT undergo a disproportionation reaction?",
     "options": [
       "A):   Fluorine is a gas",
-      "B):   Fluorine exhibits only 0 and −1 oxidation states due to highest electronegativity",
+      "B):   Fluorine has d-orbitals",
       "C):   Fluorine has low ionization enthalpy",
-      "D):   Fluorine has d-orbitals"
+      "D):   Fluorine exhibits only 0 and −1 oxidation states due to highest electronegativity"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "F is the most electronegative element, so it can't take a positive state to be oxidised."
   },
   {
     "id": "c11-chem-7-mcq-6",
     "question": "In the Daniell Cell (Zn-Cu), which electrode acts as the negative Anode?",
     "options": [
-      "A):   Copper electrode",
-      "B):   Zinc electrode",
+      "A):   Zinc electrode",
+      "B):   Copper electrode",
       "C):   Platinum wire",
       "D):   Salt bridge"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Zinc (E° = −0.76 V) is oxidised more easily, so it is the negative anode."
   },
   {
@@ -82,23 +82,23 @@ export const c11Chem7Mcqs = [
     "question": "What is the standard cell potential (E°(cell)) of a standard Daniell Cell?",
     "options": [
       "A):   0.76 V",
-      "B):   1.10 V",
+      "B):   2.00 V",
       "C):   0.34 V",
-      "D):   2.00 V"
+      "D):   1.10 V"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "E°(cell) = E°(cathode) − E°(anode) = 0.34 − (−0.76) = 1.10 V."
   },
   {
     "id": "c11-chem-7-mcq-8",
     "question": "The standard reduction potential of the Standard Hydrogen Electrode (SHE) is:",
     "options": [
-      "A):   1.000 V",
-      "B):   0.000 V",
+      "A):   0.000 V",
+      "B):   1.000 V",
       "C):   −0.76 V",
       "D):   +0.34 V"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "By convention, the standard hydrogen electrode is given exactly 0.000 V."
   },
   {
@@ -106,11 +106,11 @@ export const c11Chem7Mcqs = [
     "question": "What is the oxidation number of Sulfur in Caro's Acid (H₂SO₅)?",
     "options": [
       "A):   +8",
-      "B):   +6",
-      "C):   +4",
+      "B):   +4",
+      "C):   +6",
       "D):   +2"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Caro's acid contains one peroxo linkage (–O–O–): 2(+1) + S + 3(−2) + 2(−1) = 0 ⇒ S = +6."
   },
   {
@@ -130,23 +130,23 @@ export const c11Chem7Mcqs = [
     "question": "Which of the following is used as an inert electrolyte in a Salt Bridge?",
     "options": [
       "A):   H₂SO₄",
-      "B):   KCl",
+      "B):   CH₃COOH",
       "C):   NaOH",
-      "D):   CH₃COOH"
+      "D):   KCl"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "K⁺ and Cl⁻ move at almost the same speed, so KCl gives little junction potential."
   },
   {
     "id": "c11-chem-7-mcq-12",
     "question": "The oxidation number of Carbon in Carbon Suboxide (C₃O₂) is:",
     "options": [
-      "A):   +2",
-      "B):   +4/3",
+      "A):   +4/3",
+      "B):   +2",
       "C):   +1",
       "D):   0"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "In O=C=C=C=O, terminal carbons are +2 and central carbon is 0; average O.N. = +4/3."
   },
   {
@@ -154,11 +154,11 @@ export const c11Chem7Mcqs = [
     "question": "In the reaction: 2FeCl₃ + SnCl₂ → 2FeCl₂ + SnCl₄, the reducing agent is:",
     "options": [
       "A):   FeCl₃",
-      "B):   SnCl₂",
-      "C):   FeCl₂",
+      "B):   FeCl₂",
+      "C):   SnCl₂",
       "D):   SnCl₄"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Tin is oxidized from +2 to +4, so SnCl₂ is the reducing agent."
   },
   {
@@ -178,23 +178,23 @@ export const c11Chem7Mcqs = [
     "question": "The oxidation state of Nitrogen in Hydrazoic acid (N₃H) is:",
     "options": [
       "A):   −3",
-      "B):   −1/3",
+      "B):   +1",
       "C):   +3",
-      "D):   +1"
+      "D):   −1/3"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "3x + (+1) = 0 ⇒ x = −1/3."
   },
   {
     "id": "c11-chem-7-mcq-16",
     "question": "What is the stoichiometric ratio of KMnO₄ to Fe²⁺ in acidic medium?",
     "options": [
-      "A):   1 : 1",
-      "B):   1 : 5",
+      "A):   1 : 5",
+      "B):   1 : 1",
       "C):   2 : 5",
       "D):   1 : 2"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O, so 1 mole of KMnO₄ reacts with 5 moles of Fe²⁺."
   },
   {
@@ -202,11 +202,11 @@ export const c11Chem7Mcqs = [
     "question": "Which of the following elements has the highest reduction potential in the electrochemical series?",
     "options": [
       "A):   Lithium",
-      "B):   Fluorine",
-      "C):   Chlorine",
+      "B):   Chlorine",
+      "C):   Fluorine",
       "D):   Oxygen"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Fluorine has E° = +2.87 V, the highest, so it is the strongest oxidising agent."
   },
   {
