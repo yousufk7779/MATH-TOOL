@@ -6,7 +6,9 @@
  * Heights are fixed, never stretched to fill the screen: class and subject tiles 76 px, chapter tiles
  * 72 px (84 px for a whole list when one of its names needs 3 lines); chapter names semibold, ≤ 3 lines.
  * Urdu chapter tiles (owner 2026-12-17): the number small in the top right corner, the name below it over
- * the full width (so long names take fewer lines); one measured height per screen, no letter clipped.
+ * the full width (so long names take fewer lines). Every name is measured in a hidden copy outside its tile
+ * (no height limit: inside a fixed-height tile Android reports only the room the tile has), so the one
+ * height per screen always fits the longest name in full, plus a safety margin; no name is ever cut.
  */
 import React, { createContext, memo, useContext, useState } from "react";
 import {
@@ -56,6 +58,50 @@ const URDU_BOTTOM = 4;
 /** Urdu chapter names: size and line height (Nastaliq needs tall lines) */
 const URDU_NAME = 14;
 const urduLine = (size: number) => Math.round(size * 1.85);
+/** extra room under the measured Urdu name, so nothing is ever cut on any phone */
+const URDU_SAFE = 6;
+const urduBoxOf = (size: number) => urduTextBox(size, urduLine(size), 2.2, 0.7);
+
+/**
+ * A hidden copy of an Urdu chapter name at the tile's label width with no height limit. It reports the
+ * name's real height; a name over 2 lines first tries one step smaller (13 px), then may take 3 lines.
+ */
+function UrduMeasure({
+  label,
+  width,
+  size,
+  onDone,
+}: {
+  label: string;
+  width: number;
+  size: number;
+  onDone: (shrink: number, h: number) => void;
+}) {
+  const [shrink, setShrink] = useState(0);
+  const box = urduBoxOf(size - shrink);
+  const onLayout = (e: LayoutChangeEvent) => {
+    const th = e.nativeEvent.layout.height;
+    const lines = Math.round(
+      (th - box.paddingTop - box.paddingBottom) / box.lineHeight,
+    );
+    if (lines > 2 && shrink < 1) setShrink(shrink + 1);
+    else onDone(shrink, th);
+  };
+  return (
+    <View pointerEvents="none" style={[styles.measure, { width }]}>
+      <T
+        key={shrink}
+        onLayout={onLayout}
+        textBreakStrategy="simple"
+        android_hyphenationFrequency="none"
+        maxFontSizeMultiplier={1}
+        style={[styles.urdu, styles.urduName, box]}
+      >
+        {label}
+      </T>
+    </View>
+  );
+}
 
 /** label heights of every tile on the screen (all grids share them, so every tile gets one height) */
 type Group = {
@@ -204,6 +250,7 @@ export const GridTile = memo(function GridTile({
   centerLabel = false,
   stacked = false,
   onTextHeight,
+  urduShrink = 0,
 }: {
   item: TileItem;
   width: number;
@@ -219,31 +266,22 @@ export const GridTile = memo(function GridTile({
   stacked?: boolean;
   /** reports the label's own height, so the grid can give every tile the tallest one's height */
   onTextHeight?: (key: string, h: number) => void;
+  /** Urdu chapter tile: how many steps smaller its name is (from its hidden measured copy) */
+  urduShrink?: number;
 }) {
   const p = usePalette();
   const hasNum = item.number !== undefined;
   // Urdu chapter tile: the number in the corner, the name over the full width below it
   const urduNum = urdu && hasNum;
-  // a very long Urdu name that would need 3 lines gets a little smaller on its own tile (at most 2 steps)
-  const [shrink, setShrink] = useState(0);
-  const urduSize = Math.min(size, URDU_NAME) - shrink;
-  const urduBox = urduTextBox(urduSize, urduLine(urduSize), 2.2, 0.7);
+  const urduBox = urduBoxOf(Math.min(size, URDU_NAME) - urduShrink);
   const dark = item.colors[item.colors.length - 1];
   const line = item.outline ? strongColour(item.colors, p) : undefined;
   const ink = item.outline ? p.text : "#FFFFFF";
-  const onLayout = (e: LayoutChangeEvent) => {
-    const th = e.nativeEvent.layout.height;
-    if (urduNum && shrink < 2) {
-      const lines = Math.round(
-        (th - urduBox.paddingTop - urduBox.paddingBottom) / urduBox.lineHeight,
-      );
-      if (lines > 2) {
-        setShrink(shrink + 1);
-        return;
-      }
-    }
-    onTextHeight?.(item.key, th);
-  };
+  // Urdu chapter names are measured outside the tile (UrduMeasure); other Urdu names here
+  const onLayout = urduNum
+    ? undefined
+    : (e: LayoutChangeEvent) =>
+        onTextHeight?.(item.key, e.nativeEvent.layout.height);
 
   return (
     <View style={{ width }}>
@@ -320,7 +358,14 @@ export const GridTile = memo(function GridTile({
           color={ink}
           onLayout={onLayout}
           // class names stay on one line; any name shrinks a little rather than being cut or hidden
-          numberOfLines={centerLabel ? 1 : (item.lines ?? MAX_LINES + 1)}
+          // an Urdu chapter name is never cut short
+          numberOfLines={
+            urduNum
+              ? undefined
+              : centerLabel
+                ? 1
+                : (item.lines ?? MAX_LINES + 1)
+          }
           adjustsFontSizeToFit={!urdu}
           minimumFontScale={0.6}
           textBreakStrategy="simple"
@@ -413,6 +458,8 @@ export function TileGrid({
   const land = useIsLandscape();
   const group = useContext(TileGroup);
   const heights = group.h;
+  // Urdu chapter tiles: how much smaller each name is (from its hidden measured copy)
+  const [shrinks, setShrinks] = useState<Record<string, number>>({});
 
   const { cols, cell, stacked, size, normal, height, numbered } = gridLayout(
     items,
@@ -430,15 +477,39 @@ export function TileGrid({
     ? Math.max(
         normal,
         Math.ceil(tallest) +
-          (numbered ? URDU_NUM_ROW + URDU_BOTTOM : PAD_V * 2),
+          (numbered ? URDU_NUM_ROW + URDU_BOTTOM + URDU_SAFE : PAD_V * 2),
       )
     : height;
   const urduWaiting = urdu && items.some((it) => heights[it.key] === undefined);
 
   const onTextHeight = group.report;
+  const urduNum = urdu && numbered;
+  const nameSize = Math.min(size, URDU_NAME);
 
   return (
     <View style={{ gap: GAP, width, opacity: urduWaiting ? 0 : 1 }}>
+      {urduNum
+        ? rows.flatMap((row) =>
+            row.map((it) => {
+              // the label width of this tile (an odd last tile spans the row)
+              const w = (!land && row.length === 1 ? width : cell) - 24;
+              return (
+                <UrduMeasure
+                  key={`${it.key}@${w}`}
+                  label={it.label}
+                  width={w}
+                  size={nameSize}
+                  onDone={(sh, th) => {
+                    setShrinks((m) =>
+                      m[it.key] === sh ? m : { ...m, [it.key]: sh },
+                    );
+                    group.report(it.key, th);
+                  }}
+                />
+              );
+            }),
+          )
+        : null}
       {rows.map((row, r) => {
         // portrait: an odd last tile spans the row; landscape: a short last row stays centred
         const full = !land && row.length === 1;
@@ -453,8 +524,7 @@ export function TileGrid({
           >
             {row.map((it, c) => (
               <GridTile
-                // a new width (rotation) measures the names again from their full size
-                key={urdu ? `${it.key}@${cell}` : it.key}
+                key={it.key}
                 item={it}
                 index={indexOffset + r * cols + c}
                 width={full ? width : cell}
@@ -464,6 +534,7 @@ export function TileGrid({
                 centerLabel={centerLabel}
                 stacked={stacked}
                 onTextHeight={onTextHeight}
+                urduShrink={shrinks[it.key] ?? 0}
               />
             ))}
           </View>
@@ -504,8 +575,10 @@ const styles = StyleSheet.create({
     lineHeight: 15,
     includeFontPadding: false,
   },
-  // its own height (measured), never stretched to the tile
+  // its own height, never stretched to the tile
   urduName: { flex: 0, flexGrow: 0, flexShrink: 0 },
+  // the hidden measuring copy: out of the layout, no height limit
+  measure: { position: "absolute", left: 0, top: 0, opacity: 0 },
   tileCenter: { justifyContent: "center" },
   tileStacked: {
     flexDirection: "column",
