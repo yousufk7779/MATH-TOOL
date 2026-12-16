@@ -167,6 +167,126 @@ export const c7Civ7: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>Consumers are the final users of any product or service sold in the market.</div>"
+    },
+    {
+      "id": "cc7-mcq-11",
+      "question": "<div style='text-align: justify;'>Traders in a weekly market sell from:</div>",
+      "options": [
+        "A):   Permanent shops",
+        "B):   Temporary stalls set up for the day",
+        "C):   Large malls",
+        "D):   Factories"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Weekly market traders set up temporary stalls for the day.</div>"
+    },
+    {
+      "id": "cc7-mcq-12",
+      "question": "<div style='text-align: justify;'>A big advantage of neighbourhood shops is that they are:</div>",
+      "options": [
+        "A):   Open only one day a week",
+        "B):   Far from our homes",
+        "C):   Near our homes and open all week",
+        "D):   Selling only luxury goods"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Neighbourhood shops are close to home and open on all days.</div>"
+    },
+    {
+      "id": "cc7-mcq-13",
+      "question": "<div style='text-align: justify;'>At a neighbourhood shop, we can often buy goods on:</div>",
+      "options": [
+        "A):   Credit, to be paid later",
+        "B):   Auction",
+        "C):   Lottery",
+        "D):   Free of cost"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Shopkeepers know buyers, so they often sell goods on credit.</div>"
+    },
+    {
+      "id": "cc7-mcq-14",
+      "question": "<div style='text-align: justify;'>Products promoted through advertisements and claiming high quality are:</div>",
+      "options": [
+        "A):   Unbranded goods",
+        "B):   Second-hand goods",
+        "C):   Waste goods",
+        "D):   Branded goods"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Branded goods are advertised, claim high quality and are costly.</div>"
+    },
+    {
+      "id": "cc7-mcq-15",
+      "question": "<div style='text-align: justify;'>Shopping complexes and malls sell:</div>",
+      "options": [
+        "A):   Only vegetables",
+        "B):   Only unbranded goods",
+        "C):   Both branded and non-branded goods",
+        "D):   Only second-hand goods"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Malls sell both branded and non-branded goods.</div>"
+    },
+    {
+      "id": "cc7-mcq-16",
+      "question": "<div style='text-align: justify;'>Which is the correct order in the chain of markets?</div>",
+      "options": [
+        "A):   Retailer → Wholesaler → Factory → Consumer",
+        "B):   Consumer → Retailer → Wholesaler → Factory",
+        "C):   Wholesaler → Consumer → Factory → Retailer",
+        "D):   Factory or farm → Wholesaler → Retailer → Consumer"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Goods move from producer to wholesaler, then retailer, then consumer.</div>"
+    },
+    {
+      "id": "cc7-mcq-17",
+      "question": "<div style='text-align: justify;'>Who mostly shops in costly malls and shopping complexes?</div>",
+      "options": [
+        "A):   Only low-income people",
+        "B):   High-income, wealthy people",
+        "C):   Only farmers",
+        "D):   Only small children"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Costly branded goods in malls are bought mostly by wealthy people.</div>"
+    },
+    {
+      "id": "cc7-mcq-18",
+      "question": "<div style='text-align: justify;'>Compared with a shop owner, a hawker has:</div>",
+      "options": [
+        "A):   Higher rent to pay",
+        "B):   Big electricity bills",
+        "C):   Very low expenses with no rent",
+        "D):   A large air-conditioned shop"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A hawker has no shop, so pays no rent or electricity bills.</div>"
+    },
+    {
+      "id": "cc7-mcq-19",
+      "question": "<div style='text-align: justify;'>Under the Constitution, who has the right to enter any public shop?</div>",
+      "options": [
+        "A):   Every citizen",
+        "B):   Only rich people",
+        "C):   Only shopkeepers",
+        "D):   Only officials"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Legally, every citizen has an equal right to enter any public shop.</div>"
+    },
+    {
+      "id": "cc7-mcq-20",
+      "question": "<div style='text-align: justify;'>Besides bringing far-off goods to us, a chain of markets also:</div>",
+      "options": [
+        "A):   Closes local shops",
+        "B):   Raises shop rents",
+        "C):   Stops all trade",
+        "D):   Creates jobs for many traders"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The chain of markets gives employment to many traders.</div>"
     }
   ],
   "summary": [

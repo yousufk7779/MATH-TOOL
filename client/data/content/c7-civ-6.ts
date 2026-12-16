@@ -118,7 +118,7 @@ export const c7Civ6: ChapterContent = {
         "D):   It is operated by minor children"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Independent media writes balanced reports without external pressure from politicians or business houses.</div>"
+      "explanation": "<div style='text-align: justify;'>Independent media reports fairly, without pressure from politicians or business.</div>"
     },
     {
       "id": "cc6-mcq-7",
@@ -166,7 +166,127 @@ export const c7Civ6: ChapterContent = {
         "D):   Corporate card"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Social advertisements raise awareness on topics like road safety, sanitation, and water preservation.</div>"
+      "explanation": "<div style='text-align: justify;'>Social advertisements spread awareness, e.g. about road safety and saving water.</div>"
+    },
+    {
+      "id": "cc6-mcq-11",
+      "question": "<div style='text-align: justify;'>Television and radio are examples of:</div>",
+      "options": [
+        "A):   Print media",
+        "B):   Electronic media",
+        "C):   Handwritten notes",
+        "D):   Wall paintings"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>TV and radio work with electronic technology, so they are electronic media.</div>"
+    },
+    {
+      "id": "cc6-mcq-12",
+      "question": "<div style='text-align: justify;'>Most TV channels and newspapers are owned by:</div>",
+      "options": [
+        "A):   School children",
+        "B):   Farmers",
+        "C):   Big business houses",
+        "D):   Village panchayats"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Mass media is costly to run, so big business houses own most of it.</div>"
+    },
+    {
+      "id": "cc6-mcq-13",
+      "question": "<div style='text-align: justify;'>An advertisement that tries to sell a product like toothpaste is a:</div>",
+      "options": [
+        "A):   Social advertisement",
+        "B):   Public notice",
+        "C):   News report",
+        "D):   Commercial advertisement"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A commercial advertisement aims to sell a product.</div>"
+    },
+    {
+      "id": "cc6-mcq-14",
+      "question": "<div style='text-align: justify;'>The media connects us with:</div>",
+      "options": [
+        "A):   National and global events",
+        "B):   Only our family",
+        "C):   Only our street",
+        "D):   Only our school"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Media keeps us informed about events in the country and the world.</div>"
+    },
+    {
+      "id": "cc6-mcq-15",
+      "question": "<div style='text-align: justify;'>By highlighting issues like water shortage, the media can make the:</div>",
+      "options": [
+        "A):   Children leave school",
+        "B):   Shops close down",
+        "C):   Government take action",
+        "D):   Rain fall"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Media attention on an issue pushes the government to take action.</div>"
+    },
+    {
+      "id": "cc6-mcq-16",
+      "question": "<div style='text-align: justify;'>In the media and business diagram, big businesses use TV channels to:</div>",
+      "options": [
+        "A):   Hide their products",
+        "B):   Stop all news",
+        "C):   Teach maths",
+        "D):   Advertise their own products"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Big businesses advertise their products on the channels they own.</div>"
+    },
+    {
+      "id": "cc6-mcq-17",
+      "question": "<div style='text-align: justify;'>When viewers buy the advertised products, the money flows back to:</div>",
+      "options": [
+        "A):   Big business houses",
+        "B):   School teachers",
+        "C):   Village heads",
+        "D):   News readers"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>People buy the products, and the money goes back to big businesses.</div>"
+    },
+    {
+      "id": "cc6-mcq-18",
+      "question": "<div style='text-align: justify;'>Mass media uses costly technology such as:</div>",
+      "options": [
+        "A):   Slate and chalk",
+        "B):   Studios, cameras and satellites",
+        "C):   Clay pots",
+        "D):   Bullock carts"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Studios, cameras and satellites make mass media very expensive.</div>"
+    },
+    {
+      "id": "cc6-mcq-19",
+      "question": "<div style='text-align: justify;'>A report that shows only the factory owners' view and leaves out the workers is:</div>",
+      "options": [
+        "A):   Balanced",
+        "B):   Complete",
+        "C):   One-sided",
+        "D):   Independent"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A report giving only one side's point of view is one-sided.</div>"
+    },
+    {
+      "id": "cc6-mcq-20",
+      "question": "<div style='text-align: justify;'>By reporting corruption, the media helps to keep leaders:</div>",
+      "options": [
+        "A):   Unknown",
+        "B):   Above the law",
+        "C):   Away from people",
+        "D):   Accountable"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Media exposes wrongdoing and checks if leaders keep their promises.</div>"
     }
   ],
   "summary": [

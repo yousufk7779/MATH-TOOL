@@ -134,6 +134,126 @@ export const c7Hist7: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>The Kangra school of painting was inspired by the Bhakti tradition.</div>"
+    },
+    {
+      "id": "c7h7-mcq-11",
+      "question": "<div style='text-align: justify;'>A tradition or school of music or dance is called a:</div>",
+      "options": [
+        "A):   Miniature",
+        "B):   Gharana",
+        "C):   Pir",
+        "D):   Terracotta"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A gharana is a tradition or school of music or dance.</div>"
+    },
+    {
+      "id": "c7h7-mcq-12",
+      "question": "<div style='text-align: justify;'>The baked clay used to decorate temples in Bengal is called:</div>",
+      "options": [
+        "A):   Marble",
+        "B):   Bronze",
+        "C):   Sandstone",
+        "D):   Terracotta"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Bengal temples were decorated with terracotta (baked clay) plaques.</div>"
+    },
+    {
+      "id": "c7h7-mcq-13",
+      "question": "<div style='text-align: justify;'>Mangalakavya is linked with which region?</div>",
+      "options": [
+        "A):   Kerala",
+        "B):   Orissa",
+        "C):   Bengal",
+        "D):   Jammu"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Mangalakavyas are auspicious poems of Bengal.</div>"
+    },
+    {
+      "id": "c7h7-mcq-14",
+      "question": "<div style='text-align: justify;'>Anantavarman was a ruler of:</div>",
+      "options": [
+        "A):   Kerala",
+        "B):   Bengal",
+        "C):   Kangra",
+        "D):   Orissa"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Anantavarman was a ruler of Orissa.</div>"
+    },
+    {
+      "id": "c7h7-mcq-15",
+      "question": "<div style='text-align: justify;'>Which ruler of Lucknow was a great patron of Kathak?</div>",
+      "options": [
+        "A):   Ranjit Dev",
+        "B):   Anantavarman",
+        "C):   Wajid Ali Shah",
+        "D):   Nima Namgyal"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Wajid Ali Shah of Lucknow was a great patron of Kathak.</div>"
+    },
+    {
+      "id": "c7h7-mcq-16",
+      "question": "<div style='text-align: justify;'>A Bengal temple with a double roof is called:</div>",
+      "options": [
+        "A):   Chau-chala",
+        "B):   Do-chala",
+        "C):   Gopuram",
+        "D):   Shikhara"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A do-chala temple has a double roof; a chau-chala has four roofs.</div>"
+    },
+    {
+      "id": "c7h7-mcq-17",
+      "question": "<div style='text-align: justify;'>Dogri was the regional language of:</div>",
+      "options": [
+        "A):   Bengal",
+        "B):   Kerala",
+        "C):   Orissa",
+        "D):   Jammu"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Dogri grew as the regional language of Jammu (the Duggar region).</div>"
+    },
+    {
+      "id": "c7h7-mcq-18",
+      "question": "<div style='text-align: justify;'>Basohli painters painted from which famous text?</div>",
+      "options": [
+        "A):   Akbar Nama",
+        "B):   Lilatilakam",
+        "C):   Rasamanjari",
+        "D):   Buranji"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Basohli painters painted Bhanudatta's Rasamanjari.</div>"
+    },
+    {
+      "id": "c7h7-mcq-19",
+      "question": "<div style='text-align: justify;'>Miniature paintings were generally done in:</div>",
+      "options": [
+        "A):   Oil on walls",
+        "B):   Carving on stone",
+        "C):   Water colour on cloth or paper",
+        "D):   Charcoal on wood"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Miniatures were small paintings in water colour on cloth or paper.</div>"
+    },
+    {
+      "id": "c7h7-mcq-20",
+      "question": "<div style='text-align: justify;'>Why did minstrels sing about heroes?</div>",
+      "options": [
+        "A):   To collect taxes",
+        "B):   To start wars",
+        "C):   To sell goods",
+        "D):   To keep their memory alive and inspire others"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Minstrels kept heroes' memory alive and inspired others with their stories.</div>"
     }
   ],
   "summary": [],

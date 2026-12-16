@@ -173,6 +173,126 @@ export const c7Geo8: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>Bajwat and Andarwah are local names for the outer plains of the Jammu region.</div>"
+    },
+    {
+      "id": "cg8-mcq-11",
+      "question": "<div style='text-align: justify;'>Saffron is locally called:</div>",
+      "options": [
+        "A):   Kahwa",
+        "B):   Wazwan",
+        "C):   Zafran",
+        "D):   Pheran"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Zafran is the local name of saffron.</div>"
+    },
+    {
+      "id": "cg8-mcq-12",
+      "question": "<div style='text-align: justify;'>Saffron is grown mainly in which area of Kashmir?</div>",
+      "options": [
+        "A):   R.S. Pura",
+        "B):   Kishtwar",
+        "C):   Reasi",
+        "D):   Pampore"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Saffron grows on the Karewas, mainly in the Pampore area.</div>"
+    },
+    {
+      "id": "cg8-mcq-13",
+      "question": "<div style='text-align: justify;'>R.S. Pura is famous for its:</div>",
+      "options": [
+        "A):   Saffron",
+        "B):   Apples",
+        "C):   Basmati rice",
+        "D):   Walnuts"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>R.S. Pura is famous for its high-quality Basmati rice.</div>"
+    },
+    {
+      "id": "cg8-mcq-14",
+      "question": "<div style='text-align: justify;'>The climate of the Jammu plains is:</div>",
+      "options": [
+        "A):   Sub-tropical",
+        "B):   Alpine",
+        "C):   Polar",
+        "D):   Desert"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Jammu plains have a sub-tropical climate.</div>"
+    },
+    {
+      "id": "cg8-mcq-15",
+      "question": "<div style='text-align: justify;'>Which range lies to the south of the Kashmir Valley?</div>",
+      "options": [
+        "A):   Karakoram",
+        "B):   Zanskar",
+        "C):   Aravalli",
+        "D):   Pir Panjal"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Pir Panjal range lies to the south of the Kashmir Valley.</div>"
+    },
+    {
+      "id": "cg8-mcq-16",
+      "question": "<div style='text-align: justify;'>Kashmir is called the ________ of India.</div>",
+      "options": [
+        "A):   Rice bowl",
+        "B):   Tea garden",
+        "C):   Fruit bowl",
+        "D):   Sugar bowl"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Kashmir grows many temperate fruits, so it is the fruit bowl of India.</div>"
+    },
+    {
+      "id": "cg8-mcq-17",
+      "question": "<div style='text-align: justify;'>Which crop is grown in winter (Rabi) in the Jammu plains?</div>",
+      "options": [
+        "A):   Rice",
+        "B):   Maize",
+        "C):   Mustard",
+        "D):   Jute"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Wheat, mustard and pulses are the winter (Rabi) crops of Jammu.</div>"
+    },
+    {
+      "id": "cg8-mcq-18",
+      "question": "<div style='text-align: justify;'>Which crop is grown in summer (Kharif) in the Jammu plains?</div>",
+      "options": [
+        "A):   Wheat",
+        "B):   Mustard",
+        "C):   Pulses",
+        "D):   Maize"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Rice and maize are the summer (Kharif) crops of Jammu.</div>"
+    },
+    {
+      "id": "cg8-mcq-19",
+      "question": "<div style='text-align: justify;'>The Baglihar power project is located in:</div>",
+      "options": [
+        "A):   Reasi",
+        "B):   Bandipora",
+        "C):   Kishtwar",
+        "D):   Ramban"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Baglihar is a power project on the Chenab in Ramban.</div>"
+    },
+    {
+      "id": "cg8-mcq-20",
+      "question": "<div style='text-align: justify;'>Jammu and Kashmir has huge hydropower potential because its rivers are:</div>",
+      "options": [
+        "A):   Snow-fed and flow through steep gorges",
+        "B):   Dry for most of the year",
+        "C):   Slow and flat",
+        "D):   Salty"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Snow-fed rivers rushing through steep gorges can make a lot of electricity.</div>"
     }
   ],
   "summary": [

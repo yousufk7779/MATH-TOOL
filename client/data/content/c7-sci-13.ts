@@ -147,6 +147,126 @@ export const c7Sci13: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>In vermi-processing toilets, earthworms treat human excreta.</div>"
+    },
+    {
+      "id": "c7-sci-13-mcq-11",
+      "question": "<div style='text-align: justify;'>WWTP stands for:</div>",
+      "options": [
+        "A):   Water Waste Testing Plant",
+        "B):   Wet Water Treatment Pipe",
+        "C):   Wastewater Treatment Plant",
+        "D):   World Water Treatment Programme"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>WWTP stands for Wastewater Treatment Plant.</div>"
+    },
+    {
+      "id": "c7-sci-13-mcq-12",
+      "question": "<div style='text-align: justify;'>Large objects like rags, sticks and plastic cans are removed from wastewater by:</div>",
+      "options": [
+        "A):   Aeration",
+        "B):   Chlorination",
+        "C):   Sedimentation",
+        "D):   Bar screens"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Bar screens remove large objects from the incoming wastewater.</div>"
+    },
+    {
+      "id": "c7-sci-13-mcq-13",
+      "question": "<div style='text-align: justify;'>Sand, grit and pebbles are removed from wastewater in the step called:</div>",
+      "options": [
+        "A):   Aeration",
+        "B):   Chlorination",
+        "C):   Biogas production",
+        "D):   Grit removal"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Sand, grit and pebbles are removed in the grit removal step.</div>"
+    },
+    {
+      "id": "c7-sci-13-mcq-14",
+      "question": "<div style='text-align: justify;'>In aeration, air is pumped into the water to help the growth of:</div>",
+      "options": [
+        "A):   Anaerobic bacteria",
+        "B):   Earthworms",
+        "C):   Algae",
+        "D):   Aerobic bacteria"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Air helps aerobic bacteria grow and consume the wastes.</div>"
+    },
+    {
+      "id": "c7-sci-13-mcq-15",
+      "question": "<div style='text-align: justify;'>Dried sludge is used as:</div>",
+      "options": [
+        "A):   Drinking water",
+        "B):   Fuel for cars",
+        "C):   Manure",
+        "D):   Cooking oil"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Dried sludge is rich in nutrients, so it is used as manure.</div>"
+    },
+    {
+      "id": "c7-sci-13-mcq-16",
+      "question": "<div style='text-align: justify;'>Drains get blocked by:</div>",
+      "options": [
+        "A):   Cooking oil and fats",
+        "B):   Clean water",
+        "C):   Air",
+        "D):   Sunlight"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Oils and fats harden and block the pipes.</div>"
+    },
+    {
+      "id": "c7-sci-13-mcq-17",
+      "question": "<div style='text-align: justify;'>Besides chlorine, which chemical is used to disinfect water?</div>",
+      "options": [
+        "A):   Carbon dioxide",
+        "B):   Nitrogen",
+        "C):   Ozone",
+        "D):   Salt"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Chlorine and ozone are used to disinfect water.</div>"
+    },
+    {
+      "id": "c7-sci-13-mcq-18",
+      "question": "<div style='text-align: justify;'>The solid waste that settles at the bottom during sedimentation is called:</div>",
+      "options": [
+        "A):   Biogas",
+        "B):   Scum",
+        "C):   Sludge",
+        "D):   Chlorine"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The solid waste that settles at the bottom is called sludge.</div>"
+    },
+    {
+      "id": "c7-sci-13-mcq-19",
+      "question": "<div style='text-align: justify;'>Untreated human excreta can cause:</div>",
+      "options": [
+        "A):   Night blindness",
+        "B):   Fracture",
+        "C):   Sunburn",
+        "D):   Cholera"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Germs in human excreta pollute water and cause cholera and typhoid.</div>"
+    },
+    {
+      "id": "c7-sci-13-mcq-20",
+      "question": "<div style='text-align: justify;'>Untreated sewage is harmful because it contains:</div>",
+      "options": [
+        "A):   Only pure water",
+        "B):   Only oxygen",
+        "C):   Sugar",
+        "D):   Disease-causing germs"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Sewage contains germs and chemicals that pollute water.</div>"
     }
   ],
   "summary": [],

@@ -208,6 +208,54 @@ export const c7EngR7: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>‘Siesta’ means a short rest or nap after lunch.</div>"
+    },
+    {
+      "id": "c7-eng-r7-mcq-17",
+      "question": "<div style='text-align: justify;'>What was Tilloo’s father doing when Tilloo took his card?</div>",
+      "options": [
+        "A):   Having a siesta",
+        "B):   Working in the Control Room",
+        "C):   Eating dinner",
+        "D):   Talking to the President"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Tilloo took the card when his father was having a siesta.</div>"
+    },
+    {
+      "id": "c7-eng-r7-mcq-18",
+      "question": "<div style='text-align: justify;'>Where was the spacecraft first seen?</div>",
+      "options": [
+        "A):   In the sky above the house",
+        "B):   In the Control Room",
+        "C):   In a book",
+        "D):   In the secret passage"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The spacecraft was seen on the screen in the Control Room.</div>"
+    },
+    {
+      "id": "c7-eng-r7-mcq-19",
+      "question": "<div style='text-align: justify;'>What did the Viking Mission find on Mars?</div>",
+      "options": [
+        "A):   Many animals",
+        "B):   Rivers and birds",
+        "C):   No signs of life",
+        "D):   An underground city"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Viking Mission found no signs of life on Mars.</div>"
+    },
+    {
+      "id": "c7-eng-r7-mcq-20",
+      "question": "<div style='text-align: justify;'>What does the word ‘forbidden’ mean?</div>",
+      "options": [
+        "A):   very old",
+        "B):   very dark",
+        "C):   very long",
+        "D):   not allowed"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Forbidden’ means not allowed.</div>"
     }
   ],
   "summary": [],

@@ -190,6 +190,126 @@ export const c7Math11: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "2³ = 8 and 3² = 9, so 3² is greater."
+    },
+    {
+      "id": "c7m11-mcq-11",
+      "question": "In 5⁴, what is the base?",
+      "options": [
+        "A):   4",
+        "B):   20",
+        "C):   5",
+        "D):   625"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In 5⁴, 5 is multiplied by itself, so 5 is the base."
+    },
+    {
+      "id": "c7m11-mcq-12",
+      "question": "Write 6 × 6 × 6 × 6 in exponential form.",
+      "options": [
+        "A):   4⁶",
+        "B):   24",
+        "C):   6 × 4",
+        "D):   6⁴"
+      ],
+      "correctAnswer": "D",
+      "explanation": "6 is multiplied 4 times, so it is 6⁴."
+    },
+    {
+      "id": "c7m11-mcq-13",
+      "question": "What is the value of (−4)³?",
+      "options": [
+        "A):   −64",
+        "B):   64",
+        "C):   −12",
+        "D):   12"
+      ],
+      "correctAnswer": "A",
+      "explanation": "(−4) × (−4) × (−4) = 16 × (−4) = −64."
+    },
+    {
+      "id": "c7m11-mcq-14",
+      "question": "Write 512 as a power of 2.",
+      "options": [
+        "A):   2⁸",
+        "B):   2¹⁰",
+        "C):   2⁹",
+        "D):   2⁷"
+      ],
+      "correctAnswer": "C",
+      "explanation": "512 = 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 2⁹."
+    },
+    {
+      "id": "c7m11-mcq-15",
+      "question": "a³ × b³ is equal to:",
+      "options": [
+        "A):   (a + b)³",
+        "B):   (ab)⁶",
+        "C):   ab³",
+        "D):   (ab)³"
+      ],
+      "correctAnswer": "D",
+      "explanation": "aᵐ × bᵐ = (ab)ᵐ, so a³ × b³ = (ab)³."
+    },
+    {
+      "id": "c7m11-mcq-16",
+      "question": "What is the value of 3⁰ + 2⁰?",
+      "options": [
+        "A):   2",
+        "B):   0",
+        "C):   5",
+        "D):   1"
+      ],
+      "correctAnswer": "A",
+      "explanation": "3⁰ = 1 and 2⁰ = 1, so the sum is 1 + 1 = 2."
+    },
+    {
+      "id": "c7m11-mcq-17",
+      "question": "Which number is 5 × 10³ + 2 × 10² + 0 × 10¹ + 7 × 10⁰?",
+      "options": [
+        "A):   5027",
+        "B):   5270",
+        "C):   5207",
+        "D):   52007"
+      ],
+      "correctAnswer": "C",
+      "explanation": "5000 + 200 + 0 + 7 = 5207."
+    },
+    {
+      "id": "c7m11-mcq-18",
+      "question": "Write 384,000,000 in standard form.",
+      "options": [
+        "A):   3.84 × 10⁶",
+        "B):   3.84 × 10⁷",
+        "C):   3.84 × 10⁹",
+        "D):   3.84 × 10⁸"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The decimal point moves 8 places left: 3.84 × 10⁸."
+    },
+    {
+      "id": "c7m11-mcq-19",
+      "question": "What is the value of (2/3)²?",
+      "options": [
+        "A):   4/6",
+        "B):   2/9",
+        "C):   4/3",
+        "D):   4/9"
+      ],
+      "correctAnswer": "D",
+      "explanation": "(2/3)² = (2 × 2)/(3 × 3) = 4/9."
+    },
+    {
+      "id": "c7m11-mcq-20",
+      "question": "Simplify: 10⁴ ÷ 5⁴",
+      "options": [
+        "A):   2⁴",
+        "B):   2⁰",
+        "C):   5⁰",
+        "D):   50⁴"
+      ],
+      "correctAnswer": "A",
+      "explanation": "aᵐ ÷ bᵐ = (a/b)ᵐ, so 10⁴ ÷ 5⁴ = (10/5)⁴ = 2⁴."
     }
   ]
 };

@@ -183,6 +183,126 @@ export const c7Math10: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "'5 added to y' is written as y + 5."
+    },
+    {
+      "id": "c7m10-mcq-11",
+      "question": "How many terms are there in 4x² − 3xy + 7?",
+      "options": [
+        "A):   1",
+        "B):   2",
+        "C):   4",
+        "D):   3"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The terms are 4x², −3xy and 7, so there are 3 terms."
+    },
+    {
+      "id": "c7m10-mcq-12",
+      "question": "What is the constant term in 3x + 8?",
+      "options": [
+        "A):   3",
+        "B):   x",
+        "C):   8",
+        "D):   3x"
+      ],
+      "correctAnswer": "C",
+      "explanation": "8 has no variable, so it is the constant term."
+    },
+    {
+      "id": "c7m10-mcq-13",
+      "question": "Which expression means 'subtraction of z from y'?",
+      "options": [
+        "A):   z − y",
+        "B):   y − z",
+        "C):   yz",
+        "D):   y + z"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Subtracting z from y means y − z."
+    },
+    {
+      "id": "c7m10-mcq-14",
+      "question": "Which of the following is a trinomial?",
+      "options": [
+        "A):   2x + 3",
+        "B):   a + b + c",
+        "C):   7xy",
+        "D):   x²"
+      ],
+      "correctAnswer": "B",
+      "explanation": "a + b + c has three terms, so it is a trinomial."
+    },
+    {
+      "id": "c7m10-mcq-15",
+      "question": "Add 2x + 3 and 4x − 1.",
+      "options": [
+        "A):   6x + 4",
+        "B):   6x − 2",
+        "C):   8x + 2",
+        "D):   6x + 2"
+      ],
+      "correctAnswer": "D",
+      "explanation": "(2x + 4x) + (3 − 1) = 6x + 2."
+    },
+    {
+      "id": "c7m10-mcq-16",
+      "question": "If m = 2, find the value of 3m − 5.",
+      "options": [
+        "A):   1",
+        "B):   −1",
+        "C):   11",
+        "D):   6"
+      ],
+      "correctAnswer": "A",
+      "explanation": "3(2) − 5 = 6 − 5 = 1."
+    },
+    {
+      "id": "c7m10-mcq-17",
+      "question": "If p = −2, find the value of 4p + 7.",
+      "options": [
+        "A):   15",
+        "B):   1",
+        "C):   −15",
+        "D):   −1"
+      ],
+      "correctAnswer": "D",
+      "explanation": "4(−2) + 7 = −8 + 7 = −1."
+    },
+    {
+      "id": "c7m10-mcq-18",
+      "question": "Subtract 2a + 1 from 5a + 3.",
+      "options": [
+        "A):   3a + 4",
+        "B):   7a + 4",
+        "C):   3a + 2",
+        "D):   3a − 2"
+      ],
+      "correctAnswer": "C",
+      "explanation": "(5a − 2a) + (3 − 1) = 3a + 2."
+    },
+    {
+      "id": "c7m10-mcq-19",
+      "question": "Which pair has unlike terms?",
+      "options": [
+        "A):   2x and 5x",
+        "B):   −y and 3y",
+        "C):   4ab and 7ba",
+        "D):   3x and 3x²"
+      ],
+      "correctAnswer": "D",
+      "explanation": "3x and 3x² have different powers of x, so they are unlike."
+    },
+    {
+      "id": "c7m10-mcq-20",
+      "question": "If 2x² + x − a = 5 when x = 0, what is the value of a?",
+      "options": [
+        "A):   −5",
+        "B):   5",
+        "C):   0",
+        "D):   2"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Put x = 0: 0 + 0 − a = 5, so a = −5."
     }
   ]
 };

@@ -146,6 +146,126 @@ export const c7Sci4: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>Curd tastes sour because it contains lactic acid.</div>"
+    },
+    {
+      "id": "c7-sci-4-mcq-11",
+      "question": "<div style='text-align: justify;'>The acid found in lemon is:</div>",
+      "options": [
+        "A):   Citric acid",
+        "B):   Formic acid",
+        "C):   Lactic acid",
+        "D):   Acetic acid"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Lemons taste sour because they contain citric acid.</div>"
+    },
+    {
+      "id": "c7-sci-4-mcq-12",
+      "question": "<div style='text-align: justify;'>Which of these is a neutral substance?</div>",
+      "options": [
+        "A):   Lemon juice",
+        "B):   Vinegar",
+        "C):   Soap solution",
+        "D):   Sugar solution"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Sugar solution is neither acidic nor basic, so it is neutral.</div>"
+    },
+    {
+      "id": "c7-sci-4-mcq-13",
+      "question": "<div style='text-align: justify;'>Turmeric turns ______ in a base.</div>",
+      "options": [
+        "A):   Blue",
+        "B):   Green",
+        "C):   Yellow",
+        "D):   Red"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Turmeric indicator turns red in a basic solution.</div>"
+    },
+    {
+      "id": "c7-sci-4-mcq-14",
+      "question": "<div style='text-align: justify;'>China rose indicator turns ______ in an acid.</div>",
+      "options": [
+        "A):   Green",
+        "B):   Blue",
+        "C):   Yellow",
+        "D):   Dark pink"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>China rose turns dark pink in an acid and green in a base.</div>"
+    },
+    {
+      "id": "c7-sci-4-mcq-15",
+      "question": "<div style='text-align: justify;'>Neutralisation of an acid by a base produces:</div>",
+      "options": [
+        "A):   Acid and base",
+        "B):   Salt and water",
+        "C):   Only acid",
+        "D):   Only base"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Acid + Base → Salt + Water + Heat</div>"
+    },
+    {
+      "id": "c7-sci-4-mcq-16",
+      "question": "<div style='text-align: justify;'>Farmers add slaked lime to soil which is too:</div>",
+      "options": [
+        "A):   Basic",
+        "B):   Acidic",
+        "C):   Neutral",
+        "D):   Sandy"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Slaked lime is a base, so it neutralises acidic soil.</div>"
+    },
+    {
+      "id": "c7-sci-4-mcq-17",
+      "question": "<div style='text-align: justify;'>The effect of an ant bite can be reduced by rubbing:</div>",
+      "options": [
+        "A):   Vinegar",
+        "B):   Lemon juice",
+        "C):   Curd",
+        "D):   Moist baking soda"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Baking soda is basic, so it neutralises the formic acid of the ant bite.</div>"
+    },
+    {
+      "id": "c7-sci-4-mcq-18",
+      "question": "<div style='text-align: justify;'>Antacids used to relieve stomach acidity are:</div>",
+      "options": [
+        "A):   Acidic",
+        "B):   Neutral",
+        "C):   Salty",
+        "D):   Basic"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Antacids are basic, so they neutralise the extra acid in the stomach.</div>"
+    },
+    {
+      "id": "c7-sci-4-mcq-19",
+      "question": "<div style='text-align: justify;'>When hydrochloric acid reacts with sodium hydroxide, the salt formed is:</div>",
+      "options": [
+        "A):   Sodium chloride",
+        "B):   Calcium carbonate",
+        "C):   Copper sulphate",
+        "D):   Baking soda"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Hydrochloric acid + Sodium hydroxide → Sodium chloride + Water</div>"
+    },
+    {
+      "id": "c7-sci-4-mcq-20",
+      "question": "<div style='text-align: justify;'>Phenolphthalein turns ______ in a basic solution.</div>",
+      "options": [
+        "A):   Pink",
+        "B):   Blue",
+        "C):   Green",
+        "D):   Yellow"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Phenolphthalein is colourless in acids and turns pink in a base.</div>"
     }
   ],
   "summary": [],

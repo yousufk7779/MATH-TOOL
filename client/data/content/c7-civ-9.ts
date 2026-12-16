@@ -166,6 +166,126 @@ export const c7Civ9: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>The High Court is the highest judicial authority at the state or UT level in India.</div>"
+    },
+    {
+      "id": "cc9-mcq-11",
+      "question": "<div style='text-align: justify;'>After the Reorganisation Act of 2019, J&K and Ladakh became:</div>",
+      "options": [
+        "A):   Union Territories",
+        "B):   States",
+        "C):   Districts",
+        "D):   Countries"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The 2019 Act made J&K and Ladakh separate Union Territories.</div>"
+    },
+    {
+      "id": "cc9-mcq-12",
+      "question": "<div style='text-align: justify;'>Union Territories are ruled directly by the:</div>",
+      "options": [
+        "A):   District Collector",
+        "B):   Patwari",
+        "C):   Central Government of India",
+        "D):   Gram Panchayat"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Union Territories are ruled directly by the Central Government of India.</div>"
+    },
+    {
+      "id": "cc9-mcq-13",
+      "question": "<div style='text-align: justify;'>The Lieutenant Governor makes sure that schemes of which government are carried out?</div>",
+      "options": [
+        "A):   Village panchayat",
+        "B):   Foreign countries",
+        "C):   Private companies",
+        "D):   Central Government"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The LG ensures that central government schemes are carried out.</div>"
+    },
+    {
+      "id": "cc9-mcq-14",
+      "question": "<div style='text-align: justify;'>Which is the smallest administrative unit?</div>",
+      "options": [
+        "A):   District",
+        "B):   Tehsil",
+        "C):   Sub-Division",
+        "D):   Village"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The village is the smallest unit of administration.</div>"
+    },
+    {
+      "id": "cc9-mcq-15",
+      "question": "<div style='text-align: justify;'>A district is divided into:</div>",
+      "options": [
+        "A):   States",
+        "B):   Sub-divisions",
+        "C):   Union Territories",
+        "D):   Countries"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A district is split into sub-divisions headed by the SDM.</div>"
+    },
+    {
+      "id": "cc9-mcq-16",
+      "question": "<div style='text-align: justify;'>Unlike Union Territories, states have:</div>",
+      "options": [
+        "A):   Their own elected governments",
+        "B):   No government at all",
+        "C):   A Lieutenant Governor as head",
+        "D):   No districts"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>States have their own elected governments; UTs are ruled by the Centre.</div>"
+    },
+    {
+      "id": "cc9-mcq-17",
+      "question": "<div style='text-align: justify;'>One function of the District Collector is:</div>",
+      "options": [
+        "A):   Making laws for India",
+        "B):   Collecting land revenue",
+        "C):   Appointing the President",
+        "D):   Running Parliament"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The District Collector collects land revenue and keeps peace in the district.</div>"
+    },
+    {
+      "id": "cc9-mcq-18",
+      "question": "<div style='text-align: justify;'>One duty of the Lieutenant Governor is to:</div>",
+      "options": [
+        "A):   Supervise the administration of the UT",
+        "B):   Elect the President",
+        "C):   Keep village land records",
+        "D):   Teach in schools"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The LG supervises the administration of the Union Territory.</div>"
+    },
+    {
+      "id": "cc9-mcq-19",
+      "question": "<div style='text-align: justify;'>Which shows administrative units from biggest to smallest?</div>",
+      "options": [
+        "A):   Village → Tehsil → Sub-Division → District",
+        "B):   Tehsil → District → Village → Sub-Division",
+        "C):   District → Sub-Division → Tehsil → Village",
+        "D):   Sub-Division → Village → District → Tehsil"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>District, then sub-division, then tehsil, then village.</div>"
+    },
+    {
+      "id": "cc9-mcq-20",
+      "question": "<div style='text-align: justify;'>The Lieutenant Governor is appointed for a term of:</div>",
+      "options": [
+        "A):   One year",
+        "B):   Two years",
+        "C):   Three years",
+        "D):   Five years"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The President appoints the Lieutenant Governor for a five-year term.</div>"
     }
   ],
   "summary": [

@@ -122,7 +122,7 @@ export const c7Civ1: ChapterContent = {
         "D):   American doctor"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Rosa Parks was an African-American woman who refused to yield her bus seat, triggering historical protests.</div>"
+      "explanation": "<div style='text-align: justify;'>Rosa Parks refused to give up her bus seat, which started a big protest.</div>"
     },
     {
       "id": "cc1-mcq-7",
@@ -171,6 +171,126 @@ export const c7Civ1: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>Tamil Nadu was the first state in India to implement the Midday Meal Scheme in government schools.</div>"
+    },
+    {
+      "id": "cc1-mcq-11",
+      "question": "<div style='text-align: justify;'>Under Universal Adult Franchise, every citizen's vote has:</div>",
+      "options": [
+        "A):   More value for the rich",
+        "B):   More value for men",
+        "C):   The same value",
+        "D):   No value at all"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Equality means every adult citizen's vote has the same value.</div>"
+    },
+    {
+      "id": "cc1-mcq-12",
+      "question": "<div style='text-align: justify;'>What does 'equality before law' mean?</div>",
+      "options": [
+        "A):   Only the poor must obey laws",
+        "B):   Everyone, from the President to a domestic worker, obeys the same laws",
+        "C):   Only officials must obey laws",
+        "D):   Laws apply only to men"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>No one is above the law; everyone must obey the same laws.</div>"
+    },
+    {
+      "id": "cc1-mcq-13",
+      "question": "<div style='text-align: justify;'>Which practice has been legally banned by the Indian Constitution?</div>",
+      "options": [
+        "A):   Voting",
+        "B):   Farming",
+        "C):   Schooling",
+        "D):   Untouchability"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Constitution has abolished the practice of untouchability.</div>"
+    },
+    {
+      "id": "cc1-mcq-14",
+      "question": "<div style='text-align: justify;'>Article 15 gives all citizens equal access to:</div>",
+      "options": [
+        "A):   Public places like shops, wells and playgrounds",
+        "B):   Private homes of others",
+        "C):   Foreign countries",
+        "D):   Army camps"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Article 15 gives every citizen equal access to public places.</div>"
+    },
+    {
+      "id": "cc1-mcq-15",
+      "question": "<div style='text-align: justify;'>What does the Midday Meal Scheme provide?</div>",
+      "options": [
+        "A):   Free bicycles",
+        "B):   Free uniforms",
+        "C):   Hot cooked lunch to children in government schools",
+        "D):   Free mobile phones"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The scheme gives hot cooked lunch to children in government elementary schools.</div>"
+    },
+    {
+      "id": "cc1-mcq-16",
+      "question": "<div style='text-align: justify;'>Which is one benefit of the Midday Meal Scheme?</div>",
+      "options": [
+        "A):   Fewer schools",
+        "B):   Higher school fees",
+        "C):   Longer holidays",
+        "D):   More students coming to school"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Midday Meal Scheme has increased student attendance in schools.</div>"
+    },
+    {
+      "id": "cc1-mcq-17",
+      "question": "<div style='text-align: justify;'>In which year did Rosa Parks refuse to give up her bus seat?</div>",
+      "options": [
+        "A):   1947",
+        "B):   1955",
+        "C):   1964",
+        "D):   1975"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>In 1955, Rosa Parks refused to give up her bus seat to a white man.</div>"
+    },
+    {
+      "id": "cc1-mcq-18",
+      "question": "<div style='text-align: justify;'>The Civil Rights Movement took place in which country?</div>",
+      "options": [
+        "A):   India",
+        "B):   England",
+        "C):   United States",
+        "D):   Japan"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>African-Americans led the Civil Rights Movement in the United States.</div>"
+    },
+    {
+      "id": "cc1-mcq-19",
+      "question": "<div style='text-align: justify;'>The Civil Rights Act of 1964 banned discrimination based on:</div>",
+      "options": [
+        "A):   Race, religion or national origin",
+        "B):   Height of a person",
+        "C):   Favourite food",
+        "D):   Colour of clothes"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The 1964 Act banned discrimination based on race, religion or national origin.</div>"
+    },
+    {
+      "id": "cc1-mcq-20",
+      "question": "<div style='text-align: justify;'>To give a wheelchair user equal access, a building should have:</div>",
+      "options": [
+        "A):   Only stairs",
+        "B):   Narrow doors",
+        "C):   Glass walls",
+        "D):   A ramp and a lift"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A ramp and a lift let a wheelchair user move safely and with dignity.</div>"
     }
   ],
   "summary": [

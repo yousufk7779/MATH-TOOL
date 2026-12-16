@@ -131,7 +131,7 @@ export const c7Geo1: ChapterContent = {
         "D):   2nd October"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>World Environment Day is celebrated all over the world on 5th June to raise awareness about the environment.</div>"
+      "explanation": "<div style='text-align: justify;'>World Environment Day is celebrated every year on 5th June.</div>"
     },
     {
       "id": "cg1-mcq-10",
@@ -144,6 +144,126 @@ export const c7Geo1: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>Rapidly growing human population increases pressure on natural resources.</div>"
+    },
+    {
+      "id": "cg1-mcq-11",
+      "question": "<div style='text-align: justify;'>Which of these is an abiotic component of the environment?</div>",
+      "options": [
+        "A):   Land",
+        "B):   Plants",
+        "C):   Animals",
+        "D):   Birds"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Land is non-living, so it is an abiotic component.</div>"
+    },
+    {
+      "id": "cg1-mcq-12",
+      "question": "<div style='text-align: justify;'>The atmosphere is held around the Earth by its:</div>",
+      "options": [
+        "A):   Wind",
+        "B):   Sunlight",
+        "C):   Clouds",
+        "D):   Gravitational force"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Earth's gravitational force holds the atmosphere around it.</div>"
+    },
+    {
+      "id": "cg1-mcq-13",
+      "question": "<div style='text-align: justify;'>The lithosphere is covered by a thin layer of:</div>",
+      "options": [
+        "A):   Ice",
+        "B):   Water",
+        "C):   Soil",
+        "D):   Sand"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The rocky lithosphere is covered by a thin layer of soil.</div>"
+    },
+    {
+      "id": "cg1-mcq-14",
+      "question": "<div style='text-align: justify;'>How many major components does our environment have?</div>",
+      "options": [
+        "A):   Three",
+        "B):   Two",
+        "C):   Four",
+        "D):   Five"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>They are the natural, human-made and human environment.</div>"
+    },
+    {
+      "id": "cg1-mcq-15",
+      "question": "<div style='text-align: justify;'>Which of these is a part of the human environment?</div>",
+      "options": [
+        "A):   River",
+        "B):   Mountain",
+        "C):   Air",
+        "D):   Community"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Individuals, families, communities and societies form the human environment.</div>"
+    },
+    {
+      "id": "cg1-mcq-16",
+      "question": "<div style='text-align: justify;'>The biosphere includes:</div>",
+      "options": [
+        "A):   Both plant and animal kingdoms",
+        "B):   Only rocks and minerals",
+        "C):   Only the air around the Earth",
+        "D):   Only rivers and oceans"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The biosphere includes both the plant and animal kingdoms.</div>"
+    },
+    {
+      "id": "cg1-mcq-17",
+      "question": "<div style='text-align: justify;'>The two major components of the biotic environment are:</div>",
+      "options": [
+        "A):   Land and water",
+        "B):   Air and soil",
+        "C):   Rocks and minerals",
+        "D):   Plants and animals"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Biotic means living, so plants and animals are its two components.</div>"
+    },
+    {
+      "id": "cg1-mcq-18",
+      "question": "<div style='text-align: justify;'>All members of an ecosystem are linked by the transfer of:</div>",
+      "options": [
+        "A):   Energy and material",
+        "B):   Rocks and soil",
+        "C):   Water and ice",
+        "D):   Roads and bridges"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>In an ecosystem, living things are linked by the transfer of energy and material.</div>"
+    },
+    {
+      "id": "cg1-mcq-19",
+      "question": "<div style='text-align: justify;'>Animals breathe out which gas that plants need?</div>",
+      "options": [
+        "A):   Oxygen",
+        "B):   Nitrogen",
+        "C):   Carbon dioxide",
+        "D):   Ozone"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Animals give out carbon dioxide, which plants use.</div>"
+    },
+    {
+      "id": "cg1-mcq-20",
+      "question": "<div style='text-align: justify;'>Humans modify the natural environment mainly to:</div>",
+      "options": [
+        "A):   Make it colder",
+        "B):   Stop the rain",
+        "C):   Reduce their food",
+        "D):   Satisfy their growing needs"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Humans change the environment to meet their needs and live comfortably.</div>"
     }
   ],
   "summary": []

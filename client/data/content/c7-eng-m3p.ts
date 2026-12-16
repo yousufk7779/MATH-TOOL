@@ -160,6 +160,102 @@ export const c7EngM3p: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>The brother wants the shed as his own private place.</div>"
+    },
+    {
+      "id": "c7-eng-m3p-mcq-13",
+      "question": "<div style='text-align: justify;'>What sound do the rusty hinges make in the wind?</div>",
+      "options": [
+        "A):   They creak",
+        "B):   They ring",
+        "C):   They whistle",
+        "D):   They sing"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The rusty hinges creak in the wind.</div>"
+    },
+    {
+      "id": "c7-eng-m3p-mcq-14",
+      "question": "<div style='text-align: justify;'>When the child passes the window, it seems that someone is</div>",
+      "options": [
+        "A):   singing",
+        "B):   sleeping",
+        "C):   staring",
+        "D):   knocking"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The child feels that someone is staring through the window.</div>"
+    },
+    {
+      "id": "c7-eng-m3p-mcq-15",
+      "question": "<div style='text-align: justify;'>According to the brother, what will the ghost do if the child goes in?</div>",
+      "options": [
+        "A):   Give the child a gift",
+        "B):   Chop off the child’s head",
+        "C):   Lock the door",
+        "D):   Run away"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The brother says the ghost will jump out and chop off the child’s head.</div>"
+    },
+    {
+      "id": "c7-eng-m3p-mcq-16",
+      "question": "<div style='text-align: justify;'>What does ‘peep’ mean?</div>",
+      "options": [
+        "A):   to shout loudly",
+        "B):   to run fast",
+        "C):   to sleep deeply",
+        "D):   to look quickly or secretly"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>To peep is to look quickly or secretly.</div>"
+    },
+    {
+      "id": "c7-eng-m3p-mcq-17",
+      "question": "<div style='text-align: justify;'>What does the child say about the spider at the end?</div>",
+      "options": [
+        "A):   It is still on the door",
+        "B):   It bit the brother",
+        "C):   It left long ago",
+        "D):   It lives under the floor"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The child knows that the spider left long ago.</div>"
+    },
+    {
+      "id": "c7-eng-m3p-mcq-18",
+      "question": "<div style='text-align: justify;'>Which words come again and again in the poem?</div>",
+      "options": [
+        "A):   one day",
+        "B):   good night",
+        "C):   my garden",
+        "D):   the ghost"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘One day’ is repeated: the child plans to go in one day.</div>"
+    },
+    {
+      "id": "c7-eng-m3p-mcq-19",
+      "question": "<div style='text-align: justify;'>What are ‘panes’?</div>",
+      "options": [
+        "A):   metal parts of a door",
+        "B):   sheets of glass in a window",
+        "C):   wooden boards of a floor",
+        "D):   small spiders"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Panes are sheets of glass in a window.</div>"
+    },
+    {
+      "id": "c7-eng-m3p-mcq-20",
+      "question": "<div style='text-align: justify;'>The last line says the child will go into the shed</div>",
+      "options": [
+        "A):   today",
+        "B):   with the brother",
+        "C):   never",
+        "D):   but not just yet"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The child is still a little afraid, so ‘not just yet’.</div>"
     }
   ],
   "summary": [],

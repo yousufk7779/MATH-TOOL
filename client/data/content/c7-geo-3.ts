@@ -35,7 +35,7 @@ export const c7Geo3: ChapterContent = {
         "D):   Ocean waves"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Tectonic plates float on the semi-fluid mantle and move due to the circular flow of molten magma inside the Earth.</div>"
+      "explanation": "<div style='text-align: justify;'>The plates move because molten magma inside the Earth flows in a circular way.</div>"
     },
     {
       "id": "cg3-mcq-2",
@@ -144,6 +144,126 @@ export const c7Geo3: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>Sand dunes are depositional features created by wind in desert environments.</div>"
+    },
+    {
+      "id": "cg3-mcq-11",
+      "question": "<div style='text-align: justify;'>Forces that act on the surface of the Earth are called:</div>",
+      "options": [
+        "A):   Exogenic forces",
+        "B):   Endogenic forces",
+        "C):   Magnetic forces",
+        "D):   Internal forces"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Exogenic forces work on the surface of the Earth.</div>"
+    },
+    {
+      "id": "cg3-mcq-12",
+      "question": "<div style='text-align: justify;'>The wearing away of the landscape by water, wind and ice is called:</div>",
+      "options": [
+        "A):   Deposition",
+        "B):   Folding",
+        "C):   Erosion",
+        "D):   Eruption"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Erosion is the wearing away of land by water, wind and ice.</div>"
+    },
+    {
+      "id": "cg3-mcq-13",
+      "question": "<div style='text-align: justify;'>A glacier is a “river” of:</div>",
+      "options": [
+        "A):   Sand",
+        "B):   Water",
+        "C):   Mud",
+        "D):   Ice"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Glaciers are rivers of ice.</div>"
+    },
+    {
+      "id": "cg3-mcq-14",
+      "question": "<div style='text-align: justify;'>A waterfall is formed when a river falls over a:</div>",
+      "options": [
+        "A):   Soft sand bed",
+        "B):   Beach",
+        "C):   Moraine",
+        "D):   Hard bed rock"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A river falling over hard bed rock forms a waterfall.</div>"
+    },
+    {
+      "id": "cg3-mcq-15",
+      "question": "<div style='text-align: justify;'>Large bends or twists in a river are called:</div>",
+      "options": [
+        "A):   Meanders",
+        "B):   Stacks",
+        "C):   Arches",
+        "D):   Dunes"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A river in the plains makes large bends called meanders.</div>"
+    },
+    {
+      "id": "cg3-mcq-16",
+      "question": "<div style='text-align: justify;'>Flat, fertile land formed by river deposits along its banks is a:</div>",
+      "options": [
+        "A):   Beach",
+        "B):   Sea cliff",
+        "C):   Flood plain",
+        "D):   Moraine"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A flooding river deposits fine soil on its banks, forming a flood plain.</div>"
+    },
+    {
+      "id": "cg3-mcq-17",
+      "question": "<div style='text-align: justify;'>Beaches are formed by the deposition of:</div>",
+      "options": [
+        "A):   Glaciers",
+        "B):   Wind",
+        "C):   Rivers",
+        "D):   Sea waves"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Sea waves deposit sand and gravel along the shore to form beaches.</div>"
+    },
+    {
+      "id": "cg3-mcq-18",
+      "question": "<div style='text-align: justify;'>When the roof of a sea arch collapses, the side walls left standing are:</div>",
+      "options": [
+        "A):   Stacks",
+        "B):   Caves",
+        "C):   Dunes",
+        "D):   Meanders"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Only the wall-like stacks remain after the arch roof falls.</div>"
+    },
+    {
+      "id": "cg3-mcq-19",
+      "question": "<div style='text-align: justify;'>Loess deposits are formed by the work of:</div>",
+      "options": [
+        "A):   Sea waves",
+        "B):   Glaciers",
+        "C):   Wind",
+        "D):   Rivers"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Wind carries fine sand far away and deposits it as loess.</div>"
+    },
+    {
+      "id": "cg3-mcq-20",
+      "question": "<div style='text-align: justify;'>Glaciers erode the land to form:</div>",
+      "options": [
+        "A):   Sand dunes",
+        "B):   Beaches",
+        "C):   Mushroom rocks",
+        "D):   Deep valleys"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Moving glaciers carve deep valleys in the mountains.</div>"
     }
   ],
   "summary": []

@@ -172,6 +172,126 @@ export const c7Geo7: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>Shahtoosh is a highly prized, ultra-fine wool woven from the underfur of the Chiru.</div>"
+    },
+    {
+      "id": "cg7-mcq-11",
+      "question": "<div style='text-align: justify;'>Day temperatures in the Sahara can rise as high as:</div>",
+      "options": [
+        "A):   20°C",
+        "B):   30°C",
+        "C):   50°C",
+        "D):   80°C"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Day temperatures in the Sahara can soar up to 50°C.</div>"
+    },
+    {
+      "id": "cg7-mcq-12",
+      "question": "<div style='text-align: justify;'>How many countries does the Sahara desert touch?</div>",
+      "options": [
+        "A):   Five",
+        "B):   Seven",
+        "C):   Nine",
+        "D):   Eleven"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Sahara touches eleven countries, including Egypt, Libya and Algeria.</div>"
+    },
+    {
+      "id": "cg7-mcq-13",
+      "question": "<div style='text-align: justify;'>Which plants grow in the Sahara desert?</div>",
+      "options": [
+        "A):   Willows and poplars",
+        "B):   Apples and walnuts",
+        "C):   Pines and firs",
+        "D):   Cactus, date palms and acacias"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Cactus, date palms and acacias can grow in the hot, dry Sahara.</div>"
+    },
+    {
+      "id": "cg7-mcq-14",
+      "question": "<div style='text-align: justify;'>Ladakh gets less than how much rainfall in a year?</div>",
+      "options": [
+        "A):   50 cm",
+        "B):   100 cm",
+        "C):   10 cm",
+        "D):   25 cm"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Ladakh lies in a rain shadow and gets less than 10 cm of rain a year.</div>"
+    },
+    {
+      "id": "cg7-mcq-15",
+      "question": "<div style='text-align: justify;'>Egypt is world-famous for growing:</div>",
+      "options": [
+        "A):   Tea",
+        "B):   Rubber",
+        "C):   Cotton",
+        "D):   Coffee"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Egypt is famous all over the world for its cotton.</div>"
+    },
+    {
+      "id": "cg7-mcq-16",
+      "question": "<div style='text-align: justify;'>The discovery of oil has changed which countries of the Sahara?</div>",
+      "options": [
+        "A):   India, Nepal and Bhutan",
+        "B):   Brazil, Peru and Chile",
+        "C):   Japan, China and Korea",
+        "D):   Algeria, Libya and Egypt"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Oil was found in Algeria, Libya and Egypt.</div>"
+    },
+    {
+      "id": "cg7-mcq-17",
+      "question": "<div style='text-align: justify;'>Leh is the capital of:</div>",
+      "options": [
+        "A):   Sahara",
+        "B):   Egypt",
+        "C):   Ladakh",
+        "D):   Libya"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Leh, the capital of Ladakh, is well connected by road and air.</div>"
+    },
+    {
+      "id": "cg7-mcq-18",
+      "question": "<div style='text-align: justify;'>Gangri in Ladakh is a famous:</div>",
+      "options": [
+        "A):   Monastery",
+        "B):   River",
+        "C):   Lake",
+        "D):   Glacier"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Tourists visit glaciers in Ladakh such as the Gangri Glacier.</div>"
+    },
+    {
+      "id": "cg7-mcq-19",
+      "question": "<div style='text-align: justify;'>People of the Sahara wear heavy robes to protect themselves from:</div>",
+      "options": [
+        "A):   Dust storms and hot winds",
+        "B):   Heavy rain",
+        "C):   Snowfall",
+        "D):   Floods"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Heavy robes protect them from dust storms and hot, sandy winds.</div>"
+    },
+    {
+      "id": "cg7-mcq-20",
+      "question": "<div style='text-align: justify;'>In Ladakh, the main season for farming is:</div>",
+      "options": [
+        "A):   Winter",
+        "B):   Autumn",
+        "C):   Summer",
+        "D):   Rainy season"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Ladakh is too cold in winter, so farming is done in summer.</div>"
     }
   ],
   "summary": [

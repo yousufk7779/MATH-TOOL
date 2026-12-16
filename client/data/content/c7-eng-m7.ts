@@ -209,6 +209,54 @@ export const c7EngM7: ChapterContent = {
       ],
       "correctAnswer": "D",
       "explanation": "<div style='text-align: justify;'>A flea lives on the skin of animals.</div>"
+    },
+    {
+      "id": "c7-eng-m7-mcq-17",
+      "question": "<div style='text-align: justify;'>In what did Mr Wonka travel all over the world?</div>",
+      "options": [
+        "A):   The Great Glass Elevator",
+        "B):   A ship",
+        "C):   A train",
+        "D):   A hot-air balloon"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He went all over the world in the Great Glass Elevator.</div>"
+    },
+    {
+      "id": "c7-eng-m7-mcq-18",
+      "question": "<div style='text-align: justify;'>Who answered ‘A tree’ to Mr Wonka’s question?</div>",
+      "options": [
+        "A):   An Oompa-Loompa",
+        "B):   Charlie",
+        "C):   The King of Tonga",
+        "D):   Grandpa"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Charlie said that a tree lives longer than anything else.</div>"
+    },
+    {
+      "id": "c7-eng-m7-mcq-19",
+      "question": "<div style='text-align: justify;'>How many drops of Vita-Wonk did the volunteer get?</div>",
+      "options": [
+        "A):   One",
+        "B):   Two",
+        "C):   Four",
+        "D):   Ten"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Mr Wonka gave four drops to the Oompa-Loompa.</div>"
+    },
+    {
+      "id": "c7-eng-m7-mcq-20",
+      "question": "<div style='text-align: justify;'>What was the name of the 36-year-old cat?</div>",
+      "options": [
+        "A):   Tonga",
+        "B):   Petrovitch",
+        "C):   Grimalkin",
+        "D):   Crumpets"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The 36-year-old cat was called Crumpets.</div>"
     }
   ],
   "summary": [],

@@ -146,6 +146,126 @@ export const c7Sci6: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>Respiration in the absence of oxygen is called anaerobic respiration.</div>"
+    },
+    {
+      "id": "c7-sci-6-mcq-11",
+      "question": "<div style='text-align: justify;'>Aerobic respiration takes place in the presence of:</div>",
+      "options": [
+        "A):   Oxygen",
+        "B):   Alcohol",
+        "C):   Lactic acid",
+        "D):   Nitrogen"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Aerobic respiration uses oxygen to break down food.</div>"
+    },
+    {
+      "id": "c7-sci-6-mcq-12",
+      "question": "<div style='text-align: justify;'>Aerobic respiration produces carbon dioxide and:</div>",
+      "options": [
+        "A):   Alcohol",
+        "B):   Lactic acid",
+        "C):   Water",
+        "D):   Oxygen"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Aerobic respiration produces carbon dioxide and water.</div>"
+    },
+    {
+      "id": "c7-sci-6-mcq-13",
+      "question": "<div style='text-align: justify;'>Frogs breathe through their:</div>",
+      "options": [
+        "A):   Gills only",
+        "B):   Spiracles",
+        "C):   Tracheae",
+        "D):   Lungs and skin"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Frogs use both lungs and skin for breathing.</div>"
+    },
+    {
+      "id": "c7-sci-6-mcq-14",
+      "question": "<div style='text-align: justify;'>The muscular floor of the chest cavity is called the:</div>",
+      "options": [
+        "A):   Ribs",
+        "B):   Nostrils",
+        "C):   Stomata",
+        "D):   Diaphragm"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The diaphragm is the muscular floor of the chest cavity.</div>"
+    },
+    {
+      "id": "c7-sci-6-mcq-15",
+      "question": "<div style='text-align: justify;'>During inhalation, the size of the chest cavity:</div>",
+      "options": [
+        "A):   Increases",
+        "B):   Decreases",
+        "C):   Does not change",
+        "D):   Becomes half"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>During inhalation, the ribs move up and out, so the chest cavity grows.</div>"
+    },
+    {
+      "id": "c7-sci-6-mcq-16",
+      "question": "<div style='text-align: justify;'>The air tubes of insects are called:</div>",
+      "options": [
+        "A):   Gills",
+        "B):   Lungs",
+        "C):   Tracheae",
+        "D):   Stomata"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Insects have air tubes called tracheae for exchange of gases.</div>"
+    },
+    {
+      "id": "c7-sci-6-mcq-17",
+      "question": "<div style='text-align: justify;'>We sneeze when we inhale dusty air because sneezing:</div>",
+      "options": [
+        "A):   Warms the air",
+        "B):   Adds oxygen to the air",
+        "C):   Expels dust from the nasal cavity",
+        "D):   Makes us sleep"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Sneezing expels dust so that clean air enters the lungs.</div>"
+    },
+    {
+      "id": "c7-sci-6-mcq-18",
+      "question": "<div style='text-align: justify;'>Mountaineers carry oxygen because at great heights:</div>",
+      "options": [
+        "A):   There is no air at all",
+        "B):   The air is very hot",
+        "C):   The air pressure is higher",
+        "D):   Less air is available than on the ground"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>At great heights, the air is thin, so less oxygen is available.</div>"
+    },
+    {
+      "id": "c7-sci-6-mcq-19",
+      "question": "<div style='text-align: justify;'>An athlete breathes faster after a race to get:</div>",
+      "options": [
+        "A):   More oxygen",
+        "B):   More carbon dioxide",
+        "C):   More lactic acid",
+        "D):   Less energy"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Extra oxygen breaks down lactic acid and gives more energy.</div>"
+    },
+    {
+      "id": "c7-sci-6-mcq-20",
+      "question": "<div style='text-align: justify;'>Plants respire:</div>",
+      "options": [
+        "A):   Only during the day",
+        "B):   Only at night",
+        "C):   Only in winter",
+        "D):   Both during the day and at night"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Plants respire all the time, both during the day and at night.</div>"
     }
   ],
   "summary": [],

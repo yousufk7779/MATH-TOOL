@@ -160,6 +160,102 @@ export const c7EngM7p: ChapterContent = {
       ],
       "correctAnswer": "D",
       "explanation": "<div style='text-align: justify;'>‘Wobbly’ means unsteady.</div>"
+    },
+    {
+      "id": "c7-eng-m7p-mcq-13",
+      "question": "<div style='text-align: justify;'>What did Mum say to Dad before he climbed?</div>",
+      "options": [
+        "A):   Bring me the cat",
+        "B):   Don’t fall",
+        "C):   Call the fire brigade",
+        "D):   Use a rope"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Mum asked Dad not to fall, as the tree was tall and wobbly.</div>"
+    },
+    {
+      "id": "c7-eng-m7p-mcq-14",
+      "question": "<div style='text-align: justify;'>What did Dad do when Mum warned him?</div>",
+      "options": [
+        "A):   He thanked her",
+        "B):   He went inside",
+        "C):   He called the cat",
+        "D):   He scoffed at her"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Dad laughed mockingly and said it was child’s play.</div>"
+    },
+    {
+      "id": "c7-eng-m7p-mcq-15",
+      "question": "<div style='text-align: justify;'>‘Smiling and smirking, smug’ is an example of</div>",
+      "options": [
+        "A):   alliteration",
+        "B):   simile",
+        "C):   rhyme",
+        "D):   personification"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The ‘s’ sound comes again at the start of words, so it is alliteration.</div>"
+    },
+    {
+      "id": "c7-eng-m7p-mcq-16",
+      "question": "<div style='text-align: justify;'>‘Landed wallop’ means</div>",
+      "options": [
+        "A):   landed softly",
+        "B):   jumped high",
+        "C):   fell heavily",
+        "D):   walked slowly"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Landed wallop’ means fell heavily.</div>"
+    },
+    {
+      "id": "c7-eng-m7p-mcq-17",
+      "question": "<div style='text-align: justify;'>How was the cat at the end of the poem?</div>",
+      "options": [
+        "A):   Hurt and crying",
+        "B):   Still stuck in the tree",
+        "C):   Safe and sound",
+        "D):   Lost in the garden"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The cat jumped down safe and sound.</div>"
+    },
+    {
+      "id": "c7-eng-m7p-mcq-18",
+      "question": "<div style='text-align: justify;'>What does ‘smug’ mean?</div>",
+      "options": [
+        "A):   too pleased with oneself",
+        "B):   very afraid",
+        "C):   very tired",
+        "D):   very kind"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘Smug’ means too pleased with oneself.</div>"
+    },
+    {
+      "id": "c7-eng-m7p-mcq-19",
+      "question": "<div style='text-align: justify;'>Which word rhymes with ‘tall’ in the poem?</div>",
+      "options": [
+        "A):   tree",
+        "B):   bed",
+        "C):   cat",
+        "D):   fall"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Tall’ and ‘fall’ end with the same sound.</div>"
+    },
+    {
+      "id": "c7-eng-m7p-mcq-20",
+      "question": "<div style='text-align: justify;'>What is the main idea of the poem?</div>",
+      "options": [
+        "A):   Cats are clever animals",
+        "B):   Too much self-confidence can make a person look foolish",
+        "C):   Ladders are dangerous",
+        "D):   Trees should be cut down"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Dad’s overconfidence lands him in trouble.</div>"
     }
   ],
   "summary": [],

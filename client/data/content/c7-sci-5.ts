@@ -146,6 +146,126 @@ export const c7Sci5: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>Digestion changes food into new, simpler substances.</div>"
+    },
+    {
+      "id": "c7-sci-5-mcq-11",
+      "question": "<div style='text-align: justify;'>Cutting a log of wood into small pieces is a:</div>",
+      "options": [
+        "A):   Physical change",
+        "B):   Chemical change",
+        "C):   Crystallisation",
+        "D):   Galvanisation"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Only the size of wood changes and no new substance is formed.</div>"
+    },
+    {
+      "id": "c7-sci-5-mcq-12",
+      "question": "<div style='text-align: justify;'>Lime water turns milky when ______ is passed through it.</div>",
+      "options": [
+        "A):   Oxygen",
+        "B):   Nitrogen",
+        "C):   Hydrogen",
+        "D):   Carbon dioxide"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Carbon dioxide turns lime water milky by forming calcium carbonate.</div>"
+    },
+    {
+      "id": "c7-sci-5-mcq-13",
+      "question": "<div style='text-align: justify;'>The chemical name of baking soda is:</div>",
+      "options": [
+        "A):   Sodium chloride",
+        "B):   Calcium carbonate",
+        "C):   Copper sulphate",
+        "D):   Sodium hydrogen carbonate"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Baking soda is sodium hydrogen carbonate.</div>"
+    },
+    {
+      "id": "c7-sci-5-mcq-14",
+      "question": "<div style='text-align: justify;'>When baking soda is mixed with lemon juice, the gas given out is:</div>",
+      "options": [
+        "A):   Oxygen",
+        "B):   Hydrogen",
+        "C):   Carbon dioxide",
+        "D):   Nitrogen"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Baking soda and lemon juice react to form carbon dioxide gas.</div>"
+    },
+    {
+      "id": "c7-sci-5-mcq-15",
+      "question": "<div style='text-align: justify;'>Iron objects rust faster in:</div>",
+      "options": [
+        "A):   Deserts",
+        "B):   Dry rooms",
+        "C):   Coastal areas",
+        "D):   Cold, dry places"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Coastal air has more moisture and salt, so iron rusts faster.</div>"
+    },
+    {
+      "id": "c7-sci-5-mcq-16",
+      "question": "<div style='text-align: justify;'>Setting of curd from milk is a:</div>",
+      "options": [
+        "A):   Chemical change",
+        "B):   Physical change",
+        "C):   Reversible change",
+        "D):   Change of state"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Curd is a new substance and cannot be changed back to milk.</div>"
+    },
+    {
+      "id": "c7-sci-5-mcq-17",
+      "question": "<div style='text-align: justify;'>Painting an iron gate prevents rusting because paint:</div>",
+      "options": [
+        "A):   Makes it shiny",
+        "B):   Adds zinc to it",
+        "C):   Makes it heavy",
+        "D):   Keeps air and moisture away"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Paint keeps air and moisture away from iron, so it does not rust.</div>"
+    },
+    {
+      "id": "c7-sci-5-mcq-18",
+      "question": "<div style='text-align: justify;'>LPG changing from a liquid to a gas is a:</div>",
+      "options": [
+        "A):   Physical change",
+        "B):   Chemical change",
+        "C):   Neutralisation",
+        "D):   Galvanisation"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Only the state of LPG changes and no new substance is formed.</div>"
+    },
+    {
+      "id": "c7-sci-5-mcq-19",
+      "question": "<div style='text-align: justify;'>Formation of manure from leaves is a:</div>",
+      "options": [
+        "A):   Physical change",
+        "B):   Reversible change",
+        "C):   Change of shape",
+        "D):   Chemical change"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Leaves change into manure, which is a new substance.</div>"
+    },
+    {
+      "id": "c7-sci-5-mcq-20",
+      "question": "<div style='text-align: justify;'>Which of the following is a chemical change?</div>",
+      "options": [
+        "A):   Melting of ice",
+        "B):   Dissolving sugar in water",
+        "C):   Cutting paper",
+        "D):   Photosynthesis"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>In photosynthesis, new substances like glucose and oxygen are formed.</div>"
     }
   ],
   "summary": [],

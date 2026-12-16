@@ -209,6 +209,54 @@ export const c7EngM1: ChapterContent = {
       ],
       "correctAnswer": "D",
       "explanation": "<div style='text-align: justify;'>‘Seized’ means took by force.</div>"
+    },
+    {
+      "id": "c7-eng-m1-mcq-17",
+      "question": "<div style='text-align: justify;'>Where did the king sleep that night?</div>",
+      "options": [
+        "A):   On the floor of the hermit’s hut",
+        "B):   In his palace",
+        "C):   Under a tree in the wood",
+        "D):   On his horse"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The king slept on the floor of the hermit’s hut.</div>"
+    },
+    {
+      "id": "c7-eng-m1-mcq-18",
+      "question": "<div style='text-align: justify;'>According to the hermit, the most important work is</div>",
+      "options": [
+        "A):   to fight bravely",
+        "B):   to do good to the person you are with",
+        "C):   to read books",
+        "D):   to collect money"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The hermit said the most important business is to do that person good.</div>"
+    },
+    {
+      "id": "c7-eng-m1-mcq-19",
+      "question": "<div style='text-align: justify;'>What does the word ‘faithful’ mean?</div>",
+      "options": [
+        "A):   angry",
+        "B):   lazy",
+        "C):   loyal",
+        "D):   foolish"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Faithful’ means loyal and true.</div>"
+    },
+    {
+      "id": "c7-eng-m1-mcq-20",
+      "question": "<div style='text-align: justify;'>With whom did the king leave his horse?</div>",
+      "options": [
+        "A):   The hermit",
+        "B):   The bearded man",
+        "C):   A messenger",
+        "D):   His bodyguard"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The king left his horse with his bodyguard.</div>"
     }
   ],
   "summary": [],

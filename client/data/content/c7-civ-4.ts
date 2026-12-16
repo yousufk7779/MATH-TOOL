@@ -58,7 +58,7 @@ export const c7Civ4: ChapterContent = {
         "D):   Markets"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Samoan children learned practical life and outdoor skills at home instead of attending formal schools.</div>"
+      "explanation": "<div style='text-align: justify;'>Samoan children learnt life and outdoor skills at home, not in schools.</div>"
     },
     {
       "id": "cc4-mcq-2",
@@ -167,6 +167,126 @@ export const c7Civ4: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>Crèches help mothers take up employment outside the home by providing child care.</div>"
+    },
+    {
+      "id": "cc4-mcq-11",
+      "question": "<div style='text-align: justify;'>Different roles for boys and girls are mostly:</div>",
+      "options": [
+        "A):   Taught by the society we grow up in",
+        "B):   Fixed by nature at birth",
+        "C):   The same in every country",
+        "D):   Decided by toy makers"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Society teaches boys and girls different roles; they are not natural.</div>"
+    },
+    {
+      "id": "cc4-mcq-12",
+      "question": "<div style='text-align: justify;'>At about what age did Samoan boys join older boys to learn outdoor jobs?</div>",
+      "options": [
+        "A):   Three years",
+        "B):   Five years",
+        "C):   Nine years",
+        "D):   Fifteen years"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Around nine years of age, Samoan boys joined older boys for outdoor work.</div>"
+    },
+    {
+      "id": "cc4-mcq-13",
+      "question": "<div style='text-align: justify;'>Samoan children in the 1920s also looked after their:</div>",
+      "options": [
+        "A):   Shops",
+        "B):   Younger brothers and sisters",
+        "C):   Banks",
+        "D):   Factories"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Samoan children looked after their younger siblings at home.</div>"
+    },
+    {
+      "id": "cc4-mcq-14",
+      "question": "<div style='text-align: justify;'>Toy cars and guns given to boys stand for:</div>",
+      "options": [
+        "A):   Caregiving",
+        "B):   Cooking",
+        "C):   Cleaning",
+        "D):   Adventure and toughness"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Cars and guns are meant to show adventure and toughness for boys.</div>"
+    },
+    {
+      "id": "cc4-mcq-15",
+      "question": "<div style='text-align: justify;'>Giving less value to someone's work is called:</div>",
+      "options": [
+        "A):   Devaluation",
+        "B):   Promotion",
+        "C):   Taxation",
+        "D):   Election"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Devaluation means giving less value or respect to someone's work.</div>"
+    },
+    {
+      "id": "cc4-mcq-16",
+      "question": "<div style='text-align: justify;'>Housework done by women is wrongly assumed to be:</div>",
+      "options": [
+        "A):   Office work",
+        "B):   Natural work that does not deserve pay",
+        "C):   Work done by machines",
+        "D):   Highly paid work"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Housework is wrongly assumed to be natural work that does not deserve pay.</div>"
+    },
+    {
+      "id": "cc4-mcq-17",
+      "question": "<div style='text-align: justify;'>Looking after children, the elderly or sick family members is called:</div>",
+      "options": [
+        "A):   Trading",
+        "B):   Farming",
+        "C):   Care-giving",
+        "D):   Voting"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Care-giving means looking after children, the old or the sick.</div>"
+    },
+    {
+      "id": "cc4-mcq-18",
+      "question": "<div style='text-align: justify;'>Domestic workers are often:</div>",
+      "options": [
+        "A):   Paid very high wages",
+        "B):   Given great respect",
+        "C):   Asked to work only one hour",
+        "D):   Paid low wages for heavy work"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Domestic workers do heavy work but get low wages and little respect.</div>"
+    },
+    {
+      "id": "cc4-mcq-19",
+      "question": "<div style='text-align: justify;'>Why is housework called 'invisible' work?</div>",
+      "options": [
+        "A):   It is done quietly at home and goes unnoticed",
+        "B):   It is done only at night",
+        "C):   It is done by machines",
+        "D):   It is done in offices"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Housework is done inside the home, so people do not notice it.</div>"
+    },
+    {
+      "id": "cc4-mcq-20",
+      "question": "<div style='text-align: justify;'>Women who stay at home and do housework:</div>",
+      "options": [
+        "A):   Do no work at all",
+        "B):   Only rest all day",
+        "C):   Get a monthly salary",
+        "D):   Work hard all day without pay"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Housework needs a lot of effort from morning till night, though unpaid.</div>"
     }
   ],
   "summary": [

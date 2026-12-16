@@ -201,6 +201,126 @@ export const c7Math2: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "The first position immediately after the decimal point represents Tenths."
+    },
+    {
+      "id": "c7m2-mcq-11",
+      "question": "What is 1/2 + 1/4?",
+      "options": [
+        "A):   2/6",
+        "B):   1/6",
+        "C):   2/4",
+        "D):   3/4"
+      ],
+      "correctAnswer": "D",
+      "explanation": "LCM of 2 and 4 is 4, so 2/4 + 1/4 = 3/4."
+    },
+    {
+      "id": "c7m2-mcq-12",
+      "question": "What is 5/6 − 1/3?",
+      "options": [
+        "A):   1/2",
+        "B):   4/3",
+        "C):   2/3",
+        "D):   1/6"
+      ],
+      "correctAnswer": "A",
+      "explanation": "1/3 = 2/6, so 5/6 − 2/6 = 3/6 = 1/2."
+    },
+    {
+      "id": "c7m2-mcq-13",
+      "question": "Which of the following is an improper fraction?",
+      "options": [
+        "A):   1/2",
+        "B):   3/8",
+        "C):   9/10",
+        "D):   7/4"
+      ],
+      "correctAnswer": "D",
+      "explanation": "In 7/4 the numerator 7 is greater than the denominator 4."
+    },
+    {
+      "id": "c7m2-mcq-14",
+      "question": "Write the mixed fraction 2 ¾ as an improper fraction.",
+      "options": [
+        "A):   11/4",
+        "B):   9/4",
+        "C):   6/4",
+        "D):   8/3"
+      ],
+      "correctAnswer": "A",
+      "explanation": "2 ¾ = (2 × 4 + 3)/4 = 11/4."
+    },
+    {
+      "id": "c7m2-mcq-15",
+      "question": "What is 3 × 2/5?",
+      "options": [
+        "A):   5/5",
+        "B):   6/15",
+        "C):   6/5",
+        "D):   2/15"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Multiply the whole number by the numerator: 3 × 2/5 = 6/5."
+    },
+    {
+      "id": "c7m2-mcq-16",
+      "question": "What is 1/2 of 24?",
+      "options": [
+        "A):   48",
+        "B):   6",
+        "C):   24",
+        "D):   12"
+      ],
+      "correctAnswer": "D",
+      "explanation": "‘Of’ means multiply: 1/2 × 24 = 12."
+    },
+    {
+      "id": "c7m2-mcq-17",
+      "question": "What is 3/4 ÷ 1/2?",
+      "options": [
+        "A):   3/8",
+        "B):   1/2",
+        "C):   2/3",
+        "D):   3/2"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Multiply by the reciprocal: 3/4 × 2/1 = 6/4 = 3/2."
+    },
+    {
+      "id": "c7m2-mcq-18",
+      "question": "What is 2.5 × 100?",
+      "options": [
+        "A):   250",
+        "B):   25",
+        "C):   0.025",
+        "D):   2500"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Move the decimal point 2 places to the right: 2.5 × 100 = 250."
+    },
+    {
+      "id": "c7m2-mcq-19",
+      "question": "What is 0.3 × 4?",
+      "options": [
+        "A):   0.12",
+        "B):   12",
+        "C):   1.2",
+        "D):   0.012"
+      ],
+      "correctAnswer": "C",
+      "explanation": "3 × 4 = 12 and there is one decimal place, so 0.3 × 4 = 1.2."
+    },
+    {
+      "id": "c7m2-mcq-20",
+      "question": "What is 7.5 ÷ 3?",
+      "options": [
+        "A):   25",
+        "B):   0.25",
+        "C):   2.05",
+        "D):   2.5"
+      ],
+      "correctAnswer": "D",
+      "explanation": "75 ÷ 3 = 25, so 7.5 ÷ 3 = 2.5."
     }
   ]
 };

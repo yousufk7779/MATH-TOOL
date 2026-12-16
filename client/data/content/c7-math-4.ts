@@ -167,6 +167,126 @@ export const c7Math4: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "10 − 6 = y ⇒ y = 4."
+    },
+    {
+      "id": "c7g4-mcq-11",
+      "question": "In the equation 4x + 5 = 65, what is the RHS?",
+      "options": [
+        "A):   4x",
+        "B):   4x + 5",
+        "C):   5",
+        "D):   65"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The expression on the right of the ‘=’ sign is the RHS."
+    },
+    {
+      "id": "c7g4-mcq-12",
+      "question": "Is x = 3 a solution of x + 2 = 5?",
+      "options": [
+        "A):   Yes, because 3 + 2 = 5",
+        "B):   No, because 3 + 2 = 6",
+        "C):   No, x must be 5",
+        "D):   No, x must be 7"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Putting x = 3 makes LHS = 3 + 2 = 5, which equals the RHS."
+    },
+    {
+      "id": "c7g4-mcq-13",
+      "question": "When +7 is transposed from LHS to RHS, it becomes:",
+      "options": [
+        "A):   +7",
+        "B):   ÷ 7",
+        "C):   −7",
+        "D):   1/7"
+      ],
+      "correctAnswer": "C",
+      "explanation": "A transposed number goes to the other side with its sign changed."
+    },
+    {
+      "id": "c7g4-mcq-14",
+      "question": "Solve: 7 = x − 2",
+      "options": [
+        "A):   5",
+        "B):   −9",
+        "C):   14",
+        "D):   9"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Adding 2 to both sides: x = 7 + 2 = 9."
+    },
+    {
+      "id": "c7g4-mcq-15",
+      "question": "Which equation means ‘A number x increased by 5 is 12’?",
+      "options": [
+        "A):   x − 5 = 12",
+        "B):   5x = 12",
+        "C):   x + 5 = 12",
+        "D):   x / 5 = 12"
+      ],
+      "correctAnswer": "C",
+      "explanation": "‘Increased by 5’ means add 5, so x + 5 = 12."
+    },
+    {
+      "id": "c7g4-mcq-16",
+      "question": "Which of the following is NOT an equation?",
+      "options": [
+        "A):   x + 1 = 4",
+        "B):   2y = 8",
+        "C):   3z − 1 = 5",
+        "D):   5p + 2"
+      ],
+      "correctAnswer": "D",
+      "explanation": "5p + 2 has no ‘=’ sign, so it is an expression, not an equation."
+    },
+    {
+      "id": "c7g4-mcq-17",
+      "question": "Three times a number is 27. What is the number?",
+      "options": [
+        "A):   9",
+        "B):   24",
+        "C):   30",
+        "D):   81"
+      ],
+      "correctAnswer": "A",
+      "explanation": "3x = 27, so x = 27 ÷ 3 = 9."
+    },
+    {
+      "id": "c7g4-mcq-18",
+      "question": "To solve x / 4 = 5, we should:",
+      "options": [
+        "A):   subtract 4 from both sides",
+        "B):   add 4 to both sides",
+        "C):   divide both sides by 4",
+        "D):   multiply both sides by 4"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Multiplying both sides by 4 gives x = 5 × 4 = 20."
+    },
+    {
+      "id": "c7g4-mcq-19",
+      "question": "Raju’s father is 44 years old. His age is 5 years more than 3 times Raju’s age. How old is Raju?",
+      "options": [
+        "A):   39 years",
+        "B):   11 years",
+        "C):   13 years",
+        "D):   15 years"
+      ],
+      "correctAnswer": "C",
+      "explanation": "3x + 5 = 44 gives 3x = 39, so x = 13 years."
+    },
+    {
+      "id": "c7g4-mcq-20",
+      "question": "If we divide both sides of an equation by the same non-zero number, the equation:",
+      "options": [
+        "A):   remains true",
+        "B):   becomes false",
+        "C):   has no solution",
+        "D):   gets two solutions"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Doing the same operation on both sides keeps LHS equal to RHS."
     }
   ],
   "summary": []

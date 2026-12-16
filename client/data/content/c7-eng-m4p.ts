@@ -160,6 +160,102 @@ export const c7EngM4p: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>Children need a chance to think for themselves.</div>"
+    },
+    {
+      "id": "c7-eng-m4p-mcq-13",
+      "question": "<div style='text-align: justify;'>What do grown-ups tell children to do with the door?</div>",
+      "options": [
+        "A):   Paint it",
+        "B):   Shut it behind them",
+        "C):   Leave it open",
+        "D):   Knock on it loudly"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Children are told to shut the door behind them.</div>"
+    },
+    {
+      "id": "c7-eng-m4p-mcq-14",
+      "question": "<div style='text-align: justify;'>What does ‘speak up’ mean?</div>",
+      "options": [
+        "A):   to speak loudly",
+        "B):   to stop speaking",
+        "C):   to speak in whispers",
+        "D):   to speak in another language"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>To speak up means to speak loudly.</div>"
+    },
+    {
+      "id": "c7-eng-m4p-mcq-15",
+      "question": "<div style='text-align: justify;'>What are children told to use instead of picking their nose?</div>",
+      "options": [
+        "A):   A book",
+        "B):   Their sleeves",
+        "C):   A pencil",
+        "D):   A hankie"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Grown-ups say: don’t pick your nose, use a hankie.</div>"
+    },
+    {
+      "id": "c7-eng-m4p-mcq-16",
+      "question": "<div style='text-align: justify;'>Which word comes again and again in the poem?</div>",
+      "options": [
+        "A):   Please",
+        "B):   Sorry",
+        "C):   Don’t",
+        "D):   Hello"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Don’t’ is repeated, as grown-ups give many orders.</div>"
+    },
+    {
+      "id": "c7-eng-m4p-mcq-17",
+      "question": "<div style='text-align: justify;'>According to the poem, children should not</div>",
+      "options": [
+        "A):   stare or point at people",
+        "B):   say please",
+        "C):   sit up straight",
+        "D):   use a hankie"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Grown-ups tell children not to stare or point.</div>"
+    },
+    {
+      "id": "c7-eng-m4p-mcq-18",
+      "question": "<div style='text-align: justify;'>‘Drag your feet’ means to</div>",
+      "options": [
+        "A):   dance happily",
+        "B):   jump high",
+        "C):   run very fast",
+        "D):   walk slowly without lifting the feet"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>To drag your feet is to walk slowly without lifting them.</div>"
+    },
+    {
+      "id": "c7-eng-m4p-mcq-19",
+      "question": "<div style='text-align: justify;'>What are children told to pull up?</div>",
+      "options": [
+        "A):   their sleeves",
+        "B):   their hair",
+        "C):   their socks",
+        "D):   their chairs"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Grown-ups tell children to pull their socks up.</div>"
+    },
+    {
+      "id": "c7-eng-m4p-mcq-20",
+      "question": "<div style='text-align: justify;'>How are children told to stand?</div>",
+      "options": [
+        "A):   On one leg",
+        "B):   Up straight",
+        "C):   Behind the door",
+        "D):   On the table"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Grown-ups tell children to stand up straight.</div>"
     }
   ],
   "summary": [],

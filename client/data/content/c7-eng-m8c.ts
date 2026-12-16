@@ -183,6 +183,78 @@ export const c7EngM8c: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>‘Devastate’ means to ruin or destroy.</div>"
+    },
+    {
+      "id": "c7-eng-m8c-mcq-15",
+      "question": "<div style='text-align: justify;'>What does the poet long for at the start of the poem?</div>",
+      "options": [
+        "A):   A letter",
+        "B):   A new dress",
+        "C):   A knock at the door",
+        "D):   A holiday"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The poet longs for someone to knock at the door.</div>"
+    },
+    {
+      "id": "c7-eng-m8c-mcq-16",
+      "question": "<div style='text-align: justify;'>What is a ‘pandemic’?</div>",
+      "options": [
+        "A):   a big flood",
+        "B):   a kind of festival",
+        "C):   a long war",
+        "D):   a disease that spreads all over the world"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A pandemic is a disease that spreads all over the world.</div>"
+    },
+    {
+      "id": "c7-eng-m8c-mcq-17",
+      "question": "<div style='text-align: justify;'>Why were no prayers of remembrance held for the dead?</div>",
+      "options": [
+        "A):   Because of fear",
+        "B):   Because of rain",
+        "C):   Because of a festival",
+        "D):   Because of a war"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Trapped by fear, people could not gather to honour the dead.</div>"
+    },
+    {
+      "id": "c7-eng-m8c-mcq-18",
+      "question": "<div style='text-align: justify;'>What does ‘mesh’ mean in ‘mesh of fear’?</div>",
+      "options": [
+        "A):   a song",
+        "B):   a net",
+        "C):   a wall",
+        "D):   a cloud"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Mesh’ means a net.</div>"
+    },
+    {
+      "id": "c7-eng-m8c-mcq-19",
+      "question": "<div style='text-align: justify;'>In the poem, ‘blossoming flowers’ stand for</div>",
+      "options": [
+        "A):   old people",
+        "B):   gardens of Kashmir",
+        "C):   young people",
+        "D):   doctors"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Young people dying are compared to flowers that wither.</div>"
+    },
+    {
+      "id": "c7-eng-m8c-mcq-20",
+      "question": "<div style='text-align: justify;'>What does the poet hope the bird of love will sing again?</div>",
+      "options": [
+        "A):   Sad songs",
+        "B):   Songs of war",
+        "C):   Songs of fear",
+        "D):   Songs of love, joy and life"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The poet asks if the bird of love will sing of love, joy and life.</div>"
     }
   ],
   "summary": [],

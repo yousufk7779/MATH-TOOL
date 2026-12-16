@@ -171,6 +171,126 @@ export const c7Civ3: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>Winning more than 50% of constituencies makes a party the majority ruling party.</div>"
+    },
+    {
+      "id": "cc3-mcq-11",
+      "question": "<div style='text-align: justify;'>The MLAs of the ruling party elect their leader, who becomes the:</div>",
+      "options": [
+        "A):   Governor",
+        "B):   President",
+        "C):   Chief Minister",
+        "D):   Speaker"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The leader elected by ruling party MLAs becomes the Chief Minister.</div>"
+    },
+    {
+      "id": "cc3-mcq-12",
+      "question": "<div style='text-align: justify;'>All parties other than the ruling party are together called the:</div>",
+      "options": [
+        "A):   Cabinet",
+        "B):   Opposition",
+        "C):   Majority",
+        "D):   Judiciary"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Parties that are not in the ruling party form the opposition.</div>"
+    },
+    {
+      "id": "cc3-mcq-13",
+      "question": "<div style='text-align: justify;'>Who selects other MLAs to become ministers?</div>",
+      "options": [
+        "A):   Chief Minister",
+        "B):   Patwari",
+        "C):   Voters",
+        "D):   Journalists"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Chief Minister selects MLAs to head different departments as ministers.</div>"
+    },
+    {
+      "id": "cc3-mcq-14",
+      "question": "<div style='text-align: justify;'>A decision taken by the cabinet must be approved by the:</div>",
+      "options": [
+        "A):   District court",
+        "B):   Press",
+        "C):   Gram Sabha",
+        "D):   Legislative Assembly"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Cabinet decisions need the approval of the Legislative Assembly.</div>"
+    },
+    {
+      "id": "cc3-mcq-15",
+      "question": "<div style='text-align: justify;'>In the Legislative Assembly, MLAs can:</div>",
+      "options": [
+        "A):   Ask questions to ministers",
+        "B):   Arrest people",
+        "C):   Run hospitals themselves",
+        "D):   Print newspapers"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>MLAs ask questions to ministers and debate issues in the Assembly.</div>"
+    },
+    {
+      "id": "cc3-mcq-16",
+      "question": "<div style='text-align: justify;'>Who actually carries out the laws and decisions of the government?</div>",
+      "options": [
+        "A):   TV channels",
+        "B):   Opposition MLAs",
+        "C):   Government departments like PWD",
+        "D):   Voters"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Departments like PWD, Health and Education carry out government decisions.</div>"
+    },
+    {
+      "id": "cc3-mcq-17",
+      "question": "<div style='text-align: justify;'>An MLA represents the people of:</div>",
+      "options": [
+        "A):   The whole country",
+        "B):   The whole state alone",
+        "C):   Only the ruling party",
+        "D):   His or her own constituency"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Each MLA represents the people of his or her own constituency.</div>"
+    },
+    {
+      "id": "cc3-mcq-18",
+      "question": "<div style='text-align: justify;'>What was the main problem in Patalpuram?</div>",
+      "options": [
+        "A):   Floods",
+        "B):   Shortage of clean water and a diarrhoea outbreak",
+        "C):   An earthquake",
+        "D):   Traffic jams"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Patalpuram had no clean water, dirty sanitation and a diarrhoea outbreak.</div>"
+    },
+    {
+      "id": "cc3-mcq-19",
+      "question": "<div style='text-align: justify;'>Who visited Patalpuram and released emergency funds?</div>",
+      "options": [
+        "A):   The Governor",
+        "B):   The Chief Justice",
+        "C):   The Chief Minister",
+        "D):   The Mayor"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Chief Minister visited Patalpuram and released emergency funds.</div>"
+    },
+    {
+      "id": "cc3-mcq-20",
+      "question": "<div style='text-align: justify;'>Outside the Assembly, government decisions are also discussed in:</div>",
+      "options": [
+        "A):   Temples",
+        "B):   Sports grounds",
+        "C):   Cinemas",
+        "D):   Newspapers and TV channels"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Decisions are also discussed in newspapers, TV and press conferences.</div>"
     }
   ],
   "summary": [

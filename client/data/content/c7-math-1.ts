@@ -184,7 +184,127 @@ export const c7Math1: ChapterContent = {
         "D):   Closure Property"
       ],
       "correctAnswer": "B",
-      "explanation": "The Commutative Property states that changing the order of multiplication does not change the result."
+      "explanation": "Commutative property: changing the order of multiplication does not change the product."
+    },
+    {
+      "id": "c7m1-mcq-11",
+      "question": "What is 7 + (−3)?",
+      "options": [
+        "A):   −4",
+        "B):   10",
+        "C):   4",
+        "D):   −10"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Adding −3 means moving 3 steps left from 7, which gives 4."
+    },
+    {
+      "id": "c7m1-mcq-12",
+      "question": "What is 4 × (−5)?",
+      "options": [
+        "A):   −20",
+        "B):   20",
+        "C):   −9",
+        "D):   9"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Different signs give a negative product: 4 × (−5) = −20."
+    },
+    {
+      "id": "c7m1-mcq-13",
+      "question": "What is (−36) ÷ (−6)?",
+      "options": [
+        "A):   −6",
+        "B):   −30",
+        "C):   30",
+        "D):   6"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Same signs give a positive quotient: (−36) ÷ (−6) = 6."
+    },
+    {
+      "id": "c7m1-mcq-14",
+      "question": "When we add a negative integer on a number line, we move to the:",
+      "options": [
+        "A):   right",
+        "B):   top",
+        "C):   bottom",
+        "D):   left"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Adding a negative integer means moving to the left on the number line."
+    },
+    {
+      "id": "c7m1-mcq-15",
+      "question": "Which of these integers is the greatest?",
+      "options": [
+        "A):   −1",
+        "B):   −7",
+        "C):   −15",
+        "D):   −2"
+      ],
+      "correctAnswer": "A",
+      "explanation": "−1 lies farthest to the right on the number line, so it is the greatest."
+    },
+    {
+      "id": "c7m1-mcq-16",
+      "question": "What is 5 − (−3)?",
+      "options": [
+        "A):   2",
+        "B):   −8",
+        "C):   8",
+        "D):   −2"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Subtracting −3 is the same as adding 3: 5 + 3 = 8."
+    },
+    {
+      "id": "c7m1-mcq-17",
+      "question": "Which number is the multiplicative identity for integers?",
+      "options": [
+        "A):   0",
+        "B):   −1",
+        "C):   2",
+        "D):   1"
+      ],
+      "correctAnswer": "D",
+      "explanation": "a × 1 = a for every integer a, so 1 is the multiplicative identity."
+    },
+    {
+      "id": "c7m1-mcq-18",
+      "question": "Which number is the additive identity for integers?",
+      "options": [
+        "A):   0",
+        "B):   1",
+        "C):   −1",
+        "D):   10"
+      ],
+      "correctAnswer": "A",
+      "explanation": "a + 0 = a for every integer a, so 0 is the additive identity."
+    },
+    {
+      "id": "c7m1-mcq-19",
+      "question": "The temperature is −2°C and it falls by 5°C. What is the new temperature?",
+      "options": [
+        "A):   3°C",
+        "B):   −3°C",
+        "C):   −7°C",
+        "D):   7°C"
+      ],
+      "correctAnswer": "C",
+      "explanation": "−2 − 5 = −7, so the new temperature is −7°C."
+    },
+    {
+      "id": "c7m1-mcq-20",
+      "question": "Which property is shown by 3 × (4 + 5) = 3 × 4 + 3 × 5?",
+      "options": [
+        "A):   Commutative Property",
+        "B):   Associative Property",
+        "C):   Closure Property",
+        "D):   Distributive Property"
+      ],
+      "correctAnswer": "D",
+      "explanation": "a × (b + c) = a × b + a × c is the distributive property."
     }
   ]
 };

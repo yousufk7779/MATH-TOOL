@@ -161,6 +161,102 @@ export const c7EngM5p: ChapterContent = {
       ],
       "correctAnswer": "D",
       "explanation": "<div style='text-align: justify;'>Timber is wood used for building.</div>"
+    },
+    {
+      "id": "c7-eng-m5p-mcq-13",
+      "question": "<div style='text-align: justify;'>What do trees give to birds?</div>",
+      "options": [
+        "A):   Food only",
+        "B):   A home",
+        "C):   Kites",
+        "D):   Swings"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Trees are for birds: they give them a home.</div>"
+    },
+    {
+      "id": "c7-eng-m5p-mcq-14",
+      "question": "<div style='text-align: justify;'>Why do trees give no shade in winter?</div>",
+      "options": [
+        "A):   They are cut down",
+        "B):   They grow taller",
+        "C):   Birds sit on them",
+        "D):   They shed their leaves"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Many trees shed their leaves before winter, so they give no shade.</div>"
+    },
+    {
+      "id": "c7-eng-m5p-mcq-15",
+      "question": "<div style='text-align: justify;'>What do people have under trees?</div>",
+      "options": [
+        "A):   Tea parties",
+        "B):   Football matches",
+        "C):   Boat races",
+        "D):   Classes"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>People have tea parties under trees.</div>"
+    },
+    {
+      "id": "c7-eng-m5p-mcq-16",
+      "question": "<div style='text-align: justify;'>What do children hang from trees to play on?</div>",
+      "options": [
+        "A):   Kites",
+        "B):   Pictures",
+        "C):   Swings",
+        "D):   Bells"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Children make swings and play on them.</div>"
+    },
+    {
+      "id": "c7-eng-m5p-mcq-17",
+      "question": "<div style='text-align: justify;'>What does ‘rake’ mean in the poem?</div>",
+      "options": [
+        "A):   to plant seeds",
+        "B):   to paint a picture",
+        "C):   to cut down trees",
+        "D):   to sweep or put away leaves"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>To rake is to sweep or put away the fallen leaves.</div>"
+    },
+    {
+      "id": "c7-eng-m5p-mcq-18",
+      "question": "<div style='text-align: justify;'>Which words come again and again in the poem?</div>",
+      "options": [
+        "A):   Trees are",
+        "B):   In the fall",
+        "C):   Cool shade",
+        "D):   Apples and pears"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘Trees are’ is repeated many times in the poem.</div>"
+    },
+    {
+      "id": "c7-eng-m5p-mcq-19",
+      "question": "<div style='text-align: justify;'>Estuaries are the places where</div>",
+      "options": [
+        "A):   mountains end",
+        "B):   deserts begin",
+        "C):   rivers meet the sea",
+        "D):   forests are cut"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Estuaries are the places where rivers meet the sea.</div>"
+    },
+    {
+      "id": "c7-eng-m5p-mcq-20",
+      "question": "<div style='text-align: justify;'>What is the main idea of the poem ‘Trees’?</div>",
+      "options": [
+        "A):   Trees are dangerous",
+        "B):   Trees are useful to everyone in many ways",
+        "C):   Trees grow only in summer",
+        "D):   Trees are only for birds"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The poem shows that trees are useful to all in many ways.</div>"
     }
   ],
   "summary": [],

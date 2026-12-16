@@ -186,6 +186,126 @@ export const c7Math3: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "Mean = (1 + 2 + 3) / 3 = 6 / 3 = 2."
+    },
+    {
+      "id": "c7g3-mcq-11",
+      "question": "The highest marks in a test are 95 and the range is 40. What are the lowest marks?",
+      "options": [
+        "A):   55",
+        "B):   135",
+        "C):   45",
+        "D):   65"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Lowest = Highest − Range = 95 − 40 = 55."
+    },
+    {
+      "id": "c7g3-mcq-12",
+      "question": "What is the mode of 5, 3, 5, 7, 3, 5?",
+      "options": [
+        "A):   3",
+        "B):   7",
+        "C):   5",
+        "D):   4"
+      ],
+      "correctAnswer": "C",
+      "explanation": "5 occurs three times, more often than any other value."
+    },
+    {
+      "id": "c7g3-mcq-13",
+      "question": "What is the median of 7, 2, 9, 4, 5?",
+      "options": [
+        "A):   9",
+        "B):   4",
+        "C):   7",
+        "D):   5"
+      ],
+      "correctAnswer": "D",
+      "explanation": "In order 2, 4, 5, 7, 9, the middle value is 5."
+    },
+    {
+      "id": "c7g3-mcq-14",
+      "question": "Which measure is the observation that occurs most often?",
+      "options": [
+        "A):   Mean",
+        "B):   Median",
+        "C):   Range",
+        "D):   Mode"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The mode is the value that occurs the greatest number of times."
+    },
+    {
+      "id": "c7g3-mcq-15",
+      "question": "Before finding the median, the data must be:",
+      "options": [
+        "A):   arranged in order",
+        "B):   added up",
+        "C):   doubled",
+        "D):   divided by 2"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The median is the middle value after arranging the data in order."
+    },
+    {
+      "id": "c7g3-mcq-16",
+      "question": "In a bar graph, all the bars have:",
+      "options": [
+        "A):   different widths",
+        "B):   the same height",
+        "C):   equal width",
+        "D):   no heights"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Bars in a bar graph have equal width; their heights show the values."
+    },
+    {
+      "id": "c7g3-mcq-17",
+      "question": "Which graph shows two sets of data side by side for comparison?",
+      "options": [
+        "A):   Pictograph",
+        "B):   Single bar graph",
+        "C):   Double bar graph",
+        "D):   Number line"
+      ],
+      "correctAnswer": "C",
+      "explanation": "A double bar graph puts two bars side by side to compare two sets of data."
+    },
+    {
+      "id": "c7g3-mcq-18",
+      "question": "The mean of 5 numbers is 8. What is the sum of the numbers?",
+      "options": [
+        "A):   13",
+        "B):   3",
+        "C):   40",
+        "D):   1.6"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sum = Mean × Number of observations = 8 × 5 = 40."
+    },
+    {
+      "id": "c7g3-mcq-19",
+      "question": "Can a data have more than one mode?",
+      "options": [
+        "A):   Yes",
+        "B):   No, never",
+        "C):   Only if it has 10 values",
+        "D):   Only if all values are equal"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In 1, 1, 2, 2, 3 both 1 and 2 occur twice, so there are two modes."
+    },
+    {
+      "id": "c7g3-mcq-20",
+      "question": "Player C played only 3 of the 4 games. To find C’s mean points per game, divide the total points by:",
+      "options": [
+        "A):   4",
+        "B):   2",
+        "C):   1",
+        "D):   3"
+      ],
+      "correctAnswer": "D",
+      "explanation": "C played only 3 games, so the total points are divided by 3."
     }
   ],
   "summary": []

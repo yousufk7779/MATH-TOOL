@@ -208,6 +208,54 @@ export const c7EngR6: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>‘Crafty’ means cunning.</div>"
+    },
+    {
+      "id": "c7-eng-r6-mcq-17",
+      "question": "<div style='text-align: justify;'>Besides Toto, who was Timothy’s other companion?</div>",
+      "options": [
+        "A):   A puppy",
+        "B):   A leopard",
+        "C):   A rabbit",
+        "D):   A pigeon"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Timothy’s companions were Toto the monkey and a puppy.</div>"
+    },
+    {
+      "id": "c7-eng-r6-mcq-18",
+      "question": "<div style='text-align: justify;'>What did Timothy die of?</div>",
+      "options": [
+        "A):   Hunger",
+        "B):   Pneumonia",
+        "C):   An accident",
+        "D):   Old age"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The keeper said that Timothy had died of pneumonia.</div>"
+    },
+    {
+      "id": "c7-eng-r6-mcq-19",
+      "question": "<div style='text-align: justify;'>What did Grandfather say as he left the cage?</div>",
+      "options": [
+        "A):   Come with me",
+        "B):   Thank you, keeper",
+        "C):   Goodnight, Timothy",
+        "D):   Move this tiger"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He drew out his hand, said ‘Goodnight, Timothy’ and walked out.</div>"
+    },
+    {
+      "id": "c7-eng-r6-mcq-20",
+      "question": "<div style='text-align: justify;'>What does ‘stalk’ mean?</div>",
+      "options": [
+        "A):   to sleep deeply",
+        "B):   to eat quickly",
+        "C):   to run away",
+        "D):   to move stealthily towards"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>To stalk is to move stealthily towards someone.</div>"
     }
   ],
   "summary": [],

@@ -160,6 +160,102 @@ export const c7EngM2p: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>‘Disturbance’ means noise, the opposite of quietness.</div>"
+    },
+    {
+      "id": "c7-eng-m2p-mcq-13",
+      "question": "<div style='text-align: justify;'>How many couplets are there in ‘The Rebel’?</div>",
+      "options": [
+        "A):   five",
+        "B):   ten",
+        "C):   fifteen",
+        "D):   twenty"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The poem is made of 15 couplets.</div>"
+    },
+    {
+      "id": "c7-eng-m2p-mcq-14",
+      "question": "<div style='text-align: justify;'>Why may it not be good to be a rebel oneself?</div>",
+      "options": [
+        "A):   A rebel may be disliked and left alone",
+        "B):   A rebel has to wear a uniform",
+        "C):   A rebel cannot read books",
+        "D):   A rebel must keep a cat"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A rebel goes against everyone, so he may be disliked and left alone.</div>"
+    },
+    {
+      "id": "c7-eng-m2p-mcq-15",
+      "question": "<div style='text-align: justify;'>What does the rebel do when nobody talks during the lesson?</div>",
+      "options": [
+        "A):   He sleeps",
+        "B):   He reads a book",
+        "C):   He goes home",
+        "D):   He creates a disturbance"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>When the class is silent, the rebel makes a noise.</div>"
+    },
+    {
+      "id": "c7-eng-m2p-mcq-16",
+      "question": "<div style='text-align: justify;'>In the poem, ‘puts in a good word for’ means</div>",
+      "options": [
+        "A):   speaks against",
+        "B):   speaks in favour of",
+        "C):   forgets about",
+        "D):   writes a letter to"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Puts in a good word for’ means speaks in favour of.</div>"
+    },
+    {
+      "id": "c7-eng-m2p-mcq-17",
+      "question": "<div style='text-align: justify;'>The words ‘When everybody’ come again and again in the poem. This device is</div>",
+      "options": [
+        "A):   simile",
+        "B):   metaphor",
+        "C):   repetition",
+        "D):   rhyme"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Words used again and again show repetition.</div>"
+    },
+    {
+      "id": "c7-eng-m2p-mcq-18",
+      "question": "<div style='text-align: justify;'>In the poem, ‘regrets’ means</div>",
+      "options": [
+        "A):   feels sorry about",
+        "B):   feels happy about",
+        "C):   forgets",
+        "D):   asks for"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘Regrets’ means feels sorry about.</div>"
+    },
+    {
+      "id": "c7-eng-m2p-mcq-19",
+      "question": "<div style='text-align: justify;'>What does ‘soberly’ mean?</div>",
+      "options": [
+        "A):   very loudly",
+        "B):   in bright colours",
+        "C):   in a hurry",
+        "D):   in a simple and serious way"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Soberly’ means in a simple and serious way.</div>"
+    },
+    {
+      "id": "c7-eng-m2p-mcq-20",
+      "question": "<div style='text-align: justify;'>Who is a ‘rebel’?</div>",
+      "options": [
+        "A):   a person who obeys everyone",
+        "B):   a person who refuses to do what others do",
+        "C):   a person who teaches in a school",
+        "D):   a person who loves only dogs"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A rebel refuses to do what others do.</div>"
     }
   ],
   "summary": [],
