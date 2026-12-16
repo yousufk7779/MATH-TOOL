@@ -73,7 +73,7 @@ export const c8Math7: ChapterContent = {
       "D):   72"
     ],
     "correctAnswer": "C",
-    "explanation": "216 = (2 × 2 × 2) × (3 × 3 × 3) = 6³, so 216 is a perfect cube. The factors of 100, 128 and 72 cannot all be put in triplets."
+    "explanation": "216 = 2³ × 3³ = 6³, so 216 is a perfect cube."
   },
   {
     "id": "c8-m7-q2",
@@ -85,7 +85,7 @@ export const c8Math7: ChapterContent = {
       "D):   1"
     ],
     "correctAnswer": "A",
-    "explanation": "The unit digit of 27 is 7, and 7³ = 343. So the unit digit of its cube is 3."
+    "explanation": "27 ends in 7 and 7³ = 343, so the cube of 27 ends in 3."
   },
   {
     "id": "c8-m7-q3",
@@ -97,7 +97,7 @@ export const c8Math7: ChapterContent = {
       "D):   A prime number"
     ],
     "correctAnswer": "B",
-    "explanation": "The cube of an even number is even. For example, 2³ = 8 and 4³ = 64."
+    "explanation": "The cube of an even number is even, e.g. 2³ = 8 and 4³ = 64."
   },
   {
     "id": "c8-m7-q4",
@@ -109,7 +109,7 @@ export const c8Math7: ChapterContent = {
       "D):   9"
     ],
     "correctAnswer": "B",
-    "explanation": "243 = (3 × 3 × 3) × 3 × 3. One more 3 completes the triplet: 243 × 3 = 729 = 9³."
+    "explanation": "243 = 3 × 3 × 3 × 3 × 3 needs one more 3, so 243 × 3 = 729 = 9³."
   },
   {
     "id": "c8-m7-q5",
@@ -121,7 +121,7 @@ export const c8Math7: ChapterContent = {
       "D):   1"
     ],
     "correctAnswer": "A",
-    "explanation": "81 = (3 × 3 × 3) × 3. Dividing by the extra 3 gives 81 ÷ 3 = 27 = 3³."
+    "explanation": "81 = 3 × 3 × 3 × 3 has one extra 3, so 81 ÷ 3 = 27 = 3³."
   },
   {
     "id": "c8-m7-q6",
@@ -145,7 +145,7 @@ export const c8Math7: ChapterContent = {
       "D):   1829"
     ],
     "correctAnswer": "B",
-    "explanation": "1729 = 12³ + 1³ = 10³ + 9³. It is the smallest number that is a sum of two cubes in two ways."
+    "explanation": "1729 = 12³ + 1³ = 10³ + 9³, a sum of two cubes in two ways."
   },
   {
     "id": "c8-m7-q8",
@@ -157,7 +157,7 @@ export const c8Math7: ChapterContent = {
       "D):   25"
     ],
     "correctAnswer": "C",
-    "explanation": "Volume = 5 × 2 × 5. Two more 2s and one more 5 complete the triplets: 2 × 2 × 5 = 20."
+    "explanation": "5 × 2 × 5 needs two more 2s and one more 5, so 2 × 2 × 5 = 20 cuboids."
   },
   {
     "id": "c8-m7-q9",
@@ -205,7 +205,7 @@ export const c8Math7: ChapterContent = {
       "D):   27"
     ],
     "correctAnswer": "B",
-    "explanation": "The first group 913 ends with 3, so the unit digit is 7. The second group is 4, and 4 lies between 1³ and 2³, so the tens digit is 1. The cube root is 17."
+    "explanation": "913 ends in 3, so the unit digit is 7; 1³ < 4 < 2³, so the tens digit is 1."
   },
   {
     "id": "c8-m7-q13",
@@ -229,7 +229,7 @@ export const c8Math7: ChapterContent = {
       "D):   38"
     ],
     "correctAnswer": "B",
-    "explanation": "The first group 768 ends with 8, so the unit digit is 2. The second group is 32, and 32 lies between 3³ and 4³, so the tens digit is 3. The cube root is 32."
+    "explanation": "768 ends in 8, so the unit digit is 2; 3³ < 32 < 4³, so the tens digit is 3."
   },
   {
     "id": "c8-m7-q15",
@@ -242,6 +242,66 @@ export const c8Math7: ChapterContent = {
     ],
     "correctAnswer": "C",
     "explanation": "If m = n³, then n is the cube root of m."
+  },
+  {
+    "id": "c8-m7-q16",
+    "question": "What is the value of (−3)³?",
+    "options": [
+      "A):   9",
+      "B):   −9",
+      "C):   27",
+      "D):   −27"
+    ],
+    "correctAnswer": "D",
+    "explanation": "(−3) × (−3) × (−3) = −27."
+  },
+  {
+    "id": "c8-m7-q17",
+    "question": "What is the cube of 2/3?",
+    "options": [
+      "A):   8/27",
+      "B):   6/9",
+      "C):   4/9",
+      "D):   8/9"
+    ],
+    "correctAnswer": "A",
+    "explanation": "(2/3)³ = 2³/3³ = 8/27."
+  },
+  {
+    "id": "c8-m7-q18",
+    "question": "What is the volume of a cube of side 4 cm?",
+    "options": [
+      "A):   16 cm³",
+      "B):   12 cm³",
+      "C):   48 cm³",
+      "D):   64 cm³"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Volume = side³ = 4 × 4 × 4 = 64 cm³."
+  },
+  {
+    "id": "c8-m7-q19",
+    "question": "What is the value of ∛1000?",
+    "options": [
+      "A):   10",
+      "B):   100",
+      "C):   30",
+      "D):   33"
+    ],
+    "correctAnswer": "A",
+    "explanation": "10 × 10 × 10 = 1000, so ∛1000 = 10."
+  },
+  {
+    "id": "c8-m7-q20",
+    "question": "If a number ends in 5, its cube ends in:",
+    "options": [
+      "A):   0",
+      "B):   1",
+      "C):   25",
+      "D):   5"
+    ],
+    "correctAnswer": "D",
+    "explanation": "5 × 5 × 5 = 125, so the cube of a number ending in 5 ends in 5."
   }
 ],
   summary: [

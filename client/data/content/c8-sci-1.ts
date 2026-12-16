@@ -147,7 +147,7 @@ export const c8Sci1: ChapterContent = {
         "D):   All of these"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Antibiotics work against bacteria. They do not work against viruses, which cause cold and flu.</div>"
+      "explanation": "<div style='text-align: justify;'>Antibiotics work against bacteria, not against viruses that cause cold and flu.</div>"
     },
     {
       "id": "c8-sci-1-mcq-10",
@@ -160,6 +160,126 @@ export const c8Sci1: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>Lactobacillus bacteria change milk into curd.</div>"
+    },
+    {
+      "id": "c8-sci-1-mcq-11",
+      "question": "<div style='text-align: justify;'>Microorganisms can be seen with the help of a:</div>",
+      "options": [
+        "A):   Microscope",
+        "B):   Telescope",
+        "C):   Periscope",
+        "D):   Stethoscope"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Microorganisms are too small for the naked eye, so we use a microscope.</div>"
+    },
+    {
+      "id": "c8-sci-1-mcq-12",
+      "question": "<div style='text-align: justify;'>Cholera is caused by:</div>",
+      "options": [
+        "A):   Virus",
+        "B):   Fungi",
+        "C):   Protozoa",
+        "D):   Bacteria"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Cholera is a disease caused by bacteria.</div>"
+    },
+    {
+      "id": "c8-sci-1-mcq-13",
+      "question": "<div style='text-align: justify;'>Rhizobium bacteria live in the root nodules of:</div>",
+      "options": [
+        "A):   Wheat plants",
+        "B):   Rice plants",
+        "C):   Maize plants",
+        "D):   Leguminous plants"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Rhizobium lives in the root nodules of leguminous plants and fixes nitrogen.</div>"
+    },
+    {
+      "id": "c8-sci-1-mcq-14",
+      "question": "<div style='text-align: justify;'>Disease-causing microorganisms are called:</div>",
+      "options": [
+        "A):   Pathogens",
+        "B):   Antibiotics",
+        "C):   Vaccines",
+        "D):   Decomposers"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Microorganisms that cause diseases are called pathogens.</div>"
+    },
+    {
+      "id": "c8-sci-1-mcq-15",
+      "question": "<div style='text-align: justify;'>Which of these fixes nitrogen directly from the air?</div>",
+      "options": [
+        "A):   Yeast",
+        "B):   Lactobacillus",
+        "C):   Blue-green algae",
+        "D):   Amoeba"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Blue-green algae fix the nitrogen of the air and make the soil fertile.</div>"
+    },
+    {
+      "id": "c8-sci-1-mcq-16",
+      "question": "<div style='text-align: justify;'>Viruses reproduce only:</div>",
+      "options": [
+        "A):   In soil",
+        "B):   In water",
+        "C):   In air",
+        "D):   Inside the cells of a host"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Viruses reproduce only inside the cells of a host organism.</div>"
+    },
+    {
+      "id": "c8-sci-1-mcq-17",
+      "question": "<div style='text-align: justify;'>Pasteurisation is a method of:</div>",
+      "options": [
+        "A):   Preserving food",
+        "B):   Making curd",
+        "C):   Fixing nitrogen",
+        "D):   Making antibiotics"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Pasteurisation preserves food, such as milk, by heat and cold treatment.</div>"
+    },
+    {
+      "id": "c8-sci-1-mcq-18",
+      "question": "<div style='text-align: justify;'>Which of these is used to preserve pickles?</div>",
+      "options": [
+        "A):   Water",
+        "B):   Yeast",
+        "C):   Vinegar",
+        "D):   Soil"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Vinegar stops the growth of microorganisms, so it preserves pickles.</div>"
+    },
+    {
+      "id": "c8-sci-1-mcq-19",
+      "question": "<div style='text-align: justify;'>Microorganisms that decompose dead plants and animals help to:</div>",
+      "options": [
+        "A):   Clean the environment",
+        "B):   Cause malaria",
+        "C):   Spoil curd",
+        "D):   Make the soil dry"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Microbes decompose dead plants and animals and clean the environment.</div>"
+    },
+    {
+      "id": "c8-sci-1-mcq-20",
+      "question": "<div style='text-align: justify;'>Antibiotics should be taken only on the advice of a:</div>",
+      "options": [
+        "A):   Friend",
+        "B):   Shopkeeper",
+        "C):   Neighbour",
+        "D):   Qualified doctor"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Antibiotics should be taken only on the advice of a qualified doctor.</div>"
     }
   ],
   "examples": [],

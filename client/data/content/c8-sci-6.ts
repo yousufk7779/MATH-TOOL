@@ -151,6 +151,126 @@ export const c8Sci6: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>Rearing animals for food and other products is called animal husbandry.</div>"
+    },
+    {
+      "id": "c8-sci-6-mcq-11",
+      "question": "<div style='text-align: justify;'>Moving paddy seedlings from the nursery to the main field is called:</div>",
+      "options": [
+        "A):   Transplantation",
+        "B):   Broadcasting",
+        "C):   Harvesting",
+        "D):   Tilling"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Moving seedlings from the nursery to the main field is called transplantation.</div>"
+    },
+    {
+      "id": "c8-sci-6-mcq-12",
+      "question": "<div style='text-align: justify;'>Which modern method of irrigation gives water drop by drop to the roots?</div>",
+      "options": [
+        "A):   Drip system",
+        "B):   Moat",
+        "C):   Chain pump",
+        "D):   Dhekli"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The drip system gives water drop by drop to the roots and saves water.</div>"
+    },
+    {
+      "id": "c8-sci-6-mcq-13",
+      "question": "<div style='text-align: justify;'>Which implement sows seeds at the proper depth and distance?</div>",
+      "options": [
+        "A):   Leveller",
+        "B):   Plough",
+        "C):   Khurpi",
+        "D):   Seed drill"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A seed drill sows seeds at the proper depth and distance.</div>"
+    },
+    {
+      "id": "c8-sci-6-mcq-14",
+      "question": "<div style='text-align: justify;'>Kharif crops are sown in the months of:</div>",
+      "options": [
+        "A):   June–July",
+        "B):   October–November",
+        "C):   March–April",
+        "D):   December–January"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Kharif crops are sown in the rainy season, in June–July.</div>"
+    },
+    {
+      "id": "c8-sci-6-mcq-15",
+      "question": "<div style='text-align: justify;'>Murrah and Jaffarabadi are well-known breeds of:</div>",
+      "options": [
+        "A):   Cows",
+        "B):   Goats",
+        "C):   Hens",
+        "D):   Buffaloes"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Murrah and Jaffarabadi are well-known breeds of buffaloes.</div>"
+    },
+    {
+      "id": "c8-sci-6-mcq-16",
+      "question": "<div style='text-align: justify;'>Which bee lays the eggs in a bee colony?</div>",
+      "options": [
+        "A):   Queen bee",
+        "B):   Drone",
+        "C):   Worker bee",
+        "D):   Soldier bee"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The queen bee lays the eggs of the colony.</div>"
+    },
+    {
+      "id": "c8-sci-6-mcq-17",
+      "question": "<div style='text-align: justify;'>Growing two or more crops together on the same land is called:</div>",
+      "options": [
+        "A):   Crop rotation",
+        "B):   Mixed cropping",
+        "C):   Transplantation",
+        "D):   Fallowing"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Growing two or more crops together on the same land is mixed cropping.</div>"
+    },
+    {
+      "id": "c8-sci-6-mcq-18",
+      "question": "<div style='text-align: justify;'>A hen kept for laying eggs is called a:</div>",
+      "options": [
+        "A):   Layer",
+        "B):   Broiler",
+        "C):   Drone",
+        "D):   Murrah"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>An egg-laying hen is called a layer.</div>"
+    },
+    {
+      "id": "c8-sci-6-mcq-19",
+      "question": "<div style='text-align: justify;'>Malathion is an example of:</div>",
+      "options": [
+        "A):   Fertilizer",
+        "B):   Manure",
+        "C):   Weedicide",
+        "D):   Insecticide"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Malathion is a chemical that kills insects, so it is an insecticide.</div>"
+    },
+    {
+      "id": "c8-sci-6-mcq-20",
+      "question": "<div style='text-align: justify;'>Cod liver oil, obtained from fish, is rich in:</div>",
+      "options": [
+        "A):   Vitamin C",
+        "B):   Iron",
+        "C):   Calcium",
+        "D):   Vitamin D"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Cod liver oil, obtained from fish, is rich in vitamin D.</div>"
     }
   ],
   "examples": [],

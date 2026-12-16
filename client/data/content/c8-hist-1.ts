@@ -28,7 +28,7 @@ export const c8Hist1: ChapterContent = {
         "D):   William Jones"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>James Mill, a Scottish economist and political philosopher, published the massive three-volume work 'A History of British India' in 1817.</div>"
+      "explanation": "<div style='text-align: justify;'>James Mill published 'A History of British India' in three volumes in 1817.</div>"
     },
     {
       "id": "c8-hist-1-mcq-2",
@@ -40,7 +40,7 @@ export const c8Hist1: ChapterContent = {
         "D):   Vedic, Classical, Imperial"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Mill divided Indian history into three periods based on the religion of rulers: Hindu, Muslim, and British.</div>"
+      "explanation": "<div style='text-align: justify;'>Mill named the periods after the religion of the rulers: Hindu, Muslim and British.</div>"
     },
     {
       "id": "c8-hist-1-mcq-3",
@@ -52,7 +52,7 @@ export const c8Hist1: ChapterContent = {
         "D):   Zoological Parks"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Record rooms and specialised institutions like archives and museums were established to preserve official records.</div>"
+      "explanation": "<div style='text-align: justify;'>The British set up archives and record rooms to preserve official records.</div>"
     },
     {
       "id": "c8-hist-1-mcq-4",
@@ -64,7 +64,7 @@ export const c8Hist1: ChapterContent = {
         "D):   1880s"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The National Archives of India was built in the 1920s close to the Viceregal Palace in New Delhi.</div>"
+      "explanation": "<div style='text-align: justify;'>The National Archives of India was built in the 1920s in New Delhi.</div>"
     },
     {
       "id": "c8-hist-1-mcq-5",
@@ -76,7 +76,7 @@ export const c8Hist1: ChapterContent = {
         "D):   Feelings and daily struggles of ordinary people"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Official records reflect what British administrators thought and wished to preserve, leaving out the lives and feelings of common citizens.</div>"
+      "explanation": "<div style='text-align: justify;'>Official records show what officials thought, not what common people felt.</div>"
     },
     {
       "id": "c8-hist-1-mcq-6",
@@ -88,7 +88,7 @@ export const c8Hist1: ChapterContent = {
         "D):   Warren Hastings"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>James Rennel was asked by Robert Clive to produce the first comprehensive maps of Hindustan in 1782.</div>"
+      "explanation": "<div style='text-align: justify;'>Robert Clive asked James Rennel to prepare maps of Hindustan.</div>"
     },
     {
       "id": "c8-hist-1-mcq-7",
@@ -100,7 +100,7 @@ export const c8Hist1: ChapterContent = {
         "D):   Lord Cornwallis"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Warren Hastings was the first Governor-General. He was appointed in 1773 under the Regulating Act.</div>"
+      "explanation": "<div style='text-align: justify;'>Warren Hastings became the first Governor-General in 1773.</div>"
     },
     {
       "id": "c8-hist-1-mcq-8",
@@ -124,7 +124,7 @@ export const c8Hist1: ChapterContent = {
         "D):   To distribute free land to common peasants"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The British believed that a country had to be properly known through revenue, topographical, and botanical surveys before administering it.</div>"
+      "explanation": "<div style='text-align: justify;'>The British believed a country had to be properly known before it could be ruled well.</div>"
     },
     {
       "id": "c8-hist-1-mcq-10",
@@ -136,7 +136,127 @@ export const c8Hist1: ChapterContent = {
         "D):   Bookbinders in printing presses"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>In the early nineteenth century, documents were carefully copied out by calligraphists skilled in beautiful handwriting.</div>"
+      "explanation": "<div style='text-align: justify;'>Before printing, calligraphists copied out documents in beautiful handwriting.</div>"
+    },
+    {
+      "id": "c8-hist-1-mcq-11",
+      "question": "<div style='text-align: justify;'>What is history mainly about?</div>",
+      "options": [
+        "A):   Changes that take place over time",
+        "B):   Only the names of kings",
+        "C):   Only the dates of battles",
+        "D):   Stories made up for fun"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>History tells us how things were in the past and how they changed over time.</div>"
+    },
+    {
+      "id": "c8-hist-1-mcq-12",
+      "question": "<div style='text-align: justify;'>When do new sets of dates become important in history?</div>",
+      "options": [
+        "A):   When a king is born",
+        "B):   When a new calendar is printed",
+        "C):   When our focus of study changes",
+        "D):   Only when a war ends"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Dates matter for the events we study, so a new focus makes new dates important.</div>"
+    },
+    {
+      "id": "c8-hist-1-mcq-13",
+      "question": "<div style='text-align: justify;'>According to James Mill, what could make India civilised?</div>",
+      "options": [
+        "A):   Mughal rule",
+        "B):   Trade with China",
+        "C):   Village panchayats",
+        "D):   British rule"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Mill thought Asian societies were backward and only British rule could civilise India.</div>"
+    },
+    {
+      "id": "c8-hist-1-mcq-14",
+      "question": "<div style='text-align: justify;'>What does 'colonisation' mean?</div>",
+      "options": [
+        "A):   Building new villages in forests",
+        "B):   One country taking control of another country",
+        "C):   Making maps of a country",
+        "D):   Keeping records in archives"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>In colonisation, one country subjugates another and changes its life and economy.</div>"
+    },
+    {
+      "id": "c8-hist-1-mcq-15",
+      "question": "<div style='text-align: justify;'>By the end of the nineteenth century, how often was the census held in India?</div>",
+      "options": [
+        "A):   Every year",
+        "B):   Every five years",
+        "C):   Every ten years",
+        "D):   Every twenty years"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>By the end of the nineteenth century, census operations were held every ten years.</div>"
+    },
+    {
+      "id": "c8-hist-1-mcq-16",
+      "question": "<div style='text-align: justify;'>Which of these is a non-official source of history?</div>",
+      "options": [
+        "A):   A police report",
+        "B):   A revenue record",
+        "C):   A survey report",
+        "D):   A personal diary"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A personal diary is a non-official source, unlike government records.</div>"
+    },
+    {
+      "id": "c8-hist-1-mcq-17",
+      "question": "<div style='text-align: justify;'>Which British survey studied the plants of India?</div>",
+      "options": [
+        "A):   Botanical survey",
+        "B):   Revenue survey",
+        "C):   Census survey",
+        "D):   Archaeological survey"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A botanical survey studies plants.</div>"
+    },
+    {
+      "id": "c8-hist-1-mcq-18",
+      "question": "<div style='text-align: justify;'>Apart from Mill's division, which other popular way divides Indian history into three periods?</div>",
+      "options": [
+        "A):   Rural, urban and tribal",
+        "B):   Ancient, medieval and modern",
+        "C):   Stone, Bronze and Iron",
+        "D):   Vedic, Mughal and colonial"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Another popular division of Indian history is ancient, medieval and modern.</div>"
+    },
+    {
+      "id": "c8-hist-1-mcq-19",
+      "question": "<div style='text-align: justify;'>Why can police reports alone not tell us what common people felt?</div>",
+      "options": [
+        "A):   They were written in Sanskrit",
+        "B):   They were never kept safely",
+        "C):   They show only the government's point of view",
+        "D):   They were written by the people themselves"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Police reports were official records written from the government's side.</div>"
+    },
+    {
+      "id": "c8-hist-1-mcq-20",
+      "question": "<div style='text-align: justify;'>Which source gives historians the voice and reactions of the public?</div>",
+      "options": [
+        "A):   Government orders",
+        "B):   Revenue records",
+        "C):   Police reports",
+        "D):   Old newspapers"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Newspapers reported what people felt and thought about events.</div>"
     }
   ],
   "summary": []

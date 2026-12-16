@@ -28,7 +28,7 @@ export const c8Geo1: ChapterContent = {
         "D):   Tidal energy"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Petroleum is a fossil fuel formed over millions of years and cannot be replenished quickly once exhausted.</div>"
+      "explanation": "<div style='text-align: justify;'>Petroleum has a limited stock and takes thousands of years to be renewed.</div>"
     },
     {
       "id": "c8-geo-1-mcq-2",
@@ -52,7 +52,7 @@ export const c8Geo1: ChapterContent = {
         "D):   Temperature and gravity"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Time and technology are the two main factors that can turn everyday substances into valuable resources.</div>"
+      "explanation": "<div style='text-align: justify;'>Time and technology can change ordinary substances into resources.</div>"
     },
     {
       "id": "c8-geo-1-mcq-4",
@@ -64,7 +64,7 @@ export const c8Geo1: ChapterContent = {
         "D):   Resource conservation"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Resource conservation means using resources judiciously and allowing time for nature to replenish them.</div>"
+      "explanation": "<div style='text-align: justify;'>Resource conservation means using resources carefully and letting them get renewed.</div>"
     },
     {
       "id": "c8-geo-1-mcq-5",
@@ -76,7 +76,7 @@ export const c8Geo1: ChapterContent = {
         "D):   Resource Depletion"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Human resource development refers to enhancing human knowledge, education, and vocational skills.</div>"
+      "explanation": "<div style='text-align: justify;'>Improving people's skills through education and health is human resource development.</div>"
     },
     {
       "id": "c8-geo-1-mcq-6",
@@ -88,7 +88,7 @@ export const c8Geo1: ChapterContent = {
         "D):   Capital formation"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Sustainable development meets the requirements of the present without compromising the needs of the future.</div>"
+      "explanation": "<div style='text-align: justify;'>Sustainable development balances using resources today with saving them for the future.</div>"
     },
     {
       "id": "c8-geo-1-mcq-7",
@@ -100,7 +100,7 @@ export const c8Geo1: ChapterContent = {
         "D):   Renewable resources"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Potential resources (like uranium in Ladakh) are those that exist but could be developed with better technology in the future.</div>"
+      "explanation": "<div style='text-align: justify;'>Potential resources, like uranium in Ladakh, are not fully used at present.</div>"
     },
     {
       "id": "c8-geo-1-mcq-8",
@@ -112,7 +112,7 @@ export const c8Geo1: ChapterContent = {
         "D):   Soils and Minerals"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Abiotic resources are non-living materials like soils, rocks, and minerals, whereas plants and animals are biotic.</div>"
+      "explanation": "<div style='text-align: justify;'>Soils and minerals are non-living, so they are abiotic; plants and animals are biotic.</div>"
     },
     {
       "id": "c8-geo-1-mcq-9",
@@ -124,7 +124,7 @@ export const c8Geo1: ChapterContent = {
         "D):   Farman"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>A patent gives the creator the exclusive legal right to use, manufacture, and sell an invention or idea.</div>"
+      "explanation": "<div style='text-align: justify;'>A patent is the exclusive legal right over a new idea or invention.</div>"
     },
     {
       "id": "c8-geo-1-mcq-10",
@@ -136,7 +136,127 @@ export const c8Geo1: ChapterContent = {
         "D):   Synthetic resources"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Natural resources like fresh air, rivers, and sunlight are gifts of nature used directly without modification.</div>"
+      "explanation": "<div style='text-align: justify;'>Natural resources, like air, water and sunlight, are drawn directly from nature.</div>"
+    },
+    {
+      "id": "c8-geo-1-mcq-11",
+      "question": "<div style='text-align: justify;'>Which quality of a substance makes it a resource?</div>",
+      "options": [
+        "A):   Its colour",
+        "B):   Its weight",
+        "C):   Its utility",
+        "D):   Its shape"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A substance becomes a resource when it has utility, that is, when it can be used.</div>"
+    },
+    {
+      "id": "c8-geo-1-mcq-12",
+      "question": "<div style='text-align: justify;'>Which of the following is a human-made resource?</div>",
+      "options": [
+        "A):   Spring water",
+        "B):   Tropical forest",
+        "C):   Sunlight",
+        "D):   Medicines to treat cancer"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Medicines are made by people, so they are a human-made resource.</div>"
+    },
+    {
+      "id": "c8-geo-1-mcq-13",
+      "question": "<div style='text-align: justify;'>Which of these resources gets renewed quickly?</div>",
+      "options": [
+        "A):   Wind energy",
+        "B):   Coal",
+        "C):   Natural gas",
+        "D):   Petroleum"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Wind energy is renewed quickly, so it is a renewable resource.</div>"
+    },
+    {
+      "id": "c8-geo-1-mcq-14",
+      "question": "<div style='text-align: justify;'>Resources that have life, such as plants and animals, are called:</div>",
+      "options": [
+        "A):   Abiotic resources",
+        "B):   Biotic resources",
+        "C):   Human-made resources",
+        "D):   Potential resources"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Biotic resources come from living things like plants and animals.</div>"
+    },
+    {
+      "id": "c8-geo-1-mcq-15",
+      "question": "<div style='text-align: justify;'>People with their skills and technology are called:</div>",
+      "options": [
+        "A):   Natural resources",
+        "B):   Abiotic resources",
+        "C):   Human resources",
+        "D):   Non-renewable resources"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>People, with their skills and technology, are human resources.</div>"
+    },
+    {
+      "id": "c8-geo-1-mcq-16",
+      "question": "<div style='text-align: justify;'>Why are resources distributed unequally over the earth?</div>",
+      "options": [
+        "A):   Because the earth is round",
+        "B):   Because of the number of animals",
+        "C):   Because people speak different languages",
+        "D):   Because terrain, climate and altitude differ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Terrain, climate and altitude differ from place to place, so resources are unequal.</div>"
+    },
+    {
+      "id": "c8-geo-1-mcq-17",
+      "question": "<div style='text-align: justify;'>Resources whose quantity is known and which are being used at present are called:</div>",
+      "options": [
+        "A):   Potential resources",
+        "B):   Ubiquitous resources",
+        "C):   Actual resources",
+        "D):   Abiotic resources"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Actual resources are those whose quantity is known and which are used at present.</div>"
+    },
+    {
+      "id": "c8-geo-1-mcq-18",
+      "question": "<div style='text-align: justify;'>Which of the following is a localised resource, found only in certain places?</div>",
+      "options": [
+        "A):   Air",
+        "B):   Sunlight",
+        "C):   Oxygen",
+        "D):   Copper ore"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Copper ore is found only in certain places, so it is a localised resource.</div>"
+    },
+    {
+      "id": "c8-geo-1-mcq-19",
+      "question": "<div style='text-align: justify;'>Which of these is a good way to conserve resources?</div>",
+      "options": [
+        "A):   Switching off lights when not in use",
+        "B):   Leaving the tap running",
+        "C):   Throwing away paper used on one side",
+        "D):   Burning dry leaves"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Switching off lights saves electricity, which helps conserve resources.</div>"
+    },
+    {
+      "id": "c8-geo-1-mcq-20",
+      "question": "<div style='text-align: justify;'>Which of the following is a principle of sustainable development?</div>",
+      "options": [
+        "A):   Use resources as fast as possible",
+        "B):   Respect and care for all forms of life",
+        "C):   Cut forests for more farmland",
+        "D):   Use only non-renewable resources"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Sustainable development asks us to respect and care for all forms of life.</div>"
     }
   ],
   "summary": []

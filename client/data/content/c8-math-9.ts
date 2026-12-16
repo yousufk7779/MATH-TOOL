@@ -181,7 +181,7 @@ export const c8Math9: ChapterContent = {
       "D):   4x"
     ],
     "correctAnswer": "B",
-    "explanation": "The powers of the same variable are added: 1 + 2 + 3 + 4 = 10. So the product is x¹⁰."
+    "explanation": "Add the powers of x: 1 + 2 + 3 + 4 = 10, so the product is x¹⁰."
   },
   {
     "id": "c8-m9-q10",
@@ -254,6 +254,66 @@ export const c8Math9: ChapterContent = {
     ],
     "correctAnswer": "B",
     "explanation": "51² − 49² = (51 + 49)(51 − 49) = 100 × 2 = 200."
+  },
+  {
+    "id": "c8-m9-q16",
+    "question": "Which of the following is a pair of like terms?",
+    "options": [
+      "A):   2x and 2y",
+      "B):   3x² and 3x",
+      "C):   xy and x",
+      "D):   4ab and −7ba"
+    ],
+    "correctAnswer": "D",
+    "explanation": "4ab and −7ba have the same variables with the same powers."
+  },
+  {
+    "id": "c8-m9-q17",
+    "question": "What is the product (x + 3)(x + 5)?",
+    "options": [
+      "A):   x² + 8x + 15",
+      "B):   x² + 15x + 8",
+      "C):   x² + 8x + 8",
+      "D):   x² + 15"
+    ],
+    "correctAnswer": "A",
+    "explanation": "(x + a)(x + b) = x² + (a + b)x + ab = x² + 8x + 15."
+  },
+  {
+    "id": "c8-m9-q18",
+    "question": "What is the product of 3x and (2x + 5)?",
+    "options": [
+      "A):   6x² + 15",
+      "B):   6x + 15x",
+      "C):   5x² + 15x",
+      "D):   6x² + 15x"
+    ],
+    "correctAnswer": "D",
+    "explanation": "3x × 2x = 6x² and 3x × 5 = 15x."
+  },
+  {
+    "id": "c8-m9-q19",
+    "question": "What is the sum of 3a and −5a?",
+    "options": [
+      "A):   −2a",
+      "B):   8a",
+      "C):   2a",
+      "D):   −15a²"
+    ],
+    "correctAnswer": "A",
+    "explanation": "3a + (−5a) = (3 − 5)a = −2a."
+  },
+  {
+    "id": "c8-m9-q20",
+    "question": "According to the standard identity, (a + b)² is equal to:",
+    "options": [
+      "A):   a² + b²",
+      "B):   a² + ab + b²",
+      "C):   a² − 2ab + b²",
+      "D):   a² + 2ab + b²"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Identity I: (a + b)² = a² + 2ab + b²."
   }
 ],
   summary: [

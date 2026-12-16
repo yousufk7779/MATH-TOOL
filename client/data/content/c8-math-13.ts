@@ -87,7 +87,7 @@ export const c8Math13: ChapterContent = {
         "D):   28pq"
       ],
       "correctAnswer": "B",
-      "explanation": "14pq = 2 × 7 × p × q and 28p²q² = 2 × 2 × 7 × p × p × q × q. The common factor is 2 × 7 × p × q = 14pq."
+      "explanation": "2, 7, p and q are in both terms, so the common factor is 2 × 7 × p × q = 14pq."
     },
     {
       "id": "c8-m13-mcq-2",
@@ -159,7 +159,7 @@ export const c8Math13: ChapterContent = {
         "D):   (p + 2)(p + 4)"
       ],
       "correctAnswer": "D",
-      "explanation": "2 + 4 = 6 and 2 × 4 = 8. So p² + 6p + 8 = (p + 2)(p + 4)."
+      "explanation": "2 + 4 = 6 and 2 × 4 = 8, so p² + 6p + 8 = (p + 2)(p + 4)."
     },
     {
       "id": "c8-m13-mcq-8",
@@ -171,7 +171,7 @@ export const c8Math13: ChapterContent = {
         "D):   2x"
       ],
       "correctAnswer": "A",
-      "explanation": "2x = 2 × x, 3x² = 3 × x × x and 4 = 2 × 2. Only 1 is common to all the terms."
+      "explanation": "2x = 2 × x, 3x² = 3 × x × x and 4 = 2 × 2 have only 1 in common."
     },
     {
       "id": "c8-m13-mcq-9",
@@ -183,7 +183,7 @@ export const c8Math13: ChapterContent = {
         "D):   y + 7"
       ],
       "correctAnswer": "B",
-      "explanation": "y² + 7y + 10 = (y + 2)(y + 5). Dividing by (y + 5) gives y + 2."
+      "explanation": "y² + 7y + 10 = (y + 2)(y + 5), so dividing by (y + 5) gives y + 2."
     },
     {
       "id": "c8-m13-mcq-10",
@@ -256,6 +256,66 @@ export const c8Math13: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "(3x + 2)² = (3x)² + 2 × 3x × 2 + 2² = 9x² + 12x + 4."
+    },
+    {
+      "id": "c8-m13-mcq-16",
+      "question": "Divide: 10y(6y + 21) ÷ 5(2y + 7)",
+      "options": [
+        "A):   2y",
+        "B):   3y",
+        "C):   6",
+        "D):   6y"
+      ],
+      "correctAnswer": "D",
+      "explanation": "10y × 3(2y + 7) ÷ 5(2y + 7) = 30y ÷ 5 = 6y."
+    },
+    {
+      "id": "c8-m13-mcq-17",
+      "question": "Factorise: x² − 10x + 25",
+      "options": [
+        "A):   (x − 5)²",
+        "B):   (x + 5)²",
+        "C):   (x − 5)(x + 5)",
+        "D):   (x − 25)(x − 1)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "x² − 2 × x × 5 + 5² = (x − 5)²."
+    },
+    {
+      "id": "c8-m13-mcq-18",
+      "question": "Divide: 24xy²z³ ÷ 6yz²",
+      "options": [
+        "A):   4xy²z",
+        "B):   18xyz",
+        "C):   4x²yz",
+        "D):   4xyz"
+      ],
+      "correctAnswer": "D",
+      "explanation": "24 ÷ 6 = 4, y² ÷ y = y and z³ ÷ z² = z, so the answer is 4xyz."
+    },
+    {
+      "id": "c8-m13-mcq-19",
+      "question": "Find the correct answer: 3x + 5x = ?",
+      "options": [
+        "A):   8x²",
+        "B):   15x",
+        "C):   8x",
+        "D):   15x²"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Add like terms: 3x + 5x = (3 + 5)x = 8x."
+    },
+    {
+      "id": "c8-m13-mcq-20",
+      "question": "Factorise: 5x² − 20x",
+      "options": [
+        "A):   5(x² − 20x)",
+        "B):   x(5x − 4)",
+        "C):   5x(x − 20)",
+        "D):   5x(x − 4)"
+      ],
+      "correctAnswer": "D",
+      "explanation": "5x is common to both terms, so 5x² − 20x = 5x(x − 4)."
     }
   ],
   "summary": [

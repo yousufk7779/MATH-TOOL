@@ -150,6 +150,126 @@ export const c8Sci3: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>Satpura National Park is the first Reserve Forest of India.</div>"
+    },
+    {
+      "id": "c8-sci-3-mcq-11",
+      "question": "<div style='text-align: justify;'>The variety of plants, animals and microorganisms found in an area is called:</div>",
+      "options": [
+        "A):   Biodiversity",
+        "B):   Deforestation",
+        "C):   Migration",
+        "D):   Desertification"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The variety of plants, animals and microbes in an area is called biodiversity.</div>"
+    },
+    {
+      "id": "c8-sci-3-mcq-12",
+      "question": "<div style='text-align: justify;'>The animals found in a particular area are called its:</div>",
+      "options": [
+        "A):   Flora",
+        "B):   Fossils",
+        "C):   Fauna",
+        "D):   Fungi"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The animals found in a particular area are called its fauna.</div>"
+    },
+    {
+      "id": "c8-sci-3-mcq-13",
+      "question": "<div style='text-align: justify;'>Migratory birds fly to far away places because of:</div>",
+      "options": [
+        "A):   Hunting",
+        "B):   Noise",
+        "C):   Air pollution",
+        "D):   Climatic changes"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Migratory birds fly far away every year because of climatic changes.</div>"
+    },
+    {
+      "id": "c8-sci-3-mcq-14",
+      "question": "<div style='text-align: justify;'>Animals are kept in cages or enclosures in a:</div>",
+      "options": [
+        "A):   Sanctuary",
+        "B):   National park",
+        "C):   Zoo",
+        "D):   Biosphere reserve"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>In a zoo, animals are kept in artificial habitats such as cages.</div>"
+    },
+    {
+      "id": "c8-sci-3-mcq-15",
+      "question": "<div style='text-align: justify;'>The dodo is an example of:</div>",
+      "options": [
+        "A):   Endangered species",
+        "B):   Endemic species",
+        "C):   Flora",
+        "D):   Extinct species"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The dodo no longer exists on the earth, so it is an extinct species.</div>"
+    },
+    {
+      "id": "c8-sci-3-mcq-16",
+      "question": "<div style='text-align: justify;'>Which of these is an endangered animal?</div>",
+      "options": [
+        "A):   Dodo",
+        "B):   Dinosaur",
+        "C):   Tiger",
+        "D):   Hen"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The tiger is in danger of becoming extinct, so it is endangered.</div>"
+    },
+    {
+      "id": "c8-sci-3-mcq-17",
+      "question": "<div style='text-align: justify;'>Large protected areas for the conservation of biodiversity and culture are called:</div>",
+      "options": [
+        "A):   Zoos",
+        "B):   Aviaries",
+        "C):   Botanical gardens",
+        "D):   Biosphere reserves"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Biosphere reserves conserve the biodiversity and culture of a large area.</div>"
+    },
+    {
+      "id": "c8-sci-3-mcq-18",
+      "question": "<div style='text-align: justify;'>Which national park is near Srinagar in Jammu and Kashmir?</div>",
+      "options": [
+        "A):   Dachigam National Park",
+        "B):   Kaziranga National Park",
+        "C):   Gir National Park",
+        "D):   Jim Corbett National Park"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Dachigam National Park is near Srinagar in Jammu and Kashmir.</div>"
+    },
+    {
+      "id": "c8-sci-3-mcq-19",
+      "question": "<div style='text-align: justify;'>About how many full-grown trees are needed to make one tonne of paper?</div>",
+      "options": [
+        "A):   7",
+        "B):   10",
+        "C):   17",
+        "D):   27"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>About 17 full-grown trees are cut to make one tonne of paper.</div>"
+    },
+    {
+      "id": "c8-sci-3-mcq-20",
+      "question": "<div style='text-align: justify;'>When fertile land slowly changes into a desert, it is called:</div>",
+      "options": [
+        "A):   Afforestation",
+        "B):   Migration",
+        "C):   Recycling",
+        "D):   Desertification"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>When fertile land slowly turns into a desert, it is called desertification.</div>"
     }
   ],
   "examples": [],

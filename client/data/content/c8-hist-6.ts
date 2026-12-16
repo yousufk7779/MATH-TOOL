@@ -28,7 +28,7 @@ export const c8Hist6: ChapterContent = {
         "D):   Lord Dalhousie"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Sir William Jones, a scholar and linguistic expert, founded the Asiatic Society of Bengal in 1784.</div>"
+      "explanation": "<div style='text-align: justify;'>William Jones helped set up the Asiatic Society of Bengal in 1784.</div>"
     },
     {
       "id": "c8-hist-6-mcq-2",
@@ -40,7 +40,7 @@ export const c8Hist6: ChapterContent = {
         "D):   1882"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Charles Wood, President of the Board of Control, issued the famous Educational Despatch in 1854.</div>"
+      "explanation": "<div style='text-align: justify;'>Charles Wood's Educational Despatch was sent to India in 1854.</div>"
     },
     {
       "id": "c8-hist-6-mcq-3",
@@ -52,7 +52,7 @@ export const c8Hist6: ChapterContent = {
         "D):   Charles Wood"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Thomas Macaulay expressed this extreme Anglicist view in his Minute of 1835, urging English education.</div>"
+      "explanation": "<div style='text-align: justify;'>Macaulay said this in his Minute of 1835 to argue for English education.</div>"
     },
     {
       "id": "c8-hist-6-mcq-4",
@@ -64,7 +64,7 @@ export const c8Hist6: ChapterContent = {
         "D):   In rural Bengal (100 km from Calcutta)"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Tagore established Santiniketan ('abode of peace') in rural Bengal, where children could learn in harmony with nature.</div>"
+      "explanation": "<div style='text-align: justify;'>Tagore set up Santiniketan in 1901 in rural Bengal, close to nature.</div>"
     },
     {
       "id": "c8-hist-6-mcq-5",
@@ -76,7 +76,7 @@ export const c8Hist6: ChapterContent = {
         "D):   English literature and poetry"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Calcutta Madrasa was set up in 1781 to encourage the study of Arabic, Persian, and Muslim law.</div>"
+      "explanation": "<div style='text-align: justify;'>The Calcutta Madrasa was set up in 1781 to study Arabic, Persian and Islamic law.</div>"
     },
     {
       "id": "c8-hist-6-mcq-6",
@@ -88,7 +88,7 @@ export const c8Hist6: ChapterContent = {
         "D):   Poona"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The Hindu College was established in Banaras in 1791 to encourage the study of ancient Sanskrit religious texts.</div>"
+      "explanation": "<div style='text-align: justify;'>A Hindu College was set up in Banaras in 1791 to study ancient Sanskrit texts.</div>"
     },
     {
       "id": "c8-hist-6-mcq-7",
@@ -100,7 +100,7 @@ export const c8Hist6: ChapterContent = {
         "D):   By charging high uniform tuition fees all year round"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Adam found over 100,000 pathshalas operating flexibly to suit agricultural harvest cycles with oral teaching.</div>"
+      "explanation": "<div style='text-align: justify;'>Adam found pathshalas were flexible, with oral teaching and no annual exams.</div>"
     },
     {
       "id": "c8-hist-6-mcq-8",
@@ -112,7 +112,7 @@ export const c8Hist6: ChapterContent = {
         "D):   It created a sense of inferiority and alienated educated Indians from their own people"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Gandhiji believed colonial education in English enslaved Indian minds and created an unnatural divide between elites and masses.</div>"
+      "explanation": "<div style='text-align: justify;'>Gandhiji felt English education made Indians feel inferior and cut off from people.</div>"
     },
     {
       "id": "c8-hist-6-mcq-9",
@@ -124,7 +124,7 @@ export const c8Hist6: ChapterContent = {
         "D):   Alexander Duff"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>William Carey, a Baptist missionary, set up the Serampore Mission in Danish-controlled territory in 1800.</div>"
+      "explanation": "<div style='text-align: justify;'>William Carey helped set up the Serampore Mission near Calcutta in 1800.</div>"
     },
     {
       "id": "c8-hist-6-mcq-10",
@@ -136,7 +136,127 @@ export const c8Hist6: ChapterContent = {
         "D):   1858"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Following Macaulay's Minute, the English Education Act was passed in 1835, making English the medium of higher education.</div>"
+      "explanation": "<div style='text-align: justify;'>The English Education Act of 1835 made English the medium of higher education.</div>"
+    },
+    {
+      "id": "c8-hist-6-mcq-11",
+      "question": "<div style='text-align: justify;'>What does 'vernacular' mean?</div>",
+      "options": [
+        "A):   A foreign language",
+        "B):   A classical language",
+        "C):   A local language",
+        "D):   A secret code"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Vernacular means the local language of a place.</div>"
+    },
+    {
+      "id": "c8-hist-6-mcq-12",
+      "question": "<div style='text-align: justify;'>Who was a 'munshi'?</div>",
+      "options": [
+        "A):   A village landlord",
+        "B):   A soldier",
+        "C):   A temple priest",
+        "D):   A person who could read, write and teach Persian"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A munshi could read, write and teach Persian.</div>"
+    },
+    {
+      "id": "c8-hist-6-mcq-13",
+      "question": "<div style='text-align: justify;'>Which journal did William Jones and his colleagues start?</div>",
+      "options": [
+        "A):   Asiatick Researches",
+        "B):   Young India",
+        "C):   Kesari",
+        "D):   Harijan"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Jones and his colleagues started the journal Asiatick Researches.</div>"
+    },
+    {
+      "id": "c8-hist-6-mcq-14",
+      "question": "<div style='text-align: justify;'>Which of these scholars was an Orientalist?</div>",
+      "options": [
+        "A):   Thomas Macaulay",
+        "B):   Henry Thomas Colebrooke",
+        "C):   James Mill",
+        "D):   Charles Wood"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Colebrooke, like William Jones, respected and studied India's ancient texts.</div>"
+    },
+    {
+      "id": "c8-hist-6-mcq-15",
+      "question": "<div style='text-align: justify;'>In which year were universities set up in Calcutta, Madras and Bombay?</div>",
+      "options": [
+        "A):   1781",
+        "B):   1835",
+        "C):   1857",
+        "D):   1901"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>After Wood's Despatch, universities were set up in these cities in 1857.</div>"
+    },
+    {
+      "id": "c8-hist-6-mcq-16",
+      "question": "<div style='text-align: justify;'>How was the fee decided in a traditional pathshala?</div>",
+      "options": [
+        "A):   Fixed by the government",
+        "B):   Same for every child",
+        "C):   Paid only by girls",
+        "D):   According to the income of the parents"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>In pathshalas, rich parents paid more fees and poor parents paid less.</div>"
+    },
+    {
+      "id": "c8-hist-6-mcq-17",
+      "question": "<div style='text-align: justify;'>Who taught the children in a pathshala?</div>",
+      "options": [
+        "A):   The guru",
+        "B):   The Collector",
+        "C):   The Resident",
+        "D):   A British judge"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>In a pathshala, the guru taught the children.</div>"
+    },
+    {
+      "id": "c8-hist-6-mcq-18",
+      "question": "<div style='text-align: justify;'>What does 'Santiniketan' mean?</div>",
+      "options": [
+        "A):   City of joy",
+        "B):   Abode of peace",
+        "C):   House of books",
+        "D):   Garden of flowers"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Santiniketan means 'abode of peace'.</div>"
+    },
+    {
+      "id": "c8-hist-6-mcq-19",
+      "question": "<div style='text-align: justify;'>According to Gandhiji, what should education develop?</div>",
+      "options": [
+        "A):   Only reading and writing",
+        "B):   Only English speaking",
+        "C):   The body, mind and spirit",
+        "D):   Only obedience to teachers"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Gandhiji said literacy is not the end of education; it should develop the whole child.</div>"
+    },
+    {
+      "id": "c8-hist-6-mcq-20",
+      "question": "<div style='text-align: justify;'>What did Tagore think childhood should be?</div>",
+      "options": [
+        "A):   A time of strict discipline",
+        "B):   A time of hard work in fields",
+        "C):   A time to learn only English",
+        "D):   A time of self-learning and creativity"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Tagore felt children should learn freely and creatively, without rigid discipline.</div>"
     }
   ],
   "summary": []

@@ -28,7 +28,7 @@ export const c8Geo2: ChapterContent = {
         "D):   About 71%"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Freshwater accounts for only about 2.7% of Earth's total water, with nearly 70% of it locked in glaciers and ice sheets.</div>"
+      "explanation": "<div style='text-align: justify;'>Fresh water is only about 2.7% of all water; about 70% of it is frozen as ice.</div>"
     },
     {
       "id": "c8-geo-2-mcq-2",
@@ -40,7 +40,7 @@ export const c8Geo2: ChapterContent = {
         "D):   Rock Dams"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Terrace farming builds broad flat steps on steep slopes to reduce surface water runoff and prevent soil erosion.</div>"
+      "explanation": "<div style='text-align: justify;'>Terraces are flat steps cut on steep slopes that reduce runoff and soil erosion.</div>"
     },
     {
       "id": "c8-geo-2-mcq-3",
@@ -52,7 +52,7 @@ export const c8Geo2: ChapterContent = {
         "D):   Mulching"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Shelterbelts are dense rows of trees planted along borders to slow down strong winds and protect topsoil.</div>"
+      "explanation": "<div style='text-align: justify;'>Shelterbelts are rows of trees that slow down the wind and protect the soil.</div>"
     },
     {
       "id": "c8-geo-2-mcq-4",
@@ -64,7 +64,7 @@ export const c8Geo2: ChapterContent = {
         "D):   Mulching"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Mulching helps retain soil moisture by covering bare soil with organic material like dried grass or straw.</div>"
+      "explanation": "<div style='text-align: justify;'>Mulching covers bare soil with straw or other organic matter to keep in moisture.</div>"
     },
     {
       "id": "c8-geo-2-mcq-5",
@@ -76,7 +76,7 @@ export const c8Geo2: ChapterContent = {
         "D):   Bedrock"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Humus is the rich organic component of soil formed by decaying plants and animals, providing fertility.</div>"
+      "explanation": "<div style='text-align: justify;'>Humus is organic matter formed from dead plants and animals; it makes soil fertile.</div>"
     },
     {
       "id": "c8-geo-2-mcq-6",
@@ -88,7 +88,7 @@ export const c8Geo2: ChapterContent = {
         "D):   WTO"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>CITES (Convention on International Trade in Endangered Species) bans and regulates international commercial trade in endangered species.</div>"
+      "explanation": "<div style='text-align: justify;'>CITES is an international agreement that protects endangered plants and animals.</div>"
     },
     {
       "id": "c8-geo-2-mcq-7",
@@ -100,19 +100,19 @@ export const c8Geo2: ChapterContent = {
         "D):   70%"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Ninety percent of the world's population occupies only 30% of the land area, while the remaining 70% is uninhabited or sparsely populated.</div>"
+      "explanation": "<div style='text-align: justify;'>About 90% of the world's people live on only 30% of the land area.</div>"
     },
     {
       "id": "c8-geo-2-mcq-8",
       "question": "<div style='text-align: justify;'>In dry regions with very high evaporation rates, which modern irrigation method is most effective?</div>",
       "options": [
         "A):   Canal flooding",
-        "B):   Overhead sprinklers",
+        "B):   Flood irrigation",
         "C):   Furrow flooding",
         "D):   Drip or trickle irrigation"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Drip or trickle irrigation delivers water drop-by-drop right at the roots, minimising evaporation loss in arid areas.</div>"
+      "explanation": "<div style='text-align: justify;'>Drip irrigation gives water drop by drop at the roots, so little is lost by evaporation.</div>"
     },
     {
       "id": "c8-geo-2-mcq-9",
@@ -124,7 +124,7 @@ export const c8Geo2: ChapterContent = {
         "D):   Tornado"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Landslides are defined as the rapid mass movement of rock, earth, or debris down a slope, often triggered by heavy rains.</div>"
+      "explanation": "<div style='text-align: justify;'>A landslide is the mass movement of rock, debris or earth down a slope.</div>"
     },
     {
       "id": "c8-geo-2-mcq-10",
@@ -136,7 +136,127 @@ export const c8Geo2: ChapterContent = {
         "D):   Terracing"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Rainwater harvesting is the process of collecting rainwater from rooftops to replenish depleted underground water tables.</div>"
+      "explanation": "<div style='text-align: justify;'>Rainwater harvesting collects rainwater and helps refill underground water.</div>"
+    },
+    {
+      "id": "c8-geo-2-mcq-11",
+      "question": "<div style='text-align: justify;'>Which areas have many people because they are good for agriculture?</div>",
+      "options": [
+        "A):   Steep slopes",
+        "B):   Deserts",
+        "C):   Plains and river valleys",
+        "D):   Waterlogged areas"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Plains and river valleys are good for farming, so many people live there.</div>"
+    },
+    {
+      "id": "c8-geo-2-mcq-12",
+      "question": "<div style='text-align: justify;'>How long does it take to form just one centimetre of soil?</div>",
+      "options": [
+        "A):   One day",
+        "B):   One month",
+        "C):   One year",
+        "D):   Hundreds of years"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Soil forms very slowly; one centimetre takes hundreds of years.</div>"
+    },
+    {
+      "id": "c8-geo-2-mcq-13",
+      "question": "<div style='text-align: justify;'>Which two climatic factors are important in soil formation?</div>",
+      "options": [
+        "A):   Temperature and rainfall",
+        "B):   Wind and snow",
+        "C):   Sunlight and moonlight",
+        "D):   Clouds and fog"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Temperature and rainfall affect the weathering of rocks and soil formation.</div>"
+    },
+    {
+      "id": "c8-geo-2-mcq-14",
+      "question": "<div style='text-align: justify;'>Which of the following is NOT a factor of soil formation?</div>",
+      "options": [
+        "A):   Parent rock",
+        "B):   Soil texture",
+        "C):   Time",
+        "D):   Organic matter"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Texture is a property of formed soil, not a factor that forms it.</div>"
+    },
+    {
+      "id": "c8-geo-2-mcq-15",
+      "question": "<div style='text-align: justify;'>Which of these is a cause of land degradation?</div>",
+      "options": [
+        "A):   Planting trees",
+        "B):   Rainwater harvesting",
+        "C):   Overuse of chemical fertilisers",
+        "D):   Terrace farming"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Too many chemical fertilisers harm the soil and reduce its fertility.</div>"
+    },
+    {
+      "id": "c8-geo-2-mcq-16",
+      "question": "<div style='text-align: justify;'>Growing different crops in alternate rows to protect the soil from rain wash is called:</div>",
+      "options": [
+        "A):   Mulching",
+        "B):   Shelterbelts",
+        "C):   Rock dams",
+        "D):   Intercropping"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>In intercropping, crops in alternate rows protect the soil from rain wash.</div>"
+    },
+    {
+      "id": "c8-geo-2-mcq-17",
+      "question": "<div style='text-align: justify;'>Ploughing along the contours of a hill slope to stop water flowing down is called:</div>",
+      "options": [
+        "A):   Mulching",
+        "B):   Intercropping",
+        "C):   Contour ploughing",
+        "D):   Terrace farming"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Contour ploughing forms a natural barrier that stops water flowing down the slope.</div>"
+    },
+    {
+      "id": "c8-geo-2-mcq-18",
+      "question": "<div style='text-align: justify;'>Rocks piled up to slow down the flow of water and prevent gullies are called:</div>",
+      "options": [
+        "A):   Shelterbelts",
+        "B):   Terraces",
+        "C):   Contour barriers",
+        "D):   Rock dams"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Rock dams slow the flow of water, which prevents gullies and soil loss.</div>"
+    },
+    {
+      "id": "c8-geo-2-mcq-19",
+      "question": "<div style='text-align: justify;'>Where is most of the earth's fresh water frozen as ice sheets?</div>",
+      "options": [
+        "A):   Antarctica and Greenland",
+        "B):   The Sahara Desert",
+        "C):   The Ganga Plains",
+        "D):   The Thar Desert"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Most fresh water is frozen as ice sheets in Antarctica, Greenland and mountains.</div>"
+    },
+    {
+      "id": "c8-geo-2-mcq-20",
+      "question": "<div style='text-align: justify;'>Which programme encourages people to plant trees?</div>",
+      "options": [
+        "A):   Census",
+        "B):   Vanamahotsava",
+        "C):   Rainwater harvesting",
+        "D):   Mulching"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Vanamahotsava is a programme that encourages the planting of trees.</div>"
     }
   ],
   "summary": []

@@ -142,15 +142,135 @@ export const c8Sci12: ChapterContent = {
     },
     {
       "id": "c8-sci-12-mcq-10",
-      "question": "<div style='text-align: justify;'>Which of the following produces heat?</div>",
+      "question": "<div style='text-align: justify;'>When we rub our palms together, they become warm because:</div>",
       "options": [
-        "A):   Static friction",
-        "B):   Friction in general",
-        "C):   Lubrication",
-        "D):   Polishing"
+        "A):   Light falls on them",
+        "B):   Friction produces heat",
+        "C):   Lubrication takes place",
+        "D):   Air cools them"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>When surfaces rub against each other, friction produces heat.</div>"
+      "explanation": "<div style='text-align: justify;'>Friction between the rubbing palms produces heat.</div>"
+    },
+    {
+      "id": "c8-sci-12-mcq-11",
+      "question": "<div style='text-align: justify;'>Friction between two surfaces depends on:</div>",
+      "options": [
+        "A):   The nature of the surfaces",
+        "B):   The colour of the object",
+        "C):   The time of the day",
+        "D):   The smell of the surfaces"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Rough surfaces have more friction than smooth surfaces.</div>"
+    },
+    {
+      "id": "c8-sci-12-mcq-12",
+      "question": "<div style='text-align: justify;'>Worn-out tyres are discarded because they:</div>",
+      "options": [
+        "A):   Grip the road less",
+        "B):   Become heavier",
+        "C):   Change colour",
+        "D):   Make no noise"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Worn tyres lose their grooves, so they have less friction and are unsafe.</div>"
+    },
+    {
+      "id": "c8-sci-12-mcq-13",
+      "question": "<div style='text-align: justify;'>Carom coins move faster when the board is dusted with:</div>",
+      "options": [
+        "A):   Sand",
+        "B):   Water",
+        "C):   Glue",
+        "D):   Talcum powder"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Talcum powder makes the board smooth and reduces friction.</div>"
+    },
+    {
+      "id": "c8-sci-12-mcq-14",
+      "question": "<div style='text-align: justify;'>A sewing machine is oiled often to:</div>",
+      "options": [
+        "A):   Make it heavier",
+        "B):   Increase friction",
+        "C):   Change its colour",
+        "D):   Reduce friction between its parts"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Oil is a lubricant; it reduces friction between the moving parts.</div>"
+    },
+    {
+      "id": "c8-sci-12-mcq-15",
+      "question": "<div style='text-align: justify;'>Meteors burn up on entering the earth's atmosphere because of:</div>",
+      "options": [
+        "A):   Friction with air",
+        "B):   Cold air",
+        "C):   Magnetic force",
+        "D):   Rain"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>High friction with air produces intense heat, so meteors burn up.</div>"
+    },
+    {
+      "id": "c8-sci-12-mcq-16",
+      "question": "<div style='text-align: justify;'>Painters use sandpaper to polish doors because sandpaper:</div>",
+      "options": [
+        "A):   Is smooth",
+        "B):   Is wet",
+        "C):   Is rough and increases friction",
+        "D):   Is shiny"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Sandpaper is rough, so it increases friction and rubs off old paint.</div>"
+    },
+    {
+      "id": "c8-sci-12-mcq-17",
+      "question": "<div style='text-align: justify;'>It is easier to tie a knot with a cotton string than with a silk string because cotton string:</div>",
+      "options": [
+        "A):   Has more friction",
+        "B):   Is longer",
+        "C):   Is thinner",
+        "D):   Is lighter"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Cotton string is rougher, so its higher friction stops the knot slipping.</div>"
+    },
+    {
+      "id": "c8-sci-12-mcq-18",
+      "question": "<div style='text-align: justify;'>The friction offered by wheels is called:</div>",
+      "options": [
+        "A):   Rolling friction",
+        "B):   Sliding friction",
+        "C):   Static friction",
+        "D):   Fluid friction"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Wheels roll over a surface, so they offer rolling friction.</div>"
+    },
+    {
+      "id": "c8-sci-12-mcq-19",
+      "question": "<div style='text-align: justify;'>The surface of a conveyor belt is made rough to:</div>",
+      "options": [
+        "A):   Reduce friction",
+        "B):   Make it look good",
+        "C):   Make it lighter",
+        "D):   Increase friction"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A rough surface increases friction, so objects on it do not slip.</div>"
+    },
+    {
+      "id": "c8-sci-12-mcq-20",
+      "question": "<div style='text-align: justify;'>Which of the following is a harm of friction?</div>",
+      "options": [
+        "A):   It helps us to walk",
+        "B):   It helps us to write",
+        "C):   It helps a car to stop",
+        "D):   It causes wear and tear"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Friction wears out things like shoe soles, tyres and machine parts.</div>"
     }
   ],
   "examples": [],

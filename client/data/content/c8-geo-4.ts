@@ -28,7 +28,7 @@ export const c8Geo4: ChapterContent = {
         "D):   Information Technology"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Iron and steel is the feeder industry that provides machines, tools, and basic metal for all other industries.</div>"
+      "explanation": "<div style='text-align: justify;'>Iron and steel is a feeder industry whose products are used by other industries.</div>"
     },
     {
       "id": "c8-geo-4-mcq-2",
@@ -40,7 +40,7 @@ export const c8Geo4: ChapterContent = {
         "D):   In 1870 at Surat"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The first textile mill in India was established at Fort Gloster near Kolkata in 1818. It closed down after some time.</div>"
+      "explanation": "<div style='text-align: justify;'>India's first textile mill was set up at Fort Gloster near Kolkata in 1818.</div>"
     },
     {
       "id": "c8-geo-4-mcq-3",
@@ -52,7 +52,7 @@ export const c8Geo4: ChapterContent = {
         "D):   Kanpur"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Ahmedabad in Gujarat is known as the 'Manchester of India' due to its proximity to cotton-growing regions and humid climate.</div>"
+      "explanation": "<div style='text-align: justify;'>Ahmedabad, near cotton-growing areas, is called the 'Manchester of India'.</div>"
     },
     {
       "id": "c8-geo-4-mcq-4",
@@ -64,7 +64,7 @@ export const c8Geo4: ChapterContent = {
         "D):   Bengaluru"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Bengaluru is celebrated as the Silicon Plateau / IT hub of India with the largest presence of software companies.</div>"
+      "explanation": "<div style='text-align: justify;'>Bengaluru on the Deccan Plateau is the IT hub of India, called the Silicon Plateau.</div>"
     },
     {
       "id": "c8-geo-4-mcq-5",
@@ -76,7 +76,7 @@ export const c8Geo4: ChapterContent = {
         "D):   Joint Sector"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Co-operative sector enterprises (like Anand Milk Union Limited - AMUL) are owned and run collectively by producers and workers.</div>"
+      "explanation": "<div style='text-align: justify;'>Co-operative industries like AMUL are owned and run by producers, workers or both.</div>"
     },
     {
       "id": "c8-geo-4-mcq-6",
@@ -88,7 +88,7 @@ export const c8Geo4: ChapterContent = {
         "D):   Co-operative Sector"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Joint sector industries (such as Maruti Udyog Limited) are owned and operated jointly by the state and private agencies.</div>"
+      "explanation": "<div style='text-align: justify;'>Joint sector industries, like Maruti Udyog, are owned by the state and individuals.</div>"
     },
     {
       "id": "c8-geo-4-mcq-7",
@@ -100,7 +100,7 @@ export const c8Geo4: ChapterContent = {
         "D):   Cleveland"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Pittsburgh is an important steel city of the USA, endowed with local coal mines and proximity to the Great Lakes water route.</div>"
+      "explanation": "<div style='text-align: justify;'>Pittsburgh is an important steel city of the USA.</div>"
     },
     {
       "id": "c8-geo-4-mcq-8",
@@ -112,7 +112,7 @@ export const c8Geo4: ChapterContent = {
         "D):   Osaka"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Osaka is an important textile centre of Japan, famously referred to as the 'Manchester of Japan'.</div>"
+      "explanation": "<div style='text-align: justify;'>Osaka is an important textile centre, called the 'Manchester of Japan'.</div>"
     },
     {
       "id": "c8-geo-4-mcq-9",
@@ -124,7 +124,7 @@ export const c8Geo4: ChapterContent = {
         "D):   Dhanbad"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>TISCO was started in 1907 at Sakchi, near the confluence of the rivers Subarnarekha and Kharkai, later renamed Jamshedpur.</div>"
+      "explanation": "<div style='text-align: justify;'>TISCO was started at Sakchi in 1907; the place was later renamed Jamshedpur.</div>"
     },
     {
       "id": "c8-geo-4-mcq-10",
@@ -136,7 +136,127 @@ export const c8Geo4: ChapterContent = {
         "D):   Washington"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Silicon Valley is part of the Santa Clara Valley, located south of San Francisco Bay in Northern California, USA.</div>"
+      "explanation": "<div style='text-align: justify;'>Silicon Valley is part of the Santa Clara Valley in California, USA.</div>"
+    },
+    {
+      "id": "c8-geo-4-mcq-11",
+      "question": "<div style='text-align: justify;'>Changing pulp into paper and paper into a notebook is an example of:</div>",
+      "options": [
+        "A):   Primary activity",
+        "B):   Tertiary activity",
+        "C):   Secondary activity",
+        "D):   Gathering"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Manufacturing raw materials into more useful goods is a secondary activity.</div>"
+    },
+    {
+      "id": "c8-geo-4-mcq-12",
+      "question": "<div style='text-align: justify;'>Which of the following is an agro-based industry?</div>",
+      "options": [
+        "A):   Iron and steel",
+        "B):   Cement",
+        "C):   Fish oil",
+        "D):   Cotton textile"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Cotton textile uses a plant product, so it is an agro-based industry.</div>"
+    },
+    {
+      "id": "c8-geo-4-mcq-13",
+      "question": "<div style='text-align: justify;'>Iron and steel, and cement are examples of which industries?</div>",
+      "options": [
+        "A):   Mineral-based",
+        "B):   Agro-based",
+        "C):   Marine-based",
+        "D):   Forest-based"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Iron and steel, and cement use mineral ores, so they are mineral-based.</div>"
+    },
+    {
+      "id": "c8-geo-4-mcq-14",
+      "question": "<div style='text-align: justify;'>Industries that use products of the sea, like fish oil, are called:</div>",
+      "options": [
+        "A):   Agro-based",
+        "B):   Marine-based",
+        "C):   Forest-based",
+        "D):   Mineral-based"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Marine-based industries use sea products such as fish oil.</div>"
+    },
+    {
+      "id": "c8-geo-4-mcq-15",
+      "question": "<div style='text-align: justify;'>Paper and timber industries are examples of:</div>",
+      "options": [
+        "A):   Marine-based industries",
+        "B):   Mineral-based industries",
+        "C):   Forest-based industries",
+        "D):   Co-operative industries"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Paper and timber come from forests, so these are forest-based industries.</div>"
+    },
+    {
+      "id": "c8-geo-4-mcq-16",
+      "question": "<div style='text-align: justify;'>Pottery and basket weaving, in which artisans make goods by hand, are:</div>",
+      "options": [
+        "A):   Large-scale industries",
+        "B):   Joint sector industries",
+        "C):   Marine-based industries",
+        "D):   Cottage industries"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Cottage industries are small units where artisans make products by hand.</div>"
+    },
+    {
+      "id": "c8-geo-4-mcq-17",
+      "question": "<div style='text-align: justify;'>Industries owned and run by the government, like SAIL, belong to the:</div>",
+      "options": [
+        "A):   Private sector",
+        "B):   Co-operative sector",
+        "C):   Public sector",
+        "D):   Joint sector"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Public sector industries like SAIL and HAL are owned by the government.</div>"
+    },
+    {
+      "id": "c8-geo-4-mcq-18",
+      "question": "<div style='text-align: justify;'>Industries owned by individuals or a group of individuals belong to the:</div>",
+      "options": [
+        "A):   Public sector",
+        "B):   Joint sector",
+        "C):   Co-operative sector",
+        "D):   Private sector"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Private sector industries are owned and run by individuals or groups.</div>"
+    },
+    {
+      "id": "c8-geo-4-mcq-19",
+      "question": "<div style='text-align: justify;'>Industries that use large capital and heavy machines and produce goods in large amounts are:</div>",
+      "options": [
+        "A):   Large-scale industries",
+        "B):   Small-scale industries",
+        "C):   Cottage industries",
+        "D):   Household industries"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Large-scale industries use large capital and heavy machines to make many goods.</div>"
+    },
+    {
+      "id": "c8-geo-4-mcq-20",
+      "question": "<div style='text-align: justify;'>Which type of climate helped the cotton textile industry to grow in Mumbai?</div>",
+      "options": [
+        "A):   Cold and dry climate",
+        "B):   Warm and moist climate",
+        "C):   Very hot and dry climate",
+        "D):   Cold and snowy climate"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A warm, moist climate stops cotton thread from breaking.</div>"
     }
   ],
   "summary": []

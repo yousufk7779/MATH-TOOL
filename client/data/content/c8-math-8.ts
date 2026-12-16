@@ -91,7 +91,7 @@ export const c8Math8: ChapterContent = {
       "D):   1 : 2000"
     ],
     "correctAnswer": "D",
-    "explanation": "10 km = 10000 m. So the ratio is 5/10000 = 1/2000 = 1 : 2000."
+    "explanation": "10 km = 10000 m, so the ratio is 5 : 10000 = 1 : 2000."
   },
   {
     "id": "c8-m8-q2",
@@ -115,7 +115,7 @@ export const c8Math8: ChapterContent = {
       "D):   14"
     ],
     "correctAnswer": "A",
-    "explanation": "Not good = 100% − 72% = 28%. So 28% of 25 = (28/100) × 25 = 7."
+    "explanation": "28% are not good, and 28% of 25 = (28/100) × 25 = 7."
   },
   {
     "id": "c8-m8-q4",
@@ -139,7 +139,7 @@ export const c8Math8: ChapterContent = {
       "D):   ₹ 1,50,000"
     ],
     "correctAnswer": "A",
-    "explanation": "110% of the original salary = ₹ 1,54,000. So the original salary = (154000 × 100)/110 = ₹ 1,40,000."
+    "explanation": "110% of the original salary = ₹ 1,54,000, so original = 154000 × 100/110."
   },
   {
     "id": "c8-m8-q6",
@@ -151,7 +151,7 @@ export const c8Math8: ChapterContent = {
       "D):   20%"
     ],
     "correctAnswer": "C",
-    "explanation": "Discount = 840 − 714 = ₹ 126. Discount % = (126/840) × 100% = 15%."
+    "explanation": "Discount = 840 − 714 = ₹ 126, and (126/840) × 100% = 15%."
   },
   {
     "id": "c8-m8-q7",
@@ -163,7 +163,7 @@ export const c8Math8: ChapterContent = {
       "D):   ₹ 30.00"
     ],
     "correctAnswer": "B",
-    "explanation": "C.P. of one article = 2400/80 = ₹ 30. Profit = 16% of 30 = ₹ 4.80. S.P. = 30 + 4.80 = ₹ 34.80."
+    "explanation": "C.P. of one article = ₹ 30, so S.P. = 30 + 16% of 30 = ₹ 34.80."
   },
   {
     "id": "c8-m8-q8",
@@ -187,7 +187,7 @@ export const c8Math8: ChapterContent = {
       "D):   R/2, n"
     ],
     "correctAnswer": "B",
-    "explanation": "When interest is compounded half-yearly, the rate becomes half (R/2) and the number of periods becomes double (2n)."
+    "explanation": "Half-yearly, the rate is halved (R/2) and the number of periods doubles (2n)."
   },
   {
     "id": "c8-m8-q10",
@@ -199,7 +199,7 @@ export const c8Math8: ChapterContent = {
       "D):   ₹ 840"
     ],
     "correctAnswer": "B",
-    "explanation": "R = 4% and n = 2. A = 10000 × (26/25)² = ₹ 10,816. C.I. = 10816 − 10000 = ₹ 816."
+    "explanation": "Half-yearly, A = 10000 × (1 + 4/100)² = ₹ 10,816, so C.I. = ₹ 816."
   },
   {
     "id": "c8-m8-q11",
@@ -211,7 +211,7 @@ export const c8Math8: ChapterContent = {
       "D):   ₹ 2,200"
     ],
     "correctAnswer": "C",
-    "explanation": "80% of the M.P. = ₹ 1,600. So the M.P. = (1600 × 100)/80 = ₹ 2,000."
+    "explanation": "80% of the M.P. = ₹ 1,600, so M.P. = (1600 × 100)/80 = ₹ 2,000."
   },
   {
     "id": "c8-m8-q12",
@@ -223,7 +223,7 @@ export const c8Math8: ChapterContent = {
       "D):   ₹ 5,200"
     ],
     "correctAnswer": "B",
-    "explanation": "108% of the price = ₹ 5,400. So the price = (5400 × 100)/108 = ₹ 5,000."
+    "explanation": "108% of the price = ₹ 5,400, so the price = (5400 × 100)/108 = ₹ 5,000."
   },
   {
     "id": "c8-m8-q13",
@@ -235,7 +235,7 @@ export const c8Math8: ChapterContent = {
       "D):   ₹ 38,000"
     ],
     "correctAnswer": "A",
-    "explanation": "Depreciation = 8% of 42000 = ₹ 3,360. Value = 42000 − 3360 = ₹ 38,640."
+    "explanation": "Depreciation = 8% of 42000 = ₹ 3,360, so the value = ₹ 38,640."
   },
   {
     "id": "c8-m8-q14",
@@ -247,7 +247,7 @@ export const c8Math8: ChapterContent = {
       "D):   ₹ 260"
     ],
     "correctAnswer": "B",
-    "explanation": "Amount (annually) = ₹ 92,400 and amount (half-yearly) = ₹ 92,610. The difference is ₹ 210."
+    "explanation": "Annually the amount is ₹ 92,400 and half-yearly ₹ 92,610, a difference of ₹ 210."
   },
   {
     "id": "c8-m8-q15",
@@ -260,6 +260,66 @@ export const c8Math8: ChapterContent = {
     ],
     "correctAnswer": "B",
     "explanation": "The value becomes less every year, so the minus sign is used: P(1 − R/100)ⁿ."
+  },
+  {
+    "id": "c8-m8-q16",
+    "question": "What is 20% of 250?",
+    "options": [
+      "A):   25",
+      "B):   40",
+      "C):   50",
+      "D):   60"
+    ],
+    "correctAnswer": "C",
+    "explanation": "20/100 × 250 = 50."
+  },
+  {
+    "id": "c8-m8-q17",
+    "question": "An article bought for ₹ 500 is sold for ₹ 450. What is the loss percentage?",
+    "options": [
+      "A):   5%",
+      "B):   50%",
+      "C):   9%",
+      "D):   10%"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Loss = ₹ 50, so loss % = 50/500 × 100 = 10%."
+  },
+  {
+    "id": "c8-m8-q18",
+    "question": "What is the simple interest on ₹ 1,000 at 5% per annum for 2 years?",
+    "options": [
+      "A):   ₹ 50",
+      "B):   ₹ 105",
+      "C):   ₹ 1,100",
+      "D):   ₹ 100"
+    ],
+    "correctAnswer": "D",
+    "explanation": "S.I. = (1000 × 5 × 2)/100 = ₹ 100."
+  },
+  {
+    "id": "c8-m8-q19",
+    "question": "What is the amount on ₹ 1,000 at 10% per annum for 2 years, compounded annually?",
+    "options": [
+      "A):   ₹ 1,200",
+      "B):   ₹ 1,100",
+      "C):   ₹ 1,210",
+      "D):   ₹ 1,221"
+    ],
+    "correctAnswer": "C",
+    "explanation": "A = 1000 × (1 + 10/100)² = 1000 × 1.21 = ₹ 1,210."
+  },
+  {
+    "id": "c8-m8-q20",
+    "question": "A discount is always calculated on the:",
+    "options": [
+      "A):   Cost price",
+      "B):   Selling price",
+      "C):   Profit",
+      "D):   Marked price"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Discount is a reduction given on the marked price."
   }
 ],
   summary: [

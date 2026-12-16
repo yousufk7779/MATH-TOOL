@@ -28,7 +28,7 @@ export const c8Hist5: ChapterContent = {
         "D):   Bakht Khan"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Mangal Pandey led the protest against greased cartridges at Barrackpore on 29 March 1857 and was hanged.</div>"
+      "explanation": "<div style='text-align: justify;'>Mangal Pandey attacked his officers at Barrackpore on 29 March 1857 and was hanged.</div>"
     },
     {
       "id": "c8-hist-5-mcq-2",
@@ -40,7 +40,7 @@ export const c8Hist5: ChapterContent = {
         "D):   Shah Alam II"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The sepoys reached the Red Fort in Delhi and proclaimed the aged Mughal Emperor, Bahadur Shah Zafar, as their leader.</div>"
+      "explanation": "<div style='text-align: justify;'>The sepoys reached the Red Fort and made Bahadur Shah Zafar their leader.</div>"
     },
     {
       "id": "c8-hist-5-mcq-3",
@@ -52,7 +52,7 @@ export const c8Hist5: ChapterContent = {
         "D):   Jhansi"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>On 10 May 1857, sepoys at Meerut broke open the jail, released imprisoned soldiers, and marched towards Delhi.</div>"
+      "explanation": "<div style='text-align: justify;'>On 10 May 1857, sepoys at Meerut freed their comrades and marched to Delhi.</div>"
     },
     {
       "id": "c8-hist-5-mcq-4",
@@ -64,7 +64,7 @@ export const c8Hist5: ChapterContent = {
         "D):   The British Crown assumed direct governance of India"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>The 1858 Act abolished the East India Company's rule and transferred all governing powers directly to Queen Victoria.</div>"
+      "explanation": "<div style='text-align: justify;'>The Act of 1858 ended Company rule and the British Crown took direct control.</div>"
     },
     {
       "id": "c8-hist-5-mcq-5",
@@ -76,7 +76,7 @@ export const c8Hist5: ChapterContent = {
         "D):   Ahmadullah Shah"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Nana Saheb, the adopted son of the late Peshwa Baji Rao II, led the revolt in Kanpur and expelled British garrisons.</div>"
+      "explanation": "<div style='text-align: justify;'>Nana Saheb, adopted son of Peshwa Baji Rao II, led the revolt in Kanpur.</div>"
     },
     {
       "id": "c8-hist-5-mcq-6",
@@ -88,7 +88,7 @@ export const c8Hist5: ChapterContent = {
         "D):   Sirajuddaulah"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Tatya Tope, the brilliant general of Nana Saheb, joined forces with Rani Lakshmibai of Jhansi to battle the British.</div>"
+      "explanation": "<div style='text-align: justify;'>Tatya Tope, Nana Saheb's general, joined Rani Lakshmibai to fight the British.</div>"
     },
     {
       "id": "c8-hist-5-mcq-7",
@@ -100,7 +100,7 @@ export const c8Hist5: ChapterContent = {
         "D):   Bakht Khan"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Kunwar Singh, an aged zamindar from Jagdishpur in Bihar, joined the rebel sepoys and battled the British for months.</div>"
+      "explanation": "<div style='text-align: justify;'>Kunwar Singh, an old zamindar of Jagdishpur in Bihar, joined the rebel sepoys.</div>"
     },
     {
       "id": "c8-hist-5-mcq-8",
@@ -112,7 +112,7 @@ export const c8Hist5: ChapterContent = {
         "D):   Lucknow (Awadh)"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Begum Hazrat Mahal of Awadh took an active part in leading the uprising against the British in Lucknow.</div>"
+      "explanation": "<div style='text-align: justify;'>Begum Hazrat Mahal took an active part in organising the uprising in Lucknow.</div>"
     },
     {
       "id": "c8-hist-5-mcq-9",
@@ -124,7 +124,7 @@ export const c8Hist5: ChapterContent = {
         "D):   Mandatory study of the English language"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The new Enfield rifle cartridges had to be bitten before loading and were suspected of being greased with cow and pig fat.</div>"
+      "explanation": "<div style='text-align: justify;'>The new Enfield rifle cartridges were believed to be greased with cow and pig fat.</div>"
     },
     {
       "id": "c8-hist-5-mcq-10",
@@ -136,7 +136,127 @@ export const c8Hist5: ChapterContent = {
         "D):   Colombo"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Bahadur Shah Zafar and Begum Zinat Mahal were sent to prison in Rangoon in 1858, where the Emperor died in 1862.</div>"
+      "explanation": "<div style='text-align: justify;'>Zafar was sent to prison in Rangoon in 1858 and died there in 1862.</div>"
+    },
+    {
+      "id": "c8-hist-5-mcq-11",
+      "question": "<div style='text-align: justify;'>Under which policy did the British refuse to accept Rani Lakshmibai's adopted son as heir?</div>",
+      "options": [
+        "A):   Subsidiary Alliance",
+        "B):   Permanent Settlement",
+        "C):   Doctrine of Lapse",
+        "D):   Ryotwari system"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Under the Doctrine of Lapse, an adopted son could not inherit the kingdom.</div>"
+    },
+    {
+      "id": "c8-hist-5-mcq-12",
+      "question": "<div style='text-align: justify;'>In which year was Awadh annexed by the British?</div>",
+      "options": [
+        "A):   1801",
+        "B):   1764",
+        "C):   1857",
+        "D):   1856"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Awadh was annexed in 1856.</div>"
+    },
+    {
+      "id": "c8-hist-5-mcq-13",
+      "question": "<div style='text-align: justify;'>Which new rifle came with the greased cartridges?</div>",
+      "options": [
+        "A):   Enfield rifle",
+        "B):   Matchlock",
+        "C):   Cannon",
+        "D):   Machine gun"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The sepoys were given the new Enfield rifle with greased cartridges.</div>"
+    },
+    {
+      "id": "c8-hist-5-mcq-14",
+      "question": "<div style='text-align: justify;'>After 1858, what title was given to the Governor-General of India?</div>",
+      "options": [
+        "A):   Resident",
+        "B):   Viceroy",
+        "C):   Collector",
+        "D):   Peshwa"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Governor-General became the Viceroy, the representative of the Crown.</div>"
+    },
+    {
+      "id": "c8-hist-5-mcq-15",
+      "question": "<div style='text-align: justify;'>Which British minister was made responsible for India by the Act of 1858?</div>",
+      "options": [
+        "A):   Governor of Bombay",
+        "B):   Resident of Awadh",
+        "C):   Secretary of State for India",
+        "D):   Collector of Delhi"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A member of the British Cabinet became the Secretary of State for India.</div>"
+    },
+    {
+      "id": "c8-hist-5-mcq-16",
+      "question": "<div style='text-align: justify;'>What did the law of 1850 allow an Indian who became a Christian to do?</div>",
+      "options": [
+        "A):   Join the army as an officer",
+        "B):   Stop paying taxes",
+        "C):   Become a zamindar",
+        "D):   Inherit the property of his ancestors"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The 1850 law let a convert to Christianity inherit ancestral property.</div>"
+    },
+    {
+      "id": "c8-hist-5-mcq-17",
+      "question": "<div style='text-align: justify;'>When did the British recapture Delhi from the rebels?</div>",
+      "options": [
+        "A):   September 1857",
+        "B):   May 1857",
+        "C):   June 1858",
+        "D):   March 1859"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The British recaptured Delhi in September 1857.</div>"
+    },
+    {
+      "id": "c8-hist-5-mcq-18",
+      "question": "<div style='text-align: justify;'>After 1857, from which groups did the British recruit more soldiers?</div>",
+      "options": [
+        "A):   Sepoys of Awadh and Bihar",
+        "B):   Gurkhas, Sikhs and Pathans",
+        "C):   Santhals and Mundas",
+        "D):   Marathas of Satara"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>After 1857, more soldiers were recruited from Gurkhas, Sikhs and Pathans.</div>"
+    },
+    {
+      "id": "c8-hist-5-mcq-19",
+      "question": "<div style='text-align: justify;'>After 1857, what were Indian rulers assured by the British?</div>",
+      "options": [
+        "A):   They could keep large armies",
+        "B):   They would rule Delhi",
+        "C):   Their territory would never be annexed",
+        "D):   They need not pay any tribute"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Rulers were told their territory would not be annexed and could pass to heirs.</div>"
+    },
+    {
+      "id": "c8-hist-5-mcq-20",
+      "question": "<div style='text-align: justify;'>What is the Revolt of 1857 also called?</div>",
+      "options": [
+        "A):   The Blue Rebellion",
+        "B):   The Ulgulan",
+        "C):   The Quit India Movement",
+        "D):   India's First War of Independence"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Revolt of 1857 is also called India's First War of Independence.</div>"
     }
   ],
   "summary": []

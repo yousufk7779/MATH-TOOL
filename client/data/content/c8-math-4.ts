@@ -56,7 +56,7 @@ export const c8Math4: ChapterContent = {
       "D):   6"
     ],
     "correctAnswer": "C",
-    "explanation": "Five independent measurements (sides, angles or diagonals) are needed to construct a unique quadrilateral."
+    "explanation": "Five independent measurements are needed to construct a unique quadrilateral."
   },
   {
     "id": "c8-m4-q2",
@@ -68,7 +68,7 @@ export const c8Math4: ChapterContent = {
       "D):   Yes, if opposite sides are equal"
     ],
     "correctAnswer": "B",
-    "explanation": "Four sides do not fix the shape, because the angles can change. A fifth measurement, such as a diagonal or an angle, is needed."
+    "explanation": "Four sides do not fix the angles, so a diagonal or an angle is also needed."
   },
   {
     "id": "c8-m4-q3",
@@ -80,7 +80,7 @@ export const c8Math4: ChapterContent = {
       "D):   5"
     ],
     "correctAnswer": "B",
-    "explanation": "Opposite sides of a parallelogram are equal. So two adjacent sides and one diagonal (or the included angle) are enough, which is 3 measurements."
+    "explanation": "Two adjacent sides and one diagonal (or the included angle) are enough."
   },
   {
     "id": "c8-m4-q4",
@@ -92,7 +92,7 @@ export const c8Math4: ChapterContent = {
       "D):   4"
     ],
     "correctAnswer": "A",
-    "explanation": "All sides of a square are equal and all angles are 90°. So one side or one diagonal is enough."
+    "explanation": "All sides of a square are equal and all angles are 90°, so one side is enough."
   },
   {
     "id": "c8-m4-q5",
@@ -104,7 +104,7 @@ export const c8Math4: ChapterContent = {
       "D):   3 angles"
     ],
     "correctAnswer": "B",
-    "explanation": "All sides of a rhombus are equal. So one side and one diagonal (or both diagonals) are enough."
+    "explanation": "All sides of a rhombus are equal, so one side and one diagonal are enough."
   },
   {
     "id": "c8-m4-q6",
@@ -116,7 +116,7 @@ export const c8Math4: ChapterContent = {
       "D):   Cannot be determined"
     ],
     "correctAnswer": "B",
-    "explanation": "The sum of two sides of a triangle must be greater than the third side. Here AB + BC = 4 + 5 = 9 cm, which is less than 10 cm."
+    "explanation": "AB + BC = 9 cm is less than AC = 10 cm, so the triangle cannot be made."
   },
   {
     "id": "c8-m4-q7",
@@ -128,7 +128,7 @@ export const c8Math4: ChapterContent = {
       "D):   Four squares"
     ],
     "correctAnswer": "A",
-    "explanation": "A diagonal divides a quadrilateral into two triangles. Each can be constructed by SSS."
+    "explanation": "A diagonal splits the quadrilateral into two triangles, each made by SSS."
   },
   {
     "id": "c8-m4-q8",
@@ -140,7 +140,7 @@ export const c8Math4: ChapterContent = {
       "D):   3 angles"
     ],
     "correctAnswer": "B",
-    "explanation": "All angles of a rectangle are 90° and opposite sides are equal. So the length and breadth are enough."
+    "explanation": "Opposite sides are equal and all angles are 90°, so length and breadth suffice."
   },
   {
     "id": "c8-m4-q9",
@@ -176,7 +176,7 @@ export const c8Math4: ChapterContent = {
       "D):   Diagonals are tangent to sides"
     ],
     "correctAnswer": "C",
-    "explanation": "The diagonals of a rhombus bisect each other at 90°. So we draw one diagonal and its perpendicular bisector."
+    "explanation": "The diagonals of a rhombus bisect each other at right angles."
   },
   {
     "id": "c8-m4-q12",
@@ -194,13 +194,13 @@ export const c8Math4: ChapterContent = {
     "id": "c8-m4-q13",
     "question": "Quadrilateral MORE has OR = 6 cm, RE = 4.5 cm, EO = 7.5 cm, ME = OR and MO = RE. What type of quadrilateral is it?",
     "options": [
-      "A):   Trapezium",
+      "A):   Rhombus",
       "B):   Kite",
       "C):   Parallelogram",
       "D):   Square"
     ],
     "correctAnswer": "C",
-    "explanation": "Both pairs of opposite sides are equal (ME = OR = 6 cm and MO = RE = 4.5 cm), so MORE is a parallelogram."
+    "explanation": "Both pairs of opposite sides are equal, so MORE is a parallelogram."
   },
   {
     "id": "c8-m4-q14",
@@ -224,7 +224,67 @@ export const c8Math4: ChapterContent = {
       "D):   Draw the angle bisector"
     ],
     "correctAnswer": "B",
-    "explanation": "The two given angles are made at the ends of the side that lies between them, so this side is drawn first."
+    "explanation": "The two given angles are made at the ends of this side, so it is drawn first."
+  },
+  {
+    "id": "c8-m4-q16",
+    "question": "Which instrument is used to draw arcs and circles in a construction?",
+    "options": [
+      "A):   Protractor",
+      "B):   Ruler",
+      "C):   Set square",
+      "D):   Compasses"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Compasses are used to draw arcs and circles."
+  },
+  {
+    "id": "c8-m4-q17",
+    "question": "What is the angle between the two diagonals of a square?",
+    "options": [
+      "A):   45°",
+      "B):   60°",
+      "C):   180°",
+      "D):   90°"
+    ],
+    "correctAnswer": "D",
+    "explanation": "The diagonals of a square are perpendicular bisectors of each other."
+  },
+  {
+    "id": "c8-m4-q18",
+    "question": "Each angle of a rectangle measures:",
+    "options": [
+      "A):   90°",
+      "B):   60°",
+      "C):   45°",
+      "D):   180°"
+    ],
+    "correctAnswer": "A",
+    "explanation": "All four angles of a rectangle are right angles (90°)."
+  },
+  {
+    "id": "c8-m4-q19",
+    "question": "How many diagonals does a quadrilateral have?",
+    "options": [
+      "A):   4",
+      "B):   1",
+      "C):   3",
+      "D):   2"
+    ],
+    "correctAnswer": "D",
+    "explanation": "A quadrilateral has 2 diagonals, each joining a pair of opposite vertices."
+  },
+  {
+    "id": "c8-m4-q20",
+    "question": "In parallelogram ABCD, AB = 6 cm. What is the length of CD?",
+    "options": [
+      "A):   3 cm",
+      "B):   12 cm",
+      "C):   9 cm",
+      "D):   6 cm"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Opposite sides of a parallelogram are equal, so CD = AB = 6 cm."
   }
 ],
   summary: [

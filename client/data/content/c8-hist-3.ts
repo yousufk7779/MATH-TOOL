@@ -28,7 +28,7 @@ export const c8Hist3: ChapterContent = {
         "D):   Holt Mackenzie"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Lord Cornwallis introduced the Permanent Settlement in Bengal in 1793, fixing the land revenue permanently.</div>"
+      "explanation": "<div style='text-align: justify;'>Lord Cornwallis introduced the Permanent Settlement in Bengal in 1793.</div>"
     },
     {
       "id": "c8-hist-3-mcq-2",
@@ -40,7 +40,7 @@ export const c8Hist3: ChapterContent = {
         "D):   Tea"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Indian indigo produced a rich, vibrant blue colour highly prized by European textile manufacturers.</div>"
+      "explanation": "<div style='text-align: justify;'>Indian indigo gave a rich blue colour that European cloth dyers wanted.</div>"
     },
     {
       "id": "c8-hist-3-mcq-3",
@@ -52,7 +52,7 @@ export const c8Hist3: ChapterContent = {
         "D):   A textile factory"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>In British revenue terminology, a 'Mahal' refers to a revenue unit comprising a single village or group of villages.</div>"
+      "explanation": "<div style='text-align: justify;'>A 'mahal' was a revenue estate: a village or a group of villages.</div>"
     },
     {
       "id": "c8-hist-3-mcq-4",
@@ -64,7 +64,7 @@ export const c8Hist3: ChapterContent = {
         "D):   Holt Mackenzie"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Holt Mackenzie devised the Mahalwari system, giving the village headman the responsibility of collecting revenue.</div>"
+      "explanation": "<div style='text-align: justify;'>Holt Mackenzie devised the Mahalwari system, which came into effect in 1822.</div>"
     },
     {
       "id": "c8-hist-3-mcq-5",
@@ -76,7 +76,7 @@ export const c8Hist3: ChapterContent = {
         "D):   Warren Hastings"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Captain Alexander Read and Thomas Munro developed the Ryotwari system, making settlements directly with the ryots (cultivators).</div>"
+      "explanation": "<div style='text-align: justify;'>Thomas Munro (with Alexander Read) settled revenue directly with the ryots.</div>"
     },
     {
       "id": "c8-hist-3-mcq-6",
@@ -88,7 +88,7 @@ export const c8Hist3: ChapterContent = {
         "D):   Pattah"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Under the ryoti system, planters coerced the ryots to sign a contract or agreement called 'satta' to receive cash advances.</div>"
+      "explanation": "<div style='text-align: justify;'>Under ryoti, ryots had to sign a contract called 'satta' to take cash advances.</div>"
     },
     {
       "id": "c8-hist-3-mcq-7",
@@ -100,7 +100,7 @@ export const c8Hist3: ChapterContent = {
         "D):   1905"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>In March 1859, thousands of ryots in Bengal refused to grow indigo and launched the historic Blue Rebellion.</div>"
+      "explanation": "<div style='text-align: justify;'>In March 1859, the ryots of Bengal refused to grow indigo: the Blue Rebellion.</div>"
     },
     {
       "id": "c8-hist-3-mcq-8",
@@ -112,7 +112,7 @@ export const c8Hist3: ChapterContent = {
         "D):   Woad"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Woad produced a pale and dull blue dye. European woad producers were worried by the import of Indian indigo.</div>"
+      "explanation": "<div style='text-align: justify;'>Woad gave a pale and dull blue colour, so dyers preferred Indian indigo.</div>"
     },
     {
       "id": "c8-hist-3-mcq-9",
@@ -124,7 +124,7 @@ export const c8Hist3: ChapterContent = {
         "D):   Ryots cultivated it freely on their own ancestral lands"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>In Nij cultivation, the planter directly managed production using his own hired ploughs, bullocks, and labourers.</div>"
+      "explanation": "<div style='text-align: justify;'>In nij cultivation, the planter grew indigo on land he directly controlled.</div>"
     },
     {
       "id": "c8-hist-3-mcq-10",
@@ -136,7 +136,127 @@ export const c8Hist3: ChapterContent = {
         "D):   Coal mining corporations"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Mahatma Gandhi visited Champaran in 1917 to inspect the plight of indigo cultivators, marking the beginning of the Champaran movement.</div>"
+      "explanation": "<div style='text-align: justify;'>Gandhiji went to Champaran in 1917 to support peasants forced to grow indigo.</div>"
+    },
+    {
+      "id": "c8-hist-3-mcq-11",
+      "question": "<div style='text-align: justify;'>What is a 'ryot'?</div>",
+      "options": [
+        "A):   A landlord",
+        "B):   A moneylender",
+        "C):   A peasant or cultivator",
+        "D):   An indigo planter"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A ryot is a peasant who cultivates the land.</div>"
+    },
+    {
+      "id": "c8-hist-3-mcq-12",
+      "question": "<div style='text-align: justify;'>In which year did the East India Company become the Diwan of Bengal?</div>",
+      "options": [
+        "A):   1757",
+        "B):   1793",
+        "C):   1822",
+        "D):   1765"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>In 1765, the Company became the Diwan of Bengal.</div>"
+    },
+    {
+      "id": "c8-hist-3-mcq-13",
+      "question": "<div style='text-align: justify;'>About how many people died in the terrible Bengal famine of 1770?</div>",
+      "options": [
+        "A):   Ten million",
+        "B):   One lakh",
+        "C):   Ten thousand",
+        "D):   Fifty thousand"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The 1770 famine killed ten million people, about one-third of Bengal's people.</div>"
+    },
+    {
+      "id": "c8-hist-3-mcq-14",
+      "question": "<div style='text-align: justify;'>Under the Permanent Settlement, who collected rent from the peasants?</div>",
+      "options": [
+        "A):   The village headman",
+        "B):   The zamindars",
+        "C):   The indigo planters",
+        "D):   The ryots"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Rajas and taluqdars were made zamindars to collect rent and pay the Company.</div>"
+    },
+    {
+      "id": "c8-hist-3-mcq-15",
+      "question": "<div style='text-align: justify;'>What happened to a zamindar who failed to pay revenue under the Permanent Settlement?</div>",
+      "options": [
+        "A):   He got a reward",
+        "B):   He became a ryot officer",
+        "C):   His zamindari was auctioned",
+        "D):   His revenue was reduced"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A zamindar who failed to pay lost his zamindari, which was auctioned.</div>"
+    },
+    {
+      "id": "c8-hist-3-mcq-16",
+      "question": "<div style='text-align: justify;'>Under the Mahalwari system, who collected the revenue?</div>",
+      "options": [
+        "A):   The zamindar",
+        "B):   The indigo planter",
+        "C):   The ryot",
+        "D):   The village headman"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>In the Mahalwari system, the village headman collected the revenue.</div>"
+    },
+    {
+      "id": "c8-hist-3-mcq-17",
+      "question": "<div style='text-align: justify;'>How was the revenue fixed under the Mahalwari system?</div>",
+      "options": [
+        "A):   It was revised from time to time",
+        "B):   It was fixed permanently",
+        "C):   It was paid by the indigo planters",
+        "D):   It was never collected"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Under Mahalwari, the revenue was revised from time to time, not fixed forever.</div>"
+    },
+    {
+      "id": "c8-hist-3-mcq-18",
+      "question": "<div style='text-align: justify;'>Who were the 'lathiyals' kept by indigo planters?</div>",
+      "options": [
+        "A):   Cloth dyers",
+        "B):   Revenue clerks",
+        "C):   Lathi-wielding strongmen",
+        "D):   Village headmen"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Planters kept lathiyals, strongmen with lathis, to force the ryots.</div>"
+    },
+    {
+      "id": "c8-hist-3-mcq-19",
+      "question": "<div style='text-align: justify;'>Which discovery reduced the demand for natural indigo?</div>",
+      "options": [
+        "A):   Steam engine",
+        "B):   Electricity",
+        "C):   Railways",
+        "D):   Synthetic dyes"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Synthetic dyes made in factories reduced the demand for indigo.</div>"
+    },
+    {
+      "id": "c8-hist-3-mcq-20",
+      "question": "<div style='text-align: justify;'>After the Blue Rebellion, where did indigo planters shift their work?</div>",
+      "options": [
+        "A):   Assam",
+        "B):   Bihar",
+        "C):   Punjab",
+        "D):   Madras"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Indigo production collapsed in Bengal, so the planters moved to Bihar.</div>"
     }
   ],
   "summary": []

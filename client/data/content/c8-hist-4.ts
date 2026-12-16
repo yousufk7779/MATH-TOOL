@@ -28,7 +28,7 @@ export const c8Hist4: ChapterContent = {
         "D):   Sipahis"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Tribals used the word 'Dikus' to refer to outsiders, moneylenders, and traders who caused their misery.</div>"
+      "explanation": "<div style='text-align: justify;'>Tribals called outsiders like moneylenders, traders and officials 'dikus'.</div>"
     },
     {
       "id": "c8-hist-4-mcq-2",
@@ -40,7 +40,7 @@ export const c8Hist4: ChapterContent = {
         "D):   Assam"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Birsa Munda led the historic rebellion across the Chhotanagpur plateau (in modern-day Jharkhand).</div>"
+      "explanation": "<div style='text-align: justify;'>Birsa Munda led the Ulgulan in the Chhotanagpur region (now Jharkhand).</div>"
     },
     {
       "id": "c8-hist-4-mcq-3",
@@ -64,7 +64,7 @@ export const c8Hist4: ChapterContent = {
         "D):   To produce valuable timber for railway sleepers and naval ships"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Reserved forests produced timber that the British wanted for railway sleepers and naval shipbuilding, banning tribal access.</div>"
+      "explanation": "<div style='text-align: justify;'>Reserved forests gave timber the British wanted for railway sleepers and ships.</div>"
     },
     {
       "id": "c8-hist-4-mcq-5",
@@ -80,7 +80,7 @@ export const c8Hist4: ChapterContent = {
     },
     {
       "id": "c8-hist-4-mcq-6",
-      "question": "<div style='text-align: justify;'>Which tribal community of Orissa lived as hunter-gatherers, collecting sal seeds and mahua flowers from the forest?</div>",
+      "question": "<div style='text-align: justify;'>Which tribal community of Orissa lived by hunting and gathering forest produce?</div>",
       "options": [
         "A):   Santhals",
         "B):   Khonds",
@@ -88,11 +88,11 @@ export const c8Hist4: ChapterContent = {
         "D):   Gonds"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The Khonds of Orissa were a forest-dwelling tribe who lived by hunting and gathering forest produce.</div>"
+      "explanation": "<div style='text-align: justify;'>The Khonds of Orissa lived by hunting and gathering forest produce.</div>"
     },
     {
       "id": "c8-hist-4-mcq-7",
-      "question": "<div style='text-align: justify;'>The pastoral tribal community of the Bakarwals reared goats and sheep in which mountainous region?</div>",
+      "question": "<div style='text-align: justify;'>The pastoral tribal community of the Bakarwals reared goats in which region?</div>",
       "options": [
         "A):   Andhra Pradesh",
         "B):   Punjab",
@@ -100,7 +100,7 @@ export const c8Hist4: ChapterContent = {
         "D):   Himachal Pradesh"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>The Bakarwals of Kashmir were pastoralists who migrated with herds of goats and sheep between winter and summer pastures.</div>"
+      "explanation": "<div style='text-align: justify;'>The Bakarwals of Kashmir were pastoralists who reared goats.</div>"
     },
     {
       "id": "c8-hist-4-mcq-8",
@@ -112,7 +112,7 @@ export const c8Hist4: ChapterContent = {
         "D):   Assam"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>The Songram Sangma rebellion broke out in 1906 in Assam against oppressive British forest laws.</div>"
+      "explanation": "<div style='text-align: justify;'>The Songram Sangma revolt broke out in Assam in 1906 against forest laws.</div>"
     },
     {
       "id": "c8-hist-4-mcq-9",
@@ -124,7 +124,7 @@ export const c8Hist4: ChapterContent = {
         "D):   Bihar"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Warli revolt took place in Maharashtra in 1940 as tribals resisted exploitation by landlords and contractors.</div>"
+      "explanation": "<div style='text-align: justify;'>The Warli revolt against exploitation took place in Maharashtra in 1940.</div>"
     },
     {
       "id": "c8-hist-4-mcq-10",
@@ -136,7 +136,127 @@ export const c8Hist4: ChapterContent = {
         "D):   Dairy cattle"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Santhals around Hazaribagh reared cocoons for European silk merchants, who purchased them at very low prices.</div>"
+      "explanation": "<div style='text-align: justify;'>Santhals of Hazaribagh reared silk cocoons, which traders bought cheaply.</div>"
+    },
+    {
+      "id": "c8-hist-4-mcq-11",
+      "question": "<div style='text-align: justify;'>What did jhum cultivators use to make the soil fertile?</div>",
+      "options": [
+        "A):   Chemical fertiliser",
+        "B):   Canal water",
+        "C):   Ash from burnt trees and grass",
+        "D):   River sand"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The ash had potash, which made the soil fertile.</div>"
+    },
+    {
+      "id": "c8-hist-4-mcq-12",
+      "question": "<div style='text-align: justify;'>How are seeds sown in jhum cultivation?</div>",
+      "options": [
+        "A):   With a plough",
+        "B):   In nurseries",
+        "C):   By machines",
+        "D):   By scattering them on the field"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Jhum cultivators scatter (broadcast) seeds; they do not plough the land.</div>"
+    },
+    {
+      "id": "c8-hist-4-mcq-13",
+      "question": "<div style='text-align: justify;'>In which year did Birsa Munda die?</div>",
+      "options": [
+        "A):   1900",
+        "B):   1857",
+        "C):   1895",
+        "D):   1947"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Birsa Munda died in 1900.</div>"
+    },
+    {
+      "id": "c8-hist-4-mcq-14",
+      "question": "<div style='text-align: justify;'>What did Birsa ask his followers to give up?</div>",
+      "options": [
+        "A):   Farming",
+        "B):   Drinking liquor",
+        "C):   Their land",
+        "D):   Their villages"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Birsa asked people to give up liquor and keep their villages clean.</div>"
+    },
+    {
+      "id": "c8-hist-4-mcq-15",
+      "question": "<div style='text-align: justify;'>Where did many tribals go to work on tea plantations?</div>",
+      "options": [
+        "A):   Kashmir",
+        "B):   Punjab",
+        "C):   Assam",
+        "D):   Gujarat"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Many tribals went to work on the tea plantations of Assam.</div>"
+    },
+    {
+      "id": "c8-hist-4-mcq-16",
+      "question": "<div style='text-align: justify;'>How did the British describe tribal people?</div>",
+      "options": [
+        "A):   Rich and powerful",
+        "B):   Educated and modern",
+        "C):   Loyal soldiers",
+        "D):   Wild and savage"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The British looked down on tribal life and called the people wild and savage.</div>"
+    },
+    {
+      "id": "c8-hist-4-mcq-17",
+      "question": "<div style='text-align: justify;'>Which tribal group of Kulu were shepherds?</div>",
+      "options": [
+        "A):   Gaddis",
+        "B):   Khonds",
+        "C):   Mundas",
+        "D):   Warlis"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Gaddis of Kulu were shepherds.</div>"
+    },
+    {
+      "id": "c8-hist-4-mcq-18",
+      "question": "<div style='text-align: justify;'>What did Birsa call the golden age he wanted to bring back?</div>",
+      "options": [
+        "A):   Kalyug",
+        "B):   Satyug (age of truth)",
+        "C):   Mughal age",
+        "D):   Iron age"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Birsa spoke of Satyug, a golden age when the Mundas lived well.</div>"
+    },
+    {
+      "id": "c8-hist-4-mcq-19",
+      "question": "<div style='text-align: justify;'>Which tribal community rose in revolt in 1855?</div>",
+      "options": [
+        "A):   Bakarwals",
+        "B):   Gaddis",
+        "C):   Santhals",
+        "D):   Labadis"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Santhals rose in revolt in 1855.</div>"
+    },
+    {
+      "id": "c8-hist-4-mcq-20",
+      "question": "<div style='text-align: justify;'>What happened to tribal chiefs under colonial rule?</div>",
+      "options": [
+        "A):   They became kings of large states",
+        "B):   They joined the British Parliament",
+        "C):   They were made Viceroys",
+        "D):   They lost much of their administrative power"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Tribal chiefs lost their power and had to follow British laws.</div>"
     }
   ],
   "summary": []

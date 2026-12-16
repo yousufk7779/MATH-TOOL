@@ -66,7 +66,7 @@ export const c8Sci10: ChapterContent = {
         "D):   Thyroxine"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Testosterone is the male hormone. It is produced by the testes.</div>"
+      "explanation": "<div style='text-align: justify;'>Testosterone is the male hormone, produced by the testes.</div>"
     },
     {
       "id": "c8-sci-10-mcq-4",
@@ -78,7 +78,7 @@ export const c8Sci10: ChapterContent = {
         "D):   Growth hormone"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Estrogen is the female hormone. It is produced by the ovaries.</div>"
+      "explanation": "<div style='text-align: justify;'>Estrogen is the female hormone, produced by the ovaries.</div>"
     },
     {
       "id": "c8-sci-10-mcq-5",
@@ -90,7 +90,7 @@ export const c8Sci10: ChapterContent = {
         "D):   Pancreas"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>The pituitary gland controls many other endocrine glands, so it is called the master gland.</div>"
+      "explanation": "<div style='text-align: justify;'>The pituitary controls many other endocrine glands, so it is the master gland.</div>"
     },
     {
       "id": "c8-sci-10-mcq-6",
@@ -102,7 +102,7 @@ export const c8Sci10: ChapterContent = {
         "D):   Obesity"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The thyroid gland needs iodine. Lack of iodine causes goitre.</div>"
+      "explanation": "<div style='text-align: justify;'>The thyroid gland needs iodine, and lack of iodine causes goitre.</div>"
     },
     {
       "id": "c8-sci-10-mcq-7",
@@ -126,7 +126,7 @@ export const c8Sci10: ChapterContent = {
         "D):   Old age"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>The period in which the body undergoes changes leading to reproductive maturity is adolescence.</div>"
+      "explanation": "<div style='text-align: justify;'>Adolescence is the period when the body changes to reach reproductive maturity.</div>"
     },
     {
       "id": "c8-sci-10-mcq-9",
@@ -151,6 +151,126 @@ export const c8Sci10: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>The father gives an X or a Y chromosome, which decides the sex of the baby.</div>"
+    },
+    {
+      "id": "c8-sci-10-mcq-11",
+      "question": "<div style='text-align: justify;'>Adolescence is generally the period between the ages of:</div>",
+      "options": [
+        "A):   5 and 10",
+        "B):   20 and 30",
+        "C):   11 and 19",
+        "D):   1 and 5"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Adolescence is generally from the age of 11 to 19 years.</div>"
+    },
+    {
+      "id": "c8-sci-10-mcq-12",
+      "question": "<div style='text-align: justify;'>The beginning of adolescence, when a person reaches reproductive maturity, is called:</div>",
+      "options": [
+        "A):   Puberty",
+        "B):   Old age",
+        "C):   Childhood",
+        "D):   Infancy"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Puberty marks the beginning of adolescence.</div>"
+    },
+    {
+      "id": "c8-sci-10-mcq-13",
+      "question": "<div style='text-align: justify;'>The secretions of endocrine glands are called:</div>",
+      "options": [
+        "A):   Enzymes",
+        "B):   Saliva",
+        "C):   Sweat",
+        "D):   Hormones"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Endocrine glands secrete chemical substances called hormones.</div>"
+    },
+    {
+      "id": "c8-sci-10-mcq-14",
+      "question": "<div style='text-align: justify;'>Endocrine glands release their hormones directly into the:</div>",
+      "options": [
+        "A):   Stomach",
+        "B):   Mouth",
+        "C):   Skin",
+        "D):   Bloodstream"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Endocrine glands pour hormones directly into the bloodstream.</div>"
+    },
+    {
+      "id": "c8-sci-10-mcq-15",
+      "question": "<div style='text-align: justify;'>The thyroid gland secretes the hormone:</div>",
+      "options": [
+        "A):   Insulin",
+        "B):   Adrenaline",
+        "C):   Thyroxine",
+        "D):   Estrogen"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The thyroid gland secretes thyroxine.</div>"
+    },
+    {
+      "id": "c8-sci-10-mcq-16",
+      "question": "<div style='text-align: justify;'>The adrenal gland secretes the hormone:</div>",
+      "options": [
+        "A):   Adrenaline",
+        "B):   Insulin",
+        "C):   Thyroxine",
+        "D):   Testosterone"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The adrenal gland secretes adrenaline.</div>"
+    },
+    {
+      "id": "c8-sci-10-mcq-17",
+      "question": "<div style='text-align: justify;'>The protruding part of the throat seen in boys at puberty is called:</div>",
+      "options": [
+        "A):   Tonsil",
+        "B):   Jaw bone",
+        "C):   Collar bone",
+        "D):   Adam's apple"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>In boys the larynx grows bigger and shows as the Adam's apple.</div>"
+    },
+    {
+      "id": "c8-sci-10-mcq-18",
+      "question": "<div style='text-align: justify;'>Menstruation occurs once in about:</div>",
+      "options": [
+        "A):   7 days",
+        "B):   100 days",
+        "C):   28 to 30 days",
+        "D):   1 year"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Menstruation occurs once in about 28 to 30 days.</div>"
+    },
+    {
+      "id": "c8-sci-10-mcq-19",
+      "question": "<div style='text-align: justify;'>If the Y chromosome of the father fuses with the X chromosome of the mother, the baby will be:</div>",
+      "options": [
+        "A):   A boy (XY)",
+        "B):   A girl (XX)",
+        "C):   A girl (XY)",
+        "D):   A boy (XX)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Y from the father and X from the mother give XY, which is a boy.</div>"
+    },
+    {
+      "id": "c8-sci-10-mcq-20",
+      "question": "<div style='text-align: justify;'>Features that help to tell a male from a female at puberty are called:</div>",
+      "options": [
+        "A):   Hormones",
+        "B):   Chromosomes",
+        "C):   Endocrine glands",
+        "D):   Secondary sexual characters"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Features like a beard in boys or breasts in girls are secondary sexual characters.</div>"
     }
   ],
   "examples": [],

@@ -187,7 +187,7 @@ export const c8Math10: ChapterContent = {
         "D):   16 times"
       ],
       "correctAnswer": "B",
-      "explanation": "Old volume = l³. New volume = (2l)³ = 8l³. So it becomes 8 times."
+      "explanation": "The new volume is (2l)³ = 8l³, which is 8 times the old volume l³."
     },
     {
       "id": "c8-m10-q7",
@@ -247,7 +247,7 @@ export const c8Math10: ChapterContent = {
         "D):   8 times"
       ],
       "correctAnswer": "C",
-      "explanation": "Old surface area = 6l². New surface area = 6 × (2l)² = 24l² = 4 × 6l². So it becomes 4 times."
+      "explanation": "New surface area = 6 × (2l)² = 24l², which is 4 times 6l²."
     },
     {
       "id": "c8-m10-q12",
@@ -271,7 +271,7 @@ export const c8Math10: ChapterContent = {
         "D):   Cannot be determined"
       ],
       "correctAnswer": "A",
-      "explanation": "Perimeter = 4 × 60 = 240 m. Breadth of rectangle = 120 − 80 = 40 m. Area of square = 60 × 60 = 3600 m² and area of rectangle = 80 × 40 = 3200 m². So the square field is larger."
+      "explanation": "Square area = 3600 m² and rectangle area = 80 × 40 = 3200 m², so the square is bigger."
     },
     {
       "id": "c8-m10-q14",
@@ -296,6 +296,66 @@ export const c8Math10: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "Number of cubes = (60 × 54 × 30)/(6 × 6 × 6) = 10 × 9 × 5 = 450."
+    },
+    {
+      "id": "c8-m10-q16",
+      "question": "What is the volume of a cuboid of length 5 cm, breadth 4 cm and height 3 cm?",
+      "options": [
+        "A):   12 cm³",
+        "B):   60 cm³",
+        "C):   47 cm³",
+        "D):   94 cm³"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Volume = l × b × h = 5 × 4 × 3 = 60 cm³."
+    },
+    {
+      "id": "c8-m10-q17",
+      "question": "What is the area of a trapezium with parallel sides 10 cm and 6 cm and height 4 cm?",
+      "options": [
+        "A):   64 cm²",
+        "B):   24 cm²",
+        "C):   40 cm²",
+        "D):   32 cm²"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Area = ½ × (10 + 6) × 4 = 32 cm²."
+    },
+    {
+      "id": "c8-m10-q18",
+      "question": "What is the total surface area of a cuboid of 4 cm × 3 cm × 2 cm?",
+      "options": [
+        "A):   52 cm²",
+        "B):   24 cm²",
+        "C):   26 cm²",
+        "D):   48 cm²"
+      ],
+      "correctAnswer": "A",
+      "explanation": "TSA = 2(lb + bh + hl) = 2(12 + 6 + 8) = 52 cm²."
+    },
+    {
+      "id": "c8-m10-q19",
+      "question": "What is the volume of a cube of side 5 cm?",
+      "options": [
+        "A):   25 cm³",
+        "B):   150 cm³",
+        "C):   125 cm³",
+        "D):   15 cm³"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Volume = l³ = 5 × 5 × 5 = 125 cm³."
+    },
+    {
+      "id": "c8-m10-q20",
+      "question": "What is the lateral surface area of a cube of side 3 cm?",
+      "options": [
+        "A):   54 cm²",
+        "B):   27 cm²",
+        "C):   12 cm²",
+        "D):   36 cm²"
+      ],
+      "correctAnswer": "D",
+      "explanation": "LSA of a cube = 4l² = 4 × 9 = 36 cm²."
     }
   ],
   "summary": [

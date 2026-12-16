@@ -98,7 +98,7 @@ export const c8Math11: ChapterContent = {
         "D):   −8"
       ],
       "correctAnswer": "A",
-      "explanation": "The multiplicative inverse of a⁻ᵐ is aᵐ. So the multiplicative inverse of 2⁻⁴ is 2⁴."
+      "explanation": "The multiplicative inverse of a⁻ᵐ is aᵐ, so the inverse of 2⁻⁴ is 2⁴."
     },
     {
       "id": "c8-m11-mcq-2",
@@ -146,7 +146,7 @@ export const c8Math11: ChapterContent = {
         "D):   15"
       ],
       "correctAnswer": "A",
-      "explanation": "5ᵐ ÷ 5⁻³ = 5ᵐ⁺³. So m + 3 = 5 and m = 2."
+      "explanation": "5ᵐ ÷ 5⁻³ = 5ᵐ⁺³, so m + 3 = 5 and m = 2."
     },
     {
       "id": "c8-m11-mcq-6",
@@ -267,6 +267,66 @@ export const c8Math11: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "Total thickness = 5 × 20 + 5 × 0.016 = 100 + 0.08 = 100.08 mm = 1.0008 × 10² mm."
+    },
+    {
+      "id": "c8-m11-mcq-16",
+      "question": "What is the value of 2⁻³?",
+      "options": [
+        "A):   −8",
+        "B):   −6",
+        "C):   8",
+        "D):   1/8"
+      ],
+      "correctAnswer": "D",
+      "explanation": "2⁻³ = 1/2³ = 1/8."
+    },
+    {
+      "id": "c8-m11-mcq-17",
+      "question": "Simplify: 3² × 3⁻⁵",
+      "options": [
+        "A):   3⁷",
+        "B):   3⁻³",
+        "C):   3⁻¹⁰",
+        "D):   9⁻³"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Add the powers: 2 + (−5) = −3, so the answer is 3⁻³."
+    },
+    {
+      "id": "c8-m11-mcq-18",
+      "question": "What is the value of (2³)²?",
+      "options": [
+        "A):   2⁵",
+        "B):   2⁹",
+        "C):   2¹",
+        "D):   2⁶"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Multiply the powers: 3 × 2 = 6, so (2³)² = 2⁶."
+    },
+    {
+      "id": "c8-m11-mcq-19",
+      "question": "What is the value of (−3)⁻²?",
+      "options": [
+        "A):   −9",
+        "B):   −1/9",
+        "C):   1/9",
+        "D):   9"
+      ],
+      "correctAnswer": "C",
+      "explanation": "(−3)⁻² = 1/(−3)² = 1/9."
+    },
+    {
+      "id": "c8-m11-mcq-20",
+      "question": "Which of the following is equal to 10⁻²?",
+      "options": [
+        "A):   −100",
+        "B):   −20",
+        "C):   100",
+        "D):   0.01"
+      ],
+      "correctAnswer": "D",
+      "explanation": "10⁻² = 1/10² = 1/100 = 0.01."
     }
   ],
   "summary": [

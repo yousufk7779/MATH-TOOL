@@ -111,7 +111,7 @@ export const c8Math12: ChapterContent = {
         "D):   Rs 140"
       ],
       "correctAnswer": "C",
-      "explanation": "Direct proportion: 195/15 = x/10. So x = 13 × 10 = Rs 130."
+      "explanation": "Direct proportion: 1 m costs 195/15 = Rs 13, so 10 m cost 13 × 10 = Rs 130."
     },
     {
       "id": "c8-m12-mcq-4",
@@ -123,7 +123,7 @@ export const c8Math12: ChapterContent = {
         "D):   4 days"
       ],
       "correctAnswer": "B",
-      "explanation": "Inverse proportion: 16 × d = 8 × 12 = 96. So d = 96/16 = 6 days."
+      "explanation": "Inverse proportion: 16 × d = 8 × 12 = 96, so d = 96/16 = 6 days."
     },
     {
       "id": "c8-m12-mcq-5",
@@ -147,7 +147,7 @@ export const c8Math12: ChapterContent = {
         "D):   8"
       ],
       "correctAnswer": "C",
-      "explanation": "Inverse proportion: 15 × y = 10 × 6 = 60. So y = 60/15 = 4."
+      "explanation": "Inverse proportion: 15 × y = 10 × 6 = 60, so y = 60/15 = 4."
     },
     {
       "id": "c8-m12-mcq-7",
@@ -159,7 +159,7 @@ export const c8Math12: ChapterContent = {
         "D):   3 hours"
       ],
       "correctAnswer": "B",
-      "explanation": "Inverse proportion: 80 × t = 60 × 2 = 120. So t = 120/80 = 1.5 hours."
+      "explanation": "Inverse proportion: 80 × t = 60 × 2 = 120, so t = 120/80 = 1.5 hours."
     },
     {
       "id": "c8-m12-mcq-8",
@@ -183,7 +183,7 @@ export const c8Math12: ChapterContent = {
         "D):   8 hours"
       ],
       "correctAnswer": "C",
-      "explanation": "Inverse proportion: 10 × t = 12 × 5 = 60. So t = 60/10 = 6 hours."
+      "explanation": "Inverse proportion: 10 × t = 12 × 5 = 60, so t = 60/10 = 6 hours."
     },
     {
       "id": "c8-m12-mcq-10",
@@ -219,7 +219,7 @@ export const c8Math12: ChapterContent = {
         "D):   8"
       ],
       "correctAnswer": "C",
-      "explanation": "Inverse proportion: 24 × x = 20 × 6 = 120. So x = 120/24 = 5 sweets."
+      "explanation": "Inverse proportion: 24 × x = 20 × 6 = 120, so x = 120/24 = 5 sweets."
     },
     {
       "id": "c8-m12-mcq-13",
@@ -231,7 +231,7 @@ export const c8Math12: ChapterContent = {
         "D):   700"
       ],
       "correctAnswer": "A",
-      "explanation": "Direct proportion: 12/40 = x/2500. So x = (12 × 2500)/40 = 750 sheets."
+      "explanation": "Direct proportion: 12/40 = x/2500, so x = (12 × 2500)/40 = 750 sheets."
     },
     {
       "id": "c8-m12-mcq-14",
@@ -243,7 +243,7 @@ export const c8Math12: ChapterContent = {
         "D):   38 minutes"
       ],
       "correctAnswer": "B",
-      "explanation": "Inverse proportion: 9 × d = 8 × 45 = 360. So d = 360/9 = 40 minutes."
+      "explanation": "Inverse proportion: 9 × d = 8 × 45 = 360, so d = 360/9 = 40 minutes."
     },
     {
       "id": "c8-m12-mcq-15",
@@ -255,7 +255,67 @@ export const c8Math12: ChapterContent = {
         "D):   9 persons"
       ],
       "correctAnswer": "B",
-      "explanation": "Inverse proportion: 1 × x = 3 × 4. So x = 12 persons."
+      "explanation": "Inverse proportion: 1 × x = 3 × 4, so x = 12 persons."
+    },
+    {
+      "id": "c8-m12-mcq-16",
+      "question": "If x and y are in inverse proportion, then when x increases, y:",
+      "options": [
+        "A):   Increases",
+        "B):   Stays the same",
+        "C):   Always doubles",
+        "D):   Decreases"
+      ],
+      "correctAnswer": "D",
+      "explanation": "In inverse proportion, as one quantity increases, the other decreases."
+    },
+    {
+      "id": "c8-m12-mcq-17",
+      "question": "Which pair of quantities is in direct proportion?",
+      "options": [
+        "A):   Number of workers and days to finish a job",
+        "B):   Speed and time for a fixed distance",
+        "C):   Number of pipes and time to fill a tank",
+        "D):   Number of articles and their total cost"
+      ],
+      "correctAnswer": "D",
+      "explanation": "More articles cost more in the same ratio, so it is direct proportion."
+    },
+    {
+      "id": "c8-m12-mcq-18",
+      "question": "x and y are in direct proportion and y = 12 when x = 3. What is y when x = 5?",
+      "options": [
+        "A):   20",
+        "B):   15",
+        "C):   36",
+        "D):   4"
+      ],
+      "correctAnswer": "A",
+      "explanation": "y/x = 12/3 = 4, so y = 4 × 5 = 20."
+    },
+    {
+      "id": "c8-m12-mcq-19",
+      "question": "A car runs 15 km on 1 litre of petrol. How much petrol does it need for 90 km?",
+      "options": [
+        "A):   5 litres",
+        "B):   7.5 litres",
+        "C):   9 litres",
+        "D):   6 litres"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Petrol is in direct proportion to distance: 90 ÷ 15 = 6 litres."
+    },
+    {
+      "id": "c8-m12-mcq-20",
+      "question": "x and y vary inversely and x × y = 36. What is y when x = 9?",
+      "options": [
+        "A):   45",
+        "B):   27",
+        "C):   324",
+        "D):   4"
+      ],
+      "correctAnswer": "D",
+      "explanation": "x × y = 36, so y = 36 ÷ 9 = 4."
     }
   ],
   "summary": [
