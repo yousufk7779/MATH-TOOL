@@ -11,9 +11,11 @@ import {
   View,
 } from "react-native";
 import Feather from "@expo/vector-icons/Feather";
+import { useNavigation } from "@react-navigation/native";
 
-import { FONT, PINK } from "@/new-design/theme";
-import { useStore, profileStore } from "@/new-design/prefs";
+import { FONT, PINK, accentText } from "@/new-design/theme";
+import { useStore, profileStore, updateProfile } from "@/new-design/prefs";
+import { showToast } from "@/new-design/toast";
 import { pickPhoto, removePhoto } from "@/new-design/photo";
 import { Frame } from "@/new-design/Frame";
 import { Avatar, PinkButton, Pressy, T, usePalette } from "@/new-design/ui";
@@ -75,17 +77,29 @@ export default function ProfileScreen() {
 
 function NameField({ saved }: { saved: string }) {
   const p = usePalette();
+  const navigation = useNavigation<any>();
   const [name, setName] = useState(saved);
-  const save = () => {
+  const [hint, setHint] = useState(false);
+  // Save: keep the name (the photo is kept as soon as it is picked), say so, and go back Home
+  const save = async () => {
+    Keyboard.dismiss();
     const n = name.trim();
-    if (n !== saved) profileStore.set({ ...profileStore.get(), name: n });
+    if (!n) {
+      setHint(true);
+      return;
+    }
+    await updateProfile({ name: n });
+    showToast("Profile saved successfully");
+    navigation.reset({ index: 0, routes: [{ name: "ClassSelector" }] });
   };
   return (
     <>
       <TextInput
         value={name}
-        onChangeText={setName}
-        onBlur={save}
+        onChangeText={(t) => {
+          setName(t);
+          if (hint) setHint(false);
+        }}
         onSubmitEditing={save}
         placeholder="Type your name"
         placeholderTextColor={p.text3}
@@ -96,13 +110,15 @@ function NameField({ saved }: { saved: string }) {
           { color: p.text, borderColor: p.line, backgroundColor: p.surface2 },
         ]}
       />
+      {hint ? (
+        <T size={12.5} color={accentText(p)} style={{ marginTop: 6 }}>
+          Please type your name first.
+        </T>
+      ) : null}
       <PinkButton
         label="Save"
         icon="check"
-        onPress={() => {
-          Keyboard.dismiss();
-          save();
-        }}
+        onPress={save}
         style={{ marginTop: 12 }}
       />
     </>

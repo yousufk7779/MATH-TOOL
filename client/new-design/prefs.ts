@@ -80,6 +80,14 @@ export const designStore = new Store<DesignMode>(
   "@jiguu_design_mode_v1",
   "old",
 );
+/** changes part of the profile, after the saved profile has been read (never overwrites it) */
+export async function updateProfile(
+  patch: Partial<{ name: string; photo?: string }>,
+) {
+  const cur = await profileStore.load();
+  profileStore.set({ ...cur, ...patch });
+}
+
 /** the chapter opened last in each class: { "Class 10": { id, name } } (Continue Reading tile) */
 export const lastChapterStore = new Store<
   Record<string, { id: string; name: string }>

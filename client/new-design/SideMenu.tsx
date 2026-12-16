@@ -1,12 +1,12 @@
 /**
  * NEW DESIGN side menu (☰ in the header): slides in from the left (owner, round 3):
- *   top:    photo (tap to pick one), name, and the class and Daily Challenge streak
+ *   top:    photo (tap to pick one) and the name
  *   rows:   My Profile · Dark theme · Share app · Rate / Update on Play Store · Privacy Policy ·
- *           Contact us · About, as one neat group
+ *           Help Desk · About, as one neat group
  *   middle: Today's Quote (one a day, offline), centred in the space that is left
  *   bottom: the JiGUU logo with its tagline, and the version
  * Play Store and Privacy Policy check the internet first; offline, the app stays where it is and a
- * pop-up asks to connect. Contact us opens nothing: it shows the support address with a Copy button.
+ * pop-up asks to connect. Help Desk opens nothing: it shows the support address with a Copy button.
  */
 import React, {
   ReactNode,
@@ -36,10 +36,9 @@ import Constants from "expo-constants";
 import * as Clipboard from "expo-clipboard";
 
 import { ShareModal } from "@/components/ShareModal";
-import { getDailyStatus } from "@/utils/daily-challenge";
 import { PINK, withAlpha } from "@/new-design/theme";
 import { quoteOfToday } from "@/new-design/quotes";
-import { useStore, lastClassStore, profileStore } from "@/new-design/prefs";
+import { useStore, profileStore } from "@/new-design/prefs";
 import { pickPhoto } from "@/new-design/photo";
 import { navRef } from "@/new-design/nav";
 import { NdLogo } from "@/new-design/Logo";
@@ -153,7 +152,7 @@ export function SideMenuProvider({ children }: { children: ReactNode }) {
       <Popup
         visible={contact}
         onClose={() => setContact(false)}
-        title="Contact us"
+        title="Help Desk"
       >
         <ContactBody
           copied={copied}
@@ -237,8 +236,6 @@ function Drawer({
 }) {
   const p = usePalette();
   const { name } = useStore(profileStore);
-  const cls = useStore(lastClassStore);
-  const [streak, setStreak] = useState(0);
   const [checking, setChecking] = useState<string | null>(null);
   const insets = useSafeAreaInsets();
   const { width } = useWindowDimensions();
@@ -248,17 +245,6 @@ function Drawer({
   useEffect(() => {
     x.set(visible ? withTiming(0, { duration: 260 }) : -W);
   }, [visible, x, W]);
-  // the Daily Challenge streak, read each time the menu opens
-  useEffect(() => {
-    if (!visible) return;
-    let alive = true;
-    getDailyStatus()
-      .then((s) => alive && setStreak(s.streak || 0))
-      .catch(() => {});
-    return () => {
-      alive = false;
-    };
-  }, [visible]);
 
   const panel = useAnimatedStyle(() => ({
     transform: [{ translateX: x.get() }],
@@ -275,12 +261,6 @@ function Drawer({
     await onWeb(url);
     setChecking(null);
   };
-  const info = [
-    cls,
-    streak > 0 ? `🔥 ${streak} ${streak === 1 ? "day" : "days"}` : null,
-  ]
-    .filter(Boolean)
-    .join(" · ");
 
   return (
     <Modal
@@ -314,7 +294,7 @@ function Drawer({
           showsVerticalScrollIndicator={false}
           bounces={false}
         >
-          {/* top: photo, name, class and streak */}
+          {/* top: photo and name */}
           <View style={[styles.top, { borderBottomColor: p.line }]}>
             <Pressy
               onPress={() => pickPhoto()}
@@ -328,13 +308,8 @@ function Drawer({
             </Pressy>
             <View style={{ flex: 1 }}>
               <T weight="bold" size={17} color={p.text} numberOfLines={1}>
-                {name || "Your name"}
+                {name || "Add your name"}
               </T>
-              {info ? (
-                <T size={13} color={p.text2} numberOfLines={1}>
-                  {info}
-                </T>
-              ) : null}
             </View>
           </View>
 
@@ -375,7 +350,7 @@ function Drawer({
               tall
               icon="mail"
               colour="#FFA449"
-              label="Contact us"
+              label="Help Desk"
               onPress={onContact}
             />
             <Row

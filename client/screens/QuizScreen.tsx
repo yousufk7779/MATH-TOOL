@@ -70,6 +70,11 @@ const QUIZ_GREEN = "#22C55E";
 const QUIZ_RED = "#EF4444";
 // A / B / C / D badge colours
 const LETTER_COLORS = ["#F59E0B", "#14B8A6", "#8B5CF6", "#EC4899"];
+// NEW DESIGN trial: the footer's raised Home button reaches 28 px into the screen. Keep that much
+// (plus a small gap) free at the bottom, and let the explanation and Next follow straight after the
+// options instead of sitting at the very bottom behind it.
+const ndQuizRoom = { paddingBottom: 40 };
+const ndQuizMiddle = { flexGrow: 0, flexShrink: 1, flexBasis: "auto" as const };
 // NEW DESIGN trial: secondary result buttons in JiGUU pink (outline)
 const ndSecondary = {
   backgroundColor: "rgba(240,98,181,0.12)",
@@ -604,7 +609,10 @@ export default function QuizScreen() {
     return (
       // Fixed, non-scrolling screen: top bar + progress stay put, the bottom panel's height is reserved,
       // and only the question/options area can scroll — and only if a question is too long to fit.
-      <View style={styles.quizScreen} key={currentQuestionIndex}>
+      <View
+        style={[styles.quizScreen, nd && !land && ndQuizRoom]}
+        key={currentQuestionIndex}
+      >
         {/* Top bar: question count, stars earned, quit */}
         <View style={[styles.quizHeader, isUrdu && styles.rowReverse]}>
           <View style={[styles.chip, { borderColor: theme.colors[0] }]}>
@@ -641,9 +649,14 @@ export default function QuizScreen() {
         </View>
 
         {/* Question + options */}
-        <View style={styles.quizMiddle} onLayout={(e) => setMidBoxH(e.nativeEvent.layout.height)}>
+        <View
+          style={[styles.quizMiddle, nd && ndQuizMiddle]}
+          onLayout={(e) => setMidBoxH(e.nativeEvent.layout.height)}
+        >
           <ScrollView
             ref={midScrollRef}
+            // NEW DESIGN trial: as tall as the question and options (scrolls only when they don't fit)
+            style={nd ? ndQuizMiddle : undefined}
             scrollEnabled={middleScrolls}
             showsVerticalScrollIndicator={middleScrolls}
             onContentSizeChange={(_, h) => setMidContentH(h)}

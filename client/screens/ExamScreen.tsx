@@ -645,7 +645,14 @@ export default function ExamScreen() {
           </View>
         </ScrollView>
 
-        <View style={[styles.navRow, land && styles.navRowLand]}>
+        <View
+          style={[
+            styles.navRow,
+            land && styles.navRowLand,
+            // NEW DESIGN trial: clear of the footer's raised Home button (28 px + a small gap)
+            nd && !land && { paddingBottom: 40 },
+          ]}
+        >
           <Pressable
             onPress={() => setCurrent((c) => Math.max(0, c - 1))}
             disabled={current === 0}

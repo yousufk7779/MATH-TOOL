@@ -212,7 +212,6 @@ function Header({
 }) {
   const insets = useSafeAreaInsets();
   const menu = useSideMenu();
-  const navigation = useNavigation<any>();
   return (
     <View
       style={[
@@ -248,13 +247,10 @@ function Header({
           <NdLogo p={p} land={land} />
         </Pressable>
         <View style={[styles.side, styles.sideRight]}>
-          <Pressy
-            onPress={() => navigation.navigate("Profile")}
-            scaleTo={0.92}
-            accessibilityLabel="My profile"
-          >
+          {/* only shows the photo; it is changed from the side menu */}
+          <View accessibilityLabel="Profile photo">
             <Avatar size={land ? 32 : 36} />
-          </Pressy>
+          </View>
         </View>
       </View>
     </View>

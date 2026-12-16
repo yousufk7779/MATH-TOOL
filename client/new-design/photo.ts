@@ -5,7 +5,7 @@
 import * as ImagePicker from "expo-image-picker";
 import { File, Paths } from "expo-file-system";
 
-import { profileStore } from "@/new-design/prefs";
+import { profileStore, updateProfile } from "@/new-design/prefs";
 
 function removeFile(uri?: string) {
   if (!uri) return;
@@ -29,8 +29,8 @@ export async function pickPhoto(): Promise<boolean> {
     if (res.canceled || !res.assets?.[0]?.uri) return false;
     const dest = new File(Paths.document, `jiguu-profile-${Date.now()}.jpg`);
     new File(res.assets[0].uri).copy(dest);
-    const old = profileStore.get().photo;
-    profileStore.set({ ...profileStore.get(), photo: dest.uri });
+    const old = (await profileStore.load()).photo;
+    await updateProfile({ photo: dest.uri });
     removeFile(old);
     return true;
   } catch {
@@ -38,8 +38,8 @@ export async function pickPhoto(): Promise<boolean> {
   }
 }
 
-export function removePhoto() {
-  const old = profileStore.get().photo;
-  profileStore.set({ ...profileStore.get(), photo: undefined });
+export async function removePhoto() {
+  const old = (await profileStore.load()).photo;
+  await updateProfile({ photo: undefined });
   removeFile(old);
 }

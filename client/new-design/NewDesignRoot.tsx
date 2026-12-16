@@ -46,6 +46,7 @@ import { READING_BG } from "@/new-design/theme";
 import { usePalette } from "@/new-design/ui";
 // swaps the reused screens' purple subject colours while the new design is on
 import "@/new-design/subjectColours";
+import { ToastHost } from "@/new-design/toast";
 
 const Stack = createNativeStackNavigator<any>();
 
@@ -159,6 +160,7 @@ export default function NewDesignRoot() {
           </Stack.Navigator>
         </SideMenuProvider>
       </NavigationContainer>
+      <ToastHost />
       <StatusBar style={p.mode === "dark" ? "light" : "dark"} />
     </NewFrameContext.Provider>
   );
