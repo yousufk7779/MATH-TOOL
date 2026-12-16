@@ -15,7 +15,7 @@ export const c11Phy5Mcqs = [
       "D):   Always coincides with the geometric origin of coordinates"
     ],
     "correctAnswer": "c",
-    "explanation": "For hollow or annular bodies (such as a uniform circular ring or a hollow sphere), the centre of mass lies at the geometric centre in empty space where no material exists."
+    "explanation": "For a ring or hollow sphere, the centre of mass is at the centre, outside the material."
   },
   {
     "id": "c11-phy-5-mcq-2",
@@ -27,7 +27,7 @@ export const c11Phy5Mcqs = [
       "D):   Gravitational force only"
     ],
     "correctAnswer": "a",
-    "explanation": "Internal interaction forces cancel in pairs according to Newton's Third Law (Fᵢⱼ = −Fⱼᵢ). Consequently, only net external forces can accelerate the centre of mass."
+    "explanation": "Internal forces cancel in pairs (third law), so only external forces accelerate the CM."
   },
   {
     "id": "c11-phy-5-mcq-3",
@@ -39,7 +39,7 @@ export const c11Phy5Mcqs = [
       "D):   4 m"
     ],
     "correctAnswer": "c",
-    "explanation": "The centre of mass divides the line in the inverse ratio of masses: r₁ = [m₂ / (m₁ + m₂)] d = [3/(1 + 3)] × 4 = 3 m."
+    "explanation": "r₁ = [m₂/(m₁ + m₂)] d = (3/4) × 4 = 3 m."
   },
   {
     "id": "c11-phy-5-mcq-4",
@@ -51,7 +51,7 @@ export const c11Phy5Mcqs = [
       "D):   L/3 from either end"
     ],
     "correctAnswer": "b",
-    "explanation": "For a uniform rod of constant linear density, the centre of mass lies at its geometric midpoint, L/2 from either end."
+    "explanation": "A uniform rod's centre of mass is at its midpoint, L/2 from either end."
   },
   {
     "id": "c11-phy-5-mcq-5",
@@ -63,7 +63,7 @@ export const c11Phy5Mcqs = [
       "D):   Work or Energy"
     ],
     "correctAnswer": "d",
-    "explanation": "Both torque and work have the dimensional formula [M L² T⁻²], though torque is an axial vector cross product (N m) and work is a scalar dot product (J)."
+    "explanation": "Torque (N m) and work (J) both have dimensions [M L² T⁻²]."
   },
   {
     "id": "c11-phy-5-mcq-6",
@@ -75,7 +75,7 @@ export const c11Phy5Mcqs = [
       "D):   180°"
     ],
     "correctAnswer": "a",
-    "explanation": "Torque magnitude is τ = r F sin θ. Since sin θ reaches its maximum value of 1 at θ = 90°, torque is greatest when force is perpendicular to position vector."
+    "explanation": "τ = rF sin θ is greatest when sin θ = 1, i.e. θ = 90°."
   },
   {
     "id": "c11-phy-5-mcq-7",
@@ -87,7 +87,7 @@ export const c11Phy5Mcqs = [
       "D):   F/2"
     ],
     "correctAnswer": "b",
-    "explanation": "A couple consists of two equal and opposite forces (F + (−F) = 0). Thus, it imparts pure rotation with zero net translational acceleration."
+    "explanation": "A couple is two equal, opposite forces: F + (−F) = 0, so it only rotates the body."
   },
   {
     "id": "c11-phy-5-mcq-8",
@@ -99,7 +99,7 @@ export const c11Phy5Mcqs = [
       "D):   Net external torque"
     ],
     "correctAnswer": "d",
-    "explanation": "By rotational Newton's second law, τ(ext) = dL/dt. The time rate of change of angular momentum equals the net external torque."
+    "explanation": "Rotational form of the second law: τ(ext) = dL/dt."
   },
   {
     "id": "c11-phy-5-mcq-9",
@@ -111,7 +111,7 @@ export const c11Phy5Mcqs = [
       "D):   Her mass decreases"
     ],
     "correctAnswer": "b",
-    "explanation": "Pulling arms inward brings mass closer to the axis, reducing moment of inertia I. Because angular momentum L = Iω is conserved, ω must increase."
+    "explanation": "Pulling the arms in lowers I; L = Iω is conserved, so ω increases."
   },
   {
     "id": "c11-phy-5-mcq-10",
@@ -135,7 +135,7 @@ export const c11Phy5Mcqs = [
       "D):   Neither force nor torque needs to vanish"
     ],
     "correctAnswer": "c",
-    "explanation": "Complete equilibrium requires both translational equilibrium (ΣF = 0) and rotational equilibrium (Στ = 0) simultaneously."
+    "explanation": "Equilibrium needs both ΣF = 0 (translation) and Στ = 0 (rotation)."
   },
   {
     "id": "c11-phy-5-mcq-12",
@@ -147,7 +147,7 @@ export const c11Phy5Mcqs = [
       "D):   Angular velocity of rotation"
     ],
     "correctAnswer": "d",
-    "explanation": "Moment of inertia I = Σmᵢrᵢ² depends solely on mass, geometry, and rotational axis location, entirely independent of angular speed ω."
+    "explanation": "I = Σmr² depends on mass, its spread and the axis, not on angular speed ω."
   },
   {
     "id": "c11-phy-5-mcq-13",
@@ -159,7 +159,7 @@ export const c11Phy5Mcqs = [
       "D):   2R"
     ],
     "correctAnswer": "a",
-    "explanation": "For a ring, all mass elements are at distance R from the central axis: I = M R² = M k², which means k = R."
+    "explanation": "All of a ring's mass is at distance R: I = MR² = Mk², so k = R."
   },
   {
     "id": "c11-phy-5-mcq-14",
@@ -171,7 +171,7 @@ export const c11Phy5Mcqs = [
       "D):   2/5 M R²"
     ],
     "correctAnswer": "b",
-    "explanation": "Integrating concentric annular rings gives I = 1/2 M R² for a uniform circular disc about its central symmetry axis."
+    "explanation": "For a uniform disc about its central perpendicular axis, I = 1/2 M R²."
   },
   {
     "id": "c11-phy-5-mcq-15",
@@ -183,7 +183,7 @@ export const c11Phy5Mcqs = [
       "D):   M R²"
     ],
     "correctAnswer": "c",
-    "explanation": "For a uniform solid sphere rotating about any diameter passing through its centre, I = 2/5 M R²."
+    "explanation": "For a uniform solid sphere about any diameter, I = 2/5 M R²."
   },
   {
     "id": "c11-phy-5-mcq-16",
@@ -267,7 +267,7 @@ export const c11Phy5Mcqs = [
       "D):   3/4 g sin θ"
     ],
     "correctAnswer": "c",
-    "explanation": "a = g sin θ/(1 + k²/R²). For a solid cylinder, k²/R² = 1/2, so a = g sin θ/(1 + 0.5) = 2/3 g sin θ."
+    "explanation": "a = g sin θ/(1 + k²/R²); for a solid cylinder k²/R² = 1/2, so a = 2/3 g sin θ."
   },
   {
     "id": "c11-phy-5-mcq-23",
@@ -279,7 +279,7 @@ export const c11Phy5Mcqs = [
       "D):   At 25 cm mark"
     ],
     "correctAnswer": "b",
-    "explanation": "Clockwise moment of stick about 40 cm fulcrum = 120 × (50 − 40) = 1200 g cm. For balance: 40 × (40 − x) = 1200 ⇒ 40 − x = 30 ⇒ x = 10 cm mark."
+    "explanation": "Moments about 40 cm: 40 × (40 − x) = 120 × 10 = 1200 ⇒ x = 10 cm mark."
   },
   {
     "id": "c11-phy-5-mcq-24",
@@ -303,6 +303,6 @@ export const c11Phy5Mcqs = [
       "D):   0 (Zero)"
     ],
     "correctAnswer": "d",
-    "explanation": "At the point of contact with ground, forward translational velocity (+v(cm)) and backward rotational tangential velocity (−Rω = −v(cm)) cancel out to zero."
+    "explanation": "At the contact point v(cm) forward and Rω = v(cm) backward cancel, so its speed is 0."
   }
 ];

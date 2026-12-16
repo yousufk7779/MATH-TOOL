@@ -506,7 +506,7 @@ export const sciPhy2: ChapterContent = {
         "D):   Neither"
       ],
       "correctAnswer": "B",
-      "explanation": "In myopia the image of a distant object forms in front of the retina, so distant objects look blurred."
+      "explanation": "In myopia, distant objects focus in front of the retina, so only near objects are clear."
     },
     {
       "id": "sp2-mcq-9",
@@ -554,7 +554,7 @@ export const sciPhy2: ChapterContent = {
         "D):   Surgery only"
       ],
       "correctAnswer": "C",
-      "explanation": "A bifocal lens has a concave upper part for far vision and a convex lower part for near vision."
+      "explanation": "A bifocal lens has a concave upper part for far vision and a convex lower part for near."
     },
     {
       "id": "sp2-mcq-13",
@@ -614,7 +614,7 @@ export const sciPhy2: ChapterContent = {
         "D):   Violet"
       ],
       "correctAnswer": "D",
-      "explanation": "Violet has the shortest wavelength and the highest refractive index in glass, so it bends the most."
+      "explanation": "Violet has the shortest wavelength and highest refractive index, so it bends the most."
     },
     {
       "id": "sp2-mcq-18",
@@ -626,7 +626,7 @@ export const sciPhy2: ChapterContent = {
         "D):   D = A − i − e"
       ],
       "correctAnswer": "B",
-      "explanation": "The deviation equals the sum of the angles of incidence and emergence minus the angle of the prism."
+      "explanation": "Deviation = angle of incidence + angle of emergence − prism angle: D = i + e − A."
     },
     {
       "id": "sp2-mcq-19",
@@ -638,7 +638,7 @@ export const sciPhy2: ChapterContent = {
         "D):   Diffraction"
       ],
       "correctAnswer": "B",
-      "explanation": "Raindrops refract and disperse sunlight, reflect it internally and refract it again as it leaves."
+      "explanation": "Raindrops refract and disperse sunlight, reflect it inside and refract it out again."
     },
     {
       "id": "sp2-mcq-20",
@@ -662,7 +662,7 @@ export const sciPhy2: ChapterContent = {
         "D):   Dispersion of light"
       ],
       "correctAnswer": "B",
-      "explanation": "Starlight is refracted by air layers of changing density, so the star's apparent position and brightness flicker."
+      "explanation": "Air layers of changing density refract starlight, so its position and brightness flicker."
     },
     {
       "id": "sp2-mcq-22",
@@ -686,7 +686,7 @@ export const sciPhy2: ChapterContent = {
         "D):   Reflection"
       ],
       "correctAnswer": "B",
-      "explanation": "Atmospheric refraction bends sunlight so the Sun appears above the horizon before it actually rises."
+      "explanation": "Atmospheric refraction bends sunlight, so the Sun appears above the horizon early."
     },
     {
       "id": "sp2-mcq-24",
@@ -698,7 +698,7 @@ export const sciPhy2: ChapterContent = {
         "D):   Blue light is absorbed"
       ],
       "correctAnswer": "B",
-      "explanation": "Very fine particles scatter shorter wavelengths (blue) much more than longer wavelengths (red)."
+      "explanation": "Air molecules scatter shorter wavelengths (blue) much more than longer ones (red)."
     },
     {
       "id": "sp2-mcq-25",

@@ -15,7 +15,7 @@ export const c11Phy4Mcqs = [
       "D):   The angle between force and displacement is 45°"
     ],
     "correctAnswer": "a",
-    "explanation": "Since W = F s cos θ, when θ = 90°, cos 90° = 0, resulting in identically zero mechanical work."
+    "explanation": "W = Fs cos θ and cos 90° = 0, so W = 0."
   },
   {
     "id": "c11-phy-4-mcq-2",
@@ -39,7 +39,7 @@ export const c11Phy4Mcqs = [
       "D):   Total impulse"
     ],
     "correctAnswer": "c",
-    "explanation": "Because W = ∫ F(x) dx, the definite integral geometrically equals the area under the force-displacement graph."
+    "explanation": "W = ∫ F dx, which is the area under the F-x curve."
   },
   {
     "id": "c11-phy-4-mcq-4",
@@ -75,7 +75,7 @@ export const c11Phy4Mcqs = [
       "D):   Air resistance on a moving car"
     ],
     "correctAnswer": "b",
-    "explanation": "The work done by gravity depends exclusively on initial and final vertical positions, being completely path-independent (∮ F · dr = 0)."
+    "explanation": "Work done by gravity depends only on the end points, not the path: conservative."
   },
   {
     "id": "c11-phy-4-mcq-7",
@@ -111,7 +111,7 @@ export const c11Phy4Mcqs = [
       "D):   √(6 g L)"
     ],
     "correctAnswer": "a",
-    "explanation": "By conservation of mechanical energy between top (h = 2L, v = √gL) and bottom (h = 0), ½ m v² = ½ m (gL) + mg(2L) ⇒ v = √(5 g L)."
+    "explanation": "At the top v² = gL; energy gives ½mv² = ½m(gL) + mg(2L), so v = √(5gL)."
   },
   {
     "id": "c11-phy-4-mcq-10",
@@ -123,7 +123,7 @@ export const c11Phy4Mcqs = [
       "D):   0"
     ],
     "correctAnswer": "b",
-    "explanation": "T(bottom) − T(top) = (m/L) × 4gL + 2mg. Here v(bottom)² − v(top)² = 4gL. So the difference = 4mg + 2mg = 6 mg, independent of orbital speed."
+    "explanation": "v(bottom)² − v(top)² = 4gL, so T(bottom) − T(top) = 4mg + 2mg = 6mg."
   },
   {
     "id": "c11-phy-4-mcq-11",
@@ -135,7 +135,7 @@ export const c11Phy4Mcqs = [
       "D):   e = ∞"
     ],
     "correctAnswer": "c",
-    "explanation": "In a perfectly inelastic collision, colliding bodies stick together and move with a single common velocity, so relative separation velocity is zero, giving e = 0."
+    "explanation": "The bodies stick and move together, so separation speed is zero and e = 0."
   },
   {
     "id": "c11-phy-4-mcq-12",
@@ -147,7 +147,7 @@ export const c11Phy4Mcqs = [
       "D):   The two bodies completely exchange their velocities"
     ],
     "correctAnswer": "d",
-    "explanation": "In a 1D elastic collision between identical masses (m₁ = m₂), the master formulas yield v₁ = u₂ and v₂ = u₁ (complete velocity exchange)."
+    "explanation": "For equal masses in a 1D elastic collision, v₁ = u₂ and v₂ = u₁: velocities swap."
   },
   {
     "id": "c11-phy-4-mcq-13",
@@ -171,7 +171,7 @@ export const c11Phy4Mcqs = [
       "D):   400%"
     ],
     "correctAnswer": "b",
-    "explanation": "K ∝ p². If momentum doubles (p' = 2p), kinetic energy quadruples (K' = 4K). Percentage increase = (4K − K)/K × 100% = 300%."
+    "explanation": "K = p²/2m; p doubles so K becomes 4K, an increase of 300%."
   },
   {
     "id": "c11-phy-4-mcq-15",
@@ -183,7 +183,7 @@ export const c11Phy4Mcqs = [
       "D):   P = ½ F · v²"
     ],
     "correctAnswer": "c",
-    "explanation": "Instantaneous power is the scalar dot product of force vector and velocity vector: P = dW/dt = F · (dr/dt) = F · v."
+    "explanation": "P = dW/dt = F · dr/dt = F · v, a dot product."
   },
   {
     "id": "c11-phy-4-mcq-16",
@@ -279,7 +279,7 @@ export const c11Phy4Mcqs = [
       "D):   180°"
     ],
     "correctAnswer": "c",
-    "explanation": "By combining linear momentum conservation and kinetic energy conservation for identical masses, θ₁ + θ₂ = 90° (orthogonal scattering)."
+    "explanation": "Momentum and KE conservation for equal masses give θ₁ + θ₂ = 90°."
   },
   {
     "id": "c11-phy-4-mcq-24",
@@ -291,7 +291,7 @@ export const c11Phy4Mcqs = [
       "D):   A bullet embedding into a block of wood"
     ],
     "correctAnswer": "d",
-    "explanation": "A bullet embedding into a wooden block is a completely inelastic collision (e = 0) where a substantial fraction of kinetic energy is converted into heat and deformation."
+    "explanation": "The bullet sticks in the wood (e = 0), so much KE turns into heat and deformation."
   },
   {
     "id": "c11-phy-4-mcq-25",

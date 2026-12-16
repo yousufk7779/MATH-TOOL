@@ -821,7 +821,7 @@ export const sciPhy4: ChapterContent = {
         "D):   Charge"
       ],
       "correctAnswer": "C",
-      "explanation": "The force is perpendicular to the motion, so only the direction (velocity) changes, not the speed."
+      "explanation": "The force is perpendicular to motion, so only direction (velocity) changes, not speed."
     },
     {
       "id": "sp4-mcq-11",
@@ -977,7 +977,7 @@ export const sciPhy4: ChapterContent = {
         "D):   The neutral wire only"
       ],
       "correctAnswer": "B",
-      "explanation": "The fuse is in series in the live wire so it can break the circuit when the current is too large."
+      "explanation": "The fuse is in series in the live wire, so it can break the circuit on excess current."
     },
     {
       "id": "sp4-mcq-24",

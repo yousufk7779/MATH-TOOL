@@ -15,7 +15,7 @@ export const c11Phy2Mcqs = [
       "D):   Path length"
     ],
     "correctAnswer": "a",
-    "explanation": "Displacement is a vector quantity that accounts for spatial direction; hence it can be positive, negative, or zero. Distance and speed are scalar magnitudes and can never be negative."
+    "explanation": "Displacement is a vector, so it can be positive, negative or zero; distance cannot."
   },
   {
     "id": "c11-phy-2-mcq-2",
@@ -27,7 +27,7 @@ export const c11Phy2Mcqs = [
       "D):   Rate of change of acceleration (jerk)"
     ],
     "correctAnswer": "b",
-    "explanation": "Since displacement s = ∫ v dt, the geometric area under the velocity-time curve bounded by the time axis represents the total displacement."
+    "explanation": "s = ∫ v dt, so the area under the v-t graph gives the total displacement."
   },
   {
     "id": "c11-phy-2-mcq-3",
@@ -39,7 +39,7 @@ export const c11Phy2Mcqs = [
       "D):   Total distance covered"
     ],
     "correctAnswer": "c",
-    "explanation": "By definition, the first derivative of position with respect to time dx/dt is the instantaneous velocity, which corresponds to the slope of the tangent to the x-t graph."
+    "explanation": "v = dx/dt, the slope of the tangent to the x-t curve, is the instantaneous velocity."
   },
   {
     "id": "c11-phy-2-mcq-4",
@@ -51,7 +51,7 @@ export const c11Phy2Mcqs = [
       "D):   Its velocity is momentarily zero, while acceleration is g downwards"
     ],
     "correctAnswer": "d",
-    "explanation": "At the topmost peak, vertical velocity momentarily reverses direction and equals zero (v = 0), but the gravitational acceleration g continues to act downward unabated (a = 9.8 m s⁻² downward)."
+    "explanation": "At the top v = 0 for an instant, but gravity still gives a = g downwards."
   },
   {
     "id": "c11-phy-2-mcq-5",
@@ -63,7 +63,7 @@ export const c11Phy2Mcqs = [
       "D):   A · B = |A| |B|"
     ],
     "correctAnswer": "a",
-    "explanation": "Since A · B = A B cos θ, for non-zero vectors, A · B = 0 implies cos θ = 0, which means θ = 90° (the vectors are orthogonal)."
+    "explanation": "A · B = AB cos θ = 0 gives cos θ = 0, so θ = 90°."
   },
   {
     "id": "c11-phy-2-mcq-6",
@@ -75,7 +75,7 @@ export const c11Phy2Mcqs = [
       "D):   Variable depending on coordinate axes"
     ],
     "correctAnswer": "b",
-    "explanation": "A unit vector is defined as a dimensionless vector with a magnitude of exactly unity (1), serving solely to specify spatial direction in coordinate geometry."
+    "explanation": "A unit vector has magnitude exactly 1, has no unit and only shows direction."
   },
   {
     "id": "c11-phy-2-mcq-7",
@@ -87,7 +87,7 @@ export const c11Phy2Mcqs = [
       "D):   90°"
     ],
     "correctAnswer": "c",
-    "explanation": "Horizontal range is R = (u² sin 2θ)/g. The term sin 2θ achieves its maximum value of 1 when 2θ = 90°, meaning θ = 45°."
+    "explanation": "R = (u² sin 2θ)/g is greatest when sin 2θ = 1, i.e. 2θ = 90°, θ = 45°."
   },
   {
     "id": "c11-phy-2-mcq-8",
@@ -99,7 +99,7 @@ export const c11Phy2Mcqs = [
       "D):   Horizontal component of velocity"
     ],
     "correctAnswer": "d",
-    "explanation": "Since gravity acts exclusively in the downward vertical direction (vertical acceleration −g) and there are no horizontal forces (aₓ = 0), the horizontal velocity uₓ = u cos θ remains strictly constant."
+    "explanation": "No horizontal force acts (aₓ = 0), so uₓ = u cos θ stays constant."
   },
   {
     "id": "c11-phy-2-mcq-9",
@@ -111,7 +111,7 @@ export const c11Phy2Mcqs = [
       "D):   Perpendicular to the orbital plane"
     ],
     "correctAnswer": "a",
-    "explanation": "In uniform circular motion, the speed is constant so tangential acceleration is zero. The centripetal acceleration a = v²/r acts purely radially inward toward the center of curvature."
+    "explanation": "Speed is constant, so only centripetal acceleration v²/r acts, towards the centre."
   },
   {
     "id": "c11-phy-2-mcq-10",
@@ -123,7 +123,7 @@ export const c11Phy2Mcqs = [
       "D):   It depends on the relative masses of the bullets"
     ],
     "correctAnswer": "b",
-    "explanation": "Both bullets have zero initial vertical velocity and experience identical downward gravitational acceleration g. Therefore, their vertical flight times t = √(2h/g) are identical."
+    "explanation": "Both start with zero vertical velocity, so both fall in t = √(2h/g)."
   },
   {
     "id": "c11-phy-2-mcq-11",
@@ -135,7 +135,7 @@ export const c11Phy2Mcqs = [
       "D):   The vectors form the diagonals of a square"
     ],
     "correctAnswer": "c",
-    "explanation": "|A × B| = A B sin θ. For non-zero vectors, sin θ = 0 implies θ = 0° or 180°, proving the vectors are collinear (parallel or anti-parallel)."
+    "explanation": "|A × B| = AB sin θ = 0 gives θ = 0° or 180°, so the vectors are collinear."
   },
   {
     "id": "c11-phy-2-mcq-12",
@@ -147,7 +147,7 @@ export const c11Phy2Mcqs = [
       "D):   48 km/h"
     ],
     "correctAnswer": "d",
-    "explanation": "For equal distance intervals, average speed is the harmonic mean: 2 v₁ v₂ / (v₁ + v₂) = 2(40)(60)/(40 + 60) = 4800/100 = 48 km/h."
+    "explanation": "For equal distances, v = 2v₁v₂/(v₁ + v₂) = 2(40)(60)/100 = 48 km/h."
   },
   {
     "id": "c11-phy-2-mcq-13",
@@ -159,7 +159,7 @@ export const c11Phy2Mcqs = [
       "D):   t = 1 s"
     ],
     "correctAnswer": "a",
-    "explanation": "Instantaneous velocity v = dx/dt = 8t − 16. Setting v = 0 gives 8t − 16 = 0 ⇒ t = 2 seconds."
+    "explanation": "v = dx/dt = 8t − 16 = 0 ⇒ t = 2 s."
   },
   {
     "id": "c11-phy-2-mcq-14",
@@ -171,7 +171,7 @@ export const c11Phy2Mcqs = [
       "D):   1 : √2 : √3"
     ],
     "correctAnswer": "b",
-    "explanation": "By Galileo's Law of Odd Numbers distance traversed in the n-th second from rest is sₙ = (g/2)(2n − 1), yielding the consecutive odd integer ratio 1 : 3 : 5."
+    "explanation": "Distance in the nth second sₙ = (g/2)(2n − 1), giving the odd ratio 1 : 3 : 5."
   },
   {
     "id": "c11-phy-2-mcq-15",
@@ -183,7 +183,7 @@ export const c11Phy2Mcqs = [
       "D):   15° and 65°"
     ],
     "correctAnswer": "c",
-    "explanation": "Horizontal range is identical for complementary angles (θ and 90° − θ). Here, 35° + 55° = 90°, so they yield identical ranges."
+    "explanation": "Range is the same for angles θ and 90° − θ; here 35° + 55° = 90°."
   },
   {
     "id": "c11-phy-2-mcq-16",
@@ -195,7 +195,7 @@ export const c11Phy2Mcqs = [
       "D):   tan⁻¹(2) ≈ 63.4°"
     ],
     "correctAnswer": "d",
-    "explanation": "Using the master relation tan θ = 4H/R: with R = 2H, tan θ = 4H/(2H) = 2, so θ = tan⁻¹(2) ≈ 63.43°."
+    "explanation": "tan θ = 4H/R = 4H/2H = 2, so θ = tan⁻¹(2) ≈ 63.4°."
   },
   {
     "id": "c11-phy-2-mcq-17",
@@ -207,7 +207,7 @@ export const c11Phy2Mcqs = [
       "D):   7"
     ],
     "correctAnswer": "a",
-    "explanation": "Since R² = 5² = 25, and A² + B² = 3² + 4² = 9 + 16 = 25, we have R² = A² + B², which means θ = 90° (Pythagorean triplet). Thus A · B = A B cos 90° = 0."
+    "explanation": "3² + 4² = 5², so A ⊥ B (θ = 90°) and A · B = AB cos 90° = 0."
   },
   {
     "id": "c11-phy-2-mcq-18",
@@ -219,7 +219,7 @@ export const c11Phy2Mcqs = [
       "D):   10 seconds"
     ],
     "correctAnswer": "b",
-    "explanation": "Total distance L = 150 + 100 = 250 m. Relative speed in same direction = 54 − 36 = 18 km/h = 18 × (5/18) = 5 m/s. Time t = 250/5 = 50 seconds."
+    "explanation": "Distance = 150 + 100 = 250 m; relative speed = 54 − 36 = 18 km/h = 5 m/s; t = 50 s."
   },
   {
     "id": "c11-phy-2-mcq-19",
@@ -231,7 +231,7 @@ export const c11Phy2Mcqs = [
       "D):   15.4 m s⁻²"
     ],
     "correctAnswer": "c",
-    "explanation": "Frequency ν = 14/22 Hz. ω = 2π ν = 2(22/7)(14/22) = 4 rad/s. Centripetal acceleration a = ω² r = (4)² × 0.8 = 16 × 0.8 = 12.8 m s⁻²."
+    "explanation": "ω = 2π(14/22) = 4 rad/s; a = ω² r = 16 × 0.8 = 12.8 m s⁻²."
   },
   {
     "id": "c11-phy-2-mcq-20",
@@ -243,7 +243,7 @@ export const c11Phy2Mcqs = [
       "D):   4 m s⁻²"
     ],
     "correctAnswer": "d",
-    "explanation": "Velocity v(t) = dr/dt = 3 î + 4t ĵ. Acceleration a(t) = dv/dt = 4 ĵ. Magnitude |a| = 4 m s⁻² at all times (uniform acceleration)."
+    "explanation": "v = 3 î + 4t ĵ, so a = dv/dt = 4 ĵ and |a| = 4 m s⁻² at all times."
   },
   {
     "id": "c11-phy-2-mcq-21",
@@ -255,7 +255,7 @@ export const c11Phy2Mcqs = [
       "D):   11.9 m s⁻¹"
     ],
     "correctAnswer": "a",
-    "explanation": "Relative velocity vector is v(rain) − v(cyclist). Since vectors are orthogonal, relative speed = √[12² + 5²] = √[144 + 25] = √169 = 13 m s⁻¹."
+    "explanation": "The velocities are perpendicular, so relative speed = √(12² + 5²) = √169 = 13 m s⁻¹."
   },
   {
     "id": "c11-phy-2-mcq-22",
@@ -267,7 +267,7 @@ export const c11Phy2Mcqs = [
       "D):   180°"
     ],
     "correctAnswer": "b",
-    "explanation": "A · B = (1)(1) + (1)(−1) = 1 − 1 = 0. Since the dot product is zero and neither vector is null, the angle between them is strictly 90°."
+    "explanation": "A · B = (1)(1) + (1)(−1) = 0, so the vectors are at 90°."
   },
   {
     "id": "c11-phy-2-mcq-23",
@@ -279,7 +279,7 @@ export const c11Phy2Mcqs = [
       "D):   √(g R)"
     ],
     "correctAnswer": "c",
-    "explanation": "Because horizontal acceleration is zero (aₓ = 0), horizontal range is simply R = uₓ × T, which gives uₓ = R/T."
+    "explanation": "aₓ = 0, so R = uₓ T and uₓ = R/T."
   },
   {
     "id": "c11-phy-2-mcq-24",
@@ -291,7 +291,7 @@ export const c11Phy2Mcqs = [
       "D):   s₂ = 3 s₁"
     ],
     "correctAnswer": "d",
-    "explanation": "s₁ = ½ a (10)² = 50a. Total distance in 20 s is s = ½ a (20)² = 200a. Therefore s₂ = s − s₁ = 200a − 50a = 150a = 3(50a) = 3 s₁."
+    "explanation": "s₁ = ½a(10)² = 50a; in 20 s, s = 200a, so s₂ = 150a = 3s₁."
   },
   {
     "id": "c11-phy-2-mcq-25",
@@ -303,6 +303,6 @@ export const c11Phy2Mcqs = [
       "D):   Angular velocity"
     ],
     "correctAnswer": "d",
-    "explanation": "Angular velocity (ω) is an axial vector pointing along the axis of rotation whose spatial sign is governed by the Right-Hand Rule convention, unlike polar vectors (linear velocity, acceleration, momentum) which point along the direction of motion."
+    "explanation": "Angular velocity points along the axis of rotation (right-hand rule): an axial vector."
   }
 ];

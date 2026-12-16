@@ -15,7 +15,7 @@ export const c11Phy10Mcqs = [
       "D):   2π radians"
     ],
     "correctAnswer": "A",
-    "explanation": "In S.H.M, if displacement is x = A cos(ω t), velocity is v = −ω A sin(ω t) = ω A cos(ω t + π/2). Hence velocity leads displacement by a phase angle of π/2 radians."
+    "explanation": "x = A cos ωt gives v = ωA cos(ωt + π/2), so v leads x by π/2."
   },
   {
     "id": "c11-phy-10-mcq-2",
@@ -27,7 +27,7 @@ export const c11Phy10Mcqs = [
       "D):   Time period (T)"
     ],
     "correctAnswer": "B",
-    "explanation": "By definition of S.H.M, Hooke's Law dictates that restoring force is directly proportional to displacement from the mean position and directed toward it: F = −kx."
+    "explanation": "In SHM the restoring force is F = −kx, proportional to displacement x."
   },
   {
     "id": "c11-phy-10-mcq-3",
@@ -51,7 +51,7 @@ export const c11Phy10Mcqs = [
       "D):   Effective length of the pendulum string"
     ],
     "correctAnswer": "D",
-    "explanation": "From T = 2π √(L/g), the period depends exclusively on effective length L and local gravitational acceleration g. It is strictly independent of the bob's mass density, and amplitude."
+    "explanation": "T = 2π√(L/g) depends only on L and g, not on mass, material or (small) amplitude."
   },
   {
     "id": "c11-phy-10-mcq-5",
@@ -63,7 +63,7 @@ export const c11Phy10Mcqs = [
       "D):   4k"
     ],
     "correctAnswer": "A",
-    "explanation": "Spring constant is inversely proportional to spring length (k ∝ 1/L). Halving the length doubles the stiffness to 2k."
+    "explanation": "k ∝ 1/L, so halving the length doubles the spring constant to 2k."
   },
   {
     "id": "c11-phy-10-mcq-6",
@@ -75,7 +75,7 @@ export const c11Phy10Mcqs = [
       "D):   +ω x"
     ],
     "correctAnswer": "B",
-    "explanation": "From the fundamental differential equation of S.H.M (d²x/dt²) + ω² x = 0, the acceleration is a = −ω² x, acting opposite to displacement."
+    "explanation": "From d²x/dt² + ω²x = 0, a = −ω²x, opposite to displacement."
   },
   {
     "id": "c11-phy-10-mcq-7",
@@ -99,7 +99,7 @@ export const c11Phy10Mcqs = [
       "D):   λ/2"
     ],
     "correctAnswer": "D",
-    "explanation": "Nodes occur at intervals of λ/2. The distance between two consecutive nodes (or two consecutive antinodes) is always λ/2."
+    "explanation": "Consecutive nodes (or antinodes) of a standing wave are λ/2 apart."
   },
   {
     "id": "c11-phy-10-mcq-9",
@@ -111,7 +111,7 @@ export const c11Phy10Mcqs = [
       "D):   Only the fundamental frequency"
     ],
     "correctAnswer": "A",
-    "explanation": "In an open organ pipe, antinodes form at both open ends, giving frequencies n(v/2L) = n f₁, so all harmonics are present (1 : 2 : 3 : 4)."
+    "explanation": "Open ends are antinodes, so f = n(v/2L) = nf₁: all harmonics 1 : 2 : 3 : 4."
   },
   {
     "id": "c11-phy-10-mcq-10",
@@ -123,7 +123,7 @@ export const c11Phy10Mcqs = [
       "D):   1 : 4 : 9 : 16"
     ],
     "correctAnswer": "B",
-    "explanation": "With a node at the closed end and an antinode at the open end, the frequencies are (2n − 1)(v/4L), which gives only odd harmonics (1 : 3 : 5 : 7)."
+    "explanation": "Node at the closed end, antinode at the open end: f = (2n − 1)v/4L, so 1 : 3 : 5 : 7."
   },
   {
     "id": "c11-phy-10-mcq-11",
@@ -135,7 +135,7 @@ export const c11Phy10Mcqs = [
       "D):   2π radians (360°)"
     ],
     "correctAnswer": "C",
-    "explanation": "Reflection at a denser or fixed boundary imposes zero displacement at the boundary, requiring an inverted reflected wave with an abrupt phase shift of π radians (180°)."
+    "explanation": "A fixed end cannot move, so the reflected wave is inverted: phase change π (180°)."
   },
   {
     "id": "c11-phy-10-mcq-12",
@@ -147,7 +147,7 @@ export const c11Phy10Mcqs = [
       "D):   Superposition of two waves of slightly different frequencies"
     ],
     "correctAnswer": "D",
-    "explanation": "Beats occur when two collinear sound waves of nearly equal frequencies and comparable amplitudes interfere, producing periodic waxing and waning of loudness at frequency f(b) = |f₁ − f₂|."
+    "explanation": "Superposition of two nearly equal frequencies makes loudness wax and wane at |f₁ − f₂|."
   },
   {
     "id": "c11-phy-10-mcq-13",
@@ -159,7 +159,7 @@ export const c11Phy10Mcqs = [
       "D):   Unchanged"
     ],
     "correctAnswer": "A",
-    "explanation": "From v = √(T/μ), wave speed is directly proportional to √T. Quadrupling tension (T → 4T) causes speed to scale by √4 = 2 times."
+    "explanation": "v = √(T/μ) ∝ √T, so 4T gives √4 = 2 times the speed."
   },
   {
     "id": "c11-phy-10-mcq-14",
@@ -171,7 +171,7 @@ export const c11Phy10Mcqs = [
       "D):   4 seconds"
     ],
     "correctAnswer": "B",
-    "explanation": "A Seconds Pendulum takes exactly 1 second to swing from one extreme to the other (half period), giving a full oscillation time period of T = 2 seconds."
+    "explanation": "It takes 1 s from one extreme to the other, so a full period is T = 2 s."
   },
   {
     "id": "c11-phy-10-mcq-15",
@@ -183,7 +183,7 @@ export const c11Phy10Mcqs = [
       "D):   The adiabatic index γ"
     ],
     "correctAnswer": "C",
-    "explanation": "From v = √(γ P / ρ), by Boyle's Law at constant temperature, P/ρ = constant. Changing pressure causes a proportional change in density, leaving sound speed strictly unaltered."
+    "explanation": "v = √(γP/ρ); at constant temperature P/ρ is constant, so pressure has no effect."
   },
   {
     "id": "c11-phy-10-mcq-16",
@@ -195,7 +195,7 @@ export const c11Phy10Mcqs = [
       "D):   T/12"
     ],
     "correctAnswer": "D",
-    "explanation": "x = A sin ωt, so A/2 = A sin ωt and sin ωt = 1/2. Then ωt = π/6, that is (2π/T)t = π/6, which gives t = T/12."
+    "explanation": "A/2 = A sin ωt ⇒ ωt = π/6 ⇒ (2π/T)t = π/6 ⇒ t = T/12."
   },
   {
     "id": "c11-phy-10-mcq-17",
@@ -207,7 +207,7 @@ export const c11Phy10Mcqs = [
       "D):   10%"
     ],
     "correctAnswer": "A",
-    "explanation": "T ∝ √L. New length is 1.44 L₁, so new period is T₂ = √1.44 T₁ = 1.20 T₁, representing an increase of 0.20 = 20%."
+    "explanation": "T ∝ √L: T₂ = √1.44 T₁ = 1.20 T₁, an increase of 20%."
   },
   {
     "id": "c11-phy-10-mcq-18",
@@ -219,7 +219,7 @@ export const c11Phy10Mcqs = [
       "D):   8 Hz and 0.125 s"
     ],
     "correctAnswer": "B",
-    "explanation": "Beat frequency is f(b) = |260 − 256| = 4 Hz. The beat period is T(b) = 1/f(b) = 1/4 = 0.25 seconds."
+    "explanation": "f(b) = 260 − 256 = 4 Hz; beat period = 1/4 = 0.25 s."
   },
   {
     "id": "c11-phy-10-mcq-19",
@@ -243,7 +243,7 @@ export const c11Phy10Mcqs = [
       "D):   600 Hz"
     ],
     "correctAnswer": "D",
-    "explanation": "A closed pipe gives only odd harmonics (1 : 3 : 5). The first overtone is the 3rd harmonic: 3 × 200 = 600 Hz."
+    "explanation": "A closed pipe has only odd harmonics, so the first overtone is 3 × 200 = 600 Hz."
   },
   {
     "id": "c11-phy-10-mcq-21",
@@ -255,7 +255,7 @@ export const c11Phy10Mcqs = [
       "D):   10 m"
     ],
     "correctAnswer": "A",
-    "explanation": "Comparing with y = A sin(ω t − kx), wave number is k = 2π m⁻¹. Since k = (2π / λ), we have λ = 2π/2π = 1.0 m."
+    "explanation": "k = 2π m⁻¹ and k = 2π/λ, so λ = 2π/2π = 1.0 m."
   },
   {
     "id": "c11-phy-10-mcq-22",
@@ -291,7 +291,7 @@ export const c11Phy10Mcqs = [
       "D):   292 Hz"
     ],
     "correctAnswer": "D",
-    "explanation": "Initial possible frequencies are 288 ± 4 = 292 Hz or 284 Hz. Waxing decreases the fork frequency. If frequency was 292 Hz decreasing it brings it closer to 288 Hz, reducing beats to 2. If it were 284 Hz decreasing it would increase beat frequency beyond 4. Thus, original frequency was 292 Hz."
+    "explanation": "It is 292 or 284 Hz; wax lowers frequency, and only 292 Hz then gives fewer beats."
   },
   {
     "id": "c11-phy-10-mcq-25",
@@ -303,6 +303,6 @@ export const c11Phy10Mcqs = [
       "D):   T/√2"
     ],
     "correctAnswer": "D",
-    "explanation": "When accelerating upward with a = g, effective gravity is g + a = 2g. The new period is T' = 2π√(L/2g) = T/√2."
+    "explanation": "Effective g = g + a = 2g, so T' = 2π√(L/2g) = T/√2."
   }
 ];

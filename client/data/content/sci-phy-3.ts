@@ -869,7 +869,7 @@ export const sciPhy3: ChapterContent = {
         "D):   With the key only"
       ],
       "correctAnswer": "B",
-      "explanation": "A voltmeter measures the potential difference between two points, so it is connected across them in parallel."
+      "explanation": "A voltmeter measures potential difference between two points, so it goes in parallel."
     },
     {
       "id": "sp3-mcq-6",

@@ -15,7 +15,7 @@ export const c11Phy8Mcqs = [
       "D):   Pressure"
     ],
     "correctAnswer": "B",
-    "explanation": "The Zeroth Law states that two systems in thermal equilibrium with a third system are in mutual thermal equilibrium with each other, establishing temperature as the universal state property governing thermal equilibrium."
+    "explanation": "Two systems each in equilibrium with a third are in equilibrium: this defines temperature."
   },
   {
     "id": "c11-phy-8-mcq-2",
@@ -27,7 +27,7 @@ export const c11Phy8Mcqs = [
       "D):   It freely exchanges both energy and matter across its boundary"
     ],
     "correctAnswer": "C",
-    "explanation": "An isolated system is enclosed by a rigid, adiabatic, impermeable boundary, completely preventing the exchange of both matter and energy (heat or work) with the external surroundings."
+    "explanation": "An isolated system's boundary lets neither matter nor energy (heat or work) pass."
   },
   {
     "id": "c11-phy-8-mcq-3",
@@ -39,7 +39,7 @@ export const c11Phy8Mcqs = [
       "D):   W = n Cₚ ΔT"
     ],
     "correctAnswer": "A",
-    "explanation": "In an isochoric process, volume remains strictly constant (dV = 0). Since thermodynamic work is W = ∫ P dV, no boundary displacement occurs, so W = 0."
+    "explanation": "Volume is constant (dV = 0), so W = ∫ P dV = 0."
   },
   {
     "id": "c11-phy-8-mcq-4",
@@ -51,7 +51,7 @@ export const c11Phy8Mcqs = [
       "D):   Law of Conservation of Energy"
     ],
     "correctAnswer": "D",
-    "explanation": "The First Law (ΔQ = ΔU + ΔW) asserts that energy supplied as heat is conserved by increasing internal energy and performing external mechanical work, embodying the Law of Conservation of Energy."
+    "explanation": "ΔQ = ΔU + ΔW: heat supplied goes into internal energy and work, so energy is conserved."
   },
   {
     "id": "c11-phy-8-mcq-5",
@@ -63,7 +63,7 @@ export const c11Phy8Mcqs = [
       "D):   ΔU = W/2"
     ],
     "correctAnswer": "B",
-    "explanation": "According to Joule's law, the internal energy of an ideal gas depends exclusively on temperature (U = n Cᵥ T). In an isothermal process, ΔT = 0, which implies ΔU = 0."
+    "explanation": "An ideal gas's U depends only on T; isothermal means ΔT = 0, so ΔU = 0."
   },
   {
     "id": "c11-phy-8-mcq-6",
@@ -75,7 +75,7 @@ export const c11Phy8Mcqs = [
       "D):   The temperature drops to absolute zero"
     ],
     "correctAnswer": "A",
-    "explanation": "In an adiabatic expansion dQ = 0. By the First Law dW = −dU. Since the gas performs positive work (dW > 0), its internal energy must decrease (dU < 0), resulting in a temperature drop (cooling)."
+    "explanation": "dQ = 0, so dW = −dU; the gas does work, so U falls and the gas cools."
   },
   {
     "id": "c11-phy-8-mcq-7",
@@ -87,7 +87,7 @@ export const c11Phy8Mcqs = [
       "D):   Adiabatic slope is positive while isothermal slope is negative"
     ],
     "correctAnswer": "C",
-    "explanation": "Differentiating P V = const gives (dP/dV)(iso) = −P/V, whereas differentiating P Vᵞ = const gives (dP/dV)(adia) = −γ(P/V). Thus, (dP/dV)(adia) = γ × (dP/dV)(iso). Since γ > 1, the adiabatic slope is γ times steeper."
+    "explanation": "Isothermal slope = −P/V, adiabatic slope = −γP/V; γ > 1, so adiabatic is γ times steeper."
   },
   {
     "id": "c11-phy-8-mcq-8",
@@ -99,7 +99,7 @@ export const c11Phy8Mcqs = [
       "D):   P"
     ],
     "correctAnswer": "D",
-    "explanation": "Isothermal bulk modulus is E(θ) = −V (dP/dV)(iso). Substituting (dP/dV)(iso) = −P/V gives E(θ) = −V (−P/V) = P. It is numerically equal to the gas pressure."
+    "explanation": "E(θ) = −V(dP/dV) and (dP/dV) = −P/V for isothermal, so E(θ) = P."
   },
   {
     "id": "c11-phy-8-mcq-9",
@@ -111,7 +111,7 @@ export const c11Phy8Mcqs = [
       "D):   Reversible expansion of an ideal gas"
     ],
     "correctAnswer": "B",
-    "explanation": "The Kelvin-Planck statement asserts that it is impossible to construct a cyclic heat engine operating on a single reservoir that converts all absorbed heat into work with zero heat rejection to a sink (η < 100% always)."
+    "explanation": "No cyclic engine can turn all absorbed heat into work without rejecting some to a sink."
   },
   {
     "id": "c11-phy-8-mcq-10",
@@ -123,7 +123,7 @@ export const c11Phy8Mcqs = [
       "D):   Infinite"
     ],
     "correctAnswer": "A",
-    "explanation": "In a clockwise cycle, the upper expansion path occurs at higher pressures than the lower compression path. The positive expansion area exceeds the negative compression area, yielding positive net work output (Heat Engine)."
+    "explanation": "Clockwise, expansion is at higher pressure than compression, so net work is positive."
   },
   {
     "id": "c11-phy-8-mcq-11",
@@ -135,7 +135,7 @@ export const c11Phy8Mcqs = [
       "D):   1 − (T₂ / T₁)"
     ],
     "correctAnswer": "D",
-    "explanation": "Carnot efficiency is given by η = W/Q₁ = 1 − (Q₂/Q₁). For a reversible cycle, Q₂/Q₁ = T₂ / T₁, which yields η = 1 − (T₂ / T₁) = (T₁ − T₂)/T₁."
+    "explanation": "η = 1 − Q₂/Q₁ and Q₂/Q₁ = T₂/T₁ for a reversible cycle, so η = 1 − T₂/T₁."
   },
   {
     "id": "c11-phy-8-mcq-12",
@@ -147,7 +147,7 @@ export const c11Phy8Mcqs = [
       "D):   Dimensionless and [M⁰ L⁰ T⁰]"
     ],
     "correctAnswer": "C",
-    "explanation": "From dS = dQ(rev)/T, the SI unit of entropy is Joule per Kelvin (J/K or J·K⁻¹), with dimensional formula [M¹ L² T⁻² K⁻¹]."
+    "explanation": "dS = dQ/T, so entropy is in J/K with dimensions [M¹ L² T⁻² K⁻¹]."
   },
   {
     "id": "c11-phy-8-mcq-13",
@@ -159,7 +159,7 @@ export const c11Phy8Mcqs = [
       "D):   Oscillates between positive and negative values"
     ],
     "correctAnswer": "A",
-    "explanation": "The Principle of Increase of Entropy (Second Law) states that all spontaneous natural processes are irreversible and generate entropy, meaning ΔS(universe) > 0 continuously (defining the arrow of time)."
+    "explanation": "Spontaneous processes are irreversible and create entropy, so ΔS(universe) > 0."
   },
   {
     "id": "c11-phy-8-mcq-14",
@@ -171,7 +171,7 @@ export const c11Phy8Mcqs = [
       "D):   1.28 (9/7)"
     ],
     "correctAnswer": "B",
-    "explanation": "For a monoatomic gas with 3 translational degrees of freedom: Cᵥ = (3/2)R and Cₚ = Cᵥ + R = (5/2)R. Thus, γ = Cₚ/Cᵥ = (5/2)/(3/2) = 5/3 ≈ 1.67."
+    "explanation": "Monoatomic: Cᵥ = (3/2)R, Cₚ = (5/2)R, so γ = 5/3 ≈ 1.67."
   },
   {
     "id": "c11-phy-8-mcq-15",
@@ -183,7 +183,7 @@ export const c11Phy8Mcqs = [
       "D):   Gradually increase over time"
     ],
     "correctAnswer": "D",
-    "explanation": "The refrigerator rejects heat Q₁ = Q₂ + W into the room, where W is the electrical work input. Because Q₁ > Q₂, more heat is released from the condenser into the room than is extracted from the room air, gradually warming the room."
+    "explanation": "It gives out Q₁ = Q₂ + W, more than the Q₂ it takes in, so the room warms up."
   },
   {
     "id": "c11-phy-8-mcq-16",
@@ -195,7 +195,7 @@ export const c11Phy8Mcqs = [
       "D):   2494 J"
     ],
     "correctAnswer": "C",
-    "explanation": "Work done in isothermal expansion is W = n R T ln(V₂/V₁) = 1 × 8.314 × 300 × ln(2) = 2494.2 × 0.69315 ≈ 1728.9 J ≈ 1729 J."
+    "explanation": "W = nRT ln(V₂/V₁) = 1 × 8.314 × 300 × 0.693 ≈ 1729 J."
   },
   {
     "id": "c11-phy-8-mcq-17",
@@ -207,7 +207,7 @@ export const c11Phy8Mcqs = [
       "D):   16.0"
     ],
     "correctAnswer": "A",
-    "explanation": "From Poisson's relation T Vᵞ⁻¹ = const: T₂ / T₁ = (V₁/V₂)ᵞ⁻¹ = 32 raised to the power (1.4 − 1) = 32 to the power 0.4 = 2² = 4.0."
+    "explanation": "TVᵞ⁻¹ = constant: T₂/T₁ = 32 to the power 0.4 = 2² = 4."
   },
   {
     "id": "c11-phy-8-mcq-18",
@@ -243,7 +243,7 @@ export const c11Phy8Mcqs = [
       "D):   −500 J"
     ],
     "correctAnswer": "C",
-    "explanation": "Work done is W = P ΔV = (2.0 × 10⁵ Pa) × (0.005 m³) = 1000 J. From the First Law: ΔU = ΔQ − W = 1500 J − 1000 J = +500 J."
+    "explanation": "W = PΔV = 2.0 × 10⁵ × 0.005 = 1000 J; ΔU = ΔQ − W = 1500 − 1000 = 500 J."
   },
   {
     "id": "c11-phy-8-mcq-21",
@@ -255,7 +255,7 @@ export const c11Phy8Mcqs = [
       "D):   β = 1 / η"
     ],
     "correctAnswer": "A",
-    "explanation": "Since η = W/Q₁ = 1 − (Q₂/Q₁) ⇒ Q₂/Q₁ = 1 − η, and β = Q₂/W = Q₂/(Q₁ − Q₂) = (Q₂/Q₁) / [1 − (Q₂/Q₁)] = (1 − η) / η."
+    "explanation": "Q₂/Q₁ = 1 − η and β = Q₂/(Q₁ − Q₂) = (1 − η)/η."
   },
   {
     "id": "c11-phy-8-mcq-22",
@@ -267,7 +267,7 @@ export const c11Phy8Mcqs = [
       "D):   1662.8 J"
     ],
     "correctAnswer": "D",
-    "explanation": "Adiabatic work is W = n R (T₁ − T₂)/(γ − 1) = [2 × 8.314 × 50] / (1.5 − 1) = [831.4] / 0.5 = 1662.8 J."
+    "explanation": "W = nR(T₁ − T₂)/(γ − 1) = (2 × 8.314 × 50)/0.5 = 1662.8 J."
   },
   {
     "id": "c11-phy-8-mcq-23",
@@ -279,7 +279,7 @@ export const c11Phy8Mcqs = [
       "D):   200 J"
     ],
     "correctAnswer": "B",
-    "explanation": "Over a complete cycle, ΔU = 0. Therefore, W = Q₁ − Q₂ ⇒ Q₂ = Q₁ − W = 800 J − 200 J = 600 J."
+    "explanation": "In a cycle ΔU = 0, so Q₂ = Q₁ − W = 800 − 200 = 600 J."
   },
   {
     "id": "c11-phy-8-mcq-24",
@@ -291,7 +291,7 @@ export const c11Phy8Mcqs = [
       "D):   −336 J/K"
     ],
     "correctAnswer": "C",
-    "explanation": "Heat released during freezing is Q = −m L(f) = −100 g × 336 J/g = −33,600 J. At T = 273.15 K: ΔS = Q/T = −33,600/273.15 ≈ −123.0 J/K."
+    "explanation": "Q = −mL = −100 × 336 = −33,600 J; ΔS = Q/T = −33,600/273 ≈ −123 J/K."
   },
   {
     "id": "c11-phy-8-mcq-25",
@@ -303,6 +303,6 @@ export const c11Phy8Mcqs = [
       "D):   500 K"
     ],
     "correctAnswer": "D",
-    "explanation": "From η = 1 − (T₂ / T₁): 0.40 = 1 − (300/T₁) ⇒ 300/T₁ = 0.60 ⇒ T₁ = 300/0.60 = 500 K (or 227°C)."
+    "explanation": "0.40 = 1 − 300/T₁ ⇒ 300/T₁ = 0.60 ⇒ T₁ = 500 K."
   }
 ];

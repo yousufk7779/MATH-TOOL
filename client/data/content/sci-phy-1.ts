@@ -757,7 +757,7 @@ export const sciPhy1: ChapterContent = {
         "D):   Between P and F"
       ],
       "correctAnswer": "D",
-      "explanation": "Only for an object between P and F do the reflected rays diverge, giving a virtual, erect, enlarged image."
+      "explanation": "Only between P and F do reflected rays diverge, giving a virtual, erect, enlarged image."
     },
     {
       "id": "sp1-mcq-6",
@@ -769,7 +769,7 @@ export const sciPhy1: ChapterContent = {
         "D):   Same-size images"
       ],
       "correctAnswer": "B",
-      "explanation": "A convex mirror always gives an erect, diminished image, so a larger area behind is visible."
+      "explanation": "A convex mirror always gives an erect, diminished image, showing a wider area behind."
     },
     {
       "id": "sp1-mcq-7",
@@ -805,7 +805,7 @@ export const sciPhy1: ChapterContent = {
         "D):   Zero"
       ],
       "correctAnswer": "B",
-      "explanation": "The object is placed to the left of the mirror or lens, against the direction of incident light, so u is negative."
+      "explanation": "The object is left of the mirror or lens, against incident light, so u is negative."
     },
     {
       "id": "sp1-mcq-10",
@@ -889,7 +889,7 @@ export const sciPhy1: ChapterContent = {
         "D):   Converging"
       ],
       "correctAnswer": "B",
-      "explanation": "Refraction at the two parallel faces is equal and opposite, so ∠e = ∠i and the ray is only shifted sideways."
+      "explanation": "Refraction at the parallel faces cancels out, so ∠e = ∠i and the ray is only shifted."
     },
     {
       "id": "sp1-mcq-17",
@@ -925,7 +925,7 @@ export const sciPhy1: ChapterContent = {
         "D):   Real and enlarged"
       ],
       "correctAnswer": "B",
-      "explanation": "A concave lens diverges light, so the image is always virtual, erect and diminished, between F₁ and O."
+      "explanation": "A concave lens diverges light, so its image is always virtual, erect and diminished."
     },
     {
       "id": "sp1-mcq-20",

@@ -76,7 +76,7 @@ export const c11EngH1: ChapterContent = {
         "D):   She was the head teacher of the school"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The school was attached to the temple. While the children studied, she sat inside reading the scriptures.</div>"
+      "explanation": "<div style='text-align: justify;'>The school was attached to the temple, and she sat inside reading the scriptures.</div>"
     },
     {
       "id": "c11-eng-h1-mcq-6",
@@ -112,7 +112,7 @@ export const c11EngH1: ChapterContent = {
         "D):   A grand feast in the drawing room"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>She collected the women of the neighbourhood, thumped an old drum and sang of the homecoming of warriors.</div>"
+      "explanation": "<div style='text-align: justify;'>She gathered the women, thumped an old drum and sang of the homecoming of warriors.</div>"
     },
     {
       "id": "c11-eng-h1-mcq-9",
@@ -124,7 +124,7 @@ export const c11EngH1: ChapterContent = {
         "D):   Metaphor"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>She is spoken of directly as an expanse of serenity, without ‘like’ or ‘as’. This is a metaphor.</div>"
+      "explanation": "<div style='text-align: justify;'>She is called an expanse of serenity without ‘like’ or ‘as’, so it is a metaphor.</div>"
     },
     {
       "id": "c11-eng-h1-mcq-10",
@@ -196,7 +196,7 @@ export const c11EngH1: ChapterContent = {
         "D):   The family threw them into the holy river"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The sparrows did not touch the bread. Next morning the sweeper swept the crumbs into the dustbin.</div>"
+      "explanation": "<div style='text-align: justify;'>The sparrows did not touch the bread; next morning the sweeper swept it into the dustbin.</div>"
     },
     {
       "id": "c11-eng-h1-mcq-16",
@@ -208,7 +208,7 @@ export const c11EngH1: ChapterContent = {
         "D):   (A) is false, but (R) is true"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>(A) is true because she accepted her seclusion without complaint. (R) is false because her love never died. She kissed him at parting and embraced him on his return.</div>"
+      "explanation": "<div style='text-align: justify;'>(A) is true: she bore her seclusion calmly. (R) is false: her love for him never died.</div>"
     },
     {
       "id": "c11-eng-h1-mcq-17",
@@ -220,7 +220,7 @@ export const c11EngH1: ChapterContent = {
         "D):   He had known her only as a very old woman"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>For twenty years she had looked the same to him, so he could not imagine her young and playing games.</div>"
+      "explanation": "<div style='text-align: justify;'>He had known her as old for twenty years, so he could not imagine her young.</div>"
     },
     {
       "id": "c11-eng-h1-mcq-18",
@@ -244,7 +244,7 @@ export const c11EngH1: ChapterContent = {
         "D):   She asked her grandson to read science to her"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>She had missed her evening prayers, so she refused to waste time talking and prayed to the end.</div>"
+      "explanation": "<div style='text-align: justify;'>Having missed her prayers, she would not waste time talking and prayed to the end.</div>"
     },
     {
       "id": "c11-eng-h1-mcq-20",
@@ -256,7 +256,7 @@ export const c11EngH1: ChapterContent = {
         "D):   Fast motor buses and slow village footpaths"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>In the village the two were always together and faith was part of life. In the city she was left alone.</div>"
+      "explanation": "<div style='text-align: justify;'>In the village they were always together; in the city she was left lonely.</div>"
     }
   ],
   "summary": [],

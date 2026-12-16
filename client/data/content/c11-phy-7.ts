@@ -15,7 +15,7 @@ export const c11Phy7Mcqs = [
       "D):   At all stress values up to the ultimate tensile strength"
     ],
     "correctAnswer": "b",
-    "explanation": "Hooke's Law (Stress ∝ Strain) is strictly valid only up to the proportionality limit (Point A on the stress-strain curve), beyond which stress ceases to vary linearly with strain."
+    "explanation": "Stress ∝ strain holds only up to the proportional limit of the stress-strain curve."
   },
   {
     "id": "c11-phy-7-mcq-2",
@@ -27,7 +27,7 @@ export const c11Phy7Mcqs = [
       "D):   Indeterminate"
     ],
     "correctAnswer": "c",
-    "explanation": "For a perfectly rigid body, the strain produced is zero (ΔL = 0) regardless of the applied stress. Since Young's modulus is Y = Stress/Strain = Stress/0, Y = ∞ (infinite)."
+    "explanation": "A rigid body has zero strain, so Y = stress/strain = stress/0 = ∞."
   },
   {
     "id": "c11-phy-7-mcq-3",
@@ -39,7 +39,7 @@ export const c11Phy7Mcqs = [
       "D):   Dimensionless and [M⁰ L⁰ T⁰]"
     ],
     "correctAnswer": "a",
-    "explanation": "Young's modulus Y = (F/A)/(ΔL/L). Since strain is dimensionless, the unit of Y is the unit of stress: N/m² (or Pascal, Pa), with dimensional formula [M¹ L⁻¹ T⁻²]."
+    "explanation": "Strain has no unit, so Y has the unit of stress, N/m² (Pa), and dimensions [M¹ L⁻¹ T⁻²]."
   },
   {
     "id": "c11-phy-7-mcq-4",
@@ -51,7 +51,7 @@ export const c11Phy7Mcqs = [
       "D):   Steel generates a far larger restoring stress than rubber for the same strain (Y of steel > Y of rubber)"
     ],
     "correctAnswer": "d",
-    "explanation": "Elasticity measures the resistance to deforming force and the magnitude of internal restoring stress generated per unit strain. Because steel requires a much greater force to produce a given elongation, Y of steel ≫ Y of rubber, making steel strictly more elastic."
+    "explanation": "Steel needs much more stress for the same strain, so Y of steel ≫ Y of rubber."
   },
   {
     "id": "c11-phy-7-mcq-5",
@@ -63,7 +63,7 @@ export const c11Phy7Mcqs = [
       "D):   Pitot tube"
     ],
     "correctAnswer": "b",
-    "explanation": "Hydraulic brakes operate on Pascal's law: pedal pressure applied to master cylinder fluid is transmitted undiminished through brake fluid lines to slave cylinders at all four wheels, exerting large multiplied braking forces."
+    "explanation": "Pedal pressure passes undiminished through the brake fluid to all wheels: Pascal's law."
   },
   {
     "id": "c11-phy-7-mcq-6",
@@ -75,7 +75,7 @@ export const c11Phy7Mcqs = [
       "D):   J/m²"
     ],
     "correctAnswer": "a",
-    "explanation": "From Newton's law of viscosity F = η A (dv/dx), η = F / [A (dv/dx)] has the SI unit N·s/m² = Pa·s, also termed the Poiseuille (Pl). Note: 1 Poiseuille = 10 Poise (CGS)."
+    "explanation": "η = F/[A(dv/dx)], so its SI unit is N·s/m² = Pa·s, called the poiseuille."
   },
   {
     "id": "c11-phy-7-mcq-7",
@@ -87,7 +87,7 @@ export const c11Phy7Mcqs = [
       "D):   Inversely proportional to r²"
     ],
     "correctAnswer": "c",
-    "explanation": "Terminal velocity is given by vₜ = (2/9) [r² (ρ − σ) g / η]. Hence, terminal velocity is directly proportional to the square of the sphere's radius (vₜ ∝ r²)."
+    "explanation": "vₜ = (2/9) r²(ρ − σ)g/η, so vₜ ∝ r²."
   },
   {
     "id": "c11-phy-7-mcq-8",
@@ -99,7 +99,7 @@ export const c11Phy7Mcqs = [
       "D):   Nearly 0° (acute)"
     ],
     "correctAnswer": "d",
-    "explanation": "For pure water and clean glass, the adhesive attraction between water and glass molecules strongly overwhelms cohesive water forces, pulling the liquid into a fully wetting concave meniscus with an angle of contact θ ≈ 0°."
+    "explanation": "Adhesion of water to clean glass far exceeds cohesion, so water wets it and θ ≈ 0°."
   },
   {
     "id": "c11-phy-7-mcq-9",
@@ -111,7 +111,7 @@ export const c11Phy7Mcqs = [
       "D):   8T/R"
     ],
     "correctAnswer": "b",
-    "explanation": "A liquid droplet has only one free liquid-air interface. From the virtual work method, the excess pressure across this single spherical boundary is ΔP = 2T/R."
+    "explanation": "A drop has only one surface, so the excess pressure inside is ΔP = 2T/R."
   },
   {
     "id": "c11-phy-7-mcq-10",
@@ -123,7 +123,7 @@ export const c11Phy7Mcqs = [
       "D):   100°C (373 K)"
     ],
     "correctAnswer": "a",
-    "explanation": "Due to anomalous thermal expansion caused by the progressive collapse of open hydrogen-bonded cage structures, water contracts when heated from 0°C to 4°C, reaching its minimum volume and maximum density at exactly 4°C."
+    "explanation": "Water contracts on heating from 0°C to 4°C, so its density is greatest at 4°C."
   },
   {
     "id": "c11-phy-7-mcq-11",
@@ -135,7 +135,7 @@ export const c11Phy7Mcqs = [
       "D):   1 : 2 : 3"
     ],
     "correctAnswer": "d",
-    "explanation": "For an isotropic solid, β = 2α and γ = 3α. Therefore, the ratio of coefficients of expansion is α : β : γ = α : 2α : 3α = 1 : 2 : 3."
+    "explanation": "β = 2α and γ = 3α, so α : β : γ = 1 : 2 : 3."
   },
   {
     "id": "c11-phy-7-mcq-12",
@@ -147,7 +147,7 @@ export const c11Phy7Mcqs = [
       "D):   Cₚ / Cᵥ = R"
     ],
     "correctAnswer": "c",
-    "explanation": "Mayer's Relation is Cₚ − Cᵥ = R, expressing that at constant pressure extra thermal energy equal to external expansion work (P ΔV = R ΔT) must be supplied per mole per degree rise."
+    "explanation": "Mayer's relation: Cₚ − Cᵥ = R, the extra heat being the expansion work per mole per K."
   },
   {
     "id": "c11-phy-7-mcq-13",
@@ -159,7 +159,7 @@ export const c11Phy7Mcqs = [
       "D):   Advection"
     ],
     "correctAnswer": "a",
-    "explanation": "Thermal radiation travels via electromagnetic waves (infrared radiation) at the speed of light (3 × 10⁸ m/s) and requires no material medium, allowing solar energy to traverse empty interplanetary space to reach Earth."
+    "explanation": "Radiation travels as electromagnetic waves, which need no medium, so it crosses vacuum."
   },
   {
     "id": "c11-phy-7-mcq-14",
@@ -171,7 +171,7 @@ export const c11Phy7Mcqs = [
       "D):   λ(max) = b · T²"
     ],
     "correctAnswer": "b",
-    "explanation": "Wien's Displacement Law states that λ(max) · T = b = 2.898 × 10⁻³ m·K, meaning that as a blackbody becomes hotter, the wavelength of peak radiative emission shifts inversely toward shorter wavelengths."
+    "explanation": "Wien's law: λ(max) · T = b = 2.898 × 10⁻³ m·K; hotter bodies peak at shorter λ."
   },
   {
     "id": "c11-phy-7-mcq-15",
@@ -183,7 +183,7 @@ export const c11Phy7Mcqs = [
       "D):   T⁴"
     ],
     "correctAnswer": "d",
-    "explanation": "Stefan-Boltzmann Law states that E = σ T⁴, where E is total radiant emissive power, σ is the Stefan-Boltzmann constant (5.67 × 10⁻⁸ W/m²·K⁴), and T is absolute temperature in Kelvin."
+    "explanation": "Stefan-Boltzmann law: E = σT⁴, so the emitted power per unit area ∝ T⁴."
   },
   {
     "id": "c11-phy-7-mcq-16",
@@ -195,7 +195,7 @@ export const c11Phy7Mcqs = [
       "D):   (1/4) F · ΔL"
     ],
     "correctAnswer": "c",
-    "explanation": "Since restoring force increases linearly from 0 to F, average restoring force during stretching is (0 + F)/2 = F/2. Work done stored as elastic potential energy is U = Average Force × Extension = (1/2) F · ΔL."
+    "explanation": "Force rises from 0 to F, average F/2, so U = (F/2) × ΔL = (1/2) F · ΔL."
   },
   {
     "id": "c11-phy-7-mcq-17",
@@ -207,7 +207,7 @@ export const c11Phy7Mcqs = [
       "D):   4 ΔL"
     ],
     "correctAnswer": "a",
-    "explanation": "Elongation is ΔL = F L/(π r² Y). For the second wire: ΔL' = F (2L) / [π (2r)² Y] = 2 F L / [4 π r² Y] = (1/2) ΔL. The elongation becomes half of the original elongation."
+    "explanation": "ΔL = FL/(πr²Y); with 2L and 2r, ΔL' = F(2L)/[π(2r)²Y] = ΔL/2."
   },
   {
     "id": "c11-phy-7-mcq-18",
@@ -231,7 +231,7 @@ export const c11Phy7Mcqs = [
       "D):   2 × ∛4 ≈ 3.17 m/s"
     ],
     "correctAnswer": "d",
-    "explanation": "By conservation of volume: (4/3)π R³ = 2 × (4/3)π r³ ⇒ R = ∛2 r. Since terminal speed vₜ ∝ r²: v′/v = (R/r)² = (∛2)² = ∛4. Thus v′ = 2.0 × ∛4 ≈ 2.0 × 1.587 = 3.17 m/s."
+    "explanation": "R³ = 2r³, so R = ∛2 r; vₜ ∝ r² gives v′ = 2.0 × (∛2)² = 2 × ∛4 ≈ 3.17 m/s."
   },
   {
     "id": "c11-phy-7-mcq-20",
@@ -243,7 +243,7 @@ export const c11Phy7Mcqs = [
       "D):   4 h"
     ],
     "correctAnswer": "c",
-    "explanation": "According to Jurin's Law, capillary ascent is inversely proportional to bore radius: h = 2T cosθ/(r ρ g) ⇒ h ∝ 1/r. Halving the radius doubles the ascent height to 2h."
+    "explanation": "h = 2T cos θ/(rρg), so h ∝ 1/r; halving r doubles the height to 2h."
   },
   {
     "id": "c11-phy-7-mcq-21",
@@ -255,7 +255,7 @@ export const c11Phy7Mcqs = [
       "D):   48π R² T"
     ],
     "correctAnswer": "a",
-    "explanation": "A soap bubble has 2 free surfaces, so total area is A = 2 × (4π R²) = 8π R². Increase in area is ΔA = 8π [(2R)² − R²] = 8π (4R² − R²) = 24π R². Work done is W = T · ΔA = 24π R² T."
+    "explanation": "Two surfaces: ΔA = 2 × 4π[(2R)² − R²] = 24πR², so W = T ΔA = 24π R² T."
   },
   {
     "id": "c11-phy-7-mcq-22",
@@ -267,7 +267,7 @@ export const c11Phy7Mcqs = [
       "D):   1.2 × 10⁻⁵ K⁻¹"
     ],
     "correctAnswer": "d",
-    "explanation": "Coefficient of linear expansion is α = ΔL/(L₀ ΔT) = (1.2 × 10⁻³ m)/(1.0 m × 100 K) = 1.2 × 10⁻⁵ K⁻¹."
+    "explanation": "α = ΔL/(L₀ ΔT) = (1.2 × 10⁻³ m)/(1.0 m × 100 K) = 1.2 × 10⁻⁵ K⁻¹."
   },
   {
     "id": "c11-phy-7-mcq-23",
@@ -279,7 +279,7 @@ export const c11Phy7Mcqs = [
       "D):   3 K"
     ],
     "correctAnswer": "b",
-    "explanation": "In series combination of two slabs of equal thickness: K(eq) = 2 K₁ K₂/(K₁ + K₂) = 2(K)(2K)/(K + 2K) = 4K² / 3K = (4/3) K."
+    "explanation": "In series with equal thickness, K(eq) = 2K₁K₂/(K₁ + K₂) = 2(K)(2K)/3K = (4/3) K."
   },
   {
     "id": "c11-phy-7-mcq-24",
@@ -291,7 +291,7 @@ export const c11Phy7Mcqs = [
       "D):   81 E"
     ],
     "correctAnswer": "c",
-    "explanation": "Initial temperature T₁ = 27 + 273 = 300 K. Final temperature T₂ = 327 + 273 = 600 K = 2 T₁. By Stefan-Boltzmann Law, E ∝ T⁴. Therefore, E₂/E₁ = (T₂ / T₁)⁴ = (600/300)⁴ = 2⁴ = 16. The rate becomes 16 E."
+    "explanation": "E ∝ T⁴ and T₂ = 600 K = 2T₁, so E₂ = 2⁴ E = 16 E."
   },
   {
     "id": "c11-phy-7-mcq-25",
@@ -303,6 +303,6 @@ export const c11Phy7Mcqs = [
       "D):   960 nm"
     ],
     "correctAnswer": "d",
-    "explanation": "By Wien's Displacement Law: λ(max) · T = constant ⇒ λ₁ T₁ = λ₂ T₂. Therefore, λ₂ = λ₁ × (T₁ / T₂) = 480 nm × (6000 K/3000 K) = 480 × 2 = 960 nm (in the near-infrared spectrum)."
+    "explanation": "λ₁T₁ = λ₂T₂ ⇒ λ₂ = 480 nm × (6000/3000) = 960 nm."
   }
 ];
