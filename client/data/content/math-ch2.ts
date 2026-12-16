@@ -95,7 +95,7 @@ export const mathCh2: ChapterContent = {
       "D):   4"
     ],
     "correctAnswer": "B",
-    "explanation": "A quadratic polynomial is of the standard form ax² + bx + c, where the highest power of the variable is 2."
+    "explanation": "In ax² + bx + c, the highest power of x is 2, so the degree is 2."
   },
   {
     "id": "ch2-mcq-3",
@@ -119,7 +119,7 @@ export const mathCh2: ChapterContent = {
       "D):   Infinite"
     ],
     "correctAnswer": "B",
-    "explanation": "A polynomial of degree n can have at most n real zeroes. Therefore, a quadratic polynomial (degree 2) has at most 2 zeroes."
+    "explanation": "A polynomial of degree n has at most n zeroes, so a quadratic has at most 2."
   },
   {
     "id": "ch2-mcq-5",
@@ -143,7 +143,7 @@ export const mathCh2: ChapterContent = {
       "D):   −c / a"
     ],
     "correctAnswer": "B",
-    "explanation": "For any quadratic polynomial ax² + bx + c, the sum of zeroes α + β is equal to −(coefficient of x)/(coefficient of x²) = −b/a."
+    "explanation": "For ax² + bx + c, the sum of zeroes α + β = −b/a."
   },
   {
     "id": "ch2-mcq-7",
@@ -155,7 +155,7 @@ export const mathCh2: ChapterContent = {
       "D):   −c / a"
     ],
     "correctAnswer": "C",
-    "explanation": "For any quadratic polynomial ax² + bx + c, the product of zeroes αβ = (constant term)/(coefficient of x²) = c/a."
+    "explanation": "For ax² + bx + c, the product of zeroes αβ = c/a."
   },
   {
     "id": "ch2-mcq-8",
@@ -167,30 +167,30 @@ export const mathCh2: ChapterContent = {
       "D):   Hyperbola"
     ],
     "correctAnswer": "C",
-    "explanation": "The equation y = ax + b represents a first-degree relation in x and y, which geometrically is always a straight line."
+    "explanation": "y = ax + b is a first-degree equation, so its graph is a straight line."
   },
   {
     "id": "ch2-mcq-9",
     "question": "The number of zeroes of a polynomial y = p(x) is equal to the number of points where its graph intersects the:",
     "options": [
-      "A):   Y-axis only",
-      "B):   X-axis only",
+      "A):   X-axis only",
+      "B):   Y-axis only",
       "C):   Both axes",
       "D):   Origin only"
     ],
-    "correctAnswer": "B",
-    "explanation": "Zeroes correspond to values of x where y = 0. Therefore, they are the points where the graph intersects the X-axis."
+    "correctAnswer": "A",
+    "explanation": "Zeroes are the values of x where y = 0, so they lie where the graph meets the X-axis."
   },
   {
     "id": "ch2-mcq-10",
     "question": "Which of the following is a quadratic polynomial?",
     "options": [
       "A):   2x + 3",
-      "B):   x² + 2x + 1",
+      "B):   5",
       "C):   x³ − 1",
-      "D):   5"
+      "D):   x² + 2x + 1"
     ],
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "explanation": "In x² + 2x + 1, the highest power of x is 2, making it a quadratic polynomial."
   },
   {
@@ -209,12 +209,12 @@ export const mathCh2: ChapterContent = {
     "id": "ch2-mcq-12",
     "question": "The zeroes of the quadratic polynomial x² − 3 are:",
     "options": [
-      "A):   3, −3",
-      "B):   √3, −√3",
+      "A):   √3, −√3",
+      "B):   3, −3",
       "C):   3, 0",
       "D):   √3, 3"
     ],
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "explanation": "x² − 3 = 0 ⇒ x² = 3 ⇒ x = ±√3. So the zeroes are √3 and −√3."
   },
   {
@@ -239,7 +239,7 @@ export const mathCh2: ChapterContent = {
       "D):   2x² + 2x − 24"
     ],
     "correctAnswer": "C",
-    "explanation": "Sum = (−3) + 4 = 1; Product = (−3)(4) = −12. Polynomial = x² − (Sum)x + Product = x² − x − 12."
+    "explanation": "Sum = 1 and product = −12, so the polynomial is x² − x − 12."
   },
   {
     "id": "ch2-mcq-15",
@@ -251,7 +251,67 @@ export const mathCh2: ChapterContent = {
       "D):   Cannot be determined"
     ],
     "correctAnswer": "A",
-    "explanation": "If the graph does not cross or touch the X-axis, y is never equal to 0 for any real x. Thus, it has 0 real zeroes."
+    "explanation": "The graph never meets the X-axis, so y is never 0 and there are no real zeroes."
+  },
+  {
+    "id": "ch2-mcq-16",
+    "question": "Which of the following is a zero of p(x) = x² − 5x + 6?",
+    "options": [
+      "A):   2",
+      "B):   −2",
+      "C):   5",
+      "D):   −3"
+    ],
+    "correctAnswer": "A",
+    "explanation": "p(2) = 4 − 10 + 6 = 0, so 2 is a zero of p(x)."
+  },
+  {
+    "id": "ch2-mcq-17",
+    "question": "The sum of the zeroes of the polynomial x² − 7x + 10 is:",
+    "options": [
+      "A):   7",
+      "B):   −7",
+      "C):   10",
+      "D):   −10"
+    ],
+    "correctAnswer": "A",
+    "explanation": "Sum of zeroes = −b/a = −(−7)/1 = 7."
+  },
+  {
+    "id": "ch2-mcq-18",
+    "question": "The product of the zeroes of the polynomial 2x² + 5x − 3 is:",
+    "options": [
+      "A):   3/2",
+      "B):   −5/2",
+      "C):   5/2",
+      "D):   −3/2"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Product of zeroes = c/a = −3/2."
+  },
+  {
+    "id": "ch2-mcq-19",
+    "question": "The graph of y = ax² + bx + c with a > 0 is a parabola that opens:",
+    "options": [
+      "A):   downwards",
+      "B):   to the left",
+      "C):   to the right",
+      "D):   upwards"
+    ],
+    "correctAnswer": "D",
+    "explanation": "When a > 0, the parabola y = ax² + bx + c opens upwards."
+  },
+  {
+    "id": "ch2-mcq-20",
+    "question": "A quadratic polynomial whose sum of zeroes is 5 and product of zeroes is 6 is:",
+    "options": [
+      "A):   x² + 5x + 6",
+      "B):   x² − 6x + 5",
+      "C):   x² + 5x − 6",
+      "D):   x² − 5x + 6"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Polynomial = x² − (sum)x + product = x² − 5x + 6."
   }
 ],
   isHtmlView: true,

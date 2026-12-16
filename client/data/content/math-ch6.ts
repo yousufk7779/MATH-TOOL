@@ -121,7 +121,7 @@ export const mathCh6: ChapterContent = {
         "D):   Different shapes but equal angles"
       ],
       "correctAnswer": "B",
-      "explanation": "By definition, geometric figures with the same shape but not necessarily the same size are called similar figures."
+      "explanation": "Figures with the same shape but not necessarily the same size are similar."
     },
     {
       "id": "ch6-mcq-2",
@@ -133,7 +133,7 @@ export const mathCh6: ChapterContent = {
         "D):   All rhombuses"
       ],
       "correctAnswer": "C",
-      "explanation": "In any equilateral triangle, all three internal angles are always strictly 60°. Therefore, any two equilateral triangles are always equiangular and similar."
+      "explanation": "Every equilateral triangle has all angles 60°, so any two of them are similar."
     },
     {
       "id": "ch6-mcq-3",
@@ -145,7 +145,7 @@ export const mathCh6: ChapterContent = {
         "D):   2.1 cm"
       ],
       "correctAnswer": "D",
-      "explanation": "Since DE || BC, by BPT corollary: AE/AC = AD/AB = 3/(3 + 5) = 3/8. Therefore, AE = (3/8) × 5.6 = 3 × 0.7 = 2.1 cm."
+      "explanation": "By BPT, AE/AC = AD/AB = 3/8, so AE = (3/8) × 5.6 = 2.1 cm."
     },
     {
       "id": "ch6-mcq-4",
@@ -169,7 +169,7 @@ export const mathCh6: ChapterContent = {
         "D):   ∠A = ∠F"
       ],
       "correctAnswer": "B",
-      "explanation": "Sides AB and BC include angle ∠B. Sides DE and FD include angle ∠D. By SAS similarity criterion, the included angles must be equal: ∠B = ∠D."
+      "explanation": "∠B is between AB and BC, and ∠D is between DE and FD, so SAS needs ∠B = ∠D."
     },
     {
       "id": "ch6-mcq-6",
@@ -181,7 +181,7 @@ export const mathCh6: ChapterContent = {
         "D):   AB · DF = BC · ED"
       ],
       "correctAnswer": "C",
-      "explanation": "Since ∆ABC ~ ∆EDF, corresponding side ratios are AB/ED = BC/DF = AC/EF. From AB/ED = BC/DF we get AB · DF = BC · ED. Option C asserts BC · DE = AB · EF, which is false."
+      "explanation": "AB/ED = BC/DF = AC/EF, and BC · DE = AB · EF does not follow from these."
     },
     {
       "id": "ch6-mcq-7",
@@ -193,7 +193,7 @@ export const mathCh6: ChapterContent = {
         "D):   AA criterion"
       ],
       "correctAnswer": "D",
-      "explanation": "If two angles of one triangle are respectively equal to two angles of another triangle, the triangles are similar by the AA (Angle-Angle) similarity criterion."
+      "explanation": "Two pairs of equal angles make the triangles similar by the AA criterion."
     },
     {
       "id": "ch6-mcq-8",
@@ -205,7 +205,7 @@ export const mathCh6: ChapterContent = {
         "D):   36 m"
       ],
       "correctAnswer": "A",
-      "explanation": "Since the angle of elevation of the sun is the same, the triangles are similar: Height/Shadow = 6/4 = h/28 ⇒ h = (6 × 28) / 4 = 6 × 7 = 42 m."
+      "explanation": "The pole and tower give similar triangles: h/28 = 6/4, so h = 42 m."
     },
     {
       "id": "ch6-mcq-9",
@@ -217,7 +217,7 @@ export const mathCh6: ChapterContent = {
         "D):   15 cm"
       ],
       "correctAnswer": "B",
-      "explanation": "The ratio of perimeters of similar triangles equals the ratio of their corresponding sides: AB/PQ = Perimeter(ABC)/Perimeter(PQR) ⇒ AB/16 = 36/48 = 3/4 ⇒ AB = (3/4) × 16 = 12 cm."
+      "explanation": "AB/PQ = 36/48 = 3/4, so AB = (3/4) × 16 = 12 cm."
     },
     {
       "id": "ch6-mcq-10",
@@ -229,7 +229,7 @@ export const mathCh6: ChapterContent = {
         "D):   12"
       ],
       "correctAnswer": "C",
-      "explanation": "By BPT, AD/DB = AE/EC ⇒ 4/(x − 4) = 8/(3x − 19) ⇒ 1/(x − 4) = 2/(3x − 19) ⇒ 3x − 19 = 2x − 8 ⇒ x = 11."
+      "explanation": "By BPT, 4/(x − 4) = 8/(3x − 19), so 3x − 19 = 2x − 8 and x = 11."
     },
     {
       "id": "ch6-mcq-11",
@@ -241,7 +241,7 @@ export const mathCh6: ChapterContent = {
         "D):   Trapezium"
       ],
       "correctAnswer": "D",
-      "explanation": "AO/BO = CO/DO ⇒ AO/CO = BO/DO. By drawing a line parallel to AB through O, Converse of BPT proves that AB || DC, which proves ABCD is a trapezium."
+      "explanation": "AO/CO = BO/DO, so by the converse of BPT, AB || DC and ABCD is a trapezium."
     },
     {
       "id": "ch6-mcq-12",
@@ -265,7 +265,7 @@ export const mathCh6: ChapterContent = {
         "D):   ∠F = 50°"
       ],
       "correctAnswer": "B",
-      "explanation": "In ∆ABC, ∠B = 180° − (30° + 50°) = 100°. Since ∆ABC ~ ∆DFE, corresponding angles are equal, so ∠F = ∠B = 100°."
+      "explanation": "∠B = 180° − 80° = 100°, and ∠F corresponds to ∠B, so ∠F = 100°."
     },
     {
       "id": "ch6-mcq-14",
@@ -277,7 +277,7 @@ export const mathCh6: ChapterContent = {
         "D):   12 cm"
       ],
       "correctAnswer": "C",
-      "explanation": "In ∆ADC and ∆BAC, ∠ADC = ∠BAC and ∠C is common. Thus ∆ADC ~ ∆BAC ⇒ CA/CB = CD/CA ⇒ CA² = CB · CD ⇒ 6² = CB × 4 ⇒ 36 = 4 CB ⇒ CB = 9 cm."
+      "explanation": "∆ADC ~ ∆BAC, so CA² = CB × CD, giving 36 = 4 × CB and CB = 9 cm."
     },
     {
       "id": "ch6-mcq-15",
@@ -301,7 +301,7 @@ export const mathCh6: ChapterContent = {
         "D):   Ptolemy Theorem"
       ],
       "correctAnswer": "A",
-      "explanation": "Theorem 6.1 is the Basic Proportionality Theorem, also famously known as Thales Theorem after the Greek mathematician Thales."
+      "explanation": "The Basic Proportionality Theorem is also called Thales Theorem."
     },
     {
       "id": "ch6-mcq-17",
@@ -313,19 +313,19 @@ export const mathCh6: ChapterContent = {
         "D):   40°"
       ],
       "correctAnswer": "B",
-      "explanation": "In ∆ABC, ∠A = 180° − (70° + 60°) = 50°. Since ∆ABC ~ ∆EDC, corresponding angles are equal, so ∠CED = ∠A = 50°."
+      "explanation": "∠A = 180° − 130° = 50°, and ∠CED corresponds to ∠A, so ∠CED = 50°."
     },
     {
       "id": "ch6-mcq-18",
-      "question": "In ∆ABC, AB = 6√3 cm, AC = 12 cm, and BC = 6 cm. The measure of angle B is:",
+      "question": "All circles are:",
       "options": [
-        "A):   120°",
-        "B):   60°",
-        "C):   90°",
-        "D):   45°"
+        "A):   congruent",
+        "B):   equal in area",
+        "C):   similar",
+        "D):   equal in radius"
       ],
       "correctAnswer": "C",
-      "explanation": "AB² = (6√3)² = 108. BC² = 6² = 36. AC² = 12² = 144. Since AB² + BC² = 108 + 36 = 144 = AC², by converse of Pythagoras theorem, ∠B = 90°."
+      "explanation": "All circles have the same shape but may differ in size, so they are similar."
     },
     {
       "id": "ch6-mcq-19",
@@ -337,7 +337,7 @@ export const mathCh6: ChapterContent = {
         "D):   4 cm"
       ],
       "correctAnswer": "D",
-      "explanation": "By BPT corollary: PS/PQ = PT/PR ⇒ 3/(3 + 6) = PT/12 ⇒ 3/9 = PT/12 ⇒ 1/3 = PT/12 ⇒ PT = 4 cm."
+      "explanation": "PS/PQ = PT/PR gives 3/9 = PT/12, so PT = 4 cm."
     },
     {
       "id": "ch6-mcq-20",
@@ -349,7 +349,7 @@ export const mathCh6: ChapterContent = {
         "D):   2(AD/PM)"
       ],
       "correctAnswer": "A",
-      "explanation": "In similar triangles, the ratio of corresponding sides is strictly equal to the ratio of their corresponding medians: AB/PQ = AD/PM."
+      "explanation": "In similar triangles, corresponding medians are in the same ratio as the sides."
     }
   ],
   "isHtmlView": true,

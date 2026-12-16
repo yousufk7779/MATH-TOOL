@@ -93,7 +93,7 @@ export const mathCh4: ChapterContent = {
         "D):   ax² + bx = c²"
       ],
       "correctAnswer": "B",
-      "explanation": "A quadratic equation in variable x is an equation of the second degree of the form ax² + bx + c = 0, where a, b, c are real numbers and a ≠ 0."
+      "explanation": "A quadratic equation has the form ax² + bx + c = 0, where a ≠ 0."
     },
     {
       "id": "ch4-mcq-2",
@@ -105,7 +105,7 @@ export const mathCh4: ChapterContent = {
         "D):   4"
       ],
       "correctAnswer": "C",
-      "explanation": "By definition, a quadratic equation has the highest power of the variable as 2. Hence, its degree is always 2."
+      "explanation": "The highest power of x in a quadratic equation is 2, so its degree is 2."
     },
     {
       "id": "ch4-mcq-3",
@@ -117,7 +117,7 @@ export const mathCh4: ChapterContent = {
         "D):   (x − 2)(x + 1) = (x − 1)(x + 3)"
       ],
       "correctAnswer": "D",
-      "explanation": "Expanding (x − 2)(x + 1) gives x² − x − 2, and (x − 1)(x + 3) gives x² + 2x − 3. Equating them cancels x² on both sides, leaving −3x + 1 = 0, which is a linear equation (degree 1)."
+      "explanation": "In (D), x² cancels on both sides, leaving −3x + 1 = 0, which is linear."
     },
     {
       "id": "ch4-mcq-4",
@@ -141,7 +141,7 @@ export const mathCh4: ChapterContent = {
         "D):   more than two real roots"
       ],
       "correctAnswer": "B",
-      "explanation": "When D > 0, the square root of D is a positive real number, yielding two distinct real roots x = (−b ± √D)/(2a)."
+      "explanation": "When D > 0, x = (−b ± √D)/(2a) gives two different real roots."
     },
     {
       "id": "ch4-mcq-6",
@@ -153,7 +153,7 @@ export const mathCh4: ChapterContent = {
         "D):   equal to 1"
       ],
       "correctAnswer": "C",
-      "explanation": "A quadratic equation has two real equal (coincident) roots if and only if its discriminant D = b² − 4ac = 0."
+      "explanation": "A quadratic equation has two equal real roots when D = b² − 4ac = 0."
     },
     {
       "id": "ch4-mcq-7",
@@ -177,7 +177,7 @@ export const mathCh4: ChapterContent = {
         "D):   ±√6"
       ],
       "correctAnswer": "B",
-      "explanation": "For equal roots, D = b² − 4ac = 0 ⇒ k² − 4(2)(3) = 0 ⇒ k² − 24 = 0 ⇒ k² = 24 ⇒ k = ±√24 = ±2√6."
+      "explanation": "Equal roots need k² − 4(2)(3) = 0, so k² = 24 and k = ±2√6."
     },
     {
       "id": "ch4-mcq-9",
@@ -189,7 +189,7 @@ export const mathCh4: ChapterContent = {
         "D):   −2"
       ],
       "correctAnswer": "C",
-      "explanation": "Substituting x = 2 into the equation: 2(2)² + k(2) − 6 = 0 ⇒ 2(4) + 2k − 6 = 0 ⇒ 8 + 2k − 6 = 0 ⇒ 2k + 2 = 0 ⇒ 2k = −2 ⇒ k = −1."
+      "explanation": "Put x = 2: 8 + 2k − 6 = 0, so 2k = −2 and k = −1."
     },
     {
       "id": "ch4-mcq-10",
@@ -213,7 +213,7 @@ export const mathCh4: ChapterContent = {
         "D):   infinitely many"
       ],
       "correctAnswer": "B",
-      "explanation": "By the Fundamental Theorem of Algebra, a polynomial equation of degree n has at most n roots. A quadratic equation has degree 2, so it can have at most 2 roots."
+      "explanation": "A quadratic equation has degree 2, so it has at most 2 roots."
     },
     {
       "id": "ch4-mcq-12",
@@ -225,7 +225,7 @@ export const mathCh4: ChapterContent = {
         "D):   Shreedharacharya"
       ],
       "correctAnswer": "D",
-      "explanation": "The explicit algebraic quadratic formula x = (−b ± √(b² − 4ac))/(2a) is historically credited to the ancient Indian mathematician Shreedharacharya."
+      "explanation": "The quadratic formula x = (−b ± √D)/(2a) was given by Shreedharacharya."
     },
     {
       "id": "ch4-mcq-13",
@@ -253,15 +253,75 @@ export const mathCh4: ChapterContent = {
     },
     {
       "id": "ch4-mcq-15",
-      "question": "The sum of the roots of the quadratic equation 3x² − 9x + 5 = 0 is:",
+      "question": "The product of two consecutive positive integers is 306. If the smaller integer is x, then:",
       "options": [
-        "A):   3",
-        "B):   −3",
-        "C):   5/3",
-        "D):   −5/3"
+        "A):   x² + x − 306 = 0",
+        "B):   x² − x − 306 = 0",
+        "C):   x² + x + 306 = 0",
+        "D):   2x + 1 = 306"
       ],
       "correctAnswer": "A",
-      "explanation": "For ax² + bx + c = 0, the sum of roots is −b/a. Here a = 3, b = −9 ⇒ Sum = −(−9)/3 = 9/3 = 3."
+      "explanation": "x(x + 1) = 306 gives x² + x − 306 = 0."
+    },
+    {
+      "id": "ch4-mcq-16",
+      "question": "The roots of x² − 5x + 6 = 0 are:",
+      "options": [
+        "A):   −2, −3",
+        "B):   1, 6",
+        "C):   2, 3",
+        "D):   −1, −6"
+      ],
+      "correctAnswer": "C",
+      "explanation": "x² − 5x + 6 = (x − 2)(x − 3) = 0, so x = 2 or x = 3."
+    },
+    {
+      "id": "ch4-mcq-17",
+      "question": "If the discriminant of a quadratic equation is negative, the equation has:",
+      "options": [
+        "A):   two distinct real roots",
+        "B):   two equal real roots",
+        "C):   no real roots",
+        "D):   infinitely many roots"
+      ],
+      "correctAnswer": "C",
+      "explanation": "When D < 0, √D is not a real number, so there are no real roots."
+    },
+    {
+      "id": "ch4-mcq-18",
+      "question": "The quadratic equation 2x² − 4x + 3 = 0 has:",
+      "options": [
+        "A):   two distinct real roots",
+        "B):   two equal real roots",
+        "C):   more than two real roots",
+        "D):   no real roots"
+      ],
+      "correctAnswer": "D",
+      "explanation": "D = (−4)² − 4(2)(3) = 16 − 24 = −8 < 0, so there are no real roots."
+    },
+    {
+      "id": "ch4-mcq-19",
+      "question": "In the quadratic equation 3x² − 2x + 5 = 0, the value of b is:",
+      "options": [
+        "A):   3",
+        "B):   5",
+        "C):   2",
+        "D):   −2"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Comparing with ax² + bx + c = 0, the coefficient of x is b = −2."
+    },
+    {
+      "id": "ch4-mcq-20",
+      "question": "The roots of the quadratic equation 2x² − 7x + 3 = 0 are:",
+      "options": [
+        "A):   −3, −1/2",
+        "B):   3, −1/2",
+        "C):   1, 3/2",
+        "D):   3, 1/2"
+      ],
+      "correctAnswer": "D",
+      "explanation": "D = 49 − 24 = 25, so x = (7 ± 5)/4, giving x = 3 or x = 1/2."
     }
   ],
   "isHtmlView": true,

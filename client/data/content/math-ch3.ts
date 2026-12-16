@@ -90,7 +90,7 @@ export const mathCh3: ChapterContent = {
         "D):   intersecting at (a, b)"
       ],
       "correctAnswer": "D",
-      "explanation": "The line x = a is a vertical line parallel to the Y-axis passing through (a, 0), and y = b is a horizontal line parallel to the X-axis passing through (0, b). They intersect perpendicularly at the unique point (a, b)."
+      "explanation": "x = a is a vertical line and y = b is a horizontal line, so they meet at (a, b)."
     },
     {
       "id": "ch3-mcq-2",
@@ -102,7 +102,7 @@ export const mathCh3: ChapterContent = {
         "D):   −1/2"
       ],
       "correctAnswer": "B",
-      "explanation": "Rewriting in standard form: 3x − y + 8 = 0 and 6x − ky + 16 = 0. For coincident lines: a₁/a₂ = b₁/b₂ = c₁/c₂ ⇒ 3/6 = (−1)/(−k) = 8/16 ⇒ 1/2 = 1/k ⇒ k = 2."
+      "explanation": "Coincident lines need 3/6 = 1/k = 8/16, which gives k = 2."
     },
     {
       "id": "ch3-mcq-3",
@@ -126,7 +126,7 @@ export const mathCh3: ChapterContent = {
         "D):   no value"
       ],
       "correctAnswer": "D",
-      "explanation": "For infinitely many solutions: c/6 = (−1)/(−2) = 2/3 ⇒ c/6 = 1/2 = 2/3. Since 1/2 ≠ 2/3, there is no real value of c that satisfies this condition."
+      "explanation": "Infinitely many solutions need c/6 = 1/2 = 2/3, but 1/2 ≠ 2/3, so no c works."
     },
     {
       "id": "ch3-mcq-5",
@@ -138,7 +138,7 @@ export const mathCh3: ChapterContent = {
         "D):   −10x + 14y + 4 = 0"
       ],
       "correctAnswer": "A",
-      "explanation": "A dependent pair consists of coincident lines. Multiplying −5x + 7y = 2 by −2 gives 10x − 14y = −4."
+      "explanation": "Multiplying −5x + 7y = 2 by −2 gives 10x − 14y = −4, the same line."
     },
     {
       "id": "ch3-mcq-6",
@@ -150,7 +150,7 @@ export const mathCh3: ChapterContent = {
         "D):   x + y = −1; 2x − 3y = −5"
       ],
       "correctAnswer": "B",
-      "explanation": "Substituting x = 2, y = −3: In x − 4y − 14: 2 − 4(−3) − 14 = 2 + 12 − 14 = 0 (True). In 5x − y − 13: 5(2) − (−3) − 13 = 10 + 3 − 13 = 0 (True)."
+      "explanation": "x = 2, y = −3 satisfies both x − 4y − 14 = 0 and 5x − y − 13 = 0."
     },
     {
       "id": "ch3-mcq-7",
@@ -162,7 +162,7 @@ export const mathCh3: ChapterContent = {
         "D):   −1 and −3"
       ],
       "correctAnswer": "C",
-      "explanation": "Adding both equations: (x − y) + (x + y) = 2 + 4 ⇒ 2x = 6 ⇒ x = 3. Then y = 4 − 3 = 1. So a = 3 and b = 1."
+      "explanation": "Adding the two equations gives 2x = 6, so x = 3 and y = 1."
     },
     {
       "id": "ch3-mcq-8",
@@ -174,7 +174,7 @@ export const mathCh3: ChapterContent = {
         "D):   25 and 25"
       ],
       "correctAnswer": "D",
-      "explanation": "Let ₹ 1 coins be x and ₹ 2 coins be y. x + y = 50 and x + 2y = 75. Subtracting gives y = 25, then x = 25."
+      "explanation": "x + y = 50 and x + 2y = 75 give y = 25, so x = 25."
     },
     {
       "id": "ch3-mcq-9",
@@ -186,7 +186,7 @@ export const mathCh3: ChapterContent = {
         "D):   7 and 42"
       ],
       "correctAnswer": "A",
-      "explanation": "Let son's age be s, then father's age is 6s. Four years hence: 6s + 4 = 4(s + 4) ⇒ 6s + 4 = 4s + 16 ⇒ 2s = 12 ⇒ s = 6 years and father = 6(6) = 36 years."
+      "explanation": "6s + 4 = 4(s + 4) gives s = 6, so the son is 6 and the father is 36."
     },
     {
       "id": "ch3-mcq-10",
@@ -198,7 +198,7 @@ export const mathCh3: ChapterContent = {
         "D):   intersecting at two points"
       ],
       "correctAnswer": "B",
-      "explanation": "Here a₁/a₂ = 6/2 = 3; b₁/b₂ = (−3)/(−1) = 3; c₁/c₂ = 10/9. Since a₁/a₂ = b₁/b₂ ≠ c₁/c₂, the lines are parallel."
+      "explanation": "a₁/a₂ = b₁/b₂ = 3 but c₁/c₂ = 10/9, so the lines are parallel."
     },
     {
       "id": "ch3-mcq-11",
@@ -210,7 +210,7 @@ export const mathCh3: ChapterContent = {
         "D):   always intersecting"
       ],
       "correctAnswer": "C",
-      "explanation": "A system of equations is consistent if it has at least one solution. Intersecting lines have 1 unique solution, while coincident lines have infinitely many solutions."
+      "explanation": "A consistent pair has at least one solution, so its lines intersect or coincide."
     },
     {
       "id": "ch3-mcq-12",
@@ -222,7 +222,7 @@ export const mathCh3: ChapterContent = {
         "D):   infinitely many solutions"
       ],
       "correctAnswer": "A",
-      "explanation": "y = 0 represents the X-axis, and y = −7 is a horizontal line 7 units below the X-axis. The two lines are parallel and never intersect, hence there is no solution."
+      "explanation": "y = 0 and y = −7 are parallel horizontal lines, so they never meet."
     },
     {
       "id": "ch3-mcq-13",
@@ -234,7 +234,7 @@ export const mathCh3: ChapterContent = {
         "D):   two solutions"
       ],
       "correctAnswer": "C",
-      "explanation": "am ≠ bl is equivalent to a/l ≠ b/m (a₁/a₂ ≠ b₁/b₂). This is the condition for intersecting lines having a unique solution."
+      "explanation": "am ≠ bl means a/l ≠ b/m, so the lines intersect at exactly one point."
     },
     {
       "id": "ch3-mcq-14",
@@ -246,7 +246,7 @@ export const mathCh3: ChapterContent = {
         "D):   −10"
       ],
       "correctAnswer": "B",
-      "explanation": "Writing in standard form: x + 2y − 3 = 0 and 5x + ky + 7 = 0. For no solution: a₁/a₂ = b₁/b₂ ≠ c₁/c₂ ⇒ 1/5 = 2/k ⇒ k = 10 (and 2/10 ≠ −3/7 holds)."
+      "explanation": "No solution needs 1/5 = 2/k ≠ −3/7, which gives k = 10."
     },
     {
       "id": "ch3-mcq-15",
@@ -258,7 +258,67 @@ export const mathCh3: ChapterContent = {
         "D):   x = −3, y = 2"
       ],
       "correctAnswer": "A",
-      "explanation": "Multiplying (1) by 2 and (2) by 3 gives 4x + 6y = 24 and 9x − 6y = 15. Adding them: 13x = 39 ⇒ x = 3. Substituting x = 3 gives 2(3) + 3y = 12 ⇒ 3y = 6 ⇒ y = 2."
+      "explanation": "Adding 4x + 6y = 24 and 9x − 6y = 15 gives 13x = 39, so x = 3 and y = 2."
+    },
+    {
+      "id": "ch3-mcq-16",
+      "question": "Which of the following is a linear equation in two variables?",
+      "options": [
+        "A):   2x + 3y = 7",
+        "B):   x² + y = 5",
+        "C):   xy = 4",
+        "D):   x² + y² = 9"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In 2x + 3y = 7, both x and y have power 1, so it is linear."
+    },
+    {
+      "id": "ch3-mcq-17",
+      "question": "To solve x + y = 14 and x − y = 4 by substitution, the first equation gives x =",
+      "options": [
+        "A):   14 + y",
+        "B):   14 − y",
+        "C):   y − 14",
+        "D):   4 + y"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Subtracting y from both sides of x + y = 14 gives x = 14 − y."
+    },
+    {
+      "id": "ch3-mcq-18",
+      "question": "A pair of linear equations that has no solution is called:",
+      "options": [
+        "A):   consistent",
+        "B):   dependent",
+        "C):   inconsistent",
+        "D):   coincident"
+      ],
+      "correctAnswer": "C",
+      "explanation": "A pair of linear equations with no solution is called inconsistent."
+    },
+    {
+      "id": "ch3-mcq-19",
+      "question": "The sum of two numbers is 20 and their difference is 4. The numbers are:",
+      "options": [
+        "A):   10 and 10",
+        "B):   14 and 6",
+        "C):   16 and 4",
+        "D):   12 and 8"
+      ],
+      "correctAnswer": "D",
+      "explanation": "x + y = 20 and x − y = 4 give 2x = 24, so x = 12 and y = 8."
+    },
+    {
+      "id": "ch3-mcq-20",
+      "question": "Which point lies on the line 2x + y = 6?",
+      "options": [
+        "A):   (1, 3)",
+        "B):   (2, 3)",
+        "C):   (3, 1)",
+        "D):   (2, 2)"
+      ],
+      "correctAnswer": "D",
+      "explanation": "For (2, 2): 2(2) + 2 = 6, so the point satisfies 2x + y = 6."
     }
   ],
   "isHtmlView": true,
