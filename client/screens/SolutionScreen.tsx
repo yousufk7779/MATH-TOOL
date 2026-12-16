@@ -2644,6 +2644,13 @@ const MathWebView = memo(
         </style>
         ${urduCss ? `<style>${urduCss}</style>` : ""}
         ${ndLight ? LIGHT_PAGE_CSS : ""}
+        ${
+          // NEW DESIGN trial: Class 9 Maths content has its own "* { padding: 0 }" and wrappers with no
+          // padding, so only the page's 6 px was left at the sides; html body outranks that reset
+          nd && String(chapterData?.id || "").startsWith("c9-math-")
+            ? "<style>html body { padding-left: 16px !important; padding-right: 16px !important; }</style>"
+            : ""
+        }
       </head>
       <body${isUrduPage ? ' dir="rtl" lang="ur"' : ""}>
         ${htmlContent}
