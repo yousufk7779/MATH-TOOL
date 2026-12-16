@@ -21,6 +21,9 @@ import { useUpdateCheck } from "@/hooks/useUpdateCheck";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 
 import { JiguuColors } from "@/constants/theme";
+// NEW DESIGN trial: Old / New switch (see client/new-design)
+import NewDesignRoot from "@/new-design/NewDesignRoot";
+import { useDesignMode } from "@/new-design/prefs";
 
 // Global safeguard for font scaling across any raw Text components
 try {
@@ -44,6 +47,7 @@ const navTheme = {
 
 export default function App() {
   useUpdateCheck();
+  const design = useDesignMode(); // NEW DESIGN trial: "old" (default) / "new"
 
   // Load fonts
   const [fontsLoaded, fontError] = useFonts({
@@ -81,13 +85,19 @@ export default function App() {
       <QueryClientProvider client={queryClient}>
         <SafeAreaProvider style={styles.safeArea}>
           <GestureHandlerRootView style={styles.root}>
-            <NavigationContainer theme={navTheme}>
-              <RootStackNavigator />
-            </NavigationContainer>
-            {/* Edge-to-edge: the bar is transparent over the dark navy
-                background, so its icons must be light. Insets are applied
-                with react-native-safe-area-context. */}
-            <StatusBar style="light" />
+            {design === undefined ? null : design === "new" ? (
+              <NewDesignRoot />
+            ) : (
+              <>
+                <NavigationContainer theme={navTheme}>
+                  <RootStackNavigator />
+                </NavigationContainer>
+                {/* Edge-to-edge: the bar is transparent over the dark navy
+                    background, so its icons must be light. Insets are applied
+                    with react-native-safe-area-context. */}
+                <StatusBar style="light" />
+              </>
+            )}
           </GestureHandlerRootView>
         </SafeAreaProvider>
       </QueryClientProvider>

@@ -1,0 +1,238 @@
+/**
+ * NEW DESIGN building blocks: theme hook, press effect, the one pop-up style, the profile photo ring.
+ */
+import React, { ReactNode } from "react";
+import {
+  Image,
+  Modal,
+  Pressable,
+  PressableProps,
+  ScrollView,
+  StyleProp,
+  StyleSheet,
+  Text,
+  TextProps,
+  View,
+  ViewStyle,
+  useWindowDimensions,
+} from "react-native";
+import { LinearGradient } from "expo-linear-gradient";
+import Feather from "@expo/vector-icons/Feather";
+
+import { lightImpact } from "@/utils/haptics";
+import {
+  ACCENT,
+  DARK,
+  FONT,
+  LIGHT,
+  Palette,
+  accentText,
+} from "@/new-design/theme";
+import { useStore, profileStore, themeStore } from "@/new-design/prefs";
+
+/** The palette of the chosen theme (dark by default) */
+export function usePalette(): Palette {
+  return useStore(themeStore) === "light" ? LIGHT : DARK;
+}
+
+/** Text in Noto Sans that never grows past 1.2× with the phone's font setting */
+export function T({
+  style,
+  weight = "regular",
+  color,
+  size,
+  ...rest
+}: TextProps & {
+  weight?: keyof typeof FONT;
+  color?: string;
+  size?: number;
+}) {
+  return (
+    <Text
+      maxFontSizeMultiplier={1.2}
+      {...rest}
+      style={[{ fontFamily: FONT[weight], color, fontSize: size }, style]}
+    />
+  );
+}
+
+/** Pressable with the calm press effect: slight scale-down and a light haptic tick */
+export function Pressy({
+  style,
+  scaleTo = 0.96,
+  onPress,
+  children,
+  ...rest
+}: Omit<PressableProps, "style"> & {
+  style?: StyleProp<ViewStyle>;
+  scaleTo?: number;
+  children?: ReactNode;
+}) {
+  return (
+    <Pressable
+      {...rest}
+      onPress={(e) => {
+        lightImpact();
+        onPress?.(e);
+      }}
+      style={({ pressed }) => [
+        style,
+        pressed && { transform: [{ scale: scaleTo }] },
+      ]}
+    >
+      {children}
+    </Pressable>
+  );
+}
+
+/** One pop-up style for the whole new design: a centred card that only fades in and out */
+export function Popup({
+  visible,
+  onClose,
+  title,
+  subtitle,
+  children,
+  maxWidth = 420,
+}: {
+  visible: boolean;
+  onClose: () => void;
+  title?: string;
+  subtitle?: string;
+  children?: ReactNode;
+  maxWidth?: number;
+}) {
+  const p = usePalette();
+  const { height } = useWindowDimensions();
+  return (
+    <Modal
+      transparent
+      visible={visible}
+      animationType="fade"
+      onRequestClose={onClose}
+      statusBarTranslucent
+    >
+      <Pressable
+        style={[styles.scrim, { backgroundColor: p.scrim }]}
+        onPress={onClose}
+      >
+        <Pressable
+          onPress={() => {}}
+          style={[
+            styles.card,
+            {
+              maxWidth,
+              maxHeight: height - 48,
+              backgroundColor: p.surface,
+              borderColor: p.line,
+            },
+          ]}
+        >
+          <ScrollView bounces={false} showsVerticalScrollIndicator={false}>
+            {title ? (
+              <View style={styles.titleRow}>
+                <View style={{ flex: 1 }}>
+                  <T
+                    weight="bold"
+                    size={19}
+                    color={p.text}
+                    style={styles.title}
+                  >
+                    {title}
+                  </T>
+                  {subtitle ? (
+                    <T size={13.5} color={p.text2} style={styles.subtitle}>
+                      {subtitle}
+                    </T>
+                  ) : null}
+                </View>
+                <Pressy
+                  onPress={onClose}
+                  hitSlop={8}
+                  style={[
+                    styles.close,
+                    { backgroundColor: p.surface2, borderColor: p.line },
+                  ]}
+                  accessibilityLabel="Close"
+                >
+                  <Feather name="x" size={17} color={p.text2} />
+                </Pressy>
+              </View>
+            ) : null}
+            {children}
+          </ScrollView>
+        </Pressable>
+      </Pressable>
+    </Modal>
+  );
+}
+
+/** Profile photo: accent ring, the student's photo or a simple head outline */
+export function Avatar({ size = 36 }: { size?: number }) {
+  const p = usePalette();
+  const { photo } = useStore(profileStore);
+  const ring = size >= 56 ? 2.5 : 1.5;
+  return (
+    <LinearGradient
+      colors={ACCENT}
+      start={{ x: 0, y: 0 }}
+      end={{ x: 1, y: 1 }}
+      style={{
+        width: size,
+        height: size,
+        borderRadius: size / 2,
+        padding: ring,
+      }}
+    >
+      <View
+        style={{
+          flex: 1,
+          borderRadius: size / 2,
+          backgroundColor: p.surface,
+          alignItems: "center",
+          justifyContent: "center",
+          overflow: "hidden",
+        }}
+      >
+        {photo ? (
+          <Image
+            source={{ uri: photo }}
+            style={{ width: "100%", height: "100%" }}
+          />
+        ) : (
+          <Feather name="user" size={size * 0.5} color={accentText(p)} />
+        )}
+      </View>
+    </LinearGradient>
+  );
+}
+
+const styles = StyleSheet.create({
+  scrim: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+    padding: 20,
+  },
+  card: {
+    width: "100%",
+    borderRadius: 28,
+    borderWidth: 1,
+    padding: 20,
+  },
+  titleRow: {
+    flexDirection: "row",
+    alignItems: "flex-start",
+    gap: 12,
+    marginBottom: 14,
+  },
+  title: { lineHeight: 26 },
+  subtitle: { lineHeight: 19, marginTop: 2 },
+  close: {
+    width: 34,
+    height: 34,
+    borderRadius: 17,
+    borderWidth: 1,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+});

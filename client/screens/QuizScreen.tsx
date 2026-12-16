@@ -114,6 +114,9 @@ export default function QuizScreen() {
   // Mistake practice (from My Mistake Book): one subject's mistakes, or "all"
   const practice = route.params?.mistakes;
   const mixed = daily || !!practice;
+  // NEW DESIGN trial: a subject tile opens this screen with the subject chosen; its quiz starts at once
+  const preset = route.params?.subject;
+  const direct = mixed || !!preset;
 
   const [viewState, setViewState] = useState<QuizState>("menu");
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
@@ -233,6 +236,13 @@ export default function QuizScreen() {
     },
     [className],
   );
+
+  // NEW DESIGN trial: start the chosen subject's quiz straight away
+  useEffect(() => {
+    if (!preset) return;
+    const t = setTimeout(() => startQuiz(preset), 0);
+    return () => clearTimeout(t);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (!daily) return;
@@ -391,7 +401,7 @@ export default function QuizScreen() {
           style: "destructive",
           onPress: () => {
             stopQuizVoice();
-            if (mixed) navigation.goBack();
+            if (direct) navigation.goBack();
             else setViewState("menu");
           },
         },
@@ -753,7 +763,7 @@ export default function QuizScreen() {
 
   const resetQuiz = () => {
     stopQuizVoice();
-    if (mixed) {
+    if (direct) {
       navigation.goBack();
       return;
     }
@@ -1002,14 +1012,14 @@ export default function QuizScreen() {
     >
       {viewState === "active" ? (
         renderActiveQuiz()
-      ) : viewState === "menu" && !mixed ? (
+      ) : viewState === "menu" && !direct ? (
         renderMenu()
       ) : (
       <ScrollView
         contentContainerStyle={styles.scrollView}
         showsVerticalScrollIndicator={false}
       >
-        {viewState === "menu" && mixed && (
+        {viewState === "menu" && direct && (
           <View style={{ flex: 1, alignItems: "center", justifyContent: "center", paddingVertical: 80 }}>
             <ActivityIndicator size="large" color="#FF6D00" />
           </View>

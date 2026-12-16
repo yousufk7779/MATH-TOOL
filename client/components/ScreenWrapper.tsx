@@ -1,4 +1,4 @@
-import React, { ReactNode, memo } from "react";
+import React, { ReactNode, memo, useContext } from "react";
 import { StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
@@ -8,6 +8,7 @@ import { CreatorCredit } from "@/components/CreatorCredit";
 import { FontSizeButton } from "@/components/FontSizeButton";
 import { JiguuColors } from "@/constants/theme";
 import { useIsLandscape } from "@/hooks/useIsLandscape";
+import { NewFrameContext } from "@/new-design/frameContext"; // NEW DESIGN trial
 
 interface ScreenWrapperProps {
   children: ReactNode;
@@ -49,6 +50,21 @@ export const ScreenWrapper = memo(function ScreenWrapper({
   const hideCredit = useIsLandscape() && !!focusLandscape;
   // landscape reading pages: the logo header and the Back/Home bar become one slim bar
   const oneBar = hideCredit && showBackButton;
+  // NEW DESIGN trial: inside the new design's navigator the screen gets the new frame instead
+  const NewFrame = useContext(NewFrameContext);
+  if (NewFrame) {
+    const frame = { showBackButton, title, titleColor, confirmLeave, urdu };
+    return (
+      <NewFrame
+        {...frame}
+        search={search}
+        fontSize={fontSize}
+        focusLandscape={focusLandscape}
+      >
+        {children}
+      </NewFrame>
+    );
+  }
   return (
     <View
       style={[

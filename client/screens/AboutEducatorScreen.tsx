@@ -24,6 +24,7 @@ import {
 import sameerPhoto from "../../assets/images/sameer-photo.jpg";
 import { JiguuLogo } from "@/components/JiguuLogo";
 import { useIsLandscape } from "@/hooks/useIsLandscape";
+import { DesignSwitchRow } from "@/new-design/DesignSwitchRow"; // NEW DESIGN trial
 
 const OFFLINE_TITLE = "You're Currently Offline";
 const OFFLINE_MESSAGE =
@@ -202,6 +203,8 @@ function AboutEducatorScreen() {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
+        {/* NEW DESIGN trial */}
+        <DesignSwitchRow />
         {/* 1. About Educator */}
         <Section title="ABOUT EDUCATOR" colors={SECTION.educator}>
           <Card colors={SECTION.educator}>
