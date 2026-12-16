@@ -32,7 +32,7 @@ export const c11Edu5Mcqs = [
       "D):   Chemical, Biological, and Physical"
     ],
     "correctAnswer": "a",
-    "explanation": "Educational, Vocational, and Personal-Social guidance form the three pillars of guidance services."
+    "explanation": "Educational, vocational and personal-social guidance are the three main types."
   },
   {
     "id": "c11-edu-5-mcq-3",
@@ -56,7 +56,7 @@ export const c11Edu5Mcqs = [
       "D):   Carl Rogers"
     ],
     "correctAnswer": "d",
-    "explanation": "Carl Rogers revolutionized counseling with his non-directive, client-centered humanistic therapy."
+    "explanation": "Carl Rogers founded the non-directive, client-centred approach to counselling."
   },
   {
     "id": "c11-edu-5-mcq-5",
@@ -68,7 +68,7 @@ export const c11Edu5Mcqs = [
       "D):   Auguste Comte"
     ],
     "correctAnswer": "b",
-    "explanation": "E. G. Williamson of Minnesota formulated the directive (counselor-centered) counseling model."
+    "explanation": "E. G. Williamson of Minnesota formulated directive, counsellor-centred counselling."
   },
   {
     "id": "c11-edu-5-mcq-6",
@@ -80,7 +80,7 @@ export const c11Edu5Mcqs = [
       "D):   Hypnotic Counseling"
     ],
     "correctAnswer": "a",
-    "explanation": "Eclectic Counseling, developed by F. C. Thorne, selects the best methods from directive and non-directive models."
+    "explanation": "F. C. Thorne's Eclectic Counselling takes the best of directive and non-directive methods."
   },
   {
     "id": "c11-edu-5-mcq-7",
@@ -116,7 +116,7 @@ export const c11Edu5Mcqs = [
       "D):   NISHTHA"
     ],
     "correctAnswer": "b",
-    "explanation": "MANODARPAN is the national platform providing psychological and mental health counseling to students."
+    "explanation": "MANODARPAN gives students psychosocial support and mental health counselling."
   },
   {
     "id": "c11-edu-5-mcq-10",
@@ -128,7 +128,7 @@ export const c11Edu5Mcqs = [
       "D):   Grading students with marks after therapy"
     ],
     "correctAnswer": "a",
-    "explanation": "Confidentiality is the sacred ethical cornerstone of the professional counselor-client relationship."
+    "explanation": "Confidentiality is the ethical cornerstone of the counsellor-client relationship."
   },
   {
     "id": "c11-edu-5-mcq-11",
@@ -140,7 +140,7 @@ export const c11Edu5Mcqs = [
       "D):   Counseling is for animals, while guidance is for machines"
     ],
     "correctAnswer": "c",
-    "explanation": "All counseling is guidance, but counseling represents the specialized, one-on-one core of the broad guidance umbrella."
+    "explanation": "All counselling is guidance: counselling is the one-to-one core of broad guidance."
   },
   {
     "id": "c11-edu-5-mcq-12",
@@ -152,7 +152,7 @@ export const c11Edu5Mcqs = [
       "D):   Because the ultimate goal of guidance is to cultivate autonomous self-direction and decision-making capacity in the student"
     ],
     "correctAnswer": "d",
-    "explanation": "Guidance is not imposition; it empowers the individual to understand themselves and make self-directed choices."
+    "explanation": "Guidance aims to make the student able to understand himself and decide for himself."
   },
   {
     "id": "c11-edu-5-mcq-13",
@@ -164,7 +164,7 @@ export const c11Edu5Mcqs = [
       "D):   Never allowing the client to talk"
     ],
     "correctAnswer": "a",
-    "explanation": "Unconditional positive regard means providing total warmth, non-judgmental acceptance, and respect to the client."
+    "explanation": "It means accepting the client with warmth and respect, without any judgement."
   },
   {
     "id": "c11-edu-5-mcq-14",
@@ -176,7 +176,7 @@ export const c11Edu5Mcqs = [
       "D):   Punishing students who visit the counseling room"
     ],
     "correctAnswer": "b",
-    "explanation": "The teacher observes student behavior daily and acts as the vital referral agent connecting troubled students to counselors."
+    "explanation": "The teacher spots distress in daily class and refers the child to the counsellor."
   },
   {
     "id": "c11-edu-5-mcq-15",
@@ -188,7 +188,7 @@ export const c11Edu5Mcqs = [
       "D):   Identity vs. Role Confusion"
     ],
     "correctAnswer": "d",
-    "explanation": "Erikson identified 'Identity vs. Role Confusion' as the defining psychological struggle of adolescence."
+    "explanation": "Erikson named 'Identity vs. Role Confusion' as the crisis of adolescence."
   },
   {
     "id": "c11-edu-5-mcq-16",
@@ -200,7 +200,7 @@ export const c11Edu5Mcqs = [
       "D):   Because only teachers need guidance"
     ],
     "correctAnswer": "c",
-    "explanation": "Guidance is developmental and preventive for all normal individuals, not merely a remedial patch for problem cases."
+    "explanation": "Guidance is a developmental service for every student, not only for problem cases."
   },
   {
     "id": "c11-edu-5-mcq-17",
@@ -212,7 +212,7 @@ export const c11Edu5Mcqs = [
       "D):   Retirement Guidance"
     ],
     "correctAnswer": "b",
-    "explanation": "Selecting academic streams and mapping them to future careers requires educational and vocational guidance."
+    "explanation": "Choosing a stream and linking it to a career needs educational and vocational guidance."
   },
   {
     "id": "c11-edu-5-mcq-18",
@@ -224,7 +224,7 @@ export const c11Edu5Mcqs = [
       "D):   By constantly comparing the child with high-scoring neighborhood children"
     ],
     "correctAnswer": "a",
-    "explanation": "Constructive parenting respects the child's unique aptitudes rather than imposing unfulfilled parental dreams."
+    "explanation": "Good parents support the child's own aptitude, not their own unfulfilled dreams."
   },
   {
     "id": "c11-edu-5-mcq-19",
@@ -236,7 +236,7 @@ export const c11Edu5Mcqs = [
       "D):   Both (A) and (R) are true, and (R) is the correct explanation of (A)"
     ],
     "correctAnswer": "d",
-    "explanation": "Confidentiality builds therapeutic trust; breaking it is only permissible ethically when life safety is at imminent risk."
+    "explanation": "Both true, and R explains A: trust needs confidentiality, broken only to save life."
   },
   {
     "id": "c11-edu-5-mcq-20",
@@ -248,7 +248,7 @@ export const c11Edu5Mcqs = [
       "D):   Give the student failing marks in the upcoming exam"
     ],
     "correctAnswer": "c",
-    "explanation": "Signs of self-harm require prompt, confidential referral to the professional school counselor and crisis intervention."
+    "explanation": "Signs of self-harm need prompt, confidential referral to the counsellor and principal."
   },
   {
     "id": "c11-edu-5-mcq-21",
@@ -260,7 +260,7 @@ export const c11Edu5Mcqs = [
       "D):   There is zero philosophical difference between them"
     ],
     "correctAnswer": "b",
-    "explanation": "Directive is counselor-led diagnosis and prescription; non-directive is client-led self-realization and growth."
+    "explanation": "Williamson's counsellor diagnoses and prescribes; Rogers' counsellor helps self-discovery."
   },
   {
     "id": "c11-edu-5-mcq-22",
@@ -284,7 +284,7 @@ export const c11Edu5Mcqs = [
       "D):   By abolishing all career counseling exhibitions"
     ],
     "correctAnswer": "a",
-    "explanation": "NEP 2020 explicitly incorporates trained professional counselors and social workers within school complexes."
+    "explanation": "NEP 2020 gives school complexes trained counsellors and social workers."
   },
   {
     "id": "c11-edu-5-mcq-24",
@@ -296,7 +296,7 @@ export const c11Edu5Mcqs = [
       "D):   Because teenagers never have any emotional problems"
     ],
     "correctAnswer": "c",
-    "explanation": "Adolescents relate strongly to peers; trained peer mentors bridge the gap to adult counselors without generating fear."
+    "explanation": "Teenagers confide in trained peers more easily, without fear of adult judgement."
   },
   {
     "id": "c11-edu-5-mcq-25",
@@ -308,6 +308,6 @@ export const c11Edu5Mcqs = [
       "D):   Ignoring the student's test scores completely"
     ],
     "correctAnswer": "b",
-    "explanation": "Collaborative counseling using standardized aptitude data and career mapping helps parents and students reach an informed, harmonious decision."
+    "explanation": "Joint counselling with aptitude scores and career mapping helps the family agree."
   }
 ];

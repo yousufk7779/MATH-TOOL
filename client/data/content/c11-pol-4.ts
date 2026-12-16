@@ -20,7 +20,7 @@ export const c11Pol4Mcqs = [
       "D):   Article 75"
     ],
     "correctAnswer": "A",
-    "explanation": "Article 53 states that the executive power of the Union shall be vested in the President and exercised either directly or through subordinate officers."
+    "explanation": "Article 53 vests the executive power of the Union in the President."
   },
   {
     "id": "c11-pol-4-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol4Mcqs = [
       "D):   Article 76"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 74(1) establishes that there shall be a Council of Ministers headed by the Prime Minister to aid and advise the President, whose advice is binding."
+    "explanation": "Article 74(1): a Council of Ministers headed by the PM aids and advises the President."
   },
   {
     "id": "c11-pol-4-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol4Mcqs = [
       "D):   The Supreme Court of India"
     ],
     "correctAnswer": "C",
-    "explanation": "Article 75(3) specifically provides that the Council of Ministers shall be collectively responsible to the House of the People (Lok Sabha)."
+    "explanation": "Article 75(3) makes the Council of Ministers collectively responsible to the Lok Sabha."
   },
   {
     "id": "c11-pol-4-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol4Mcqs = [
       "D):   44th Amendment Act (1978)"
     ],
     "correctAnswer": "D",
-    "explanation": "The 44th Amendment Act (1978) amended Article 74, enabling the President to require the Council of Ministers to reconsider its advice once."
+    "explanation": "The 44th Amendment (1978) let the President send advice back once for reconsideration."
   },
   {
     "id": "c11-pol-4-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol4Mcqs = [
       "D):   5 years"
     ],
     "correctAnswer": "A",
-    "explanation": "Under Article 75(5), a minister who for any period of six consecutive months is not a member of either House of Parliament ceases to be a minister."
+    "explanation": "Under Article 75(5), a non-member minister must enter Parliament within six months."
   },
   {
     "id": "c11-pol-4-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol4Mcqs = [
       "D):   Dr. A.P.J. Abdul Kalam"
     ],
     "correctAnswer": "B",
-    "explanation": "President Giani Zail Singh exercised a pocket veto in 1986 by keeping the Indian Post Office (Amendment) Bill indefinitely on his desk without signing or returning it."
+    "explanation": "In 1986 Giani Zail Singh kept the Post Office Bill pending: a pocket veto."
   },
   {
     "id": "c11-pol-4-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol4Mcqs = [
       "D):   Article 80"
     ],
     "correctAnswer": "C",
-    "explanation": "Article 78 defines the duties of the Prime Minister to communicate to the President all decisions of the Council of Ministers and legislative proposals."
+    "explanation": "Article 78 makes the PM inform the President of Cabinet decisions and proposed laws."
   },
   {
     "id": "c11-pol-4-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol4Mcqs = [
       "D):   During the pleasure of the President"
     ],
     "correctAnswer": "D",
-    "explanation": "Article 156(1) states that the Governor shall hold office during the pleasure of the President, so there is no fixed security of tenure. The removal must not be arbitrary (B.P. Singhal case, 2010)."
+    "explanation": "Article 156(1): the Governor holds office during the pleasure of the President."
   },
   {
     "id": "c11-pol-4-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol4Mcqs = [
       "D):   Because presidential systems do not have any courts"
     ],
     "correctAnswer": "A",
-    "explanation": "Dr. Ambedkar highlighted that while the presidential system offers stability, the parliamentary system offers more daily assessment and continuous accountability to the legislature."
+    "explanation": "Ambedkar preferred the parliamentary system for its daily, continuous accountability."
   },
   {
     "id": "c11-pol-4-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol4Mcqs = [
       "D):   General elections must be declared within 24 hours"
     ],
     "correctAnswer": "B",
-    "explanation": "Because the Prime Minister is the keystone of the cabinet arch, their resignation or demise automatically dissolves the entire Council of Ministers."
+    "explanation": "The PM is the keystone of the Cabinet, so the PM's exit ends the whole Council."
   },
   {
     "id": "c11-pol-4-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol4Mcqs = [
       "D):   A system where only civil servants make policies"
     ],
     "correctAnswer": "C",
-    "explanation": "In a semi-presidential system (like France or Russia), there is a directly elected President alongside a Prime Minister and cabinet who are responsible to parliament."
+    "explanation": "A semi-presidential system, as in France, has an elected President and a responsible PM."
   },
   {
     "id": "c11-pol-4-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol4Mcqs = [
       "D):   Give assent, withhold assent, return for reconsideration, or reserve it for the President"
     ],
     "correctAnswer": "D",
-    "explanation": "Under Article 200, the Governor may assent to the bill, withhold assent, return it for reconsideration (if not a Money Bill), or reserve it for the President's consideration."
+    "explanation": "Under Article 200 the Governor may assent, withhold, return or reserve the bill."
   },
   {
     "id": "c11-pol-4-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol4Mcqs = [
       "D):   In appointing Supreme Court judges without any consultation"
     ],
     "correctAnswer": "A",
-    "explanation": "In a hung parliament with no clear majority, the President exercises genuine discretion to select the leader most likely to command majority confidence."
+    "explanation": "In a hung parliament the President truly chooses who is likely to win majority support."
   },
   {
     "id": "c11-pol-4-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol4Mcqs = [
       "D):   Federal Primacy"
     ],
     "correctAnswer": "B",
-    "explanation": "Collective responsibility requires cabinet solidarity: every minister must defend cabinet decisions publicly; if a minister disagrees, they are obligated to resign."
+    "explanation": "Collective responsibility means every minister backs Cabinet decisions or must resign."
   },
   {
     "id": "c11-pol-4-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol4Mcqs = [
       "D):   Rajiv Gandhi"
     ],
     "correctAnswer": "C",
-    "explanation": "Dr. Manmohan Singh (in 2004 and 2009) and Indira Gandhi (in 1966) were members of the Rajya Sabha when appointed Prime Minister."
+    "explanation": "Dr. Manmohan Singh was a Rajya Sabha member when he became Prime Minister in 2004."
   },
   {
     "id": "c11-pol-4-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol4Mcqs = [
       "D):   2 and 3 only"
     ],
     "correctAnswer": "D",
-    "explanation": "Statement 1 is incorrect because the Governor is appointed by the President, not elected by MLAs. Statements 2 and 3 are correct under Articles 156 and 163."
+    "explanation": "Statement 1 is wrong: the Governor is appointed by the President; 2 and 3 are correct."
   },
   {
     "id": "c11-pol-4-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol4Mcqs = [
       "D):   Permanent executives must resign whenever a new Prime Minister takes office"
     ],
     "correctAnswer": "A",
-    "explanation": "The Permanent Executive (civil services) is appointed through competitive merit examinations and remains in office across political changes, ensuring administrative continuity."
+    "explanation": "Civil servants are selected on merit and stay in office across changes of government."
   },
   {
     "id": "c11-pol-4-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol4Mcqs = [
       "D):   A is false, but R is true"
     ],
     "correctAnswer": "B",
-    "explanation": "Both statements are true. As long as the Prime Minister enjoys majority support in the Lok Sabha, their advice binds the President, and they cannot be arbitrarily dismissed."
+    "explanation": "Both true: Article 74 binds the President to the PM's advice, so R explains A."
   },
   {
     "id": "c11-pol-4-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol4Mcqs = [
       "D):   p-2, q-1, r-3"
     ],
     "correctAnswer": "C",
-    "explanation": "Presidential is USA (2), Parliamentary is India/UK (3), and Semi-Presidential is France/Russia (1)."
+    "explanation": "Presidential–USA (2), Parliamentary–India/UK (3), Semi-Presidential–France/Russia (1)."
   },
   {
     "id": "c11-pol-4-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol4Mcqs = [
       "D):   S.R. Bommai v. Union of India (1994)"
     ],
     "correctAnswer": "D",
-    "explanation": "In S.R. Bommai v. Union of India (1994), the Supreme Court ruled that Article 356 is subject to judicial review and that the floor of the Assembly is the sole forum to test majority support."
+    "explanation": "S.R. Bommai (1994): Article 356 is reviewable and the floor test decides majority."
   }
 ];

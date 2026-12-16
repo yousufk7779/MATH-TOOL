@@ -18,7 +18,7 @@ export const c12Edu1Mcqs = [
       "D):   Study of Nature"
     ],
     "correctAnswer": "b",
-    "explanation": "In Greek, 'Philos' means love and 'Sophia' means wisdom; hence, Philosophy etymologically translates to 'Love of Wisdom'."
+    "explanation": "'Philos' means love and 'Sophia' means wisdom, so Philosophy is 'love of wisdom'."
   },
   {
     "id": "c12-edu-1-mcq-2",
@@ -30,7 +30,7 @@ export const c12Edu1Mcqs = [
       "D):   Plato"
     ],
     "correctAnswer": "a",
-    "explanation": "Sir John Adams called education the dynamic side of philosophy: it is the active, practical means of realising the ideals of life."
+    "explanation": "Sir John Adams: education is the active, practical means of realising philosophy's ideals."
   },
   {
     "id": "c12-edu-1-mcq-3",
@@ -42,7 +42,7 @@ export const c12Edu1Mcqs = [
       "D):   Realism"
     ],
     "correctAnswer": "c",
-    "explanation": "Idealism posits that ultimate reality is spiritual and mental, while the physical material world is transient and subordinate."
+    "explanation": "Idealism holds that mind and spirit are the ultimate reality; matter is secondary."
   },
   {
     "id": "c12-edu-1-mcq-4",
@@ -66,7 +66,7 @@ export const c12Edu1Mcqs = [
       "D):   Aristotle"
     ],
     "correctAnswer": "b",
-    "explanation": "Plato, the disciple of Socrates and author of 'The Republic', is the founding father of Western philosophical Idealism."
+    "explanation": "Plato, Socrates' disciple and author of 'The Republic', is the father of Western Idealism."
   },
   {
     "id": "c12-edu-1-mcq-6",
@@ -78,7 +78,7 @@ export const c12Edu1Mcqs = [
       "D):   Freedom, Conflict, and Change"
     ],
     "correctAnswer": "a",
-    "explanation": "Idealism holds that Truth (Satyam), Goodness (Shivam), and Beauty (Sundaram) are absolute, eternal spiritual values."
+    "explanation": "Idealism treats Truth, Goodness and Beauty (Satyam, Shivam, Sundaram) as eternal values."
   },
   {
     "id": "c12-edu-1-mcq-7",
@@ -90,7 +90,7 @@ export const c12Edu1Mcqs = [
       "D):   Pragmatism"
     ],
     "correctAnswer": "d",
-    "explanation": "John Dewey and Pragmatists assert that school must be an active miniature society where the child lives and grows continuously."
+    "explanation": "Pragmatists like Dewey see school as a miniature society where the child lives and grows."
   },
   {
     "id": "c12-edu-1-mcq-8",
@@ -102,7 +102,7 @@ export const c12Edu1Mcqs = [
       "D):   Immanuel Kant"
     ],
     "correctAnswer": "c",
-    "explanation": "Dr. William Heard Kilpatrick formulated the Project Method as a pragmatic application of Dewey's experimental philosophy."
+    "explanation": "Kilpatrick developed the Project Method as a practical form of Dewey's philosophy."
   },
   {
     "id": "c12-edu-1-mcq-9",
@@ -114,7 +114,7 @@ export const c12Edu1Mcqs = [
       "D):   C.S. Peirce"
     ],
     "correctAnswer": "b",
-    "explanation": "Friedrich Froebel, the German idealist educator and creator of Kindergarten, used the classic gardener-plant metaphor."
+    "explanation": "Froebel, creator of the Kindergarten, used the garden, plant and gardener metaphor."
   },
   {
     "id": "c12-edu-1-mcq-10",
@@ -126,7 +126,7 @@ export const c12Edu1Mcqs = [
       "D):   Abstract mathematical symmetry"
     ],
     "correctAnswer": "a",
-    "explanation": "Pragmatism holds that an idea is true if and only if it works successfully when tested in practical experience (utility)."
+    "explanation": "For Pragmatism, an idea is true if it works when tested in practical experience."
   },
   {
     "id": "c12-edu-1-mcq-11",
@@ -138,7 +138,7 @@ export const c12Edu1Mcqs = [
       "D):   Agricultural farming only"
     ],
     "correctAnswer": "c",
-    "explanation": "Because Idealism prioritizes the human mind and soul, humanities, literature, ethics, and philosophy occupy the supreme position."
+    "explanation": "Idealism values mind and soul most, so humanities, ethics and philosophy rank highest."
   },
   {
     "id": "c12-edu-1-mcq-12",
@@ -150,7 +150,7 @@ export const c12Edu1Mcqs = [
       "D):   A democratic facilitator, advisor, and partner in collaborative social learning"
     ],
     "correctAnswer": "d",
-    "explanation": "Pragmatism conceives the teacher as a guide, facilitator, and senior partner who arranges learning environments."
+    "explanation": "In Pragmatism the teacher is a guide, facilitator and senior partner in learning."
   },
   {
     "id": "c12-edu-1-mcq-13",
@@ -162,7 +162,7 @@ export const c12Edu1Mcqs = [
       "D):   Physical gymnastics"
     ],
     "correctAnswer": "a",
-    "explanation": "Socrates used dialectic questioning to bring latent knowledge from the pupil's mind into conscious understanding."
+    "explanation": "Socrates used question-and-answer dialogue to draw out knowledge from the pupil."
   },
   {
     "id": "c12-edu-1-mcq-14",
@@ -174,7 +174,7 @@ export const c12Edu1Mcqs = [
       "D):   Judging → Executing → Planning → Purposing"
     ],
     "correctAnswer": "b",
-    "explanation": "The four stages proceed logically: Purposing (defining goal) → Planning (blueprint) → Executing (work) → Judging (evaluation)."
+    "explanation": "Kilpatrick's stages: Purposing → Planning → Executing → Judging."
   },
   {
     "id": "c12-edu-1-mcq-15",
@@ -186,7 +186,7 @@ export const c12Edu1Mcqs = [
       "D):   Epistemology"
     ],
     "correctAnswer": "d",
-    "explanation": "Epistemology is the philosophical study of the origin, nature, methods, and limits of human knowledge."
+    "explanation": "Epistemology studies the origin, nature, methods and limits of knowledge."
   },
   {
     "id": "c12-edu-1-mcq-16",
@@ -198,7 +198,7 @@ export const c12Edu1Mcqs = [
       "D):   Because discipline is impossible in school"
     ],
     "correctAnswer": "c",
-    "explanation": "Impressionistic discipline relies on the inspirational moral character of the teacher to stimulate willing self-discipline."
+    "explanation": "The teacher's noble character inspires students to discipline themselves willingly."
   },
   {
     "id": "c12-edu-1-mcq-17",
@@ -210,7 +210,7 @@ export const c12Edu1Mcqs = [
       "D):   Instinct of artistic expression and construction"
     ],
     "correctAnswer": "b",
-    "explanation": "Dewey identified conversation, inquiry, construction, and artistic expression. Aggressive domination is not an educational instinct."
+    "explanation": "Dewey's four impulses: conversation, inquiry, construction, artistic expression."
   },
   {
     "id": "c12-edu-1-mcq-18",
@@ -222,7 +222,7 @@ export const c12Edu1Mcqs = [
       "D):   The School and the Army"
     ],
     "correctAnswer": "a",
-    "explanation": "Published in 1916, 'Democracy and Education' is John Dewey's masterwork on progressive, pragmatic pedagogy."
+    "explanation": "Dewey's 'Democracy and Education' (1916) sets out his pragmatic philosophy."
   },
   {
     "id": "c12-edu-1-mcq-19",
@@ -234,7 +234,7 @@ export const c12Edu1Mcqs = [
       "D):   Experimental Pragmatism"
     ],
     "correctAnswer": "d",
-    "explanation": "Organizing education around practical community activities, cooperative stores, and learning by doing is the hallmark of Pragmatism."
+    "explanation": "Learning by doing through real community projects is the hallmark of Pragmatism."
   },
   {
     "id": "c12-edu-1-mcq-20",
@@ -246,7 +246,7 @@ export const c12Edu1Mcqs = [
       "D):   Marxist Axiology"
     ],
     "correctAnswer": "c",
-    "explanation": "Idealist axiology asserts that values are absolute, eternal, and objective, existing independently of human convenience."
+    "explanation": "Idealist axiology holds that values are absolute, eternal and unchanging."
   },
   {
     "id": "c12-edu-1-mcq-21",
@@ -258,7 +258,7 @@ export const c12Edu1Mcqs = [
       "D):   As hereditary genetic traits"
     ],
     "correctAnswer": "b",
-    "explanation": "Pragmatism holds that values are created by human experience; what proves beneficial in solving problems becomes a value."
+    "explanation": "Pragmatism sees values as human-made, created and tested in social experience."
   },
   {
     "id": "c12-edu-1-mcq-22",
@@ -270,7 +270,7 @@ export const c12Edu1Mcqs = [
       "D):   The Pragmatic Problem-Solving Method"
     ],
     "correctAnswer": "d",
-    "explanation": "Problem-solving through hypothesis formulation and experimental verification is the core scientific method of Pragmatism."
+    "explanation": "Hypothesis, experiment and testing make up the pragmatic problem-solving method."
   },
   {
     "id": "c12-edu-1-mcq-23",
@@ -282,7 +282,7 @@ export const c12Edu1Mcqs = [
       "D):   Jeremy Bentham"
     ],
     "correctAnswer": "a",
-    "explanation": "Swami Vivekananda defined education as 'the manifestation of the perfection already in man', combining spiritual idealism with human service."
+    "explanation": "Vivekananda joined spiritual idealism with practical service to humanity."
   },
   {
     "id": "c12-edu-1-mcq-24",
@@ -294,7 +294,7 @@ export const c12Edu1Mcqs = [
       "D):   Because it measures pupil IQ with medical instruments"
     ],
     "correctAnswer": "c",
-    "explanation": "Dewey called his philosophy Instrumentalism because he viewed ideas and concepts not as static truths, but as tools/instruments to adapt to the environment."
+    "explanation": "Dewey saw ideas as instruments or tools for solving problems, hence Instrumentalism."
   },
   {
     "id": "c12-edu-1-mcq-25",
@@ -306,6 +306,6 @@ export const c12Edu1Mcqs = [
       "D):   Purely theoretical speculation without practical application"
     ],
     "correctAnswer": "b",
-    "explanation": "A balanced modern curriculum combines the high moral vision and character of Idealism with the scientific inquiry and hands-on utility of Pragmatism."
+    "explanation": "It joins Idealism's moral ends with Pragmatism's experimental, practical means."
   }
 ];

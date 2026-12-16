@@ -20,7 +20,7 @@ export const c11Pol10Mcqs = [
       "D):   Article 370"
     ],
     "correctAnswer": "A",
-    "explanation": "Article 368 in Part XX of the Constitution deals exclusively with the constituent powers and procedures of Parliament to amend the Constitution."
+    "explanation": "Article 368 in Part XX lays down how Parliament amends the Constitution."
   },
   {
     "id": "c11-pol-10-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol10Mcqs = [
       "D):   Maneka Gandhi v. Union of India (1978)"
     ],
     "correctAnswer": "B",
-    "explanation": "In Kesavananda Bharati (1973), a 13-judge bench ruled that Parliament's amending power under Article 368 cannot alter or destroy the Basic Structure of the Constitution."
+    "explanation": "Kesavananda Bharati (1973): Parliament cannot alter the Constitution's basic structure."
   },
   {
     "id": "c11-pol-10-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol10Mcqs = [
       "D):   73rd Amendment Act, 1992"
     ],
     "correctAnswer": "C",
-    "explanation": "The 42nd Amendment Act (1976) enacted during the Emergency made massive changes across the Preamble, Fundamental Rights, Directive Principles, and Seventh Schedule, earning the title 'Mini-Constitution'."
+    "explanation": "The 42nd Amendment (1976) changed so many parts that it is called a mini-Constitution."
   },
   {
     "id": "c11-pol-10-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol10Mcqs = [
       "D):   18 years"
     ],
     "correctAnswer": "D",
-    "explanation": "The 61st Amendment lowered the voting age for Lok Sabha and State Legislative Assembly elections from 21 to 18 years under Article 326."
+    "explanation": "The 61st Amendment (1988) lowered the voting age from 21 to 18 under Article 326."
   },
   {
     "id": "c11-pol-10-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol10Mcqs = [
       "D):   Article 312"
     ],
     "correctAnswer": "A",
-    "explanation": "The 44th Amendment deleted the Right to Property from Part III and inserted it as a simple legal/constitutional right under Article 300A in Part XII."
+    "explanation": "The 44th Amendment made property a legal right under Article 300A."
   },
   {
     "id": "c11-pol-10-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol10Mcqs = [
       "D):   A national referendum of all citizens"
     ],
     "correctAnswer": "B",
-    "explanation": "Federal provisions require a special majority of Parliament (2/3rd present & voting + >50% total strength) and ratification by resolutions passed by at least 50% of the State Legislatures."
+    "explanation": "Federal provisions need a special majority plus ratification by half the States."
   },
   {
     "id": "c11-pol-10-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol10Mcqs = [
       "D):   91st Amendment Act, 2003"
     ],
     "correctAnswer": "C",
-    "explanation": "The 52nd Constitutional Amendment Act, 1985 added the Tenth Schedule, penalizing legislators for unprincipled political party defections."
+    "explanation": "The 52nd Amendment (1985) added the Tenth Schedule, the Anti-Defection Law."
   },
   {
     "id": "c11-pol-10-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol10Mcqs = [
       "D):   A simple majority of Parliament like an ordinary law"
     ],
     "correctAnswer": "D",
-    "explanation": "The Supreme Court has clarified that laws enacted under Articles 2 and 3 for the creation or reorganization of states require only a simple majority of Parliament and are not deemed amendments under Article 368."
+    "explanation": "Laws under Articles 2 and 3 need only a simple majority; they are not amendments."
   },
   {
     "id": "c11-pol-10-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol10Mcqs = [
       "D):   Justice, Dignity, Unity"
     ],
     "correctAnswer": "A",
-    "explanation": "The 42nd Amendment Act, 1976 amended the Preamble by adding the words 'Socialist', 'Secular', and 'and Integrity'."
+    "explanation": "The 42nd Amendment added 'Socialist', 'Secular' and 'Integrity' to the Preamble."
   },
   {
     "id": "c11-pol-10-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol10Mcqs = [
       "D):   Article 45A"
     ],
     "correctAnswer": "B",
-    "explanation": "The 86th Amendment inserted Article 21A, providing free and compulsory education for all children between the ages of 6 and 14 as a Fundamental Right."
+    "explanation": "The 86th Amendment (2002) added Article 21A: free education for children of 6 to 14."
   },
   {
     "id": "c11-pol-10-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol10Mcqs = [
       "D):   Constitutional amendments can never be challenged in any court"
     ],
     "correctAnswer": "C",
-    "explanation": "The Supreme Court struck down Section 55 of the 42nd Amendment in Minerva Mills (1980), ruling that a limited amending power is part of the Basic Structure, so Parliament cannot grant itself unlimited power."
+    "explanation": "Minerva Mills (1980): a limited amending power is itself a basic feature."
   },
   {
     "id": "c11-pol-10-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol10Mcqs = [
       "D):   Absolute and uncontrolled constituent power of Parliament to amend any section without judicial review"
     ],
     "correctAnswer": "D",
-    "explanation": "Absolute and uncontrolled power of Parliament is the opposite of the Basic Structure doctrine. Judicial review, federalism, supremacy of the Constitution, and rule of law are established basic features."
+    "explanation": "Unlimited amending power is the opposite of the Basic Structure doctrine."
   },
   {
     "id": "c11-pol-10-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol10Mcqs = [
       "D):   Direct election of the President of India by female voters"
     ],
     "correctAnswer": "A",
-    "explanation": "The 106th Amendment Act, 2023 reserves 33% (one-third) of seats for women in the Lok Sabha, State Legislative Assemblies, and the Legislative Assembly of the National Capital Territory of Delhi."
+    "explanation": "The 106th Amendment (2023) reserves one-third seats for women in Lok Sabha and Assemblies."
   },
   {
     "id": "c11-pol-10-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol10Mcqs = [
       "D):   Because the President can unilaterally change any clause at will"
     ],
     "correctAnswer": "B",
-    "explanation": "It avoids the ultra-rigidity of the US Constitution and the hyper-flexibility of the unwritten British Constitution by providing three distinct amendment avenues depending on the importance of the provision."
+    "explanation": "Some parts change by simple majority, others need special majority and State ratification."
   },
   {
     "id": "c11-pol-10-mcq-15",
@@ -188,6 +188,66 @@ export const c11Pol10Mcqs = [
       "D):   Navtej Singh Johar v. Union of India (2018)"
     ],
     "correctAnswer": "C",
-    "explanation": "In Justice K.S. Puttaswamy (2017), the Supreme Court held that the Right to Privacy is a fundamental right protected under Article 21, demonstrating how judicial interpretation keeps the Constitution living and modern."
+    "explanation": "Puttaswamy (2017): a 9-judge bench held privacy part of Article 21."
+  },
+  {
+    "id": "c11-pol-10-mcq-16",
+    "question": "Which Amendment replaced the words 'internal disturbance' with 'armed rebellion' as a ground for National Emergency?",
+    "options": [
+      "A):   44th Amendment Act, 1978",
+      "B):   42nd Amendment Act, 1976",
+      "C):   52nd Amendment Act, 1985",
+      "D):   61st Amendment Act, 1988"
+    ],
+    "correctAnswer": "A",
+    "explanation": "The 44th Amendment (1978) put 'armed rebellion' in place of 'internal disturbance'."
+  },
+  {
+    "id": "c11-pol-10-mcq-17",
+    "question": "The Ninth Schedule, meant to protect land reform laws, was added by which Constitutional Amendment?",
+    "options": [
+      "A):   42nd Amendment Act, 1976",
+      "B):   First Amendment Act, 1951",
+      "C):   44th Amendment Act, 1978",
+      "D):   86th Amendment Act, 2002"
+    ],
+    "correctAnswer": "B",
+    "explanation": "The First Amendment (1951) added the Ninth Schedule to protect land reform laws."
+  },
+  {
+    "id": "c11-pol-10-mcq-18",
+    "question": "The Goods and Services Tax (GST) and the GST Council were introduced by which Constitutional Amendment?",
+    "options": [
+      "A):   73rd Amendment Act, 1992",
+      "B):   91st Amendment Act, 2003",
+      "C):   101st Amendment Act, 2016",
+      "D):   106th Amendment Act, 2023"
+    ],
+    "correctAnswer": "C",
+    "explanation": "The 101st Amendment (2016) brought GST (Article 246A) and the GST Council (279A)."
+  },
+  {
+    "id": "c11-pol-10-mcq-19",
+    "question": "By what majority did the 13-judge bench decide the Kesavananda Bharati case (1973)?",
+    "options": [
+      "A):   13 to 0",
+      "B):   9 to 4",
+      "C):   10 to 3",
+      "D):   7 to 6"
+    ],
+    "correctAnswer": "D",
+    "explanation": "The 13-judge bench gave its verdict by a narrow majority of 7 to 6."
+  },
+  {
+    "id": "c11-pol-10-mcq-20",
+    "question": "In which case (1967) did the Supreme Court hold that Parliament cannot take away Fundamental Rights?",
+    "options": [
+      "A):   Kesavananda Bharati v. State of Kerala",
+      "B):   Minerva Mills v. Union of India",
+      "C):   Maneka Gandhi v. Union of India",
+      "D):   Golaknath v. State of Punjab"
+    ],
+    "correctAnswer": "D",
+    "explanation": "In Golaknath (1967) the Court said Parliament cannot take away Fundamental Rights."
   }
 ];

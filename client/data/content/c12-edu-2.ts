@@ -18,7 +18,7 @@ export const c12Edu2Mcqs = [
       "D):   Scoring top ranks in academic examinations"
     ],
     "correctAnswer": "b",
-    "explanation": "The WHO (1948) defines health as a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity."
+    "explanation": "WHO (1948): complete physical, mental and social well-being, not merely no disease."
   },
   {
     "id": "c12-edu-2-mcq-2",
@@ -30,7 +30,7 @@ export const c12Edu2Mcqs = [
       "D):   John B. Watson"
     ],
     "correctAnswer": "a",
-    "explanation": "Clifford Beers started the Mental Hygiene movement after publishing his autobiography 'A Mind That Found Itself' (1908); he founded the Connecticut Society for Mental Hygiene in 1908."
+    "explanation": "Clifford Beers began the Mental Hygiene movement with 'A Mind That Found Itself' (1908)."
   },
   {
     "id": "c12-edu-2-mcq-3",
@@ -42,7 +42,7 @@ export const c12Edu2Mcqs = [
       "D):   Carl Jung"
     ],
     "correctAnswer": "c",
-    "explanation": "Hungarian-Canadian endocrinologist Hans Selye (born in Vienna) is widely called the father of stress research."
+    "explanation": "Hans Selye, the father of stress research, separated eustress from distress."
   },
   {
     "id": "c12-edu-2-mcq-4",
@@ -54,7 +54,7 @@ export const c12Edu2Mcqs = [
       "D):   Eustress"
     ],
     "correctAnswer": "d",
-    "explanation": "Eustress (derived from Greek 'eu' meaning good) is positive stress that enhances focus, vitality, and optimal performance."
+    "explanation": "Eustress (Greek 'eu' = good) is positive stress that sharpens focus and performance."
   },
   {
     "id": "c12-edu-2-mcq-5",
@@ -66,7 +66,7 @@ export const c12Edu2Mcqs = [
       "D):   Amnesia"
     ],
     "correctAnswer": "b",
-    "explanation": "Body Dysmorphic Disorder (BDD) involves an obsessive fixation on imagined or minor physical appearance defects."
+    "explanation": "BDD is an obsessive fixation on imagined or minor flaws in one's appearance."
   },
   {
     "id": "c12-edu-2-mcq-6",
@@ -78,7 +78,7 @@ export const c12Edu2Mcqs = [
       "D):   B.F. Skinner"
     ],
     "correctAnswer": "a",
-    "explanation": "G. Stanley Hall popularised the phrase 'Storm and Stress' (from the German Sturm und Drang) to describe adolescent emotional turbulence."
+    "explanation": "G. Stanley Hall called adolescence a period of 'Storm and Stress' (Sturm und Drang)."
   },
   {
     "id": "c12-edu-2-mcq-7",
@@ -90,7 +90,7 @@ export const c12Edu2Mcqs = [
       "D):   Inverted-U shaped curve"
     ],
     "correctAnswer": "d",
-    "explanation": "The Yerkes-Dodson law demonstrates an inverted-U curve: performance rises with arousal up to an optimal point, then drops during excessive stress."
+    "explanation": "Performance rises with arousal up to an optimum, then falls: an inverted-U curve."
   },
   {
     "id": "c12-edu-2-mcq-8",
@@ -102,7 +102,7 @@ export const c12Edu2Mcqs = [
       "D):   Supportive teachers"
     ],
     "correctAnswer": "c",
-    "explanation": "Internal cognitive distortions, irrational perfectionism, and poor self-concept are primary personal determinants of mental distress."
+    "explanation": "Perfectionism and low self-esteem are inner, personal causes of mental distress."
   },
   {
     "id": "c12-edu-2-mcq-9",
@@ -114,7 +114,7 @@ export const c12Edu2Mcqs = [
       "D):   Detached"
     ],
     "correctAnswer": "b",
-    "explanation": "Authoritative parenting combines high warmth, active dialogue, and clear reasonable boundaries, nurturing sound mental health."
+    "explanation": "Authoritative parents combine warmth with clear, fair limits, building resilience."
   },
   {
     "id": "c12-edu-2-mcq-10",
@@ -126,7 +126,7 @@ export const c12Edu2Mcqs = [
       "D):   Catharsis"
     ],
     "correctAnswer": "a",
-    "explanation": "Distress occurs when stress overwhelms an individual's coping capacity, resulting in emotional and physiological collapse."
+    "explanation": "Distress is stress that overwhelms coping and causes physical and mental breakdown."
   },
   {
     "id": "c12-edu-2-mcq-11",
@@ -138,7 +138,7 @@ export const c12Edu2Mcqs = [
       "D):   It guarantees admission to top colleges"
     ],
     "correctAnswer": "c",
-    "explanation": "Comparison invalidates the child's unique self-worth, fostering feelings of inadequacy, jealousy, and chronic anxiety."
+    "explanation": "Comparison denies the child's own worth, breeding inferiority, jealousy and anxiety."
   },
   {
     "id": "c12-edu-2-mcq-12",
@@ -150,7 +150,7 @@ export const c12Edu2Mcqs = [
       "D):   Diaphragmatic deep breathing (Pranayama) and muscle relaxation"
     ],
     "correctAnswer": "d",
-    "explanation": "Deep diaphragmatic breathing stimulates the vagus nerve and activates the calming parasympathetic nervous system."
+    "explanation": "Deep diaphragmatic breathing activates the body's calming parasympathetic system."
   },
   {
     "id": "c12-edu-2-mcq-13",
@@ -162,7 +162,7 @@ export const c12Edu2Mcqs = [
       "D):   Melatonin"
     ],
     "correctAnswer": "a",
-    "explanation": "Cortisol is the primary stress hormone; prolonged high levels damage hippocampal memory circuits and depress immunity."
+    "explanation": "Cortisol is the main stress hormone; long-term high levels harm memory and immunity."
   },
   {
     "id": "c12-edu-2-mcq-14",
@@ -174,7 +174,7 @@ export const c12Edu2Mcqs = [
       "D):   Catastrophizing"
     ],
     "correctAnswer": "b",
-    "explanation": "Cognitive restructuring is a therapeutic technique of identifying and replacing irrational, self-defeating thoughts with realistic affirmations."
+    "explanation": "Cognitive restructuring replaces irrational negative thoughts with realistic ones."
   },
   {
     "id": "c12-edu-2-mcq-15",
@@ -186,7 +186,7 @@ export const c12Edu2Mcqs = [
       "D):   Sudden, prolonged social isolation, extreme lethargy, and declining academic performance"
     ],
     "correctAnswer": "d",
-    "explanation": "Abrupt withdrawal from peer social circles, uncharacteristic fatigue, and sudden grade collapse are classic clinical warning signs."
+    "explanation": "Sudden isolation, lethargy and falling grades are warning signs of severe distress."
   },
   {
     "id": "c12-edu-2-mcq-16",
@@ -198,7 +198,7 @@ export const c12Edu2Mcqs = [
       "D):   Drilling, Memorizing, and Competing"
     ],
     "correctAnswer": "c",
-    "explanation": "Mental hygiene operates through three phases: Preventive (stopping disorders), Preservative (maintaining wellness), and Curative (therapy)."
+    "explanation": "Mental hygiene is preventive, preservative and curative."
   },
   {
     "id": "c12-edu-2-mcq-17",
@@ -210,7 +210,7 @@ export const c12Edu2Mcqs = [
       "D):   Fingernails and hair"
     ],
     "correctAnswer": "b",
-    "explanation": "The adolescent prefrontal cortex keeps maturing into the mid-twenties; psychoactive substances disrupt the circuits for judgement and impulse control."
+    "explanation": "Drugs damage the still-maturing prefrontal cortex that controls judgement and impulses."
   },
   {
     "id": "c12-edu-2-mcq-18",
@@ -222,7 +222,7 @@ export const c12Edu2Mcqs = [
       "D):   By increasing homework loads during examination weeks"
     ],
     "correctAnswer": "a",
-    "explanation": "Teachers act as caring front-line guardians: they create safe, empathetic classrooms and connect students with counsellors."
+    "explanation": "Teachers keep classrooms safe and caring and refer distressed students to counsellors."
   },
   {
     "id": "c12-edu-2-mcq-19",
@@ -234,7 +234,7 @@ export const c12Edu2Mcqs = [
       "D):   Body Dysmorphic Disorder (BDD)"
     ],
     "correctAnswer": "d",
-    "explanation": "Obsessive, distressing preoccupation with imagined facial flaws and avoiding school due to appearance shame are hallmark criteria of BDD."
+    "explanation": "Obsessive distress over imagined facial flaws, avoiding school, points to BDD."
   },
   {
     "id": "c12-edu-2-mcq-20",
@@ -246,7 +246,7 @@ export const c12Edu2Mcqs = [
       "D):   Ranked number one in the state"
     ],
     "correctAnswer": "c",
-    "explanation": "Insufficient arousal results in lethargy, lack of preparation, and subpar performance under the Yerkes-Dodson curve."
+    "explanation": "Too little arousal brings lethargy and complacency, so performance is poor."
   },
   {
     "id": "c12-edu-2-mcq-21",
@@ -258,7 +258,7 @@ export const c12Edu2Mcqs = [
       "D):   Positive Eustress"
     ],
     "correctAnswer": "b",
-    "explanation": "Authoritarian conditional pressure creates paralyzing anxiety, depression, and deep emotional disconnect between parent and child."
+    "explanation": "Harsh conditional pressure causes chronic distress, fear of failure and alienation."
   },
   {
     "id": "c12-edu-2-mcq-22",
@@ -270,7 +270,7 @@ export const c12Edu2Mcqs = [
       "D):   It stimulates the natural release of mood-elevating endorphins and lowers circulating cortisol levels"
     ],
     "correctAnswer": "d",
-    "explanation": "Aerobic exercise releases endorphins and BDNF in the brain and helps the body use up stress hormones such as cortisol."
+    "explanation": "Exercise releases mood-lifting endorphins and helps lower cortisol levels."
   },
   {
     "id": "c12-edu-2-mcq-23",
@@ -282,7 +282,7 @@ export const c12Edu2Mcqs = [
       "D):   Teacher salary accounting"
     ],
     "correctAnswer": "a",
-    "explanation": "Peer support cells combat the root causes of adolescent relationship disorders, loneliness, and feelings of social alienation."
+    "explanation": "Peer support clubs tackle loneliness, social isolation and relationship problems."
   },
   {
     "id": "c12-edu-2-mcq-24",
@@ -294,7 +294,7 @@ export const c12Edu2Mcqs = [
       "D):   Mindfulness meditation"
     ],
     "correctAnswer": "c",
-    "explanation": "Using psychoactive depressants to escape emotional distress is maladaptive self-medication, a major risk factor for substance addiction."
+    "explanation": "Using alcohol to escape anxiety is maladaptive self-medication that leads to addiction."
   },
   {
     "id": "c12-edu-2-mcq-25",
@@ -306,6 +306,6 @@ export const c12Edu2Mcqs = [
       "D):   Relying exclusively on annual written examinations"
     ],
     "correctAnswer": "b",
-    "explanation": "A holistic, multi-tier ecosystem involving supportive homes, positive classrooms, life skills, and counseling ensures lasting mental health."
+    "explanation": "Life skills, supportive parents and counselling cells together protect mental health."
   }
 ];

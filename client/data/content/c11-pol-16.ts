@@ -20,7 +20,7 @@ export const c11Pol16Mcqs = [
       "D):   Anthony Giddens"
     ],
     "correctAnswer": "A",
-    "explanation": "T.H. Marshall in his 1950 seminal work 'Citizenship and Social Class' traced the expansion of rights across the 18th, 19th, and 20th centuries."
+    "explanation": "T.H. Marshall (1950) traced citizenship through civil, political and social rights."
   },
   {
     "id": "c11-pol-16-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol16Mcqs = [
       "D):   Foreign tourists have the right to contest parliamentary elections"
     ],
     "correctAnswer": "B",
-    "explanation": "Full and equal membership ensures that every citizen stands as a political equal before the law, with identical rights and civic entitlements."
+    "explanation": "Full and equal membership means all citizens have equal rights without discrimination."
   },
   {
     "id": "c11-pol-16-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol16Mcqs = [
       "D):   Freedom of conscience and religion (Article 25)"
     ],
     "correctAnswer": "C",
-    "explanation": "Political rights such as voting in legislative elections and contesting public office are strictly reserved for citizens under the Indian Constitution."
+    "explanation": "Voting in Lok Sabha and Vidhan Sabha elections is a right of citizens only."
   },
   {
     "id": "c11-pol-16-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol16Mcqs = [
       "D):   The place of birth within the national territory of the state"
     ],
     "correctAnswer": "D",
-    "explanation": "'Jus Soli' (Right of Soil) grants citizenship automatically to any child born on the physical territory of the state."
+    "explanation": "'Jus Soli' (right of soil) gives citizenship to those born on the State's territory."
   },
   {
     "id": "c11-pol-16-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol16Mcqs = [
       "D):   Continuous residence in a hotel"
     ],
     "correctAnswer": "A",
-    "explanation": "'Jus Sanguinis' (Right of Blood) confers citizenship through ancestral lineage or the citizenship of one's parents."
+    "explanation": "'Jus Sanguinis' (right of blood) gives citizenship through citizen parents."
   },
   {
     "id": "c11-pol-16-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol16Mcqs = [
       "D):   Golaknath v. State of Punjab"
     ],
     "correctAnswer": "B",
-    "explanation": "In the Olga Tellis case (1985), the Supreme Court ruled that the right to livelihood is part of the right to life, so pavement and slum dwellers cannot be evicted without fair procedure such as notice."
+    "explanation": "Olga Tellis (1985): livelihood is part of life, so no eviction without fair procedure."
   },
   {
     "id": "c11-pol-16-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol16Mcqs = [
       "D):   No official citizenship"
     ],
     "correctAnswer": "C",
-    "explanation": "Unlike the United States (which has federal and state citizenship), India established a Single Citizenship to foster national integration."
+    "explanation": "India has a single citizenship for the whole Union, unlike the dual system of the USA."
   },
   {
     "id": "c11-pol-16-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol16Mcqs = [
       "D):   Articles 5 to 11 (Part II)"
     ],
     "correctAnswer": "D",
-    "explanation": "Part II (Articles 5 through 11) of the Indian Constitution governs citizenship provisions and empowers Parliament to regulate citizenship by law."
+    "explanation": "Part II of the Constitution (Articles 5 to 11) deals with citizenship."
   },
   {
     "id": "c11-pol-16-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol16Mcqs = [
       "D):   Fascism"
     ],
     "correctAnswer": "A",
-    "explanation": "Apartheid (1948–1994) in South Africa stripped the Black majority of citizenship rights and forced them into segregated homelands (Bantustans)."
+    "explanation": "Apartheid (1948–1994) segregated South Africa's Black majority and denied them rights."
   },
   {
     "id": "c11-pol-16-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol16Mcqs = [
       "D):   John Stuart Mill"
     ],
     "correctAnswer": "B",
-    "explanation": "Hannah Arendt in 'The Origins of Totalitarianism' observed that when people lose national citizenship, they are deprived of 'the right to have rights'."
+    "explanation": "Hannah Arendt said stateless people lose 'the right to have rights'."
   },
   {
     "id": "c11-pol-16-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol16Mcqs = [
       "D):   Article 17"
     ],
     "correctAnswer": "C",
-    "explanation": "Article 19(1)(d) and (e) guarantees the right of every citizen to move freely throughout India and reside/settle in any part of its territory."
+    "explanation": "Article 19(1)(d) and (e) let every citizen move and settle anywhere in India."
   },
   {
     "id": "c11-pol-16-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol16Mcqs = [
       "D):   Citizenship is defined strictly by shared ancestral blood, race, or a single dominant religion"
     ],
     "correctAnswer": "D",
-    "explanation": "Ethno-cultural citizenship defines belonging based on blood, common ethnicity, or religion, frequently excluding or marginalizing minorities."
+    "explanation": "Ethno-cultural citizenship is based on shared blood, race or religion."
   },
   {
     "id": "c11-pol-16-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol16Mcqs = [
       "D):   To ban all regional languages"
     ],
     "correctAnswer": "A",
-    "explanation": "India chose the civic democratic model so that members of all religious, linguistic, and cultural communities enjoy equal citizenship under the Constitution."
+    "explanation": "India's civic model gives equal citizenship to all religions, languages and cultures."
   },
   {
     "id": "c11-pol-16-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol16Mcqs = [
       "D):   Abolishing all courts"
     ],
     "correctAnswer": "B",
-    "explanation": "Differentiated citizenship argues that identical treatment of unequals perpetuates injustice; disadvantaged groups require special protections to attain real equality."
+    "explanation": "Iris Marion Young said disadvantaged groups need special rights for real equality."
   },
   {
     "id": "c11-pol-16-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol16Mcqs = [
       "D):   Nation-states have ceased to exist"
     ],
     "correctAnswer": "C",
-    "explanation": "Global challenges like global warming, pandemics, and refugee crises cannot be solved by nation-states in isolation and demand transnational cooperation."
+    "explanation": "Climate change and pandemics cross borders, so they need global solidarity."
   },
   {
     "id": "c11-pol-16-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol16Mcqs = [
       "D):   The absence of a sovereign world government, global courts, and international enforcement mechanisms to guarantee rights"
     ],
     "correctAnswer": "D",
-    "explanation": "Real citizenship requires an enforcing state authority. Without a world government or global police, legal global citizenship cannot exist."
+    "explanation": "There is no world government to enforce rights, so legal global citizenship is absent."
   },
   {
     "id": "c11-pol-16-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol16Mcqs = [
       "D):   No one was excluded"
     ],
     "correctAnswer": "A",
-    "explanation": "Athenian citizenship was limited to free adult men of Athenian parents; women, slaves, and metics (foreigners) had zero citizenship rights."
+    "explanation": "Athens gave citizenship only to free men; women, slaves and metics were excluded."
   },
   {
     "id": "c11-pol-16-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol16Mcqs = [
       "D):   Switzerland"
     ],
     "correctAnswer": "B",
-    "explanation": "New Zealand became the first self-governing country in the world to grant all adult women the right to vote in parliamentary elections in 1893."
+    "explanation": "In 1893 New Zealand became the first country to give all adult women the vote."
   },
   {
     "id": "c11-pol-16-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol16Mcqs = [
       "D):   They receive a monthly pension from the UN"
     ],
     "correctAnswer": "C",
-    "explanation": "Under Article 9 of the Indian Constitution, an Indian citizen who voluntarily acquires citizenship of a foreign country ceases to be a citizen of India. Section 9 of the Citizenship Act, 1955 provides the same."
+    "explanation": "Taking a foreign citizenship by choice ends Indian citizenship (Article 9, Act of 1955)."
   },
   {
     "id": "c11-pol-16-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol16Mcqs = [
       "D):   As an ethical and moral compass urging individuals to act with global responsibility alongside national citizenship"
     ],
     "correctAnswer": "D",
-    "explanation": "Global citizenship functions as an ethical framework promoting humanitarian empathy, planetary stewardship, and peace alongside national citizenship."
+    "explanation": "Global citizenship is a moral guide to act for the world, alongside national citizenship."
   }
 ];

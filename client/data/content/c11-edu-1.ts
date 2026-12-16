@@ -20,7 +20,7 @@ export const c11Edu1Mcqs = [
       "D):   To memorize ancient scriptures"
     ],
     "correctAnswer": "b",
-    "explanation": "Educare is a Latin verb meaning 'to nourish', 'to bring up', or 'to foster' from external guidance."
+    "explanation": "Educare is Latin for 'to nourish' or 'to bring up' a child."
   },
   {
     "id": "c11-edu-1-mcq-2",
@@ -32,7 +32,7 @@ export const c11Edu1Mcqs = [
       "D):   To award degrees upon completion"
     ],
     "correctAnswer": "a",
-    "explanation": "'Educere' means 'to lead out' or 'to draw forth' — drawing out the innate potential already present inside the child."
+    "explanation": "'Educere' means 'to lead out', drawing forth the potential already in the child."
   },
   {
     "id": "c11-edu-1-mcq-3",
@@ -44,7 +44,7 @@ export const c11Edu1Mcqs = [
       "D):   To recite poetry"
     ],
     "correctAnswer": "c",
-    "explanation": "The Sanskrit root 'Vid' means 'to know', 'to understand', or 'to attain spiritual self-realization'."
+    "explanation": "The Sanskrit root 'Vid' means 'to know' or to realise the truth."
   },
   {
     "id": "c11-edu-1-mcq-4",
@@ -68,7 +68,7 @@ export const c11Edu1Mcqs = [
       "D):   Jean-Jacques Rousseau"
     ],
     "correctAnswer": "b",
-    "explanation": "Swami Vivekananda gave this famous Vedantic definition, emphasizing that perfection resides inside the human soul."
+    "explanation": "Swami Vivekananda gave this definition: perfection already lies within man."
   },
   {
     "id": "c11-edu-1-mcq-6",
@@ -92,7 +92,7 @@ export const c11Edu1Mcqs = [
       "D):   Jean-Jacques Rousseau"
     ],
     "correctAnswer": "d",
-    "explanation": "In his book 'Emile', J. J. Rousseau advocated Negative Education — protecting the young child from the artificial vices of society."
+    "explanation": "In 'Emile', Rousseau urged Negative Education, shielding the child from society's vices."
   },
   {
     "id": "c11-edu-1-mcq-8",
@@ -104,7 +104,7 @@ export const c11Edu1Mcqs = [
       "D):   Multipolar Process"
     ],
     "correctAnswer": "c",
-    "explanation": "Sir John Adams famously described education as a Bipolar process involving two active poles: Educator and Educand."
+    "explanation": "Sir John Adams called education bipolar: its two poles are educator and educand."
   },
   {
     "id": "c11-edu-1-mcq-9",
@@ -116,7 +116,7 @@ export const c11Edu1Mcqs = [
       "D):   Swami Vivekananda"
     ],
     "correctAnswer": "b",
-    "explanation": "American pragmatist John Dewey asserted that living and learning are inseparable — education is life itself."
+    "explanation": "John Dewey held that living and learning are inseparable: education is life itself."
   },
   {
     "id": "c11-edu-1-mcq-10",
@@ -128,7 +128,7 @@ export const c11Edu1Mcqs = [
       "D):   Government"
     ],
     "correctAnswer": "a",
-    "explanation": "Dr. Radhakrishnan said that complete education must be humane and include the training of the intellect, the refinement of the heart and the discipline of the spirit."
+    "explanation": "Radhakrishnan: train the intellect, refine the heart and discipline the spirit."
   },
   {
     "id": "c11-edu-1-mcq-11",
@@ -140,7 +140,7 @@ export const c11Edu1Mcqs = [
       "D):   The School Building"
     ],
     "correctAnswer": "c",
-    "explanation": "Dewey proved that learning requires interaction with the Social Environment (Society/Curriculum)."
+    "explanation": "Dewey added the social environment (society and curriculum) as the third pole."
   },
   {
     "id": "c11-edu-1-mcq-12",
@@ -152,7 +152,7 @@ export const c11Edu1Mcqs = [
       "D):   It is confined to formal institutions and prescribed syllabi"
     ],
     "correctAnswer": "d",
-    "explanation": "The narrow concept of education refers strictly to formal schooling, planned syllabi, classrooms, and examinations."
+    "explanation": "The narrow concept limits education to formal schooling, set syllabi and exams."
   },
   {
     "id": "c11-edu-1-mcq-13",
@@ -164,7 +164,7 @@ export const c11Edu1Mcqs = [
       "D):   Abstract philosophical debates without practice"
     ],
     "correctAnswer": "a",
-    "explanation": "Gandhiji's Wardha Scheme (Nai Talim) made productive village handicrafts (like spinning/weaving) the center of education."
+    "explanation": "Nai Talim (Wardha Scheme) made productive crafts like spinning the centre of learning."
   },
   {
     "id": "c11-edu-1-mcq-14",
@@ -176,7 +176,7 @@ export const c11Edu1Mcqs = [
       "D):   Physical wrestling techniques only"
     ],
     "correctAnswer": "b",
-    "explanation": "Iqbal centered his philosophy on 'Khudi' — the dynamic cultivation of self-respect, moral courage, and spiritual willpower."
+    "explanation": "Iqbal's philosophy centres on 'Khudi': selfhood, self-respect and creative will."
   },
   {
     "id": "c11-edu-1-mcq-15",
@@ -188,7 +188,7 @@ export const c11Edu1Mcqs = [
       "D):   Educational Psychology"
     ],
     "correctAnswer": "d",
-    "explanation": "Educational Psychology studies the laws of learning, developmental stages, and individual differences (How and When to teach)."
+    "explanation": "Educational Psychology studies how and when a child learns best."
   },
   {
     "id": "c11-edu-1-mcq-16",
@@ -200,7 +200,7 @@ export const c11Edu1Mcqs = [
       "D):   Comparative Pedagogy"
     ],
     "correctAnswer": "c",
-    "explanation": "Educational Philosophy investigates the meaning of life, formulating the aims, values, and principles of curriculum."
+    "explanation": "Educational Philosophy sets the aims, ideals and values of an education system."
   },
   {
     "id": "c11-edu-1-mcq-17",
@@ -212,7 +212,7 @@ export const c11Edu1Mcqs = [
       "D):   Allama Iqbal"
     ],
     "correctAnswer": "b",
-    "explanation": "Redden provided this classic Western definition emphasizing mature influence and systematic training."
+    "explanation": "Redden called education the mature person's deliberate influence on the immature."
   },
   {
     "id": "c11-edu-1-mcq-18",
@@ -224,7 +224,7 @@ export const c11Edu1Mcqs = [
       "D):   Because it was invented during the Renaissance period"
     ],
     "correctAnswer": "a",
-    "explanation": "Education is a science because of its systematic psychological principles, and an art because teaching requires creative intuition and empathy."
+    "explanation": "It applies scientific laws of learning, yet teaching needs creative, empathetic art."
   },
   {
     "id": "c11-edu-1-mcq-19",
@@ -236,7 +236,7 @@ export const c11Edu1Mcqs = [
       "D):   Broader and informal concept of education"
     ],
     "correctAnswer": "d",
-    "explanation": "Learning through real-life community participation and observational modeling reflects the broader, lifelong, informal concept of education."
+    "explanation": "Learning from family and community life is the broader, informal concept of education."
   },
   {
     "id": "c11-edu-1-mcq-20",
@@ -248,7 +248,7 @@ export const c11Edu1Mcqs = [
       "D):   (A) is false, but (R) is true"
     ],
     "correctAnswer": "c",
-    "explanation": "A teacher cannot instruct effectively without understanding developmental psychology and individual learner differences."
+    "explanation": "Both true, and R explains A: teachers must know how learners differ and develop."
   },
   {
     "id": "c11-edu-1-mcq-21",
@@ -260,7 +260,7 @@ export const c11Edu1Mcqs = [
       "D):   There is no philosophical difference between them"
     ],
     "correctAnswer": "b",
-    "explanation": "Rousseau was an individualist naturalist who isolated Emile in nature; Dewey was a pragmatist who placed the child in an active social community."
+    "explanation": "Rousseau isolated Emile in nature; Dewey placed the child in an active social community."
   },
   {
     "id": "c11-edu-1-mcq-22",
@@ -272,7 +272,7 @@ export const c11Edu1Mcqs = [
       "D):   Education that liberates the human mind from superstitions, narrowness, and mental bondage"
     ],
     "correctAnswer": "d",
-    "explanation": "'That is knowledge which liberates' — liberating humanity from ignorance, dogmatism, and mental enslavement."
+    "explanation": "The aphorism means 'that is knowledge which liberates' the mind from ignorance."
   },
   {
     "id": "c11-edu-1-mcq-23",
@@ -284,7 +284,7 @@ export const c11Edu1Mcqs = [
       "D):   Ancient colonial British curriculum"
     ],
     "correctAnswer": "a",
-    "explanation": "NEP 2020 directly embodies broader education principles (holistic, experiential, multi-disciplinary, and character-driven)."
+    "explanation": "NEP 2020's holistic, experiential learning reflects the broader concept of education."
   },
   {
     "id": "c11-edu-1-mcq-24",
@@ -296,7 +296,7 @@ export const c11Edu1Mcqs = [
       "D):   Practicing holistic naturalism"
     ],
     "correctAnswer": "c",
-    "explanation": "Confining education to test-scores and rote-learning ignores character, emotions, and physical growth — the hallmark of narrow schooling."
+    "explanation": "Rote, exam-only schooling that ignores moral and social growth is the narrow concept."
   },
   {
     "id": "c11-edu-1-mcq-25",
@@ -308,6 +308,6 @@ export const c11Edu1Mcqs = [
       "D):   A field that studies only past historical dates without present applications"
     ],
     "correctAnswer": "b",
-    "explanation": "Education synthesizes Philosophy (determining aims), Psychology (guiding learning processes), and Sociology (understanding social context)."
+    "explanation": "Education takes aims from Philosophy, methods from Psychology, context from Sociology."
   }
 ];

@@ -20,7 +20,7 @@ export const c11Edu7Mcqs = [
       "D):   Static"
     ],
     "correctAnswer": "b",
-    "explanation": "Statistics is derived from the Latin word 'Status', Italian word 'Statista', and German word 'Statistik', all denoting a political state."
+    "explanation": "'Statistics' comes from Latin 'Status' (Italian 'Statista'): a political state."
   },
   {
     "id": "c11-edu-7-mcq-2",
@@ -32,7 +32,7 @@ export const c11Edu7Mcqs = [
       "D):   Government taxation records only"
     ],
     "correctAnswer": "a",
-    "explanation": "According to Croxton and Cowden, in the singular sense Statistics is the science of collection, presentation, analysis, and interpretation of numerical data."
+    "explanation": "In the singular sense, Statistics is the science of collecting and analysing data."
   },
   {
     "id": "c11-edu-7-mcq-3",
@@ -44,7 +44,7 @@ export const c11Edu7Mcqs = [
       "D):   B.F. Skinner"
     ],
     "correctAnswer": "c",
-    "explanation": "Henry E. Garrett is celebrated for authoring 'Statistics in Psychology and Education', establishing statistical foundations in testing."
+    "explanation": "Henry E. Garrett wrote 'Statistics in Psychology and Education'."
   },
   {
     "id": "c11-edu-7-mcq-4",
@@ -56,7 +56,7 @@ export const c11Edu7Mcqs = [
       "D):   Exact class boundaries"
     ],
     "correctAnswer": "d",
-    "explanation": "The base of each rectangle in a histogram corresponds to the true continuous class boundaries (exact limits) with zero gap between them."
+    "explanation": "Histogram bars stand on the exact class boundaries, with no gap between them."
   },
   {
     "id": "c11-edu-7-mcq-5",
@@ -68,7 +68,7 @@ export const c11Edu7Mcqs = [
       "D):   Origin"
     ],
     "correctAnswer": "b",
-    "explanation": "A frequency polygon plots frequencies at the midpoint of each class interval, joined by straight line segments."
+    "explanation": "A frequency polygon plots each frequency at the midpoint of its class interval."
   },
   {
     "id": "c11-edu-7-mcq-6",
@@ -80,7 +80,7 @@ export const c11Edu7Mcqs = [
       "D):   100°"
     ],
     "correctAnswer": "a",
-    "explanation": "A full circle encompasses 360 degrees, and each category sector angle is proportional to its frequency divided by N multiplied by 360°."
+    "explanation": "A full circle is 360°; each sector angle = (f/N) × 360°."
   },
   {
     "id": "c11-edu-7-mcq-7",
@@ -92,7 +92,7 @@ export const c11Edu7Mcqs = [
       "D):   Median"
     ],
     "correctAnswer": "d",
-    "explanation": "The point where the rising and falling cumulative frequency curves intersect projects vertically down to the exact Median on the score axis."
+    "explanation": "The less-than and more-than ogives meet above the Median on the X-axis."
   },
   {
     "id": "c11-edu-7-mcq-8",
@@ -128,7 +128,7 @@ export const c11Edu7Mcqs = [
       "D):   It facilitates graphical presentation"
     ],
     "correctAnswer": "a",
-    "explanation": "Statistics cannot study an isolated single score without referencing group context; it deals solely with numerical aggregates."
+    "explanation": "Statistics deals only with aggregates; it cannot study one isolated score."
   },
   {
     "id": "c11-edu-7-mcq-11",
@@ -140,7 +140,7 @@ export const c11Edu7Mcqs = [
       "D):   To remove outliers"
     ],
     "correctAnswer": "c",
-    "explanation": "Connecting to hypothetical midpoints with zero frequency closes the polygon against the horizontal baseline, making its area equal to that of the histogram."
+    "explanation": "Extending to zero-frequency midpoints closes the polygon on the baseline."
   },
   {
     "id": "c11-edu-7-mcq-12",
@@ -152,7 +152,7 @@ export const c11Edu7Mcqs = [
       "D):   Mode = 3 Median − 2 Mean"
     ],
     "correctAnswer": "d",
-    "explanation": "In moderately skewed distributions, the empirical relationship is: Mode = 3 Median − 2 Mean."
+    "explanation": "For a moderately skewed distribution: Mode = 3 Median − 2 Mean."
   },
   {
     "id": "c11-edu-7-mcq-13",
@@ -164,7 +164,7 @@ export const c11Edu7Mcqs = [
       "D):   Harmonic Mean"
     ],
     "correctAnswer": "a",
-    "explanation": "The Median is a positional average depending solely on rank order, making it unaffected by extreme outlier scores."
+    "explanation": "The Median depends only on rank order, so extreme scores do not distort it."
   },
   {
     "id": "c11-edu-7-mcq-14",
@@ -176,7 +176,7 @@ export const c11Edu7Mcqs = [
       "D):   Mean + Median = Mode"
     ],
     "correctAnswer": "b",
-    "explanation": "In a symmetrical normal distribution, the Mean, Median, and Mode coincide at the exact center of the curve."
+    "explanation": "In a symmetrical normal curve, Mean, Median and Mode coincide at the centre."
   },
   {
     "id": "c11-edu-7-mcq-15",
@@ -188,7 +188,7 @@ export const c11Edu7Mcqs = [
       "D):   Median"
     ],
     "correctAnswer": "d",
-    "explanation": "The Median depends only on the central frequency count; hence open-ended extreme intervals do not impede its calculation."
+    "explanation": "The Median needs only the middle frequencies, so open-ended classes do not matter."
   },
   {
     "id": "c11-edu-7-mcq-16",
@@ -212,7 +212,7 @@ export const c11Edu7Mcqs = [
       "D):   Mode = Mean < Median"
     ],
     "correctAnswer": "b",
-    "explanation": "In a positive skew, the tail extends to the right; the Mean is pulled furthest toward high scores, resulting in Mode < Median < Mean."
+    "explanation": "In a positive skew the tail is to the right, pulling the Mean up: Mode < Median < Mean."
   },
   {
     "id": "c11-edu-7-mcq-18",
@@ -224,7 +224,7 @@ export const c11Edu7Mcqs = [
       "D):   Scatter plot"
     ],
     "correctAnswer": "a",
-    "explanation": "A Pie Chart displays parts of a whole proportionally as radial angular sectors of a circle."
+    "explanation": "A pie chart shows parts of a whole as sectors of a circle."
   },
   {
     "id": "c11-edu-7-mcq-19",
@@ -308,6 +308,6 @@ export const c11Edu7Mcqs = [
       "D):   80"
     ],
     "correctAnswer": "b",
-    "explanation": "Median class is located at N/2 = 80/2 = 40; it is the first class whose cumulative frequency equals or exceeds 40."
+    "explanation": "Median class is at N/2 = 80/2 = 40: the first class whose cf reaches 40."
   }
 ];

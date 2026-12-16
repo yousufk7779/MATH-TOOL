@@ -20,7 +20,7 @@ export const c11Edu2Mcqs = [
       "D):   W. C. Bagley"
     ],
     "correctAnswer": "b",
-    "explanation": "Sir Percy Nunn famously championed the Individual Aim in his book 'Education: Its Data and First Principles'."
+    "explanation": "Sir Percy Nunn championed it in 'Education: Its Data and First Principles'."
   },
   {
     "id": "c11-edu-2-mcq-2",
@@ -32,7 +32,7 @@ export const c11Edu2Mcqs = [
       "D):   An artist working with paints"
     ],
     "correctAnswer": "a",
-    "explanation": "Aimless education drifts aimlessly like a rudderless ship in high seas and risks total wreck."
+    "explanation": "Education without an aim drifts like a ship without a rudder or compass."
   },
   {
     "id": "c11-edu-2-mcq-3",
@@ -44,7 +44,7 @@ export const c11Edu2Mcqs = [
       "D):   Cultural aim"
     ],
     "correctAnswer": "c",
-    "explanation": "The vocational or economic aim is popularly called the 'Bread and Butter aim' because it enables the learner to earn a livelihood."
+    "explanation": "The economic aim is called the 'bread and butter' aim: it helps one earn a living."
   },
   {
     "id": "c11-edu-2-mcq-4",
@@ -56,7 +56,7 @@ export const c11Edu2Mcqs = [
       "D):   Sparta"
     ],
     "correctAnswer": "d",
-    "explanation": "In ancient Sparta, extreme state absolutism prevailed, and children were trained solely for military discipline and state service."
+    "explanation": "Sparta treated children as state property, trained only for military service."
   },
   {
     "id": "c11-edu-2-mcq-5",
@@ -68,7 +68,7 @@ export const c11Edu2Mcqs = [
       "D):   Herbart"
     ],
     "correctAnswer": "b",
-    "explanation": "Aristotle declared in his Politics that man is by nature a social animal, and anyone outside society is either a beast or a god."
+    "explanation": "Aristotle said in 'Politics' that man is by nature a social animal."
   },
   {
     "id": "c11-edu-2-mcq-6",
@@ -80,7 +80,7 @@ export const c11Edu2Mcqs = [
       "D):   Hegel"
     ],
     "correctAnswer": "a",
-    "explanation": "J. F. Herbart considered moral character as the single, all-encompassing goal of education."
+    "explanation": "Herbart held that moral character is the one whole aim of education."
   },
   {
     "id": "c11-edu-2-mcq-7",
@@ -92,7 +92,7 @@ export const c11Edu2Mcqs = [
       "D):   Vocational self-reliance through productive crafts"
     ],
     "correctAnswer": "d",
-    "explanation": "Gandhiji emphasized productive manual crafts (like spinning and weaving) to make education self-supporting and employment-ready."
+    "explanation": "Nai Talim used productive crafts like spinning to make learners self-reliant."
   },
   {
     "id": "c11-edu-2-mcq-8",
@@ -104,7 +104,7 @@ export const c11Edu2Mcqs = [
       "D):   John Dewey"
     ],
     "correctAnswer": "c",
-    "explanation": "This is Sir Percy Nunn's iconic quote forming the bedrock of the Individual Aim of Education."
+    "explanation": "This is Sir Percy Nunn's quote, the basis of the Individual Aim of Education."
   },
   {
     "id": "c11-edu-2-mcq-9",
@@ -116,7 +116,7 @@ export const c11Edu2Mcqs = [
       "D):   Over-emphasis on national defense"
     ],
     "correctAnswer": "b",
-    "explanation": "If every individual is permitted to act purely on personal whims without social restraint, it leads to selfishness and social anarchy."
+    "explanation": "Unchecked individualism, free of social restraint, breeds selfishness and anarchy."
   },
   {
     "id": "c11-edu-2-mcq-10",
@@ -128,7 +128,7 @@ export const c11Edu2Mcqs = [
       "D):   Learning foreign languages exclusively"
     ],
     "correctAnswer": "a",
-    "explanation": "Vivekananda championed education by which character is formed, strength of mind is increased, and intellect is expanded."
+    "explanation": "Vivekananda wanted education that builds character and expands the intellect."
   },
   {
     "id": "c11-edu-2-mcq-11",
@@ -140,7 +140,7 @@ export const c11Edu2Mcqs = [
       "D):   By declaring both aims completely irreconcilable"
     ],
     "correctAnswer": "c",
-    "explanation": "Individual and social aims are complementary poles: an individual develops unique gifts only through social interaction, and society prospers through cultured individuals."
+    "explanation": "Individuality grows through society, and society grows through cultured individuals."
   },
   {
     "id": "c11-edu-2-mcq-12",
@@ -152,7 +152,7 @@ export const c11Edu2Mcqs = [
       "D):   Democratic social efficiency and cooperative community living"
     ],
     "correctAnswer": "d",
-    "explanation": "Dewey championed democratic social efficiency — preparing individuals to participate creatively and cooperatively in a democratic society."
+    "explanation": "Dewey's social aim was democratic social efficiency: cooperative community living."
   },
   {
     "id": "c11-edu-2-mcq-13",
@@ -164,7 +164,7 @@ export const c11Edu2Mcqs = [
       "D):   Physical health of students is ruined"
     ],
     "correctAnswer": "a",
-    "explanation": "An exclusive vocational focus treats humans as mere commercial cogs and ignores artistic, cultural, and moral refinement."
+    "explanation": "A purely bread-and-butter aim makes education commercial and neglects moral values."
   },
   {
     "id": "c11-edu-2-mcq-14",
@@ -176,7 +176,7 @@ export const c11Edu2Mcqs = [
       "D):   Because aims eliminate the need for written examinations"
     ],
     "correctAnswer": "b",
-    "explanation": "Curriculum is the vehicle designed to reach the educational aim; what is taught directly depends on what goal is intended."
+    "explanation": "Aims decide which subjects and experiences the curriculum includes or leaves out."
   },
   {
     "id": "c11-edu-2-mcq-15",
@@ -188,7 +188,7 @@ export const c11Edu2Mcqs = [
       "D):   The reality of individual differences in intellect, interests, and learning paces"
     ],
     "correctAnswer": "d",
-    "explanation": "Psychology reveals that no two children have identical intelligence or learning styles, demanding respect for individual uniqueness."
+    "explanation": "Children differ in intellect, interests and pace, so each needs individual attention."
   },
   {
     "id": "c11-edu-2-mcq-16",
@@ -200,7 +200,7 @@ export const c11Edu2Mcqs = [
       "D):   Spiritual aim is solely focused on earning high income"
     ],
     "correctAnswer": "c",
-    "explanation": "Moral education deals with ethical, righteous behavior in human relationships, while spiritual education deals with inner self-realization and universal peace."
+    "explanation": "Moral aim guides ethical conduct with others; spiritual aim awakens the inner self."
   },
   {
     "id": "c11-edu-2-mcq-17",
@@ -212,7 +212,7 @@ export const c11Edu2Mcqs = [
       "D):   Ideal democratic leaders"
     ],
     "correctAnswer": "b",
-    "explanation": "Dr. Radhakrishnan held that a trained intellect without ethical values makes clever but dangerous people."
+    "explanation": "Radhakrishnan warned that intellect without values produces clever barbarians."
   },
   {
     "id": "c11-edu-2-mcq-18",
@@ -224,7 +224,7 @@ export const c11Edu2Mcqs = [
       "D):   Abolishing all practical laboratories"
     ],
     "correctAnswer": "a",
-    "explanation": "NEP 2020 integrates vocational learning from Grade 6 with 10 bagless days of experiential learning with local crafts and artisans."
+    "explanation": "NEP 2020 brings vocational exposure from Grade 6, with 10 bagless days of skills."
   },
   {
     "id": "c11-edu-2-mcq-19",
@@ -236,7 +236,7 @@ export const c11Edu2Mcqs = [
       "D):   Both (A) and (R) are true, and (R) is the correct explanation of (A)"
     ],
     "correctAnswer": "d",
-    "explanation": "Educational aims are dynamic because education reflects changing societal needs, scientific discoveries, and global shifts."
+    "explanation": "Both true, and R explains A: aims change because society keeps changing."
   },
   {
     "id": "c11-edu-2-mcq-20",
@@ -248,7 +248,7 @@ export const c11Edu2Mcqs = [
       "D):   Dewey's social efficiency model"
     ],
     "correctAnswer": "c",
-    "explanation": "Extinguishing individual free thought and molding students as passive tools of the state is the hallmark of extreme social absolutism."
+    "explanation": "Using schools to crush free thought and serve a dictator is extreme state absolutism."
   },
   {
     "id": "c11-edu-2-mcq-21",
@@ -260,7 +260,7 @@ export const c11Edu2Mcqs = [
       "D):   The physical health aim"
     ],
     "correctAnswer": "b",
-    "explanation": "The student possessed intellectual and technical skills, but lacked moral character and ethical conscience, demonstrating a failure of moral education."
+    "explanation": "He had technical skill but no moral conscience, so the moral aim was not achieved."
   },
   {
     "id": "c11-edu-2-mcq-22",
@@ -272,7 +272,7 @@ export const c11Edu2Mcqs = [
       "D):   Each child is encouraged to discover personal strengths while learning teamwork, empathy, and mutual respect"
     ],
     "correctAnswer": "d",
-    "explanation": "Democratic education respects individual uniqueness while fostering cooperative social skills, civic empathy, and collaborative teamwork."
+    "explanation": "A democratic class respects each child's strengths while building teamwork and empathy."
   },
   {
     "id": "c11-edu-2-mcq-23",
@@ -284,7 +284,7 @@ export const c11Edu2Mcqs = [
       "D):   'Eat, drink and be merry'"
     ],
     "correctAnswer": "a",
-    "explanation": "'Sa Vidya Ya Vimuktaye' expresses the spiritual aim: true knowledge liberates the soul from ignorance, narrow desires, and mental bondage."
+    "explanation": "'Sa Vidya Ya Vimuktaye': true knowledge liberates the soul from ignorance."
   },
   {
     "id": "c11-edu-2-mcq-24",
@@ -296,7 +296,7 @@ export const c11Edu2Mcqs = [
       "D):   (a)-(2), (b)-(4), (c)-(1), (d)-(3)"
     ],
     "correctAnswer": "c",
-    "explanation": "Nunn: Individual Uniqueness; Dewey: Democratic Social Efficiency; Herbart: Moral Character; Gandhi: Productive Craft Self-reliance."
+    "explanation": "Nunn: individuality; Dewey: social efficiency; Herbart: morality; Gandhi: village crafts."
   },
   {
     "id": "c11-edu-2-mcq-25",
@@ -308,6 +308,6 @@ export const c11Edu2Mcqs = [
       "D):   It eliminates the need for colleges"
     ],
     "correctAnswer": "b",
-    "explanation": "Mere theoretical academic degrees without vocational skills lead to mass unemployment, and without moral grounding, produce social alienation and cynicism."
+    "explanation": "Degrees without skills or values create educated unemployed youth lacking empathy."
   }
 ];

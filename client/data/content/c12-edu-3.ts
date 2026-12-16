@@ -18,7 +18,7 @@ export const c12Edu3Mcqs = [
       "D):   John Dewey"
     ],
     "correctAnswer": "b",
-    "explanation": "Laurance F. Shaffer gave this classic definition, stressing the balance between needs and the circumstances that affect their satisfaction."
+    "explanation": "Laurance F. Shaffer defined adjustment as a balance between needs and circumstances."
   },
   {
     "id": "c12-edu-3-mcq-2",
@@ -30,7 +30,7 @@ export const c12Edu3Mcqs = [
       "D):   To escape from friction"
     ],
     "correctAnswer": "a",
-    "explanation": "Adjustment is usually traced to Latin 'ad' (towards) and 'juxtare' (to bring close or fit together), meaning a harmonious fit with the environment."
+    "explanation": "'Ad' (towards) + 'juxtare' (to bring close): fitting harmoniously with the environment."
   },
   {
     "id": "c12-edu-3-mcq-3",
@@ -42,7 +42,7 @@ export const c12Edu3Mcqs = [
       "D):   Jean Piaget"
     ],
     "correctAnswer": "c",
-    "explanation": "Sigmund Freud pioneered the psychoanalytic concept of Defense Mechanisms as unconscious tactics used by the Ego to protect against anxiety."
+    "explanation": "Freud described defence mechanisms as unconscious ways the Ego guards against anxiety."
   },
   {
     "id": "c12-edu-3-mcq-4",
@@ -54,7 +54,7 @@ export const c12Edu3Mcqs = [
       "D):   Rationalization"
     ],
     "correctAnswer": "d",
-    "explanation": "This is the classic 'Sour Grapes' variety of Rationalization, where an unattainable goal is devalued to protect self-esteem."
+    "explanation": "Calling unreachable grapes 'sour' is the 'Sour Grapes' form of rationalisation."
   },
   {
     "id": "c12-edu-3-mcq-5",
@@ -66,7 +66,7 @@ export const c12Edu3Mcqs = [
       "D):   Daydreaming"
     ],
     "correctAnswer": "b",
-    "explanation": "Sublimation is generally considered the most constructive defence mechanism because it redirects unacceptable drives into socially valued, productive channels."
+    "explanation": "Sublimation turns unacceptable drives into socially valued, productive activity."
   },
   {
     "id": "c12-edu-3-mcq-6",
@@ -78,7 +78,7 @@ export const c12Edu3Mcqs = [
       "D):   Unrealistic level of aspiration"
     ],
     "correctAnswer": "a",
-    "explanation": "Poverty, destitution, and lack of school infrastructure are objective (external, material) causes of maladjustment."
+    "explanation": "Poverty and lack of school facilities are objective (external, material) causes."
   },
   {
     "id": "c12-edu-3-mcq-7",
@@ -90,7 +90,7 @@ export const c12Edu3Mcqs = [
       "D):   Rationalization"
     ],
     "correctAnswer": "d",
-    "explanation": "Rationalization involves inventing plausible, logical-sounding excuses to justify failure and shield the ego from humiliation."
+    "explanation": "Rationalisation invents plausible excuses to justify failure and protect the ego."
   },
   {
     "id": "c12-edu-3-mcq-8",
@@ -102,7 +102,7 @@ export const c12Edu3Mcqs = [
       "D):   Indicators of authoritative parenting"
     ],
     "correctAnswer": "c",
-    "explanation": "Motor habits like nail-biting, thumb-sucking, and nervous tics are physical and psychosomatic manifestations of unresolved inner tension and maladjustment."
+    "explanation": "Nail-biting, thumb-sucking and tics are physical signs of inner tension."
   },
   {
     "id": "c12-edu-3-mcq-9",
@@ -114,7 +114,7 @@ export const c12Edu3Mcqs = [
       "D):   Direct problem solving"
     ],
     "correctAnswer": "b",
-    "explanation": "Fantasy and Daydreaming allow an individual to mentally construct a world where all frustrated desires are effortlessly satisfied without real-world effort."
+    "explanation": "Fantasy lets a person escape into an imaginary world where wishes come true."
   },
   {
     "id": "c12-edu-3-mcq-10",
@@ -126,7 +126,7 @@ export const c12Edu3Mcqs = [
       "D):   Chronic dependence on defense mechanisms"
     ],
     "correctAnswer": "a",
-    "explanation": "Realistic self-insight, self-acceptance, emotional balance, and high frustration tolerance are hallmarks of sound personal adjustment."
+    "explanation": "A well-adjusted person has realistic self-knowledge and high frustration tolerance."
   },
   {
     "id": "c12-edu-3-mcq-11",
@@ -138,7 +138,7 @@ export const c12Edu3Mcqs = [
       "D):   Fantasy"
     ],
     "correctAnswer": "c",
-    "explanation": "Channeling aggressive, violent energy into disciplined sports like boxing or martial arts is a textbook example of Sublimation."
+    "explanation": "Channelling violent impulses into a sport like boxing is sublimation."
   },
   {
     "id": "c12-edu-3-mcq-12",
@@ -150,7 +150,7 @@ export const c12Edu3Mcqs = [
       "D):   Sweet Lemon"
     ],
     "correctAnswer": "d",
-    "explanation": "Convincing oneself that an undesirable, impoverished situation forced upon them is actually sweet, noble, and desirable is the 'Sweet Lemon' mechanism."
+    "explanation": "Calling one's unwanted situation sweet and noble is the 'Sweet Lemon' mechanism."
   },
   {
     "id": "c12-edu-3-mcq-13",
@@ -162,7 +162,7 @@ export const c12Edu3Mcqs = [
       "D):   Inborn mental handicap"
     ],
     "correctAnswer": "a",
-    "explanation": "Domestic conflict, family breakdown, and peer bullying originate in interpersonal and cultural environments, making them social causes."
+    "explanation": "Bullying and family conflict arise from the social environment: social causes."
   },
   {
     "id": "c12-edu-3-mcq-14",
@@ -174,7 +174,7 @@ export const c12Edu3Mcqs = [
       "D):   Accurate self-insight"
     ],
     "correctAnswer": "b",
-    "explanation": "Escapism involves seeking temporary behavioral distraction and flight from stressful duties and responsibilities."
+    "explanation": "Escapism is running away from a stressful duty into distractions."
   },
   {
     "id": "c12-edu-3-mcq-15",
@@ -186,7 +186,7 @@ export const c12Edu3Mcqs = [
       "D):   Direct methods attack the actual problem, while defense mechanisms distort reality to reduce anxiety"
     ],
     "correctAnswer": "d",
-    "explanation": "Direct coping methods consciously address the objective barrier, whereas defense mechanisms unconsciously protect the ego by distorting reality."
+    "explanation": "Direct methods tackle the real problem; defence mechanisms distort reality."
   },
   {
     "id": "c12-edu-3-mcq-16",
@@ -198,7 +198,7 @@ export const c12Edu3Mcqs = [
       "D):   Complete maladjustment"
     ],
     "correctAnswer": "c",
-    "explanation": "In Shaffer's model, a drive or need motivates action, but when it encounters a barrier or obstacle, varied coping behaviors are provoked."
+    "explanation": "In Shaffer's cycle a need or drive leads to action that meets an obstacle."
   },
   {
     "id": "c12-edu-3-mcq-17",
@@ -210,7 +210,7 @@ export const c12Edu3Mcqs = [
       "D):   Sweet Lemon Rationalization"
     ],
     "correctAnswer": "b",
-    "explanation": "The 'Conquering Hero' fantasy involves daydreaming about extraordinary triumphs, glory, and public acclaim to compensate for feelings of weakness."
+    "explanation": "Daydreaming of glory and applause to make up for weakness is 'Conquering Hero'."
   },
   {
     "id": "c12-edu-3-mcq-18",
@@ -222,7 +222,7 @@ export const c12Edu3Mcqs = [
       "D):   Rejecting-neglecting"
     ],
     "correctAnswer": "a",
-    "explanation": "Authoritative parenting provides high emotional warmth combined with clear democratic guidelines, fostering sound adolescent adjustment."
+    "explanation": "Authoritative parents give warmth with clear, fair limits: well-adjusted teens."
   },
   {
     "id": "c12-edu-3-mcq-19",
@@ -234,7 +234,7 @@ export const c12Edu3Mcqs = [
       "D):   Rationalization"
     ],
     "correctAnswer": "d",
-    "explanation": "Rohan is fabricating external excuses (biased coach, bad pitch) to explain away his failure, which is a clear case of Rationalization."
+    "explanation": "Rohan blames the pitch and the coach to excuse his failure: rationalisation."
   },
   {
     "id": "c12-edu-3-mcq-20",
@@ -246,7 +246,7 @@ export const c12Edu3Mcqs = [
       "D):   Automatic attainment of sublimation"
     ],
     "correctAnswer": "c",
-    "explanation": "A severe disparity between aspiration and ability inevitably causes repeated failure, leading to chronic frustration, guilt, and maladjustment."
+    "explanation": "Aims far above ability bring repeated failure, frustration and maladjustment."
   },
   {
     "id": "c12-edu-3-mcq-21",
@@ -258,7 +258,7 @@ export const c12Edu3Mcqs = [
       "D):   Successful completion of the adjustment cycle"
     ],
     "correctAnswer": "b",
-    "explanation": "Truancy, aggression, and nail-biting are classic behavioral and physical symptoms of adolescent emotional maladjustment requiring prompt intervention."
+    "explanation": "Truancy, aggression and nail-biting together are signs of maladjustment."
   },
   {
     "id": "c12-edu-3-mcq-22",
@@ -270,7 +270,7 @@ export const c12Edu3Mcqs = [
       "D):   Dedicated School Guidance and Counseling Cells with trained counselors"
     ],
     "correctAnswer": "d",
-    "explanation": "NEP 2020 calls for counsellors, social workers and socio-emotional learning; school guidance and counselling cells are the practical way to provide this support."
+    "explanation": "NEP 2020 stresses wellbeing; guidance and counselling cells give that support."
   },
   {
     "id": "c12-edu-3-mcq-23",
@@ -282,7 +282,7 @@ export const c12Edu3Mcqs = [
       "D):   Sweet Lemon Mechanism"
     ],
     "correctAnswer": "a",
-    "explanation": "Channelling painful emotional turmoil into literature or art is a clear example of sublimation."
+    "explanation": "Turning emotional pain into a moving novel is sublimation."
   },
   {
     "id": "c12-edu-3-mcq-24",
@@ -294,7 +294,7 @@ export const c12Edu3Mcqs = [
       "D):   Channeling anger into painting"
     ],
     "correctAnswer": "c",
-    "explanation": "In the 'Suffering Hero' fantasy, the adolescent imagines suffering injury or tragic death so that neglectful parents or friends will feel overwhelming remorse."
+    "explanation": "The 'Suffering Hero' imagines tragic suffering so that others will feel sorry."
   },
   {
     "id": "c12-edu-3-mcq-25",
@@ -306,6 +306,6 @@ export const c12Edu3Mcqs = [
       "D):   Because they require excessive physical exercise"
     ],
     "correctAnswer": "b",
-    "explanation": "Defense mechanisms mask anxiety without resolving the objective root cause; thus the real problem accumulates, deepening chronic maladjustment."
+    "explanation": "Defences only ease anxiety for a while; the real problem stays and grows."
   }
 ];

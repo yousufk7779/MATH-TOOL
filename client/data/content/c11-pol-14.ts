@@ -20,7 +20,7 @@ export const c11Pol14Mcqs = [
       "D):   Friedrich Hayek"
     ],
     "correctAnswer": "A",
-    "explanation": "American political philosopher John Rawls authored 'A Theory of Justice' in 1971, which redefined modern distributive justice as fairness."
+    "explanation": "John Rawls wrote 'A Theory of Justice' (1971), explaining justice as fairness."
   },
   {
     "id": "c11-pol-14-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol14Mcqs = [
       "D):   Thucydides"
     ],
     "correctAnswer": "B",
-    "explanation": "Plato wrote 'The Republic', exploring the nature of justice in the individual soul and the ideal city-state."
+    "explanation": "Plato's 'The Republic' studies justice in the individual and in the ideal state."
   },
   {
     "id": "c11-pol-14-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol14Mcqs = [
       "D):   Categorical Imperative"
     ],
     "correctAnswer": "C",
-    "explanation": "The 'Veil of Ignorance' is Rawls' thought experiment where individuals in the Original Position choose principles of justice without knowing their own future identity."
+    "explanation": "Behind Rawls' 'Veil of Ignorance', people choose rules without knowing their own position."
   },
   {
     "id": "c11-pol-14-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol14Mcqs = [
       "D):   Proportionate Justice"
     ],
     "correctAnswer": "D",
-    "explanation": "Proportionate justice demands that compensation and rewards be proportional to the effort, specialized training, and risk involved in an occupation."
+    "explanation": "Proportionate justice: rewards should match effort, skill, training and risk."
   },
   {
     "id": "c11-pol-14-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol14Mcqs = [
       "D):   Armed forces veterans"
     ],
     "correctAnswer": "A",
-    "explanation": "The Second Backward Classes Commission (Mandal Commission) was appointed in 1979 under B.P. Mandal to identify socially and educationally backward classes (OBCs)."
+    "explanation": "The Mandal Commission (1979) identified the socially and educationally backward classes."
   },
   {
     "id": "c11-pol-14-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol14Mcqs = [
       "D):   E.M.S. Namboodiripad"
     ],
     "correctAnswer": "B",
-    "explanation": "Dr. Rammanohar Lohia pioneered the doctrine of 'Vishesh Avsar' (Special Opportunities), demanding 60% reservations for marginalized social groups."
+    "explanation": "Dr. Rammanohar Lohia called for 'Vishesh Avsar', special opportunities for the backward."
   },
   {
     "id": "c11-pol-14-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol14Mcqs = [
       "D):   Moksha"
     ],
     "correctAnswer": "C",
-    "explanation": "In ancient Indian thought, Dharma embodied cosmic justice, moral righteousness, societal duty, and ethical governance."
+    "explanation": "In ancient Indian thought, Dharma meant justice, duty and righteous conduct."
   },
   {
     "id": "c11-pol-14-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol14Mcqs = [
       "D):   27 percent"
     ],
     "correctAnswer": "D",
-    "explanation": "The Mandal Commission recommended 27% reservation for OBCs, which was accepted by Prime Minister V.P. Singh's government in 1990, upheld by the Supreme Court in 1992 and started in 1993."
+    "explanation": "Mandal recommended 27% OBC reservation, accepted by V.P. Singh's government in 1990."
   },
   {
     "id": "c11-pol-14-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol14Mcqs = [
       "D):   Because they want to eliminate all laws"
     ],
     "correctAnswer": "A",
-    "explanation": "Under total uncertainty behind the Veil of Ignorance, a rational person assumes the worst-case scenario and chooses principles that protect the most vulnerable."
+    "explanation": "Not knowing their place, people fear being worst-off and so protect that position."
   },
   {
     "id": "c11-pol-14-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol14Mcqs = [
       "D):   They eliminate all private businesses"
     ],
     "correctAnswer": "B",
-    "explanation": "Rawls' Difference Principle permits inequalities (like higher salaries for doctors) only if such incentives end up improving the condition of the least advantaged."
+    "explanation": "Rawls allows inequality only if it helps the least advantaged the most."
   },
   {
     "id": "c11-pol-14-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol14Mcqs = [
       "D):   Retributive justice"
     ],
     "correctAnswer": "C",
-    "explanation": "Providing assistive braille books recognizes the special physical needs of visually impaired students to enable them to participate equally."
+    "explanation": "Braille books meet the special needs of blind students so they can learn equally."
   },
   {
     "id": "c11-pol-14-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol14Mcqs = [
       "D):   Free competition and voluntary exchange in the market naturally reward efficiency, talent, and consumer satisfaction"
     ],
     "correctAnswer": "D",
-    "explanation": "Free-market proponents argue that open market exchange without state intervention is fair because it rewards individual productivity and talent."
+    "explanation": "Free-market supporters say open competition fairly rewards talent and effort."
   },
   {
     "id": "c11-pol-14-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol14Mcqs = [
       "D):   A private company closing down due to bankruptcy"
     ],
     "correctAnswer": "A",
-    "explanation": "Structural injustice refers to institutionalized, systemic societal barriers (like hereditary caste oppression) that block marginalized groups over generations."
+    "explanation": "Caste barriers that trap families for generations are a structural injustice."
   },
   {
     "id": "c11-pol-14-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol14Mcqs = [
       "D):   Polemarchus"
     ],
     "correctAnswer": "B",
-    "explanation": "The Sophist Thrasymachus cynically argued that justice is nothing other than the advantage of the stronger ('might makes right'), which Socrates refuted."
+    "explanation": "In 'The Republic', Thrasymachus said justice is the interest of the stronger."
   },
   {
     "id": "c11-pol-14-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol14Mcqs = [
       "D):   Because it bans international trade"
     ],
     "correctAnswer": "C",
-    "explanation": "A welfare state intervenes to ensure that life-saving goods like basic food, health, and schooling are provided to all citizens, regardless of poverty."
+    "explanation": "A welfare state gives food, schooling and health care to those who cannot buy them."
   },
   {
     "id": "c11-pol-14-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol14Mcqs = [
       "D):   By giving absolute priority to basic civil liberties while requiring economic inequalities to benefit the worst-off"
     ],
     "correctAnswer": "D",
-    "explanation": "Rawls established the 'lexical priority' of equal basic liberties (First Principle) over economic redistribution (Second Principle), harmonizing liberty with welfare."
+    "explanation": "Rawls put equal basic liberties first, then let inequality help the worst-off."
   },
   {
     "id": "c11-pol-14-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol14Mcqs = [
       "D):   Providing equal voting rights to all adult citizens"
     ],
     "correctAnswer": "A",
-    "explanation": "A single common cut-off treats unequals equally, ignoring the special developmental deficits of rural tribal students and causing injustice."
+    "explanation": "One cut-off for elite and remote tribal schools ignores the special needs of the latter."
   },
   {
     "id": "c11-pol-14-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol14Mcqs = [
       "D):   Law is the command of the sovereign"
     ],
     "correctAnswer": "B",
-    "explanation": "'Suum Cuique Tribuere' is the foundational Roman jurisprudence definition of justice, meaning 'to render to each person that which is their due'."
+    "explanation": "'Suum Cuique Tribuere' is a Roman maxim meaning 'to give each person their due'."
   },
   {
     "id": "c11-pol-14-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol14Mcqs = [
       "D):   He argued that justice belongs only to upper castes"
     ],
     "correctAnswer": "C",
-    "explanation": "Dr. Ambedkar warned that granting political equality without dismantling social and economic caste inequality would produce an unsustainable contradiction."
+    "explanation": "Ambedkar warned 'one man, one vote' would fail without 'one man, one value'."
   },
   {
     "id": "c11-pol-14-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol14Mcqs = [
       "D):   Because thousands of years of accumulated cultural, educational, and social capital gave high castes an overwhelming unfair advantage in competitive exams"
     ],
     "correctAnswer": "D",
-    "explanation": "Lohia argued that historical caste privilege endowed upper castes with familial education and resources, turning so-called 'neutral merit' into hereditary privilege."
+    "explanation": "Lohia said centuries of caste privilege gave upper castes an unfair edge in exams."
   }
 ];

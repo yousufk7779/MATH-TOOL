@@ -20,7 +20,7 @@ export const c11Pol11Mcqs = [
       "D):   John Locke"
     ],
     "correctAnswer": "A",
-    "explanation": "Aristotle famously asserted in his treatise 'Politics' that man is by nature a political animal (Zoon Politikon) who can only find complete human flourishing in a community."
+    "explanation": "In 'Politics', Aristotle said man is by nature a political animal living in community."
   },
   {
     "id": "c11-pol-11-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol11Mcqs = [
       "D):   Res Publica"
     ],
     "correctAnswer": "B",
-    "explanation": "Politics comes from the ancient Greek word 'Polis', which referred to the self-governing city-state of ancient Greece."
+    "explanation": "'Politics' comes from the Greek word 'Polis', meaning the city-state."
   },
   {
     "id": "c11-pol-11-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol11Mcqs = [
       "D):   Herodotus"
     ],
     "correctAnswer": "C",
-    "explanation": "Plato wrote 'The Republic', in which he engaged in dialogues (primarily through Socrates) on the nature of Justice and the ideal state."
+    "explanation": "Plato wrote 'The Republic', a dialogue on justice and the ideal state."
   },
   {
     "id": "c11-pol-11-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol11Mcqs = [
       "D):   Mahatma Gandhi"
     ],
     "correctAnswer": "D",
-    "explanation": "Mahatma Gandhi authored 'Hind Swaraj' in 1909, outlining his philosophy of moral self-rule, passive resistance (Satyagraha), and critique of modern industrial civilization."
+    "explanation": "Mahatma Gandhi wrote 'Hind Swaraj' in 1909 on moral self-rule and Satyagraha."
   },
   {
     "id": "c11-pol-11-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol11Mcqs = [
       "D):   Conservatism"
     ],
     "correctAnswer": "A",
-    "explanation": "'The Personal is Political' was popularized by second-wave feminist political theory to highlight that gender power dynamics exist inside domestic family life."
+    "explanation": "Feminists used 'The Personal is Political' to show power at work inside the family."
   },
   {
     "id": "c11-pol-11-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol11Mcqs = [
       "D):   Kwame Nkrumah"
     ],
     "correctAnswer": "B",
-    "explanation": "Nelson Mandela, the iconic anti-apartheid leader and first Black President of democratic South Africa, authored 'Long Walk to Freedom'."
+    "explanation": "Nelson Mandela, who fought Apartheid, wrote 'Long Walk to Freedom'."
   },
   {
     "id": "c11-pol-11-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol11Mcqs = [
       "D):   John Stuart Mill"
     ],
     "correctAnswer": "C",
-    "explanation": "Karl Marx, along with Friedrich Engels, declared in the Communist Manifesto (1848) that 'The history of all hitherto existing society is the history of class struggles.'"
+    "explanation": "Karl Marx said the history of all society is the history of class struggles."
   },
   {
     "id": "c11-pol-11-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol11Mcqs = [
       "D):   Aung San Suu Kyi"
     ],
     "correctAnswer": "D",
-    "explanation": "Burmese pro-democracy leader Aung San Suu Kyi wrote 'Freedom from Fear', stating that it is not power that corrupts, but fear — fear of losing power and fear of the scourge of power."
+    "explanation": "Aung San Suu Kyi wrote 'Freedom from Fear': fear, not power, corrupts."
   },
   {
     "id": "c11-pol-11-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol11Mcqs = [
       "D):   Because reasoning guarantees that everyone will think identically"
     ],
     "correctAnswer": "A",
-    "explanation": "Reasoning elevates debate from subjective prejudice to public reason, demanding arguments grounded in universal moral standards and logic that others can rationally accept."
+    "explanation": "Reasoning asks us to justify claims by fair principles that others can also accept."
   },
   {
     "id": "c11-pol-11-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol11Mcqs = [
       "D):   The color of the office computers"
     ],
     "correctAnswer": "B",
-    "explanation": "Workplace hierarchy, wage negotiations, and unionization involve power relations and resource allocation, making them fundamentally political dynamics."
+    "explanation": "Wages, hierarchy and trade unions involve power, so the workplace has politics too."
   },
   {
     "id": "c11-pol-11-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol11Mcqs = [
       "D):   Enforcing censorship on uneducated citizens"
     ],
     "correctAnswer": "C",
-    "explanation": "Socrates used dialectical questioning, challenging interlocutors to define their terms and exposing underlying contradictions to arrive at rational clarity."
+    "explanation": "Socrates questioned accepted ideas step by step to expose their contradictions."
   },
   {
     "id": "c11-pol-11-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol11Mcqs = [
       "D):   Jean-Jacques Rousseau"
     ],
     "correctAnswer": "D",
-    "explanation": "Jean-Jacques Rousseau opened his celebrated work 'The Social Contract' (1762) with this famous line, advocating for direct democracy and popular sovereignty."
+    "explanation": "Rousseau began 'The Social Contract' (1762) with 'Man is born free…'."
   },
   {
     "id": "c11-pol-11-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol11Mcqs = [
       "D):   It trains them to join the military"
     ],
     "correctAnswer": "A",
-    "explanation": "Political theory cultivates critical thinking, helping citizens evaluate political claims, understand their constitutional rights, and participate meaningfully in democratic governance."
+    "explanation": "Political theory helps citizens judge policies critically and see through propaganda."
   },
   {
     "id": "c11-pol-11-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol11Mcqs = [
       "D):   Adopting a hereditary monarchy"
     ],
     "correctAnswer": "B",
-    "explanation": "Dr. Ambedkar maintained that political democracy ('one person, one vote') would collapse if society continued to deny social democracy ('one person, one value') through caste inequality."
+    "explanation": "Ambedkar said 'one person, one vote' needs 'one person, one value': social democracy."
   },
   {
     "id": "c11-pol-11-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol11Mcqs = [
       "D):   Panchatantra"
     ],
     "correctAnswer": "C",
-    "explanation": "Kautilya wrote the 'Arthashastra', a master treatise on political realism, espionage, statecraft, taxation, and military strategy in ancient India."
+    "explanation": "Kautilya (Chanakya) wrote the 'Arthashastra' on statecraft and administration."
   },
   {
     "id": "c11-pol-11-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol11Mcqs = [
       "D):   Political science empirically analyzes how political institutions actually function, while political theory evaluates the normative values and ideals (what ought to be) behind those institutions"
     ],
     "correctAnswer": "D",
-    "explanation": "Political science deals with empirical study (facts, data, institutions), whereas political theory focuses on normative questions (values, justice, ethics, and ideals)."
+    "explanation": "Political science studies how institutions work; political theory asks what ought to be."
   },
   {
     "id": "c11-pol-11-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol11Mcqs = [
       "D):   That courts should dissolve parliament immediately"
     ],
     "correctAnswer": "A",
-    "explanation": "Reasonable disagreement acknowledges that even when people think rationally and in good faith, differing life experiences and values lead to diverse viewpoints that democracy must peacefully accommodate."
+    "explanation": "Sincere, rational people can differ, so democracy needs toleration and dialogue."
   },
   {
     "id": "c11-pol-11-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol11Mcqs = [
       "D):   Jeremy Bentham"
     ],
     "correctAnswer": "B",
-    "explanation": "John Locke formulated the theory of natural rights (Life, Liberty, Property), which heavily inspired the American Declaration of Independence and modern human rights doctrine."
+    "explanation": "John Locke said everyone has natural rights to life, liberty and property."
   },
   {
     "id": "c11-pol-11-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol11Mcqs = [
       "D):   Because only rich people deserve special rights"
     ],
     "correctAnswer": "C",
-    "explanation": "True equality (substantive equality) requires treating likes alike, and providing reasonable accommodations or affirmative action to those who are socially or physically disadvantaged."
+    "explanation": "Treating unequal groups identically keeps inequality, so the disadvantaged need help."
   },
   {
     "id": "c11-pol-11-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol11Mcqs = [
       "D):   Communicative Action and Deliberative Democracy"
     ],
     "correctAnswer": "D",
-    "explanation": "Jürgen Habermas's theory of 'Communicative Action' argues that democratic legitimacy arises when decisions are produced through rational, uncoerced public discourse among equal citizens."
+    "explanation": "Habermas held that decisions are legitimate when they come from free, open discussion."
   }
 ];

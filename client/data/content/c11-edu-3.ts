@@ -44,7 +44,7 @@ export const c11Edu3Mcqs = [
       "D):   William James"
     ],
     "correctAnswer": "c",
-    "explanation": "J. B. Watson founded Behaviorism, asserting that psychology must study observable behavior."
+    "explanation": "J. B. Watson founded Behaviorism: psychology must study observable behaviour."
   },
   {
     "id": "c11-edu-3-mcq-4",
@@ -104,7 +104,7 @@ export const c11Edu3Mcqs = [
       "D):   Conditioned reflex"
     ],
     "correctAnswer": "c",
-    "explanation": "Intrinsic motivation comes from internal joy, self-expression, and curiosity without external rewards."
+    "explanation": "Intrinsic motivation comes from inner curiosity and joy, not from outside rewards."
   },
   {
     "id": "c11-edu-3-mcq-9",
@@ -140,7 +140,7 @@ export const c11Edu3Mcqs = [
       "D):   Because ancient Greeks banned science"
     ],
     "correctAnswer": "c",
-    "explanation": "The soul is an abstract, metaphysical concept that cannot be observed, quantified, or tested empirically."
+    "explanation": "The soul is metaphysical and invisible, so it cannot be measured in a laboratory."
   },
   {
     "id": "c11-edu-3-mcq-12",
@@ -152,7 +152,7 @@ export const c11Edu3Mcqs = [
       "D):   Maturation is biological development determined by genetic clocks, whereas learning requires practice and experience"
     ],
     "correctAnswer": "d",
-    "explanation": "Maturation is natural biological unfolding, whereas learning requires practice, stimulus, and conscious effort."
+    "explanation": "Maturation is natural biological unfolding; learning needs practice and experience."
   },
   {
     "id": "c11-edu-3-mcq-13",
@@ -164,7 +164,7 @@ export const c11Edu3Mcqs = [
       "D):   Sensory extinction"
     ],
     "correctAnswer": "a",
-    "explanation": "Distributed or spaced practice allows neural consolidation, producing far better long-term recall than cramming."
+    "explanation": "Spaced practice with rest gives far better long-term recall than cramming."
   },
   {
     "id": "c11-edu-3-mcq-14",
@@ -176,7 +176,7 @@ export const c11Edu3Mcqs = [
       "D):   Arousal reduces to zero"
     ],
     "correctAnswer": "b",
-    "explanation": "A Need leads directly to a Drive (internal state of tension) that urges the organism to act."
+    "explanation": "A need creates a drive, an inner state of tension that urges the person to act."
   },
   {
     "id": "c11-edu-3-mcq-15",
@@ -188,7 +188,7 @@ export const c11Edu3Mcqs = [
       "D):   Making the learning material meaningful and logically organized"
     ],
     "correctAnswer": "d",
-    "explanation": "Meaningfulness and logical organization allow quick cognitive schema integration and rapid recall."
+    "explanation": "Meaningful, well-organised material is grasped and recalled much faster."
   },
   {
     "id": "c11-edu-3-mcq-16",
@@ -200,7 +200,7 @@ export const c11Edu3Mcqs = [
       "D):   It eliminates the need for further study"
     ],
     "correctAnswer": "c",
-    "explanation": "Immediate knowledge of results (feedback) acts as reinforcement, cementing correct responses."
+    "explanation": "Immediate feedback reinforces correct answers and quickly corrects errors."
   },
   {
     "id": "c11-edu-3-mcq-17",
@@ -212,7 +212,7 @@ export const c11Edu3Mcqs = [
       "D):   It stops physical growth"
     ],
     "correctAnswer": "b",
-    "explanation": "The 'overjustification effect' shows that excessive external rewards can reduce genuine internal love for learning."
+    "explanation": "Too many outside rewards can kill natural curiosity once the rewards stop."
   },
   {
     "id": "c11-edu-3-mcq-18",
@@ -224,7 +224,7 @@ export const c11Edu3Mcqs = [
       "D):   The teacher speaks in a foreign language"
     ],
     "correctAnswer": "a",
-    "explanation": "When a conduction unit is ready to conduct, doing so is satisfying; forcing action before readiness produces frustration."
+    "explanation": "Thorndike: learning is best when the learner is ready; forcing it brings frustration."
   },
   {
     "id": "c11-edu-3-mcq-19",
@@ -236,7 +236,7 @@ export const c11Edu3Mcqs = [
       "D):   Both (A) and (R) are true, and (R) is the correct explanation of (A)"
     ],
     "correctAnswer": "d",
-    "explanation": "Learning cannot precede biological maturation. Neural structures must mature before abstract geometry can be comprehended."
+    "explanation": "Both true, and R explains A: learning cannot run ahead of biological maturation."
   },
   {
     "id": "c11-edu-3-mcq-20",
@@ -248,7 +248,7 @@ export const c11Edu3Mcqs = [
       "D):   The Distributed Practice factor"
     ],
     "correctAnswer": "c",
-    "explanation": "Fear and high anxiety release stress hormones that weaken working memory, demonstrating the critical role of emotional classroom climate."
+    "explanation": "Fear and anxiety weaken memory, so the emotional climate of the class matters."
   },
   {
     "id": "c11-edu-3-mcq-21",
@@ -260,7 +260,7 @@ export const c11Edu3Mcqs = [
       "D):   A state of severe maladjustment"
     ],
     "correctAnswer": "b",
-    "explanation": "Engaging in deep task immersion out of pure fascination is the hallmark of intrinsic motivation and psychological 'flow'."
+    "explanation": "Deep, self-driven absorption out of pure fascination is intrinsic motivation."
   },
   {
     "id": "c11-edu-3-mcq-22",
@@ -272,7 +272,7 @@ export const c11Edu3Mcqs = [
       "D):   (a)-(2), (b)-(1), (c)-(4), (d)-(3)"
     ],
     "correctAnswer": "d",
-    "explanation": "Wundt: 1st Lab 1879; Watson: Behaviorism; Skinner: Motivation Superhighway; Woodworth: Historical Aphorism."
+    "explanation": "Wundt: first lab 1879; Watson: Behaviorism; Skinner: superhighway; Woodworth: aphorism."
   },
   {
     "id": "c11-edu-3-mcq-23",
@@ -284,7 +284,7 @@ export const c11Edu3Mcqs = [
       "D):   By eliminating all art, sports, and music classes"
     ],
     "correctAnswer": "a",
-    "explanation": "NEP 2020 adopts psychological holistic assessment, evaluating cognitive, emotional, and psychomotor growth rather than rote marks alone."
+    "explanation": "NEP 2020's 360-degree progress card assesses cognitive, emotional and physical growth."
   },
   {
     "id": "c11-edu-3-mcq-24",
@@ -296,7 +296,7 @@ export const c11Edu3Mcqs = [
       "D):   There is no psychological difference between praise and blame"
     ],
     "correctAnswer": "c",
-    "explanation": "Experimental studies by Hurlock and others prove that praise builds self-efficacy, while relentless blame breeds feelings of defeat."
+    "explanation": "Praise builds self-confidence, while constant blame breeds defeat and resentment."
   },
   {
     "id": "c11-edu-3-mcq-25",
@@ -308,6 +308,6 @@ export const c11Edu3Mcqs = [
       "D):   A student who refuses to attend school because grades exist"
     ],
     "correctAnswer": "b",
-    "explanation": "Extrinsic incentives can serve as a catalyst to introduce students to an activity, which then blooms into enduring intrinsic passion."
+    "explanation": "An outside reward first draws the student in, then it grows into inner passion."
   }
 ];

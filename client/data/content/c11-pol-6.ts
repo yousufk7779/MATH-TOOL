@@ -20,7 +20,7 @@ export const c11Pol6Mcqs = [
       "D):   Article 226"
     ],
     "correctAnswer": "A",
-    "explanation": "Article 124(1) of the Indian Constitution establishes the Supreme Court of India, consisting of a Chief Justice of India and other judges."
+    "explanation": "Article 124(1) establishes the Supreme Court with a Chief Justice and other judges."
   },
   {
     "id": "c11-pol-6-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol6Mcqs = [
       "D):   70 years"
     ],
     "correctAnswer": "B",
-    "explanation": "A Judge of the Supreme Court holds office until attaining the age of 65 years, while a High Court judge retires at 62 years."
+    "explanation": "Supreme Court judges retire at 65 years; High Court judges retire at 62."
   },
   {
     "id": "c11-pol-6-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol6Mcqs = [
       "D):   Article 226"
     ],
     "correctAnswer": "C",
-    "explanation": "Article 32 gives citizens the fundamental right to petition the Supreme Court directly for the enforcement of Fundamental Rights through prerogative writs."
+    "explanation": "Article 32 lets citizens go straight to the Supreme Court to enforce Fundamental Rights."
   },
   {
     "id": "c11-pol-6-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol6Mcqs = [
       "D):   The President of India"
     ],
     "correctAnswer": "D",
-    "explanation": "Article 143 authorizes the President of India to refer any question of law or fact of public importance to the Supreme Court for its consultative advisory opinion."
+    "explanation": "Article 143 lets the President refer questions of public importance to the Supreme Court."
   },
   {
     "id": "c11-pol-6-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol6Mcqs = [
       "D):   Review Jurisdiction"
     ],
     "correctAnswer": "A",
-    "explanation": "Under Article 131, federal disputes between the Centre and States or between two or more States fall exclusively within the Original Jurisdiction of the Supreme Court."
+    "explanation": "Article 131 gives the Supreme Court original jurisdiction over Centre–State disputes."
   },
   {
     "id": "c11-pol-6-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol6Mcqs = [
       "D):   Shankari Prasad Case (1951)"
     ],
     "correctAnswer": "B",
-    "explanation": "In Kesavananda Bharati (1973), the Supreme Court enunciated the Basic Structure doctrine, so Parliament cannot destroy basic features such as judicial review. Minerva Mills (1980) confirmed that judicial review is a basic feature."
+    "explanation": "Kesavananda Bharati (1973) laid down the Basic Structure doctrine, which protects review."
   },
   {
     "id": "c11-pol-6-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol6Mcqs = [
       "D):   Justice M. Patanjali Sastri"
     ],
     "correctAnswer": "C",
-    "explanation": "Justice P.N. Bhagwati (along with Justice V.R. Krishna Iyer) pioneered Public Interest Litigation in the late 1970s, transforming access to justice for the poor."
+    "explanation": "Justice P.N. Bhagwati, with Justice Krishna Iyer, pioneered PIL in the late 1970s."
   },
   {
     "id": "c11-pol-6-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol6Mcqs = [
       "D):   4 senior-most judges"
     ],
     "correctAnswer": "D",
-    "explanation": "Under the Third Judges Case (1998), the Supreme Court Collegium consists of the Chief Justice of India and four senior-most judges of the Supreme Court."
+    "explanation": "Third Judges Case (1998): the Collegium is the CJI plus the four senior-most judges."
   },
   {
     "id": "c11-pol-6-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol6Mcqs = [
       "D):   Because High Courts do not follow the Constitution"
     ],
     "correctAnswer": "A",
-    "explanation": "Article 32 is limited strictly to the enforcement of Fundamental Rights, whereas Article 226 empowers High Courts to issue writs for Fundamental Rights and 'any other purpose' (ordinary legal rights)."
+    "explanation": "Article 32 covers only Fundamental Rights; Article 226 also covers other legal rights."
   },
   {
     "id": "c11-pol-6-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol6Mcqs = [
       "D):   Its records are destroyed every 10 years"
     ],
     "correctAnswer": "B",
-    "explanation": "As a Court of Record (Article 129), its decisions are recognized as authoritative legal precedents in all Indian courts, and it possesses the power to punish for contempt of court."
+    "explanation": "As a Court of Record, its judgments bind lower courts and it can punish for contempt."
   },
   {
     "id": "c11-pol-6-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol6Mcqs = [
       "D):   A petition filed to create a new state in India"
     ],
     "correctAnswer": "C",
-    "explanation": "Under Article 136, the Supreme Court has extraordinary residual discretion to grant special leave to appeal from any judgment, decree, or order of any court or tribunal in India, except a military one."
+    "explanation": "Article 136 lets the Supreme Court grant leave to appeal against any court's order."
   },
   {
     "id": "c11-pol-6-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol6Mcqs = [
       "D):   Because it gave executive ministers a role in appointments, violating judicial independence which is part of the Basic Structure"
     ],
     "correctAnswer": "D",
-    "explanation": "In the Fourth Judges Case (2015), the Supreme Court struck down NJAC, holding that executive presence in judicial appointments compromises judicial independence and violates the Basic Structure."
+    "explanation": "NJAC gave ministers a role in appointments, harming judicial independence."
   },
   {
     "id": "c11-pol-6-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol6Mcqs = [
       "D):   Vishaka Case (1997)"
     ],
     "correctAnswer": "A",
-    "explanation": "In Hussainara Khatoon (1979), a PIL led to the historic release of over 40,000 undertrials and established the Right to a Speedy Trial under Article 21."
+    "explanation": "Hussainara Khatoon (1979) freed thousands of undertrials; speedy trial became a right."
   },
   {
     "id": "c11-pol-6-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol6Mcqs = [
       "D):   To prevent judges from retiring"
     ],
     "correctAnswer": "B",
-    "explanation": "Salaries charged on the Consolidated Fund cannot be voted upon or reduced by Parliament, insulating judges from financial pressure by the ruling government."
+    "explanation": "Charged salaries are not voted by Parliament, so judges stay financially independent."
   },
   {
     "id": "c11-pol-6-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol6Mcqs = [
       "D):   It dissolves the Council of Ministers automatically"
     ],
     "correctAnswer": "C",
-    "explanation": "Advisory jurisdiction under Article 143 is purely consultative; the President is not legally bound to accept or implement the Supreme Court's advice."
+    "explanation": "Advice under Article 143 is consultative; the President is not bound by it."
   },
   {
     "id": "c11-pol-6-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol6Mcqs = [
       "D):   1 and 3 only"
     ],
     "correctAnswer": "D",
-    "explanation": "Statements 1 and 3 are correct. Statement 2 is incorrect because removal requires a special majority in BOTH Houses of Parliament (absolute majority of total membership + 2/3rd present and voting)."
+    "explanation": "Statements 1 and 3 are correct; removal needs a special majority in both Houses."
   },
   {
     "id": "c11-pol-6-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol6Mcqs = [
       "D):   It makes the Supreme Court subservient to the military"
     ],
     "correctAnswer": "A",
-    "explanation": "Judicial overreach is criticized because judges are non-elected and lack administrative expertise and public budgets, leading to friction with the executive when running day-to-day administration."
+    "explanation": "Judges are unelected and lack administrative expertise, so policy-making is overreach."
   },
   {
     "id": "c11-pol-6-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol6Mcqs = [
       "D):   A is false, but R is true"
     ],
     "correctAnswer": "B",
-    "explanation": "Both statements are true and R correctly explains A. Article 124(7) bars retired SC judges from legal practice to preserve judicial integrity and prevent post-retirement bias."
+    "explanation": "Both true: Article 124(7) bars retired judges from practice to protect their integrity."
   },
   {
     "id": "c11-pol-6-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol6Mcqs = [
       "D):   p-4, q-1, r-3, s-2"
     ],
     "correctAnswer": "C",
-    "explanation": "Original Jurisdiction is Art 131 (2), Advisory is Art 143 (1), High Court Writs is Art 226 (3), and Special Leave Petition is Art 136 (4)."
+    "explanation": "Original–Art. 131, Advisory–Art. 143, HC writs–Art. 226, Special Leave–Art. 136."
   },
   {
     "id": "c11-pol-6-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol6Mcqs = [
       "D):   Vishaka v. State of Rajasthan (1997)"
     ],
     "correctAnswer": "D",
-    "explanation": "In Vishaka v. State of Rajasthan (1997), a public interest petition led the Supreme Court to lay down binding guidelines against sexual harassment at the workplace based on Articles 14, 15, 19, and 21."
+    "explanation": "In Vishaka (1997) the Supreme Court laid down guidelines against workplace harassment."
   }
 ];

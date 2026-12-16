@@ -20,7 +20,7 @@ export const c11Pol8Mcqs = [
       "D):   Article 50"
     ],
     "correctAnswer": "A",
-    "explanation": "Article 40 in Part IV directs: 'The State shall take steps to organise village panchayats and endow them with such powers and authority as may be necessary to enable them to function as units of self-government.'"
+    "explanation": "Article 40 directs the State to organise village panchayats as units of self-government."
   },
   {
     "id": "c11-pol-8-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol8Mcqs = [
       "D):   86th Amendment Act, 2002"
     ],
     "correctAnswer": "B",
-    "explanation": "The 73rd Constitutional Amendment Act, 1992 added Part IX and the Eleventh Schedule, establishing constitutional status for Panchayati Raj Institutions."
+    "explanation": "The 73rd Amendment (1992) added Part IX, giving Panchayats constitutional status."
   },
   {
     "id": "c11-pol-8-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol8Mcqs = [
       "D):   33 subjects"
     ],
     "correctAnswer": "C",
-    "explanation": "The Eleventh Schedule (Article 243G) contains 29 functional subjects devolved to Panchayati Raj Institutions."
+    "explanation": "The Eleventh Schedule lists 29 subjects for Panchayats."
   },
   {
     "id": "c11-pol-8-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol8Mcqs = [
       "D):   One-third (33 percent)"
     ],
     "correctAnswer": "D",
-    "explanation": "Articles 243D and 243T mandate that not less than one-third (33%) of total seats must be reserved for women. In Panchayats one-third of chairpersons' posts are also reserved; in Municipalities state law decides this."
+    "explanation": "Articles 243D and 243T reserve at least one-third of seats for women."
   },
   {
     "id": "c11-pol-8-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol8Mcqs = [
       "D):   6 years"
     ],
     "correctAnswer": "A",
-    "explanation": "Articles 243E and 243U guarantee a fixed 5-year tenure from the date of the first meeting, and elections must be held within 6 months if dissolved early."
+    "explanation": "Articles 243E and 243U give local bodies a fixed term of 5 years."
   },
   {
     "id": "c11-pol-8-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol8Mcqs = [
       "D):   Uttar Pradesh"
     ],
     "correctAnswer": "B",
-    "explanation": "Prime Minister Jawaharlal Nehru inaugurated India's first Panchayati Raj system at Nagaur, Rajasthan on Gandhi Jayanti (October 2, 1959)."
+    "explanation": "Nehru inaugurated India's first Panchayati Raj at Nagaur, Rajasthan, on 2 October 1959."
   },
   {
     "id": "c11-pol-8-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol8Mcqs = [
       "D):   The village Sarpanch and government officials"
     ],
     "correctAnswer": "C",
-    "explanation": "Article 243A defines the Gram Sabha as a body consisting of all persons registered in the electoral rolls relating to a village comprised within the area of the Panchayat."
+    "explanation": "Article 243A: the Gram Sabha is all persons on the village electoral roll."
   },
   {
     "id": "c11-pol-8-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol8Mcqs = [
       "D):   L.M. Singhvi Committee"
     ],
     "correctAnswer": "D",
-    "explanation": "The L.M. Singhvi Committee (1986) appointed by Rajiv Gandhi's government was the first to decisively recommend constitutional status for Panchayats."
+    "explanation": "The L.M. Singhvi Committee (1986) first recommended constitutional status for Panchayats."
   },
   {
     "id": "c11-pol-8-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol8Mcqs = [
       "D):   77th Amendment Act"
     ],
     "correctAnswer": "A",
-    "explanation": "The 74th Constitutional Amendment Act, 1992 inserted Part IX-A and the Twelfth Schedule (18 subjects), granting constitutional status to urban local bodies."
+    "explanation": "The 74th Amendment (1992) added Part IX-A for urban local bodies."
   },
   {
     "id": "c11-pol-8-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol8Mcqs = [
       "D):   Hilly and border states"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 243B(2) provides that Panchayats at the intermediate level may not be constituted in a State having a population not exceeding twenty lakhs."
+    "explanation": "Article 243B(2): States with population up to 20 lakh need not have the middle tier."
   },
   {
     "id": "c11-pol-8-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol8Mcqs = [
       "D):   Union Ministry of Panchayati Raj"
     ],
     "correctAnswer": "C",
-    "explanation": "Under Articles 243K and 243ZA, the State Election Commission (an independent constitutional authority) conducts and supervises all local body elections."
+    "explanation": "The State Election Commission conducts all Panchayat and municipal elections."
   },
   {
     "id": "c11-pol-8-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol8Mcqs = [
       "D):   An IAS-cadre Municipal Commissioner appointed by the State exercises executive authority, while the elected Mayor is the political head"
     ],
     "correctAnswer": "D",
-    "explanation": "In a Municipal Corporation, the elected Mayor is the political head, whereas the executive administration is headed by an IAS-cadre Municipal Commissioner appointed by the State."
+    "explanation": "The Mayor is the political head; the Municipal Commissioner runs the administration."
   },
   {
     "id": "c11-pol-8-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol8Mcqs = [
       "D):   October 2"
     ],
     "correctAnswer": "A",
-    "explanation": "April 24 is celebrated annually as National Panchayati Raj Day because the 73rd Constitutional Amendment came into official effect on April 24, 1993."
+    "explanation": "The 73rd Amendment came into force on 24 April 1993, now Panchayati Raj Day."
   },
   {
     "id": "c11-pol-8-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol8Mcqs = [
       "D):   Four-tier administrative pyramid"
     ],
     "correctAnswer": "B",
-    "explanation": "The Balwant Rai Mehta Committee recommended a 3-tier structure: Gram Panchayat (village), Panchayat Samiti (block), and Zila Parishad (district)."
+    "explanation": "Balwant Rai Mehta suggested three tiers: village, block and district."
   },
   {
     "id": "c11-pol-8-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol8Mcqs = [
       "D):   Ten lakhs or more"
     ],
     "correctAnswer": "C",
-    "explanation": "Article 243S mandates the constitution of Wards Committees in all municipalities having a population of three lakhs (3,00,000) or more."
+    "explanation": "Article 243S requires Wards Committees in municipalities of three lakh or more people."
   },
   {
     "id": "c11-pol-8-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol8Mcqs = [
       "D):   He feared upper-caste feudal elites would use village dominance to oppress Scheduled Castes without central safeguards"
     ],
     "correctAnswer": "D",
-    "explanation": "Dr. Ambedkar feared that entrenched feudal caste hierarchies in Indian villages would perpetuate caste oppression against Dalits if local bodies were endowed with unmonitored power."
+    "explanation": "Ambedkar feared village elites would use local power to oppress Scheduled Castes."
   },
   {
     "id": "c11-pol-8-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol8Mcqs = [
       "D):   Tribal Advisory Council Act"
     ],
     "correctAnswer": "A",
-    "explanation": "The PESA Act of 1996 extended Panchayati Raj to Fifth Schedule tribal areas across 10 states, granting Gram Sabhas special powers over minor forest produce, land alienation, and customary dispute resolution."
+    "explanation": "The PESA Act (1996) extended Panchayati Raj to Fifth Schedule tribal areas."
   },
   {
     "id": "c11-pol-8-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol8Mcqs = [
       "D):   Regional Development Authority"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 243ZD mandates the creation of a District Planning Committee (DPC) in every district to consolidate draft plans prepared by Panchayats and Municipalities into a unified district development plan."
+    "explanation": "Article 243ZD sets up a District Planning Committee to combine local plans."
   },
   {
     "id": "c11-pol-8-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol8Mcqs = [
       "D):   Franchise, Federalism, and Fraternity"
     ],
     "correctAnswer": "C",
-    "explanation": "The '3 Fs' deficit refers to the inadequacy of Funds (lack of revenue powers), Functions (failure of states to genuinely devolve 29/18 subjects), and Functionaries (scarcity of dedicated administrative/technical staff)."
+    "explanation": "Local bodies lack enough Funds, Functions and Functionaries: the '3 Fs'."
   },
   {
     "id": "c11-pol-8-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol8Mcqs = [
       "D):   The patriarchal practice where male relatives/husbands exercise de facto authority on behalf of elected female representatives"
     ],
     "correctAnswer": "D",
-    "explanation": "'Sarpanch Pati' describes the informal patriarchal dynamic where husbands or male family members attempt to wield real decision-making power on behalf of elected women sarpanches, though this practice is declining with increasing female literacy and experience."
+    "explanation": "'Sarpanch Pati' means a husband or male relative using an elected woman's power."
   }
 ];

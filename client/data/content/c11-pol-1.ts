@@ -20,7 +20,7 @@ export const c11Pol1Mcqs = [
       "D):   26 January 1950"
     ],
     "correctAnswer": "A",
-    "explanation": "The Constituent Assembly met for the first time on 9 December 1946 in the Constitution Hall (now Central Hall of Parliament, New Delhi), with Dr. Sachchidananda Sinha serving as temporary Chairman."
+    "explanation": "The Constituent Assembly first met on 9 December 1946 in New Delhi."
   },
   {
     "id": "c11-pol-1-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol1Mcqs = [
       "D):   Sardar Vallabhbhai Patel"
     ],
     "correctAnswer": "B",
-    "explanation": "Dr. Rajendra Prasad was elected as the permanent President of the Constituent Assembly on 11 December 1946, while Dr. B.R. Ambedkar chaired the Drafting Committee."
+    "explanation": "Dr. Rajendra Prasad was elected permanent President of the Assembly on 11 December 1946."
   },
   {
     "id": "c11-pol-1-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol1Mcqs = [
       "D):   Alladi Krishnaswamy Iyer"
     ],
     "correctAnswer": "C",
-    "explanation": "Dr. B.R. Ambedkar was appointed Chairman of the 7-member Drafting Committee, earning him the title of the 'Chief Architect of the Indian Constitution'."
+    "explanation": "Dr. B.R. Ambedkar chaired the Drafting Committee, so he is called its chief architect."
   },
   {
     "id": "c11-pol-1-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol1Mcqs = [
       "D):   Pandit Jawaharlal Nehru"
     ],
     "correctAnswer": "D",
-    "explanation": "Pandit Jawaharlal Nehru introduced the historic Objectives Resolution in the Constituent Assembly on 13 December 1946, which later inspired the Preamble."
+    "explanation": "Nehru moved the Objectives Resolution on 13 December 1946; it later inspired the Preamble."
   },
   {
     "id": "c11-pol-1-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol1Mcqs = [
       "D):   Canada"
     ],
     "correctAnswer": "A",
-    "explanation": "The Directive Principles of State Policy (Part IV of the Constitution) were borrowed from the Irish Constitution (which had adopted them from the Spanish Constitution)."
+    "explanation": "The Directive Principles (Part IV) were borrowed from the Irish Constitution."
   },
   {
     "id": "c11-pol-1-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol1Mcqs = [
       "D):   Right to Property"
     ],
     "correctAnswer": "B",
-    "explanation": "Universal Adult Franchise (granting every adult citizen the right to vote irrespective of gender, caste, or wealth) was the provision passed with virtually no debate."
+    "explanation": "Universal Adult Franchise was accepted by the Assembly with virtually no debate."
   },
   {
     "id": "c11-pol-1-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol1Mcqs = [
       "D):   250 members"
     ],
     "correctAnswer": "C",
-    "explanation": "Out of the post-partition membership of 299, 284 members were present on 26 November 1949, when the Constitution was adopted. The formal signing of the handwritten copies by 284 members took place on 24 January 1950."
+    "explanation": "Of the 299 members after Partition, 284 were present and signed the Constitution."
   },
   {
     "id": "c11-pol-1-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol1Mcqs = [
       "D):   United States"
     ],
     "correctAnswer": "D",
-    "explanation": "The concept of an independent judiciary armed with Judicial Review and the enforceable Bill of Fundamental Rights were borrowed from the United States Constitution."
+    "explanation": "Judicial review and a bill of fundamental rights came from the US Constitution."
   },
   {
     "id": "c11-pol-1-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol1Mcqs = [
       "D):   350 members"
     ],
     "correctAnswer": "A",
-    "explanation": "Under the Cabinet Mission Plan of 1946, the initial strength was 389 (292 elected from British provinces, 93 nominated by princely states, and 4 from Chief Commissioner provinces)."
+    "explanation": "Under the Cabinet Mission Plan of 1946, the Assembly's initial strength was 389."
   },
   {
     "id": "c11-pol-1-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol1Mcqs = [
       "D):   Princely states refused to join a federation"
     ],
     "correctAnswer": "B",
-    "explanation": "The horrors of Partition and the risk of balkanization with 565 princely states proved that only a strong Union Centre could safeguard national sovereignty and maintain law and order."
+    "explanation": "Partition showed the danger of break-up, so the framers chose a strong Union Centre."
   },
   {
     "id": "c11-pol-1-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol1Mcqs = [
       "D):   South Africa"
     ],
     "correctAnswer": "C",
-    "explanation": "The Indian federal framework — a union of states with a strong Centre and residuary powers vested in the national parliament — was inspired by the Canadian model."
+    "explanation": "A federation with a strong Centre and residuary powers with it came from Canada."
   },
   {
     "id": "c11-pol-1-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol1Mcqs = [
       "D):   Sir B.N. Rau"
     ],
     "correctAnswer": "D",
-    "explanation": "Sir Benegal Narsing Rau (B.N. Rau), an eminent jurist who later served on the International Court of Justice, was appointed as the Constitutional Advisor to the Assembly."
+    "explanation": "Sir B.N. Rau, an eminent jurist, was the Constitutional Advisor to the Assembly."
   },
   {
     "id": "c11-pol-1-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol1Mcqs = [
       "D):   Nomination by the Viceroy of India"
     ],
     "correctAnswer": "A",
-    "explanation": "Provincial legislators elected the Assembly members through proportional representation by means of the single transferable vote (STV), ensuring representation across communities."
+    "explanation": "Provincial legislators elected members by single transferable vote (proportional system)."
   },
   {
     "id": "c11-pol-1-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol1Mcqs = [
       "D):   The Irish Independence Movement (1922)"
     ],
     "correctAnswer": "B",
-    "explanation": "The trinitarian ideals of Liberty, Equality, and Fraternity emerged from the French Revolution of 1789 and were adopted into the Preamble as core moral values."
+    "explanation": "Liberty, Equality and Fraternity come from the French Revolution of 1789."
   },
   {
     "id": "c11-pol-1-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol1Mcqs = [
       "D):   Government of India Act 1919"
     ],
     "correctAnswer": "C",
-    "explanation": "The Government of India Act 1935 provided the administrative machinery, federal lists, office of governor, emergency provisions, and judicial structure."
+    "explanation": "The Government of India Act 1935 gave most of the Constitution's administrative framework."
   },
   {
     "id": "c11-pol-1-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol1Mcqs = [
       "D):   Ensuring that a single political party remains permanently in power to avoid chaos"
     ],
     "correctAnswer": "D",
-    "explanation": "A democratic constitution never guarantees permanent power to any party. Instead, it limits government power, ensures periodic free elections, and guarantees fundamental rights."
+    "explanation": "A democratic constitution limits power; it never keeps one party permanently in power."
   },
   {
     "id": "c11-pol-1-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol1Mcqs = [
       "D):   1, 2, and 3"
     ],
     "correctAnswer": "A",
-    "explanation": "Statement 1 is incorrect because the Assembly was indirectly elected by provincial legislators elected under the 1935 Act, not by direct universal adult suffrage. Statements 2 and 3 are correct."
+    "explanation": "Statement 1 is wrong: the Assembly was indirectly elected; statements 2 and 3 are correct."
   },
   {
     "id": "c11-pol-1-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol1Mcqs = [
       "D):   Because the British government requested their removal"
     ],
     "correctAnswer": "B",
-    "explanation": "The framers recognized that separate electorates were a divide-and-rule colonial instrument that fragmented the nation along religious lines, making joint electorates essential for national unity."
+    "explanation": "Separate electorates divided people by religion, so joint electorates were chosen."
   },
   {
     "id": "c11-pol-1-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol1Mcqs = [
       "D):   p-1, q-3, r-2, s-4"
     ],
     "correctAnswer": "C",
-    "explanation": "All matches are correctly aligned: Australia (Concurrent List), South Africa (Amendment Procedure), Ireland (DPSPs), and UK (Parliamentary Executive & FPTP)."
+    "explanation": "Australia–Concurrent List, S. Africa–amendment, Ireland–DPSP, UK–parliamentary system."
   },
   {
     "id": "c11-pol-1-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol1Mcqs = [
       "D):   Both A and R are true, and R is the correct explanation of A"
     ],
     "correctAnswer": "D",
-    "explanation": "Both statements are correct. The Constitution is a living document because its balanced amendment design under Article 368 allows it to grow and adapt to contemporary needs without subverting fundamental democratic ideals."
+    "explanation": "Both true: Article 368's amendment process lets the Constitution adapt, so R explains A."
   }
 ];

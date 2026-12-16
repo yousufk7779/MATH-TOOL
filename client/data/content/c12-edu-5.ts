@@ -18,7 +18,7 @@ export const c12Edu5Mcqs = [
       "D):   Computer or screen"
     ],
     "correctAnswer": "b",
-    "explanation": "Technology comes from the Greek 'Techne' (art, craft, or skill) and 'Logos' (science, study, or discourse)."
+    "explanation": "'Technology' comes from Greek 'Techne' (art, craft, skill) and 'Logos' (study)."
   },
   {
     "id": "c12-edu-5-mcq-2",
@@ -30,7 +30,7 @@ export const c12Edu5Mcqs = [
       "D):   John Dewey"
     ],
     "correctAnswer": "a",
-    "explanation": "Arthur A. Lumsdaine pioneered the classic categorization of educational technology into Hardware and Software approaches in 1964."
+    "explanation": "Arthur A. Lumsdaine classified ET into Hardware and Software approaches in 1964."
   },
   {
     "id": "c12-edu-5-mcq-3",
@@ -42,7 +42,7 @@ export const c12Edu5Mcqs = [
       "D):   Linguistics and grammar"
     ],
     "correctAnswer": "c",
-    "explanation": "The Hardware approach originates in physical sciences and electrical/mechanical engineering, focusing on equipment and transmission devices."
+    "explanation": "The hardware approach comes from physical science and engineering: the equipment."
   },
   {
     "id": "c12-edu-5-mcq-4",
@@ -54,7 +54,7 @@ export const c12Edu5Mcqs = [
       "D):   Behavioral sciences and psychology of learning"
     ],
     "correctAnswer": "d",
-    "explanation": "The Software approach is grounded in behavioral sciences, learning theories, and pedagogical instructional design."
+    "explanation": "The software approach rests on behavioural science and the psychology of learning."
   },
   {
     "id": "c12-edu-5-mcq-5",
@@ -66,7 +66,7 @@ export const c12Edu5Mcqs = [
       "D):   LCD Projector Manufacturing"
     ],
     "correctAnswer": "b",
-    "explanation": "The Software approach represents the 'Technology of Education' because it re-engineers instructional psychology and learning processes."
+    "explanation": "ET-2 is 'Technology of Education': it designs the teaching-learning process itself."
   },
   {
     "id": "c12-edu-5-mcq-6",
@@ -78,7 +78,7 @@ export const c12Edu5Mcqs = [
       "D):   Internal Cognitive Testing"
     ],
     "correctAnswer": "a",
-    "explanation": "ICT stands for Information and Communication Technology, denoting the convergence of computing, internet, and multimedia."
+    "explanation": "ICT is Information and Communication Technology: computers, internet and multimedia."
   },
   {
     "id": "c12-edu-5-mcq-7",
@@ -90,7 +90,7 @@ export const c12Edu5Mcqs = [
       "D):   Synchronous Online Learning"
     ],
     "correctAnswer": "d",
-    "explanation": "Synchronous learning occurs concurrently in real time, enabling immediate live interaction, question-answer, and chat."
+    "explanation": "Synchronous learning happens live, with teacher and students interacting in real time."
   },
   {
     "id": "c12-edu-5-mcq-8",
@@ -102,7 +102,7 @@ export const c12Edu5Mcqs = [
       "D):   Isolated Distance Education"
     ],
     "correctAnswer": "c",
-    "explanation": "Blended Learning (or Hybrid Learning) thoughtfully fuses physical face-to-face instruction with online digital learning."
+    "explanation": "Blended learning mixes face-to-face classroom teaching with online instruction."
   },
   {
     "id": "c12-edu-5-mcq-9",
@@ -114,7 +114,7 @@ export const c12Edu5Mcqs = [
       "D):   Sigmund Freud and Carl Jung"
     ],
     "correctAnswer": "b",
-    "explanation": "Jonathan Bergmann and Aaron Sams, two Colorado chemistry teachers, pioneered the modern Flipped Classroom approach in 2007."
+    "explanation": "Colorado chemistry teachers Bergmann and Sams began the Flipped Classroom in 2007."
   },
   {
     "id": "c12-edu-5-mcq-10",
@@ -126,7 +126,7 @@ export const c12Edu5Mcqs = [
       "D):   Exclusively on the playground"
     ],
     "correctAnswer": "a",
-    "explanation": "In a flipped model, direct lecture delivery is shifted outside the classroom to the home, watched at the student's own pace."
+    "explanation": "In a flipped class the lecture is watched at home on video at the student's own pace."
   },
   {
     "id": "c12-edu-5-mcq-11",
@@ -138,7 +138,7 @@ export const c12Edu5Mcqs = [
       "D):   Digital tablet hardware"
     ],
     "correctAnswer": "c",
-    "explanation": "Programmed instructional learning modules are psychological, software-based pedagogical designs (ET-2), whereas screens and projectors are hardware (ET-1)."
+    "explanation": "Programmed instruction is a psychological design (ET-2); screens are hardware (ET-1)."
   },
   {
     "id": "c12-edu-5-mcq-12",
@@ -150,7 +150,7 @@ export const c12Edu5Mcqs = [
       "D):   Because software is based directly on learning theories and psychological principles of behavior modification"
     ],
     "correctAnswer": "d",
-    "explanation": "The Software approach directly harnesses psychological principles (reinforcement, sequencing, active response) to reshape cognitive structures."
+    "explanation": "Software applies learning theory (reinforcement, sequencing) to change behaviour."
   },
   {
     "id": "c12-edu-5-mcq-13",
@@ -162,7 +162,7 @@ export const c12Edu5Mcqs = [
       "D):   Physical Rote Memorization"
     ],
     "correctAnswer": "a",
-    "explanation": "Asynchronous learning allows students to access instructional content and complete tasks at their own schedule without live concurrent meetings."
+    "explanation": "Asynchronous learning lets students study and submit work on their own schedule."
   },
   {
     "id": "c12-edu-5-mcq-14",
@@ -174,7 +174,7 @@ export const c12Edu5Mcqs = [
       "D):   Evaluation is shifted completely to parents"
     ],
     "correctAnswer": "b",
-    "explanation": "Flipped classrooms flip Bloom's hierarchy: basic remembering occurs at home via video lectures, while complex application and analysis happen in class under teacher coaching."
+    "explanation": "Remembering and understanding happen at home; applying and analysing happen in class."
   },
   {
     "id": "c12-edu-5-mcq-15",
@@ -186,7 +186,7 @@ export const c12Edu5Mcqs = [
       "D):   Principle of Multi-Sensory Appeal and Visualization"
     ],
     "correctAnswer": "d",
-    "explanation": "Interactive 3D simulations engage several senses and give concrete experience, which Edgar Dale's Cone of Experience places near the concrete base."
+    "explanation": "3D simulations appeal to many senses and give concrete, visual experience."
   },
   {
     "id": "c12-edu-5-mcq-16",
@@ -198,7 +198,7 @@ export const c12Edu5Mcqs = [
       "D):   Because hardware operates only in synchronous mode"
     ],
     "correctAnswer": "c",
-    "explanation": "Hardware (machines) cannot teach by itself; it requires software (curated pedagogic content and learning design) to create educational value."
+    "explanation": "Hardware is only the carrier; without good software content it cannot teach."
   },
   {
     "id": "c12-edu-5-mcq-17",
@@ -210,7 +210,7 @@ export const c12Edu5Mcqs = [
       "D):   Inability to review recorded lessons"
     ],
     "correctAnswer": "b",
-    "explanation": "Pure online learning often deprives students of physical peer camaraderie, face-to-face emotional bonding, and hands-on laboratory experiences."
+    "explanation": "Purely online learning lacks face-to-face interaction and peer socialisation."
   },
   {
     "id": "c12-edu-5-mcq-18",
@@ -222,7 +222,7 @@ export const c12Edu5Mcqs = [
       "D):   To ban smartphones across universities"
     ],
     "correctAnswer": "a",
-    "explanation": "NEP 2020 provides for the NETF as an autonomous body offering a platform for the free exchange of ideas on using technology to enhance learning, assessment, planning and administration."
+    "explanation": "NETF is an autonomous forum for sharing ideas on using technology in learning."
   },
   {
     "id": "c12-edu-5-mcq-19",
@@ -234,7 +234,7 @@ export const c12Edu5Mcqs = [
       "D):   Blended Learning"
     ],
     "correctAnswer": "d",
-    "explanation": "The Station Rotation model is one of the classic, highly effective implementations of Blended Learning in modern schools."
+    "explanation": "Station Rotation mixes digital work, teacher groups and peer projects: blended."
   },
   {
     "id": "c12-edu-5-mcq-20",
@@ -246,7 +246,7 @@ export const c12Edu5Mcqs = [
       "D):   Conversion of mathematics into biological science"
     ],
     "correctAnswer": "c",
-    "explanation": "Flipping shifts teacher presence to when students need help most — during challenging application and problem-solving."
+    "explanation": "Flipping puts the teacher's help where it is needed: during hard problem-solving."
   },
   {
     "id": "c12-edu-5-mcq-21",
@@ -258,7 +258,7 @@ export const c12Edu5Mcqs = [
       "D):   Copying definitions from a blackboard without understanding"
     ],
     "correctAnswer": "b",
-    "explanation": "Immediate automated feedback informs the learner of correctness instantaneously, reinforcing learning according to Skinnerian principles."
+    "explanation": "Instant quiz feedback reinforces learning at once, as in Skinner's principle."
   },
   {
     "id": "c12-edu-5-mcq-22",
@@ -270,7 +270,7 @@ export const c12Edu5Mcqs = [
       "D):   SWAYAM and PM e-VIDYA"
     ],
     "correctAnswer": "d",
-    "explanation": "SWAYAM (free MOOCs) and PM e-VIDYA (which includes DIKSHA and TV channels) are Government of India initiatives that provide digital lessons and courses nationwide."
+    "explanation": "SWAYAM (free MOOCs) and PM e-VIDYA give free digital lessons across India."
   },
   {
     "id": "c12-edu-5-mcq-23",
@@ -282,7 +282,7 @@ export const c12Edu5Mcqs = [
       "D):   Because examinations are permanently abolished"
     ],
     "correctAnswer": "a",
-    "explanation": "Flipping liberates class time from monologues, dedicating it to active intellectual engagement, experiments, and collaborative debate."
+    "explanation": "Flipping turns class time from passive listening into discussion and problem-solving."
   },
   {
     "id": "c12-edu-5-mcq-24",
@@ -294,7 +294,7 @@ export const c12Edu5Mcqs = [
       "D):   Electricity, Wire, Plug"
     ],
     "correctAnswer": "c",
-    "explanation": "The systems approach (often called ET-3) views education as Input (students, resources), Process (instruction) and Output (learning achieved), improved through feedback."
+    "explanation": "The systems approach sees education as Input → Process → Output, with feedback."
   },
   {
     "id": "c12-edu-5-mcq-25",
@@ -306,6 +306,6 @@ export const c12Edu5Mcqs = [
       "D):   The teacher's authority over grades increases drastically"
     ],
     "correctAnswer": "b",
-    "explanation": "Modern learning models transform the teacher into an empathetic facilitator, coach, and curator of learning experiences."
+    "explanation": "The teacher shifts from 'Sage on the Stage' to 'Guide on the Side', a facilitator."
   }
 ];

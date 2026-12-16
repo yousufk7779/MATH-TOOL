@@ -20,7 +20,7 @@ export const c11Pol9Mcqs = [
       "D):   Sardar Vallabhbhai Patel"
     ],
     "correctAnswer": "A",
-    "explanation": "Jawaharlal Nehru moved the Objectives Resolution on December 13, 1946, outlining the philosophical commitments that later formed the Preamble of the Constitution."
+    "explanation": "Nehru moved the Objectives Resolution on 13 December 1946; it shaped the Preamble."
   },
   {
     "id": "c11-pol-9-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol9Mcqs = [
       "D):   Article 19"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 17 explicitly abolished 'Untouchability' and forbade its practice in any form, representing a moral repudiation of caste discrimination."
+    "explanation": "Article 17 abolished untouchability and forbids its practice in any form."
   },
   {
     "id": "c11-pol-9-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol9Mcqs = [
       "D):   Article 368"
     ],
     "correctAnswer": "C",
-    "explanation": "Article 326 establishes Universal Adult Suffrage, providing equal political voting dignity to all citizens who are not less than 18 years of age."
+    "explanation": "Article 326 gives every adult citizen of 18 years or more an equal right to vote."
   },
   {
     "id": "c11-pol-9-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol9Mcqs = [
       "D):   Dr. B.R. Ambedkar"
     ],
     "correctAnswer": "D",
-    "explanation": "Dr. B.R. Ambedkar made this iconic speech on November 25, 1949, pointing out the contradiction between political equality and social-economic inequality."
+    "explanation": "On 25 November 1949, Dr. Ambedkar spoke of political equality but social inequality."
   },
   {
     "id": "c11-pol-9-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol9Mcqs = [
       "D):   Article 51A"
     ],
     "correctAnswer": "A",
-    "explanation": "Article 51 of the Directive Principles of State Policy directs the State to promote international peace, security, honorable international relations, and peaceful settlement of international disputes."
+    "explanation": "Article 51 directs the State to promote international peace and security."
   },
   {
     "id": "c11-pol-9-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol9Mcqs = [
       "D):   The State bans all public expressions of religion"
     ],
     "correctAnswer": "B",
-    "explanation": "'Principled Distance' allows the Indian State to maintain equal respect for all religions while actively intervening to reform regressive customs (like untouchability and gender injustice)."
+    "explanation": "Principled distance: equal respect for all religions, but the State may act for reform."
   },
   {
     "id": "c11-pol-9-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol9Mcqs = [
       "D):   Dadabhai Naoroji"
     ],
     "correctAnswer": "C",
-    "explanation": "Raja Ram Mohan Roy was a pioneer of Indian liberalism, championing freedom of the press and successfully fighting for the abolition of Sati (1829)."
+    "explanation": "Raja Ram Mohan Roy worked for press freedom and justice to women; sati ended in 1829."
   },
   {
     "id": "c11-pol-9-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol9Mcqs = [
       "D):   Cultural and Educational Rights of Minorities"
     ],
     "correctAnswer": "D",
-    "explanation": "Articles 29 and 30 philosophically protect group and community rights, allowing religious and linguistic minorities to preserve their culture and administer educational institutions."
+    "explanation": "Articles 29 and 30 let minorities keep their culture and run educational institutions."
   },
   {
     "id": "c11-pol-9-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol9Mcqs = [
       "D):   Strict obedience to religious dogmas"
     ],
     "correctAnswer": "A",
-    "explanation": "Constitutional morality, as expounded by Dr. Ambedkar, requires self-restraint, commitment to constitutional values, and protection of minority rights against mob passions."
+    "explanation": "Constitutional morality means respect for the Constitution and majority self-restraint."
   },
   {
     "id": "c11-pol-9-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol9Mcqs = [
       "D):   Substantive equality treats all individuals identically regardless of their past social deprivation"
     ],
     "correctAnswer": "B",
-    "explanation": "Substantive equality goes beyond formal legal neutrality by proactively providing affirmative action (reservations) under Articles 15(4) and 16(4) to remedy centuries of caste oppression."
+    "explanation": "Substantive equality gives special help, like reservation, to groups held back earlier."
   },
   {
     "id": "c11-pol-9-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol9Mcqs = [
       "D):   Western nations prohibited India from adopting their model"
     ],
     "correctAnswer": "C",
-    "explanation": "Under strict Western secularism, the state cannot interfere in religious affairs. India rejected this because state intervention was essential to outlaw untouchability, child marriage, and reform personal laws."
+    "explanation": "Strict separation would stop the State from banning evils like untouchability."
   },
   {
     "id": "c11-pol-9-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol9Mcqs = [
       "D):   That it was bulky, overly detailed, and an un-Indian 'carbon copy' of Western statutes"
     ],
     "correctAnswer": "D",
-    "explanation": "Critics alleged that the Constitution was an un-Indian, unwieldy, and bulky document borrowing extensively from the Government of India Act 1935 and Western constitutions."
+    "explanation": "Critics called the Constitution bulky and an un-Indian copy of foreign documents."
   },
   {
     "id": "c11-pol-9-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol9Mcqs = [
       "D):   He argued that the Constitution was strictly based on ancient feudal codes"
     ],
     "correctAnswer": "A",
-    "explanation": "Dr. Ambedkar famously defended borrowing in the Constituent Assembly, stating that political ideas are common human heritage and the only new thing could be removing flaws and adapting them to Indian realities."
+    "explanation": "Ambedkar said basic political ideas belong to all, so borrowing good ones is no shame."
   },
   {
     "id": "c11-pol-9-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol9Mcqs = [
       "D):   It considers castes as the only recognized units of the Republic"
     ],
     "correctAnswer": "B",
-    "explanation": "The Indian Constitution upholds individual liberty as supreme (Arts. 19, 21), while also recognizing that an individual's identity is rooted in community life, hence protecting minority cultural rights (Arts. 29, 30)."
+    "explanation": "The individual is the main unit, but group rights (Arts. 29, 30) support their dignity."
   },
   {
     "id": "c11-pol-9-mcq-15",
@@ -188,6 +188,66 @@ export const c11Pol9Mcqs = [
       "D):   Sir Benegal Narsing Rau"
     ],
     "correctAnswer": "C",
-    "explanation": "Dr. B.R. Ambedkar insisted that Liberty, Equality, and Fraternity form an indivisible union: 'Without equality, liberty would produce the supremacy of the few over the many. Without liberty, equality would kill individual initiative.'"
+    "explanation": "Ambedkar held liberty, equality and fraternity as one trinity that cannot be separated."
+  },
+  {
+    "id": "c11-pol-9-mcq-16",
+    "question": "From which historian did Dr. B.R. Ambedkar take the term 'Constitutional Morality'?",
+    "options": [
+      "A):   George Grote",
+      "B):   Edward Gibbon",
+      "C):   Arnold Toynbee",
+      "D):   Will Durant"
+    ],
+    "correctAnswer": "A",
+    "explanation": "Dr. Ambedkar took the term 'constitutional morality' from the historian George Grote."
+  },
+  {
+    "id": "c11-pol-9-mcq-17",
+    "question": "Article 15(4), which allows special provisions for backward classes, was added by which Constitutional Amendment?",
+    "options": [
+      "A):   42nd Amendment (1976)",
+      "B):   First Amendment (1951)",
+      "C):   44th Amendment (1978)",
+      "D):   73rd Amendment (1992)"
+    ],
+    "correctAnswer": "B",
+    "explanation": "The First Amendment (1951) added Article 15(4) to help backward groups."
+  },
+  {
+    "id": "c11-pol-9-mcq-18",
+    "question": "How many articles did the original Constitution of India contain?",
+    "options": [
+      "A):   250 articles",
+      "B):   300 articles",
+      "C):   395 articles",
+      "D):   448 articles"
+    ],
+    "correctAnswer": "C",
+    "explanation": "The original Constitution had 395 articles, so critics called it bulky."
+  },
+  {
+    "id": "c11-pol-9-mcq-19",
+    "question": "Which Gandhian ideal means care for the poorest and weakest person in society?",
+    "options": [
+      "A):   Swaraj",
+      "B):   Satyagraha",
+      "C):   Swadeshi",
+      "D):   Antyodaya"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Antyodaya means the uplift of the poorest person, a key ideal of Mahatma Gandhi."
+  },
+  {
+    "id": "c11-pol-9-mcq-20",
+    "question": "Under Article 25(2)(b), the State may make a law to:",
+    "options": [
+      "A):   Ban all religious festivals",
+      "B):   Close all places of worship",
+      "C):   Declare one official state religion",
+      "D):   Throw open Hindu temples to all classes of Hindus"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Article 25(2)(b) lets the State open Hindu temples to all, a reform for social justice."
   }
 ];

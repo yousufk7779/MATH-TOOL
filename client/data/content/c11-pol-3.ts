@@ -20,7 +20,7 @@ export const c11Pol3Mcqs = [
       "D):   Alternative Vote System"
     ],
     "correctAnswer": "A",
-    "explanation": "India utilizes the First-Past-The-Post (FPTP)/plurality system for general elections to the Lok Sabha and State Legislative Assemblies (Vidhan Sabhas)."
+    "explanation": "India uses the First-Past-The-Post system for Lok Sabha and Vidhan Sabha elections."
   },
   {
     "id": "c11-pol-3-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol3Mcqs = [
       "D):   Article 368"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 324 vests the superintendence, direction, and control of all parliamentary, assembly, presidential, and vice-presidential elections in the Election Commission."
+    "explanation": "Article 324 gives the Election Commission control over all national and state elections."
   },
   {
     "id": "c11-pol-3-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol3Mcqs = [
       "D):   73rd Amendment Act (1992)"
     ],
     "correctAnswer": "C",
-    "explanation": "The 61st Constitutional Amendment Act of 1988 (implemented in 1989) amended Article 326 to reduce the minimum voting age from 21 to 18 years."
+    "explanation": "The 61st Amendment (1988) changed Article 326 to lower the voting age from 21 to 18."
   },
   {
     "id": "c11-pol-3-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol3Mcqs = [
       "D):   84 seats"
     ],
     "correctAnswer": "D",
-    "explanation": "Out of 543 elected Lok Sabha constituencies, exactly 84 seats are reserved for Scheduled Castes (SC) and 47 seats are reserved for Scheduled Tribes (ST)."
+    "explanation": "Of 543 Lok Sabha seats, 84 are reserved for SCs and 47 for STs."
   },
   {
     "id": "c11-pol-3-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol3Mcqs = [
       "D):   Law Commission"
     ],
     "correctAnswer": "A",
-    "explanation": "The Delimitation Commission, appointed under an Act of Parliament and headed by a retired Supreme Court judge, fixes and redraws constituency boundaries based on decennial census data."
+    "explanation": "The Delimitation Commission draws constituency boundaries using census data."
   },
   {
     "id": "c11-pol-3-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol3Mcqs = [
       "D):   Party List System"
     ],
     "correctAnswer": "B",
-    "explanation": "The Proportional Representation by Single Transferable Vote (PR-STV) system is used for electing the President, Vice-President, and Rajya Sabha members."
+    "explanation": "The President, Vice-President and Rajya Sabha members are elected by PR-STV."
   },
   {
     "id": "c11-pol-3-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol3Mcqs = [
       "D):   Cabinet Secretary"
     ],
     "correctAnswer": "C",
-    "explanation": "The Election Commission of India is headed by the Chief Election Commissioner (CEC), assisted by two Election Commissioners."
+    "explanation": "The Chief Election Commissioner heads it, helped by two Election Commissioners."
   },
   {
     "id": "c11-pol-3-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol3Mcqs = [
       "D):   33% (One-third)"
     ],
     "correctAnswer": "D",
-    "explanation": "The 106th Amendment Act, known as the Nari Shakti Vandan Adhiniyam, provides 33% (one-third) reservation for women in Lok Sabha and State Assemblies."
+    "explanation": "The 106th Amendment (Nari Shakti Vandan Adhiniyam) reserves one-third seats for women."
   },
   {
     "id": "c11-pol-3-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol3Mcqs = [
       "D):   The candidate who secured 28% of the votes"
     ],
     "correctAnswer": "A",
-    "explanation": "Under the FPTP system, the candidate polling the highest number of votes (simple plurality) wins the constituency, even without securing an absolute majority (50% + 1)."
+    "explanation": "In FPTP the candidate with the most votes wins, even without a 50% majority."
   },
   {
     "id": "c11-pol-3-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol3Mcqs = [
       "D):   There is no legal or constitutional difference between the two"
     ],
     "correctAnswer": "B",
-    "explanation": "In separate electorates (used under British colonial rule), only voters of a specific community vote for candidates of that faith. In reserved constituencies (joint electorate), all voters vote together, but only candidates belonging to SC/ST can contest."
+    "explanation": "Separate electorate: one community votes; reserved seat: all vote, only SC/ST contest."
   },
   {
     "id": "c11-pol-3-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol3Mcqs = [
       "D):   Because Proportional Representation is illegal under international law"
     ],
     "correctAnswer": "C",
-    "explanation": "The framers chose FPTP because it was simple for a newly enfranchised rural electorate, created a direct link between voters and their local MP/MLA, and produced stable governments."
+    "explanation": "FPTP is simple, links voters to their local MP and gives stable governments."
   },
   {
     "id": "c11-pol-3-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol3Mcqs = [
       "D):   To maintain a level playing field, prevent hate speech, and prohibit ruling parties from misusing government machinery"
     ],
     "correctAnswer": "D",
-    "explanation": "The Model Code of Conduct ensures that elections are conducted fairly by preventing ruling parties from misusing official resources and prohibiting communal or corrupt campaign tactics."
+    "explanation": "The Model Code stops misuse of government machinery and unfair campaigning."
   },
   {
     "id": "c11-pol-3-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol3Mcqs = [
       "D):   Sainte-Laguë Method"
     ],
     "correctAnswer": "A",
-    "explanation": "The quota formula: [Total Votes Polled/(Number of Seats to be filled + 1)] + 1, is known as the Droop Quota, ensuring mathematical certainty in candidate election."
+    "explanation": "Quota = [Total votes ÷ (Seats + 1)] + 1; this formula is called the Droop Quota."
   },
   {
     "id": "c11-pol-3-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol3Mcqs = [
       "D):   Article 328"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 325 mandates a single common electoral roll for every parliamentary and assembly constituency, prohibiting separate rolls based on religion, race, caste, or sex."
+    "explanation": "Article 325 provides one general electoral roll for each constituency, with no exclusion."
   },
   {
     "id": "c11-pol-3-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol3Mcqs = [
       "D):   The election is cancelled"
     ],
     "correctAnswer": "C",
-    "explanation": "Under STV, surplus votes beyond the required quota are transferred to other contesting candidates in accordance with the subsequent preferences marked on the ballot papers."
+    "explanation": "In STV, surplus votes pass to other candidates according to the next preferences."
   },
   {
     "id": "c11-pol-3-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol3Mcqs = [
       "D):   1 and 2 only"
     ],
     "correctAnswer": "D",
-    "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because an Election Commissioner can only be removed on the recommendation of the Chief Election Commissioner."
+    "explanation": "Statements 1 and 2 are correct; an EC is removed only on the CEC's recommendation."
   },
   {
     "id": "c11-pol-3-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol3Mcqs = [
       "D):   It completely bans the participation of independent candidates"
     ],
     "correctAnswer": "A",
-    "explanation": "The major criticism of FPTP is the vote-seat distortion: a party winning 35–45% of popular votes often wins 60–70% of seats, leaving large segments of voters feeling unrepresented."
+    "explanation": "In FPTP a party can win most seats with a minority of votes: the vote-seat gap."
   },
   {
     "id": "c11-pol-3-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol3Mcqs = [
       "D):   A is false, but R is true"
     ],
     "correctAnswer": "B",
-    "explanation": "Both statements are true. India bypassed property and literacy tests, granting universal voting rights in 1950, whereas Western nations took centuries to grant full suffrage to women and working classes."
+    "explanation": "Both true: India gave every adult the vote at once, unlike the West, so R explains A."
   },
   {
     "id": "c11-pol-3-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol3Mcqs = [
       "D):   p-3, q-2, r-4, s-1"
     ],
     "correctAnswer": "C",
-    "explanation": "FPTP corresponds to single-member plurality (2), PR-STV is used in Rajya Sabha (3), Reserved Constituency uses joint electorate with SC/ST candidatures (4), and Nationwide Party List is used in Israel/Netherlands (1)."
+    "explanation": "FPTP–plurality, PR-STV–Rajya Sabha, reserved–joint electorate, party list–Israel."
   },
   {
     "id": "c11-pol-3-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol3Mcqs = [
       "D):   Election Commission of India"
     ],
     "correctAnswer": "D",
-    "explanation": "Under Articles 103 (for MPs) and 192 (for MLAs), the President or Governor must obtain the opinion of the Election Commission of India and act according to that opinion."
+    "explanation": "Under Articles 103 and 192, the President or Governor acts on the ECI's opinion."
   }
 ];

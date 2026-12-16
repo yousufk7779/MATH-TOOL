@@ -20,7 +20,7 @@ export const c11Pol5Mcqs = [
       "D):   Lok Sabha, Rajya Sabha, and the Supreme Court"
     ],
     "correctAnswer": "A",
-    "explanation": "Article 79 states that Parliament consists of the President and two Houses known respectively as the Council of States (Rajya Sabha) and the House of the People (Lok Sabha)."
+    "explanation": "Article 79: Parliament consists of the President, the Rajya Sabha and the Lok Sabha."
   },
   {
     "id": "c11-pol-5-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol5Mcqs = [
       "D):   15 members"
     ],
     "correctAnswer": "B",
-    "explanation": "Under Article 80(1)(a), the President nominates 12 members to the Rajya Sabha from among persons having special knowledge or practical experience in literature, science, art, and social service."
+    "explanation": "Under Article 80, the President nominates 12 experts in literature, science, art etc."
   },
   {
     "id": "c11-pol-5-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol5Mcqs = [
       "D):   The Speaker of Lok Sabha"
     ],
     "correctAnswer": "C",
-    "explanation": "Article 64 provides that the Vice-President of India is the ex-officio Chairman of the Council of States (Rajya Sabha)."
+    "explanation": "Article 64 makes the Vice-President the ex-officio Chairman of the Rajya Sabha."
   },
   {
     "id": "c11-pol-5-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol5Mcqs = [
       "D):   14 days"
     ],
     "correctAnswer": "D",
-    "explanation": "Under Article 109, the Rajya Sabha must return a Money Bill within 14 days, with or without recommendations. Otherwise, it is deemed to have been passed by both Houses."
+    "explanation": "Under Article 109, the Rajya Sabha must return a Money Bill within 14 days."
   },
   {
     "id": "c11-pol-5-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol5Mcqs = [
       "D):   Adjournment Motion"
     ],
     "correctAnswer": "A",
-    "explanation": "Because the Council of Ministers is collectively responsible strictly to the Lok Sabha (Article 75(3)), a No-Confidence Motion can only be introduced and voted upon in the Lok Sabha."
+    "explanation": "Ministers answer only to the Lok Sabha, so a No-Confidence Motion is moved only there."
   },
   {
     "id": "c11-pol-5-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol5Mcqs = [
       "D):   Eighth Schedule"
     ],
     "correctAnswer": "B",
-    "explanation": "The Tenth Schedule, added by the 52nd Constitutional Amendment Act of 1985, contains the Anti-Defection Law."
+    "explanation": "The Tenth Schedule, added by the 52nd Amendment (1985), is the Anti-Defection Law."
   },
   {
     "id": "c11-pol-5-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol5Mcqs = [
       "D):   The Union Law Minister"
     ],
     "correctAnswer": "C",
-    "explanation": "Under Article 118(4), a Joint Sitting of Parliament is presided over by the Speaker of the Lok Sabha."
+    "explanation": "Under Article 118(4), the Speaker of the Lok Sabha presides over a Joint Sitting."
   },
   {
     "id": "c11-pol-5-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol5Mcqs = [
       "D):   15% of total Lok Sabha/Assembly members"
     ],
     "correctAnswer": "D",
-    "explanation": "The 91st Amendment capped the size of the Council of Ministers at 15% of the total strength of the Lok Sabha (or State Assembly)."
+    "explanation": "The 91st Amendment limits ministers to 15% of the total strength of the House."
   },
   {
     "id": "c11-pol-5-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol5Mcqs = [
       "D):   Unanimous consent of all states"
     ],
     "correctAnswer": "A",
-    "explanation": "Article 249 requires a resolution supported by not less than two-thirds of members present and voting in the Rajya Sabha to empower Parliament to legislate on a State List subject for one year."
+    "explanation": "Article 249 needs a Rajya Sabha resolution backed by two-thirds present and voting."
   },
   {
     "id": "c11-pol-5-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol5Mcqs = [
       "D):   Because Rajya Sabha has no power to vote on constitutional amendments"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 368 mandates that every Constitutional Amendment Bill must be passed by each House separately by a special majority (2/3rd present and voting + majority of total membership); no joint sitting is permissible."
+    "explanation": "Article 368 needs each House to pass an amendment separately by special majority."
   },
   {
     "id": "c11-pol-5-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol5Mcqs = [
       "D):   The hour when the Prime Minister addresses the nation"
     ],
     "correctAnswer": "C",
-    "explanation": "Zero Hour is an Indian parliamentary innovation where MPs raise urgent issues without the usual advance notice required for regular questions. It is at 12 noon in the Lok Sabha."
+    "explanation": "Zero Hour starts at 12 noon; MPs raise urgent matters without prior notice."
   },
   {
     "id": "c11-pol-5-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol5Mcqs = [
       "D):   The Speaker of Lok Sabha or Chairman of Rajya Sabha"
     ],
     "correctAnswer": "D",
-    "explanation": "Disqualification petitions under the Tenth Schedule are decided by the Speaker (in Lok Sabha) or the Chairman (in Rajya Sabha)."
+    "explanation": "Defection cases are decided by the Speaker (Lok Sabha) or the Chairman (Rajya Sabha)."
   },
   {
     "id": "c11-pol-5-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol5Mcqs = [
       "D):   Golaknath Case (1967)"
     ],
     "correctAnswer": "A",
-    "explanation": "In Kihoto Hollohan v. Zachillhu (1992), the Supreme Court ruled that while deciding defection petitions, the Speaker functions as a tribunal, making the order subject to judicial review."
+    "explanation": "Kihoto Hollohan (1992): the Speaker acts as a tribunal, so the decision is reviewable."
   },
   {
     "id": "c11-pol-5-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol5Mcqs = [
       "D):   Rules Committee"
     ],
     "correctAnswer": "B",
-    "explanation": "The Public Accounts Committee (PAC), traditionally headed by a prominent opposition leader, scrutinizes the appropriation accounts and the CAG audit report."
+    "explanation": "The Public Accounts Committee examines government spending using the CAG's audit report."
   },
   {
     "id": "c11-pol-5-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol5Mcqs = [
       "D):   State Legislative Assemblies"
     ],
     "correctAnswer": "C",
-    "explanation": "Under Article 312, only the Rajya Sabha can initiate the creation of new All-India Services by passing a resolution supported by a 2/3rd majority of members present and voting."
+    "explanation": "Under Article 312, only the Rajya Sabha can start new All-India Services by resolution."
   },
   {
     "id": "c11-pol-5-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol5Mcqs = [
       "D):   1, 2, and 3"
     ],
     "correctAnswer": "D",
-    "explanation": "All three statements are correct. An ordinary bill can originate in either house, deadlocks can trigger a joint sitting, and the President has suspensive veto power under Article 111."
+    "explanation": "All correct: either House, joint sitting (Art. 108) and suspensive veto (Art. 111)."
   },
   {
     "id": "c11-pol-5-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol5Mcqs = [
       "D):   The exemption for independent members"
     ],
     "correctAnswer": "A",
-    "explanation": "The 91st Amendment deleted paragraph 3 of the Tenth Schedule, which had previously exempted a split of one-third of legislators from disqualification."
+    "explanation": "The 91st Amendment removed the protection for a split of one-third of party members."
   },
   {
     "id": "c11-pol-5-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol5Mcqs = [
       "D):   A is false, but R is true"
     ],
     "correctAnswer": "B",
-    "explanation": "Both statements are true and R correctly explains A. The Lok Sabha represents the direct sovereign will of taxpayers, giving it financial supremacy under Articles 109 and 110."
+    "explanation": "Both true: Money Bills start only in Lok Sabha; Rajya Sabha can only delay them."
   },
   {
     "id": "c11-pol-5-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol5Mcqs = [
       "D):   p-4, q-1, r-3, s-2"
     ],
     "correctAnswer": "C",
-    "explanation": "Starred question requires oral answers with follow-ups (2), Unstarred question requires written answers (1), Quorum is 1/10th (3), and Guillotine wraps up budget debate on deadline (4)."
+    "explanation": "Starred–oral, Unstarred–written, Quorum–1/10th, Guillotine–vote without debate."
   },
   {
     "id": "c11-pol-5-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol5Mcqs = [
       "D):   The member is disqualified from membership under the Tenth Schedule, subject to condonation by the party within 15 days"
     ],
     "correctAnswer": "D",
-    "explanation": "Defying a party whip on a vote invites disqualification under paragraph 2(1)(b) of the Tenth Schedule, unless condoned by the political party within 15 days."
+    "explanation": "Defying the whip leads to disqualification unless the party condones it within 15 days."
   }
 ];

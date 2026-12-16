@@ -20,7 +20,7 @@ export const c11Pol13Mcqs = [
       "D):   Yes, all individual differences must be banned by law"
     ],
     "correctAnswer": "A",
-    "explanation": "Equality does not mean mechanical sameness; it means equal moral worth, equal human dignity, and non-discriminatory opportunities for all."
+    "explanation": "Equality means equal dignity and equal opportunities, not making everyone the same."
   },
   {
     "id": "c11-pol-13-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol13Mcqs = [
       "D):   Machiavelli"
     ],
     "correctAnswer": "B",
-    "explanation": "Immanuel Kant formulated the categorical imperative that human beings have intrinsic worth and must always be treated as ends, never as mere means."
+    "explanation": "Kant said every human has dignity and must be treated as an end, never only as a means."
   },
   {
     "id": "c11-pol-13-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol13Mcqs = [
       "D):   Differences in physical height"
     ],
     "correctAnswer": "C",
-    "explanation": "Caste untouchability, racial apartheid, and gender subjugation are artificial hierarchies produced, institutionalized, and enforced by society."
+    "explanation": "Untouchability and apartheid are made and enforced by society, not by nature."
   },
   {
     "id": "c11-pol-13-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol13Mcqs = [
       "D):   Article 14"
     ],
     "correctAnswer": "D",
-    "explanation": "Article 14 of the Constitution establishes the fundamental right to Equality before the law and equal protection of the laws within the territory of India."
+    "explanation": "Article 14 gives equality before the law and equal protection of the laws."
   },
   {
     "id": "c11-pol-13-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol13Mcqs = [
       "D):   Article 18"
     ],
     "correctAnswer": "A",
-    "explanation": "Article 17 abolishes 'Untouchability' and forbids its practice in any form, making its enforcement a punishable criminal offense."
+    "explanation": "Article 17 abolishes untouchability and makes its practice an offence."
   },
   {
     "id": "c11-pol-13-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol13Mcqs = [
       "D):   Periyar E.V. Ramasamy"
     ],
     "correctAnswer": "B",
-    "explanation": "Dr. B.R. Ambedkar authored 'Annihilation of Caste' in 1936, providing an uncompromising critique of the caste system as a division of labourers."
+    "explanation": "Dr. B.R. Ambedkar wrote 'Annihilation of Caste' in 1936, attacking the caste system."
   },
   {
     "id": "c11-pol-13-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol13Mcqs = [
       "D):   Biological Equality"
     ],
     "correctAnswer": "C",
-    "explanation": "Universal adult franchise under Article 326 establishes formal Political Equality, granting every citizen equal voting power regardless of wealth or status."
+    "explanation": "Universal adult franchise gives each citizen an equal vote: political equality."
   },
   {
     "id": "c11-pol-13-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol13Mcqs = [
       "D):   That everyone must have an equal, non-discriminatory starting line and fair access to education and jobs"
     ],
     "correctAnswer": "D",
-    "explanation": "Equality of opportunity demands that no person's life chances should be blocked by discrimination based on race, caste, gender, or religion at the starting line."
+    "explanation": "Equality of opportunity means a fair, equal start in education and jobs for all."
   },
   {
     "id": "c11-pol-13-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol13Mcqs = [
       "D):   Because tests should be abolished completely"
     ],
     "correctAnswer": "A",
-    "explanation": "Treating unequals equally freezes structural disadvantages; a student in a remote village without electricity cannot compete fairly with an elite urban student without affirmative support."
+    "explanation": "Equal rules for people with unequal starts keep the weaker ones behind."
   },
   {
     "id": "c11-pol-13-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol13Mcqs = [
       "D):   Charging higher taxes only on marginalized castes"
     ],
     "correctAnswer": "B",
-    "explanation": "Wheelchair ramps and reservations for disabled persons are differential treatments designed to ensure genuine, equal access and participation."
+    "explanation": "Ramps and reserved seats give disabled people real equal access: fair special treatment."
   },
   {
     "id": "c11-pol-13-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol13Mcqs = [
       "D):   As minor suggestions for the military"
     ],
     "correctAnswer": "C",
-    "explanation": "Ambedkar famously insisted that Liberty, Equality, and Fraternity form an indivisible union: without equality, liberty produces the supremacy of the few; without liberty, equality kills individual initiative."
+    "explanation": "Ambedkar saw liberty, equality and fraternity as one trinity; none can stand alone."
   },
   {
     "id": "c11-pol-13-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol13Mcqs = [
       "D):   Articles 15(4) and 16(4)"
     ],
     "correctAnswer": "D",
-    "explanation": "Articles 15(4) and 16(4) enable the State to make special provisions and reservations for the advancement of socially and educationally backward classes and SCs/STs."
+    "explanation": "Articles 15(4) and 16(4) allow reservations for backward classes, SCs and STs."
   },
   {
     "id": "c11-pol-13-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol13Mcqs = [
       "D):   Socialists oppose free public healthcare"
     ],
     "correctAnswer": "A",
-    "explanation": "Socialists point out that under capitalism, vast hereditary wealth advantages make a truly 'equal starting line' an empty illusion for working-class children."
+    "explanation": "Socialists say inherited wealth makes an equal starting line impossible under capitalism."
   },
   {
     "id": "c11-pol-13-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol13Mcqs = [
       "D):   Making it illegal to earn more than ten rupees a day"
     ],
     "correctAnswer": "B",
-    "explanation": "Economic equality does not mean identical incomes, but ensuring that everyone has a decent standard of life (food, health, housing) while preventing extreme wealth monopolies."
+    "explanation": "Economic equality means meeting everyone's basic needs and curbing extreme wealth gaps."
   },
   {
     "id": "c11-pol-13-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol13Mcqs = [
       "D):   That women do not need voting rights"
     ],
     "correctAnswer": "C",
-    "explanation": "Feminists showed that the private domestic sphere is deeply unequal, with women performing unpaid domestic labor and being excluded from financial decision-making."
+    "explanation": "Feminists showed that the family is unequal, with women doing unpaid domestic work."
   },
   {
     "id": "c11-pol-13-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol13Mcqs = [
       "D):   Because dominant castes, colonizers, and patriarchal rulers historically defended artificial social privileges by falsely claiming they were divinely or naturally ordained"
     ],
     "correctAnswer": "D",
-    "explanation": "Dominant groups frequently legitimized caste oppression, slavery, and female subjugation by claiming they were 'natural' or divinely sanctioned, which reformers exposed as self-serving myths."
+    "explanation": "Dominant groups called their privileges 'natural'; reformers exposed this as a myth."
   },
   {
     "id": "c11-pol-13-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol13Mcqs = [
       "D):   Lowering the passing marks to zero for all students"
     ],
     "correctAnswer": "A",
-    "explanation": "A level playing field recognizes that historical oppression (like caste untouchability) disabled certain groups, requiring affirmative action to create genuine equality of competition."
+    "explanation": "Extra help lets historically oppressed groups compete on truly equal terms."
   },
   {
     "id": "c11-pol-13-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol13Mcqs = [
       "D):   There is no difference between them"
     ],
     "correctAnswer": "B",
-    "explanation": "Formal equality removes legal barriers (Article 14), while substantive equality recognizes real-world social disadvantages and provides affirmative action (Articles 15(4) and 16(4))."
+    "explanation": "Formal equality removes legal barriers; substantive equality adds help like reservation."
   },
   {
     "id": "c11-pol-13-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol13Mcqs = [
       "D):   Reserving seats on public buses for elderly and pregnant passengers"
     ],
     "correctAnswer": "C",
-    "explanation": "Equality before the law (Article 14) means no individual — regardless of wealth or political rank — is above the law or immune from legal justice."
+    "explanation": "Immunity for a bribe-taking minister puts him above the law, breaking Article 14."
   },
   {
     "id": "c11-pol-13-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol13Mcqs = [
       "D):   That unless this contradiction is resolved at the earliest possible moment, those who suffer from inequality will blow up the structure of political democracy"
     ],
     "correctAnswer": "D",
-    "explanation": "Dr. Ambedkar warned that persistent social and economic inequality would tear apart the fragile edifice of political democracy if not urgently remedied."
+    "explanation": "Ambedkar warned that those who suffer inequality would blow up political democracy."
   }
 ];

@@ -20,7 +20,7 @@ export const c11Pol7Mcqs = [
       "D):   Unitary Sovereign Republic"
     ],
     "correctAnswer": "A",
-    "explanation": "Article 1(1) states: 'India, that is Bharat, shall be a Union of States', deliberately chosen by Dr. Ambedkar to emphasize that the union is indestructible and no state can secede."
+    "explanation": "Article 1(1) calls India a 'Union of States', meaning no State can secede."
   },
   {
     "id": "c11-pol-7-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol7Mcqs = [
       "D):   Eleventh Schedule"
     ],
     "correctAnswer": "B",
-    "explanation": "The Seventh Schedule (Article 246) contains the Union List (List I), State List (List II), and Concurrent List (List III)."
+    "explanation": "The Seventh Schedule (Article 246) has the Union, State and Concurrent Lists."
   },
   {
     "id": "c11-pol-7-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol7Mcqs = [
       "D):   Belgium"
     ],
     "correctAnswer": "C",
-    "explanation": "The USA is a classical 'Coming Together' federation where independent sovereign colonies voluntarily united to form a central government while retaining equal state powers."
+    "explanation": "In the USA, independent states came together and agreed to form a federation."
   },
   {
     "id": "c11-pol-7-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol7Mcqs = [
       "D):   Article 248"
     ],
     "correctAnswer": "D",
-    "explanation": "Article 248 vests exclusive residuary legislative powers (subjects not listed in any of the three lists of the 7th Schedule) in the Union Parliament."
+    "explanation": "Article 248 gives Parliament power over subjects not in any of the three lists."
   },
   {
     "id": "c11-pol-7-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol7Mcqs = [
       "D):   Banking and Currency"
     ],
     "correctAnswer": "A",
-    "explanation": "Police, public order, public health, and prisons belong exclusively to the State List (List II) of the Seventh Schedule."
+    "explanation": "Police and public order are subjects in the State List (List II)."
   },
   {
     "id": "c11-pol-7-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol7Mcqs = [
       "D):   A.V. Dicey"
     ],
     "correctAnswer": "B",
-    "explanation": "Prof. K.C. Wheare coined the term 'quasi-federal' for India, characterizing it as a unitary state with subsidiary federal features rather than a federal state with subsidiary unitary features."
+    "explanation": "K.C. Wheare called India 'quasi-federal': a unitary state with some federal features."
   },
   {
     "id": "c11-pol-7-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol7Mcqs = [
       "D):   The Inter-State Council"
     ],
     "correctAnswer": "C",
-    "explanation": "Article 3 empowers the Union Parliament to form new states, alter areas, boundaries, or names of existing states by a simple majority without the mandatory consent of the state legislature."
+    "explanation": "Article 3 lets Parliament change a State's area, boundary or name by simple majority."
   },
   {
     "id": "c11-pol-7-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol7Mcqs = [
       "D):   Finance Commission"
     ],
     "correctAnswer": "D",
-    "explanation": "The Finance Commission is constituted every five years by the President under Article 280 to recommend principles for vertical and horizontal tax devolution."
+    "explanation": "The Finance Commission (Article 280) recommends how taxes are shared with States."
   },
   {
     "id": "c11-pol-7-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol7Mcqs = [
       "D):   The Governor decides which law shall take effect"
     ],
     "correctAnswer": "A",
-    "explanation": "Article 254 establishes Union supremacy: if a State enactment on the Concurrent List conflicts with a Parliamentary enactment, the Parliamentary law prevails unless the State law received Presidential assent."
+    "explanation": "Article 254: on Concurrent List conflicts, the Union law prevails over the State law."
   },
   {
     "id": "c11-pol-7-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol7Mcqs = [
       "D):   Maneka Gandhi v. Union of India (1978)"
     ],
     "correctAnswer": "B",
-    "explanation": "In S.R. Bommai (1994), a 9-judge bench ruled that federalism is part of the Basic Structure of the Constitution and subjected proclamations under Article 356 to strict judicial review."
+    "explanation": "S.R. Bommai (1994) held federalism to be part of the Basic Structure."
   },
   {
     "id": "c11-pol-7-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol7Mcqs = [
       "D):   Three-fourths majority of total strength"
     ],
     "correctAnswer": "C",
-    "explanation": "Article 249 requires a resolution supported by at least 2/3rd of the Rajya Sabha members present and voting declaring that legislation on a State subject is necessary in the national interest."
+    "explanation": "Article 249 needs two-thirds of Rajya Sabha members present and voting."
   },
   {
     "id": "c11-pol-7-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol7Mcqs = [
       "D):   Article 371A"
     ],
     "correctAnswer": "D",
-    "explanation": "Article 371A explicitly shields Naga customary law, religious practices, and land ownership from any parliamentary act unless approved by the Nagaland Legislative Assembly."
+    "explanation": "Article 371A protects Naga customary law and land ownership from central laws."
   },
   {
     "id": "c11-pol-7-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol7Mcqs = [
       "D):   73rd Constitutional Amendment Act, 1992"
     ],
     "correctAnswer": "A",
-    "explanation": "The 42nd Amendment Act (1976) transferred five vital subjects (including Education and Forests) from the State List to the Concurrent List."
+    "explanation": "The 42nd Amendment (1976) moved Education, Forests and three more to the Concurrent List."
   },
   {
     "id": "c11-pol-7-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol7Mcqs = [
       "D):   It can transfer all river basins to the Union List permanently"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 262 empowers Parliament to provide for the adjudication of river disputes through specialized tribunals and explicitly exclude the jurisdiction of all courts, including the Supreme Court."
+    "explanation": "Article 262 lets Parliament set up river water tribunals and bar all courts."
   },
   {
     "id": "c11-pol-7-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol7Mcqs = [
       "D):   Kothari Commission"
     ],
     "correctAnswer": "C",
-    "explanation": "The DMK government in Tamil Nadu set up the P.V. Rajamannar Committee in 1969 to examine Centre-State relations and suggest constitutional amendments for state autonomy."
+    "explanation": "Tamil Nadu set up the Rajamannar Committee in 1969 to study State autonomy."
   },
   {
     "id": "c11-pol-7-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol7Mcqs = [
       "D):   Assam, Meghalaya, Tripura, and Mizoram"
     ],
     "correctAnswer": "D",
-    "explanation": "The Sixth Schedule applies specifically to the tribal areas of Assam, Meghalaya, Tripura, and Mizoram (popularly remembered by the acronym AMTM), establishing Autonomous District Councils."
+    "explanation": "The Sixth Schedule covers tribal areas of Assam, Meghalaya, Tripura and Mizoram."
   },
   {
     "id": "c11-pol-7-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol7Mcqs = [
       "D):   The USA has a bicameral legislature, whereas the Indian Parliament is unicameral"
     ],
     "correctAnswer": "A",
-    "explanation": "In the USA, citizens hold dual citizenship (state and national) and there is a dual court system. India has single uniform citizenship and a single integrated judicial pyramid."
+    "explanation": "India has single citizenship and one integrated judiciary; the USA has dual systems."
   },
   {
     "id": "c11-pol-7-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol7Mcqs = [
       "D):   Parliament can only make advisory recommendations to state assemblies"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 253 empowers Parliament to enact any law for the whole or any part of India for implementing any international treaty, agreement, or convention, notwithstanding that the matter falls in the State List."
+    "explanation": "Article 253 lets Parliament make laws on State subjects to carry out treaties."
   },
   {
     "id": "c11-pol-7-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol7Mcqs = [
       "D):   National Development Council"
     ],
     "correctAnswer": "C",
-    "explanation": "The GST Council, created under Article 279A by the 101st Amendment (2016), exemplifies cooperative federalism where the Centre and States hold weighted voting rights and decisions require a 75% majority."
+    "explanation": "The GST Council (Article 279A) brings Centre and States together on indirect taxes."
   },
   {
     "id": "c11-pol-7-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol7Mcqs = [
       "D):   Incorporation of 'localizing emergency' provisions so that only troubled districts are brought under central rule instead of the entire state"
     ],
     "correctAnswer": "D",
-    "explanation": "The Punchhi Commission recommended 'localized emergency' under Articles 355 and 356, allowing the Centre to intervene in specific troubled areas/districts for up to 3 months without toppling the entire elected state government."
+    "explanation": "Punchhi Commission suggested a localised emergency for troubled districts only."
   }
 ];

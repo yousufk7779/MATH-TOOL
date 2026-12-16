@@ -20,7 +20,7 @@ export const c11Edu6Mcqs = [
       "D):   Prof. Yashwant Sinha"
     ],
     "correctAnswer": "b",
-    "explanation": "Former ISRO chief Dr. K. Kasturirangan chaired the Committee for the Draft National Education Policy 2020."
+    "explanation": "Former ISRO chief Dr. K. Kasturirangan chaired the committee that drafted NEP 2020."
   },
   {
     "id": "c11-edu-6-mcq-2",
@@ -56,7 +56,7 @@ export const c11Edu6Mcqs = [
       "D):   Commercialization"
     ],
     "correctAnswer": "d",
-    "explanation": "The 5 pillars are Access, Equity, Quality, Affordability, and Accountability. Commercialization is strictly opposed."
+    "explanation": "The 5 pillars are Access, Equity, Quality, Affordability and Accountability."
   },
   {
     "id": "c11-edu-6-mcq-5",
@@ -68,7 +68,7 @@ export const c11Edu6Mcqs = [
       "D):   Financial Literacy Network"
     ],
     "correctAnswer": "b",
-    "explanation": "FLN stands for Foundational Literacy and Numeracy, targeted under the NIPUN Bharat mission."
+    "explanation": "FLN is Foundational Literacy and Numeracy, pursued through the NIPUN Bharat mission."
   },
   {
     "id": "c11-edu-6-mcq-6",
@@ -104,7 +104,7 @@ export const c11Edu6Mcqs = [
       "D):   A sports stadium"
     ],
     "correctAnswer": "c",
-    "explanation": "Jaadui Pitara is an indigenous play-based learning kit containing toys, puppets, and puzzles."
+    "explanation": "Jaadui Pitara is a play-based learning kit of toys, puppets and puzzles for ages 3–8."
   },
   {
     "id": "c11-edu-6-mcq-9",
@@ -128,7 +128,7 @@ export const c11Edu6Mcqs = [
       "D):   A foreign university campus"
     ],
     "correctAnswer": "a",
-    "explanation": "PARAKH is the national assessment center established to standardize evaluation norms across Indian boards."
+    "explanation": "PARAKH is the national assessment centre that sets common evaluation norms for boards."
   },
   {
     "id": "c11-edu-6-mcq-11",
@@ -140,7 +140,7 @@ export const c11Edu6Mcqs = [
       "D):   By mandating 6-hour daily written exams for 4-year-olds"
     ],
     "correctAnswer": "c",
-    "explanation": "The old 10+2 system began formal schooling at age 6, ignoring the critical brain development window of ages 3–6."
+    "explanation": "The old 10+2 began at age 6; NEP brings ECCE for ages 3–6 into the school structure."
   },
   {
     "id": "c11-edu-6-mcq-12",
@@ -152,7 +152,7 @@ export const c11Edu6Mcqs = [
       "D):   Elimination of rigid separations between Arts, Science, Commerce, and vocational streams"
     ],
     "correctAnswer": "d",
-    "explanation": "NEP 2020 allows multidisciplinary subject choice, enabling students to combine sciences with arts or vocational skills."
+    "explanation": "NEP 2020 removes rigid Arts, Science and Commerce walls so students can mix subjects."
   },
   {
     "id": "c11-edu-6-mcq-13",
@@ -164,7 +164,7 @@ export const c11Edu6Mcqs = [
       "D):   Sport Entertainment Zones"
     ],
     "correctAnswer": "a",
-    "explanation": "Special Education Zones (SEZs) target infrastructure and quality educational resources to marginalized regions."
+    "explanation": "Special Education Zones focus resources on areas with many disadvantaged learners."
   },
   {
     "id": "c11-edu-6-mcq-14",
@@ -176,7 +176,7 @@ export const c11Edu6Mcqs = [
       "D):   Because foreign languages damage physical health"
     ],
     "correctAnswer": "b",
-    "explanation": "Cognitive science establishes that foundational concepts are assimilated most naturally in the child's home language."
+    "explanation": "Young children grasp new concepts most easily in their mother tongue or home language."
   },
   {
     "id": "c11-edu-6-mcq-15",
@@ -200,7 +200,7 @@ export const c11Edu6Mcqs = [
       "D):   By doubling the length of question papers"
     ],
     "correctAnswer": "c",
-    "explanation": "Holding board exams twice a year in modular formats allows students to improve their scores and reduces exam trauma."
+    "explanation": "Board exams at least twice a year let students improve scores and lower exam stress."
   },
   {
     "id": "c11-edu-6-mcq-17",
@@ -212,7 +212,7 @@ export const c11Edu6Mcqs = [
       "D):   Administering university entrance tests"
     ],
     "correctAnswer": "b",
-    "explanation": "The SSSA provides independent, transparent accreditation and quality monitoring for all schools in a state."
+    "explanation": "The SSSA sets transparent minimum standards for both public and private schools."
   },
   {
     "id": "c11-edu-6-mcq-18",
@@ -224,7 +224,7 @@ export const c11Edu6Mcqs = [
       "D):   Students cannot learn any Indian language"
     ],
     "correctAnswer": "a",
-    "explanation": "NCF-SE requires that at least two of the three languages studied must be native Indian languages."
+    "explanation": "NCF-SE requires that at least two of the three languages be native to India."
   },
   {
     "id": "c11-edu-6-mcq-19",
@@ -235,8 +235,8 @@ export const c11Edu6Mcqs = [
       "C):   (A) is true, but (R) is false",
       "D):   Both (A) and (R) are true, and (R) is the correct explanation of (A)"
     ],
-    "correctAnswer": "d",
-    "explanation": "Neuroscientific research confirms that the early brain develops fastest before age 6, directly justifying NEP's Foundational Stage."
+    "correctAnswer": "b",
+    "explanation": "Both true, but R is NEP's response to A; it does not explain why A is true."
   },
   {
     "id": "c11-edu-6-mcq-20",
@@ -248,7 +248,7 @@ export const c11Edu6Mcqs = [
       "D):   Totalitarian military discipline"
     ],
     "correctAnswer": "c",
-    "explanation": "The 360-degree HPC embodies formative, competency-based assessment evaluating the whole child."
+    "explanation": "The 360-degree HPC is competency-based, formative assessment of the whole child."
   },
   {
     "id": "c11-edu-6-mcq-21",
@@ -260,7 +260,7 @@ export const c11Edu6Mcqs = [
       "D):   By forcing students to study only British history"
     ],
     "correctAnswer": "b",
-    "explanation": "NEP 2020 bridges Gandhi's dignity of manual craft with modern digital coding and experiential learning."
+    "explanation": "NEP 2020 joins Gandhi's craft learning (bagless days) with modern coding from Grade 6."
   },
   {
     "id": "c11-edu-6-mcq-22",
@@ -272,7 +272,7 @@ export const c11Edu6Mcqs = [
       "D):   (a)-(3), (b)-(4), (c)-(1), (d)-(2)"
     ],
     "correctAnswer": "d",
-    "explanation": "PARAKH: Assessment Center; SSSA: State Standards Authority; Jaadui Pitara: Play Kit; Panchakosha: 5 Sheaths."
+    "explanation": "PARAKH: assessment; SSSA: state standards; Jaadui Pitara: play kit; Panchakosha: sheaths."
   },
   {
     "id": "c11-edu-6-mcq-23",
@@ -284,7 +284,7 @@ export const c11Edu6Mcqs = [
       "D):   Because written exams are illegal for everyone in India"
     ],
     "correctAnswer": "a",
-    "explanation": "Early childhood requires joyful play, sensory exploration, and dialogue; written tests too early can harm development."
+    "explanation": "Early tests and heavy books cause stress; ages 3–6 need joyful play and exploration."
   },
   {
     "id": "c11-edu-6-mcq-24",
@@ -296,7 +296,7 @@ export const c11Edu6Mcqs = [
       "D):   Teaching without salary for two years"
     ],
     "correctAnswer": "c",
-    "explanation": "NEP 2020 mandates at least 50 hours of continuous professional development annually for every teacher and headmaster."
+    "explanation": "NEP 2020 requires every teacher to do at least 50 hours of CPD each year."
   },
   {
     "id": "c11-edu-6-mcq-25",
@@ -308,6 +308,6 @@ export const c11Edu6Mcqs = [
       "D):   Restricting secondary and higher education to wealthy elites"
     ],
     "correctAnswer": "b",
-    "explanation": "NEP 2020 envisions an India-centered educational system transforming the nation into a global knowledge superpower."
+    "explanation": "NEP 2020 aims at an India-centred system that makes India a global knowledge power."
   }
 ];

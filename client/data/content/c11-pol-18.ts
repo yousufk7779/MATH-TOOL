@@ -20,7 +20,7 @@ export const c11Pol18Mcqs = [
       "D):   Harold Laski"
     ],
     "correctAnswer": "A",
-    "explanation": "British secularist George Jacob Holyoake coined the term 'secularism' in 1851 to describe a social order separate from religion, without actively opposing it."
+    "explanation": "George Jacob Holyoake coined 'secularism' in 1851 for a social order apart from religion."
   },
   {
     "id": "c11-pol-18-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol18Mcqs = [
       "D):   Monarchy and Feudalism"
     ],
     "correctAnswer": "B",
-    "explanation": "Secularism opposes both inter-religious domination (majority oppressing minorities) and intra-religious domination (hierarchical oppression within a religion)."
+    "explanation": "Secularism opposes both inter-religious and intra-religious domination."
   },
   {
     "id": "c11-pol-18-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol18Mcqs = [
       "D):   Charging highway tolls on transport vehicles"
     ],
     "correctAnswer": "C",
-    "explanation": "Caste untouchability and gender discrimination within a religious community are classic examples of intra-religious domination."
+    "explanation": "Untouchability within Hinduism is oppression inside one religion: intra-religious."
   },
   {
     "id": "c11-pol-18-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol18Mcqs = [
       "D):   A state governed directly by religious clerics or divine scriptural law with an official state religion"
     ],
     "correctAnswer": "D",
-    "explanation": "A theocracy is governed by religious authority according to sacred religious doctrine, denying equal rights to non-believers (e.g., Vatican City, Iran)."
+    "explanation": "A theocracy is ruled by religious authority and religious law, with a state religion."
   },
   {
     "id": "c11-pol-18-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol18Mcqs = [
       "D):   Woodrow Wilson"
     ],
     "correctAnswer": "A",
-    "explanation": "Thomas Jefferson in his 1802 letter to the Danbury Baptists famously articulated that the First Amendment built a 'wall of separation between church and state'."
+    "explanation": "Thomas Jefferson (1802) spoke of a 'wall of separation between church and state'."
   },
   {
     "id": "c11-pol-18-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol18Mcqs = [
       "D):   Ramachandra Guha"
     ],
     "correctAnswer": "B",
-    "explanation": "Professor Rajeev Bhargava conceptualized 'Principled Distance' to describe how the Indian state intervenes in religion when justice demands and withdraws when it doesn't."
+    "explanation": "Rajeev Bhargava used 'principled distance' to explain Indian secularism."
   },
   {
     "id": "c11-pol-18-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol18Mcqs = [
       "D):   86th Amendment Act, 2002"
     ],
     "correctAnswer": "C",
-    "explanation": "The 42nd Constitutional Amendment Act of 1976 inserted the words 'SECULAR' and 'SOCIALIST' into the Preamble."
+    "explanation": "The 42nd Amendment (1976) added 'Secular' and 'Socialist' to the Preamble."
   },
   {
     "id": "c11-pol-18-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol18Mcqs = [
       "D):   S.R. Bommai v. Union of India (1994)"
     ],
     "correctAnswer": "D",
-    "explanation": "In S.R. Bommai v. Union of India (1994), the Supreme Court held that secularism is an inviolable basic feature of the Indian Constitution."
+    "explanation": "S.R. Bommai (1994) held secularism to be part of the Basic Structure."
   },
   {
     "id": "c11-pol-18-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol18Mcqs = [
       "D):   The state merges church and courts"
     ],
     "correctAnswer": "A",
-    "explanation": "Under the strict Western wall of separation, the state cannot interfere in internal religious customs, even if they are socially regressive."
+    "explanation": "Western secularism keeps a strict wall: the State does not reform religion."
   },
   {
     "id": "c11-pol-18-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol18Mcqs = [
       "D):   By nationalizing airlines"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 17 abolished untouchability, demonstrating Indian secularism's commitment to reforming oppressive intra-religious social practices."
+    "explanation": "Article 17 abolished untouchability, reforming oppression within religion."
   },
   {
     "id": "c11-pol-18-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol18Mcqs = [
       "D):   Articles 36 to 51"
     ],
     "correctAnswer": "C",
-    "explanation": "Articles 25 through 28 protect freedom of conscience, the right to profess, practice, and propagate religion, and manage religious affairs."
+    "explanation": "Articles 25 to 28 give every person freedom of conscience and religion."
   },
   {
     "id": "c11-pol-18-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol18Mcqs = [
       "D):   The right to conserve their distinct language, script, or culture, and establish educational institutions of their choice"
     ],
     "correctAnswer": "D",
-    "explanation": "Articles 29 and 30 guarantee cultural and educational rights to linguistic and religious minorities to protect them from assimilation."
+    "explanation": "Articles 29 and 30 let minorities keep their culture and set up educational institutions."
   },
   {
     "id": "c11-pol-18-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol18Mcqs = [
       "D):   To convert students to minority religions"
     ],
     "correctAnswer": "A",
-    "explanation": "State aid to minority educational institutions ensures substantive equality and empowers cultural minorities to preserve their educational institutions."
+    "explanation": "Aid to minority institutions helps minorities keep their heritage on equal terms."
   },
   {
     "id": "c11-pol-18-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol18Mcqs = [
       "D):   That monks must fight wars"
     ],
     "correctAnswer": "B",
-    "explanation": "Ashoka's 12th Rock Edict is one of humanity's earliest declarations of secular tolerance: respecting other faiths enhances one's own religion."
+    "explanation": "Ashoka's 12th Rock Edict: honouring other faiths strengthens one's own faith."
   },
   {
     "id": "c11-pol-18-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol18Mcqs = [
       "D):   Because atheism is illegal in India"
     ],
     "correctAnswer": "C",
-    "explanation": "Indian secularism is not atheistic; it actively protects religious freedom and festivals for all faiths while curbing communal hate."
+    "explanation": "Indian secularism protects all faiths equally and opposes only bigotry and force."
   },
   {
     "id": "c11-pol-18-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol18Mcqs = [
       "D):   By aggressively modernizing and secularizing the state, abolishing the Caliphate, banning traditional religious attire, and adopting the Latin alphabet"
     ],
     "correctAnswer": "D",
-    "explanation": "Ataturk implemented aggressive, state-enforced Western secularism in Turkey, abolishing the Caliphate, religious courts, and traditional dress."
+    "explanation": "Ataturk abolished the Caliphate and forced Western-style secularism on Turkey."
   },
   {
     "id": "c11-pol-18-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol18Mcqs = [
       "D):   Mandal Commission"
     ],
     "correctAnswer": "A",
-    "explanation": "The Sachar Committee Report (2006) revealed the socio-economic and educational backwardness of Indian Muslims, disproving the myth of appeasement."
+    "explanation": "The Sachar Committee (2006) showed the socio-economic backwardness of Indian Muslims."
   },
   {
     "id": "c11-pol-18-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol18Mcqs = [
       "D):   Article 19"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 27 prohibits the levying of taxes where the proceeds are specifically appropriated for promoting or maintaining any particular religion."
+    "explanation": "Article 27 bars taxes used to promote or maintain any particular religion."
   },
   {
     "id": "c11-pol-18-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol18Mcqs = [
       "D):   It requires military hymns"
     ],
     "correctAnswer": "C",
-    "explanation": "Article 28(1) strictly provides that no religious instruction shall be provided in any educational institution wholly maintained out of state funds."
+    "explanation": "Article 28(1): no religious instruction in institutions wholly run on State funds."
   },
   {
     "id": "c11-pol-18-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol18Mcqs = [
       "D):   Because state intervention or non-interference is guided by fundamental constitutional values of equality, liberty, and human dignity rather than vote-bank calculations"
     ],
     "correctAnswer": "D",
-    "explanation": "It is 'principled' because state action is judged strictly by whether it defends core constitutional values like human dignity, justice, and non-domination."
+    "explanation": "State action is guided by values like equality and dignity, not by vote-bank politics."
   }
 ];
