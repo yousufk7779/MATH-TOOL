@@ -15,7 +15,7 @@ export const c12Chem9Mcqs = [
       "D):   (CH3)2NH > (CH3)3N > CH3NH2 > NH3"
     ],
     "correctAnswer": "b",
-    "explanation": "In aqueous solution, methyl-substituted amines follow the order 2° > 1° > 3° > NH3 due to the combined interplay of inductive (+I), steric, and hydration effects."
+    "explanation": "In water, +I effect, steric hindrance and hydration together give 2° > 1° > 3° > NH3."
   },
   {
     "id": "c12-chem-9-mcq-2",
@@ -27,7 +27,7 @@ export const c12Chem9Mcqs = [
       "D):   Aniline (1° aromatic amine)"
     ],
     "correctAnswer": "d",
-    "explanation": "Carbylamine test is given exclusively by primary (1°) amines (both aliphatic and aromatic) upon heating with chloroform and alcoholic KOH."
+    "explanation": "Only 1° amines, like aniline, give the foul-smelling isocyanide with CHCl3 and alc. KOH."
   },
   {
     "id": "c12-chem-9-mcq-3",
@@ -39,7 +39,7 @@ export const c12Chem9Mcqs = [
       "D):   Tertiary amines"
     ],
     "correctAnswer": "a",
-    "explanation": "Gabriel synthesis yields pure primary aliphatic amines via SN2 substitution; aryl halides do not undergo SN2 displacement and thus aniline cannot be prepared."
+    "explanation": "Gabriel synthesis gives pure 1° aliphatic amines; aryl halides cannot undergo SN2."
   },
   {
     "id": "c12-chem-9-mcq-4",
@@ -51,7 +51,7 @@ export const c12Chem9Mcqs = [
       "D):   Acetonitrile"
     ],
     "correctAnswer": "b",
-    "explanation": "Hoffmann bromamide degradation yields a primary amine containing ONE LESS carbon atom than the starting amide: CH3CONH2 + Br2 + 4 NaOH -> CH3NH2 + Na2CO3 + 2 NaBr + 2 H2O."
+    "explanation": "The amine has one carbon less than the amide: CH3CONH2 → CH3NH2 (methanamine)."
   },
   {
     "id": "c12-chem-9-mcq-5",
@@ -63,7 +63,7 @@ export const c12Chem9Mcqs = [
       "D):   A bright yellow precipitate"
     ],
     "correctAnswer": "a",
-    "explanation": "The sulfonamide formed by a 1° amine (C6H5SO2NHR) possesses an acidic hydrogen on nitrogen due to the strong −I effect of the sulfonyl group, making it soluble in aqueous alkali."
+    "explanation": "C6H5SO2NHR has an acidic H on N (strong −I of SO2), so it dissolves in aqueous KOH."
   },
   {
     "id": "c12-chem-9-mcq-6",
@@ -75,7 +75,7 @@ export const c12Chem9Mcqs = [
       "D):   sp3d, T-shaped"
     ],
     "correctAnswer": "c",
-    "explanation": "The nitrogen atom in amines is sp3 hybridised with three bonding pairs and one unshared lone pair, giving a trigonal pyramidal geometry."
+    "explanation": "N is sp3 with three bond pairs and one lone pair, so the shape is pyramidal."
   },
   {
     "id": "c12-chem-9-mcq-7",
@@ -87,7 +87,7 @@ export const c12Chem9Mcqs = [
       "D):   Aniline undergoes rearrangement during nitration"
     ],
     "correctAnswer": "b",
-    "explanation": "In strong acid, aniline is protonated to anilinium ion (−NH3+). The positive charge on nitrogen exerts a strong −I effect, deactivating ortho/para positions and directing electrophiles to meta."
+    "explanation": "Strong acid turns aniline into anilinium ion (−NH3+), which is meta-directing."
   },
   {
     "id": "c12-chem-9-mcq-8",
@@ -99,7 +99,7 @@ export const c12Chem9Mcqs = [
       "D):   Finkelstein Reaction"
     ],
     "correctAnswer": "c",
-    "explanation": "Balz-Schiemann reaction converts arenediazonium chloride into diazonium fluoroborate (ArN2+BF4-), which on gentle heating decomposes to yield aryl fluoride."
+    "explanation": "HBF4 gives ArN2+BF4−, which on heating gives fluorobenzene: Balz-Schiemann reaction."
   },
   {
     "id": "c12-chem-9-mcq-9",
@@ -111,7 +111,7 @@ export const c12Chem9Mcqs = [
       "D):   Hypophosphorous acid (H3PO2) in water (or Ethanol)"
     ],
     "correctAnswer": "d",
-    "explanation": "Reduction with aqueous H3PO2 (or boiling ethanol) replaces the diazonium group (−N2+) with hydrogen, producing benzene."
+    "explanation": "H3PO2 (or ethanol) replaces the −N2+ group with hydrogen, giving benzene."
   },
   {
     "id": "c12-chem-9-mcq-10",
@@ -123,7 +123,7 @@ export const c12Chem9Mcqs = [
       "D):   Violet"
     ],
     "correctAnswer": "b",
-    "explanation": "Coupling of benzenediazonium chloride with phenol in mildly alkaline medium (pH 9-10) yields p-hydroxyazobenzene, an orange azo dye."
+    "explanation": "Coupling with phenol at pH 9-10 gives p-hydroxyazobenzene, an orange dye."
   },
   {
     "id": "c12-chem-9-mcq-11",
@@ -135,7 +135,7 @@ export const c12Chem9Mcqs = [
       "D):   Picric acid"
     ],
     "correctAnswer": "c",
-    "explanation": "Sulphanilic acid possesses both a basic amino group (−NH2) and an acidic sulphonic group (−SO3H), forming the dipolar zwitterion +H3N-C6H4-SO3-."
+    "explanation": "Its basic −NH2 and acidic −SO3H groups give the zwitterion +H3N-C6H4-SO3−."
   },
   {
     "id": "c12-chem-9-mcq-12",
@@ -147,7 +147,7 @@ export const c12Chem9Mcqs = [
       "D):   Nitroalkane (R-NO2)"
     ],
     "correctAnswer": "a",
-    "explanation": "AgCN is predominantly covalent; the carbon atom is bonded to silver, leaving only the unshared nitrogen lone pair available for nucleophilic attack to form isocyanides."
+    "explanation": "AgCN is covalent, so only the N lone pair is free to attack, giving isocyanide R-NC."
   },
   {
     "id": "c12-chem-9-mcq-13",
@@ -159,7 +159,7 @@ export const c12Chem9Mcqs = [
       "D):   Methane + Ammonia"
     ],
     "correctAnswer": "b",
-    "explanation": "Reduction of alkyl isocyanides (R-NC) adds four hydrogen atoms across the N=C bond to yield secondary amines containing a methyl group: CH3NC + 4 [H] -> (CH3)2NH."
+    "explanation": "Isocyanides reduce to 2° amines: CH3NC + 4[H] → CH3NHCH3 (dimethylamine)."
   },
   {
     "id": "c12-chem-9-mcq-14",
@@ -171,7 +171,7 @@ export const c12Chem9Mcqs = [
       "D):   Aniline undergoes rapid polymerization"
     ],
     "correctAnswer": "c",
-    "explanation": "Aniline acts as a Lewis base and donates its nitrogen lone pair to the Lewis acid catalyst anhydrous AlCl3, acquiring a formal positive charge on nitrogen that strongly deactivates the ring."
+    "explanation": "Basic aniline bonds to the Lewis acid AlCl3; the positive N then deactivates the ring."
   },
   {
     "id": "c12-chem-9-mcq-15",
@@ -183,7 +183,7 @@ export const c12Chem9Mcqs = [
       "D):   Bromobenzene"
     ],
     "correctAnswer": "a",
-    "explanation": "The amino group is extremely activating; in polar aqueous medium, aniline readily undergoes tribromination at positions 2, 4, and 6 to give a white precipitate of 2,4,6-tribromoaniline."
+    "explanation": "−NH2 strongly activates the ring, so bromine water gives white 2,4,6-tribromoaniline."
   },
   {
     "id": "c12-chem-9-mcq-16",
@@ -195,7 +195,7 @@ export const c12Chem9Mcqs = [
       "D):   N,N-Dimethylmethanamine (Trimethylamine)"
     ],
     "correctAnswer": "d",
-    "explanation": "Tertiary amines lack a hydrogen atom attached directly to the nitrogen atom and cannot react with benzenesulphonyl chloride."
+    "explanation": "3° amines have no H on nitrogen, so they do not react with benzenesulphonyl chloride."
   },
   {
     "id": "c12-chem-9-mcq-17",
@@ -207,7 +207,7 @@ export const c12Chem9Mcqs = [
       "D):   Hydrogen gas (H2)"
     ],
     "correctAnswer": "b",
-    "explanation": "Primary aliphatic amines form unstable alkyldiazonium salts that rapidly decompose at room temperature with the quantitative evolution of nitrogen gas (N2)."
+    "explanation": "1° aliphatic amines form unstable diazonium salts that break down giving N2 gas."
   },
   {
     "id": "c12-chem-9-mcq-18",
@@ -219,7 +219,7 @@ export const c12Chem9Mcqs = [
       "D):   C2H5NH2 > (C2H5)2NH > (C2H5)3N > NH3"
     ],
     "correctAnswer": "c",
-    "explanation": "For ethyl-substituted amines in water, the order is 2° > 3° > 1° > NH3: (C2H5)2NH > (C2H5)3N > C2H5NH2 > NH3."
+    "explanation": "For ethyl amines in water the order is 2° > 3° > 1° > NH3."
   },
   {
     "id": "c12-chem-9-mcq-19",
@@ -231,7 +231,7 @@ export const c12Chem9Mcqs = [
       "D):   N-Methylethanamine"
     ],
     "correctAnswer": "d",
-    "explanation": "The longer two-carbon chain is the parent alkane (ethanamine), and the methyl group on nitrogen is named as substituent: N-Methylethanamine."
+    "explanation": "The parent is the 2-carbon ethanamine, with methyl on N: N-methylethanamine."
   },
   {
     "id": "c12-chem-9-mcq-20",
@@ -243,7 +243,7 @@ export const c12Chem9Mcqs = [
       "D):   Ethanamide"
     ],
     "correctAnswer": "a",
-    "explanation": "Complete acidic hydrolysis of a nitrile cleaves the carbon-nitrogen triple bond to yield the corresponding carboxylic acid: CH3CN + 2 H2O + H+ -> CH3COOH + NH4+."
+    "explanation": "Acid hydrolysis of a nitrile gives the acid: CH3CN + 2H2O + H+ → CH3COOH + NH4+."
   },
   {
     "id": "c12-chem-9-mcq-21",
@@ -255,7 +255,7 @@ export const c12Chem9Mcqs = [
       "D):   Catalyst in the Sandmeyer reaction"
     ],
     "correctAnswer": "d",
-    "explanation": "Copper(I) chloride acts as the specific catalyst in the Sandmeyer reaction to replace the diazo group with a chlorine atom."
+    "explanation": "Cu2Cl2 is the catalyst that replaces −N2+ by Cl in the Sandmeyer reaction."
   },
   {
     "id": "c12-chem-9-mcq-22",
@@ -267,7 +267,7 @@ export const c12Chem9Mcqs = [
       "D):   Aniline (1° aromatic amine)"
     ],
     "correctAnswer": "b",
-    "explanation": "Secondary aliphatic and aromatic amines react with HNO2 to form yellow oily N-nitrosamines, which give the characteristic Liebermann nitroso test."
+    "explanation": "2° amines react with HNO2 to give yellow oily N-nitrosamines."
   },
   {
     "id": "c12-chem-9-mcq-23",
@@ -279,7 +279,7 @@ export const c12Chem9Mcqs = [
       "D):   4-Chloroaniline"
     ],
     "correctAnswer": "c",
-    "explanation": "The methyl group in 4-methylaniline (p-toluidine) is electron-donating (+I and hyperconjugation), which increases electron density on nitrogen and enhances basicity (pKb = 8.88 vs 9.38 for aniline)."
+    "explanation": "−CH3 donates electrons (+I, hyperconjugation) to N, so p-toluidine is the strongest base."
   },
   {
     "id": "c12-chem-9-mcq-24",
@@ -291,7 +291,7 @@ export const c12Chem9Mcqs = [
       "D):   Hexamethylenediamine (Hexane-1,6-diamine)"
     ],
     "correctAnswer": "d",
-    "explanation": "Hexamethylenediamine [H2N-(CH2)6-NH2] undergoes condensation polymerisation with adipic acid [HOOC-(CH2)4-COOH] to produce Nylon-6,6."
+    "explanation": "Hexamethylenediamine condenses with adipic acid to form nylon-6,6."
   },
   {
     "id": "c12-chem-9-mcq-25",
@@ -303,6 +303,6 @@ export const c12Chem9Mcqs = [
       "D):   Primary amines are planar"
     ],
     "correctAnswer": "a",
-    "explanation": "1° and 2° amines possess N-H bonds and form intermolecular hydrogen bonds with each other, whereas 3° amines have no hydrogen on nitrogen and cannot form intermolecular H-bonds."
+    "explanation": "1° and 2° amines have N-H bonds and form intermolecular H-bonds; 3° amines cannot."
   }
 ];

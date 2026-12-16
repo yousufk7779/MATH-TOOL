@@ -15,7 +15,7 @@ export const c12Chem6Mcqs = [
       "D):   Carbocation rearrangement"
     ],
     "correctAnswer": "a",
-    "explanation": "SN2 involves backside attack of the nucleophile on the carbon atom, resulting in 100% Walden inversion of configuration."
+    "explanation": "The nucleophile attacks from the back side, giving 100% Walden inversion."
   },
   {
     "id": "c12-chem-6-mcq-2",
@@ -27,7 +27,7 @@ export const c12Chem6Mcqs = [
       "D):   CH₃-Cl"
     ],
     "correctAnswer": "b",
-    "explanation": "(CH₃)₃C-Cl forms a highly stable tertiary carbocation stabilized by 9 α-hydrogens via hyperconjugation and +I effect."
+    "explanation": "(CH₃)₃C-Cl gives the most stable 3° carbocation (9 α-H hyperconjugation, +I effect)."
   },
   {
     "id": "c12-chem-6-mcq-3",
@@ -39,7 +39,7 @@ export const c12Chem6Mcqs = [
       "D):   Alcoholic KOH"
     ],
     "correctAnswer": "c",
-    "explanation": "Dry acetone dissolves NaI but precipitates NaCl and NaBr, driving the reaction forward according to Le Chatelier's principle."
+    "explanation": "Dry acetone dissolves NaI but not NaCl/NaBr, whose precipitation drives the reaction."
   },
   {
     "id": "c12-chem-6-mcq-4",
@@ -51,7 +51,7 @@ export const c12Chem6Mcqs = [
       "D):   Concentrated HCl + Anhydrous ZnCl₂"
     ],
     "correctAnswer": "d",
-    "explanation": "Lucas reagent is an equimolar mixture of concentrated HCl and anhydrous ZnCl₂ used to distinguish 1°, 2°, and 3° alcohols."
+    "explanation": "Lucas reagent is conc. HCl + anhydrous ZnCl₂, used to tell 1°, 2° and 3° alcohols apart."
   },
   {
     "id": "c12-chem-6-mcq-5",
@@ -63,7 +63,7 @@ export const c12Chem6Mcqs = [
       "D):   Butane"
     ],
     "correctAnswer": "a",
-    "explanation": "Saytzeff's rule states that the major product is the more highly substituted alkene (But-2-ene is disubstituted, but-1-ene is monosubstituted)."
+    "explanation": "By Saytzeff's rule the more substituted alkene, but-2-ene, is the major product."
   },
   {
     "id": "c12-chem-6-mcq-6",
@@ -75,7 +75,7 @@ export const c12Chem6Mcqs = [
       "D):   Larger atomic size of carbon"
     ],
     "correctAnswer": "b",
-    "explanation": "Delocalisation of halogen lone pairs with benzene π-system gives partial double bond character to C-Cl bond, making it stronger and harder to cleave."
+    "explanation": "Resonance gives the C-Cl bond partial double bond character, so it is hard to break."
   },
   {
     "id": "c12-chem-6-mcq-7",
@@ -87,7 +87,7 @@ export const c12Chem6Mcqs = [
       "D):   All positions equally"
     ],
     "correctAnswer": "c",
-    "explanation": "The +R resonance effect of halogen increases electron density preferentially at ortho and para positions of the benzene ring."
+    "explanation": "The +R effect of halogen raises electron density at the ortho and para positions."
   },
   {
     "id": "c12-chem-6-mcq-8",
@@ -99,7 +99,7 @@ export const c12Chem6Mcqs = [
       "D):   Wurtz-Fittig reaction"
     ],
     "correctAnswer": "d",
-    "explanation": "Reaction of an aryl halide and an alkyl halide with sodium in dry ether to form alkylbenzene is called the Wurtz-Fittig reaction."
+    "explanation": "Aryl halide + alkyl halide + Na in dry ether → alkylbenzene is the Wurtz-Fittig reaction."
   },
   {
     "id": "c12-chem-6-mcq-9",
@@ -123,7 +123,7 @@ export const c12Chem6Mcqs = [
       "D):   CH₃Cl > CH₃Br > CH₃F > CH₃I"
     ],
     "correctAnswer": "b",
-    "explanation": "CH₃Cl (1.860 D) > CH₃F (1.847 D) > CH₃Br (1.830 D) > CH₃I (1.636 D) because larger C-Cl bond length compensates for lower electronegativity."
+    "explanation": "CH₃Cl (1.860 D) > CH₃F (1.847 D) > CH₃Br (1.830 D) > CH₃I (1.636 D)."
   },
   {
     "id": "c12-chem-6-mcq-11",
@@ -135,7 +135,7 @@ export const c12Chem6Mcqs = [
       "D):   Chlorobenzene"
     ],
     "correctAnswer": "c",
-    "explanation": "p-Dichlorobenzene is symmetrical and packs closely into the crystal lattice, giving it a much higher melting point."
+    "explanation": "p-Dichlorobenzene is symmetrical and packs closely in the crystal, so it melts highest."
   },
   {
     "id": "c12-chem-6-mcq-12",
@@ -147,7 +147,7 @@ export const c12Chem6Mcqs = [
       "D):   Non-superimposable mirror image (Asymmetric carbon)"
     ],
     "correctAnswer": "d",
-    "explanation": "Chirality is defined as the property of non-superimposability of a molecule on its mirror image."
+    "explanation": "A chiral molecule is not superimposable on its mirror image."
   },
   {
     "id": "c12-chem-6-mcq-13",
@@ -159,7 +159,7 @@ export const c12Chem6Mcqs = [
       "D):   Its yellow crystalline color"
     ],
     "correctAnswer": "a",
-    "explanation": "Antiseptic action is due to the gradual release of free iodine when iodoform comes into contact with tissues."
+    "explanation": "Its antiseptic action comes from free iodine slowly released on contact with tissues."
   },
   {
     "id": "c12-chem-6-mcq-14",
@@ -171,7 +171,7 @@ export const c12Chem6Mcqs = [
       "D):   (CH₃)₂CH-Br"
     ],
     "correctAnswer": "b",
-    "explanation": "Methyl bromide has the least steric hindrance around the carbon atom, allowing the fastest SN2 backside attack."
+    "explanation": "CH₃-Br has the least steric hindrance, so backside SN2 attack is fastest."
   },
   {
     "id": "c12-chem-6-mcq-15",
@@ -183,7 +183,7 @@ export const c12Chem6Mcqs = [
       "D):   Dry Ether"
     ],
     "correctAnswer": "c",
-    "explanation": "Chloral (CCl₃CHO) reacts with 2 molecules of chlorobenzene in presence of conc. H₂SO₄ to form DDT."
+    "explanation": "Chloral reacts with 2 chlorobenzene molecules in conc. H₂SO₄ to form DDT."
   },
   {
     "id": "c12-chem-6-mcq-16",
@@ -207,7 +207,7 @@ export const c12Chem6Mcqs = [
       "D):   2° > 3° > 1° > Methyl"
     ],
     "correctAnswer": "a",
-    "explanation": "Tertiary (3°) > Secondary (2°) > Primary (1°) > Methyl due to hyperconjugation (9 α-H in 3°) and +I inductive stabilization."
+    "explanation": "3° > 2° > 1° > methyl, due to more hyperconjugation and +I effect of alkyl groups."
   },
   {
     "id": "c12-chem-6-mcq-18",
@@ -231,7 +231,7 @@ export const c12Chem6Mcqs = [
       "D):   Number of bonds"
     ],
     "correctAnswer": "c",
-    "explanation": "CIP priority rules strictly rank substituents by decreasing atomic number (Z) of the atom directly attached to the chiral center."
+    "explanation": "CIP ranks groups by atomic number of the atom directly bonded to the chiral carbon."
   },
   {
     "id": "c12-chem-6-mcq-20",
@@ -243,7 +243,7 @@ export const c12Chem6Mcqs = [
       "D):   CH₂=CH-CH₂-Br"
     ],
     "correctAnswer": "d",
-    "explanation": "CH₂=CH-CH₂-Br (3-bromoprop-1-ene) has halogen bonded to an sp³ carbon adjacent to a C=C double bond, making it allylic."
+    "explanation": "In CH₂=CH-CH₂-Br, Br is on the sp³ carbon next to C=C, so it is allylic."
   },
   {
     "id": "c12-chem-6-mcq-21",
@@ -255,7 +255,7 @@ export const c12Chem6Mcqs = [
       "D):   Cyanide is a bulky nucleophile"
     ],
     "correctAnswer": "a",
-    "explanation": "In ionic KCN, attack occurs through carbon because C-C bond formation provides higher thermodynamic stability than C-N bond."
+    "explanation": "KCN is ionic and attack is through C, as the C-C bond is more stable than C-N."
   },
   {
     "id": "c12-chem-6-mcq-22",
@@ -267,7 +267,7 @@ export const c12Chem6Mcqs = [
       "D):   2-Methylpropane"
     ],
     "correctAnswer": "b",
-    "explanation": "Butan-2-ol has a chiral carbon attached to 4 different groups (−H, −OH, −CH₃, −C₂H₅), making it optically active."
+    "explanation": "Butan-2-ol has a chiral carbon with 4 different groups (H, OH, CH₃, C₂H₅)."
   },
   {
     "id": "c12-chem-6-mcq-23",
@@ -279,7 +279,7 @@ export const c12Chem6Mcqs = [
       "D):   Sandmeyer reaction"
     ],
     "correctAnswer": "c",
-    "explanation": "Heating alkyl chloride/bromide with metallic fluorides (AgF, Hg₂F₂, CoF₃, SbF₃) to form alkyl fluorides is the Swarts reaction."
+    "explanation": "Heating R-Cl/R-Br with metal fluorides like AgF to get R-F is the Swarts reaction."
   },
   {
     "id": "c12-chem-6-mcq-24",
@@ -291,7 +291,7 @@ export const c12Chem6Mcqs = [
       "D):   Converts toxic phosgene to harmless diethyl carbonate"
     ],
     "correctAnswer": "d",
-    "explanation": "Ethanol reacts with any formed phosgene gas to yield harmless, non-toxic diethyl carbonate: COCl₂ + 2C₂H₅OH → (C₂H₅O)₂CO + 2HCl."
+    "explanation": "Ethanol converts any toxic phosgene (COCl₂) into harmless diethyl carbonate."
   },
   {
     "id": "c12-chem-6-mcq-25",
@@ -303,6 +303,6 @@ export const c12Chem6Mcqs = [
       "D):   Tautomer"
     ],
     "correctAnswer": "b",
-    "explanation": "An equimolar 50:50 mixture of (+) and (-) enantiomers is called a racemic mixture and is optically inactive due to external compensation."
+    "explanation": "A 50:50 mix of (+) and (−) enantiomers is a racemic mixture, optically inactive."
   }
 ];

@@ -15,7 +15,7 @@ export const c12Chem4Mcqs = [
       "D):   Iron (Fe)"
     ],
     "correctAnswer": "a",
-    "explanation": "Zinc has completely filled 3d¹⁰ orbitals in its ground state as well as in its +2 oxidation state (Zn²⁺), hence it is not a typical transition metal."
+    "explanation": "Zn and Zn²⁺ both have full 3d¹⁰ orbitals, so zinc is not a typical transition element."
   },
   {
     "id": "c12-chem-4-mcq-2",
@@ -27,7 +27,7 @@ export const c12Chem4Mcqs = [
       "D):   [Ar] 3d³ 4s² 4p¹"
     ],
     "correctAnswer": "b",
-    "explanation": "Chromium has configuration [Ar] 3d⁵ 4s¹ due to the extra stability of the half-filled 3d⁵ subshell."
+    "explanation": "Cr is [Ar] 3d⁵ 4s¹ because a half-filled 3d⁵ subshell is extra stable."
   },
   {
     "id": "c12-chem-4-mcq-3",
@@ -39,7 +39,7 @@ export const c12Chem4Mcqs = [
       "D):   +5 by Vanadium"
     ],
     "correctAnswer": "c",
-    "explanation": "Manganese exhibits +7 oxidation state in KMnO₄ by utilizing all five 3d and two 4s valence electrons."
+    "explanation": "Mn shows +7 in KMnO₄ by using all five 3d and two 4s electrons."
   },
   {
     "id": "c12-chem-4-mcq-4",
@@ -63,7 +63,7 @@ export const c12Chem4Mcqs = [
       "D):   Fe²⁺"
     ],
     "correctAnswer": "a",
-    "explanation": "Sc³⁺ has 3d⁰ configuration (no d-electrons), so d-d electron transitions are impossible, making it colorless."
+    "explanation": "Sc³⁺ is 3d⁰, so no d-d transition is possible and it is colorless."
   },
   {
     "id": "c12-chem-4-mcq-6",
@@ -75,7 +75,7 @@ export const c12Chem4Mcqs = [
       "D):   Small nuclear charge"
     ],
     "correctAnswer": "b",
-    "explanation": "Transition metals act as catalysts because they can adopt variable oxidation states (forming intermediates) and possess vacant d-orbitals for reactant adsorption."
+    "explanation": "Variable oxidation states form intermediates, and vacant d-orbitals adsorb reactants."
   },
   {
     "id": "c12-chem-4-mcq-7",
@@ -111,7 +111,7 @@ export const c12Chem4Mcqs = [
       "D):   6 moles"
     ],
     "correctAnswer": "a",
-    "explanation": "MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. 1 mole of permanganate oxidizes exactly 5 moles of ferrous ions."
+    "explanation": "MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O, so 1 mol MnO₄⁻ oxidises 5 mol Fe²⁺."
   },
   {
     "id": "c12-chem-4-mcq-10",
@@ -135,7 +135,7 @@ export const c12Chem4Mcqs = [
       "D):   Increase in principal quantum number"
     ],
     "correctAnswer": "c",
-    "explanation": "4f electrons have highly diffused shapes and exert poor shielding, causing effective nuclear charge to pull outer electrons inward."
+    "explanation": "4f electrons shield poorly, so the rising nuclear charge pulls outer electrons inward."
   },
   {
     "id": "c12-chem-4-mcq-12",
@@ -147,7 +147,7 @@ export const c12Chem4Mcqs = [
       "D):   Zr and Hf"
     ],
     "correctAnswer": "d",
-    "explanation": "Zr (160 pm) and Hf (159 pm) have virtually identical atomic and ionic radii because Lanthanoid Contraction cancels the normal size increase down the group."
+    "explanation": "Lanthanoid contraction cancels the size increase, so Zr (160 pm) ≈ Hf (159 pm)."
   },
   {
     "id": "c12-chem-4-mcq-13",
@@ -159,7 +159,7 @@ export const c12Chem4Mcqs = [
       "D):   Gd(OH)₃"
     ],
     "correctAnswer": "a",
-    "explanation": "La³⁺ has the largest ionic radius, giving La-OH the greatest ionic character. Hence La(OH)₃ is the most basic hydroxide."
+    "explanation": "La³⁺ is the largest ion, so La-OH is most ionic and La(OH)₃ is the most basic."
   },
   {
     "id": "c12-chem-4-mcq-14",
@@ -171,7 +171,7 @@ export const c12Chem4Mcqs = [
       "D):   It is a radioactive element"
     ],
     "correctAnswer": "b",
-    "explanation": "Ce⁴⁺ loses all 4 valence electrons to achieve the extraordinarily stable noble gas configuration of Xenon ([Xe] 4f⁰)."
+    "explanation": "Ce⁴⁺ loses all 4 valence electrons to reach the stable noble gas state [Xe] 4f⁰."
   },
   {
     "id": "c12-chem-4-mcq-15",
@@ -183,7 +183,7 @@ export const c12Chem4Mcqs = [
       "D):   Aluminum and Magnesium"
     ],
     "correctAnswer": "c",
-    "explanation": "Mischmetal contains ~95% lanthanoids (mostly Cerium ~50% and Lanthanum ~25%) and ~5% Iron, used in flint lighters."
+    "explanation": "Mischmetal is about 95% lanthanoids (mainly Ce and La) and 5% iron; used in flints."
   },
   {
     "id": "c12-chem-4-mcq-16",
@@ -195,7 +195,7 @@ export const c12Chem4Mcqs = [
       "D):   The energy gap between 5f, 6d, and 7s orbitals is very small"
     ],
     "correctAnswer": "d",
-    "explanation": "The energy difference between 5f, 6d, and 7s subshells is very narrow, allowing participation of electrons from all three orbitals in bonding."
+    "explanation": "5f, 6d and 7s are close in energy, so electrons from all three can take part in bonding."
   },
   {
     "id": "c12-chem-4-mcq-17",
@@ -243,7 +243,7 @@ export const c12Chem4Mcqs = [
       "D):   Copper (Cu)"
     ],
     "correctAnswer": "d",
-    "explanation": "Density increases across the 3d series from Sc (3.0 g cm⁻³) to Cu (8.9 g cm⁻³) due to increase in atomic mass and decrease in atomic volume."
+    "explanation": "Density rises across the 3d series from Sc (3.0) to Cu (8.9 g cm⁻³), so Cu is highest."
   },
   {
     "id": "c12-chem-4-mcq-21",
@@ -255,7 +255,7 @@ export const c12Chem4Mcqs = [
       "D):   Cu⁺ forms insoluble salts"
     ],
     "correctAnswer": "a",
-    "explanation": "In aqueous solution, 2Cu⁺(aq) → Cu²⁺(aq) + Cu(s) because the high negative hydration energy of Cu²⁺ more than compensates for the second ionization energy."
+    "explanation": "Cu²⁺ has a much higher hydration enthalpy, which outweighs IE₂, so 2Cu⁺ → Cu²⁺ + Cu."
   },
   {
     "id": "c12-chem-4-mcq-22",
@@ -267,7 +267,7 @@ export const c12Chem4Mcqs = [
       "D):   Unpaired electrons in Mn⁷⁺"
     ],
     "correctAnswer": "b",
-    "explanation": "In MnO₄⁻, Mn is in +7 state (d⁰). The intense purple color arises from charge-transfer from oxygen 2p orbitals to empty manganese 3d orbitals."
+    "explanation": "Mn(+7) is d⁰, so no d-d transition; the colour is charge transfer from O to Mn."
   },
   {
     "id": "c12-chem-4-mcq-23",
@@ -291,7 +291,7 @@ export const c12Chem4Mcqs = [
       "D):   High melting points, extreme hardness, and retained metallic conductivity"
     ],
     "correctAnswer": "d",
-    "explanation": "Trapping small non-metal atoms (H, C, N) in metal voids imparts very high hardness, high melting points, and chemical inertness while retaining metallic conductivity."
+    "explanation": "Small H, C, N atoms in metal voids make them very hard and high-melting, still conducting."
   },
   {
     "id": "c12-chem-4-mcq-25",
@@ -303,6 +303,6 @@ export const c12Chem4Mcqs = [
       "D):   M/5"
     ],
     "correctAnswer": "b",
-    "explanation": "In acidic medium, Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O. 6 electrons are accepted per mole, so Equivalent Weight = M/6 = 294.18/6 = 49.03."
+    "explanation": "Cr₂O₇²⁻ gains 6e⁻ to form 2Cr³⁺, so equivalent weight = M/6 = 294.18/6 = 49.03."
   }
 ];

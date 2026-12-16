@@ -15,7 +15,7 @@ export const c12Chem3Mcqs = [
       "D):   mol s⁻¹"
     ],
     "correctAnswer": "a",
-    "explanation": "Rate of reaction is change in molar concentration per unit time: mol L⁻¹ s⁻¹ (or atm s⁻¹ for gases)."
+    "explanation": "Rate = change in molar concentration per unit time, so its unit is mol L⁻¹ s⁻¹."
   },
   {
     "id": "c12-chem-3-mcq-2",
@@ -51,7 +51,7 @@ export const c12Chem3Mcqs = [
       "D):   t½ ∝ [R]₀"
     ],
     "correctAnswer": "d",
-    "explanation": "For zero order reactions, t½ = [R]₀ / (2k), which is directly proportional to initial concentration [R]₀."
+    "explanation": "For zero order, t½ = [R]₀/2k, so t½ is directly proportional to [R]₀."
   },
   {
     "id": "c12-chem-3-mcq-5",
@@ -75,7 +75,7 @@ export const c12Chem3Mcqs = [
       "D):   It is the number of colliding molecules in an elementary step"
     ],
     "correctAnswer": "b",
-    "explanation": "Molecularity can never be zero, fractional, or negative; it is strictly a whole positive integer (1, 2, or 3)."
+    "explanation": "Molecularity is always a whole number (1, 2 or 3); it is never zero or fractional."
   },
   {
     "id": "c12-chem-3-mcq-7",
@@ -87,7 +87,7 @@ export const c12Chem3Mcqs = [
       "D):   Third order reaction"
     ],
     "correctAnswer": "c",
-    "explanation": "Because water is present in vast excess, its concentration remains effectively constant, making the reaction pseudo first order."
+    "explanation": "Water is in large excess, so its concentration stays constant: pseudo first order."
   },
   {
     "id": "c12-chem-3-mcq-8",
@@ -111,7 +111,7 @@ export const c12Chem3Mcqs = [
       "D):   100 times"
     ],
     "correctAnswer": "a",
-    "explanation": "The temperature coefficient (μ = k(T+10)/k(T)) for most chemical reactions lies between 2 and 3."
+    "explanation": "The temperature coefficient k(T+10)/k(T) is about 2 to 3 for most reactions."
   },
   {
     "id": "c12-chem-3-mcq-10",
@@ -123,7 +123,7 @@ export const c12Chem3Mcqs = [
       "D):   Altering Gibbs free energy (ΔG)"
     ],
     "correctAnswer": "b",
-    "explanation": "A catalyst provides an alternative reaction pathway with a lower activation energy, allowing more molecules to cross the energy barrier."
+    "explanation": "A catalyst gives a new pathway with lower Ea, so more molecules cross the barrier."
   },
   {
     "id": "c12-chem-3-mcq-11",
@@ -147,7 +147,7 @@ export const c12Chem3Mcqs = [
       "D):   Steric/Probability factor (orientation requirement)"
     ],
     "correctAnswer": "d",
-    "explanation": "P is the steric or probability factor that accounts for the proper spatial geometric orientation of colliding molecules."
+    "explanation": "P is the steric factor: colliding molecules must have the proper orientation."
   },
   {
     "id": "c12-chem-3-mcq-13",
@@ -159,7 +159,7 @@ export const c12Chem3Mcqs = [
       "D):   3"
     ],
     "correctAnswer": "a",
-    "explanation": "Rate ∝ [Cl₂]¹ (order w.r.t Cl₂ = 1). When both doubled, Rate = 2ˣ · 2¹ = 8 ⇒ 2ˣ = 4 ⇒ x = 2. Order w.r.t NO is 2."
+    "explanation": "Order in Cl₂ = 1; 2ˣ × 2 = 8 gives 2ˣ = 4, so the order in NO is x = 2."
   },
   {
     "id": "c12-chem-3-mcq-14",
@@ -171,7 +171,7 @@ export const c12Chem3Mcqs = [
       "D):   Curved exponential line"
     ],
     "correctAnswer": "b",
-    "explanation": "From [R] = − k t + [R]₀, the graph is a straight line with slope = − k and y-intercept = [R]₀."
+    "explanation": "[R] = −kt + [R]₀ is a straight line with slope −k and intercept [R]₀."
   },
   {
     "id": "c12-chem-3-mcq-15",
@@ -183,7 +183,7 @@ export const c12Chem3Mcqs = [
       "D):   Measuring osmotic pressure"
     ],
     "correctAnswer": "c",
-    "explanation": "By measuring rate constants k₁ and k₂ at temperatures T₁ and T₂, Ea is calculated using log(k₂/k₁) = [Ea/(2.303 R)] · [(T₂-T₁)/(T₁T₂)]."
+    "explanation": "log(k₂/k₁) = [Ea/(2.303 R)] · [(T₂ − T₁)/(T₁T₂)] gives Ea from k at two temperatures."
   },
   {
     "id": "c12-chem-3-mcq-16",
@@ -207,7 +207,7 @@ export const c12Chem3Mcqs = [
       "D):   Enthalpy of reaction (ΔH)"
     ],
     "correctAnswer": "a",
-    "explanation": "Threshold Energy is the total energy required for effective collision: Eth = E(reactants) + Ea."
+    "explanation": "Threshold energy = energy of reactants + activation energy (Eth = E(reactants) + Ea)."
   },
   {
     "id": "c12-chem-3-mcq-18",
@@ -219,7 +219,7 @@ export const c12Chem3Mcqs = [
       "D):   Fractional order"
     ],
     "correctAnswer": "b",
-    "explanation": "Radioactive nuclear disintegrations are first order exponential decay processes: N = N₀ exp(−λt)."
+    "explanation": "Radioactive decay is a first order process: N = N₀ exp(−λt)."
   },
   {
     "id": "c12-chem-3-mcq-19",
@@ -231,7 +231,7 @@ export const c12Chem3Mcqs = [
       "D):   The step with lowest activation energy"
     ],
     "correctAnswer": "c",
-    "explanation": "The slowest step in a multi-step reaction mechanism acts as the rate-determining step and controls overall rate."
+    "explanation": "The slowest step of a mechanism controls the overall rate, so it is the RDS."
   },
   {
     "id": "c12-chem-3-mcq-20",
@@ -243,7 +243,7 @@ export const c12Chem3Mcqs = [
       "D):   t(99%) = 2 × t(90%)"
     ],
     "correctAnswer": "d",
-    "explanation": "t(99%) = (2.303/k) log(100/1) = 2(2.303/k) = 2 × t(90%) (since t(90%) = (2.303/k) log(100/10) = 2.303/k)."
+    "explanation": "t(99%) = (2.303/k) log 100 = 2 × (2.303/k) = 2 × t(90%)."
   },
   {
     "id": "c12-chem-3-mcq-21",
@@ -267,7 +267,7 @@ export const c12Chem3Mcqs = [
       "D):   ln(Ea/RT)"
     ],
     "correctAnswer": "b",
-    "explanation": "According to the Boltzmann distribution, the fraction of molecules with energy ≥ Ea is exp(−Ea/RT)."
+    "explanation": "By the Boltzmann distribution, the fraction with energy ≥ Ea is exp(−Ea/RT)."
   },
   {
     "id": "c12-chem-3-mcq-23",
@@ -279,7 +279,7 @@ export const c12Chem3Mcqs = [
       "D):   Becomes zero"
     ],
     "correctAnswer": "c",
-    "explanation": "A catalyst affects only the activation energy of forward and backward reactions equally; ΔH (= Eaf − Eab) remains strictly unchanged."
+    "explanation": "A catalyst lowers Ea of both directions equally, so ΔH = Eaf − Eab is unchanged."
   },
   {
     "id": "c12-chem-3-mcq-24",
@@ -291,7 +291,7 @@ export const c12Chem3Mcqs = [
       "D):   Metal catalyst surface becomes completely saturated with NH₃ molecules"
     ],
     "correctAnswer": "d",
-    "explanation": "At high pressure, all active sites on the Pt surface are occupied (saturated), making reaction rate independent of further increase in NH₃ pressure."
+    "explanation": "At high pressure the Pt surface is fully covered, so rate no longer depends on p(NH₃)."
   },
   {
     "id": "c12-chem-3-mcq-25",
@@ -303,6 +303,6 @@ export const c12Chem3Mcqs = [
       "D):   k = (2.303/t) log [ pt/p₀ ]"
     ],
     "correctAnswer": "b",
-    "explanation": "At time t, p(A) = p₀ − x. Total pressure pt = (p₀ − x) + x + x = p₀ + x ⇒ x = pt − p₀. Hence p(A) = p₀ − (pt − p₀) = 2p₀ − pt. Therefore k = (2.303/t) log [p₀ / (2p₀ − pt)]."
+    "explanation": "pt = p₀ + x, so p(A) = p₀ − x = 2p₀ − pt; hence k = (2.303/t) log [p₀/(2p₀ − pt)]."
   }
 ];
