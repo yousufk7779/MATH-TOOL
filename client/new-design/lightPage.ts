@@ -70,14 +70,15 @@ export const LIGHT_PAGE_JS = String.raw`
   function greyish(c) { var x = hsl(c); return x.s < 0.18 && x.l > 0.5; }
   function darkish(c) { return lum(c) < 0.06; }
   /** the same hue, darker, until it reads on white */
-  function readable(c) {
-    // measured on the screen's light grey (#F5F6FA), a little darker than white
-    if (contrast(lum(c), PAGE) >= 4.5) return null;
+  function readable(c, bgL) {
+    // measured on what is really behind the text (the screen's light grey, or a tinted box on it)
+    var base = bgL === undefined ? PAGE : bgL;
+    if (contrast(lum(c), base) >= 4.5) return null;
     var x = hsl(c), l = x.l, s = Math.min(1, x.s * 1.05), out = c;
     for (var i = 0; i < 60 && l > 0.05; i++) {
       l -= 0.02;
       out = rgbOf(x.h, s, l);
-      if (contrast(lum(out), PAGE) >= 4.6) break;
+      if (contrast(lum(out), base) >= 4.6) break;
     }
     out.a = c.a;
     return out;
@@ -123,27 +124,49 @@ export const LIGHT_PAGE_JS = String.raw`
     });
   }
   // the colour behind an element (after step 1), or null for the light page
+  // what is really behind an element: the page grey with every background above it laid on top
   function behind(el) {
+    var chain = [];
     for (var e = el; e && e !== document.documentElement; e = e.parentElement) {
-      var c = parse(getComputedStyle(e).backgroundColor);
-      if (c && c.a > 0.5) return c;
-      var im = getComputedStyle(e).backgroundImage;
+      var cs = getComputedStyle(e);
+      var im = cs.backgroundImage;
       if (im && im.indexOf("gradient") >= 0) {
         var g = (im.match(/rgba?\([^)]+\)/g) || []).map(parse).filter(Boolean);
-        if (g.length && g.some(function (x) { return x.a > 0.5; })) return g[0];
+        if (g.length && g.some(function (x) { return x.a > 0.5; })) { chain.push(g[0]); break; }
       }
+      var c = parse(cs.backgroundColor);
+      if (c && c.a > 0) { chain.push(c); if (c.a >= 0.99) break; }
     }
-    return null;
+    var col = { r: 245, g: 246, b: 250, a: 1 };
+    for (var i = chain.length - 1; i >= 0; i--) {
+      var t = chain[i];
+      col = { r: t.r * t.a + col.r * (1 - t.a), g: t.g * t.a + col.g * (1 - t.a), b: t.b * t.a + col.b * (1 - t.a), a: 1 };
+    }
+    return col;
   }
   // 2) text colour
   function text(el) {
     var c = parse(getComputedStyle(el).color);
     if (!c || c.a === 0) return;
-    var bg = behind(el);
-    if (bg && lum(bg) < 0.6) return; // a badge, button or dark figure box: keep its own colours
+    var bg = behind(el), bl = lum(bg);
+    if (bl < 0.6) return; // a badge, button or dark figure box: keep its own colours
     if (whiteish(c)) set(el, "color", INK);
     else if (greyish(c)) set(el, "color", INK2);
-    else { var r = readable(c); if (r) set(el, "color", css(r)); }
+    else { var r = readable(c, bl); if (r) set(el, "color", css(r)); }
+  }
+  // the filled shape drawn under a figure label (the last one before it that covers its middle)
+  function underFill(shapes, textEl) {
+    var r = textEl.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2, hit = null;
+    for (var i = 0; i < shapes.length; i++) {
+      var sh = shapes[i];
+      if (sh === textEl) break;
+      if (!(sh.compareDocumentPosition(textEl) & 4)) continue; // only shapes drawn before the label
+      var f = parse(getComputedStyle(sh).fill);
+      if (!f || f.a < 0.5 || getComputedStyle(sh).fill === "none") continue;
+      var b = sh.getBoundingClientRect();
+      if (cx >= b.left && cx <= b.right && cy >= b.top && cy <= b.bottom) hit = f;
+    }
+    return hit;
   }
   // 3) figures: near-white strokes and fills only, never coloured ones
   function figure(svg) {
@@ -159,11 +182,32 @@ export const LIGHT_PAGE_JS = String.raw`
       if (r.width * r.height >= area * 0.6) return; // drawn on its own dark background: leave as is
     }
     var all = svg.querySelectorAll("*");
+    var filled = svg.querySelectorAll("rect, path, circle, ellipse, polygon");
     for (var j = 0; j < all.length; j++) {
-      var cs = getComputedStyle(all[j]);
+      var el = all[j], tag = el.tagName.toLowerCase();
+      var cs = getComputedStyle(el);
       var fill = parse(cs.fill), stroke = parse(cs.stroke);
-      if (fill && fill.a > 0 && whiteish(fill)) set(all[j], "fill", INK);
-      if (stroke && stroke.a > 0 && whiteish(stroke) && cs.stroke !== "none") set(all[j], "stroke", INK);
+      var hasStroke = cs.stroke !== "none" && stroke && stroke.a > 0 && parseFloat(cs.strokeWidth) > 0;
+      // white lines -> ink
+      if (hasStroke && whiteish(stroke)) { set(el, "stroke", INK); }
+      if (fill && fill.a > 0 && whiteish(fill) && cs.fill !== "none") {
+        if (tag === "text" || tag === "tspan" || tag === "textpath") {
+          // white words -> ink, unless they sit on a dark or strong coloured box
+          var u0 = underFill(filled, el);
+          if (!u0 || lum(u0) >= 0.4) set(el, "fill", INK);
+        }
+        // a white shape keeps its fill (it may be a label box with dark words on it); a thin ink
+        // outline keeps it visible on the white page
+        else if (!hasStroke || whiteish(stroke)) { set(el, "stroke", INK); set(el, "stroke-width", "1"); }
+      }
+      // a pale coloured or grey label: the same hue, darker, until it reads (shapes are never changed)
+      else if ((tag === "text" || tag === "tspan" || tag === "textpath") && fill && fill.a > 0 && cs.fill !== "none") {
+        var u1 = underFill(filled, el), base = u1 ? lum(u1) : PAGE;
+        if (base >= 0.4) {
+          if (greyish(fill)) { if (contrast(lum(fill), base) < 4.5) set(el, "fill", INK2); }
+          else { var rd = readable(fill, base); if (rd) set(el, "fill", css(rd)); }
+        }
+      }
     }
     var sc = parse(getComputedStyle(svg).color);
     if (sc && whiteish(sc)) set(svg, "color", INK);
