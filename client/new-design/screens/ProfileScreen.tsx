@@ -18,13 +18,21 @@ import { useStore, profileStore, updateProfile } from "@/new-design/prefs";
 import { showToast } from "@/new-design/toast";
 import { pickPhoto, removePhoto } from "@/new-design/photo";
 import { Frame } from "@/new-design/Frame";
-import { Avatar, PinkButton, Pressy, T, usePalette } from "@/new-design/ui";
+import {
+  Avatar,
+  PinkButton,
+  Popup,
+  Pressy,
+  T,
+  usePalette,
+} from "@/new-design/ui";
 import { useContentWidth } from "@/new-design/screens/TileScreen";
 
 export default function ProfileScreen() {
   const p = usePalette();
   const profile = useStore(profileStore);
   const width = useContentWidth();
+  const [askRemove, setAskRemove] = useState(false);
 
   return (
     <Frame themed label="My Profile">
@@ -45,7 +53,11 @@ export default function ProfileScreen() {
             </View>
           </Pressy>
           {profile.photo ? (
-            <Pressy onPress={removePhoto} hitSlop={8} style={styles.remove}>
+            <Pressy
+              onPress={() => setAskRemove(true)}
+              hitSlop={8}
+              style={styles.remove}
+            >
               <T size={12.5} weight="semi" color={p.text3}>
                 Remove photo
               </T>
@@ -71,6 +83,33 @@ export default function ProfileScreen() {
           </View>
         </View>
       </ScrollView>
+      {/* Remove photo: asks first; deletes the saved photo file, the name stays */}
+      <Popup
+        visible={askRemove}
+        onClose={() => setAskRemove(false)}
+        title="Remove your photo?"
+      >
+        <View style={styles.askRow}>
+          <Pressy
+            onPress={() => setAskRemove(false)}
+            style={[styles.cancel, { borderColor: p.line }]}
+            accessibilityLabel="Cancel"
+          >
+            <T weight="bold" size={15} color={p.text2}>
+              Cancel
+            </T>
+          </Pressy>
+          <PinkButton
+            label="Remove"
+            icon="trash-2"
+            onPress={() => {
+              setAskRemove(false);
+              removePhoto();
+            }}
+            style={{ flex: 1 }}
+          />
+        </View>
+      </Popup>
     </Frame>
   );
 }
@@ -141,6 +180,15 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     borderWidth: 3,
     backgroundColor: PINK,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  askRow: { flexDirection: "row", gap: 10 },
+  cancel: {
+    flex: 1,
+    height: 52,
+    borderRadius: 26,
+    borderWidth: 1.5,
     alignItems: "center",
     justifyContent: "center",
   },
