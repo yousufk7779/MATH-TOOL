@@ -207,6 +207,54 @@ export const c7EngR3: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>‘Shrink’ means to become smaller.</div>"
+    },
+    {
+      "id": "c7-eng-r3-mcq-17",
+      "question": "<div style='text-align: justify;'>Long ago, what kind of nose did the elephant have?</div>",
+      "options": [
+        "A):   A bulgy nose",
+        "B):   A long trunk",
+        "C):   A sharp beak",
+        "D):   A flat snout"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Long ago the elephant had no trunk, only a bulgy nose.</div>"
+    },
+    {
+      "id": "c7-eng-r3-mcq-18",
+      "question": "<div style='text-align: justify;'>How did Golu help the python on the way?</div>",
+      "options": [
+        "A):   He gave him melons",
+        "B):   He helped him coil round the branch again",
+        "C):   He took him to the river",
+        "D):   He killed a fly for him"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Golu politely helped the python to coil round the branch again.</div>"
+    },
+    {
+      "id": "c7-eng-r3-mcq-19",
+      "question": "<div style='text-align: justify;'>What does the word ‘coil’ mean?</div>",
+      "options": [
+        "A):   to cut into pieces",
+        "B):   to swim fast",
+        "C):   to wind round something",
+        "D):   to bite hard"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>To coil is to wind round something.</div>"
+    },
+    {
+      "id": "c7-eng-r3-mcq-20",
+      "question": "<div style='text-align: justify;'>What did Golu slap on his head to keep cool?</div>",
+      "options": [
+        "A):   Water",
+        "B):   A banana leaf",
+        "C):   Grass",
+        "D):   Mud"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He slapped mud on his head to keep cool.</div>"
     }
   ],
   "summary": [],

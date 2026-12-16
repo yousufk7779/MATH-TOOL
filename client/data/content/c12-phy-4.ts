@@ -10,11 +10,11 @@ export const c12Phy4Mcqs = [
     "question": "The SI unit of magnetic flux is:",
     "options": [
       "A):   Tesla (T)",
-      "B):   Weber (Wb)",
+      "B):   Ampere-meter (A m)",
       "C):   Henry (H)",
-      "D):   Ampere-meter (A m)"
+      "D):   Weber (Wb)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Magnetic flux is measured in Weber (Wb) in the SI system, where 1 Wb = 1 Tesla × 1 meter²."
   },
   {
@@ -23,11 +23,11 @@ export const c12Phy4Mcqs = [
     "options": [
       "A):   Charge",
       "B):   Momentum",
-      "C):   Energy",
-      "D):   Magnetic flux"
+      "C):   Magnetic flux",
+      "D):   Energy"
     ],
-    "correctAnswer": "c",
-    "explanation": "Lenz's law enforces the Law of Conservation of Energy: mechanical work done in moving a magnet is converted into electrical energy."
+    "correctAnswer": "d",
+    "explanation": "Lenz's law obeys energy conservation: work done on the magnet becomes electrical energy."
   },
   {
     "id": "c12-phy-4-mcq-3",
@@ -45,13 +45,13 @@ export const c12Phy4Mcqs = [
     "id": "c12-phy-4-mcq-4",
     "question": "If a bar magnet is dropped vertically through a long hollow copper tube, its acceleration will:",
     "options": [
-      "A):   Remain equal to g",
+      "A):   Be less than g and eventually become zero (terminal speed)",
       "B):   Be greater than g",
-      "C):   Be less than g and eventually become zero (terminal speed)",
+      "C):   Remain equal to g",
       "D):   Continuously increase without bound"
     ],
-    "correctAnswer": "c",
-    "explanation": "Eddy currents induced in the copper pipe exert an upward braking force opposing gravity (Lenz's law), making acceleration a < g until terminal velocity is reached."
+    "correctAnswer": "a",
+    "explanation": "Eddy currents in copper oppose the fall (Lenz's law), so a < g until terminal speed."
   },
   {
     "id": "c12-phy-4-mcq-5",
@@ -59,23 +59,23 @@ export const c12Phy4Mcqs = [
     "options": [
       "A):   220 V",
       "B):   155 V",
-      "C):   311 V",
-      "D):   440 V"
+      "C):   440 V",
+      "D):   311 V"
     ],
-    "correctAnswer": "c",
+    "correctAnswer": "d",
     "explanation": "Peak voltage V₀ = √2 × Vᵣₘₛ = 1.414 × 220 V ≈ 311.1 Volts."
   },
   {
     "id": "c12-phy-4-mcq-6",
     "question": "In a purely inductive AC circuit, the alternating current:",
     "options": [
-      "A):   Leads voltage by 90°",
-      "B):   Lags behind voltage by 90°",
+      "A):   Lags behind voltage by 90°",
+      "B):   Leads voltage by 90°",
       "C):   Is in phase with voltage",
       "D):   Lags behind voltage by 180°"
     ],
-    "correctAnswer": "b",
-    "explanation": "In a pure inductor, back EMF opposes current growth, causing current to lag behind voltage by π/2 rad (90°)."
+    "correctAnswer": "a",
+    "explanation": "In a pure inductor the back EMF makes current lag voltage by π/2 (90°)."
   },
   {
     "id": "c12-phy-4-mcq-7",
@@ -99,7 +99,7 @@ export const c12Phy4Mcqs = [
       "D):   R = 0"
     ],
     "correctAnswer": "c",
-    "explanation": "Electrical resonance occurs when inductive reactance equals capacitive reactance: X(L) = X(C) ⇒ ωL = 1/(ωC)."
+    "explanation": "Resonance occurs when X(L) = X(C), i.e. ωL = 1/(ωC)."
   },
   {
     "id": "c12-phy-4-mcq-9",
@@ -123,43 +123,43 @@ export const c12Phy4Mcqs = [
       "D):   ω C V²"
     ],
     "correctAnswer": "c",
-    "explanation": "In a pure capacitor, phase angle φ = 90°. Therefore, power factor cos 90° = 0, giving P(avg) = Vᵣₘₛ Iᵣₘₛ cos 90° = 0."
+    "explanation": "For a pure capacitor φ = 90°, so P(avg) = Vᵣₘₛ Iᵣₘₛ cos 90° = 0."
   },
   {
     "id": "c12-phy-4-mcq-11",
     "question": "The core of a transformer is laminated to minimize:",
     "options": [
       "A):   Copper loss",
-      "B):   Eddy current loss",
+      "B):   Flux leakage",
       "C):   Hysteresis loss",
-      "D):   Flux leakage"
+      "D):   Eddy current loss"
     ],
-    "correctAnswer": "b",
-    "explanation": "Laminations separated by insulating varnish increase resistance to circulating eddy currents, drastically reducing eddy current heating."
+    "correctAnswer": "d",
+    "explanation": "Insulated laminations raise resistance to eddy currents, cutting eddy current loss."
   },
   {
     "id": "c12-phy-4-mcq-12",
     "question": "In a step-up transformer, which of the following quantities is stepped DOWN?",
     "options": [
-      "A):   Voltage",
-      "B):   Current",
+      "A):   Current",
+      "B):   Voltage",
       "C):   Power",
       "D):   Frequency"
     ],
-    "correctAnswer": "b",
-    "explanation": "In a step-up transformer, voltage is increased (Vₛ > Vₚ), so to conserve power (P = V I), current is stepped down (Iₛ < Iₚ)."
+    "correctAnswer": "a",
+    "explanation": "Voltage goes up (Vₛ > Vₚ), so to keep power P = VI the same, current goes down."
   },
   {
     "id": "c12-phy-4-mcq-13",
     "question": "A choke coil used in fluorescent lamps has:",
     "options": [
       "A):   High resistance and low inductance",
-      "B):   Low resistance and high inductance",
+      "B):   Low resistance and low inductance",
       "C):   High resistance and high inductance",
-      "D):   Low resistance and low inductance"
+      "D):   Low resistance and high inductance"
     ],
-    "correctAnswer": "b",
-    "explanation": "A choke coil has high self-inductance L to limit AC current via X(L) = ωL, and near-zero resistance R to minimize I²R power loss."
+    "correctAnswer": "d",
+    "explanation": "High L limits AC by X(L) = ωL, while low R keeps I²R power loss small."
   },
   {
     "id": "c12-phy-4-mcq-14",
@@ -171,7 +171,7 @@ export const c12Phy4Mcqs = [
       "D):   Is quadrupled"
     ],
     "correctAnswer": "c",
-    "explanation": "Inductive reactance X(L) = 2π f L is directly proportional to frequency (X(L) ∝ f). Doubling f doubles X(L)."
+    "explanation": "X(L) = 2πfL ∝ f, so doubling f doubles X(L)."
   },
   {
     "id": "c12-phy-4-mcq-15",
@@ -183,7 +183,7 @@ export const c12Phy4Mcqs = [
       "D):   Remains unchanged"
     ],
     "correctAnswer": "b",
-    "explanation": "Capacitive reactance X(C) = 1/(2π f C) is inversely proportional to frequency (X(C) ∝ 1/f). Doubling f halves X(C)."
+    "explanation": "X(C) = 1/(2πfC) ∝ 1/f, so doubling f halves X(C)."
   },
   {
     "id": "c12-phy-4-mcq-16",
@@ -291,7 +291,7 @@ export const c12Phy4Mcqs = [
       "D):   High frequency AC"
     ],
     "correctAnswer": "c",
-    "explanation": "DC current produces static magnetic flux (dΦ/dt = 0), so no EMF is induced in the secondary winding."
+    "explanation": "Steady DC gives constant flux (dΦ/dt = 0), so no EMF is induced in the secondary."
   },
   {
     "id": "c12-phy-4-mcq-25",
@@ -303,6 +303,6 @@ export const c12Phy4Mcqs = [
       "D):   Increasing capacitance C"
     ],
     "correctAnswer": "b",
-    "explanation": "Q = (1/R) √(L/C). Decreasing R increases Q, resulting in sharper resonance and higher selectivity."
+    "explanation": "Q = (1/R)√(L/C), so lowering R raises Q and sharpens resonance."
   }
 ];

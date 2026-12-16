@@ -99,7 +99,7 @@ export const c12Math11: ChapterContent = {
         "D):   l² + m² = n²"
       ],
       "correctAnswer": "B",
-      "explanation": "For any directed line in 3D space, the sum of the squares of its direction cosines is strictly 1: l² + m² + n² = cos²α + cos²β + cos²γ = 1."
+      "explanation": "For any line, cos²α + cos²β + cos²γ = 1, i.e. l² + m² + n² = 1."
     },
     {
       "id": "c12-m11-mcq-2",
@@ -111,7 +111,7 @@ export const c12Math11: ChapterContent = {
         "D):   (1, 1, 1)"
       ],
       "correctAnswer": "C",
-      "explanation": "The z‑axis makes angles 90°, 90°, and 0° with the x, y, and z‑axes respectively. Hence (l, m, n) = (cos 90°, cos 90°, cos 0°) = (0, 0, 1)."
+      "explanation": "The z-axis makes 90°, 90°, 0° with the axes: (cos 90°, cos 90°, cos 0°) = (0, 0, 1)."
     },
     {
       "id": "c12-m11-mcq-3",
@@ -123,7 +123,7 @@ export const c12Math11: ChapterContent = {
         "D):   (1/3, 1/3, 1/3)"
       ],
       "correctAnswer": "C",
-      "explanation": "If α = β = γ, then 3 cos²α = 1 ⇒ cos α = ±1/√3. Hence the direction cosines are (±1/√3, ±1/√3, ±1/√3), all three with the same sign."
+      "explanation": "α = β = γ gives 3 cos²α = 1, so each direction cosine is ±1/√3."
     },
     {
       "id": "c12-m11-mcq-4",
@@ -135,7 +135,7 @@ export const c12Math11: ChapterContent = {
         "D):   x + y = 0"
       ],
       "correctAnswer": "C",
-      "explanation": "Every point on the XY‑plane has its z-coordinate equal to zero, so the equation of the XY‑plane is z = 0."
+      "explanation": "Every point of the XY-plane has z = 0."
     },
     {
       "id": "c12-m11-mcq-5",
@@ -147,7 +147,7 @@ export const c12Math11: ChapterContent = {
         "D):   a₁a₂ = b₁b₂ = c₁c₂"
       ],
       "correctAnswer": "A",
-      "explanation": "Lines are perpendicular when the dot product of their direction vectors vanishes: a₁a₂ + b₁b₂ + c₁c₂ = 0."
+      "explanation": "Perpendicular lines: a₁a₂ + b₁b₂ + c₁c₂ = 0."
     },
     {
       "id": "c12-m11-mcq-6",
@@ -159,7 +159,7 @@ export const c12Math11: ChapterContent = {
         "D):   a₁² + b₁² + c₁² = a₂² + b₂² + c₂²"
       ],
       "correctAnswer": "B",
-      "explanation": "Two lines are parallel if and only if their respective direction ratios are proportional: a₁/a₂ = b₁/b₂ = c₁/c₂."
+      "explanation": "Parallel lines have proportional direction ratios: a₁/a₂ = b₁/b₂ = c₁/c₂."
     },
     {
       "id": "c12-m11-mcq-7",
@@ -183,7 +183,7 @@ export const c12Math11: ChapterContent = {
         "D):   r⃗ = b⃗ + λa⃗"
       ],
       "correctAnswer": "C",
-      "explanation": "The standard vector equation of a line through point a⃗ and parallel to vector b⃗ is r⃗ = a⃗ + λb⃗."
+      "explanation": "A line through a⃗ parallel to b⃗ is r⃗ = a⃗ + λb⃗."
     },
     {
       "id": "c12-m11-mcq-9",
@@ -195,7 +195,7 @@ export const c12Math11: ChapterContent = {
         "D):   (5/2, −5, 5)"
       ],
       "correctAnswer": "A",
-      "explanation": "Rewriting in intercept form: x/(5/2) + y/5 + z/(−5) = 1. Hence intercepts are a = 5/2, b = 5, c = −5."
+      "explanation": "Dividing by 5: x/(5/2) + y/5 + z/(−5) = 1, so the intercepts are 5/2, 5, −5."
     },
     {
       "id": "c12-m11-mcq-10",
@@ -207,7 +207,7 @@ export const c12Math11: ChapterContent = {
         "D):   x/a + y/b + z/c = 1"
       ],
       "correctAnswer": "B",
-      "explanation": "A parallel plane has the same normal (1, 1, 1). Passing through (a, b, c): 1(x − a) + 1(y − b) + 1(z − c) = 0 ⇒ x + y + z = a + b + c."
+      "explanation": "Same normal (1, 1, 1) through (a, b, c): x + y + z = a + b + c."
     },
     {
       "id": "c12-m11-mcq-11",
@@ -219,7 +219,7 @@ export const c12Math11: ChapterContent = {
         "D):   (−3/11, 2/11, −1/11)"
       ],
       "correctAnswer": "A",
-      "explanation": "√(18² + 12² + 4²) = √(324 + 144 + 16) = √484 = 22. Hence (l, m, n) = (−18/22, 12/22, −4/22) = (−9/11, 6/11, −2/11)."
+      "explanation": "√(18² + 12² + 4²) = 22, so the DCs are (−18/22, 12/22, −4/22)."
     },
     {
       "id": "c12-m11-mcq-12",
@@ -231,7 +231,7 @@ export const c12Math11: ChapterContent = {
         "D):   π/2"
       ],
       "correctAnswer": "B",
-      "explanation": "cos θ = |2(4) + 2(1) + 1(8)|/[√(4 + 4 + 1) √(16 + 1 + 64)] = |8 + 2 + 8|/(3 × 9) = 18/27 = 2/3 ⇒ θ = cos⁻¹(2/3)."
+      "explanation": "cos θ = (8 + 2 + 8)/(3 × 9) = 18/27 = 2/3, so θ = cos⁻¹(2/3)."
     },
     {
       "id": "c12-m11-mcq-13",
@@ -243,7 +243,7 @@ export const c12Math11: ChapterContent = {
         "D):   √19/3 units"
       ],
       "correctAnswer": "A",
-      "explanation": "Here b₁⃗ × b₂⃗ = −9î + 3ĵ + 9k̂, |b₁⃗ × b₂⃗| = 3√19. (b₁⃗ × b₂⃗) · (a₂⃗ − a₁⃗) = 9. Shortest distance d = 9/(3√19) = 3/√19 units."
+      "explanation": "|b₁ × b₂| = 3√19 and (b₁ × b₂) · (a₂ − a₁) = 9, so d = 9/(3√19) = 3/√19."
     },
     {
       "id": "c12-m11-mcq-14",
@@ -255,7 +255,7 @@ export const c12Math11: ChapterContent = {
         "D):   8/√29 units"
       ],
       "correctAnswer": "C",
-      "explanation": "Divide the second plane by 2: 2x + 3y + 4z = 6. Distance d = |4 − 6|/√(2² + 3² + 4²) = 2/√29 units."
+      "explanation": "Second plane: 2x + 3y + 4z = 6, so d = |6 − 4|/√29 = 2/√29."
     },
     {
       "id": "c12-m11-mcq-15",
@@ -267,7 +267,7 @@ export const c12Math11: ChapterContent = {
         "D):   Coincident"
       ],
       "correctAnswer": "B",
-      "explanation": "Comparing ratios of normal direction ratios: 2/5 = −1/(−2.5) = 4/10 = 0.4. Since they are equal, the planes are strictly parallel."
+      "explanation": "Normals (2, −1, 4) and (5, −2.5, 10) are proportional (ratio 0.4): parallel."
     },
     {
       "id": "c12-m11-mcq-16",
@@ -303,7 +303,7 @@ export const c12Math11: ChapterContent = {
         "D):   (2, 3, 4)"
       ],
       "correctAnswer": "A",
-      "explanation": "Normal form has d = 12/√29 and DCs = (2/√29, 3/√29, 4/√29). Foot = (ld, md, nd) = (24/29, 36/29, 48/29)."
+      "explanation": "Foot = (2k, 3k, 4k) with 29k = 12: (24/29, 36/29, 48/29)."
     },
     {
       "id": "c12-m11-mcq-19",
@@ -315,7 +315,7 @@ export const c12Math11: ChapterContent = {
         "D):   10/7"
       ],
       "correctAnswer": "A",
-      "explanation": "In standard form, DRs are (−3, 2p/7, 2) and (−3p/7, 1, −5). Orthogonality: (−3)(−3p/7) + (2p/7)(1) + 2(−5) = 0 ⇒ 11p/7 = 10 ⇒ p = 70/11."
+      "explanation": "DRs (−3, 2p/7, 2) and (−3p/7, 1, −5): 9p/7 + 2p/7 − 10 = 0, so p = 70/11."
     },
     {
       "id": "c12-m11-mcq-20",
@@ -327,7 +327,7 @@ export const c12Math11: ChapterContent = {
         "D):   (5/2, 17/2, 0)"
       ],
       "correctAnswer": "A",
-      "explanation": "On YZ‑plane x = 0 ⇒ 5 − 2λ = 0 ⇒ λ = 5/2. Then y = 1 + 3(5/2) = 17/2, z = 6 − 5(5/2) = −13/2. Point is (0, 17/2, −13/2)."
+      "explanation": "x = 5 − 2λ = 0 gives λ = 5/2, so y = 17/2 and z = −13/2."
     },
     {
       "id": "c12-m11-mcq-21",
@@ -339,7 +339,7 @@ export const c12Math11: ChapterContent = {
         "D):   (0, −1, 8)"
       ],
       "correctAnswer": "A",
-      "explanation": "General point is (−k + 3, k − 4, 6k − 5). Substituting in plane: 2(−k + 3) + (k − 4) + (6k − 5) = 7 ⇒ 5k − 3 = 7 ⇒ k = 2. Point = (1, −2, 7)."
+      "explanation": "Point (3 − k, k − 4, 6k − 5) in the plane: 5k − 3 = 7, k = 2, giving (1, −2, 7)."
     },
     {
       "id": "c12-m11-mcq-22",
@@ -351,7 +351,7 @@ export const c12Math11: ChapterContent = {
         "D):   15 units"
       ],
       "correctAnswer": "C",
-      "explanation": "Substituting line into plane gives λ = 0, so intersection point is (2, −1, 2). Distance to (−1, −5, −10) is √(3² + 4² + 12²) = √169 = 13 units."
+      "explanation": "λ = 0 gives the point (2, −1, 2); its distance from (−1, −5, −10) is √169 = 13."
     },
     {
       "id": "c12-m11-mcq-23",
@@ -375,7 +375,7 @@ export const c12Math11: ChapterContent = {
         "D):   −1 or 7/3"
       ],
       "correctAnswer": "B",
-      "explanation": "|20 − 12p|/13 = 8/13 ⇒ |20 − 12p| = 8. Case 1 gives p = 1; Case 2 gives 20 − 12p = −8 ⇒ 12p = 28 ⇒ p = 7/3."
+      "explanation": "|20 − 12p|/13 = 8/13 gives 20 − 12p = ±8, so p = 1 or p = 7/3."
     },
     {
       "id": "c12-m11-mcq-25",
@@ -387,7 +387,7 @@ export const c12Math11: ChapterContent = {
         "D):   x + y − 2z = 0"
       ],
       "correctAnswer": "B",
-      "explanation": "Plane family is (1 + 2λ)x + (1 + 3λ)y + (1 + 4λ)z − (1 + 5λ) = 0. Perpendicular condition gives λ = −1/3, which simplifies to x − z + 2 = 0."
+      "explanation": "In the plane family, perpendicularity gives λ = −1/3, so x − z + 2 = 0."
     }
   ]
 };

@@ -79,7 +79,7 @@ export const c11Math12: ChapterContent = {
         "D):   π"
       ],
       "correctAnswer": "B",
-      "explanation": "By the sandwich theorem and trigonometric geometry, lim(x → 0) (sin x)/x = 1 when x is measured in radians."
+      "explanation": "Standard result: lim(x → 0) (sin x)/x = 1, with x in radians."
     },
     {
       "id": "c11-math-12-mcq-2",
@@ -139,7 +139,7 @@ export const c11Math12: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "A",
-      "explanation": "Dividing xⁿ − aⁿ by x − a gives n terms, each of which tends to aⁿ⁻¹ as x → a. So the limit is naⁿ⁻¹."
+      "explanation": "Standard limit: lim(x → a) (xⁿ − aⁿ)/(x − a) = n aⁿ⁻¹."
     },
     {
       "id": "c11-math-12-mcq-7",
@@ -211,7 +211,7 @@ export const c11Math12: ChapterContent = {
         "D):   3"
       ],
       "correctAnswer": "C",
-      "explanation": "Factorizing gives (x − 2)(3x + 5) / [(x − 2)(x + 2)]. Cancelling (x − 2) and substituting x = 2 gives (6 + 5)/4 = 11/4."
+      "explanation": "(x − 2)(3x + 5)/[(x − 2)(x + 2)] = (3x + 5)/(x + 2) → 11/4 at x = 2."
     },
     {
       "id": "c11-math-12-mcq-13",
@@ -235,7 +235,7 @@ export const c11Math12: ChapterContent = {
         "D):   4"
       ],
       "correctAnswer": "D",
-      "explanation": "Using 1 − cos 2x = 2 sin² x and 1 − cos x = 2 sin²(x/2): lim(x → 0) [sin² x / sin²(x/2)] = 4."
+      "explanation": "(cos 2x − 1)/(cos x − 1) = sin² x / sin²(x/2) → x² ÷ (x²/4) = 4."
     },
     {
       "id": "c11-math-12-mcq-15",
@@ -307,7 +307,7 @@ export const c11Math12: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "C",
-      "explanation": "LHL as x→0⁻ is −x/x = −1, while RHL as x→0⁺ is x/x = 1. Since LHL ≠ RHL, the limit does not exist."
+      "explanation": "LHL = −1 and RHL = 1 are unequal, so the limit does not exist."
     },
     {
       "id": "c11-math-12-mcq-21",
@@ -331,7 +331,7 @@ export const c11Math12: ChapterContent = {
         "D):   (bc − ad)/(cx + d)²"
       ],
       "correctAnswer": "C",
-      "explanation": "By quotient rule: [(cx + d)(a) − (ax + b)(c)] / (cx + d)² = (acx + ad − acx − bc)/(cx + d)² = (ad − bc)/(cx + d)²."
+      "explanation": "Quotient rule: [a(cx + d) − c(ax + b)]/(cx + d)² = (ad − bc)/(cx + d)²."
     },
     {
       "id": "c11-math-12-mcq-23",
@@ -343,7 +343,7 @@ export const c11Math12: ChapterContent = {
         "D):   −1/(x − 1)²"
       ],
       "correctAnswer": "A",
-      "explanation": "Applying the quotient rule or first principle: [(x − 1)(1) − (x + 1)(1)] / (x − 1)² = −2 / (x − 1)²."
+      "explanation": "[(x − 1) − (x + 1)]/(x − 1)² = −2/(x − 1)²."
     },
     {
       "id": "c11-math-12-mcq-24",
@@ -355,7 +355,7 @@ export const c11Math12: ChapterContent = {
         "D):   (1, 3)"
       ],
       "correctAnswer": "B",
-      "explanation": "LHL = a + b = 4 and RHL = b − a = 4. Adding gives 2b = 8 ⇒ b = 4, then a = 0. Thus (a, b) = (0, 4)."
+      "explanation": "LHL a + b = 4 and RHL b − a = 4 give b = 4 and a = 0."
     },
     {
       "id": "c11-math-12-mcq-25",
@@ -367,7 +367,7 @@ export const c11Math12: ChapterContent = {
         "D):   sin x / (1 + sin x)"
       ],
       "correctAnswer": "A",
-      "explanation": "[(1 + sin x)(−sin x) − cos x(cos x)] / (1 + sin x)² = [−sin x − (sin² x + cos² x)] / (1 + sin x)² = −(1 + sin x) / (1 + sin x)² = −1 / (1 + sin x)."
+      "explanation": "Numerator −sin x − sin² x − cos² x = −(1 + sin x), so f′ = −1/(1 + sin x)."
     }
   ]
 };

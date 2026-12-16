@@ -10,11 +10,11 @@ export const c12Phy7Mcqs = [
     "question": "The rest mass of a photon in vacuum is:",
     "options": [
       "A):   Equal to mass of an electron",
-      "B):   Zero",
+      "B):   Infinity",
       "C):   h/(c λ)",
-      "D):   Infinity"
+      "D):   Zero"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "A photon has zero rest mass (m(0) = 0) and always moves at the vacuum speed of light c."
   },
   {
@@ -22,35 +22,35 @@ export const c12Phy7Mcqs = [
     "question": "The maximum kinetic energy of emitted photoelectrons depends strictly on:",
     "options": [
       "A):   Intensity of incident radiation",
-      "B):   Frequency of incident radiation",
+      "B):   Surface area of collector plate",
       "C):   Distance between source and photosensitive plate",
-      "D):   Surface area of collector plate"
+      "D):   Frequency of incident radiation"
     ],
-    "correctAnswer": "b",
-    "explanation": "By Einstein's equation K(max) = h ν − Φ(0), maximum kinetic energy depends only on incident frequency and work function, not on intensity."
+    "correctAnswer": "d",
+    "explanation": "K(max) = hν − Φ(0), so it depends on frequency (and work function), not on intensity."
   },
   {
     "id": "c12-phy-7-mcq-3",
     "question": "If the frequency of incident radiation is doubled, the stopping potential V(0):",
     "options": [
       "A):   Becomes exactly double",
-      "B):   Becomes more than double",
-      "C):   Becomes half",
+      "B):   Becomes half",
+      "C):   Becomes more than double",
       "D):   Remains unchanged"
     ],
-    "correctAnswer": "b",
-    "explanation": "e V(0) = h ν − Φ(0). When ν is doubled: e V(0)' = 2 h ν − Φ(0) = 2(h ν − Φ(0)) + Φ(0) = 2 e V(0) + Φ(0) > 2 e V(0)."
+    "correctAnswer": "c",
+    "explanation": "eV(0)′ = 2hν − Φ(0) = 2eV(0) + Φ(0), which is more than double."
   },
   {
     "id": "c12-phy-7-mcq-4",
     "question": "The slope of the stopping potential (V(0)) versus frequency (ν) graph in photoelectric effect represents:",
     "options": [
       "A):   h",
-      "B):   h/e",
+      "B):   Φ(0)/e",
       "C):   e/h",
-      "D):   Φ(0)/e"
+      "D):   h/e"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "From V(0) = (h/e) ν − Φ(0)/e, the slope of the straight line is universally h/e."
   },
   {
@@ -58,23 +58,23 @@ export const c12Phy7Mcqs = [
     "question": "Which of the following metals has the lowest work function?",
     "options": [
       "A):   Zinc (Zn)",
-      "B):   Caesium (Cs)",
-      "C):   Copper (Cu)",
+      "B):   Copper (Cu)",
+      "C):   Caesium (Cs)",
       "D):   Platinum (Pt)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Caesium (Cs) has the lowest work function (≈ 2.14 eV) among all metals."
   },
   {
     "id": "c12-phy-7-mcq-6",
     "question": "The de-Broglie wavelength of an electron accelerated through a potential difference of V volts is:",
     "options": [
-      "A):   1.227/√(V) nm",
+      "A):   1.227 × √(V) nm",
       "B):   12.27/V nm",
       "C):   √(V)/1.227 nm",
-      "D):   1.227 × √(V) nm"
+      "D):   1.227/√(V) nm"
     ],
-    "correctAnswer": "a",
+    "correctAnswer": "d",
     "explanation": "λ(e) = h/√(2 m e V) = 1.227/√(V) nm (or 12.27/√(V) Å)."
   },
   {
@@ -87,7 +87,7 @@ export const c12Phy7Mcqs = [
       "D):   Threshold frequency"
     ],
     "correctAnswer": "b",
-    "explanation": "Increasing intensity increases the number of incident photons per second, increasing saturation photocurrent proportionally."
+    "explanation": "More intensity means more photons per second, so saturation current rises in proportion."
   },
   {
     "id": "c12-phy-7-mcq-8",
@@ -117,13 +117,13 @@ export const c12Phy7Mcqs = [
     "id": "c12-phy-7-mcq-10",
     "question": "The time lag between the incidence of light and emission of photoelectrons is of the order of:",
     "options": [
-      "A):   10⁻⁹ seconds (1 nanosecond) or less",
+      "A):   Several minutes",
       "B):   10⁻³ seconds",
-      "C):   Several minutes",
+      "C):   10⁻⁹ seconds (1 nanosecond) or less",
       "D):   Several hours"
     ],
-    "correctAnswer": "a",
-    "explanation": "Photoelectric emission is an instantaneous quantum process with a time lag less than 10⁻⁹ seconds."
+    "correctAnswer": "c",
+    "explanation": "Photoelectric emission is instantaneous, with a time lag under 10⁻⁹ s."
   },
   {
     "id": "c12-phy-7-mcq-11",
@@ -135,7 +135,7 @@ export const c12Phy7Mcqs = [
       "D):   Remains unchanged"
     ],
     "correctAnswer": "b",
-    "explanation": "λ = h/(m v). Since λ is inversely proportional to v, doubling speed halves the de-Broglie wavelength."
+    "explanation": "λ = h/(mv) ∝ 1/v, so doubling speed halves λ."
   },
   {
     "id": "c12-phy-7-mcq-12",
@@ -147,7 +147,7 @@ export const c12Phy7Mcqs = [
       "D):   Polarization"
     ],
     "correctAnswer": "c",
-    "explanation": "The Photoelectric Effect requires quantum particle (photon) theory to explain threshold frequency and instantaneous emission."
+    "explanation": "Threshold frequency and instant emission need the photon (particle) picture of light."
   },
   {
     "id": "c12-phy-7-mcq-13",
@@ -171,7 +171,7 @@ export const c12Phy7Mcqs = [
       "D):   Inversely proportional to work function"
     ],
     "correctAnswer": "b",
-    "explanation": "No photoelectrons are emitted below the threshold frequency ν(0), no matter how high the intensity is."
+    "explanation": "Below threshold frequency ν(0) no electrons are emitted, however high the intensity."
   },
   {
     "id": "c12-phy-7-mcq-15",
@@ -207,7 +207,7 @@ export const c12Phy7Mcqs = [
       "D):   Cannot be determined"
     ],
     "correctAnswer": "b",
-    "explanation": "K = p² / (2m). Since p = h/λ is equal, K is inversely proportional to mass (K proportional to 1/m). The lighter electron has greater kinetic energy."
+    "explanation": "Same λ means same p = h/λ; K = p²/(2m), so the lighter electron has more K."
   },
   {
     "id": "c12-phy-7-mcq-18",
@@ -255,7 +255,7 @@ export const c12Phy7Mcqs = [
       "D):   Quantization of charge"
     ],
     "correctAnswer": "a",
-    "explanation": "Davisson and Germer observed electron diffraction from a nickel crystal, directly verifying de-Broglie matter waves."
+    "explanation": "They saw electrons diffract from a nickel crystal, proving de-Broglie matter waves."
   },
   {
     "id": "c12-phy-7-mcq-22",
@@ -267,7 +267,7 @@ export const c12Phy7Mcqs = [
       "D):   1 : 4"
     ],
     "correctAnswer": "a",
-    "explanation": "λ = h/√(2mqV). For equal λ: m(p) q(p) V(1) = m(α) q(α) V(2) ⇒ m e V(1) = 4m(2e) V(2) ⇒ V(1)/V(2) = 8/1."
+    "explanation": "Equal λ = h/√(2mqV) needs m e V(1) = (4m)(2e) V(2), so V(1) : V(2) = 8 : 1."
   },
   {
     "id": "c12-phy-7-mcq-23",
@@ -279,7 +279,7 @@ export const c12Phy7Mcqs = [
       "D):   6.63 × 10²⁰"
     ],
     "correctAnswer": "a",
-    "explanation": "E = hc/λ = (6.63 × 10⁻³⁴ × 3 × 10⁸)/(6 × 10⁻⁷) = 3.315 × 10⁻¹⁹ J. N = P/E = 60/(3.315 × 10⁻¹⁹) = 1.81 × 10²⁰ photons/s."
+    "explanation": "E = hc/λ = 3.315 × 10⁻¹⁹ J, so N = P/E = 60/(3.315 × 10⁻¹⁹) = 1.81 × 10²⁰ per s."
   },
   {
     "id": "c12-phy-7-mcq-24",
@@ -291,7 +291,7 @@ export const c12Phy7Mcqs = [
       "D):   v × (4/3)"
     ],
     "correctAnswer": "a",
-    "explanation": "Initial: 1/2 m v² = hc/λ − Φ(0). New: 1/2 m v'² = (4/3)(hc/λ) − Φ(0) = (4/3)(1/2 m v²) + (1/3)Φ(0) > (4/3)(1/2 m v²) ⇒ v' > v × √(4/3)."
+    "explanation": "½mv′² = (4/3)(½mv²) + Φ(0)/3, more than (4/3)(½mv²), so v′ > v × √(4/3)."
   },
   {
     "id": "c12-phy-7-mcq-25",
@@ -303,6 +303,6 @@ export const c12Phy7Mcqs = [
       "D):   Remains unchanged"
     ],
     "correctAnswer": "a",
-    "explanation": "By inverse square law, Intensity I is proportional to 1/r². Doubling distance (r = 2 m) reduces intensity and emitted photoelectrons by a factor of 2² = 4."
+    "explanation": "I ∝ 1/r², so doubling the distance cuts intensity, and photoelectrons, by 2² = 4."
   }
 ];

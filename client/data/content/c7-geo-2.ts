@@ -144,6 +144,126 @@ export const c7Geo2: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>The rock cycle is the continuous transformation of rocks under geological conditions.</div>"
+    },
+    {
+      "id": "cg2-mcq-11",
+      "question": "<div style='text-align: justify;'>The middle layer of the Earth is the:</div>",
+      "options": [
+        "A):   Crust",
+        "B):   Mantle",
+        "C):   Core",
+        "D):   Sial"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The mantle lies between the crust and the core.</div>"
+    },
+    {
+      "id": "cg2-mcq-12",
+      "question": "<div style='text-align: justify;'>The mantle extends up to a depth of:</div>",
+      "options": [
+        "A):   35 km",
+        "B):   5 km",
+        "C):   6,000 km",
+        "D):   2,900 km"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The mantle extends up to 2,900 km below the crust.</div>"
+    },
+    {
+      "id": "cg2-mcq-13",
+      "question": "<div style='text-align: justify;'>On the continents, the crust is about how thick?</div>",
+      "options": [
+        "A):   35 km",
+        "B):   5 km",
+        "C):   2,900 km",
+        "D):   3,500 km"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The continental crust is about 35 km thick.</div>"
+    },
+    {
+      "id": "cg2-mcq-14",
+      "question": "<div style='text-align: justify;'>Igneous rocks are also called:</div>",
+      "options": [
+        "A):   Secondary rocks",
+        "B):   Fossil rocks",
+        "C):   Changed rocks",
+        "D):   Primary rocks"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Igneous rocks are called primary rocks.</div>"
+    },
+    {
+      "id": "cg2-mcq-15",
+      "question": "<div style='text-align: justify;'>Basalt is an example of:</div>",
+      "options": [
+        "A):   Intrusive igneous rock",
+        "B):   Sedimentary rock",
+        "C):   Metamorphic rock",
+        "D):   Extrusive igneous rock"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Basalt forms when lava cools quickly on the Earth's surface.</div>"
+    },
+    {
+      "id": "cg2-mcq-16",
+      "question": "<div style='text-align: justify;'>Under great heat and pressure, clay changes into:</div>",
+      "options": [
+        "A):   Marble",
+        "B):   Slate",
+        "C):   Granite",
+        "D):   Sandstone"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Clay changes into slate, a metamorphic rock.</div>"
+    },
+    {
+      "id": "cg2-mcq-17",
+      "question": "<div style='text-align: justify;'>Sandstone is an example of:</div>",
+      "options": [
+        "A):   Igneous rock",
+        "B):   Sedimentary rock",
+        "C):   Metamorphic rock",
+        "D):   Molten rock"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Sandstone is made of grains of sand pressed and hardened.</div>"
+    },
+    {
+      "id": "cg2-mcq-18",
+      "question": "<div style='text-align: justify;'>Gold, petroleum and coal are examples of:</div>",
+      "options": [
+        "A):   Minerals",
+        "B):   Fossils",
+        "C):   Sediments",
+        "D):   Lava"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Gold, petroleum and coal are naturally occurring minerals.</div>"
+    },
+    {
+      "id": "cg2-mcq-19",
+      "question": "<div style='text-align: justify;'>The centre of the Earth is about how deep below the ocean floor?</div>",
+      "options": [
+        "A):   600 km",
+        "B):   60 km",
+        "C):   35 km",
+        "D):   6,000 km"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The centre of the Earth lies about 6,000 km below the ocean floor.</div>"
+    },
+    {
+      "id": "cg2-mcq-20",
+      "question": "<div style='text-align: justify;'>Which of these is made from rocks?</div>",
+      "options": [
+        "A):   Cotton",
+        "B):   Wool",
+        "C):   Paper",
+        "D):   Cement"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Rocks are used to make cement, chalk and talcum powder.</div>"
     }
   ],
   "summary": []

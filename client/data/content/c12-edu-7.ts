@@ -18,7 +18,7 @@ export const c12Edu7Mcqs = [
       "D):   Lewis Terman"
     ],
     "correctAnswer": "b",
-    "explanation": "Karl Pearson introduced the Standard Deviation in 1893 as the root-mean-square deviation from the arithmetic mean."
+    "explanation": "Karl Pearson introduced Standard Deviation in 1893: root-mean-square deviation."
   },
   {
     "id": "c12-edu-7-mcq-2",
@@ -30,7 +30,7 @@ export const c12Edu7Mcqs = [
       "D):   Standard Deviation"
     ],
     "correctAnswer": "a",
-    "explanation": "The Range (Highest − Lowest score) is the simplest, quickest, but crudest measure of dispersion."
+    "explanation": "Range = Highest − Lowest score: the simplest but crudest measure of dispersion."
   },
   {
     "id": "c12-edu-7-mcq-3",
@@ -54,7 +54,7 @@ export const c12Edu7Mcqs = [
       "D):   −1.00 and +1.00"
     ],
     "correctAnswer": "d",
-    "explanation": "The correlation coefficient is mathematically bounded strictly between −1.00 (perfect negative) and +1.00 (perfect positive)."
+    "explanation": "r always lies between −1.00 (perfect negative) and +1.00 (perfect positive)."
   },
   {
     "id": "c12-edu-7-mcq-5",
@@ -66,7 +66,7 @@ export const c12Edu7Mcqs = [
       "D):   Edward Thorndike"
     ],
     "correctAnswer": "b",
-    "explanation": "Charles Spearman developed the Rank Difference correlation method (ρ) in 1904 for ordinal rank data."
+    "explanation": "Charles Spearman developed the rank difference method (ρ) in 1904."
   },
   {
     "id": "c12-edu-7-mcq-6",
@@ -78,7 +78,7 @@ export const c12Edu7Mcqs = [
       "D):   Calculation error"
     ],
     "correctAnswer": "a",
-    "explanation": "r = 0.00 denotes zero correlation, meaning no systematic linear association exists between the two variables."
+    "explanation": "r = 0.00 means zero correlation: no linear relationship between the variables."
   },
   {
     "id": "c12-edu-7-mcq-7",
@@ -102,7 +102,7 @@ export const c12Edu7Mcqs = [
       "D):   It equals 100"
     ],
     "correctAnswer": "c",
-    "explanation": "A fundamental mathematical property of the arithmetic mean is that the algebraic sum of deviations from it is always exactly zero."
+    "explanation": "The algebraic sum of deviations from the mean is always zero: Σx = 0."
   },
   {
     "id": "c12-edu-7-mcq-9",
@@ -126,7 +126,7 @@ export const c12Edu7Mcqs = [
       "D):   Standard Deviation"
     ],
     "correctAnswer": "a",
-    "explanation": "Quartile Deviation is computed between Q1 and Q3, ignoring the top 25% and bottom 25% outlier extremes."
+    "explanation": "QD uses only the middle 50% (Q1 to Q3), so extreme scores do not affect it."
   },
   {
     "id": "c12-edu-7-mcq-11",
@@ -150,7 +150,7 @@ export const c12Edu7Mcqs = [
       "D):   Because it squares the deviations, resolving negative signs according to valid algebraic laws"
     ],
     "correctAnswer": "d",
-    "explanation": "Standard Deviation squares the deviations ((−x)² = +x²), resolving negative signs algebraically without arbitrary absolute-value omissions."
+    "explanation": "SD squares the deviations, (−x)² = x², removing signs by valid algebra."
   },
   {
     "id": "c12-edu-7-mcq-13",
@@ -162,7 +162,7 @@ export const c12Edu7Mcqs = [
       "D):   Range analysis"
     ],
     "correctAnswer": "a",
-    "explanation": "Spearman's rank-difference method is designed for ordinal ranks and is convenient for small samples (generally N < 30)."
+    "explanation": "Debate judges give ranks, so Spearman's rank difference method suits small N."
   },
   {
     "id": "c12-edu-7-mcq-14",
@@ -186,7 +186,7 @@ export const c12Edu7Mcqs = [
       "D):   68.26%"
     ],
     "correctAnswer": "d",
-    "explanation": "In a normal distribution, approximately 68.26% of all cases lie within 1 standard deviation on either side of the mean."
+    "explanation": "In a normal curve about 68.26% of cases lie within Mean ± 1σ."
   },
   {
     "id": "c12-edu-7-mcq-16",
@@ -198,7 +198,7 @@ export const c12Edu7Mcqs = [
       "D):   Neutral"
     ],
     "correctAnswer": "c",
-    "explanation": "When one variable increases (anxiety) while the other decreases (recall), the relationship is Negative."
+    "explanation": "Anxiety rises while recall falls, so the correlation is negative."
   },
   {
     "id": "c12-edu-7-mcq-17",
@@ -210,7 +210,7 @@ export const c12Edu7Mcqs = [
       "D):   Section X has higher failure rate"
     ],
     "correctAnswer": "b",
-    "explanation": "A smaller standard deviation indicates that student scores are tightly clustered around the mean (homogeneous)."
+    "explanation": "Smaller σ means scores cluster near the mean, so Section X is more homogeneous."
   },
   {
     "id": "c12-edu-7-mcq-18",
@@ -222,7 +222,7 @@ export const c12Edu7Mcqs = [
       "D):   Variables must have zero variance"
     ],
     "correctAnswer": "a",
-    "explanation": "Pearson's r is a parametric measure that assumes continuous interval/ratio scores, a linear relationship and roughly normal distributions."
+    "explanation": "Pearson's r assumes continuous interval/ratio data, linearity and near-normal spread."
   },
   {
     "id": "c12-edu-7-mcq-19",
@@ -234,7 +234,7 @@ export const c12Edu7Mcqs = [
       "D):   Sum of the squared differences between paired ranks"
     ],
     "correctAnswer": "d",
-    "explanation": "Σ D² represents the sum of the squared differences between the ranks assigned to each individual in the two variables (D = R1 − R2)."
+    "explanation": "ΣD² is the sum of squared differences between paired ranks, D = R₁ − R₂."
   },
   {
     "id": "c12-edu-7-mcq-20",
@@ -246,7 +246,7 @@ export const c12Edu7Mcqs = [
       "D):   +0.50"
     ],
     "correctAnswer": "c",
-    "explanation": "If ranks are identical, every D = 0, so Σ D² = 0. Substituting in formula: ρ = 1 − 0 = +1.00 (perfect positive correlation)."
+    "explanation": "Identical ranks give every D = 0, so ΣD² = 0 and ρ = 1 − 0 = +1.00."
   },
   {
     "id": "c12-edu-7-mcq-21",
@@ -258,7 +258,7 @@ export const c12Edu7Mcqs = [
       "D):   To force all students into arts"
     ],
     "correctAnswer": "b",
-    "explanation": "A high positive correlation (+0.82) shows good predictive validity, so it is a useful (though not certain) guide for stream counselling. (If NEET ranks were used instead, where rank 1 is best, the correlation would come out negative.)"
+    "explanation": "r = +0.82 shows good predictive validity, a useful guide for stream counselling."
   },
   {
     "id": "c12-edu-7-mcq-22",
@@ -270,7 +270,7 @@ export const c12Edu7Mcqs = [
       "D):   Mean = 5, σ = 0"
     ],
     "correctAnswer": "d",
-    "explanation": "When all scores in a distribution are identical, there is zero scatter; hence Mean = 5 and σ = 0."
+    "explanation": "All scores are 5, so there is no scatter: Mean = 5 and σ = 0."
   },
   {
     "id": "c12-edu-7-mcq-23",
@@ -282,7 +282,7 @@ export const c12Edu7Mcqs = [
       "D):   Because standard deviation is only for physics"
     ],
     "correctAnswer": "a",
-    "explanation": "Income and wealth data are notoriously skewed by extreme outliers; Quartile Deviation focuses on the middle 50%, remaining unaffected by extreme wealth."
+    "explanation": "Income data are skewed by extremes; QD uses only the middle 50%, so it is unaffected."
   },
   {
     "id": "c12-edu-7-mcq-24",
@@ -294,7 +294,7 @@ export const c12Edu7Mcqs = [
       "D):   The test is 125% valid"
     ],
     "correctAnswer": "c",
-    "explanation": "The correlation coefficient can NEVER exceed +1.00 or fall below −1.00; any value like +1.25 indicates a calculation error."
+    "explanation": "r can never exceed +1.00, so r = +1.25 must be a calculation error."
   },
   {
     "id": "c12-edu-7-mcq-25",
@@ -306,6 +306,6 @@ export const c12Edu7Mcqs = [
       "D):   Mode deviation"
     ],
     "correctAnswer": "b",
-    "explanation": "Standard deviation is the standard measure used for scaling score distributions, standardising national examinations and equating test forms."
+    "explanation": "Standard deviation is used to scale and standardise board examination scores."
   }
 ];

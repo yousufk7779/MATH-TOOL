@@ -869,7 +869,7 @@ export const sciPhy3: ChapterContent = {
         "D):   With the key only"
       ],
       "correctAnswer": "B",
-      "explanation": "A voltmeter measures the potential difference between two points, so it is connected across them in parallel."
+      "explanation": "A voltmeter measures potential difference between two points, so it goes in parallel."
     },
     {
       "id": "sp3-mcq-6",
@@ -888,11 +888,11 @@ export const sciPhy3: ChapterContent = {
       "question": "The V–I graph of an ohmic conductor is:",
       "options": [
         "A):   A curve",
-        "B):   A straight line through the origin",
+        "B):   A parabola",
         "C):   A horizontal line",
-        "D):   A parabola"
+        "D):   A straight line through the origin"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "V = IR with constant R gives a straight line through the origin; its slope is R."
     },
     {
@@ -923,12 +923,12 @@ export const sciPhy3: ChapterContent = {
       "id": "sp3-mcq-10",
       "question": "If the length of a wire is doubled, its resistance:",
       "options": [
-        "A):   Halves",
-        "B):   Doubles",
+        "A):   Doubles",
+        "B):   Halves",
         "C):   Becomes four times",
         "D):   Stays the same"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "R ∝ l, so doubling the length doubles the resistance."
     },
     {
@@ -948,23 +948,23 @@ export const sciPhy3: ChapterContent = {
       "question": "The SI unit of resistivity is:",
       "options": [
         "A):   Ω",
-        "B):   Ω m",
+        "B):   Ω m²",
         "C):   Ω/m",
-        "D):   Ω m²"
+        "D):   Ω m"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "From R = ρl/A, ρ = RA/l has unit Ω m."
     },
     {
       "id": "sp3-mcq-13",
       "question": "Heating elements are made of alloys because alloys:",
       "options": [
-        "A):   Have low resistivity",
-        "B):   Have high resistivity and do not oxidise easily",
+        "A):   Have high resistivity and do not oxidise easily",
+        "B):   Have low resistivity",
         "C):   Are cheap",
         "D):   Melt easily"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "High resistivity gives more heat, and alloys do not burn at high temperatures."
     },
     {
@@ -972,23 +972,23 @@ export const sciPhy3: ChapterContent = {
       "question": "Three resistors 2 Ω, 3 Ω and 6 Ω in parallel give:",
       "options": [
         "A):   11 Ω",
-        "B):   1 Ω",
+        "B):   0.5 Ω",
         "C):   4 Ω",
-        "D):   0.5 Ω"
+        "D):   1 Ω"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "1/R = 1/2 + 1/3 + 1/6 = 1, so R = 1 Ω."
     },
     {
       "id": "sp3-mcq-15",
       "question": "Resistors 0.2, 0.3, 0.4, 0.5 and 12 Ω in series give a total of:",
       "options": [
-        "A):   12 Ω",
-        "B):   13.4 Ω",
+        "A):   13.4 Ω",
+        "B):   12 Ω",
         "C):   1.4 Ω",
         "D):   0.13 Ω"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "In series, R = 0.2 + 0.3 + 0.4 + 0.5 + 12 = 13.4 Ω."
     },
     {

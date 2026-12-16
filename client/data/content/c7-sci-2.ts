@@ -147,6 +147,126 @@ export const c7Sci2: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>The stomach releases hydrochloric acid, which kills bacteria.</div>"
+    },
+    {
+      "id": "c7-sci-2-mcq-11",
+      "question": "<div style='text-align: justify;'>Bile juice helps in the digestion of:</div>",
+      "options": [
+        "A):   Fats",
+        "B):   Proteins",
+        "C):   Starch",
+        "D):   Cellulose"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Bile is made in the liver and helps to digest fats.</div>"
+    },
+    {
+      "id": "c7-sci-2-mcq-12",
+      "question": "<div style='text-align: justify;'>Digestion of starch begins in the:</div>",
+      "options": [
+        "A):   Stomach",
+        "B):   Small intestine",
+        "C):   Large intestine",
+        "D):   Mouth"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Saliva in the mouth starts the digestion of starch.</div>"
+    },
+    {
+      "id": "c7-sci-2-mcq-13",
+      "question": "<div style='text-align: justify;'>Proteins are broken down into:</div>",
+      "options": [
+        "A):   Fatty acids",
+        "B):   Glycerol",
+        "C):   Sugar",
+        "D):   Amino acids"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>On digestion, proteins are broken down into amino acids.</div>"
+    },
+    {
+      "id": "c7-sci-2-mcq-14",
+      "question": "<div style='text-align: justify;'>Carbohydrates are broken down into simple:</div>",
+      "options": [
+        "A):   Sugars",
+        "B):   Amino acids",
+        "C):   Fatty acids",
+        "D):   Vitamins"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>On digestion, carbohydrates are broken down into simple sugars.</div>"
+    },
+    {
+      "id": "c7-sci-2-mcq-15",
+      "question": "<div style='text-align: justify;'>The removal of undigested food from the body is called:</div>",
+      "options": [
+        "A):   Ingestion",
+        "B):   Absorption",
+        "C):   Assimilation",
+        "D):   Egestion"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Egestion is the removal of undigested food from the body.</div>"
+    },
+    {
+      "id": "c7-sci-2-mcq-16",
+      "question": "<div style='text-align: justify;'>Using the absorbed food for energy and growth is called:</div>",
+      "options": [
+        "A):   Assimilation",
+        "B):   Egestion",
+        "C):   Ingestion",
+        "D):   Digestion"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Assimilation is using the absorbed food for energy and growth.</div>"
+    },
+    {
+      "id": "c7-sci-2-mcq-17",
+      "question": "<div style='text-align: justify;'>Ruminants can digest cellulose because they have:</div>",
+      "options": [
+        "A):   Large teeth",
+        "B):   A long tongue",
+        "C):   Hydrochloric acid",
+        "D):   Special bacteria in the stomach"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Bacteria in the stomach of ruminants digest cellulose.</div>"
+    },
+    {
+      "id": "c7-sci-2-mcq-18",
+      "question": "<div style='text-align: justify;'>Which part mixes food with saliva in the mouth?</div>",
+      "options": [
+        "A):   Tongue",
+        "B):   Stomach",
+        "C):   Liver",
+        "D):   Gall bladder"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The tongue moves the food and mixes it with saliva.</div>"
+    },
+    {
+      "id": "c7-sci-2-mcq-19",
+      "question": "<div style='text-align: justify;'>Glucose gives us instant energy because it:</div>",
+      "options": [
+        "A):   Is a protein",
+        "B):   Is a fat",
+        "C):   Is directly absorbed into the blood",
+        "D):   Is stored in the liver"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Glucose is a simple sugar, so it is directly absorbed into the blood.</div>"
+    },
+    {
+      "id": "c7-sci-2-mcq-20",
+      "question": "<div style='text-align: justify;'>Saliva is released by the:</div>",
+      "options": [
+        "A):   Liver",
+        "B):   Pancreas",
+        "C):   Thyroid",
+        "D):   Salivary glands"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Salivary glands release saliva into the mouth.</div>"
     }
   ],
   "summary": [],

@@ -134,6 +134,126 @@ export const c7Hist3: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>Minhaj-i-Siraj was the chronicler who wrote about Raziyya Sultan.</div>"
+    },
+    {
+      "id": "c7h3-mcq-11",
+      "question": "<div style='text-align: justify;'>Land grants given to military commanders by the Sultans were called:</div>",
+      "options": [
+        "A):   Vetti",
+        "B):   Brahmadeya",
+        "C):   Iqta",
+        "D):   Tanda"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Iqtas were land grants given to military commanders.</div>"
+    },
+    {
+      "id": "c7h3-mcq-12",
+      "question": "<div style='text-align: justify;'>The holder of an iqta was called a:</div>",
+      "options": [
+        "A):   Samanta",
+        "B):   Zamindar",
+        "C):   Subadar",
+        "D):   Muqti"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The holder of an iqta was called a muqti.</div>"
+    },
+    {
+      "id": "c7h3-mcq-13",
+      "question": "<div style='text-align: justify;'>Kharaj was a tax on:</div>",
+      "options": [
+        "A):   Trade",
+        "B):   Houses",
+        "C):   Cultivation",
+        "D):   Cattle"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Kharaj was a tax on cultivation, about 50 per cent of the produce.</div>"
+    },
+    {
+      "id": "c7h3-mcq-14",
+      "question": "<div style='text-align: justify;'>A fortified settlement with soldiers is called a:</div>",
+      "options": [
+        "A):   Garrison town",
+        "B):   Port town",
+        "C):   Temple town",
+        "D):   Market village"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A garrison town is a fortified settlement with soldiers.</div>"
+    },
+    {
+      "id": "c7h3-mcq-15",
+      "question": "<div style='text-align: justify;'>Which was the last dynasty of the Delhi Sultanate?</div>",
+      "options": [
+        "A):   Slave",
+        "B):   Khalji",
+        "C):   Tughluq",
+        "D):   Lodi"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Lodis were the last dynasty of the Delhi Sultanate.</div>"
+    },
+    {
+      "id": "c7h3-mcq-16",
+      "question": "<div style='text-align: justify;'>In which year did Raziyya Sultan become the ruler of Delhi?</div>",
+      "options": [
+        "A):   1191",
+        "B):   1526",
+        "C):   1236",
+        "D):   1739"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Raziyya Sultan became the ruler of Delhi in 1236.</div>"
+    },
+    {
+      "id": "c7h3-mcq-17",
+      "question": "<div style='text-align: justify;'>The Tomara Rajputs of Delhi were defeated by the:</div>",
+      "options": [
+        "A):   Chauhans",
+        "B):   Mughals",
+        "C):   Khaljis",
+        "D):   Lodis"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Chauhans defeated the Tomara Rajputs.</div>"
+    },
+    {
+      "id": "c7h3-mcq-18",
+      "question": "<div style='text-align: justify;'>Alauddin Khalji kept a huge army mainly to face:</div>",
+      "options": [
+        "A):   Mughal attacks",
+        "B):   Portuguese attacks",
+        "C):   Maratha attacks",
+        "D):   Mongol invasions"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Alauddin Khalji faced major Mongol invasions, so he kept a huge army.</div>"
+    },
+    {
+      "id": "c7h3-mcq-19",
+      "question": "<div style='text-align: justify;'>Sultan Zain-ul-Abidin of Kashmir is known as:</div>",
+      "options": [
+        "A):   Nund Rishi",
+        "B):   Lal Ded",
+        "C):   Bud Shah",
+        "D):   Ananga Pala"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Sultan Zain-ul-Abidin is known as Bud Shah.</div>"
+    },
+    {
+      "id": "c7h3-mcq-20",
+      "question": "<div style='text-align: justify;'>Why did the Delhi Sultans cut down forests?</div>",
+      "options": [
+        "A):   To build ships",
+        "B):   To make paper",
+        "C):   To make charcoal",
+        "D):   To expand agriculture"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Sultans cleared forests to expand farming and increase tax revenue.</div>"
     }
   ],
   "summary": [],

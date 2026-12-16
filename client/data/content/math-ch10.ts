@@ -112,7 +112,7 @@ export const mathCh10: ChapterContent = {
             "D):   Diameter"
         ],
         "correctAnswer": "B",
-        "explanation": "By definition, a line that intersects a circle at two distinct points is called a secant, whereas a line touching at only one point is a tangent."
+        "explanation": "A line that meets a circle at two distinct points is called a secant."
     },
     {
         "id": "ch10-mcq-2",
@@ -124,7 +124,7 @@ export const mathCh10: ChapterContent = {
             "D):   Infinitely many"
         ],
         "correctAnswer": "A",
-        "explanation": "Every straight line passing through a point inside a circle intersects the circle at two points (secant). Therefore, no tangent can be drawn from an interior point."
+        "explanation": "Every line through an inside point cuts the circle twice, so no tangent is possible."
     },
     {
         "id": "ch10-mcq-3",
@@ -136,7 +136,7 @@ export const mathCh10: ChapterContent = {
             "D):   Infinitely many"
         ],
         "correctAnswer": "B",
-        "explanation": "Parallel tangents can only occur at the two diametrically opposite endpoints of a diameter. Hence, there are at most 2 parallel tangents for any direction."
+        "explanation": "Tangents in one direction can touch only at the two ends of a diameter."
     },
     {
         "id": "ch10-mcq-4",
@@ -148,7 +148,7 @@ export const mathCh10: ChapterContent = {
             "D):   180°"
         ],
         "correctAnswer": "C",
-        "explanation": "According to Theorem 10.1, the tangent at any point of a circle is perpendicular (90°) to the radius through the point of contact."
+        "explanation": "The tangent at any point is perpendicular to the radius through that point."
     },
     {
         "id": "ch10-mcq-5",
@@ -160,7 +160,7 @@ export const mathCh10: ChapterContent = {
             "D):   3"
         ],
         "correctAnswer": "C",
-        "explanation": "From any point lying strictly outside a circle, exactly two tangents can be drawn to the circle, and both tangents have equal length."
+        "explanation": "Exactly two tangents can be drawn to a circle from a point outside it."
     },
     {
         "id": "ch10-mcq-6",
@@ -172,7 +172,7 @@ export const mathCh10: ChapterContent = {
             "D):   24.5 cm"
         ],
         "correctAnswer": "A",
-        "explanation": "In right triangle OPQ (hypotenuse OQ = 25 cm, tangent PQ = 24 cm), r = √(25² − 24²) = √(625 − 576) = √49 = 7 cm."
+        "explanation": "r = √(25² − 24²) = √(625 − 576) = √49 = 7 cm."
     },
     {
         "id": "ch10-mcq-7",
@@ -184,7 +184,7 @@ export const mathCh10: ChapterContent = {
             "D):   90°"
         ],
         "correctAnswer": "B",
-        "explanation": "In quadrilateral OPTQ, ∠P = ∠Q = 90°. Since opposite angles are supplementary, ∠PTQ = 180° − 110° = 70°."
+        "explanation": "In OPTQ, ∠P = ∠Q = 90°, so ∠PTQ = 180° − 110° = 70°."
     },
     {
         "id": "ch10-mcq-8",
@@ -196,7 +196,7 @@ export const mathCh10: ChapterContent = {
             "D):   80°"
         ],
         "correctAnswer": "A",
-        "explanation": "∠AOB = 180° − 80° = 100°. Since the line joining the external point to the centre bisects the angle at the centre, ∠POA = 100° / 2 = 50°."
+        "explanation": "∠AOB = 180° − 80° = 100°, and OP bisects it, so ∠POA = 50°."
     },
     {
         "id": "ch10-mcq-9",
@@ -208,7 +208,7 @@ export const mathCh10: ChapterContent = {
             "D):   √119 cm"
         ],
         "correctAnswer": "D",
-        "explanation": "In right-angled triangle OPQ, PQ² = OQ² − OP² = 12² − 5² = 144 − 25 = 119. Hence, PQ = √119 cm."
+        "explanation": "PQ² = OQ² − OP² = 12² − 5² = 119, so PQ = √119 cm."
     },
     {
         "id": "ch10-mcq-10",
@@ -220,7 +220,7 @@ export const mathCh10: ChapterContent = {
             "D):   6 cm"
         ],
         "correctAnswer": "D",
-        "explanation": "Radius r = √(5² − 4²) = √(25 − 16) = √9 = 3 cm. Therefore, diameter = 2r = 2 × 3 = 6 cm."
+        "explanation": "r = √(5² − 4²) = 3 cm, so the diameter = 2 × 3 = 6 cm."
     },
     {
         "id": "ch10-mcq-11",
@@ -232,7 +232,7 @@ export const mathCh10: ChapterContent = {
             "D):   10 cm"
         ],
         "correctAnswer": "C",
-        "explanation": "Half the chord length is √(5² − 3²) = √(25 − 9) = √16 = 4 cm. The perpendicular from the centre bisects the chord, so full chord length = 2 × 4 = 8 cm."
+        "explanation": "Half chord = √(5² − 3²) = 4 cm, so the chord = 2 × 4 = 8 cm."
     },
     {
         "id": "ch10-mcq-12",
@@ -244,7 +244,7 @@ export const mathCh10: ChapterContent = {
             "D):   Rhombus"
         ],
         "correctAnswer": "D",
-        "explanation": "For any circumscribed quadrilateral, AB + CD = AD + BC. In a parallelogram, opposite sides are equal, leading to 2AB = 2AD ⇒ AB = AD. A parallelogram with equal adjacent sides is a rhombus."
+        "explanation": "AB + CD = AD + BC and opposite sides are equal, so AB = AD: a rhombus."
     },
     {
         "id": "ch10-mcq-13",
@@ -256,7 +256,7 @@ export const mathCh10: ChapterContent = {
             "D):   (3/2)√3 cm"
         ],
         "correctAnswer": "A",
-        "explanation": "OP bisects the angle between the tangents, so ∠APO = 30°. In right triangle OAP, tan 30° = OA / AP ⇒ 1/√3 = 3 / AP ⇒ AP = 3√3 cm."
+        "explanation": "OP bisects the 60° angle, so tan 30° = 3/AP, giving AP = 3√3 cm."
     },
     {
         "id": "ch10-mcq-14",
@@ -268,11 +268,11 @@ export const mathCh10: ChapterContent = {
             "D):   AD + CD"
         ],
         "correctAnswer": "A",
-        "explanation": "The tangents drawn from each vertex to the circle are equal (Theorem 10.2). Adding these equal tangent lengths gives: AB + CD = AD + BC."
+        "explanation": "Tangents from each vertex are equal; adding them gives AB + CD = AD + BC."
     },
     {
         "id": "ch10-mcq-15",
-        "question": "In the figure, if PA and PB are tangents to the circle with centre O such that ∠APB = 50°, then ∠OAB is equal to:",
+        "question": "If PA and PB are tangents to the circle with centre O such that ∠APB = 50°, then ∠OAB is equal to:",
         "options": [
             "A):   25°",
             "B):   40°",
@@ -280,7 +280,7 @@ export const mathCh10: ChapterContent = {
             "D):   65°"
         ],
         "correctAnswer": "A",
-        "explanation": "In isosceles ΔPAB (PA = PB), ∠PAB = (180° − 50°) / 2 = 130° / 2 = 65°. Since radius OA ⊥ PA (∠OAP = 90°), ∠OAB = 90° − 65° = 25° (Notice ∠OAB = (1/2) ∠APB = 25°)."
+        "explanation": "∠PAB = (180° − 50°)/2 = 65° and ∠OAP = 90°, so ∠OAB = 90° − 65° = 25°."
     },
     {
         "id": "ch10-mcq-16",
@@ -292,7 +292,7 @@ export const mathCh10: ChapterContent = {
             "D):   26 cm"
         ],
         "correctAnswer": "C",
-        "explanation": "Half the chord = √(13² − 5²) = √(169 − 25) = √144 = 12 cm. Full chord length = 2 × 12 = 24 cm."
+        "explanation": "Half chord = √(13² − 5²) = √144 = 12 cm, so the chord = 24 cm."
     },
     {
         "id": "ch10-mcq-17",
@@ -304,7 +304,7 @@ export const mathCh10: ChapterContent = {
             "D):   50°"
         ],
         "correctAnswer": "D",
-        "explanation": "The angle between two tangents and the angle between their radii are supplementary: Angle = 180° − 130° = 50°."
+        "explanation": "The two angles are supplementary, so the angle = 180° − 130° = 50°."
     },
     {
         "id": "ch10-mcq-18",
@@ -328,7 +328,7 @@ export const mathCh10: ChapterContent = {
             "D):   They intersect at the centre"
         ],
         "correctAnswer": "B",
-        "explanation": "Tangents drawn at the endpoints of a diameter are parallel because the alternate interior angles formed with the diameter are both right angles (90°)."
+        "explanation": "Both tangents are perpendicular to the same diameter, so they are parallel."
     },
     {
         "id": "ch10-mcq-20",
@@ -340,7 +340,7 @@ export const mathCh10: ChapterContent = {
             "D):   10 cm"
         ],
         "correctAnswer": "D",
-        "explanation": "Half the chord = 16 / 2 = 8 cm. In the right triangle formed with radius r = 6 cm, R = √(8² + 6²) = √(64 + 36) = √100 = 10 cm."
+        "explanation": "Half chord = 8 cm, so R = √(8² + 6²) = √100 = 10 cm."
     },
     {
         "id": "ch10-mcq-21",
@@ -352,7 +352,7 @@ export const mathCh10: ChapterContent = {
             "D):   Rhombus only"
         ],
         "correctAnswer": "C",
-        "explanation": "Since ∠P = 90° and ∠A = ∠B = 90°, ∠O must also be 90°. All four angles are 90°, and adjacent sides OA = OB = radius. A rectangle with equal adjacent sides is a square."
+        "explanation": "All four angles are 90° and OA = OB, so OAPB is a square."
     },
     {
         "id": "ch10-mcq-22",
@@ -364,7 +364,7 @@ export const mathCh10: ChapterContent = {
             "D):   Right angles"
         ],
         "correctAnswer": "B",
-        "explanation": "As proved in Exercise 10.2 Q13, opposite sides of a circumscribing quadrilateral always subtend supplementary angles (sum = 180°) at the centre of the circle."
+        "explanation": "Opposite sides subtend angles at the centre that add up to 180°."
     },
     {
         "id": "ch10-mcq-23",
@@ -388,7 +388,7 @@ export const mathCh10: ChapterContent = {
             "D):   25/3 cm"
         ],
         "correctAnswer": "B",
-        "explanation": "As solved in Example 3, OR = √(5² − 4²) = 3 cm. By similar triangles ΔTPR ~ ΔPOR, TP / 5 = 4 / 3 ⇒ TP = 20/3 cm = 6.67 cm."
+        "explanation": "OR = √(5² − 4²) = 3 cm, and similar triangles give TP/5 = 4/3, so TP = 20/3 cm."
     },
     {
         "id": "ch10-mcq-25",
@@ -400,7 +400,7 @@ export const mathCh10: ChapterContent = {
             "D):   12 cm"
         ],
         "correctAnswer": "C",
-        "explanation": "Two parallel tangents can only be drawn at the endpoints of a diameter. Hence, the distance between them is the diameter = 2 × 4.5 = 9 cm."
+        "explanation": "Parallel tangents touch at the ends of a diameter, so distance = 2 × 4.5 = 9 cm."
     }
 ],
   isHtmlView: true,

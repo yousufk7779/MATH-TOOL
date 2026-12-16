@@ -27,7 +27,7 @@ export const c11Phy9Mcqs = [
       "D):   3 kB T"
     ],
     "correctAnswer": "B",
-    "explanation": "Every molecule has 3 independent translational degrees of freedom in 3D space. By equipartition, each degree of freedom has mean energy (1/2) kB T, giving a total translational kinetic energy of (3/2) kB T per molecule, regardless of molecular mass."
+    "explanation": "3 translational degrees of freedom × (1/2) kB T each = (3/2) kB T per molecule."
   },
   {
     "id": "c11-phy-9-mcq-3",
@@ -39,7 +39,7 @@ export const c11Phy9Mcqs = [
       "D):   P = (3/2) E"
     ],
     "correctAnswer": "C",
-    "explanation": "Since pressure is P = (1/3) ρ v(rms)² and translational kinetic energy density is E = (1/2) ρ v(rms)², we immediately obtain P = (2/3) E."
+    "explanation": "P = (1/3)ρv(rms)² and E = (1/2)ρv(rms)², so P = (2/3) E."
   },
   {
     "id": "c11-phy-9-mcq-4",
@@ -51,7 +51,7 @@ export const c11Phy9Mcqs = [
       "D):   5"
     ],
     "correctAnswer": "D",
-    "explanation": "A rigid diatomic molecule at room temperature has 3 translational degrees of freedom (center-of-mass motion) plus 2 rotational degrees of freedom (rotation about perpendicular axes orthogonal to the internuclear axis), totaling 3 + 2 = 5 degrees of freedom."
+    "explanation": "A rigid diatomic molecule has 3 translational + 2 rotational = 5 degrees of freedom."
   },
   {
     "id": "c11-phy-9-mcq-5",
@@ -63,7 +63,7 @@ export const c11Phy9Mcqs = [
       "D):   Molecular speed approaches the speed of light"
     ],
     "correctAnswer": "A",
-    "explanation": "From (1/2) m v(rms)² = (3/2) kB T, setting T = 0 K implies v(rms) = 0. Classically, all random thermal translational motion completely halts at absolute zero."
+    "explanation": "(1/2)mv(rms)² = (3/2)kB T, so at T = 0 K, v(rms) = 0: motion stops."
   },
   {
     "id": "c11-phy-9-mcq-6",
@@ -75,7 +75,7 @@ export const c11Phy9Mcqs = [
       "D):   2 : 3 : 4"
     ],
     "correctAnswer": "B",
-    "explanation": "The characteristic Maxwellian speeds are v(mp) = √(2RT/M), v(avg) = √(8RT / π M), and v(rms) = √(3RT/M). Their ratio is √2 : √(8 / π) : √3 ≈ 1 : 1.128 : 1.224, proving v(mp) < v(avg) < v(rms)."
+    "explanation": "v(mp) = √(2RT/M), v(avg) = √(8RT/πM), v(rms) = √(3RT/M): ratio √2 : √(8/π) : √3."
   },
   {
     "id": "c11-phy-9-mcq-7",
@@ -87,7 +87,7 @@ export const c11Phy9Mcqs = [
       "D):   Sixteen times its initial value (16 v(rms))"
     ],
     "correctAnswer": "C",
-    "explanation": "Since v(rms) = √(3RT/M) ∝ √T, quadrupling temperature (T → 4T) causes the rms speed to scale by √4 = 2 times."
+    "explanation": "v(rms) ∝ √T, so T → 4T makes v(rms) √4 = 2 times."
   },
   {
     "id": "c11-phy-9-mcq-8",
@@ -99,7 +99,7 @@ export const c11Phy9Mcqs = [
       "D):   Square of molecular diameter (d²)"
     ],
     "correctAnswer": "D",
-    "explanation": "From the fundamental derivation λ = (1 / √2 π n d²), the mean free path is inversely proportional to the collision cross-sectional area π d², and therefore inversely proportional to d²."
+    "explanation": "λ = 1/(√2 π n d²), so λ ∝ 1/d²."
   },
   {
     "id": "c11-phy-9-mcq-9",
@@ -111,7 +111,7 @@ export const c11Phy9Mcqs = [
       "D):   Zero"
     ],
     "correctAnswer": "A",
-    "explanation": "In an isothermal expansion P = nRT/V. Work done is W = ∫ P dV from V₁ to V₂ = nRT ∫ dV/V = nRT ln(V₂/V₁)."
+    "explanation": "P = nRT/V, so W = ∫ P dV = nRT ln(V₂/V₁)."
   },
   {
     "id": "c11-phy-9-mcq-10",
@@ -123,7 +123,7 @@ export const c11Phy9Mcqs = [
       "D):   2.00"
     ],
     "correctAnswer": "B",
-    "explanation": "For a monoatomic gas, Cᵥ = (3/2) R and Cₚ = (5/2) R. The adiabatic index is γ = 1 + (2/f) = 1 + (2/3) = (5/3) ≈ 1.67."
+    "explanation": "γ = 1 + 2/f = 1 + 2/3 = 5/3 ≈ 1.67."
   },
   {
     "id": "c11-phy-9-mcq-11",
@@ -135,7 +135,7 @@ export const c11Phy9Mcqs = [
       "D):   R T"
     ],
     "correctAnswer": "C",
-    "explanation": "The Law of Equipartition states that each independent coordinate or momentum appearing quadratically in the energy Hamiltonian carries an average thermal energy of precisely (1/2) kB T."
+    "explanation": "Equipartition: each quadratic degree of freedom has average energy (1/2) kB T."
   },
   {
     "id": "c11-phy-9-mcq-12",
@@ -147,7 +147,7 @@ export const c11Phy9Mcqs = [
       "D):   The square root of its molar mass (√M)"
     ],
     "correctAnswer": "D",
-    "explanation": "The diffusion rate is proportional to molecular speed: r ∝ v(rms) = √(3RT/M) ⇒ r ∝ (1 / √M). Hence lighter gases diffuse faster than heavier gases."
+    "explanation": "Rate ∝ v(rms) = √(3RT/M), so r ∝ 1/√M."
   },
   {
     "id": "c11-phy-9-mcq-13",
@@ -159,7 +159,7 @@ export const c11Phy9Mcqs = [
       "D):   High temperature and high pressure"
     ],
     "correctAnswer": "A",
-    "explanation": "At high temperature, molecular kinetic energies are large enough to overcome intermolecular attractions (a/V² ≈ 0). At low pressure, the container volume is enormous, making actual molecular volume completely negligible (b ≪ V)."
+    "explanation": "High T makes attractions negligible; low P makes molecular volume negligible."
   },
   {
     "id": "c11-phy-9-mcq-14",
@@ -171,7 +171,7 @@ export const c11Phy9Mcqs = [
       "D):   R"
     ],
     "correctAnswer": "B",
-    "explanation": "In a solid lattice, each atom behaves as a 3D harmonic oscillator with 6 quadratic energy terms (3 kinetic + 3 potential). Total internal energy is U = 6 × (1/2) R T = 3 R T, yielding C = (dU/dT) = 3 R ≈ 24.94 J/mol K."
+    "explanation": "Each atom has 6 energy terms: U = 6 × (1/2)RT = 3RT, so C = 3R ≈ 24.9 J/mol K."
   },
   {
     "id": "c11-phy-9-mcq-15",
@@ -183,7 +183,7 @@ export const c11Phy9Mcqs = [
       "D):   1.38 × 10⁻²³"
     ],
     "correctAnswer": "C",
-    "explanation": "By Avogadro's hypothesis, 1 mole of any ideal gas occupies 22.4 L at STP (0°C, 1 atm) and contains exactly NA = 6.022 × 10²³ molecules."
+    "explanation": "One mole of any gas fills 22.4 L at STP and has NA = 6.022 × 10²³ molecules."
   },
   {
     "id": "c11-phy-9-mcq-16",
@@ -195,7 +195,7 @@ export const c11Phy9Mcqs = [
       "D):   4800 K"
     ],
     "correctAnswer": "D",
-    "explanation": "For equal rms speeds, T/M is the same for both gases: T(O₂)/32 = 300/2 = 150. So T(O₂) = 150 × 32 = 4800 K."
+    "explanation": "Equal rms speed needs equal T/M: T/32 = 300/2 = 150, so T = 4800 K."
   },
   {
     "id": "c11-phy-9-mcq-17",
@@ -207,7 +207,7 @@ export const c11Phy9Mcqs = [
       "D):   Be halved"
     ],
     "correctAnswer": "A",
-    "explanation": "RMS speed is v(rms) = √(3RT/M). At constant temperature T, v(rms) is strictly constant. When pressure is doubled density ρ also doubles, so the ratio P/ρ remains invariant."
+    "explanation": "v(rms) = √(3RT/M) depends only on T, so at constant T it does not change."
   },
   {
     "id": "c11-phy-9-mcq-18",
@@ -219,7 +219,7 @@ export const c11Phy9Mcqs = [
       "D):   1.33"
     ],
     "correctAnswer": "B",
-    "explanation": "Cᵥ of the mixture = (1 × 1.5R + 1 × 2.5R)/2 = 2.0R. Then Cₚ = 2.0R + R = 3.0R. Hence γ = Cₚ/Cᵥ = 3.0R/2.0R = 1.50."
+    "explanation": "Cᵥ = (1.5R + 2.5R)/2 = 2R, Cₚ = 3R, so γ = 3R/2R = 1.50."
   },
   {
     "id": "c11-phy-9-mcq-19",
@@ -231,11 +231,11 @@ export const c11Phy9Mcqs = [
       "D):   64"
     ],
     "correctAnswer": "C",
-    "explanation": "For an adiabatic process P₁V₁ᵞ = P₂V₂ᵞ. So P₂ = P₁(V₁/V₂)ᵞ = P₁ × 8 to the power 5/3 = P₁ × 2⁵ = 32 P₁."
+    "explanation": "P₂ = P₁(V₁/V₂)ᵞ = P₁ × 8 to the power 5/3 = 2⁵ P₁ = 32 P₁."
   },
   {
     "id": "c11-phy-9-mcq-20",
-    "question": "A sealed rigid container holds a fixed mass of gas. If the container volume is halved at constant temperature, what happens to the mean free path λ of the molecules?",
+    "question": "A sealed container holds a fixed mass of gas. If the container volume is halved at constant temperature, what happens to the mean free path λ of the molecules?",
     "options": [
       "A):   It quadruples",
       "B):   It doubles",
@@ -243,7 +243,7 @@ export const c11Phy9Mcqs = [
       "D):   It is halved"
     ],
     "correctAnswer": "D",
-    "explanation": "Mean free path is λ = (V / √2 π N d²) ∝ V. When the volume is halved for a fixed number of molecules N, the number density doubles, causing the mean free path to decrease to half its original value."
+    "explanation": "λ = V/(√2 π N d²) ∝ V, so halving V halves λ."
   },
   {
     "id": "c11-phy-9-mcq-21",
@@ -255,7 +255,7 @@ export const c11Phy9Mcqs = [
       "D):   √γ"
     ],
     "correctAnswer": "A",
-    "explanation": "Speed of sound is v(s) = √(γ R T/M) and molecular rms speed is v(rms) = √(3 R T/M). Dividing gives (v(s)/v(rms)) = √(γ / 3)."
+    "explanation": "v(s) = √(γRT/M) and v(rms) = √(3RT/M), so v(s)/v(rms) = √(γ/3)."
   },
   {
     "id": "c11-phy-9-mcq-22",
@@ -267,7 +267,7 @@ export const c11Phy9Mcqs = [
       "D):   1 : 2√2"
     ],
     "correctAnswer": "B",
-    "explanation": "Total translational kinetic energy in volume V is E = (3/2) P V. Since both containers have identical pressure P and volume V, their total translational kinetic energies are equal: E₁ : E₂ = 1 : 1."
+    "explanation": "Total translational KE = (3/2)PV; P and V are equal, so E₁ : E₂ = 1 : 1."
   },
   {
     "id": "c11-phy-9-mcq-23",
@@ -279,7 +279,7 @@ export const c11Phy9Mcqs = [
       "D):   The rotational degrees of freedom of the molecules"
     ],
     "correctAnswer": "C",
-    "explanation": "The constant a represents the correction for mutual intermolecular attractive forces, which pull molecules toward the interior of the gas as they approach the container walls, reducing the observed wall pressure."
+    "explanation": "a corrects for intermolecular attraction, which lowers the pressure on the walls."
   },
   {
     "id": "c11-phy-9-mcq-24",
@@ -291,7 +291,7 @@ export const c11Phy9Mcqs = [
       "D):   3741 J"
     ],
     "correctAnswer": "D",
-    "explanation": "For 1 mole, translational kinetic energy is E = (3/2) R T = 1.5 × 8.314 × 300 = 3741.3 J ≈ 3741 J."
+    "explanation": "E = (3/2)RT = 1.5 × 8.314 × 300 ≈ 3741 J."
   },
   {
     "id": "c11-phy-9-mcq-25",
@@ -303,6 +303,6 @@ export const c11Phy9Mcqs = [
       "D):   Cₚ = (9/2) R, γ = (9/7) ≈ 1.29"
     ],
     "correctAnswer": "D",
-    "explanation": "With active vibration (f = 7), Cᵥ = (7/2)R. Using Mayer's relation: Cₚ = Cᵥ + R = (9/2)R. The adiabatic index is γ = Cₚ/Cᵥ = 9/7 ≈ 1.29."
+    "explanation": "f = 7: Cᵥ = (7/2)R, Cₚ = Cᵥ + R = (9/2)R, so γ = 9/7 ≈ 1.29."
   }
 ];

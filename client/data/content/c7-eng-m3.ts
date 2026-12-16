@@ -209,6 +209,54 @@ export const c7EngM3: ChapterContent = {
       ],
       "correctAnswer": "D",
       "explanation": "<div style='text-align: justify;'>The stag was proud of his horns.</div>"
+    },
+    {
+      "id": "c7-eng-m3-mcq-17",
+      "question": "<div style='text-align: justify;'>How did the king feel after he lost his temper with the courtier?</div>",
+      "options": [
+        "A):   Guilty",
+        "B):   Proud",
+        "C):   Happy",
+        "D):   Hungry"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The king felt guilty and said sorry to the courtier.</div>"
+    },
+    {
+      "id": "c7-eng-m3-mcq-18",
+      "question": "<div style='text-align: justify;'>What did Gopal do to his face for his plan?</div>",
+      "options": [
+        "A):   He painted it red",
+        "B):   He half-shaved it",
+        "C):   He covered it with a cloth",
+        "D):   He washed it with milk"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Gopal half-shaved his face as part of his plan.</div>"
+    },
+    {
+      "id": "c7-eng-m3-mcq-19",
+      "question": "<div style='text-align: justify;'>What does the word ‘downcast’ mean?</div>",
+      "options": [
+        "A):   very happy",
+        "B):   very angry",
+        "C):   looking downwards; sad",
+        "D):   wide awake"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Downcast’ means looking downwards; sad.</div>"
+    },
+    {
+      "id": "c7-eng-m3-mcq-20",
+      "question": "<div style='text-align: justify;'>On the way to the palace, what did people look at?</div>",
+      "options": [
+        "A):   The hilsa-fish",
+        "B):   The king’s guards",
+        "C):   The market",
+        "D):   Gopal’s strange looks"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>People looked at Gopal’s strange looks and not at the fish.</div>"
     }
   ],
   "summary": [],

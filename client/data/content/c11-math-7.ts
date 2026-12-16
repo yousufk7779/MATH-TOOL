@@ -94,7 +94,7 @@ export const c11Math7: ChapterContent = {
         "D):   n + 1"
       ],
       "correctAnswer": "D",
-      "explanation": "Since r ranges from 0 to n in the summation formula ∑ ⁿCᵣ aⁿ⁻ʳ bʳ, there are exactly (n + 1) terms."
+      "explanation": "r runs from 0 to n in ⁿCᵣ aⁿ⁻ʳ bʳ, so there are n + 1 terms."
     },
     {
       "id": "c11-math-7-mcq-2",
@@ -130,7 +130,7 @@ export const c11Math7: ChapterContent = {
         "D):   Depends on the value of a and b"
       ],
       "correctAnswer": "B",
-      "explanation": "When n is even, the total number of terms (n + 1) is odd, so there is exactly one central middle term at position (n/2 + 1)."
+      "explanation": "For even n, n + 1 terms is odd, so there is one middle term, the (n/2 + 1)th."
     },
     {
       "id": "c11-math-7-mcq-5",
@@ -178,7 +178,7 @@ export const c11Math7: ChapterContent = {
         "D):   20"
       ],
       "correctAnswer": "D",
-      "explanation": "Tᵣ₊₁ = ⁶Cᵣ x⁶⁻ʳ (1/x)ʳ = ⁶Cᵣ x⁶⁻²ʳ. For constant term, 6 − 2r = 0 ⇒ r = 3. Term = ⁶C₃ = 20."
+      "explanation": "Tᵣ₊₁ = ⁶Cᵣ x⁶⁻²ʳ; 6 − 2r = 0 gives r = 3, so the term is ⁶C₃ = 20."
     },
     {
       "id": "c11-math-7-mcq-9",
@@ -190,7 +190,7 @@ export const c11Math7: ChapterContent = {
         "D):   64"
       ],
       "correctAnswer": "D",
-      "explanation": "9ⁿ⁺¹ = (1 + 8)ⁿ⁺¹ = 1 + 8(n + 1) + 64k = 8n + 9 + 64k ⇒ 9ⁿ⁺¹ − 8n − 9 = 64k, which is divisible by 64."
+      "explanation": "9ⁿ⁺¹ = (1 + 8)ⁿ⁺¹ = 1 + 8(n + 1) + 64k, so 9ⁿ⁺¹ − 8n − 9 = 64k."
     },
     {
       "id": "c11-math-7-mcq-10",
@@ -214,7 +214,7 @@ export const c11Math7: ChapterContent = {
         "D):   122472 x⁵ y⁵"
       ],
       "correctAnswer": "A",
-      "explanation": "n = 10 (even). Middle term is 6th term (r = 5): T₆ = ¹⁰C₅ (x/3)⁵ (9y)⁵ = 252 × (x⁵/243) × 59049 y⁵ = 61236 x⁵ y⁵."
+      "explanation": "T₆ = ¹⁰C₅ (x/3)⁵ (9y)⁵ = 252 × 3⁵ x⁵ y⁵ = 61236 x⁵ y⁵."
     },
     {
       "id": "c11-math-7-mcq-12",
@@ -238,7 +238,7 @@ export const c11Math7: ChapterContent = {
         "D):   Reciprocals of each other"
       ],
       "correctAnswer": "C",
-      "explanation": "Coefficient of aᵐ is ᵐ⁺ⁿCₘ and coefficient of aⁿ is ᵐ⁺ⁿCₙ. By the complementary property ᵐ⁺ⁿCₘ = ᵐ⁺ⁿCₙ, they are equal."
+      "explanation": "ᵐ⁺ⁿCₘ = ᵐ⁺ⁿCₙ, so the coefficients of aᵐ and aⁿ are equal."
     },
     {
       "id": "c11-math-7-mcq-14",
@@ -250,7 +250,7 @@ export const c11Math7: ChapterContent = {
         "D):   n = 7, r = 3"
       ],
       "correctAnswer": "D",
-      "explanation": "ⁿCᵣ₋₂ : ⁿCᵣ₋₁ : ⁿCᵣ = 1 : 3 : 5 gives n − 4r + 5 = 0 and 3n − 8r + 3 = 0, solving to n = 7 and r = 3."
+      "explanation": "The ratios give n − 4r + 5 = 0 and 3n − 8r + 3 = 0, so n = 7 and r = 3."
     },
     {
       "id": "c11-math-7-mcq-15",
@@ -262,7 +262,7 @@ export const c11Math7: ChapterContent = {
         "D):   848736"
       ],
       "correctAnswer": "A",
-      "explanation": "(100 − 4)³ = 1000000 − 3(10000)(4) + 3(100)(16) − 64 = 1000000 − 120000 + 4800 − 64 = 884736."
+      "explanation": "(100 − 4)³ = 1000000 − 120000 + 4800 − 64 = 884736."
     },
     {
       "id": "c11-math-7-mcq-16",
@@ -298,7 +298,7 @@ export const c11Math7: ChapterContent = {
         "D):   Only when n is a prime number"
       ],
       "correctAnswer": "B",
-      "explanation": "By expanding aⁿ = [(a − b) + b]ⁿ, all terms contain (a − b) except bⁿ, which cancels out: aⁿ − bⁿ = (a − b)k."
+      "explanation": "aⁿ = [(a − b) + b]ⁿ; every term except bⁿ has (a − b), so it divides aⁿ − bⁿ."
     },
     {
       "id": "c11-math-7-mcq-19",
@@ -322,7 +322,7 @@ export const c11Math7: ChapterContent = {
         "D):   8"
       ],
       "correctAnswer": "A",
-      "explanation": "T₁ = aⁿ = 729, T₂ = naⁿ⁻¹b = 7290 and T₃ = [n(n − 1)/2]aⁿ⁻²b² = 30375. Solving these gives a = 3, b = 5 and n = 6."
+      "explanation": "With a = 3, b = 5, n = 6: 3⁶ = 729, 6 × 3⁵ × 5 = 7290, 15 × 3⁴ × 25 = 30375."
     },
     {
       "id": "c11-math-7-mcq-21",
@@ -358,7 +358,7 @@ export const c11Math7: ChapterContent = {
         "D):   10"
       ],
       "correctAnswer": "D",
-      "explanation": "The ratio of the two terms is 6 to the power (n − 8)/4, and √6 = 6 to the power 1/2. So (n − 8)/4 = 1/2, which gives n − 8 = 2 and n = 10."
+      "explanation": "The ratio is 6 raised to (n − 8)/4; this equals √6, so (n − 8)/4 = 1/2, n = 10."
     },
     {
       "id": "c11-math-7-mcq-24",

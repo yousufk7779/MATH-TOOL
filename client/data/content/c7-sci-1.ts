@@ -46,7 +46,7 @@ export const c7Sci1: ChapterContent = {
       "options": [
         "A):   Autotrophs",
         "B):   Heterotrophs",
-        "C):   Producers",
+        "C):   Parasites",
         "D):   None of these"
       ],
       "correctAnswer": "A",
@@ -147,6 +147,126 @@ export const c7Sci1: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>Oxygen is released during photosynthesis. It is not required for it.</div>"
+    },
+    {
+      "id": "c7-sci-1-mcq-11",
+      "question": "<div style='text-align: justify;'>Organisms that depend on others for their food are called:</div>",
+      "options": [
+        "A):   Heterotrophs",
+        "B):   Autotrophs",
+        "C):   Producers",
+        "D):   Green plants"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Animals and other organisms that depend on others for food are heterotrophs.</div>"
+    },
+    {
+      "id": "c7-sci-1-mcq-12",
+      "question": "<div style='text-align: justify;'>The food made by plants is stored in the form of:</div>",
+      "options": [
+        "A):   Protein",
+        "B):   Fat",
+        "C):   Vitamin",
+        "D):   Starch"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Extra glucose made by plants is changed into starch and stored.</div>"
+    },
+    {
+      "id": "c7-sci-1-mcq-13",
+      "question": "<div style='text-align: justify;'>Which solution is used to test the presence of starch in a leaf?</div>",
+      "options": [
+        "A):   Lime water",
+        "B):   Litmus solution",
+        "C):   Salt solution",
+        "D):   Iodine solution"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Iodine solution turns a leaf with starch blue-black.</div>"
+    },
+    {
+      "id": "c7-sci-1-mcq-14",
+      "question": "<div style='text-align: justify;'>In which form is food made by plants during photosynthesis?</div>",
+      "options": [
+        "A):   Glucose",
+        "B):   Protein",
+        "C):   Fat",
+        "D):   Vitamin"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Plants make food in the form of glucose during photosynthesis.</div>"
+    },
+    {
+      "id": "c7-sci-1-mcq-15",
+      "question": "<div style='text-align: justify;'>During photosynthesis, solar energy is changed into:</div>",
+      "options": [
+        "A):   Heat energy",
+        "B):   Sound energy",
+        "C):   Electrical energy",
+        "D):   Chemical energy"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Plants change solar energy into chemical energy stored in food.</div>"
+    },
+    {
+      "id": "c7-sci-1-mcq-16",
+      "question": "<div style='text-align: justify;'>Which of the following is a saprotroph?</div>",
+      "options": [
+        "A):   Cuscuta",
+        "B):   Mushroom",
+        "C):   Pitcher plant",
+        "D):   Mango tree"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A mushroom is a fungus, which gets food from dead and decaying matter.</div>"
+    },
+    {
+      "id": "c7-sci-1-mcq-17",
+      "question": "<div style='text-align: justify;'>Two different organisms living together and both benefitting from each other is called:</div>",
+      "options": [
+        "A):   Symbiosis",
+        "B):   Parasitism",
+        "C):   Photosynthesis",
+        "D):   Digestion"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>In symbiosis, two different organisms live together and both benefit.</div>"
+    },
+    {
+      "id": "c7-sci-1-mcq-18",
+      "question": "<div style='text-align: justify;'>The Venus fly trap feeds on:</div>",
+      "options": [
+        "A):   Dead leaves",
+        "B):   Living plants",
+        "C):   Fungi",
+        "D):   Insects"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Venus fly trap is an insectivorous plant that catches insects.</div>"
+    },
+    {
+      "id": "c7-sci-1-mcq-19",
+      "question": "<div style='text-align: justify;'>Which of these changes nitrogen into a form that plants can use?</div>",
+      "options": [
+        "A):   Pitcher plant",
+        "B):   Cuscuta",
+        "C):   Bacteria",
+        "D):   Mushroom"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Some bacteria change nitrogen into a form that plants can use.</div>"
+    },
+    {
+      "id": "c7-sci-1-mcq-20",
+      "question": "<div style='text-align: justify;'>Cuscuta (Amarbel) cannot make its own food because it has no:</div>",
+      "options": [
+        "A):   Roots",
+        "B):   Water",
+        "C):   Stem",
+        "D):   Chlorophyll"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Cuscuta has no chlorophyll, so it cannot make its own food.</div>"
     }
   ],
   "summary": [],

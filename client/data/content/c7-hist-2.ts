@@ -134,6 +134,126 @@ export const c7Hist2: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>Vetti was a tax taken in the form of forced labour.</div>"
+    },
+    {
+      "id": "c7h2-mcq-11",
+      "question": "<div style='text-align: justify;'>The Rashtrakutas ruled in which region?</div>",
+      "options": [
+        "A):   Bengal",
+        "B):   Tamil Nadu",
+        "C):   Gujarat and Rajasthan",
+        "D):   Western Deccan"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Rashtrakutas ruled the Western Deccan.</div>"
+    },
+    {
+      "id": "c7h2-mcq-12",
+      "question": "<div style='text-align: justify;'>The Palas ruled in which region?</div>",
+      "options": [
+        "A):   Tamil Nadu",
+        "B):   Bengal",
+        "C):   Western Deccan",
+        "D):   Kashmir"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Palas ruled in Bengal.</div>"
+    },
+    {
+      "id": "c7h2-mcq-13",
+      "question": "<div style='text-align: justify;'>The Gurjara-Pratiharas ruled in which region?</div>",
+      "options": [
+        "A):   Bengal",
+        "B):   Tamil Nadu",
+        "C):   Gujarat and Rajasthan",
+        "D):   Orissa"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Gurjara-Pratiharas ruled in Gujarat and Rajasthan.</div>"
+    },
+    {
+      "id": "c7h2-mcq-14",
+      "question": "<div style='text-align: justify;'>Documents written by learned Brahmanas in praise of kings were called:</div>",
+      "options": [
+        "A):   Brahmadeya",
+        "B):   Vetti",
+        "C):   Sabha",
+        "D):   Prashastis"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Prashastis were written by learned Brahmanas in praise of kings.</div>"
+    },
+    {
+      "id": "c7h2-mcq-15",
+      "question": "<div style='text-align: justify;'>Land gifted to Brahmanas by kings was called:</div>",
+      "options": [
+        "A):   Iqta",
+        "B):   Brahmadeya",
+        "C):   Jagir",
+        "D):   Tanda"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Land gifted to Brahmanas by kings was called brahmadeya.</div>"
+    },
+    {
+      "id": "c7h2-mcq-16",
+      "question": "<div style='text-align: justify;'>The title 'Maharaja-adhiraja' means:</div>",
+      "options": [
+        "A):   A small chief",
+        "B):   A village headman",
+        "C):   Great king, overlord of kings",
+        "D):   The priest of the king"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Maharaja-adhiraja means great king, overlord of kings.</div>"
+    },
+    {
+      "id": "c7h2-mcq-17",
+      "question": "<div style='text-align: justify;'>The Chahamanas were later known as the:</div>",
+      "options": [
+        "A):   Cholas",
+        "B):   Palas",
+        "C):   Rashtrakutas",
+        "D):   Chauhans"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Chahamanas were later known as the Chauhans.</div>"
+    },
+    {
+      "id": "c7h2-mcq-18",
+      "question": "<div style='text-align: justify;'>Which two major cities were under the control of the Chahamanas?</div>",
+      "options": [
+        "A):   Kanauj and Puri",
+        "B):   Tanjavur and Madurai",
+        "C):   Delhi and Ajmer",
+        "D):   Somnath and Ujjain"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Delhi and Ajmer were the two major cities of the Chahamanas.</div>"
+    },
+    {
+      "id": "c7h2-mcq-19",
+      "question": "<div style='text-align: justify;'>In Uttaramerur, how were members of the sabha committees chosen?</div>",
+      "options": [
+        "A):   By secret ballot",
+        "B):   By a show of hands",
+        "C):   By a written exam",
+        "D):   By picking names from an earthenware pot"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A young boy picked the names from an earthenware pot.</div>"
+    },
+    {
+      "id": "c7h2-mcq-20",
+      "question": "<div style='text-align: justify;'>The Rashtrakutas were at first subordinates to the:</div>",
+      "options": [
+        "A):   Cholas",
+        "B):   Palas",
+        "C):   Chalukyas",
+        "D):   Mughals"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Rashtrakutas were subordinates to the Chalukyas before Dantidurga rose.</div>"
     }
   ],
   "summary": [],

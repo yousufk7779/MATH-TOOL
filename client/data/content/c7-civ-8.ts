@@ -167,6 +167,126 @@ export const c7Civ8: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>Large foreign retail chains command high prices in malls, capturing the highest profit margin.</div>"
+    },
+    {
+      "id": "cc8-mcq-11",
+      "question": "<div style='text-align: justify;'>Because of her loan, Swapna had to sell her cotton to:</div>",
+      "options": [
+        "A):   The Kurnool market",
+        "B):   The trader",
+        "C):   A supermarket",
+        "D):   The government"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Swapna had promised to sell all her cotton to the trader who lent her money.</div>"
+    },
+    {
+      "id": "cc8-mcq-12",
+      "question": "<div style='text-align: justify;'>How much money had Swapna borrowed from the trader?</div>",
+      "options": [
+        "A):   ₹500",
+        "B):   ₹1,000",
+        "C):   ₹2,500",
+        "D):   ₹10,000"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Swapna borrowed ₹2,500 from the trader to buy seeds and fertilisers.</div>"
+    },
+    {
+      "id": "cc8-mcq-13",
+      "question": "<div style='text-align: justify;'>The cloth merchants who give yarn to weavers are from which market?</div>",
+      "options": [
+        "A):   Erode",
+        "B):   Kurnool",
+        "C):   Delhi",
+        "D):   Mumbai"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Cloth merchants at the Erode market give yarn to weavers.</div>"
+    },
+    {
+      "id": "cc8-mcq-14",
+      "question": "<div style='text-align: justify;'>A big problem of the putting-out system for weavers is that they:</div>",
+      "options": [
+        "A):   Earn huge profits",
+        "B):   Choose their own buyers",
+        "C):   Own large factories",
+        "D):   Depend on merchants who pay low rates"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Weavers depend fully on merchants, who pay them very low rates.</div>"
+    },
+    {
+      "id": "cc8-mcq-15",
+      "question": "<div style='text-align: justify;'>Workers in garment exporting factories are mostly employed on a:</div>",
+      "options": [
+        "A):   Permanent basis",
+        "B):   Temporary basis",
+        "C):   Government basis",
+        "D):   Family basis"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Exporters hire workers on a temporary basis to save money.</div>"
+    },
+    {
+      "id": "cc8-mcq-16",
+      "question": "<div style='text-align: justify;'>About how much does a tailor in the export factory earn in a month?</div>",
+      "options": [
+        "A):   ₹3,000",
+        "B):   ₹30,000",
+        "C):   ₹50,000",
+        "D):   ₹1,00,000"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A tailor in the export factory earns only about ₹3,000 a month.</div>"
+    },
+    {
+      "id": "cc8-mcq-17",
+      "question": "<div style='text-align: justify;'>After cleaning at the ginning mill, cotton is pressed into:</div>",
+      "options": [
+        "A):   Yarn",
+        "B):   Shirts",
+        "C):   Cloth",
+        "D):   Bales"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The ginning mill cleans cotton and presses it into bales.</div>"
+    },
+    {
+      "id": "cc8-mcq-18",
+      "question": "<div style='text-align: justify;'>The spinning mill sells yarn to:</div>",
+      "options": [
+        "A):   Supermarkets",
+        "B):   Farmers",
+        "C):   Yarn dealers or merchants",
+        "D):   Customers"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The spinning mill sells yarn to yarn dealers or merchants.</div>"
+    },
+    {
+      "id": "cc8-mcq-19",
+      "question": "<div style='text-align: justify;'>In the market chain, small farmers and weavers earn:</div>",
+      "options": [
+        "A):   Huge profits",
+        "B):   Barely enough for daily needs",
+        "C):   More than exporters",
+        "D):   More than foreign buyers"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The actual producers earn barely enough for their daily needs.</div>"
+    },
+    {
+      "id": "cc8-mcq-20",
+      "question": "<div style='text-align: justify;'>Garment exporters pay low wages to their workers in order to:</div>",
+      "options": [
+        "A):   Help the workers",
+        "B):   Help the farmers",
+        "C):   Help the weavers",
+        "D):   Earn more profit"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Exporters cut wages and costs to make bigger profits.</div>"
     }
   ],
   "summary": [

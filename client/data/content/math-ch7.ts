@@ -114,7 +114,7 @@ export const mathCh7: ChapterContent = {
       "D):   5 units"
     ],
     "correctAnswer": "A",
-    "explanation": "The distance of any point P(x, y) from the x-axis is given by the absolute value of its y-coordinate (ordinate): |y| = |3| = 3 units."
+    "explanation": "The distance of a point (x, y) from the x-axis is |y|, so it is 3 units."
   },
   {
     "id": "ch7-mcq-2",
@@ -126,7 +126,7 @@ export const mathCh7: ChapterContent = {
       "D):   6 units"
     ],
     "correctAnswer": "C",
-    "explanation": "Both points lie along the y-axis (x = 0). The distance is simply |y₂ − y₁| = |6 − (−2)| = |6 + 2| = 8 units."
+    "explanation": "Both points are on the y-axis, so the distance is |6 − (−2)| = 8 units."
   },
   {
     "id": "ch7-mcq-3",
@@ -138,7 +138,7 @@ export const mathCh7: ChapterContent = {
       "D):   14 units"
     ],
     "correctAnswer": "C",
-    "explanation": "Distance from origin O(0, 0) is d = √(x² + y²) = √((−6)² + 8²) = √(36 + 64) = √100 = 10 units."
+    "explanation": "Distance from the origin = √((−6)² + 8²) = √100 = 10 units."
   },
   {
     "id": "ch7-mcq-4",
@@ -162,7 +162,7 @@ export const mathCh7: ChapterContent = {
       "D):   1"
     ],
     "correctAnswer": "B",
-    "explanation": "d² = (−1 − 2)² + (x − (−2))² ⇒ 25 = (−3)² + (x + 2)² ⇒ 25 = 9 + (x + 2)² ⇒ (x + 2)² = 16 ⇒ x + 2 = ±4 ⇒ x = 2 or x = −6."
+    "explanation": "(−3)² + (x + 2)² = 25 gives x + 2 = ±4, so x = 2 or x = −6."
   },
   {
     "id": "ch7-mcq-6",
@@ -174,7 +174,7 @@ export const mathCh7: ChapterContent = {
       "D):   (4, 2)"
     ],
     "correctAnswer": "C",
-    "explanation": "Mid-point formula: M = ((x₁ + x₂)/2, (y₁ + y₂)/2) = ((−2 + (−6))/2, (8 + (−4))/2) = (−8/2, 4/2) = (−4, 2)."
+    "explanation": "Mid-point = ((−2 − 6)/2, (8 − 4)/2) = (−4, 2)."
   },
   {
     "id": "ch7-mcq-7",
@@ -186,7 +186,7 @@ export const mathCh7: ChapterContent = {
       "D):   a = −b"
     ],
     "correctAnswer": "C",
-    "explanation": "Slope of OA = (2 − 0)/(1 − 0) = 2. Slope of OC = (b − 0)/(a − 0) = b/a. For collinearity, slopes are equal: b/a = 2 ⇒ b = 2a (or 2a = b)."
+    "explanation": "Every point on line OA has y = 2x, so C(a, b) on it gives b = 2a."
   },
   {
     "id": "ch7-mcq-8",
@@ -198,7 +198,7 @@ export const mathCh7: ChapterContent = {
       "D):   IV quadrant"
     ],
     "correctAnswer": "D",
-    "explanation": "x = (1(3) + 2(7))/3 = (3 + 14)/3 = 17/3 > 0. y = (1(4) + 2(−6))/3 = (4 − 12)/3 = −8/3 < 0. Point (+, −) lies in Quadrant IV."
+    "explanation": "The point is (17/3, −8/3); x > 0 and y < 0, so it lies in Quadrant IV."
   },
   {
     "id": "ch7-mcq-9",
@@ -210,7 +210,7 @@ export const mathCh7: ChapterContent = {
       "D):   (2x, 2y)"
     ],
     "correctAnswer": "A",
-    "explanation": "The point equidistant from all 3 vertices is the circumcenter, which in a right triangle is the mid-point of the hypotenuse AB: ((0 + 2x)/2, (2y + 0)/2) = (x, y)."
+    "explanation": "The mid-point of hypotenuse AB, (x, y), is equidistant from all three vertices."
   },
   {
     "id": "ch7-mcq-10",
@@ -222,7 +222,7 @@ export const mathCh7: ChapterContent = {
       "D):   (−6, 5/2)"
     ],
     "correctAnswer": "D",
-    "explanation": "Radius r = 13/2 = 6.5. For (−6, 5/2), distance from origin = √((−6)² + (2.5)²) = √(36 + 6.25) = √42.25 = 6.5 = r. It lies ON the circle, not strictly in its interior."
+    "explanation": "(−6, 5/2) is √42.25 = 6.5 from O, so it lies on the circle, not inside it."
   },
   {
     "id": "ch7-mcq-11",
@@ -234,7 +234,7 @@ export const mathCh7: ChapterContent = {
       "D):   (0, 3)"
     ],
     "correctAnswer": "A",
-    "explanation": "Both points lie on the x-axis. The equidistant point on the x-axis is their mid-point: ((−1 + 5)/2, 0) = (4/2, 0) = (2, 0)."
+    "explanation": "The required point is the mid-point ((−1 + 5)/2, 0) = (2, 0)."
   },
   {
     "id": "ch7-mcq-12",
@@ -246,7 +246,7 @@ export const mathCh7: ChapterContent = {
       "D):   3 : 2"
     ],
     "correctAnswer": "C",
-    "explanation": "Let ratio be k:1. On y-axis, x = 0 ⇒ (k(1) + 1(−3))/(k + 1) = 0 ⇒ k − 3 = 0 ⇒ k = 3. Ratio is 3 : 1."
+    "explanation": "For ratio k : 1, x = (k − 3)/(k + 1) = 0, so k = 3 and the ratio is 3 : 1."
   },
   {
     "id": "ch7-mcq-13",
@@ -258,7 +258,7 @@ export const mathCh7: ChapterContent = {
       "D):   (−4, 2)"
     ],
     "correctAnswer": "A",
-    "explanation": "The centre C is the mid-point of diameter AB: (x + 2)/2 = −2 ⇒ x = −6; (y + 3)/2 = 5 ⇒ y = 7. Point is (−6, 7)."
+    "explanation": "The centre is the mid-point: (x + 2)/2 = −2 and (y + 3)/2 = 5 give (−6, 7)."
   },
   {
     "id": "ch7-mcq-14",
@@ -270,7 +270,7 @@ export const mathCh7: ChapterContent = {
       "D):   7 units"
     ],
     "correctAnswer": "B",
-    "explanation": "Side 1 = 4 units (along y-axis), Side 2 = 3 units (along x-axis), Hypotenuse = √(3² + 4²) = 5 units. Perimeter = 4 + 3 + 5 = 12 units."
+    "explanation": "The sides are 4, 3 and √(3² + 4²) = 5, so the perimeter is 12 units."
   },
   {
     "id": "ch7-mcq-15",
@@ -282,7 +282,7 @@ export const mathCh7: ChapterContent = {
       "D):   ±2"
     ],
     "correctAnswer": "D",
-    "explanation": "Base is along x-axis of length |k|, height is y-coordinate of third vertex = 3. Area = 1/2 × |k| × 3 = 3 ⇒ |k| = 2 ⇒ k = ±2."
+    "explanation": "Area = 1/2 × |k| × 3 = 3, so |k| = 2 and k = ±2."
   },
   {
     "id": "ch7-mcq-16",
@@ -294,7 +294,7 @@ export const mathCh7: ChapterContent = {
       "D):   2"
     ],
     "correctAnswer": "B",
-    "explanation": "Diagonals bisect each other: Mid-point of AC = Mid-point of BD ⇒ (1 + 2)/2 = (−1 + x)/2 ⇒ 3 = −1 + x ⇒ x = 4."
+    "explanation": "Diagonals bisect each other: (1 + 2)/2 = (−1 + x)/2, so x = 4."
   },
   {
     "id": "ch7-mcq-17",
@@ -330,7 +330,7 @@ export const mathCh7: ChapterContent = {
       "D):   2x = 3y"
     ],
     "correctAnswer": "C",
-    "explanation": "PA² = PB² ⇒ (x − 5)² + (y − 1)² = (x + 1)² + (y − 5)² ⇒ −10x + 25 − 2y + 1 = 2x + 1 − 10y + 25 ⇒ −12x = −8y ⇒ 12x = 8y ⇒ 3x = 2y."
+    "explanation": "PA² = PB² simplifies to −12x = −8y, which gives 3x = 2y."
   },
   {
     "id": "ch7-mcq-20",
@@ -342,19 +342,19 @@ export const mathCh7: ChapterContent = {
       "D):   (1, −2)"
     ],
     "correctAnswer": "A",
-    "explanation": "Centroid G = ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3) = ((3 − 7 + 10)/3, (−5 + 4 − 2)/3) = (6/3, −3/3) = (2, −1)."
+    "explanation": "Centroid = ((3 − 7 + 10)/3, (−5 + 4 − 2)/3) = (2, −1)."
   },
   {
     "id": "ch7-mcq-21",
-    "question": "If the points (a, 0), (0, b) and (1, 1) are collinear, then the value of (1/a + 1/b) is:",
+    "question": "Three points A, B and C, with B between A and C, are collinear if:",
     "options": [
-      "A):   0",
-      "B):   1",
-      "C):   2",
-      "D):   −1"
+      "A):   AB = BC = AC",
+      "B):   AB + BC = AC",
+      "C):   AB² + BC² = AC²",
+      "D):   AB × BC = AC"
     ],
     "correctAnswer": "B",
-    "explanation": "Slope of segment joining (a, 0) & (1, 1) = 1/(1 − a). Slope joining (0, b) & (1, 1) = (1 − b)/1. Collinear ⇒ 1/(1 − a) = 1 − b ⇒ 1 = (1 − a)(1 − b) = 1 − a − b + ab ⇒ a + b = ab ⇒ 1/a + 1/b = 1."
+    "explanation": "A, B and C lie on one straight line exactly when AB + BC = AC."
   },
   {
     "id": "ch7-mcq-22",
@@ -366,7 +366,7 @@ export const mathCh7: ChapterContent = {
       "D):   7 : 2"
     ],
     "correctAnswer": "A",
-    "explanation": "Let ratio be k:1. Point P = ((3k + 2)/(k + 1), (7k − 2)/(k + 1)). Substituting into line equation: 2(3k + 2) + (7k − 2) − 4(k + 1) = 0 ⇒ 6k + 4 + 7k − 2 − 4k − 4 = 0 ⇒ 9k − 2 = 0 ⇒ k = 2/9. Ratio is 2 : 9."
+    "explanation": "The k : 1 point lies on the line, so 9k − 2 = 0, k = 2/9 and the ratio is 2 : 9."
   },
   {
     "id": "ch7-mcq-23",
@@ -378,7 +378,7 @@ export const mathCh7: ChapterContent = {
       "D):   Trapezium"
     ],
     "correctAnswer": "B",
-    "explanation": "AB = 6, BC = 18, CD = 6, DA = 18. Opposite sides are equal (6 and 18, so not all 4 sides equal). Diagonals AC = BD = √(18² + 6²) = √360. Equal diagonals and opposite sides form a Rectangle."
+    "explanation": "AB = CD = 6, BC = DA = 18 and the diagonals are equal, so it is a rectangle."
   },
   {
     "id": "ch7-mcq-24",
@@ -402,7 +402,7 @@ export const mathCh7: ChapterContent = {
       "D):   P(0, −10) and Q(4, 0)"
     ],
     "correctAnswer": "D",
-    "explanation": "Let P(0, y) on y-axis and Q(x, 0) on x-axis. Mid-point = (x/2, y/2) = (2, −5) ⇒ x/2 = 2 ⇒ x = 4; y/2 = −5 ⇒ y = −10. Thus P is (0, −10) and Q is (4, 0)."
+    "explanation": "Mid-point (x/2, y/2) of P(0, y) and Q(x, 0) is (2, −5), so x = 4 and y = −10."
   }
 ],
   isHtmlView: true,

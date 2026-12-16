@@ -30,7 +30,7 @@ export const c12Edu8Mcqs = [
       "D):   Learning to Be"
     ],
     "correctAnswer": "a",
-    "explanation": "Learning to Know involves mastering the instruments of knowledge, developing concentration, and learning how to learn throughout life."
+    "explanation": "Learning to Know builds concentration, inquiry and learning how to learn."
   },
   {
     "id": "c12-edu-8-mcq-3",
@@ -42,7 +42,7 @@ export const c12Edu8Mcqs = [
       "D):   Learning to Be"
     ],
     "correctAnswer": "c",
-    "explanation": "Learning to Live Together is designed to foster social solidarity, mutual understanding, and global peace."
+    "explanation": "Learning to Live Together builds empathy, understanding and peaceful co-existence."
   },
   {
     "id": "c12-edu-8-mcq-4",
@@ -54,7 +54,7 @@ export const c12Edu8Mcqs = [
       "D):   Critical Thinking, Creativity, Collaboration, Communication"
     ],
     "correctAnswer": "d",
-    "explanation": "The 4 Cs are Critical Thinking, Creativity, Collaboration and Communication (a grouping from the P21 framework; NEP 2020 stresses these skills)."
+    "explanation": "The 4 Cs: Critical Thinking, Creativity, Collaboration and Communication."
   },
   {
     "id": "c12-edu-8-mcq-5",
@@ -66,7 +66,7 @@ export const c12Edu8Mcqs = [
       "D):   2035"
     ],
     "correctAnswer": "b",
-    "explanation": "NEP 2020 specifically targets that at least 50% of learners shall receive vocational exposure by 2025."
+    "explanation": "NEP 2020 aims for at least 50% of learners to get vocational exposure by 2025."
   },
   {
     "id": "c12-edu-8-mcq-6",
@@ -78,7 +78,7 @@ export const c12Edu8Mcqs = [
       "D):   Complete cancellation of all studies"
     ],
     "correctAnswer": "a",
-    "explanation": "The 10-day bagless period (Grades 6–8) lets students intern with local vocational experts such as carpenters, gardeners and potters, building respect for manual work."
+    "explanation": "The bagless days let Grade 6–8 students intern with local craftspeople."
   },
   {
     "id": "c12-edu-8-mcq-7",
@@ -90,7 +90,7 @@ export const c12Edu8Mcqs = [
       "D):   The Brundtland Commission Report ('Our Common Future')"
     ],
     "correctAnswer": "d",
-    "explanation": "The Brundtland Commission report 'Our Common Future' (1987) gave the classic definition of sustainable development."
+    "explanation": "The Brundtland report 'Our Common Future' (1987) defined sustainable development."
   },
   {
     "id": "c12-edu-8-mcq-8",
@@ -114,7 +114,7 @@ export const c12Edu8Mcqs = [
       "D):   SDG 13"
     ],
     "correctAnswer": "b",
-    "explanation": "SDG 4 is dedicated to ensuring inclusive and equitable quality education and promoting lifelong learning opportunities for all."
+    "explanation": "SDG 4 is inclusive, equitable quality education and lifelong learning for all."
   },
   {
     "id": "c12-edu-8-mcq-10",
@@ -126,7 +126,7 @@ export const c12Edu8Mcqs = [
       "D):   To issue government passports"
     ],
     "correctAnswer": "a",
-    "explanation": "The ABC is a digital credit repository allowing students to accumulate, transfer, and redeem credits between academic and vocational streams."
+    "explanation": "ABC stores earned credits digitally, enabling multiple entry and exit."
   },
   {
     "id": "c12-edu-8-mcq-11",
@@ -138,7 +138,7 @@ export const c12Edu8Mcqs = [
       "D):   Operant conditioning"
     ],
     "correctAnswer": "c",
-    "explanation": "Evaluating online source credibility and detecting manipulated media falls under Media and Information Literacy."
+    "explanation": "Judging whether online news is genuine is Media and Information Literacy."
   },
   {
     "id": "c12-edu-8-mcq-12",
@@ -150,7 +150,7 @@ export const c12Edu8Mcqs = [
       "D):   Because it was treated as an inferior dead-end stream separated from mainstream academic degrees (social stigma)"
     ],
     "correctAnswer": "d",
-    "explanation": "Vocational education historically suffered from acute social stigma, seen as a dumping ground without lateral mobility to higher university degrees."
+    "explanation": "Vocational education was seen as an inferior dead-end stream: a social stigma."
   },
   {
     "id": "c12-edu-8-mcq-13",
@@ -162,7 +162,7 @@ export const c12Edu8Mcqs = [
       "D):   Paper exams and physical chalkboards"
     ],
     "correctAnswer": "a",
-    "explanation": "Sustainable development requires the three interdependent pillars: Economic Viability, Social Equity, and Environmental Protection."
+    "explanation": "Sustainability rests on economic growth, social equity and environmental protection."
   },
   {
     "id": "c12-edu-8-mcq-14",
@@ -174,7 +174,7 @@ export const c12Edu8Mcqs = [
       "D):   Learning to Live Together"
     ],
     "correctAnswer": "b",
-    "explanation": "Learning to Be focuses on the holistic development of the whole person — mind, body, spirit, aesthetic imagination, and ethics."
+    "explanation": "Learning to Be is the all-round flourishing of mind, body, spirit and ethics."
   },
   {
     "id": "c12-edu-8-mcq-15",
@@ -186,7 +186,7 @@ export const c12Edu8Mcqs = [
       "D):   Eradication of hard separations between academic and vocational streams"
     ],
     "correctAnswer": "d",
-    "explanation": "NEP 2020 eliminates the rigid boundaries between arts, science, and vocational education, allowing multi-disciplinary combinations."
+    "explanation": "NEP 2020 removes hard walls between academic and vocational streams."
   },
   {
     "id": "c12-edu-8-mcq-16",
@@ -198,7 +198,7 @@ export const c12Edu8Mcqs = [
       "D):   Manufacturing plastic toys"
     ],
     "correctAnswer": "c",
-    "explanation": "Target 4.7 focuses on Education for Sustainable Development (ESD), global citizenship, peace, and human rights."
+    "explanation": "Target 4.7 covers ESD, human rights, gender equality and global citizenship."
   },
   {
     "id": "c12-edu-8-mcq-17",
@@ -210,7 +210,7 @@ export const c12Edu8Mcqs = [
       "D):   Formality"
     ],
     "correctAnswer": "b",
-    "explanation": "In FLIPS, F stands for Flexibility & Adaptability, L for Leadership, I for Initiative, P for Productivity and S for Social (and cross-cultural) skills."
+    "explanation": "In FLIPS, F stands for Flexibility and Adaptability."
   },
   {
     "id": "c12-edu-8-mcq-18",
@@ -222,7 +222,7 @@ export const c12Edu8Mcqs = [
       "D):   By eliminating mathematics from schools"
     ],
     "correctAnswer": "a",
-    "explanation": "NSQF organizes qualifications across a series of levels of knowledge, skills, and aptitude, ensuring seamless industry recognition."
+    "explanation": "NSQF sets national competency levels from craft certificates to higher diplomas."
   },
   {
     "id": "c12-edu-8-mcq-19",
@@ -234,7 +234,7 @@ export const c12Edu8Mcqs = [
       "D):   Learning to Know and Learning to Live Together"
     ],
     "correctAnswer": "d",
-    "explanation": "Acquiring ecological understanding represents Learning to Know, while working harmoniously across diverse religious groups embodies Learning to Live Together."
+    "explanation": "Learning river ecology is Learning to Know; working across faiths is Living Together."
   },
   {
     "id": "c12-edu-8-mcq-20",
@@ -246,7 +246,7 @@ export const c12Edu8Mcqs = [
       "D):   Because AI is banned in all workplaces"
     ],
     "correctAnswer": "c",
-    "explanation": "Interpersonal collaboration requires emotional intelligence, empathy, and social negotiation — distinctly human traits."
+    "explanation": "Collaboration needs empathy and interpersonal negotiation, distinctly human traits."
   },
   {
     "id": "c12-edu-8-mcq-21",
@@ -258,7 +258,7 @@ export const c12Edu8Mcqs = [
       "D):   By banning foreign trade"
     ],
     "correctAnswer": "b",
-    "explanation": "Lok Vidya is India's traditional vocational knowledge; NEP 2020 makes it accessible to students, honouring craftspeople and fostering rural entrepreneurship."
+    "explanation": "Lok Vidya preserves craft heritage, dignity of labour and rural self-reliance."
   },
   {
     "id": "c12-edu-8-mcq-22",
@@ -270,7 +270,7 @@ export const c12Edu8Mcqs = [
       "D):   Unsustainable and catastrophic, because it compromises the survival and resource needs of future generations"
     ],
     "correctAnswer": "d",
-    "explanation": "Economic growth that destroys ecological foundations directly violates the fundamental principle of intergenerational equity."
+    "explanation": "Growth that destroys forests and water harms future generations: unsustainable."
   },
   {
     "id": "c12-edu-8-mcq-23",
@@ -282,7 +282,7 @@ export const c12Edu8Mcqs = [
       "D):   By abolishing all attendance rules"
     ],
     "correctAnswer": "a",
-    "explanation": "Practical vocational skills provide immediate economic relevance, motivating students from low-income families to remain in school."
+    "explanation": "Job-relevant skills make school worthwhile, so poorer students stay in school."
   },
   {
     "id": "c12-edu-8-mcq-24",
@@ -294,7 +294,7 @@ export const c12Edu8Mcqs = [
       "D):   Standardizing all global cultures into a single language"
     ],
     "correctAnswer": "c",
-    "explanation": "All three frameworks champion holistic human development, ethical citizenship, peaceful co-existence, and ecological sustainability."
+    "explanation": "All three share a holistic, humane and sustainable vision of education."
   },
   {
     "id": "c12-edu-8-mcq-25",
@@ -306,6 +306,6 @@ export const c12Edu8Mcqs = [
       "D):   A violation of school discipline"
     ],
     "correctAnswer": "b",
-    "explanation": "Using drone technology in agriculture combines vocational training, technology literacy and sustainable development."
+    "explanation": "Drone crop monitoring joins vocational skill, technology and sustainable farming."
   }
 ];

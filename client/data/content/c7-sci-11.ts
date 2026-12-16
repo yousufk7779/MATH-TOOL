@@ -147,6 +147,126 @@ export const c7Sci11: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>The band of seven colours formed by a prism is called a spectrum.</div>"
+    },
+    {
+      "id": "c7-sci-11-mcq-11",
+      "question": "<div style='text-align: justify;'>An image that can be obtained on a screen is called a:</div>",
+      "options": [
+        "A):   Real image",
+        "B):   Virtual image",
+        "C):   Spectrum",
+        "D):   Shadow"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A real image can be caught on a screen.</div>"
+    },
+    {
+      "id": "c7-sci-11-mcq-12",
+      "question": "<div style='text-align: justify;'>Dentists use a ______ to see an enlarged image of teeth.</div>",
+      "options": [
+        "A):   Convex mirror",
+        "B):   Plane mirror",
+        "C):   Concave lens",
+        "D):   Concave mirror"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A concave mirror forms an enlarged image of the teeth.</div>"
+    },
+    {
+      "id": "c7-sci-11-mcq-13",
+      "question": "<div style='text-align: justify;'>A lens that is thicker in the middle than at the edges is a:</div>",
+      "options": [
+        "A):   Convex lens",
+        "B):   Concave lens",
+        "C):   Plane mirror",
+        "D):   Prism"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A convex lens is thicker in the middle and converges light.</div>"
+    },
+    {
+      "id": "c7-sci-11-mcq-14",
+      "question": "<div style='text-align: justify;'>A concave lens ______ light.</div>",
+      "options": [
+        "A):   Reflects",
+        "B):   Converges",
+        "C):   Absorbs",
+        "D):   Diverges"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A concave lens is thinner in the middle and diverges light.</div>"
+    },
+    {
+      "id": "c7-sci-11-mcq-15",
+      "question": "<div style='text-align: justify;'>In a plane mirror, the left side of an object appears as the right side. This is called:</div>",
+      "options": [
+        "A):   Dispersion",
+        "B):   Magnification",
+        "C):   Lateral inversion",
+        "D):   Spectrum"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Left appearing as right in a plane mirror is lateral inversion.</div>"
+    },
+    {
+      "id": "c7-sci-11-mcq-16",
+      "question": "<div style='text-align: justify;'>The image formed by a plane mirror is ______ the object.</div>",
+      "options": [
+        "A):   Bigger than",
+        "B):   Smaller than",
+        "C):   Upside down compared to",
+        "D):   Of the same size as"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A plane mirror forms an erect image of the same size as the object.</div>"
+    },
+    {
+      "id": "c7-sci-11-mcq-17",
+      "question": "<div style='text-align: justify;'>The image formed by a convex mirror is:</div>",
+      "options": [
+        "A):   Erect and smaller",
+        "B):   Inverted and larger",
+        "C):   Real and larger",
+        "D):   Real and inverted"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A convex mirror always forms an erect image smaller than the object.</div>"
+    },
+    {
+      "id": "c7-sci-11-mcq-18",
+      "question": "<div style='text-align: justify;'>Light is a form of ______ that helps us to see objects.</div>",
+      "options": [
+        "A):   Sound",
+        "B):   Matter",
+        "C):   Water",
+        "D):   Energy"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Light is a form of energy that enables us to see objects.</div>"
+    },
+    {
+      "id": "c7-sci-11-mcq-19",
+      "question": "<div style='text-align: justify;'>A concave mirror forms a virtual and enlarged image when the object is:</div>",
+      "options": [
+        "A):   Very close to it",
+        "B):   Very far away",
+        "C):   Behind the mirror",
+        "D):   On the screen"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A very close object gives a virtual, enlarged image in a concave mirror.</div>"
+    },
+    {
+      "id": "c7-sci-11-mcq-20",
+      "question": "<div style='text-align: justify;'>An object is 2 m in front of a plane mirror. Its image is:</div>",
+      "options": [
+        "A):   1 m behind the mirror",
+        "B):   4 m behind the mirror",
+        "C):   On the mirror",
+        "D):   2 m behind the mirror"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The image is as far behind the mirror as the object is in front.</div>"
     }
   ],
   "summary": [],

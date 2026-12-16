@@ -136,6 +136,126 @@ export const c7EngM8a: ChapterContent = {
       ],
       "correctAnswer": "D",
       "explanation": "<div style='text-align: justify;'>‘Busy World’ is by Frances Gorman Risser.</div>"
+    },
+    {
+      "id": "c7-eng-m8a-mcq-11",
+      "question": "<div style='text-align: justify;'>What is a ‘meadow’?</div>",
+      "options": [
+        "A):   a deep forest",
+        "B):   a high mountain",
+        "C):   a grassy field",
+        "D):   a big river"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A meadow is a grassy field.</div>"
+    },
+    {
+      "id": "c7-eng-m8a-mcq-12",
+      "question": "<div style='text-align: justify;'>Where does the poet ask us to listen?</div>",
+      "options": [
+        "A):   In the house",
+        "B):   In the market",
+        "C):   In the school",
+        "D):   By the brook"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The poet asks us to listen by the brook.</div>"
+    },
+    {
+      "id": "c7-eng-m8a-mcq-13",
+      "question": "<div style='text-align: justify;'>What is a ‘brook’?</div>",
+      "options": [
+        "A):   a small stream",
+        "B):   a large lake",
+        "C):   a tall tree",
+        "D):   a kind of bird"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A brook is a small stream.</div>"
+    },
+    {
+      "id": "c7-eng-m8a-mcq-14",
+      "question": "<div style='text-align: justify;'>What does the butterfly sip?</div>",
+      "options": [
+        "A):   Water",
+        "B):   Nectar",
+        "C):   Milk",
+        "D):   Rain"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The butterfly sips nectar from the buttercup.</div>"
+    },
+    {
+      "id": "c7-eng-m8a-mcq-15",
+      "question": "<div style='text-align: justify;'>When do we see the rabbit?</div>",
+      "options": [
+        "A):   When it sleeps",
+        "B):   When it eats",
+        "C):   When it sings",
+        "D):   When it hops"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The rabbit sits still, so we see it only when it hops.</div>"
+    },
+    {
+      "id": "c7-eng-m8a-mcq-16",
+      "question": "<div style='text-align: justify;'>What colour was the dandelion a few days before?</div>",
+      "options": [
+        "A):   White",
+        "B):   Red",
+        "C):   Golden",
+        "D):   Blue"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The dandelion was golden before its head turned fuzzy.</div>"
+    },
+    {
+      "id": "c7-eng-m8a-mcq-17",
+      "question": "<div style='text-align: justify;'>How many stanzas are there in ‘Meadow Surprises’?</div>",
+      "options": [
+        "A):   four",
+        "B):   six",
+        "C):   eight",
+        "D):   ten"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The poem has six stanzas of four lines each.</div>"
+    },
+    {
+      "id": "c7-eng-m8a-mcq-18",
+      "question": "<div style='text-align: justify;'>What are ‘burrows’?</div>",
+      "options": [
+        "A):   holes made by animals in the ground",
+        "B):   nests of birds on trees",
+        "C):   heaps of leaves",
+        "D):   small streams"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Burrows are holes that animals make in the ground.</div>"
+    },
+    {
+      "id": "c7-eng-m8a-mcq-19",
+      "question": "<div style='text-align: justify;'>Where is the nest in the meadow?</div>",
+      "options": [
+        "A):   On a tall tree",
+        "B):   Inside a burrow",
+        "C):   Under tall grasses",
+        "D):   On the ant’s mound"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The poet speaks of a nest under tall grasses.</div>"
+    },
+    {
+      "id": "c7-eng-m8a-mcq-20",
+      "question": "<div style='text-align: justify;'>What does ‘fuzzy’ mean?</div>",
+      "options": [
+        "A):   very bright",
+        "B):   very hard",
+        "C):   wet and cold",
+        "D):   covered with soft hair"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Fuzzy’ means covered with soft hair.</div>"
     }
   ],
   "summary": [],

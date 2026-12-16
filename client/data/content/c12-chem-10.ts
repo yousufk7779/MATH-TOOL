@@ -15,7 +15,7 @@ export const c12Chem10Mcqs = [
       "D):   D-Lactose"
     ],
     "correctAnswer": "b",
-    "explanation": "In sucrose, both anomeric carbons (C-1 of glucose and C-2 of fructose) are involved in the glycosidic bond, leaving no free reducing hemiacetal group."
+    "explanation": "Both anomeric carbons form the glycosidic bond, so sucrose has no free reducing group."
   },
   {
     "id": "c12-chem-10-mcq-2",
@@ -27,7 +27,7 @@ export const c12Chem10Mcqs = [
       "D):   Glucose pentaacetate"
     ],
     "correctAnswer": "c",
-    "explanation": "Prolonged heating with HI/Red P reduces glucose completely to n-hexane, proving that all six carbons are linked in a straight, unbranched chain."
+    "explanation": "HI/red P reduces glucose fully to n-hexane, showing six carbons in a straight chain."
   },
   {
     "id": "c12-chem-10-mcq-3",
@@ -39,7 +39,7 @@ export const c12Chem10Mcqs = [
       "D):   L-Lysine"
     ],
     "correctAnswer": "a",
-    "explanation": "Glycine (H2N-CH2-COOH) has two identical hydrogen atoms attached to its alpha-carbon and lacks a chiral center, making it optically inactive."
+    "explanation": "Glycine (H2N-CH2-COOH) has two H atoms on its α-carbon, so it has no chiral centre."
   },
   {
     "id": "c12-chem-10-mcq-4",
@@ -51,7 +51,7 @@ export const c12Chem10Mcqs = [
       "D):   Disulfide linkage"
     ],
     "correctAnswer": "c",
-    "explanation": "Nucleotides in DNA and RNA are joined sequentially by 3'-5' phosphodiester bonds between the 3'-OH of one pentose sugar and the 5'-phosphate of the adjacent sugar."
+    "explanation": "Nucleotides join by 3'-5' phosphodiester bonds between the 3'-OH and the 5'-phosphate."
   },
   {
     "id": "c12-chem-10-mcq-5",
@@ -63,7 +63,7 @@ export const c12Chem10Mcqs = [
       "D):   Quaternary (4°) Structure"
     ],
     "correctAnswer": "a",
-    "explanation": "Denaturation disrupts hydrogen bonds and tertiary folds, destroying 2°, 3°, and 4° structures, but covalent peptide bonds of the Primary (1°) structure remain intact."
+    "explanation": "Denaturation breaks H-bonds and folds, but the peptide bonds of 1° structure stay intact."
   },
   {
     "id": "c12-chem-10-mcq-6",
@@ -75,7 +75,7 @@ export const c12Chem10Mcqs = [
       "D):   Thymine"
     ],
     "correctAnswer": "c",
-    "explanation": "RNA contains Uracil (U) in place of Thymine (T). Both contain Adenine, Guanine, and Cytosine."
+    "explanation": "RNA has uracil (U) in place of thymine (T); A, G and C occur in both."
   },
   {
     "id": "c12-chem-10-mcq-7",
@@ -87,7 +87,7 @@ export const c12Chem10Mcqs = [
       "D):   0.0° (Racemic)"
     ],
     "correctAnswer": "b",
-    "explanation": "Hydrolysis gives equal amounts of D-(+)-glucose (+52.7°) and D-(−)-fructose (−92.4°). The larger laevorotation of fructose makes invert sugar laevorotatory, about (52.7 − 92.4) ÷ 2 ≈ −20°."
+    "explanation": "Fructose (−92.4°) outweighs glucose (+52.7°): (52.7 − 92.4) ÷ 2 ≈ −20°."
   },
   {
     "id": "c12-chem-10-mcq-8",
@@ -99,7 +99,7 @@ export const c12Chem10Mcqs = [
       "D):   Night Blindness"
     ],
     "correctAnswer": "c",
-    "explanation": "Vitamin B12 is essential for RBC maturation and normal neurological function; its deficiency causes Pernicious Anaemia."
+    "explanation": "Vitamin B12 is needed for RBC maturation; its deficiency causes pernicious anaemia."
   },
   {
     "id": "c12-chem-10-mcq-9",
@@ -123,7 +123,7 @@ export const c12Chem10Mcqs = [
       "D):   Hydrophobic attractions"
     ],
     "correctAnswer": "b",
-    "explanation": "The alpha-helix is stabilized by intramolecular hydrogen bonds between the carbonyl oxygen of residue n and the amide hydrogen of residue n+4."
+    "explanation": "The α-helix is held by intramolecular H-bonds between >C=O and −NH− groups."
   },
   {
     "id": "c12-chem-10-mcq-11",
@@ -135,7 +135,7 @@ export const c12Chem10Mcqs = [
       "D):   4 Hydrogen Bonds"
     ],
     "correctAnswer": "c",
-    "explanation": "Guanine pairs with Cytosine via 3 complementary Hydrogen Bonds (G≡C), while Adenine pairs with Thymine via 2 Hydrogen Bonds (A=T)."
+    "explanation": "G pairs with C by 3 hydrogen bonds (G≡C), while A pairs with T by 2 (A=T)."
   },
   {
     "id": "c12-chem-10-mcq-12",
@@ -147,7 +147,7 @@ export const c12Chem10Mcqs = [
       "D):   β-D-Fructose linked by β-2,1-glycosidic bonds"
     ],
     "correctAnswer": "a",
-    "explanation": "Cellulose is an unbranched linear polymer of beta-D-glucose joined by beta-1,4-glycosidic bonds."
+    "explanation": "Cellulose is a linear chain of β-D-glucose units joined by β-1,4-glycosidic bonds."
   },
   {
     "id": "c12-chem-10-mcq-13",
@@ -159,7 +159,7 @@ export const c12Chem10Mcqs = [
       "D):   Haemoglobin"
     ],
     "correctAnswer": "b",
-    "explanation": "Keratin, collagen, and myosin are fibrous proteins with linear polypeptide chains held in parallel sheets; they are insoluble in water."
+    "explanation": "Keratin is a fibrous protein with long parallel chains, so it is insoluble in water."
   },
   {
     "id": "c12-chem-10-mcq-14",
@@ -171,7 +171,7 @@ export const c12Chem10Mcqs = [
       "D):   A dipolar Zwitterion with net zero charge"
     ],
     "correctAnswer": "d",
-    "explanation": "At the isoelectric point, the amino acid exists as a dipolar zwitterion (+H3N-CHR-COO-) carrying equal positive and negative charges, resulting in net zero electrical charge."
+    "explanation": "At pI the amino acid is a zwitterion (+H3N-CHR-COO−) with equal + and − charges."
   },
   {
     "id": "c12-chem-10-mcq-15",
@@ -183,7 +183,7 @@ export const c12Chem10Mcqs = [
       "D):   20.0 nm"
     ],
     "correctAnswer": "a",
-    "explanation": "The pitch of the DNA double helix is 3.4 nm containing 10 base pairs per turn (distance between consecutive base pairs is 0.34 nm)."
+    "explanation": "One turn of B-DNA is 3.4 nm, with 10 base pairs 0.34 nm apart."
   },
   {
     "id": "c12-chem-10-mcq-16",
@@ -195,7 +195,7 @@ export const c12Chem10Mcqs = [
       "D):   Rickets"
     ],
     "correctAnswer": "d",
-    "explanation": "Vitamin D regulates calcium and phosphate absorption; its deficiency in growing children causes Rickets (soft and deformed bones)."
+    "explanation": "Vitamin D controls calcium and phosphate uptake; its lack in children causes rickets."
   },
   {
     "id": "c12-chem-10-mcq-17",
@@ -207,7 +207,7 @@ export const c12Chem10Mcqs = [
       "D):   Cellobiose only"
     ],
     "correctAnswer": "b",
-    "explanation": "Maltose is composed of two alpha-D-glucose units joined by an alpha-1,4-glycosidic bond; hydrolysis yields two moles of D-glucose."
+    "explanation": "Maltose is two α-D-glucose units (α-1,4 link), so hydrolysis gives 2 glucose molecules."
   },
   {
     "id": "c12-chem-10-mcq-18",
@@ -219,7 +219,7 @@ export const c12Chem10Mcqs = [
       "D):   Glucitol"
     ],
     "correctAnswer": "c",
-    "explanation": "Bromine water selectively oxidizes the aldehyde group of D-glucose to a carboxyl group, forming Gluconic acid [HOCH2(CHOH)4COOH]."
+    "explanation": "Bromine water oxidises only the −CHO group of glucose to −COOH, giving gluconic acid."
   },
   {
     "id": "c12-chem-10-mcq-19",
@@ -231,7 +231,7 @@ export const c12Chem10Mcqs = [
       "D):   Stimulates muscle contraction"
     ],
     "correctAnswer": "b",
-    "explanation": "Insulin (secreted by pancreatic beta-cells) facilitates cellular uptake and utilization of glucose, lowering blood glucose levels."
+    "explanation": "Insulin helps cells take up and use glucose, so blood glucose level falls."
   },
   {
     "id": "c12-chem-10-mcq-20",
@@ -243,7 +243,7 @@ export const c12Chem10Mcqs = [
       "D):   Oxytocin"
     ],
     "correctAnswer": "a",
-    "explanation": "Testosterone, estrogens, progesterone, and cortisone are steroid hormones containing the cyclopentanoperhydrophenanthrene ring system."
+    "explanation": "Testosterone has the four-ring steroid nucleus (cyclopentanoperhydrophenanthrene)."
   },
   {
     "id": "c12-chem-10-mcq-21",
@@ -255,7 +255,7 @@ export const c12Chem10Mcqs = [
       "D):   Vitamin A (Retinol)"
     ],
     "correctAnswer": "d",
-    "explanation": "Vitamin A (Retinol) is required for synthesis of visual pigments (rhodopsin) and corneal epithelial maintenance; its deficiency causes Night Blindness and Xerophthalmia."
+    "explanation": "Vitamin A is needed for rhodopsin and the cornea; its lack causes night blindness."
   },
   {
     "id": "c12-chem-10-mcq-22",
@@ -267,7 +267,7 @@ export const c12Chem10Mcqs = [
       "D):   β-1,6-glycosidic bond"
     ],
     "correctAnswer": "b",
-    "explanation": "In branched polysaccharides (amylopectin and glycogen), linear chains run via alpha-1,4-bonds, while branch points occur via alpha-1,6-glycosidic bonds."
+    "explanation": "Chains are joined by α-1,4 bonds, but branches start at α-1,6-glycosidic bonds."
   },
   {
     "id": "c12-chem-10-mcq-23",
@@ -279,7 +279,7 @@ export const c12Chem10Mcqs = [
       "D):   Insulin"
     ],
     "correctAnswer": "a",
-    "explanation": "The Biuret test requires at least two peptide bonds (−CO-NH-) to form a purple coordination complex with Cu2+; single amino acids like Glycine give a negative test."
+    "explanation": "Biuret needs at least two peptide bonds; a single amino acid like glycine has none."
   },
   {
     "id": "c12-chem-10-mcq-24",
@@ -291,7 +291,7 @@ export const c12Chem10Mcqs = [
       "D):   Vitamin K (Phylloquinone)"
     ],
     "correctAnswer": "d",
-    "explanation": "Vitamin K is a cofactor for gamma-carboxylation of prothrombin and clotting factors; its deficiency impairs blood coagulation leading to haemorrhage."
+    "explanation": "Vitamin K is needed to make prothrombin; without it clotting is slow and bleeding occurs."
   },
   {
     "id": "c12-chem-10-mcq-25",
@@ -303,6 +303,6 @@ export const c12Chem10Mcqs = [
       "D):   Downward (trans to −CH2OH at C-5)"
     ],
     "correctAnswer": "d",
-    "explanation": "In alpha-D-glucopyranose, the C-1 anomeric −OH group points downward (trans to the C-5 −CH2OH group), whereas in the beta-anomer it points upward."
+    "explanation": "In α-D-glucopyranose the C-1 −OH points down, trans to −CH2OH; in β it points up."
   }
 ];

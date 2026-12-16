@@ -20,7 +20,7 @@ export const c11Pol12Mcqs = [
       "D):   Thomas Hobbes"
     ],
     "correctAnswer": "A",
-    "explanation": "John Stuart Mill authored 'On Liberty' (1859), in which he formulated the celebrated 'Harm Principle' and defended freedom of speech."
+    "explanation": "J.S. Mill wrote 'On Liberty' (1859), which gave the Harm Principle."
   },
   {
     "id": "c11-pol-12-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol12Mcqs = [
       "D):   Jean-Jacques Rousseau"
     ],
     "correctAnswer": "B",
-    "explanation": "Sir Isaiah Berlin delivered his historic lecture 'Two Concepts of Liberty' in 1958, clearly distinguishing between Negative Liberty ('freedom from') and Positive Liberty ('freedom to')."
+    "explanation": "Isaiah Berlin's 1958 lecture 'Two Concepts of Liberty' made this distinction."
   },
   {
     "id": "c11-pol-12-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol12Mcqs = [
       "D):   35 years"
     ],
     "correctAnswer": "C",
-    "explanation": "Nelson Mandela was in prison from 1962 to 1990, usually given as 28 years (about 27 and a half), of which 18 were on Robben Island."
+    "explanation": "Mandela was in prison from 1962 to 1990, usually counted as 28 years."
   },
   {
     "id": "c11-pol-12-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol12Mcqs = [
       "D):   Bal Gangadhar Tilak"
     ],
     "correctAnswer": "D",
-    "explanation": "Lokmanya Bal Gangadhar Tilak made this iconic declaration, making Swaraj the rallying cry of the Indian National Movement."
+    "explanation": "Bal Gangadhar Tilak declared, 'Swaraj is my birthright and I shall have it'."
   },
   {
     "id": "c11-pol-12-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol12Mcqs = [
       "D):   Actions that violate national tax laws"
     ],
     "correctAnswer": "A",
-    "explanation": "Self-regarding actions are personal choices (dress, diet, private worship, reading) that affect only the individual, over which the state has zero right of interference."
+    "explanation": "Self-regarding actions affect only the doer, so the State must not interfere."
   },
   {
     "id": "c11-pol-12-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol12Mcqs = [
       "D):   Article 25"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 19(1)(a) guarantees to all citizens the fundamental right to freedom of speech and expression."
+    "explanation": "Article 19(1)(a) gives citizens the right to freedom of speech and expression."
   },
   {
     "id": "c11-pol-12-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol12Mcqs = [
       "D):   Enforcing compulsory military service"
     ],
     "correctAnswer": "C",
-    "explanation": "Negative liberty is concerned with the area within which an individual can act without being obstructed or coerced by the State or other people ('freedom from')."
+    "explanation": "Negative liberty is an area where a person acts without outside interference."
   },
   {
     "id": "c11-pol-12-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol12Mcqs = [
       "D):   Freedom from Fear"
     ],
     "correctAnswer": "D",
-    "explanation": "Aung San Suu Kyi wrote 'Freedom from Fear', arguing that internal fear of persecution is the psychological foundation of tyrannical power."
+    "explanation": "Aung San Suu Kyi set out her idea of freedom in 'Freedom from Fear'."
   },
   {
     "id": "c11-pol-12-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol12Mcqs = [
       "D):   To force an adult citizen to exercise daily for their own physical health"
     ],
     "correctAnswer": "A",
-    "explanation": "Mill stated that the sole purpose for which state power can be rightfully exercised over an individual against their will is to prevent harm to others."
+    "explanation": "Mill: the State may use force on a person only to prevent harm to others."
   },
   {
     "id": "c11-pol-12-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol12Mcqs = [
       "D):   Choosing to eat vegetarian food"
     ],
     "correctAnswer": "B",
-    "explanation": "Reckless driving endangers the lives of innocent pedestrians and other motorists, directly causing other-regarding harm that justifies police intervention."
+    "explanation": "Drunken driving endangers others, so it is an other-regarding action."
   },
   {
     "id": "c11-pol-12-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol12Mcqs = [
       "D):   Positive liberty means freedom to commit any crime"
     ],
     "correctAnswer": "C",
-    "explanation": "Positive liberty focuses on enabling conditions — the real ability, education, and resources a person needs to become master of their life and achieve self-development."
+    "explanation": "Positive liberty means having the real means, like education, to develop oneself."
   },
   {
     "id": "c11-pol-12-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol12Mcqs = [
       "D):   Because truth emerges only through open conflict with error, and unexamined truths turn into dead dogma"
     ],
     "correctAnswer": "D",
-    "explanation": "Mill argued that truth sharpens its rational basis when challenged by error; without dissent, accepted truths become lifeless dogmas accepted on blind faith."
+    "explanation": "Mill said truth grows by facing error; unchallenged truth becomes dead dogma."
   },
   {
     "id": "c11-pol-12-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol12Mcqs = [
       "D):   Demanded by at least ten thousand protesters"
     ],
     "correctAnswer": "A",
-    "explanation": "Restrictions on free speech must be 'reasonable' (proportionate, non-arbitrary, and justifiable before a court) and fall strictly within the 8 grounds enumerated in Article 19(2)."
+    "explanation": "Limits on speech must be reasonable and based on the grounds listed in Article 19(2)."
   },
   {
     "id": "c11-pol-12-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol12Mcqs = [
       "D):   Adopting Western industrial consumerism"
     ],
     "correctAnswer": "B",
-    "explanation": "In 'Hind Swaraj', Gandhi explained that Swaraj means self-rule — mastery over one's senses and passions, moral integrity, and village self-reliance."
+    "explanation": "For Gandhi, Swaraj meant self-mastery, moral living and village self-reliance."
   },
   {
     "id": "c11-pol-12-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol12Mcqs = [
       "D):   Abolishing all taxes"
     ],
     "correctAnswer": "C",
-    "explanation": "Amartya Sen argues that substantive freedom depends on an individual's real 'capabilities' — having health, nutrition, and education to lead a flourishing life."
+    "explanation": "Sen says real freedom needs capabilities such as health, literacy and resources."
   },
   {
     "id": "c11-pol-12-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol12Mcqs = [
       "D):   'Harm' involves tangible, demonstrable injury to person or property justifying legal coercion, whereas 'offence' involves subjective hurt feelings which society must tolerate"
     ],
     "correctAnswer": "D",
-    "explanation": "Harm involves tangible injury (assault, fraud, pollution) warranting legal punishment. Mere offence involves subjective dislike or hurt sensibilities, which free societies must tolerate."
+    "explanation": "Harm is real injury that law may punish; mere offence is hurt feeling to be tolerated."
   },
   {
     "id": "c11-pol-12-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol12Mcqs = [
       "D):   It eliminates all political parties"
     ],
     "correctAnswer": "A",
-    "explanation": "Isaiah Berlin warned that positive liberty can be twisted by totalitarian dictators who claim to force people to be free ('forcing them to realize their higher rational self')."
+    "explanation": "Berlin warned that rulers may force people in the name of their 'higher' self."
   },
   {
     "id": "c11-pol-12-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol12Mcqs = [
       "D):   Censorship powers belong solely to the military"
     ],
     "correctAnswer": "B",
-    "explanation": "The Supreme Court ruled that speech cannot be throttled by the state merely due to hostile protests; the threat must be proximate, direct, and like a spark in a powder keg."
+    "explanation": "Speech may be curbed only if its danger is direct, like 'a spark in a powder keg'."
   },
   {
     "id": "c11-pol-12-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol12Mcqs = [
       "D):   Because he preferred democracy over all other systems"
     ],
     "correctAnswer": "C",
-    "explanation": "In 'Leviathan' (1651), Hobbes famously warned that unrestricted natural liberty leads to a perpetual war of all against all, making legal constraints necessary for peace."
+    "explanation": "Hobbes said life without laws is 'solitary, poor, nasty, brutish and short'."
   },
   {
     "id": "c11-pol-12-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol12Mcqs = [
       "D):   The police illegally detaining a peaceful anti-corruption protester without a warrant"
     ],
     "correctAnswer": "D",
-    "explanation": "Negative liberty is directly violated when an individual is physically coerced, detained, or obstructed from acting by the coercive power of the State or other persons."
+    "explanation": "Illegal detention by the police is outside interference, so negative liberty is violated."
   }
 ];

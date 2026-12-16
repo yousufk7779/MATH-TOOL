@@ -209,6 +209,54 @@ export const c7EngM5: ChapterContent = {
       ],
       "correctAnswer": "D",
       "explanation": "<div style='text-align: justify;'>‘Coat’ has a long vowel sound.</div>"
+    },
+    {
+      "id": "c7-eng-m5-mcq-17",
+      "question": "<div style='text-align: justify;'>What name was written on Mr Gessler’s shop?</div>",
+      "options": [
+        "A):   Gessler Brothers",
+        "B):   London Boots",
+        "C):   German Shoes",
+        "D):   Gessler and Sons"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The only sign on the shop was the name ‘Gessler Brothers’.</div>"
+    },
+    {
+      "id": "c7-eng-m5-mcq-18",
+      "question": "<div style='text-align: justify;'>What did the author do after Mr Gessler spoke bitterly about big firms?</div>",
+      "options": [
+        "A):   He never went back",
+        "B):   He ordered many pairs of boots",
+        "C):   He bought boots from a big firm",
+        "D):   He wrote an advertisement"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The author was so moved that he ordered many pairs.</div>"
+    },
+    {
+      "id": "c7-eng-m5-mcq-19",
+      "question": "<div style='text-align: justify;'>Who told the author that Mr Gessler was dead?</div>",
+      "options": [
+        "A):   The elder brother",
+        "B):   The author’s father",
+        "C):   A young man with an English face",
+        "D):   A doctor"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A young man with an English face, in the shop, told him.</div>"
+    },
+    {
+      "id": "c7-eng-m5-mcq-20",
+      "question": "<div style='text-align: justify;'>Where did all Mr Gessler’s money go?</div>",
+      "options": [
+        "A):   In advertisements",
+        "B):   In travel",
+        "C):   In food",
+        "D):   In rent and leather"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>All his money went in rent and leather.</div>"
     }
   ],
   "summary": [],

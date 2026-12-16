@@ -18,7 +18,7 @@ export const c12Pol3Mcqs = [
       "D):   Iran"
     ],
     "correctAnswer": "A",
-    "explanation": "Afghanistan was officially inducted as the eighth member of SAARC at the 14th SAARC Summit in New Delhi in April 2007."
+    "explanation": "Afghanistan became SAARC's eighth member at the New Delhi Summit in April 2007."
   },
   {
     "id": "c12-pol-3-mcq-2",
@@ -30,7 +30,7 @@ export const c12Pol3Mcqs = [
       "D):   Imran Khan"
     ],
     "correctAnswer": "B",
-    "explanation": "General Pervez Musharraf staged a bloodless military coup in October 1999, overthrowing the civilian government of Prime Minister Nawaz Sharif."
+    "explanation": "Musharraf overthrew Prime Minister Nawaz Sharif in a military coup in October 1999."
   },
   {
     "id": "c12-pol-3-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol3Mcqs = [
       "D):   2015"
     ],
     "correctAnswer": "C",
-    "explanation": "The Constituent Assembly of Nepal formally voted to abolish the 240-year-old Shah monarchy on May 28, 2008, establishing a federal democratic republic."
+    "explanation": "Nepal abolished its monarchy in May 2008 and became a federal democratic republic."
   },
   {
     "id": "c12-pol-3-mcq-4",
@@ -54,7 +54,7 @@ export const c12Pol3Mcqs = [
       "D):   Sinhala Only Act"
     ],
     "correctAnswer": "D",
-    "explanation": "The Official Language Act No. 33 of 1956, commonly known as the 'Sinhala Only Act', made Sinhala the sole official language of government and education."
+    "explanation": "The Sinhala Only Act of 1956 made Sinhala the sole official language of Sri Lanka."
   },
   {
     "id": "c12-pol-3-mcq-5",
@@ -66,7 +66,7 @@ export const c12Pol3Mcqs = [
       "D):   1995"
     ],
     "correctAnswer": "A",
-    "explanation": "SAARC was founded on December 8, 1985 in Dhaka, Bangladesh, by the heads of state of seven South Asian nations."
+    "explanation": "SAARC was founded on 8 December 1985 in Dhaka by seven South Asian nations."
   },
   {
     "id": "c12-pol-3-mcq-6",
@@ -78,7 +78,7 @@ export const c12Pol3Mcqs = [
       "D):   Zia-ul-Haq"
     ],
     "correctAnswer": "B",
-    "explanation": "The Indus Waters Treaty was signed in Karachi on 19 September 1960 by Jawaharlal Nehru and Field Marshal Ayub Khan, with World Bank mediation. (India placed it in abeyance in April 2025.)"
+    "explanation": "Nehru and Ayub Khan signed the Indus Waters Treaty in 1960 with World Bank help."
   },
   {
     "id": "c12-pol-3-mcq-7",
@@ -90,7 +90,7 @@ export const c12Pol3Mcqs = [
       "D):   2001"
     ],
     "correctAnswer": "C",
-    "explanation": "India conducted five underground nuclear tests in Pokhran on May 11 and 13, 1998, followed weeks later by Pakistani nuclear tests in Chagai."
+    "explanation": "India conducted five nuclear tests at Pokhran in May 1998 (Operation Shakti)."
   },
   {
     "id": "c12-pol-3-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol3Mcqs = [
       "D):   J.R. Jayewardene"
     ],
     "correctAnswer": "D",
-    "explanation": "The Indo-Sri Lanka Accord was signed on July 29, 1987 in Colombo by Indian Prime Minister Rajiv Gandhi and President J.R. Jayewardene."
+    "explanation": "Rajiv Gandhi and President J.R. Jayewardene signed the Indo-Sri Lanka Accord in 1987."
   },
   {
     "id": "c12-pol-3-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol3Mcqs = [
       "D):   A trade union representing transport workers"
     ],
     "correctAnswer": "A",
-    "explanation": "The SPA was an alliance formed by Nepal's major democratic parties to spearhead the 2006 popular pro-democracy movement against royal dictatorship."
+    "explanation": "The SPA was an alliance of Nepal's main parties that led the 2006 democracy movement."
   },
   {
     "id": "c12-pol-3-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol3Mcqs = [
       "D):   Free movement of citizens without passports"
     ],
     "correctAnswer": "B",
-    "explanation": "Article X of the SAARC Charter stipulates that decisions must be unanimous and that 'bilateral and contentious issues shall be excluded' from deliberations."
+    "explanation": "SAARC needs unanimous decisions and excludes bilateral, contentious issues."
   },
   {
     "id": "c12-pol-3-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol3Mcqs = [
       "D):   Colombo Summit"
     ],
     "correctAnswer": "C",
-    "explanation": "SAFTA was signed at the 12th SAARC Summit in Islamabad, Pakistan, in January 2004, coming into force on January 1, 2006."
+    "explanation": "SAFTA was signed at the 12th SAARC Summit in Islamabad in January 2004."
   },
   {
     "id": "c12-pol-3-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol3Mcqs = [
       "D):   Exchange of 162 disputed border enclaves (chhitmahals)"
     ],
     "correctAnswer": "D",
-    "explanation": "The 2015 LBA enabled the exchange of 162 enclaves between India and Bangladesh, granting long-delayed citizenship rights to over 50,000 residents."
+    "explanation": "The 2015 Land Boundary Agreement exchanged 162 enclaves between India and Bangladesh."
   },
   {
     "id": "c12-pol-3-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol3Mcqs = [
       "D):   Establishing military bases across the Indian Ocean"
     ],
     "correctAnswer": "A",
-    "explanation": "The Gujral Doctrine advocated that India should not seek reciprocity from smaller neighbors but give whatever it can in good faith."
+    "explanation": "The Gujral Doctrine said India should help small neighbours without seeking reciprocity."
   },
   {
     "id": "c12-pol-3-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol3Mcqs = [
       "D):   2012"
     ],
     "correctAnswer": "B",
-    "explanation": "The 26-year-old Sri Lankan civil war concluded in May 2009 when government troops overran the LTTE's final stronghold, killing Prabhakaran."
+    "explanation": "Sri Lanka's civil war ended in May 2009 with the defeat of the LTTE."
   },
   {
     "id": "c12-pol-3-mcq-15",
@@ -186,7 +186,7 @@ export const c12Pol3Mcqs = [
       "D):   Aksai Chin"
     ],
     "correctAnswer": "C",
-    "explanation": "The Kargil War was fought between May and July 1999 after Pakistani soldiers and armed infiltrators occupied strategic heights on the Indian side of the LoC."
+    "explanation": "The Kargil War (May–July 1999) began when Pakistani forces occupied heights in Kargil."
   },
   {
     "id": "c12-pol-3-mcq-16",
@@ -198,7 +198,7 @@ export const c12Pol3Mcqs = [
       "D):   Maldives"
     ],
     "correctAnswer": "D",
-    "explanation": "In November 1988, Indian paratroopers and naval vessels launched Operation Cactus to rescue Maldivian President Gayoom from an armed coup by mercenaries."
+    "explanation": "In Operation Cactus (1988), Indian troops foiled a mercenary coup in the Maldives."
   },
   {
     "id": "c12-pol-3-mcq-17",
@@ -210,7 +210,7 @@ export const c12Pol3Mcqs = [
       "D):   Meghna"
     ],
     "correctAnswer": "A",
-    "explanation": "While the 1996 Ganga Water Treaty resolved Farakka disputes, the treaty for sharing the waters of the Teesta River remains unsigned."
+    "explanation": "The Teesta water-sharing treaty between India and Bangladesh is still unsigned."
   },
   {
     "id": "c12-pol-3-mcq-18",
@@ -222,7 +222,7 @@ export const c12Pol3Mcqs = [
       "D):   Tibet"
     ],
     "correctAnswer": "B",
-    "explanation": "Bhutan enjoys an exemplary relationship with India, bound by the 1949 Treaty of Friendship (revised in 2007), with deep cooperation in clean hydroelectricity."
+    "explanation": "Bhutan, India's closest ally, signed the 1949 Treaty of Friendship (revised in 2007)."
   },
   {
     "id": "c12-pol-3-mcq-19",
@@ -234,7 +234,7 @@ export const c12Pol3Mcqs = [
       "D):   Thar Desert in Rajasthan"
     ],
     "correctAnswer": "C",
-    "explanation": "Sir Creek is a 96-km strip of water in the marshlands of the Rann of Kutch separating India's Gujarat from Pakistan's Sindh province."
+    "explanation": "Sir Creek lies in the Rann of Kutch, between Gujarat (India) and Sindh (Pakistan)."
   },
   {
     "id": "c12-pol-3-mcq-20",
@@ -246,6 +246,6 @@ export const c12Pol3Mcqs = [
       "D):   1 and 2 only"
     ],
     "correctAnswer": "D",
-    "explanation": "Statements 1 and 2 are historically accurate. Statement 3 is incorrect because the LTTE refused to surrender its weapons and entered into armed conflict with the IPKF."
+    "explanation": "1 and 2 are correct; 3 is wrong, as the LTTE refused to give up its weapons."
   }
 ];

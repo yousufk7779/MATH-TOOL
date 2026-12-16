@@ -28,7 +28,7 @@ export const c8Geo5: ChapterContent = {
         "D):   Iron Ore"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Human resource is the ultimate resource because people's skills, intelligence, and labour transform raw nature into valuable wealth.</div>"
+      "explanation": "<div style='text-align: justify;'>People are the ultimate resource as their skills turn nature's gifts into resources.</div>"
     },
     {
       "id": "c8-geo-5-mcq-2",
@@ -40,7 +40,7 @@ export const c8Geo5: ChapterContent = {
         "D):   Life expectancy"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The difference between live births per 1,000 and deaths per 1,000 is defined as the natural growth rate of population.</div>"
+      "explanation": "<div style='text-align: justify;'>Natural growth rate is the difference between the birth rate and the death rate.</div>"
     },
     {
       "id": "c8-geo-5-mcq-3",
@@ -52,7 +52,7 @@ export const c8Geo5: ChapterContent = {
         "D):   Natural Increase"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Population density measures the concentration of human habitation per square kilometre of land.</div>"
+      "explanation": "<div style='text-align: justify;'>Population density is the number of people living in one square kilometre of area.</div>"
     },
     {
       "id": "c8-geo-5-mcq-4",
@@ -64,7 +64,7 @@ export const c8Geo5: ChapterContent = {
         "D):   1999"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>World population reached 6 billion in 1999, doubling from 3 billion in just 40 years in a massive population explosion.</div>"
+      "explanation": "<div style='text-align: justify;'>World population reached 6 billion in 1999, doubling from 3 billion in 1959.</div>"
     },
     {
       "id": "c8-geo-5-mcq-5",
@@ -76,7 +76,7 @@ export const c8Geo5: ChapterContent = {
         "D):   Ageing population with high life expectancy"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>A broad base narrowing rapidly to the top (like Kenya) indicates that many children are born, but high mortality causes fewer to reach old age.</div>"
+      "explanation": "<div style='text-align: justify;'>A broad base and a fast-narrowing top, as in Kenya, show high birth and death rates.</div>"
     },
     {
       "id": "c8-geo-5-mcq-6",
@@ -88,7 +88,7 @@ export const c8Geo5: ChapterContent = {
         "D):   High birth rates with short lifespans"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Low birth rates make the pyramid narrow at the base, while low death rates allow large numbers of citizens to reach old age.</div>"
+      "explanation": "<div style='text-align: justify;'>A narrow base shows low birth rates; low death rates let many people reach old age.</div>"
     },
     {
       "id": "c8-geo-5-mcq-7",
@@ -100,7 +100,7 @@ export const c8Geo5: ChapterContent = {
         "D):   Depopulation"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Immigration is when a person enters a new country to settle, whereas emigration is leaving one's country.</div>"
+      "explanation": "<div style='text-align: justify;'>Immigration is coming into a new country; emigration is leaving one's own country.</div>"
     },
     {
       "id": "c8-geo-5-mcq-8",
@@ -112,7 +112,7 @@ export const c8Geo5: ChapterContent = {
         "D):   Pattern of population distribution"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Pattern of population distribution refers to the geographic spread of people across continents and regions.</div>"
+      "explanation": "<div style='text-align: justify;'>Population distribution is the way people are spread across the earth's surface.</div>"
     },
     {
       "id": "c8-geo-5-mcq-9",
@@ -124,11 +124,11 @@ export const c8Geo5: ChapterContent = {
         "D):   250 persons per sq km"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>As per the 2011 Census, India's average population density was recorded at 382 persons per square kilometre.</div>"
+      "explanation": "<div style='text-align: justify;'>As per the 2011 Census, India had an average of 382 persons per square kilometre.</div>"
     },
     {
       "id": "c8-geo-5-mcq-10",
-      "question": "<div style='text-align: justify;'>Which single continent is home to more than 60 percent of the world's total population?</div>",
+      "question": "<div style='text-align: justify;'>Which single continent is home to about 60 percent of the world's population?</div>",
       "options": [
         "A):   Europe",
         "B):   Asia",
@@ -136,7 +136,127 @@ export const c8Geo5: ChapterContent = {
         "D):   North America"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Asia is by far the most populous continent, containing over 60 percent of the global population.</div>"
+      "explanation": "<div style='text-align: justify;'>Asia is the most populous continent and has the largest share of the world's people.</div>"
+    },
+    {
+      "id": "c8-geo-5-mcq-11",
+      "question": "<div style='text-align: justify;'>More than 90% of the world's population lives in about what share of the land surface?</div>",
+      "options": [
+        "A):   10%",
+        "B):   60%",
+        "C):   30%",
+        "D):   70%"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>More than 90% of the world's people live in about 30% of the land surface.</div>"
+    },
+    {
+      "id": "c8-geo-5-mcq-12",
+      "question": "<div style='text-align: justify;'>Which of the following areas is sparsely populated?</div>",
+      "options": [
+        "A):   The Ganga Plains",
+        "B):   East Asia",
+        "C):   Western Europe",
+        "D):   Hot deserts"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Hot deserts have a harsh climate, so few people live there.</div>"
+    },
+    {
+      "id": "c8-geo-5-mcq-13",
+      "question": "<div style='text-align: justify;'>Birth rate is the number of live births per how many people in a year?</div>",
+      "options": [
+        "A):   1,000",
+        "B):   100",
+        "C):   10",
+        "D):   10,000"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Birth rate is the number of live births per 1,000 people in a year.</div>"
+    },
+    {
+      "id": "c8-geo-5-mcq-14",
+      "question": "<div style='text-align: justify;'>In which year did the world population reach 1 billion?</div>",
+      "options": [
+        "A):   1959",
+        "B):   1804",
+        "C):   1999",
+        "D):   1900"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The world population reached 1 billion in the year 1804.</div>"
+    },
+    {
+      "id": "c8-geo-5-mcq-15",
+      "question": "<div style='text-align: justify;'>Which three factors cause population change?</div>",
+      "options": [
+        "A):   Births, deaths and marriage",
+        "B):   Births, deaths and life expectancy",
+        "C):   Births, deaths and migration",
+        "D):   Marriage, education and migration"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Births, deaths and migration change the number of people in an area.</div>"
+    },
+    {
+      "id": "c8-geo-5-mcq-16",
+      "question": "<div style='text-align: justify;'>The movement of people in and out of an area is called:</div>",
+      "options": [
+        "A):   Birth rate",
+        "B):   Population density",
+        "C):   Population composition",
+        "D):   Migration"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Migration is the movement of people in and out of an area.</div>"
+    },
+    {
+      "id": "c8-geo-5-mcq-17",
+      "question": "<div style='text-align: justify;'>A graph that shows a population by age groups and by males and females is called a:</div>",
+      "options": [
+        "A):   Pie chart",
+        "B):   Bar graph",
+        "C):   Population pyramid",
+        "D):   Line graph"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A population pyramid shows a population by age groups and by males and females.</div>"
+    },
+    {
+      "id": "c8-geo-5-mcq-18",
+      "question": "<div style='text-align: justify;'>The structure of a population, such as age, sex and literacy, is called population:</div>",
+      "options": [
+        "A):   Density",
+        "B):   Distribution",
+        "C):   Explosion",
+        "D):   Composition"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Population composition is the structure of a population: age, sex, literacy, etc.</div>"
+    },
+    {
+      "id": "c8-geo-5-mcq-19",
+      "question": "<div style='text-align: justify;'>The very fast growth of world population from 3 billion to 6 billion in 40 years is called:</div>",
+      "options": [
+        "A):   Population explosion",
+        "B):   Population pyramid",
+        "C):   Migration",
+        "D):   Population density"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>This very fast growth of the world population is called a population explosion.</div>"
+    },
+    {
+      "id": "c8-geo-5-mcq-20",
+      "question": "<div style='text-align: justify;'>Why did the world population grow very fast after 1959?</div>",
+      "options": [
+        "A):   More wars",
+        "B):   Better food supply and medical facilities",
+        "C):   Fewer births",
+        "D):   Fewer schools"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Better food supply and medical care cut deaths, so the population grew fast.</div>"
     }
   ],
   "summary": []

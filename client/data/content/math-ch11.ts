@@ -103,7 +103,7 @@ export const mathCh11: ChapterContent = {
             "D):   7 units"
         ],
         "correctAnswer": "B",
-        "explanation": "Given: 2πr = πr². Dividing both sides by πr (r ≠ 0) gives r = 2 units."
+        "explanation": "2πr = πr², and dividing both sides by πr gives r = 2 units."
     },
     {
         "id": "ch11-mcq-2",
@@ -115,7 +115,7 @@ export const mathCh11: ChapterContent = {
             "D):   (p/720) × 2πR²"
         ],
         "correctAnswer": "D",
-        "explanation": "The standard sector formula is (p/360) × πR². Multiplying numerator and denominator by 2 gives (p/720) × 2πR²."
+        "explanation": "Sector area = (p/360) × πR², which is the same as (p/720) × 2πR²."
     },
     {
         "id": "ch11-mcq-3",
@@ -127,7 +127,7 @@ export const mathCh11: ChapterContent = {
             "D):   16 : 81"
         ],
         "correctAnswer": "A",
-        "explanation": "Ratio of areas = (r₁/r₂)² = 4/9 ⇒ r₁/r₂ = 2/3. Since circumference is proportional to radius, C₁/C₂ = r₁/r₂ = 2 : 3."
+        "explanation": "r₁/r₂ = √(4/9) = 2/3, and circumference varies as radius, so the ratio is 2 : 3."
     },
     {
         "id": "ch11-mcq-4",
@@ -139,7 +139,7 @@ export const mathCh11: ChapterContent = {
             "D):   12π cm²"
         ],
         "correctAnswer": "C",
-        "explanation": "The diameter of the inscribed circle equals the side of the square: 2r = 6 cm ⇒ r = 3 cm. Thus, Area = πr² = π(3)² = 9π cm²."
+        "explanation": "Diameter = side = 6 cm, so r = 3 cm and area = π × 3² = 9π cm²."
     },
     {
         "id": "ch11-mcq-5",
@@ -151,7 +151,7 @@ export const mathCh11: ChapterContent = {
             "D):   18.8 cm²"
         ],
         "correctAnswer": "A",
-        "explanation": "Perimeter = l + 2r = 16.4 ⇒ l + 2(5.2) = 16.4 ⇒ l + 10.4 = 16.4 ⇒ l = 6 cm. Area = (1/2) × l × r = (1/2) × 6 × 5.2 = 15.6 cm²."
+        "explanation": "Arc = 16.4 − 2 × 5.2 = 6 cm, so area = (1/2) × 6 × 5.2 = 15.6 cm²."
     },
     {
         "id": "ch11-mcq-6",
@@ -163,7 +163,7 @@ export const mathCh11: ChapterContent = {
             "D):   √2 r²"
         ],
         "correctAnswer": "C",
-        "explanation": "The largest triangle has the diameter as its base (2r) and the radius as its maximum altitude (r). Area = (1/2) × 2r × r = r²."
+        "explanation": "Base = diameter 2r and greatest height = r, so area = (1/2) × 2r × r = r²."
     },
     {
         "id": "ch11-mcq-7",
@@ -175,7 +175,7 @@ export const mathCh11: ChapterContent = {
             "D):   88 cm"
         ],
         "correctAnswer": "B",
-        "explanation": "πr² = 154 ⇒ (22/7)r² = 154 ⇒ r² = (154 × 7) / 22 = 49 ⇒ r = 7 cm. Circumference = 2πr = 2 × (22/7) × 7 = 44 cm."
+        "explanation": "(22/7)r² = 154 gives r = 7 cm, so circumference = 2 × (22/7) × 7 = 44 cm."
     },
     {
         "id": "ch11-mcq-8",
@@ -187,7 +187,7 @@ export const mathCh11: ChapterContent = {
             "D):   77/8 cm²"
         ],
         "correctAnswer": "D",
-        "explanation": "2πr = 22 ⇒ 2 × (22/7) × r = 22 ⇒ r = 7/2 cm. Area of quadrant = (1/4)πr² = (1/4) × (22/7) × (7/2)² = 77/8 cm² = 9.625 cm²."
+        "explanation": "2πr = 22 gives r = 7/2 cm, so area = (1/4) × (22/7) × (7/2)² = 77/8 cm²."
     },
     {
         "id": "ch11-mcq-9",
@@ -199,7 +199,7 @@ export const mathCh11: ChapterContent = {
             "D):   616 m²"
         ],
         "correctAnswer": "A",
-        "explanation": "Corner angle is 90°, so grazing area is a quadrant of radius 14 m: Area = (1/4) × (22/7) × 14 × 14 = (1/4) × 616 = 154 m²."
+        "explanation": "The cow grazes a quadrant: (1/4) × (22/7) × 14 × 14 = 154 m²."
     },
     {
         "id": "ch11-mcq-10",
@@ -223,7 +223,7 @@ export const mathCh11: ChapterContent = {
             "D):   150°"
         ],
         "correctAnswer": "C",
-        "explanation": "The minute hand moves 360° in 60 minutes, which is 6° per minute. In 20 minutes, the angle swept is 20 × 6° = 120°."
+        "explanation": "The minute hand turns 6° per minute, so in 20 minutes it turns 120°."
     },
     {
         "id": "ch11-mcq-12",
@@ -235,7 +235,7 @@ export const mathCh11: ChapterContent = {
             "D):   128 cm²"
         ],
         "correctAnswer": "D",
-        "explanation": "The diagonal of the inscribed square equals the diameter: d = 2 × 8 = 16 cm. Area of square = d² / 2 = 16² / 2 = 256 / 2 = 128 cm²."
+        "explanation": "Diagonal = diameter = 16 cm, so area = d²/2 = 256/2 = 128 cm²."
     },
     {
         "id": "ch11-mcq-13",
@@ -295,7 +295,7 @@ export const mathCh11: ChapterContent = {
             "D):   8 times"
         ],
         "correctAnswer": "C",
-        "explanation": "When circumference doubles, radius doubles (r' = 2r). Area is proportional to r², so new area = (2)² = 4 times the initial area."
+        "explanation": "The circumference doubles, so the radius doubles and the area becomes 2² = 4 times."
     },
     {
         "id": "ch11-mcq-18",
@@ -319,7 +319,7 @@ export const mathCh11: ChapterContent = {
             "D):   144 cm²"
         ],
         "correctAnswer": "B",
-        "explanation": "Side of square = √121 = 11 cm ⇒ Wire length = 4 × 11 = 44 cm. For the circle: 2πr = 44 ⇒ r = 7 cm. Area = πr² = (22/7) × 7² = 154 cm²."
+        "explanation": "Wire = 4 × 11 = 44 cm, so r = 7 cm and area = (22/7) × 7² = 154 cm²."
     },
     {
         "id": "ch11-mcq-20",
@@ -331,7 +331,7 @@ export const mathCh11: ChapterContent = {
             "D):   440 m"
         ],
         "correctAnswer": "C",
-        "explanation": "Circumference = πd = (22/7) × 70 cm = 220 cm = 2.2 m. In 100 revolutions: Distance = 100 × 2.2 m = 220 m."
+        "explanation": "Circumference = (22/7) × 70 = 220 cm = 2.2 m, so 100 turns cover 220 m."
     },
     {
         "id": "ch11-mcq-21",
@@ -355,7 +355,7 @@ export const mathCh11: ChapterContent = {
             "D):   πr + r"
         ],
         "correctAnswer": "B",
-        "explanation": "The perimeter of a closed semicircle consists of the curved semicircular arc (πr) plus the straight diameter base (2r), giving πr + 2r = r(π + 2)."
+        "explanation": "Perimeter = curved arc πr + diameter 2r = πr + 2r."
     },
     {
         "id": "ch11-mcq-23",
@@ -367,7 +367,7 @@ export const mathCh11: ChapterContent = {
             "D):   285 mm"
         ],
         "correctAnswer": "D",
-        "explanation": "Wire length = Circumference + 5 diameters = πd + 5d = (22/7 × 35) + (5 × 35) = 110 + 175 = 285 mm."
+        "explanation": "Wire = πd + 5d = 110 + 175 = 285 mm."
     },
     {
         "id": "ch11-mcq-24",
@@ -379,7 +379,7 @@ export const mathCh11: ChapterContent = {
             "D):   25 cm²"
         ],
         "correctAnswer": "A",
-        "explanation": "Area of sector = (1/4) × 3.14 × 100 = 78.5 cm². Triangle area = (1/2) × 10 × 10 = 50 cm². Segment = 78.5 − 50 = 28.5 cm²."
+        "explanation": "Segment = sector − triangle = 78.5 − 50 = 28.5 cm²."
     },
     {
         "id": "ch11-mcq-25",
@@ -391,7 +391,7 @@ export const mathCh11: ChapterContent = {
             "D):   90°"
         ],
         "correctAnswer": "B",
-        "explanation": "Since the 6 designs are equally spaced around the 360° circle, each sector subtends an angle of 360° / 6 = 60° at the centre."
+        "explanation": "6 equal sectors share 360°, so each angle = 360° ÷ 6 = 60°."
     }
 ],
   isHtmlView: true,

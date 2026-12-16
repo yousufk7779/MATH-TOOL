@@ -15,7 +15,7 @@ export const c12Chem1Mcqs = [
       "D):   Mass by Volume Percentage (w/V)"
     ],
     "correctAnswer": "b",
-    "explanation": "Molality depends on the mass of the solvent (mol kg⁻¹), which does not expand or contract with temperature, unlike volume-dependent units like Molarity and Normality."
+    "explanation": "Molality uses the mass of solvent, which does not change with temperature; volume does."
   },
   {
     "id": "c12-chem-1-mcq-2",
@@ -27,7 +27,7 @@ export const c12Chem1Mcqs = [
       "D):   Henry's law constant (K(H))"
     ],
     "correctAnswer": "d",
-    "explanation": "From Henry's law p = K(H) · χ, the mole fraction solubility χ = p/K(H). At a constant pressure, higher K(H) results in lower gas solubility."
+    "explanation": "p = K(H) · χ, so solubility χ = p/K(H): a higher K(H) means lower solubility."
   },
   {
     "id": "c12-chem-1-mcq-3",
@@ -39,7 +39,7 @@ export const c12Chem1Mcqs = [
       "D):   Helium increases oxygen absorption in lungs"
     ],
     "correctAnswer": "a",
-    "explanation": "Helium has extremely low solubility in blood even under high underwater pressure, preventing the formation of painful nitrogen gas bubbles (the bends) during ascent."
+    "explanation": "Helium is far less soluble in blood than nitrogen, so no bubbles (bends) form on ascent."
   },
   {
     "id": "c12-chem-1-mcq-4",
@@ -51,7 +51,7 @@ export const c12Chem1Mcqs = [
       "D):   ΔH(mix) = 0 and ΔV(mix) > 0"
     ],
     "correctAnswer": "b",
-    "explanation": "In an ideal solution, intermolecular forces between unlike molecules (A-B) are identical to like molecules (A-A and B-B), resulting in zero heat of mixing (ΔH(mix) = 0) and zero volume change (ΔV(mix) = 0)."
+    "explanation": "In an ideal solution A-B forces equal A-A and B-B forces, so ΔH(mix) = 0 and ΔV(mix) = 0."
   },
   {
     "id": "c12-chem-1-mcq-5",
@@ -63,7 +63,7 @@ export const c12Chem1Mcqs = [
       "D):   The mixture contracts in volume upon mixing"
     ],
     "correctAnswer": "a",
-    "explanation": "Pure ethanol has strong intermolecular hydrogen bonding. Adding acetone breaks these hydrogen bonds, making A-B interactions weaker than A-A interactions and increasing vapour pressure (positive deviation)."
+    "explanation": "Acetone breaks ethanol's H-bonds, so A-B forces are weaker and vapour pressure rises."
   },
   {
     "id": "c12-chem-1-mcq-6",
@@ -75,7 +75,7 @@ export const c12Chem1Mcqs = [
       "D):   Benzene + Toluene"
     ],
     "correctAnswer": "c",
-    "explanation": "Solutions showing large negative deviation from Raoult's law (like 68% HNO₃ + 32% H₂O) exhibit a minimum in vapour pressure and form a Maximum Boiling Azeotrope (b.p. 393.5 K)."
+    "explanation": "68% HNO₃ + water shows large negative deviation, so it forms a maximum boiling azeotrope."
   },
   {
     "id": "c12-chem-1-mcq-7",
@@ -87,7 +87,7 @@ export const c12Chem1Mcqs = [
       "D):   Molarity of solution"
     ],
     "correctAnswer": "b",
-    "explanation": "According to Raoult's law for non-volatile solutes, (p(A)° − p)/p(A)° = χ(B) (mole fraction of solute)."
+    "explanation": "Raoult's law: (p(A)° − p)/p(A)° = χ(B), the mole fraction of solute."
   },
   {
     "id": "c12-chem-1-mcq-8",
@@ -111,7 +111,7 @@ export const c12Chem1Mcqs = [
       "D):   It is measured at ambient room temperature and produces large readable values even at high dilution"
     ],
     "correctAnswer": "d",
-    "explanation": "Proteins and polymers are damaged at high (boiling) temperatures. Osmotic pressure is measured at room temperature, and even at about 10⁻⁴ M it is measurable (about 2.5 × 10⁻³ bar, a water column of about 2.5 cm), while ΔTf would be only about 0.0002 K."
+    "explanation": "Measured at room temperature (safe for proteins), it is large even in dilute solution."
   },
   {
     "id": "c12-chem-1-mcq-10",
@@ -123,7 +123,7 @@ export const c12Chem1Mcqs = [
       "D):   Cell undergoes plasmolysis"
     ],
     "correctAnswer": "b",
-    "explanation": "0.2% NaCl is hypotonic relative to RBC internal fluid (0.9% NaCl). Water flows into the cell by endosmosis, causing the RBC to swell and lyse (hemolysis)."
+    "explanation": "0.2% NaCl is hypotonic to RBC fluid (0.9%), so water enters and the cell bursts."
   },
   {
     "id": "c12-chem-1-mcq-11",
@@ -135,7 +135,7 @@ export const c12Chem1Mcqs = [
       "D):   Zero"
     ],
     "correctAnswer": "c",
-    "explanation": "When external pressure exceeding osmotic pressure (P > Π) is applied on the solution side, water molecules are forced to flow in reverse from saltwater into the freshwater reservoir through the SPM."
+    "explanation": "Only a pressure greater than Π (P > Π) pushes water from seawater to the pure-water side."
   },
   {
     "id": "c12-chem-1-mcq-12",
@@ -147,7 +147,7 @@ export const c12Chem1Mcqs = [
       "D):   4"
     ],
     "correctAnswer": "a",
-    "explanation": "Al₂(SO₄)₃ dissociates into 2 Al³⁺ + 3 SO₄²⁻ ions (total n = 5 ions). For 100% dissociation, i = n = 5."
+    "explanation": "Al₂(SO₄)₃ → 2 Al³⁺ + 3 SO₄²⁻, giving 5 ions, so i = 5."
   },
   {
     "id": "c12-chem-1-mcq-13",
@@ -159,7 +159,7 @@ export const c12Chem1Mcqs = [
       "D):   i = 2"
     ],
     "correctAnswer": "b",
-    "explanation": "Benzoic acid forms cyclic hydrogen-bonded dimers in non-polar benzene (2 C₆H₅COOH ⇌ (C₆H₅COOH)₂), halving the particle count, so i = 1 − α/2 ≈ 0.5 (i < 1)."
+    "explanation": "Benzoic acid dimerises in benzene, halving the particles, so i ≈ 0.5 (i < 1)."
   },
   {
     "id": "c12-chem-1-mcq-14",
@@ -171,7 +171,7 @@ export const c12Chem1Mcqs = [
       "D):   0.1 M CaCl₂"
     ],
     "correctAnswer": "c",
-    "explanation": "Boiling elevation ΔT(b) = i · K(b) · C. AlCl₃ produces 4 ions (i = 4), giving effective concentration iC = 0.4 M, which is highest, resulting in maximum boiling point elevation."
+    "explanation": "AlCl₃ gives 4 ions (i = 4), so iC = 0.4 M is the highest and ΔT(b) is the largest."
   },
   {
     "id": "c12-chem-1-mcq-15",
@@ -183,7 +183,7 @@ export const c12Chem1Mcqs = [
       "D):   0.01 M Glucose"
     ],
     "correctAnswer": "a",
-    "explanation": "Freezing depression ΔT(f) = i · K(f) · C. BaCl₂ dissociates into 3 ions (i = 3), causing the largest depression ΔT(f) and therefore the lowest actual freezing point (T(f) = 0 − ΔT(f))."
+    "explanation": "BaCl₂ gives 3 ions (i = 3), the largest ΔT(f), so its freezing point is the lowest."
   },
   {
     "id": "c12-chem-1-mcq-16",
@@ -195,7 +195,7 @@ export const c12Chem1Mcqs = [
       "D):   0.556 mol kg⁻¹"
     ],
     "correctAnswer": "d",
-    "explanation": "Moles of CH₃COOH (M=60) = 2.5/60 = 0.0417 mol. Molality m = (0.0417/75) × 1000 = 0.556 mol kg⁻¹."
+    "explanation": "n = 2.5/60 = 0.0417 mol; m = (0.0417/75) × 1000 = 0.556 mol kg⁻¹."
   },
   {
     "id": "c12-chem-1-mcq-17",
@@ -207,7 +207,7 @@ export const c12Chem1Mcqs = [
       "D):   Vapour pressure increases"
     ],
     "correctAnswer": "b",
-    "explanation": "Negative deviation occurs when A-B attractions are stronger than like-molecule attractions, releasing energy (ΔH(mix) < 0, exothermic) and packing molecules more tightly (ΔV(mix) < 0)."
+    "explanation": "Stronger A-B attractions release heat (ΔH(mix) < 0) and shrink volume (ΔV(mix) < 0)."
   },
   {
     "id": "c12-chem-1-mcq-18",
@@ -219,7 +219,7 @@ export const c12Chem1Mcqs = [
       "D):   α = (i + 1)/(n + 1)"
     ],
     "correctAnswer": "c",
-    "explanation": "Total moles at equilibrium = 1 + (n − 1)α. Since i = 1 + (n − 1)α, rearranging gives α = (i − 1)/(n − 1)."
+    "explanation": "i = 1 + (n − 1)α, so rearranging gives α = (i − 1)/(n − 1)."
   },
   {
     "id": "c12-chem-1-mcq-19",
@@ -231,7 +231,7 @@ export const c12Chem1Mcqs = [
       "D):   100.052 °C (373.202 K)"
     ],
     "correctAnswer": "d",
-    "explanation": "m = (18/180)/1 kg = 0.1 m. ΔT(b) = K(b) · m = 0.52 × 0.1 = 0.052 K. Boiling point = 100 + 0.052 = 100.052 °C."
+    "explanation": "m = 0.1; ΔT(b) = K(b) · m = 0.52 × 0.1 = 0.052 K, so b.p. = 100.052 °C."
   },
   {
     "id": "c12-chem-1-mcq-20",
@@ -243,7 +243,7 @@ export const c12Chem1Mcqs = [
       "D):   Cellophane paper"
     ],
     "correctAnswer": "a",
-    "explanation": "Cellulose acetate is permeable to water but impermeable to hydrated ions (Na⁺, Cl⁻) and can withstand high operating pressures (P > 30 bar)."
+    "explanation": "Cellulose acetate lets water pass, blocks hydrated ions and withstands high pressure."
   },
   {
     "id": "c12-chem-1-mcq-21",
@@ -255,7 +255,7 @@ export const c12Chem1Mcqs = [
       "D):   0.0177"
     ],
     "correctAnswer": "d",
-    "explanation": "In 1 kg water, moles of water n(A) = 1000/18 = 55.56 mol. Solute moles n(B) = 1.0 mol. χ(B) = 1.0/(1.0 + 55.56) = 1/56.56 = 0.0177."
+    "explanation": "n(water) = 1000/18 = 55.56 mol; χ(B) = 1/(1 + 55.56) = 0.0177."
   },
   {
     "id": "c12-chem-1-mcq-22",
@@ -267,19 +267,19 @@ export const c12Chem1Mcqs = [
       "D):   Ion-dipole interactions"
     ],
     "correctAnswer": "b",
-    "explanation": "Chloroform proton is activated by three electronegative chlorine atoms, forming a strong C-H···O=C hydrogen bond with the carbonyl oxygen of acetone."
+    "explanation": "Three Cl atoms make chloroform's H acidic, so it H-bonds with acetone's C=O oxygen."
   },
   {
     "id": "c12-chem-1-mcq-23",
-    "question": "A 5% (w/w) solution of cane sugar (M = 342) in water has a freezing point of 271 K. The cryoscopic constant of water calculated from this data is:",
+    "question": "A 5% (w/w) solution of cane sugar (M = 342) is made in water (Kf = 1.86 K kg mol⁻¹). The depression in its freezing point is about:",
     "options": [
-      "A):   1.86 K kg mol⁻¹",
-      "B):   0.52 K kg mol⁻¹",
-      "C):   13.96 K kg mol⁻¹",
-      "D):   2.53 K kg mol⁻¹"
+      "A):   1.86 K",
+      "B):   0.52 K",
+      "C):   0.29 K",
+      "D):   2.15 K"
     ],
     "correctAnswer": "c",
-    "explanation": "ΔTf = 273.15 − 271 = 2.15 K. Molality m = (5/342)/0.095 kg = 0.154 m. Kf = ΔTf/m = 2.15/0.154 = 13.96 K kg mol⁻¹. (This idealised data gives 13.96; the accepted value for water is 1.86 K kg mol⁻¹.)"
+    "explanation": "m = (5/342)/0.095 = 0.154 mol/kg; ΔTf = 1.86 × 0.154 ≈ 0.29 K."
   },
   {
     "id": "c12-chem-1-mcq-24",
@@ -303,6 +303,6 @@ export const c12Chem1Mcqs = [
       "D):   Azeotropic"
     ],
     "correctAnswer": "a",
-    "explanation": "Isotonic solutions exert identical osmotic pressure across an SPM at the same temperature, so no net osmotic movement of solvent occurs."
+    "explanation": "Isotonic solutions have equal osmotic pressure, so no net solvent flow occurs."
   }
 ];

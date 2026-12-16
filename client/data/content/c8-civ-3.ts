@@ -28,7 +28,7 @@ export const c8Civ3: ChapterContent = {
         "D):   250"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Lok Sabha has 543 directly elected members representing individual parliamentary constituencies across India.</div>"
+      "explanation": "<div style='text-align: justify;'>The Lok Sabha has 543 elected members, one from each constituency.</div>"
     },
     {
       "id": "c8-civ-3-mcq-2",
@@ -40,7 +40,7 @@ export const c8Civ3: ChapterContent = {
         "D):   150 seats"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>To form the government, a single party or pre-poll alliance must hold at least half the total seats plus one (272 out of 543).</div>"
+      "explanation": "<div style='text-align: justify;'>A party needs at least 272 of the 543 Lok Sabha seats for a majority.</div>"
     },
     {
       "id": "c8-civ-3-mcq-3",
@@ -52,7 +52,7 @@ export const c8Civ3: ChapterContent = {
         "D):   Swearing-in ceremony"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Question Hour is an essential democratic check where MPs scrutinise executive governance and elicit key facts.</div>"
+      "explanation": "<div style='text-align: justify;'>In Question Hour, MPs ask ministers about the government’s policies and work.</div>"
     },
     {
       "id": "c8-civ-3-mcq-4",
@@ -76,7 +76,7 @@ export const c8Civ3: ChapterContent = {
         "D):   Attorney General"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Prime Minister is selected by the majority party in the Lok Sabha and leads the executive council of ministers.</div>"
+      "explanation": "<div style='text-align: justify;'>The Prime Minister is the leader of the ruling party in the Lok Sabha.</div>"
     },
     {
       "id": "c8-civ-3-mcq-6",
@@ -88,7 +88,7 @@ export const c8Civ3: ChapterContent = {
         "D):   20 members"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The President of India nominates 12 experts in science, art, literature, and social service to the Rajya Sabha.</div>"
+      "explanation": "<div style='text-align: justify;'>The President nominates 12 members to the Rajya Sabha.</div>"
     },
     {
       "id": "c8-civ-3-mcq-7",
@@ -100,7 +100,7 @@ export const c8Civ3: ChapterContent = {
         "D):   A government formed by foreign delegates"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>When no single party gains 272 seats, multiple parties form a coalition government with a common minimum programme.</div>"
+      "explanation": "<div style='text-align: justify;'>When no party gets a majority, several parties join to form a coalition government.</div>"
     },
     {
       "id": "c8-civ-3-mcq-8",
@@ -112,7 +112,7 @@ export const c8Civ3: ChapterContent = {
         "D):   5 years"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>The Lok Sabha is elected for a five-year term unless dissolved earlier by the President on the advice of the Prime Minister.</div>"
+      "explanation": "<div style='text-align: justify;'>The Lok Sabha is elected for a term of five years.</div>"
     },
     {
       "id": "c8-civ-3-mcq-9",
@@ -124,7 +124,7 @@ export const c8Civ3: ChapterContent = {
         "D):   The Army, Navy, and Air Force"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>According to Article 79, the Parliament of India comprises the President and the two Houses (Lok Sabha and Rajya Sabha).</div>"
+      "explanation": "<div style='text-align: justify;'>Parliament consists of the President, the Lok Sabha and the Rajya Sabha.</div>"
     },
     {
       "id": "c8-civ-3-mcq-10",
@@ -136,7 +136,127 @@ export const c8Civ3: ChapterContent = {
         "D):   1991"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>EVMs were deployed nationwide for the first time in the 2004 general elections, saving roughly 150,000 trees from being cut for ballot papers.</div>"
+      "explanation": "<div style='text-align: justify;'>EVMs were used across India for the first time in the 2004 general elections.</div>"
+    },
+    {
+      "id": "c8-civ-3-mcq-11",
+      "question": "<div style='text-align: justify;'>What is the Hindi name of the Indian Parliament?</div>",
+      "options": [
+        "A):   Vidhan Sabha",
+        "B):   Gram Sabha",
+        "C):   Sansad",
+        "D):   Panchayat"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Indian Parliament is also called the Sansad.</div>"
+    },
+    {
+      "id": "c8-civ-3-mcq-12",
+      "question": "<div style='text-align: justify;'>Which House of Parliament is called the House of the People?</div>",
+      "options": [
+        "A):   Rajya Sabha",
+        "B):   Vidhan Parishad",
+        "C):   Gram Sabha",
+        "D):   Lok Sabha"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Lok Sabha is the House of the People.</div>"
+    },
+    {
+      "id": "c8-civ-3-mcq-13",
+      "question": "<div style='text-align: justify;'>The Rajya Sabha is also known as the:</div>",
+      "options": [
+        "A):   Council of States",
+        "B):   House of the People",
+        "C):   Council of Ministers",
+        "D):   Supreme Court"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Rajya Sabha is the Council of States.</div>"
+    },
+    {
+      "id": "c8-civ-3-mcq-14",
+      "question": "<div style='text-align: justify;'>How many members does the Rajya Sabha have?</div>",
+      "options": [
+        "A):   543",
+        "B):   245",
+        "C):   272",
+        "D):   12"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Rajya Sabha has 245 members.</div>"
+    },
+    {
+      "id": "c8-civ-3-mcq-15",
+      "question": "<div style='text-align: justify;'>Universal adult franchise gives every adult citizen the right to:</div>",
+      "options": [
+        "A):   free travel",
+        "B):   a government job",
+        "C):   vote",
+        "D):   not pay taxes"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Universal adult franchise means every adult citizen has the right to vote.</div>"
+    },
+    {
+      "id": "c8-civ-3-mcq-16",
+      "question": "<div style='text-align: justify;'>Besides making laws, the elected representatives in Parliament also:</div>",
+      "options": [
+        "A):   run all the courts",
+        "B):   collect taxes from shops",
+        "C):   lead the army in war",
+        "D):   keep the government accountable"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Representatives make laws and also keep the government accountable.</div>"
+    },
+    {
+      "id": "c8-civ-3-mcq-17",
+      "question": "<div style='text-align: justify;'>Which of these is a main function of Parliament?</div>",
+      "options": [
+        "A):   Making laws",
+        "B):   Running the courts",
+        "C):   Selling railway tickets",
+        "D):   Leading the army in war"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Making laws is an important function of Parliament.</div>"
+    },
+    {
+      "id": "c8-civ-3-mcq-18",
+      "question": "<div style='text-align: justify;'>The idea of universal adult franchise came from the dreams of:</div>",
+      "options": [
+        "A):   the British rulers",
+        "B):   the national freedom struggle",
+        "C):   foreign traders",
+        "D):   the kings of princely states"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Universal adult franchise reflects the dreams of the national freedom struggle.</div>"
+    },
+    {
+      "id": "c8-civ-3-mcq-19",
+      "question": "<div style='text-align: justify;'>What does MP stand for?</div>",
+      "options": [
+        "A):   Municipal Police",
+        "B):   Minister of Panchayats",
+        "C):   Member of Parliament",
+        "D):   Magistrate of Punjab"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>MP stands for Member of Parliament.</div>"
+    },
+    {
+      "id": "c8-civ-3-mcq-20",
+      "question": "<div style='text-align: justify;'>Which principle of democracy does the Parliament stand for?</div>",
+      "options": [
+        "A):   Rule by one king",
+        "B):   Rule by the army",
+        "C):   Government without elections",
+        "D):   Government by the consent of the people"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Parliament stands for people’s participation and government by consent.</div>"
     }
   ],
   "summary": []

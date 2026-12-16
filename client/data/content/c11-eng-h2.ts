@@ -100,7 +100,7 @@ export const c11EngH2: ChapterContent = {
         "D):   About forty years"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>She has been dead ‘nearly as many years / As that girl lived’, that is, about twelve years.</div>"
+      "explanation": "<div style='text-align: justify;'>She has been dead ‘nearly as many years / As that girl lived’, about twelve years.</div>"
     },
     {
       "id": "c11-eng-h2-mcq-8",
@@ -124,7 +124,7 @@ export const c11EngH2: ChapterContent = {
         "D):   Onomatopoeia"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The girls’ lives are transient, but the word is moved to ‘feet’. The repeated t-sound is also alliteration.</div>"
+      "explanation": "<div style='text-align: justify;'>‘Transient’ describes the girls’ lives but is moved to ‘feet’: a transferred epithet.</div>"
     },
     {
       "id": "c11-eng-h2-mcq-10",
@@ -208,7 +208,7 @@ export const c11EngH2: ChapterContent = {
         "D):   (A) is false, but (R) is true"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The sea stands for permanence because it has hardly changed. The feet stand for short life because the girl grew up and died.</div>"
+      "explanation": "<div style='text-align: justify;'>The sea has hardly changed (permanence), while the girl grew old and died (transience).</div>"
     },
     {
       "id": "c11-eng-h2-mcq-17",

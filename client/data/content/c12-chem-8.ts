@@ -15,7 +15,7 @@ export const c12Chem8Mcqs = [
       "D):   Propan-1-ol (MW 60)"
     ],
     "correctAnswer": "b",
-    "explanation": "Carboxylic acids form exceptionally stable, cyclic hydrogen-bonded dimers involving two H-bonds per dimer pair, giving them higher boiling points than alcohols and aldehydes."
+    "explanation": "Acids form H-bonded dimers with two H-bonds each, so ethanoic acid boils highest."
   },
   {
     "id": "c12-chem-8-mcq-2",
@@ -27,7 +27,7 @@ export const c12Chem8Mcqs = [
       "D):   Zn-Hg/conc. HCl"
     ],
     "correctAnswer": "a",
-    "explanation": "Rosenmund reduction employs hydrogen gas over palladium catalyst supported on BaSO4 and poisoned with quinoline/sulfur to prevent over-reduction to benzyl alcohol."
+    "explanation": "Rosenmund uses H2 over Pd/BaSO4 poisoned with quinoline/S to stop at the aldehyde."
   },
   {
     "id": "c12-chem-8-mcq-3",
@@ -39,7 +39,7 @@ export const c12Chem8Mcqs = [
       "D):   Propanal"
     ],
     "correctAnswer": "c",
-    "explanation": "Aromatic aldehydes like Benzaldehyde reduce Tollens' reagent to give a silver mirror but are too weakly reducing to reduce Fehling's solution."
+    "explanation": "Benzaldehyde gives a silver mirror with Tollens' but cannot reduce Fehling's solution."
   },
   {
     "id": "c12-chem-8-mcq-4",
@@ -51,7 +51,7 @@ export const c12Chem8Mcqs = [
       "D):   But-2-enal (Crotonaldehyde)"
     ],
     "correctAnswer": "d",
-    "explanation": "Acetaldehyde undergoes Aldol condensation to form 3-hydroxybutanal, which on subsequent heating eliminates water to yield the alpha,beta-unsaturated aldehyde But-2-enal."
+    "explanation": "Aldol gives 3-hydroxybutanal, which loses water on heating to give but-2-enal."
   },
   {
     "id": "c12-chem-8-mcq-5",
@@ -63,7 +63,7 @@ export const c12Chem8Mcqs = [
       "D):   Acetone (CH3COCH3)"
     ],
     "correctAnswer": "a",
-    "explanation": "Formaldehyde lacks alpha-hydrogens and therefore undergoes disproportionation (Cannizzaro reaction) to form methanol and sodium formate."
+    "explanation": "HCHO has no α-hydrogen, so it gives methanol and sodium formate (Cannizzaro)."
   },
   {
     "id": "c12-chem-8-mcq-6",
@@ -75,7 +75,7 @@ export const c12Chem8Mcqs = [
       "D):   Zn-Hg/concentrated HCl (Clemmensen reduction)"
     ],
     "correctAnswer": "d",
-    "explanation": "Clemmensen reduction (Zn-Hg/conc. HCl) or Wolff-Kishner reduction completely reduces the carbonyl (>C=O) group of acetophenone to a methylene group (−CH2-), producing ethylbenzene."
+    "explanation": "Clemmensen reduction turns >C=O into −CH2−, so acetophenone gives ethylbenzene."
   },
   {
     "id": "c12-chem-8-mcq-7",
@@ -84,10 +84,10 @@ export const c12Chem8Mcqs = [
       "A):   Formaldehyde and Benzaldehyde",
       "B):   Pentan-2-one and Pentan-3-one",
       "C):   Formic acid and Acetic acid",
-      "D):   Methanol and Ethanol (by Tollens')"
+      "D):   Ethanal and Propan-2-ol"
     ],
     "correctAnswer": "b",
-    "explanation": "Pentan-2-one is a methyl ketone (contains CH3-C=O) and gives a yellow crystalline precipitate of CHI3 with I2/NaOH, whereas Pentan-3-one does not."
+    "explanation": "Pentan-2-one is a methyl ketone (CH3-C=O) and gives yellow CHI3; pentan-3-one does not."
   },
   {
     "id": "c12-chem-8-mcq-8",
@@ -99,7 +99,7 @@ export const c12Chem8Mcqs = [
       "D):   Fluoroacetic acid"
     ],
     "correctAnswer": "c",
-    "explanation": "Trichloroacetic acid has three strongly electron-withdrawing chlorine atoms (−I effect) that maximally stabilize the trichloroacetate conjugate base (pKa = 0.65)."
+    "explanation": "Three −I chlorine atoms stabilise the anion most, so CCl3COOH (pKa 0.65) is strongest."
   },
   {
     "id": "c12-chem-8-mcq-9",
@@ -111,7 +111,7 @@ export const c12Chem8Mcqs = [
       "D):   2-Bromopropanoic acid"
     ],
     "correctAnswer": "d",
-    "explanation": "The Hell-Volhard-Zelinsky (HVZ) reaction selectively brominates the alpha-position of carboxylic acids containing alpha-hydrogens, yielding 2-bromopropanoic acid."
+    "explanation": "HVZ brominates the α-carbon of the acid, giving 2-bromopropanoic acid."
   },
   {
     "id": "c12-chem-8-mcq-10",
@@ -123,7 +123,7 @@ export const c12Chem8Mcqs = [
       "D):   SnCl2 + HCl"
     ],
     "correctAnswer": "b",
-    "explanation": "Etard reaction uses Chromyl chloride (CrO2Cl2) in CS2 or CCl4 to oxidize toluene to a brown chromium complex, which on hydrolysis yields benzaldehyde."
+    "explanation": "CrO2Cl2 in CS2 oxidises toluene to a complex that hydrolyses to benzaldehyde."
   },
   {
     "id": "c12-chem-8-mcq-11",
@@ -135,7 +135,7 @@ export const c12Chem8Mcqs = [
       "D):   Acetophenone"
     ],
     "correctAnswer": "c",
-    "explanation": "Benzoic acid is a stronger acid than carbonic acid (H2CO3) and decomposes NaHCO3 to liberate CO2 gas with brisk effervescence; phenols and alcohols do not."
+    "explanation": "Benzoic acid is stronger than H2CO3, so it frees CO2 from NaHCO3; phenol cannot."
   },
   {
     "id": "c12-chem-8-mcq-12",
@@ -147,7 +147,7 @@ export const c12Chem8Mcqs = [
       "D):   CH3CHO > HCHO > CH3COCH3 > C6H5COCH3"
     ],
     "correctAnswer": "a",
-    "explanation": "Reactivity is governed by steric hindrance and electron-releasing (+I and +R) effects. Formaldehyde (least hindered, most electrophilic) > Acetaldehyde > Acetone > Acetophenone."
+    "explanation": "Fewer bulky, electron-releasing groups make C=O more reactive, so HCHO is most reactive."
   },
   {
     "id": "c12-chem-8-mcq-13",
@@ -159,7 +159,7 @@ export const c12Chem8Mcqs = [
       "D):   A Carboxylic acid"
     ],
     "correctAnswer": "b",
-    "explanation": "Brady's reagent (2,4-DNP) reacts with aldehydes and ketones to form brightly coloured yellow, orange, or red crystalline 2,4-dinitrophenylhydrazones."
+    "explanation": "2,4-DNP forms yellow-orange crystalline 2,4-dinitrophenylhydrazones with C=O compounds."
   },
   {
     "id": "c12-chem-8-mcq-14",
@@ -171,7 +171,7 @@ export const c12Chem8Mcqs = [
       "D):   Methane (CH4) is formed"
     ],
     "correctAnswer": "d",
-    "explanation": "Decarboxylation of sodium ethanoate with soda-lime removes the carboxyl group as Na2CO3, yielding methane: CH3COONa + NaOH -> CH4 + Na2CO3."
+    "explanation": "Soda-lime removes −COOH as Na2CO3: CH3COONa + NaOH → CH4 + Na2CO3."
   },
   {
     "id": "c12-chem-8-mcq-15",
@@ -183,7 +183,7 @@ export const c12Chem8Mcqs = [
       "D):   Both −NH2 groups react simultaneously"
     ],
     "correctAnswer": "a",
-    "explanation": "The lone pair on the amide −NH2 is delocalized into the carbonyl group (−NH-C(=O)-NH2 <-> −NH-C(O-)=N+H2), making it non-nucleophilic, whereas the hydrazine −NH2 lone pair is free."
+    "explanation": "The amide −NH2 lone pair is delocalised into C=O, so only the hydrazine −NH2 reacts."
   },
   {
     "id": "c12-chem-8-mcq-16",
@@ -195,7 +195,7 @@ export const c12Chem8Mcqs = [
       "D):   Sodium benzoate + Methanol"
     ],
     "correctAnswer": "c",
-    "explanation": "Formaldehyde is more electrophilic than benzaldehyde, so OH- attacks formaldehyde preferentially; HCHO is oxidized to formate while C6H5CHO is reduced to benzyl alcohol."
+    "explanation": "OH− attacks the more reactive HCHO, so it becomes formate and C6H5CHO becomes C6H5CH2OH."
   },
   {
     "id": "c12-chem-8-mcq-17",
@@ -207,7 +207,7 @@ export const c12Chem8Mcqs = [
       "D):   Ethene"
     ],
     "correctAnswer": "b",
-    "explanation": "Kucherov reaction adds water across ethyne to form vinyl alcohol (CH2=CHOH), which rapidly tautomerises to stable Ethanal (CH3CHO)."
+    "explanation": "Water adds to ethyne to give vinyl alcohol, which tautomerises to ethanal (CH3CHO)."
   },
   {
     "id": "c12-chem-8-mcq-18",
@@ -219,7 +219,7 @@ export const c12Chem8Mcqs = [
       "D):   3-Nitrobenzoic acid (m-isomer)"
     ],
     "correctAnswer": "d",
-    "explanation": "The carboxyl group (−COOH) is strongly deactivating and meta-directing due to its −I and −M electronic effects, directing the incoming nitronium ion to the meta position."
+    "explanation": "−COOH is deactivating and meta-directing (−I, −M), so 3-nitrobenzoic acid forms."
   },
   {
     "id": "c12-chem-8-mcq-19",
@@ -231,7 +231,7 @@ export const c12Chem8Mcqs = [
       "D):   Zn/HCl"
     ],
     "correctAnswer": "b",
-    "explanation": "LiAlH4 (or Diborane B2H6) readily reduces carboxylic acids to primary alcohols. NaBH4 does NOT reduce carboxylic acids."
+    "explanation": "LiAlH4 or B2H6 reduces −COOH to −CH2OH; NaBH4 does not reduce carboxylic acids."
   },
   {
     "id": "c12-chem-8-mcq-20",
@@ -243,7 +243,7 @@ export const c12Chem8Mcqs = [
       "D):   4,4-Dimethylbutan-2-one"
     ],
     "correctAnswer": "a",
-    "explanation": "Numbering from the left gives the carbonyl carbon locant 2 and the methyl branch locant 4: 4-Methylpentan-2-one."
+    "explanation": "Numbering gives C=O locant 2 and methyl locant 4: 4-methylpentan-2-one."
   },
   {
     "id": "c12-chem-8-mcq-21",
@@ -267,7 +267,7 @@ export const c12Chem8Mcqs = [
       "D):   Acetic acid has a higher molecular mass"
     ],
     "correctAnswer": "a",
-    "explanation": "The methyl group in acetic acid exerts a +I inductive effect that destabilizes the acetate anion, making acetic acid (pKa = 4.76) weaker than formic acid (pKa = 3.75)."
+    "explanation": "The +I CH3 group destabilises acetate, so formic acid (pKa 3.75) beats acetic (4.76)."
   },
   {
     "id": "c12-chem-8-mcq-23",
@@ -279,7 +279,7 @@ export const c12Chem8Mcqs = [
       "D):   An Ester"
     ],
     "correctAnswer": "b",
-    "explanation": "Aldehydes react with two equivalents of alcohol in dry HCl to form stable gem-dialkoxy compounds known as Acetals (R-CH(OR')2)."
+    "explanation": "An aldehyde and 2 alcohol molecules in dry HCl give an acetal, R-CH(OR')2."
   },
   {
     "id": "c12-chem-8-mcq-24",
@@ -291,7 +291,7 @@ export const c12Chem8Mcqs = [
       "D):   sp2"
     ],
     "correctAnswer": "d",
-    "explanation": "The carbonyl carbon is bonded to three atoms (2 carbons and 1 oxygen) via three sigma bonds and one pi bond, giving sp2 hybridisation."
+    "explanation": "The carbonyl carbon forms three σ bonds and one π bond, so it is sp2 hybridised."
   },
   {
     "id": "c12-chem-8-mcq-25",
@@ -303,6 +303,6 @@ export const c12Chem8Mcqs = [
       "D):   Benzaldehyde"
     ],
     "correctAnswer": "c",
-    "explanation": "2,4-DNP specifically tests for aldehydes and ketones. Carboxylic acids (like ethanoic acid) do not form 2,4-DNP hydrazones."
+    "explanation": "2,4-DNP tests aldehydes and ketones; carboxylic acids like ethanoic acid do not react."
   }
 ];

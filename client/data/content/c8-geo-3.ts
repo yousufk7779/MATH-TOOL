@@ -28,7 +28,7 @@ export const c8Geo3: ChapterContent = {
         "D):   Wool"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Jute is known as the 'Golden Fibre' due to its yellowish-brown shiny texture and high economic value.</div>"
+      "explanation": "<div style='text-align: justify;'>Jute is known as the 'Golden Fibre'; it grows well on alluvial soil.</div>"
     },
     {
       "id": "c8-geo-3-mcq-2",
@@ -40,7 +40,7 @@ export const c8Geo3: ChapterContent = {
         "D):   Peru"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Brazil has remained the world's top producer and exporter of coffee for over a century.</div>"
+      "explanation": "<div style='text-align: justify;'>Brazil is the leading producer of coffee in the world.</div>"
     },
     {
       "id": "c8-geo-3-mcq-3",
@@ -52,7 +52,7 @@ export const c8Geo3: ChapterContent = {
         "D):   Horticulture"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Sericulture refers to the commercial farming of silkworms fed on mulberry leaves to extract silk.</div>"
+      "explanation": "<div style='text-align: justify;'>Sericulture is the commercial rearing of silkworms to get silk.</div>"
     },
     {
       "id": "c8-geo-3-mcq-4",
@@ -76,7 +76,7 @@ export const c8Geo3: ChapterContent = {
         "D):   300 days"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Cotton requires high temperatures, light rainfall, bright sunshine, and at least 210 frost-free days.</div>"
+      "explanation": "<div style='text-align: justify;'>Cotton needs high temperature, light rainfall, bright sunshine and 210 frost-free days.</div>"
     },
     {
       "id": "c8-geo-3-mcq-6",
@@ -88,7 +88,7 @@ export const c8Geo3: ChapterContent = {
         "D):   Intensive subsistence"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Shifting cultivation involves clearing a forest patch by slashing trees, burning them, and mixing the nutrient ash into the soil.</div>"
+      "explanation": "<div style='text-align: justify;'>In shifting cultivation, trees are cut and burnt and the ash is mixed with the soil.</div>"
     },
     {
       "id": "c8-geo-3-mcq-7",
@@ -100,7 +100,7 @@ export const c8Geo3: ChapterContent = {
         "D):   Horticulture"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Pisciculture is the controlled commercial breeding and raising of fish in tanks, ponds, and hatcheries.</div>"
+      "explanation": "<div style='text-align: justify;'>Pisciculture is the breeding of fish in specially made tanks and ponds.</div>"
     },
     {
       "id": "c8-geo-3-mcq-8",
@@ -112,7 +112,7 @@ export const c8Geo3: ChapterContent = {
         "D):   Rice"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Rice is the primary staple of tropical regions, requiring high warmth, heavy rainfall, and clayey alluvial soil.</div>"
+      "explanation": "<div style='text-align: justify;'>Rice needs high temperature, humidity, rainfall and clayey soil that holds water.</div>"
     },
     {
       "id": "c8-geo-3-mcq-9",
@@ -124,7 +124,7 @@ export const c8Geo3: ChapterContent = {
         "D):   Logging"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Agriculture (from the Latin 'ager' meaning field and 'cultura' meaning cultivation) is the primary activity of raising crops and livestock.</div>"
+      "explanation": "<div style='text-align: justify;'>Agriculture is the science and art of growing crops and rearing livestock.</div>"
     },
     {
       "id": "c8-geo-3-mcq-10",
@@ -137,6 +137,126 @@ export const c8Geo3: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>China is the largest producer of tea in the world. India is another major producer.</div>"
+    },
+    {
+      "id": "c8-geo-3-mcq-11",
+      "question": "<div style='text-align: justify;'>Agriculture is which type of economic activity?</div>",
+      "options": [
+        "A):   Secondary",
+        "B):   Tertiary",
+        "C):   Primary",
+        "D):   Service"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Agriculture is a primary activity as it uses natural resources directly.</div>"
+    },
+    {
+      "id": "c8-geo-3-mcq-12",
+      "question": "<div style='text-align: justify;'>Which of the following is a tertiary activity?</div>",
+      "options": [
+        "A):   Fishing",
+        "B):   Weaving of cloth",
+        "C):   Baking of bread",
+        "D):   Banking"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Banking is a service, so it is a tertiary activity.</div>"
+    },
+    {
+      "id": "c8-geo-3-mcq-13",
+      "question": "<div style='text-align: justify;'>In the farm system, seeds, fertilisers, machinery and labour are the:</div>",
+      "options": [
+        "A):   Inputs",
+        "B):   Outputs",
+        "C):   Processes",
+        "D):   Markets"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Seeds, fertilisers, machinery and labour are the inputs of a farm.</div>"
+    },
+    {
+      "id": "c8-geo-3-mcq-14",
+      "question": "<div style='text-align: justify;'>Ploughing, sowing, irrigation and harvesting are the farm:</div>",
+      "options": [
+        "A):   Inputs",
+        "B):   Processes",
+        "C):   Outputs",
+        "D):   Markets"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Ploughing, sowing, irrigation and harvesting are the processes of a farm.</div>"
+    },
+    {
+      "id": "c8-geo-3-mcq-15",
+      "question": "<div style='text-align: justify;'>Farming done mainly to meet the needs of the farmer's family is called:</div>",
+      "options": [
+        "A):   Commercial farming",
+        "B):   Plantation farming",
+        "C):   Subsistence farming",
+        "D):   Mixed farming"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Subsistence farming meets the needs of the farmer's family.</div>"
+    },
+    {
+      "id": "c8-geo-3-mcq-16",
+      "question": "<div style='text-align: justify;'>Large farms on which a single crop like tea, coffee or rubber is grown are called:</div>",
+      "options": [
+        "A):   Kitchen gardens",
+        "B):   Mixed farms",
+        "C):   Shifting farms",
+        "D):   Plantations"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A plantation is a large farm on which a single crop is grown.</div>"
+    },
+    {
+      "id": "c8-geo-3-mcq-17",
+      "question": "<div style='text-align: justify;'>The growing of fruits, vegetables and flowers is called:</div>",
+      "options": [
+        "A):   Sericulture",
+        "B):   Pisciculture",
+        "C):   Horticulture",
+        "D):   Viticulture"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Horticulture is the growing of fruits, vegetables and flowers.</div>"
+    },
+    {
+      "id": "c8-geo-3-mcq-18",
+      "question": "<div style='text-align: justify;'>Which crop is grown mainly in temperate regions?</div>",
+      "options": [
+        "A):   Rice",
+        "B):   Jute",
+        "C):   Coffee",
+        "D):   Wheat"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Wheat needs moderate temperature and rainfall, so it grows in temperate regions.</div>"
+    },
+    {
+      "id": "c8-geo-3-mcq-19",
+      "question": "<div style='text-align: justify;'>Millets are also known as:</div>",
+      "options": [
+        "A):   Coarse grains",
+        "B):   Golden fibre",
+        "C):   Plantation crops",
+        "D):   Beverage crops"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Millets are coarse grains that can grow on less fertile and sandy soils.</div>"
+    },
+    {
+      "id": "c8-geo-3-mcq-20",
+      "question": "<div style='text-align: justify;'>Farming in which crops are grown and livestock are reared on the same land is called:</div>",
+      "options": [
+        "A):   Shifting cultivation",
+        "B):   Mixed farming",
+        "C):   Nomadic herding",
+        "D):   Plantation farming"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>In mixed farming, the land is used for growing crops and rearing livestock.</div>"
     }
   ],
   "summary": []

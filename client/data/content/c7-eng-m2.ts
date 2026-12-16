@@ -221,6 +221,42 @@ export const c7EngM2: ChapterContent = {
       ],
       "correctAnswer": "D",
       "explanation": "<div style='text-align: justify;'>The if-clause takes the present tense.</div>"
+    },
+    {
+      "id": "c7-eng-m2-mcq-18",
+      "question": "<div style='text-align: justify;'>Why did the children keep the kitten a secret?</div>",
+      "options": [
+        "A):   Mridu was afraid of cats",
+        "B):   Paati would leave the house if she knew",
+        "C):   The kitten belonged to a neighbour",
+        "D):   The music-master hated cats"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Paati would leave the house if she knew about the cat.</div>"
+    },
+    {
+      "id": "c7-eng-m2-mcq-19",
+      "question": "<div style='text-align: justify;'>What does the word ‘alms’ mean?</div>",
+      "options": [
+        "A):   a kind of musical instrument",
+        "B):   a long journey",
+        "C):   money or food given to the poor",
+        "D):   a pair of new slippers"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Alms’ means money or food given to the poor.</div>"
+    },
+    {
+      "id": "c7-eng-m2-mcq-20",
+      "question": "<div style='text-align: justify;'>Who is Gopu Mama?</div>",
+      "options": [
+        "A):   The music-master",
+        "B):   The beggar",
+        "C):   Mridu’s grandfather",
+        "D):   Rukku Manni’s husband"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Gopu Mama is Rukku Manni’s husband.</div>"
     }
   ],
   "summary": [],

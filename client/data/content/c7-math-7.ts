@@ -187,6 +187,126 @@ export const c7Math7: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "10% of Salary = 4000 ⇒ Salary = 4000 × 10 = ₹40,000."
+    },
+    {
+      "id": "c7g7-mcq-11",
+      "question": "What is 1/4 as a percentage?",
+      "options": [
+        "A):   25%",
+        "B):   4%",
+        "C):   40%",
+        "D):   14%"
+      ],
+      "correctAnswer": "A",
+      "explanation": "1/4 × 100% = 25%."
+    },
+    {
+      "id": "c7g7-mcq-12",
+      "question": "What is 45% as a fraction in its simplest form?",
+      "options": [
+        "A):   4/5",
+        "B):   45/10",
+        "C):   9/20",
+        "D):   9/2"
+      ],
+      "correctAnswer": "C",
+      "explanation": "45% = 45/100 = 9/20 in simplest form."
+    },
+    {
+      "id": "c7g7-mcq-13",
+      "question": "A shirt bought for ₹500 is sold for ₹450. What is the loss?",
+      "options": [
+        "A):   ₹950",
+        "B):   ₹50",
+        "C):   ₹45",
+        "D):   ₹500"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Loss = CP − SP = 500 − 450 = ₹50."
+    },
+    {
+      "id": "c7g7-mcq-14",
+      "question": "Cost Price = ₹200 and Loss = ₹20. What is the loss percentage?",
+      "options": [
+        "A):   20%",
+        "B):   5%",
+        "C):   15%",
+        "D):   10%"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Loss% = (20 / 200) × 100 = 10%."
+    },
+    {
+      "id": "c7g7-mcq-15",
+      "question": "Profit per cent and loss per cent are always found on the:",
+      "options": [
+        "A):   Selling Price",
+        "B):   Cost Price",
+        "C):   Interest",
+        "D):   Principal"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Profit % and loss % are always calculated on the Cost Price (CP)."
+    },
+    {
+      "id": "c7g7-mcq-16",
+      "question": "The price of a pen rises from ₹10 to ₹12. What is the percentage increase?",
+      "options": [
+        "A):   2%",
+        "B):   12%",
+        "C):   10%",
+        "D):   20%"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Increase = ₹2, so increase % = (2 / 10) × 100 = 20%."
+    },
+    {
+      "id": "c7g7-mcq-17",
+      "question": "Principal = ₹1,000 and Simple Interest = ₹150. What is the Amount?",
+      "options": [
+        "A):   ₹1,150",
+        "B):   ₹850",
+        "C):   ₹150",
+        "D):   ₹1,000"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Amount = Principal + Interest = 1000 + 150 = ₹1,150."
+    },
+    {
+      "id": "c7g7-mcq-18",
+      "question": "In SI = (P × R × T) / 100, what does T stand for?",
+      "options": [
+        "A):   Total",
+        "B):   Tax",
+        "C):   Time in years",
+        "D):   Ten"
+      ],
+      "correctAnswer": "C",
+      "explanation": "T is the time, in years, for which the money is borrowed."
+    },
+    {
+      "id": "c7g7-mcq-19",
+      "question": "Cost Price = ₹300 and Profit = ₹60. What is the Selling Price?",
+      "options": [
+        "A):   ₹240",
+        "B):   ₹60",
+        "C):   ₹300",
+        "D):   ₹360"
+      ],
+      "correctAnswer": "D",
+      "explanation": "SP = CP + Profit = 300 + 60 = ₹360."
+    },
+    {
+      "id": "c7g7-mcq-20",
+      "question": "What is 35% written as a decimal?",
+      "options": [
+        "A):   0.35",
+        "B):   3.5",
+        "C):   35.0",
+        "D):   0.035"
+      ],
+      "correctAnswer": "A",
+      "explanation": "35% = 35/100 = 0.35."
     }
   ],
   "summary": []

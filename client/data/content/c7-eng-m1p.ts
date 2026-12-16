@@ -136,6 +136,126 @@ export const c7EngM1p: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>One thing is directly called another, so it is a metaphor.</div>"
+    },
+    {
+      "id": "c7-eng-m1p-mcq-11",
+      "question": "<div style='text-align: justify;'>How many lines are there in the poem ‘The Squirrel’?</div>",
+      "options": [
+        "A):   four",
+        "B):   six",
+        "C):   eight",
+        "D):   ten"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Squirrel is a short poem of six lines.</div>"
+    },
+    {
+      "id": "c7-eng-m1p-mcq-12",
+      "question": "<div style='text-align: justify;'>What does the word ‘tease’ mean?</div>",
+      "options": [
+        "A):   to feed someone",
+        "B):   to hurt someone",
+        "C):   to make fun of someone playfully",
+        "D):   to run away in fear"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>To tease is to make fun of someone in a playful way.</div>"
+    },
+    {
+      "id": "c7-eng-m1p-mcq-13",
+      "question": "<div style='text-align: justify;'>Who runs around the squirrel’s tree?</div>",
+      "options": [
+        "A):   the dogs",
+        "B):   the birds",
+        "C):   other squirrels",
+        "D):   the children"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The children run around the tree to see the squirrel.</div>"
+    },
+    {
+      "id": "c7-eng-m1p-mcq-14",
+      "question": "<div style='text-align: justify;'>In the poem, ‘the other way’ means</div>",
+      "options": [
+        "A):   the same way",
+        "B):   very slowly",
+        "C):   in the opposite direction",
+        "D):   up the tree"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘The other way’ means in the opposite direction.</div>"
+    },
+    {
+      "id": "c7-eng-m1p-mcq-15",
+      "question": "<div style='text-align: justify;'>What is an ‘overcoat’?</div>",
+      "options": [
+        "A):   a long warm coat worn over other clothes",
+        "B):   a short summer shirt",
+        "C):   a raincoat for children",
+        "D):   a woollen cap"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>An overcoat is a long warm coat worn over other clothes.</div>"
+    },
+    {
+      "id": "c7-eng-m1p-mcq-16",
+      "question": "<div style='text-align: justify;'>The squirrel ‘wore’ an overcoat and liked to tease, like a person. This device is</div>",
+      "options": [
+        "A):   simile",
+        "B):   personification",
+        "C):   alliteration",
+        "D):   repetition"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The squirrel is shown doing things a person does: personification.</div>"
+    },
+    {
+      "id": "c7-eng-m1p-mcq-17",
+      "question": "<div style='text-align: justify;'>When the squirrel goes the other way, it seems to be playing</div>",
+      "options": [
+        "A):   cricket",
+        "B):   football",
+        "C):   hide-and-seek",
+        "D):   a song"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It hides on the other side of the tree, like hide-and-seek.</div>"
+    },
+    {
+      "id": "c7-eng-m1p-mcq-18",
+      "question": "<div style='text-align: justify;'>What is the main idea of the poem?</div>",
+      "options": [
+        "A):   A squirrel is a charming and playful creature",
+        "B):   Squirrels are dangerous animals",
+        "C):   Children should not play near trees",
+        "D):   Squirrels like the winter cold"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The poem shows the beauty and playful nature of the squirrel.</div>"
+    },
+    {
+      "id": "c7-eng-m1p-mcq-19",
+      "question": "<div style='text-align: justify;'>In the poem, ‘sat up straight’ means the squirrel sat</div>",
+      "options": [
+        "A):   lying flat",
+        "B):   bent over",
+        "C):   on a branch",
+        "D):   upright, not bent"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Straight’ means upright, not bent.</div>"
+    },
+    {
+      "id": "c7-eng-m1p-mcq-20",
+      "question": "<div style='text-align: justify;'>Which word rhymes with ‘mark’?</div>",
+      "options": [
+        "A):   make",
+        "B):   milk",
+        "C):   mask",
+        "D):   park"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Mark’ and ‘park’ end with the same sound.</div>"
     }
   ],
   "summary": [],

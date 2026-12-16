@@ -134,6 +134,126 @@ export const c7Hist4: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>Nur Jahan, the wife of Jahangir, had great political influence.</div>"
+    },
+    {
+      "id": "c7h4-mcq-11",
+      "question": "<div style='text-align: justify;'>A land grant given to a mansabdar as his salary was called a:</div>",
+      "options": [
+        "A):   Zabti",
+        "B):   Jagir",
+        "C):   Tanda",
+        "D):   Kharaj"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A jagir was a revenue assignment given to a mansabdar as salary.</div>"
+    },
+    {
+      "id": "c7h4-mcq-12",
+      "question": "<div style='text-align: justify;'>In which year did Akbar conquer Kashmir?</div>",
+      "options": [
+        "A):   1526",
+        "B):   1556",
+        "C):   1707",
+        "D):   1586"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Akbar conquered Kashmir in 1586.</div>"
+    },
+    {
+      "id": "c7h4-mcq-13",
+      "question": "<div style='text-align: justify;'>The Mughals were proud of their descent from:</div>",
+      "options": [
+        "A):   Genghis Khan",
+        "B):   The Uzbegs",
+        "C):   Timur",
+        "D):   Ibrahim Lodi"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Mughals were proud of Timur, who had captured Delhi.</div>"
+    },
+    {
+      "id": "c7h4-mcq-14",
+      "question": "<div style='text-align: justify;'>In the mansabdari system, 'sawar' showed a mansabdar's:</div>",
+      "options": [
+        "A):   Age",
+        "B):   Land",
+        "C):   Religion",
+        "D):   Number of cavalrymen"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Sawar showed the number of cavalrymen a mansabdar had to keep.</div>"
+    },
+    {
+      "id": "c7h4-mcq-15",
+      "question": "<div style='text-align: justify;'>In the mansabdari system, 'zat' decided a mansabdar's:</div>",
+      "options": [
+        "A):   Number of horses",
+        "B):   Religion",
+        "C):   Rank and salary",
+        "D):   Birthplace"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Zat decided a mansabdar's rank and salary.</div>"
+    },
+    {
+      "id": "c7h4-mcq-16",
+      "question": "<div style='text-align: justify;'>The Sisodiya Rajputs ruled:</div>",
+      "options": [
+        "A):   Marwar",
+        "B):   Mewar",
+        "C):   Amber",
+        "D):   Kabul"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Sisodiya Rajputs ruled Mewar.</div>"
+    },
+    {
+      "id": "c7h4-mcq-17",
+      "question": "<div style='text-align: justify;'>The governor of a Mughal province was called a:</div>",
+      "options": [
+        "A):   Zamindar",
+        "B):   Muqti",
+        "C):   Mansabdar",
+        "D):   Subadar"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A subadar was the governor of a province.</div>"
+    },
+    {
+      "id": "c7h4-mcq-18",
+      "question": "<div style='text-align: justify;'>Mirza Hakim, Akbar's half-brother, had his capital at:</div>",
+      "options": [
+        "A):   Agra",
+        "B):   Delhi",
+        "C):   Kabul",
+        "D):   Lahore"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Mirza Hakim ruled from Kabul.</div>"
+    },
+    {
+      "id": "c7h4-mcq-19",
+      "question": "<div style='text-align: justify;'>Which of these was one of the five Deccan Sultanates?</div>",
+      "options": [
+        "A):   Awadh",
+        "B):   Mewar",
+        "C):   Bengal",
+        "D):   Golconda"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Golconda and Bijapur were two of the five Deccan Sultanates.</div>"
+    },
+    {
+      "id": "c7h4-mcq-20",
+      "question": "<div style='text-align: justify;'>Which famous garden did the Mughals build in Kashmir?</div>",
+      "options": [
+        "A):   Hanging Gardens",
+        "B):   Lodi Garden",
+        "C):   Shalimar",
+        "D):   Brindavan"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Mughals built famous gardens like Shalimar in Kashmir.</div>"
     }
   ],
   "summary": [],

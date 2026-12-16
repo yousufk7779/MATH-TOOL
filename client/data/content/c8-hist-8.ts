@@ -28,7 +28,7 @@ export const c8Hist8: ChapterContent = {
         "D):   March 1919 at Amritsar"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Indian National Congress was founded in December 1885 at Bombay with 72 delegates from all over India.</div>"
+      "explanation": "<div style='text-align: justify;'>The Congress was founded in December 1885 at Bombay by 72 delegates.</div>"
     },
     {
       "id": "c8-hist-8-mcq-2",
@@ -40,7 +40,7 @@ export const c8Hist8: ChapterContent = {
         "D):   Lala Lajpat Rai"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Bal Gangadhar Tilak raised this iconic slogan during the radical phase of the national freedom movement.</div>"
+      "explanation": "<div style='text-align: justify;'>Bal Gangadhar Tilak, a Radical leader, gave this famous slogan.</div>"
     },
     {
       "id": "c8-hist-8-mcq-3",
@@ -52,7 +52,7 @@ export const c8Hist8: ChapterContent = {
         "D):   1942"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Viceroy Curzon partitioned Bengal in 1905, provoking massive nationwide protests and the Swadeshi Movement.</div>"
+      "explanation": "<div style='text-align: justify;'>Lord Curzon partitioned Bengal in 1905, which led to the Swadeshi Movement.</div>"
     },
     {
       "id": "c8-hist-8-mcq-4",
@@ -64,7 +64,7 @@ export const c8Hist8: ChapterContent = {
         "D):   Dandi"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Gandhiji walked from Sabarmati to Dandi on the Gujarat coast to manufacture salt and defy the colonial salt law.</div>"
+      "explanation": "<div style='text-align: justify;'>Gandhiji marched from Sabarmati to Dandi to make salt and break the salt law.</div>"
     },
     {
       "id": "c8-hist-8-mcq-5",
@@ -76,7 +76,7 @@ export const c8Hist8: ChapterContent = {
         "D):   Khilafat Movement"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Mahatma Gandhi launched the Quit India Movement in August 1942, urging the British to leave India immediately.</div>"
+      "explanation": "<div style='text-align: justify;'>In August 1942, Gandhiji launched the Quit India Movement with 'Do or Die'.</div>"
     },
     {
       "id": "c8-hist-8-mcq-6",
@@ -88,7 +88,7 @@ export const c8Hist8: ChapterContent = {
         "D):   Delhi"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>General Dyer opened fire on a peaceful gathering celebrating Baisakhi at Jallianwala Bagh in Amritsar.</div>"
+      "explanation": "<div style='text-align: justify;'>General Dyer fired on a peaceful crowd at Jallianwala Bagh in Amritsar.</div>"
     },
     {
       "id": "c8-hist-8-mcq-7",
@@ -100,7 +100,7 @@ export const c8Hist8: ChapterContent = {
         "D):   Spread of a severe plague epidemic"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Gandhiji called off the movement after an angry crowd set fire to a police station at Chauri Chaura, killing 22 policemen.</div>"
+      "explanation": "<div style='text-align: justify;'>A crowd set fire to the police station at Chauri Chaura, so Gandhiji stopped it.</div>"
     },
     {
       "id": "c8-hist-8-mcq-8",
@@ -112,7 +112,7 @@ export const c8Hist8: ChapterContent = {
         "D):   Subhas Chandra Bose"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Netaji Subhas Chandra Bose reorganised the INA in Singapore to fight British imperial rule with the battle cry 'Delhi Chalo'.</div>"
+      "explanation": "<div style='text-align: justify;'>Subhas Chandra Bose formed the INA and gave the call 'Delhi Chalo'.</div>"
     },
     {
       "id": "c8-hist-8-mcq-9",
@@ -124,7 +124,7 @@ export const c8Hist8: ChapterContent = {
         "D):   Abolished Indian-owned rifle factories"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Arms Act of 1878 disallowed Indians from possessing weapons, reflecting racial discrimination by the colonial regime.</div>"
+      "explanation": "<div style='text-align: justify;'>The Arms Act of 1878 did not allow Indians to keep arms.</div>"
     },
     {
       "id": "c8-hist-8-mcq-10",
@@ -136,7 +136,127 @@ export const c8Hist8: ChapterContent = {
         "D):   Calcutta"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The historic resolution for Purna Swaraj was passed at the Lahore session of the Congress in December 1929.</div>"
+      "explanation": "<div style='text-align: justify;'>The Purna Swaraj resolution was passed at the Lahore session in December 1929.</div>"
+    },
+    {
+      "id": "c8-hist-8-mcq-11",
+      "question": "<div style='text-align: justify;'>In which year did Gandhiji return to India from South Africa?</div>",
+      "options": [
+        "A):   1905",
+        "B):   1920",
+        "C):   1915",
+        "D):   1885"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Mahatma Gandhi came back to India from South Africa in 1915.</div>"
+    },
+    {
+      "id": "c8-hist-8-mcq-12",
+      "question": "<div style='text-align: justify;'>Which Act of 1878 let the government seize the printing presses of newspapers?</div>",
+      "options": [
+        "A):   Arms Act",
+        "B):   Rowlatt Act",
+        "C):   Ilbert Bill",
+        "D):   Vernacular Press Act"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Vernacular Press Act of 1878 let the government seize presses of its critics.</div>"
+    },
+    {
+      "id": "c8-hist-8-mcq-13",
+      "question": "<div style='text-align: justify;'>What did the Ilbert Bill of 1883 provide for?</div>",
+      "options": [
+        "A):   Trial of Europeans by Indian judges",
+        "B):   A ban on Indian newspapers",
+        "C):   A tax on salt",
+        "D):   The partition of Bengal"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Ilbert Bill allowed Indian judges to try British or European persons.</div>"
+    },
+    {
+      "id": "c8-hist-8-mcq-14",
+      "question": "<div style='text-align: justify;'>Which of these leaders was a Radical in the Congress?</div>",
+      "options": [
+        "A):   Dadabhai Naoroji",
+        "B):   Lala Lajpat Rai",
+        "C):   W.C. Bonnerjee",
+        "D):   Pherozeshah Mehta"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Lala Lajpat Rai, with Tilak and Bipin Chandra Pal, formed Lal-Bal-Pal.</div>"
+    },
+    {
+      "id": "c8-hist-8-mcq-15",
+      "question": "<div style='text-align: justify;'>Which Moderate leader explained the 'Drain of Wealth' from India?</div>",
+      "options": [
+        "A):   Bal Gangadhar Tilak",
+        "B):   Bipin Chandra Pal",
+        "C):   Dadabhai Naoroji",
+        "D):   Subhas Chandra Bose"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Dadabhai Naoroji showed how British rule drained wealth from India.</div>"
+    },
+    {
+      "id": "c8-hist-8-mcq-16",
+      "question": "<div style='text-align: justify;'>In which year was the All India Muslim League formed?</div>",
+      "options": [
+        "A):   1885",
+        "B):   1919",
+        "C):   1940",
+        "D):   1906"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The All India Muslim League was formed at Dacca in 1906.</div>"
+    },
+    {
+      "id": "c8-hist-8-mcq-17",
+      "question": "<div style='text-align: justify;'>In which year did the Muslim League ask for 'Independent States' for Muslims?</div>",
+      "options": [
+        "A):   1940",
+        "B):   1929",
+        "C):   1935",
+        "D):   1947"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Muslim League passed the Lahore resolution in March 1940.</div>"
+    },
+    {
+      "id": "c8-hist-8-mcq-18",
+      "question": "<div style='text-align: justify;'>Which day did the Muslim League announce as 'Direct Action Day'?</div>",
+      "options": [
+        "A):   15 August 1947",
+        "B):   16 August 1946",
+        "C):   13 April 1919",
+        "D):   8 August 1942"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The League named 16 August 1946 as Direct Action Day.</div>"
+    },
+    {
+      "id": "c8-hist-8-mcq-19",
+      "question": "<div style='text-align: justify;'>How many members were there in the Cabinet Mission of 1946?</div>",
+      "options": [
+        "A):   Two",
+        "B):   Five",
+        "C):   Three",
+        "D):   Seven"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Cabinet Mission of 1946 had three members.</div>"
+    },
+    {
+      "id": "c8-hist-8-mcq-20",
+      "question": "<div style='text-align: justify;'>When did India become independent?</div>",
+      "options": [
+        "A):   16 August 1946",
+        "B):   26 January 1930",
+        "C):   13 April 1919",
+        "D):   15 August 1947"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>India became independent on 15 August 1947.</div>"
     }
   ],
   "summary": []

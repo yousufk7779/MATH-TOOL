@@ -20,7 +20,7 @@ export const c11Pol17Mcqs = [
       "D):   Harold Laski"
     ],
     "correctAnswer": "A",
-    "explanation": "Benedict Anderson in 'Imagined Communities' (1983) defined the nation as an imagined political community that is both inherently limited and sovereign."
+    "explanation": "Benedict Anderson (1983) called the nation an 'imagined political community'."
   },
   {
     "id": "c11-pol-17-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol17Mcqs = [
       "D):   Montesquieu"
     ],
     "correctAnswer": "B",
-    "explanation": "Ernest Renan in his 1882 lecture 'What is a Nation?' stated that a nation's existence is a daily plebiscite based on shared memories and consent to live together."
+    "explanation": "In 'What is a Nation?' (1882), Ernest Renan called a nation a daily plebiscite."
   },
   {
     "id": "c11-pol-17-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol17Mcqs = [
       "D):   Shared political ideals and aspirations"
     ],
     "correctAnswer": "C",
-    "explanation": "A nation does not require a single religion. Diverse multi-religious countries like India, Canada, and the United States flourish as unified nations."
+    "explanation": "A nation does not need one religion; India is a united multi-religious nation."
   },
   {
     "id": "c11-pol-17-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol17Mcqs = [
       "D):   Germany and Italy"
     ],
     "correctAnswer": "D",
-    "explanation": "The unification of Germany (under Bismarck) and Italy (under Cavour and Garibaldi) embodied the 19th-century ideal of 'One Nation, One State'."
+    "explanation": "The 19th-century unification of Germany and Italy reflected 'One Nation, One State'."
   },
   {
     "id": "c11-pol-17-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol17Mcqs = [
       "D):   Abraham Lincoln"
     ],
     "correctAnswer": "A",
-    "explanation": "President Woodrow Wilson articulated the principle of national self-determination in his 1918 Fourteen Points to rebuild post-WWI Europe."
+    "explanation": "Woodrow Wilson's Fourteen Points (1918) supported national self-determination."
   },
   {
     "id": "c11-pol-17-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol17Mcqs = [
       "D):   Federalism"
     ],
     "correctAnswer": "B",
-    "explanation": "The Two-Nation Theory asserted that Hindus and Muslims formed two separate nations, leading to the violent Partition and mass displacement in 1947."
+    "explanation": "The Two-Nation Theory saw Hindus and Muslims as separate nations, leading to Partition."
   },
   {
     "id": "c11-pol-17-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol17Mcqs = [
       "D):   An island country in the Pacific"
     ],
     "correctAnswer": "C",
-    "explanation": "The Kurds are a distinct nation of over 30 million people living across Turkey, Iraq, Iran, and Syria without an independent sovereign state."
+    "explanation": "The Kurds live across Turkey, Iraq, Iran and Syria with no state of their own."
   },
   {
     "id": "c11-pol-17-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol17Mcqs = [
       "D):   He believed aggressive nationalism crushes human conscience, idolizes the state, and fosters international hostility"
     ],
     "correctAnswer": "D",
-    "explanation": "Tagore warned that aggressive patriotism places the power of the nation above universal human morality and breeds hatred of others."
+    "explanation": "Tagore felt aggressive nationalism puts the nation above humanity and breeds hatred."
   },
   {
     "id": "c11-pol-17-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol17Mcqs = [
       "D):   There is no difference between a nation and a state"
     ],
     "correctAnswer": "A",
-    "explanation": "A nation is an identity-based psychological and cultural community, while a state is a legal-political entity possessing sovereign power."
+    "explanation": "A nation is a community of shared identity; a state is a sovereign political institution."
   },
   {
     "id": "c11-pol-17-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol17Mcqs = [
       "D):   San Marino"
     ],
     "correctAnswer": "B",
-    "explanation": "The UK is a classic multinational state bringing together England, Scotland, Wales, and Northern Ireland under a single sovereign parliament."
+    "explanation": "The UK unites England, Scotland, Wales and Northern Ireland: a multinational state."
   },
   {
     "id": "c11-pol-17-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol17Mcqs = [
       "D):   Secularization"
     ],
     "correctAnswer": "C",
-    "explanation": "'Balkanization' refers to the fragmentation of a region or state into smaller, mutually hostile political units, named after the Balkan Peninsula."
+    "explanation": "'Balkanization', named after the Balkans, means breaking into small hostile states."
   },
   {
     "id": "c11-pol-17-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol17Mcqs = [
       "D):   By recognizing Quebec as a distinct society with extensive provincial autonomy and holding democratic referendums"
     ],
     "correctAnswer": "D",
-    "explanation": "Canada resolved Quebec's aspirations through federal devolution, bilingualism, recognizing Quebec as a distinct society, and democratic referendums."
+    "explanation": "Canada gave Quebec autonomy, recognised it as distinct and held referendums."
   },
   {
     "id": "c11-pol-17-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol17Mcqs = [
       "D):   Article 360 (Financial Emergency)"
     ],
     "correctAnswer": "A",
-    "explanation": "The Sixth Schedule provides for Autonomous District Councils in Assam, Meghalaya, Tripura, and Mizoram to protect tribal customary laws and autonomy."
+    "explanation": "The Sixth Schedule sets up Autonomous District Councils for North-East tribal areas."
   },
   {
     "id": "c11-pol-17-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol17Mcqs = [
       "D):   Studying political science in schools"
     ],
     "correctAnswer": "B",
-    "explanation": "Jingoism and chauvinism denote extreme, belligerent, and aggressive nationalism that looks down upon other nations and suppresses internal dissent."
+    "explanation": "Jingoism is boastful, aggressive belief in one's nation with hostility to others."
   },
   {
     "id": "c11-pol-17-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol17Mcqs = [
       "D):   Demanding adherence to road traffic safety rules"
     ],
     "correctAnswer": "C",
-    "explanation": "In a democracy, the right to criticize government policies is a fundamental civil liberty; suppressing it as 'anti-national' is authoritarian."
+    "explanation": "Criticising government policy is a basic liberty; forcing silence is undemocratic."
   },
   {
     "id": "c11-pol-17-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol17Mcqs = [
       "D):   Four (German, French, Italian, Romansh)"
     ],
     "correctAnswer": "D",
-    "explanation": "Switzerland has four national languages, proving that linguistic homogeneity is not a prerequisite for a cohesive national identity."
+    "explanation": "Switzerland has four national languages yet is a united nation."
   },
   {
     "id": "c11-pol-17-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol17Mcqs = [
       "D):   Conversion to capitalism"
     ],
     "correctAnswer": "A",
-    "explanation": "Diverse linguistic and ethnic communities within the Austro-Hungarian and Ottoman empires demanded self-determination. Along with defeat in the First World War, this broke up both empires (the Ottoman Empire formally ended in 1922)."
+    "explanation": "Nationalities in these empires demanded self-determination, breaking them up after WWI."
   },
   {
     "id": "c11-pol-17-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol17Mcqs = [
       "D):   Nationalism that exists only in village panchayats"
     ],
     "correctAnswer": "B",
-    "explanation": "Civic nationalism defines nationhood by adherence to political principles, constitutional rights, and inclusive citizenship for all residents."
+    "explanation": "Civic nationalism rests on shared democratic values and equal citizenship for all."
   },
   {
     "id": "c11-pol-17-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol17Mcqs = [
       "D):   Norway"
     ],
     "correctAnswer": "C",
-    "explanation": "The collapse of Yugoslavia sparked brutal ethnic conflicts, genocides, and wars between Serbs, Croats, and Bosniaks in the 1990s."
+    "explanation": "Yugoslavia broke up in the 1990s amid violent ethnic wars."
   },
   {
     "id": "c11-pol-17-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol17Mcqs = [
       "D):   Indian nationalism is composite, inclusive, and pluralistic, recognizing unity in diversity rather than enforcing cultural uniformity"
     ],
     "correctAnswer": "D",
-    "explanation": "Indian nationalism was forged during the anti-colonial freedom struggle as a composite, pluralistic identity embracing diverse languages, faiths, and cultures."
+    "explanation": "Indian nationalism grew in the freedom struggle as inclusive: unity in diversity."
   }
 ];

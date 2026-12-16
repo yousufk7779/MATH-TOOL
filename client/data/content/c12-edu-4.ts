@@ -18,7 +18,7 @@ export const c12Edu4Mcqs = [
       "D):   John B. Watson"
     ],
     "correctAnswer": "b",
-    "explanation": "G. Stanley Hall published his pioneering two-volume treatise in 1904, defining adolescence as a period of intense storm and stress."
+    "explanation": "G. Stanley Hall's 1904 work called adolescence a period of storm and stress."
   },
   {
     "id": "c12-edu-4-mcq-2",
@@ -30,7 +30,7 @@ export const c12Edu4Mcqs = [
       "D):   Principle of Regression"
     ],
     "correctAnswer": "a",
-    "explanation": "The Cephalocaudal trend dictates that developmental motor control progresses from head to tail (head before legs)."
+    "explanation": "Cephalocaudal: development proceeds from head to toe."
   },
   {
     "id": "c12-edu-4-mcq-3",
@@ -42,7 +42,7 @@ export const c12Edu4Mcqs = [
       "D):   Principle of Stagnation"
     ],
     "correctAnswer": "c",
-    "explanation": "The Proximodistal sequence dictates outward progression from the central spinal cord to peripheral extremities like fingers."
+    "explanation": "Proximodistal: control spreads from the body's centre out to the fingers."
   },
   {
     "id": "c12-edu-4-mcq-4",
@@ -54,7 +54,7 @@ export const c12Edu4Mcqs = [
       "D):   Early Childhood"
     ],
     "correctAnswer": "d",
-    "explanation": "Early Childhood (3 to 6 years) is designated the Toy Age due to self-centered play and the Questioning Age due to insatiable curiosity."
+    "explanation": "Early childhood (3–6) is the Toy Age for play and the Questioning Age for curiosity."
   },
   {
     "id": "c12-edu-4-mcq-5",
@@ -66,7 +66,7 @@ export const c12Edu4Mcqs = [
       "D):   Sensorimotor Stage"
     ],
     "correctAnswer": "b",
-    "explanation": "Later Childhood is called the Gang Age because children form tightly-knit same-sex peer groups and exhibit deep peer loyalty."
+    "explanation": "Later childhood is the Gang Age, when children form close peer groups."
   },
   {
     "id": "c12-edu-4-mcq-6",
@@ -78,7 +78,7 @@ export const c12Edu4Mcqs = [
       "D):   Continuous from womb to tomb"
     ],
     "correctAnswer": "a",
-    "explanation": "Growth refers specifically to quantitative structural increases in height, weight, and cellular dimensions ending at physical maturity."
+    "explanation": "Growth is quantitative: increase in height, weight and body size."
   },
   {
     "id": "c12-edu-4-mcq-7",
@@ -90,7 +90,7 @@ export const c12Edu4Mcqs = [
       "D):   Identity vs. Role Confusion"
     ],
     "correctAnswer": "d",
-    "explanation": "Erikson identified Identity vs. Role Confusion as the defining psychosocial developmental crisis of adolescence."
+    "explanation": "Erikson named 'Identity vs. Role Confusion' as the crisis of adolescence."
   },
   {
     "id": "c12-edu-4-mcq-8",
@@ -102,7 +102,7 @@ export const c12Edu4Mcqs = [
       "D):   To escape from stress"
     ],
     "correctAnswer": "c",
-    "explanation": "Adolescence comes from the Latin verb 'adolescere', which means 'to grow up' or 'to advance into maturity'."
+    "explanation": "Latin 'adolescere' means 'to grow up' or 'to grow into maturity'."
   },
   {
     "id": "c12-edu-4-mcq-9",
@@ -114,7 +114,7 @@ export const c12Edu4Mcqs = [
       "D):   D = H - E"
     ],
     "correctAnswer": "b",
-    "explanation": "Robert S. Woodworth described development as the product (not the sum) of heredity and environment: D = H × E."
+    "explanation": "Woodworth: development is the product, not the sum, of heredity and environment."
   },
   {
     "id": "c12-edu-4-mcq-10",
@@ -126,7 +126,7 @@ export const c12Edu4Mcqs = [
       "D):   Adolescence"
     ],
     "correctAnswer": "a",
-    "explanation": "Infancy is the stage where the baby develops foundational trust or mistrust toward the world depending on parental responsiveness."
+    "explanation": "In infancy the baby builds trust or mistrust, based on how parents respond."
   },
   {
     "id": "c12-edu-4-mcq-11",
@@ -138,7 +138,7 @@ export const c12Edu4Mcqs = [
       "D):   Principle of Hereditary Stagnation"
     ],
     "correctAnswer": "c",
-    "explanation": "The Principle of General to Specific Responses dictates that mass, undifferentiated bodily reactions precede refined, specific actions."
+    "explanation": "Whole-body reactions come before specific ones: general to specific."
   },
   {
     "id": "c12-edu-4-mcq-12",
@@ -150,7 +150,7 @@ export const c12Edu4Mcqs = [
       "D):   Proximodistal development"
     ],
     "correctAnswer": "d",
-    "explanation": "Developing control over large central arm muscles before mastering fine finger dexterity demonstrates the Proximodistal principle."
+    "explanation": "Control of large central muscles comes before fine finger skills: proximodistal."
   },
   {
     "id": "c12-edu-4-mcq-13",
@@ -162,7 +162,7 @@ export const c12Edu4Mcqs = [
       "D):   Neglecting (indifferent and emotionally absent)"
     ],
     "correctAnswer": "a",
-    "explanation": "Authoritative parenting balances warmth, empathy, and active listening with clear democratic rules, fostering optimal adolescent adjustment."
+    "explanation": "Authoritative parents give warmth and dialogue with clear, democratic limits."
   },
   {
     "id": "c12-edu-4-mcq-14",
@@ -174,7 +174,7 @@ export const c12Edu4Mcqs = [
       "D):   Sensorimotor assimilation"
     ],
     "correctAnswer": "b",
-    "explanation": "Hero-worship is a prominent psychological characteristic of adolescence, where youth seek ideals to emulate during identity formation."
+    "explanation": "Adolescents idolise and copy heroes as they form their identity: hero-worship."
   },
   {
     "id": "c12-edu-4-mcq-15",
@@ -186,7 +186,7 @@ export const c12Edu4Mcqs = [
       "D):   Because it is slow, steady, and uniform compared to the rapid spurts of infancy and puberty"
     ],
     "correctAnswer": "d",
-    "explanation": "Later childhood is a period of physical consolidation characterized by slow, steady, and uniform growth between the spurts of infancy and puberty."
+    "explanation": "Later childhood growth is slow and steady, between the spurts of infancy and puberty."
   },
   {
     "id": "c12-edu-4-mcq-16",
@@ -198,7 +198,7 @@ export const c12Edu4Mcqs = [
       "D):   Cephalocaudal crisis"
     ],
     "correctAnswer": "c",
-    "explanation": "The Generation Gap describes the communication and value gulf separating older parents from modern adolescents."
+    "explanation": "The Generation Gap is the gulf in values between parents and modern youth."
   },
   {
     "id": "c12-edu-4-mcq-17",
@@ -210,7 +210,7 @@ export const c12Edu4Mcqs = [
       "D):   Forbidding all physical activity to enforce book study"
     ],
     "correctAnswer": "b",
-    "explanation": "Sublimation redirects raw physical and aggressive drives into socially valued avenues like martial arts, athletics, and sports."
+    "explanation": "Sports and martial arts channel aggressive energy into valued activity: sublimation."
   },
   {
     "id": "c12-edu-4-mcq-18",
@@ -222,7 +222,7 @@ export const c12Edu4Mcqs = [
       "D):   Sensorimotor (Infancy)"
     ],
     "correctAnswer": "a",
-    "explanation": "Piaget's formal operational stage begins around 11–12 years, enabling abstract, hypothetical and philosophical thinking."
+    "explanation": "Piaget's formal operational stage (from 11–12 years) brings abstract reasoning."
   },
   {
     "id": "c12-edu-4-mcq-19",
@@ -234,7 +234,7 @@ export const c12Edu4Mcqs = [
       "D):   Suppression of the adolescent's need for autonomy and vocational self-expression by authoritarian parenting"
     ],
     "correctAnswer": "d",
-    "explanation": "Authoritarian denial of legitimate adolescent autonomy and career choice commonly provokes defiance and rebellion."
+    "explanation": "Denying a teen's autonomy and career choice often provokes rebellion."
   },
   {
     "id": "c12-edu-4-mcq-20",
@@ -246,7 +246,7 @@ export const c12Edu4Mcqs = [
       "D):   Principle of Negative Reinforcement"
     ],
     "correctAnswer": "c",
-    "explanation": "The Principle of Individual Differences establishes that children mature at unique internal rates despite following the same sequence."
+    "explanation": "Children follow the same sequence but at their own pace: individual differences."
   },
   {
     "id": "c12-edu-4-mcq-21",
@@ -258,7 +258,7 @@ export const c12Edu4Mcqs = [
       "D):   Abolishing all extracurricular activities"
     ],
     "correctAnswer": "b",
-    "explanation": "The Adolescence Education Programme (run by NCERT with the Ministry of Education) gives life skills, health and sex education, stress management and substance-abuse awareness."
+    "explanation": "AEP gives life skills, health and sex education, stress and drug-abuse awareness."
   },
   {
     "id": "c12-edu-4-mcq-22",
@@ -270,7 +270,7 @@ export const c12Edu4Mcqs = [
       "D):   Body Dysmorphic Disorder exacerbated by digital social media comparison"
     ],
     "correctAnswer": "d",
-    "explanation": "Body Dysmorphic Disorder involves obsessive preoccupation with perceived bodily defects; it often begins in adolescence and can be worsened by social media comparison."
+    "explanation": "Obsessing over an imagined defect is BDD, often worsened by social media."
   },
   {
     "id": "c12-edu-4-mcq-23",
@@ -282,7 +282,7 @@ export const c12Edu4Mcqs = [
       "D):   Because it converts development into growth"
     ],
     "correctAnswer": "a",
-    "explanation": "Adolescents have fragile, emerging self-concepts; public humiliation causes deep emotional hurt, driving them into truancy, hostility or silence."
+    "explanation": "Teens have fragile self-concepts; public shaming can drive them to rebel or withdraw."
   },
   {
     "id": "c12-edu-4-mcq-24",
@@ -294,7 +294,7 @@ export const c12Edu4Mcqs = [
       "D):   Adolescence — Trust vs. Mistrust"
     ],
     "correctAnswer": "c",
-    "explanation": "Later Childhood (school age) corresponds to Erikson's crisis of Industry vs. Inferiority, where children master formal skills and social teamwork."
+    "explanation": "Erikson: later childhood (school age) is Industry vs. Inferiority."
   },
   {
     "id": "c12-edu-4-mcq-25",
@@ -306,6 +306,6 @@ export const c12Edu4Mcqs = [
       "D):   Physical sports should be removed to maximize study time"
     ],
     "correctAnswer": "b",
-    "explanation": "Because development is integrated, a balanced curriculum must nurture physical health, cognitive intellect, emotional resilience, and social skills together."
+    "explanation": "Development is a whole, so school must nurture body, mind, emotions and social skills."
   }
 ];

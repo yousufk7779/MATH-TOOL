@@ -75,7 +75,7 @@ export const c8Math6: ChapterContent = {
       "D):   7"
     ],
     "correctAnswer": "B",
-    "explanation": "The unit digit of 799 is 9, and 9 × 9 = 81. So the unit digit of its square is 1."
+    "explanation": "799 ends in 9 and 9 × 9 = 81, so the square of 799 ends in 1."
   },
   {
     "id": "c8-m6-q2",
@@ -87,7 +87,7 @@ export const c8Math6: ChapterContent = {
       "D):   9"
     ],
     "correctAnswer": "C",
-    "explanation": "A perfect square ends with 0, 1, 4, 5, 6 or 9. It never ends with 2, 3, 7 or 8."
+    "explanation": "A perfect square never ends with 2, 3, 7 or 8."
   },
   {
     "id": "c8-m6-q3",
@@ -99,7 +99,7 @@ export const c8Math6: ChapterContent = {
       "D):   A negative number"
     ],
     "correctAnswer": "A",
-    "explanation": "The square of an odd number is odd. For example, 3² = 9 and 7² = 49."
+    "explanation": "The square of an odd number is odd, e.g. 3² = 9 and 7² = 49."
   },
   {
     "id": "c8-m6-q4",
@@ -111,7 +111,7 @@ export const c8Math6: ChapterContent = {
       "D):   24"
     ],
     "correctAnswer": "D",
-    "explanation": "Between n² and (n + 1)² there are 2n such numbers. For n = 12, 2 × 12 = 24."
+    "explanation": "Between n² and (n + 1)² there are 2n numbers, so here 2 × 12 = 24."
   },
   {
     "id": "c8-m6-q5",
@@ -123,7 +123,7 @@ export const c8Math6: ChapterContent = {
       "D):   81"
     ],
     "correctAnswer": "C",
-    "explanation": "The sum of the first n odd numbers is n². For n = 8, the sum is 8² = 64."
+    "explanation": "The sum of the first n odd numbers is n², so the sum is 8² = 64."
   },
   {
     "id": "c8-m6-q6",
@@ -135,7 +135,7 @@ export const c8Math6: ChapterContent = {
       "D):   9 and 12"
     ],
     "correctAnswer": "A",
-    "explanation": "2m = 6, so m = 3. Then m² − 1 = 8 and m² + 1 = 10."
+    "explanation": "2m = 6 gives m = 3, so m² − 1 = 8 and m² + 1 = 10."
   },
   {
     "id": "c8-m6-q7",
@@ -147,7 +147,7 @@ export const c8Math6: ChapterContent = {
       "D):   29"
     ],
     "correctAnswer": "B",
-    "explanation": "729 = (3 × 3) × (3 × 3) × (3 × 3). Taking one factor from each pair, √729 = 3 × 3 × 3 = 27."
+    "explanation": "729 = 3 × 3 × 3 × 3 × 3 × 3, so √729 = 3 × 3 × 3 = 27."
   },
   {
     "id": "c8-m6-q8",
@@ -159,7 +159,7 @@ export const c8Math6: ChapterContent = {
       "D):   5"
     ],
     "correctAnswer": "D",
-    "explanation": "180 = (2 × 2) × (3 × 3) × 5. Here 5 has no pair, so we multiply by 5: 180 × 5 = 900 = 30²."
+    "explanation": "180 = 2 × 2 × 3 × 3 × 5 and 5 has no pair, so 180 × 5 = 900 = 30²."
   },
   {
     "id": "c8-m6-q9",
@@ -171,7 +171,7 @@ export const c8Math6: ChapterContent = {
       "D):   6"
     ],
     "correctAnswer": "A",
-    "explanation": "396 = (2 × 2) × (3 × 3) × 11. Here 11 has no pair, so we divide by 11: 396 ÷ 11 = 36 = 6²."
+    "explanation": "396 = 2 × 2 × 3 × 3 × 11 and 11 has no pair, so 396 ÷ 11 = 36 = 6²."
   },
   {
     "id": "c8-m6-q10",
@@ -183,7 +183,7 @@ export const c8Math6: ChapterContent = {
       "D):   5"
     ],
     "correctAnswer": "C",
-    "explanation": "27225 has 5 digits. As 5 is odd, the number of digits in the square root is (5 + 1)/2 = 3."
+    "explanation": "27225 has 5 digits (odd), so its square root has (5 + 1)/2 = 3 digits."
   },
   {
     "id": "c8-m6-q11",
@@ -219,7 +219,7 @@ export const c8Math6: ChapterContent = {
       "D):   10"
     ],
     "correctAnswer": "A",
-    "explanation": "41² = 1681 and 42² = 1764. So the number to be added is 1764 − 1750 = 14."
+    "explanation": "41² = 1681 < 1750 < 1764 = 42², so add 1764 − 1750 = 14."
   },
   {
     "id": "c8-m6-q14",
@@ -231,7 +231,7 @@ export const c8Math6: ChapterContent = {
       "D):   3600"
     ],
     "correctAnswer": "C",
-    "explanation": "LCM of 4, 9 and 10 = 180 = (2 × 2) × (3 × 3) × 5. Here 5 has no pair, so 180 × 5 = 900."
+    "explanation": "LCM = 180 = 2 × 2 × 3 × 3 × 5, and 5 needs a pair, so 180 × 5 = 900."
   },
   {
     "id": "c8-m6-q15",
@@ -244,6 +244,66 @@ export const c8Math6: ChapterContent = {
     ],
     "correctAnswer": "B",
     "explanation": "AC² = AB² + BC² = 36 + 64 = 100, so AC = 10 cm."
+  },
+  {
+    "id": "c8-m6-q16",
+    "question": "Which of the following is a perfect square?",
+    "options": [
+      "A):   50",
+      "B):   72",
+      "C):   81",
+      "D):   90"
+    ],
+    "correctAnswer": "C",
+    "explanation": "81 = 9 × 9, so 81 is a perfect square."
+  },
+  {
+    "id": "c8-m6-q17",
+    "question": "Which of these numbers can NOT be a perfect square?",
+    "options": [
+      "A):   100",
+      "B):   400",
+      "C):   3600",
+      "D):   1000"
+    ],
+    "correctAnswer": "D",
+    "explanation": "A perfect square ends in an even number of zeros, but 1000 has three."
+  },
+  {
+    "id": "c8-m6-q18",
+    "question": "What is the value of √(36/49)?",
+    "options": [
+      "A):   6/7",
+      "B):   36/7",
+      "C):   7/6",
+      "D):   18/49"
+    ],
+    "correctAnswer": "A",
+    "explanation": "√36 = 6 and √49 = 7, so √(36/49) = 6/7."
+  },
+  {
+    "id": "c8-m6-q19",
+    "question": "Using 2m, m² − 1 and m² + 1 with m = 4, the Pythagorean triplet is:",
+    "options": [
+      "A):   8, 16, 17",
+      "B):   8, 15, 17",
+      "C):   6, 8, 10",
+      "D):   4, 15, 16"
+    ],
+    "correctAnswer": "B",
+    "explanation": "2m = 8, m² − 1 = 15 and m² + 1 = 17."
+  },
+  {
+    "id": "c8-m6-q20",
+    "question": "What is the square of 0.3?",
+    "options": [
+      "A):   0.9",
+      "B):   0.03",
+      "C):   0.6",
+      "D):   0.09"
+    ],
+    "correctAnswer": "D",
+    "explanation": "0.3 × 0.3 = 0.09."
   }
 ],
   summary: [

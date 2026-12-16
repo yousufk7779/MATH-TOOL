@@ -112,7 +112,7 @@ export const c12Math6: ChapterContent = {
         "D):   20π cm²/cm"
       ],
       "correctAnswer": "A",
-      "explanation": "Area of circle A = πr². Differentiating w.r.t. r gives dA/dr = 2πr. When r = 5 cm, dA/dr = 2π(5) = 10π cm²/cm."
+      "explanation": "dA/dr = 2πr = 2π(5) = 10π cm²/cm."
     },
     {
       "id": "c12-math-6-mcq-2",
@@ -124,7 +124,7 @@ export const c12Math6: ChapterContent = {
         "D):   A constant function"
       ],
       "correctAnswer": "B",
-      "explanation": "f'(x) = 3x² − 6x + 3 = 3(x − 1)². Since (x − 1)² > 0 for all x ≠ 1 and equals 0 only at isolated point x = 1, f(x) is strictly increasing on ℝ."
+      "explanation": "f′(x) = 3(x − 1)² ≥ 0, zero only at x = 1, so f is strictly increasing."
     },
     {
       "id": "c12-math-6-mcq-3",
@@ -148,7 +148,7 @@ export const c12Math6: ChapterContent = {
         "D):   −1/3"
       ],
       "correctAnswer": "D",
-      "explanation": "dy/dx = 4x + 3 cos x. At x = 0, slope of tangent m = 4(0) + 3 cos 0 = 3. Slope of normal m_N = −1/m = −1/3."
+      "explanation": "Tangent slope 4x + 3 cos x = 3 at x = 0, so the normal slope is −1/3."
     },
     {
       "id": "c12-math-6-mcq-5",
@@ -160,7 +160,7 @@ export const c12Math6: ChapterContent = {
         "D):   Stationary Discontinuity"
       ],
       "correctAnswer": "A",
-      "explanation": "By the Second Derivative Test, when f'(c) = 0 and f''(c) < 0, the curve is concave downward, so x = c is a point of local maximum."
+      "explanation": "Second derivative test: f′(c) = 0 and f″(c) < 0 give a local maximum."
     },
     {
       "id": "c12-math-6-mcq-6",
@@ -184,7 +184,7 @@ export const c12Math6: ChapterContent = {
         "D):   (4, 4)"
       ],
       "correctAnswer": "C",
-      "explanation": "Slope of chord = (4 − 0)/(4 − 2) = 2. Tangent slope dy/dx = 2(x − 2). Equating: 2(x − 2) = 2 ⇒ x − 2 = 1 ⇒ x = 3. When x = 3, y = (3 − 2)² = 1. Point is (3, 1)."
+      "explanation": "Chord slope = 2, and 2(x − 2) = 2 gives x = 3, y = 1: the point (3, 1)."
     },
     {
       "id": "c12-math-6-mcq-8",
@@ -196,7 +196,7 @@ export const c12Math6: ChapterContent = {
         "D):   80π cm²/s"
       ],
       "correctAnswer": "D",
-      "explanation": "Surface area S = 4πr². Differentiating w.r.t. t: dS/dt = 8πr (dr/dt). When r = 5 cm and dr/dt = 2 cm/s, dS/dt = 8π(5)(2) = 80π cm²/s."
+      "explanation": "dS/dt = 8πr (dr/dt) = 8π(5)(2) = 80π cm²/s."
     },
     {
       "id": "c12-math-6-mcq-9",
@@ -208,7 +208,7 @@ export const c12Math6: ChapterContent = {
         "D):   1/√2"
       ],
       "correctAnswer": "A",
-      "explanation": "sin x + cos x = √2 sin(x + π/4). Since the maximum value of sin θ is 1, the maximum value is √2(1) = √2."
+      "explanation": "sin x + cos x = √2 sin(x + π/4), whose maximum is √2."
     },
     {
       "id": "c12-math-6-mcq-10",
@@ -220,7 +220,7 @@ export const c12Math6: ChapterContent = {
         "D):   (0, π)"
       ],
       "correctAnswer": "B",
-      "explanation": "f'(x) = (1/cos x)(−sin x) = −tan x. In the first quadrant (0, π/2), tan x > 0, so f'(x) = −tan x < 0. Hence f(x) is strictly decreasing on (0, π/2)."
+      "explanation": "f′(x) = −tan x, which is negative on (0, π/2)."
     },
     {
       "id": "c12-math-6-mcq-11",
@@ -232,7 +232,7 @@ export const c12Math6: ChapterContent = {
         "D):   5.05"
       ],
       "correctAnswer": "C",
-      "explanation": "Let y = √x with x = 25, Δx = 0.2. dy = [1/(2√x)] Δx = [1/(2 · 5)](0.2) = 0.2/10 = 0.02. Thus √25.2 ≈ 5 + 0.02 = 5.02."
+      "explanation": "dy = Δx/(2√x) = 0.2/10 = 0.02, so √25.2 ≈ 5.02."
     },
     {
       "id": "c12-math-6-mcq-12",
@@ -244,7 +244,7 @@ export const c12Math6: ChapterContent = {
         "D):   6%"
       ],
       "correctAnswer": "D",
-      "explanation": "V = x³. dV/dx = 3x² ⇒ ΔV/V ≈ (3x² Δx)/x³ = 3 (Δx/x). Since Δx/x = 2%, percentage increase in volume = 3 × 2% = 6%."
+      "explanation": "ΔV/V ≈ 3(Δx/x) = 3 × 2% = 6%."
     },
     {
       "id": "c12-math-6-mcq-13",
@@ -256,7 +256,7 @@ export const c12Math6: ChapterContent = {
         "D):   k² = 8"
       ],
       "correctAnswer": "A",
-      "explanation": "Slopes of the tangents: m₁ = 1/(2y) and m₂ = −y/x. At right angles, m₁m₂ = −1 ⇒ 1/(2x) = 1 ⇒ 2x = 1. From x = y² and xy = k, y³ = k. Since x = 1/2, y² = 1/2, so k² = y⁶ = (1/2)³ = 1/8 ⇒ 8k² = 1."
+      "explanation": "Orthogonality gives x = 1/2, so y² = 1/2 and k² = y⁶ = 1/8: 8k² = 1."
     },
     {
       "id": "c12-math-6-mcq-14",
@@ -268,7 +268,7 @@ export const c12Math6: ChapterContent = {
         "D):   ℝ"
       ],
       "correctAnswer": "B",
-      "explanation": "f′(x) = 1 − 1/x² = (x² − 1)/x². f′(x) < 0 when x² < 1, that is, −1 < x < 1 with x ≠ 0. Hence f is strictly decreasing on (−1, 0) and on (0, 1)."
+      "explanation": "f′(x) = (x² − 1)/x² < 0 for 0 < |x| < 1: (−1, 0) and (0, 1)."
     },
     {
       "id": "c12-math-6-mcq-15",
@@ -280,7 +280,7 @@ export const c12Math6: ChapterContent = {
         "D):   Does not exist"
       ],
       "correctAnswer": "C",
-      "explanation": "dy/dx = 3x², d²y/dx² = 6x. At x = 0, d²y/dx² = 0 and changes sign from negative (for x < 0) to positive (for x > 0). Hence (0, 0) is a point of inflexion."
+      "explanation": "y″ = 6x is 0 at x = 0 and changes sign there, so (0, 0) is an inflexion point."
     },
     {
       "id": "c12-math-6-mcq-16",
@@ -292,7 +292,7 @@ export const c12Math6: ChapterContent = {
         "D):   (0, 2)"
       ],
       "correctAnswer": "D",
-      "explanation": "dy/dx = 2x e⁻ˣ − x² e⁻ˣ = x e⁻ˣ(2 − x). Since e⁻ˣ > 0, dy/dx > 0 when x(2 − x) > 0 ⇒ 0 < x < 2."
+      "explanation": "dy/dx = x e⁻ˣ(2 − x), which is positive for 0 < x < 2."
     },
     {
       "id": "c12-math-6-mcq-17",
@@ -304,7 +304,7 @@ export const c12Math6: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "A",
-      "explanation": "Slope m(x) = dy/dx = −3x² + 6x + 9. dm/dx = −6x + 6 = 0 ⇒ x = 1. d²m/dx² = −6 < 0 (maximum). Maximum slope m(1) = −3(1) + 6(1) + 9 = 12."
+      "explanation": "Slope m = −3x² + 6x + 9 is greatest at x = 1, where m = 12."
     },
     {
       "id": "c12-math-6-mcq-18",
@@ -316,7 +316,7 @@ export const c12Math6: ChapterContent = {
         "D):   1.6 m/s"
       ],
       "correctAnswer": "B",
-      "explanation": "x² + y² = 100. When x = 6 m, y = √(100 − 36) = 8 m. 2x(dx/dt) + 2y(dy/dt) = 0 ⇒ dy/dt = −(x/y)(dx/dt) = −(6/8)(1.2) = −0.9 m/s. Downward speed = 0.9 m/s."
+      "explanation": "x = 6, y = 8, and dy/dt = −(x/y)(dx/dt) = −(6/8)(1.2) = −0.9 m/s."
     },
     {
       "id": "c12-math-6-mcq-19",
@@ -340,7 +340,7 @@ export const c12Math6: ChapterContent = {
         "D):   1/3"
       ],
       "correctAnswer": "D",
-      "explanation": "f'(x) = 2(x² − 1)/(1 + x + x²)² = 0 ⇒ x = ±1. At x = 1: f(1) = (1 − 1 + 1)/(1 + 1 + 1) = 1/3 (minimum). At x = −1: f(−1) = 3 (maximum)."
+      "explanation": "f′(x) = 0 at x = ±1; f(1) = 1/3 is the minimum and f(−1) = 3 the maximum."
     },
     {
       "id": "c12-math-6-mcq-21",
@@ -352,7 +352,7 @@ export const c12Math6: ChapterContent = {
         "D):   cos⁻¹(√2)"
       ],
       "correctAnswer": "A",
-      "explanation": "Volume V = (1/3)π(l sin θ)²(l cos θ) = (πl³/3) sin²θ cos θ. dV/dθ = 0 ⇒ 2 cos²θ − sin²θ = 0 ⇒ tan²θ = 2 ⇒ tan θ = √2 ⇒ θ = tan⁻¹(√2)."
+      "explanation": "V ∝ sin² θ cos θ; dV/dθ = 0 gives tan² θ = 2, so θ = tan⁻¹ √2."
     },
     {
       "id": "c12-math-6-mcq-22",
@@ -364,7 +364,7 @@ export const c12Math6: ChapterContent = {
         "D):   (−1, 2)"
       ],
       "correctAnswer": "B",
-      "explanation": "The line y = x + 1 has slope 1. For y² = 4x, dy/dx = 2/y = 1 ⇒ y = 2. Then 4 = 4x ⇒ x = 1. The point (1, 2) lies on y = x + 1."
+      "explanation": "dy/dx = 2/y = 1 gives y = 2, x = 1, and (1, 2) lies on y = x + 1."
     },
     {
       "id": "c12-math-6-mcq-23",
@@ -376,7 +376,7 @@ export const c12Math6: ChapterContent = {
         "D):   x = 7/2"
       ],
       "correctAnswer": "C",
-      "explanation": "f'(x) = (x − 2)³(x + 1)²(7x − 2). At x = 2/7, f'(x) changes sign from positive to negative, making x = 2/7 a point of local maximum."
+      "explanation": "f′ = (x − 2)³(x + 1)²(7x − 2) changes from + to − at x = 2/7: local max."
     },
     {
       "id": "c12-math-6-mcq-24",
@@ -388,7 +388,7 @@ export const c12Math6: ChapterContent = {
         "D):   π/2"
       ],
       "correctAnswer": "A",
-      "explanation": "At x = π/4: m₁ = cos(π/4) = 1/√2 and m₂ = −sin(π/4) = −1/√2. tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = √2 ÷ (1/2) = 2√2 ⇒ θ = tan⁻¹(2√2)."
+      "explanation": "m₁ = 1/√2, m₂ = −1/√2: tan θ = √2 ÷ (1/2) = 2√2."
     },
     {
       "id": "c12-math-6-mcq-25",
@@ -400,7 +400,7 @@ export const c12Math6: ChapterContent = {
         "D):   1"
       ],
       "correctAnswer": "D",
-      "explanation": "f′(x) = 0 at x = 1/2, where f = ∛(3/4) ≈ 0.909. At x = 0 and x = 1, f = 1. Hence the maximum value on [0, 1] is 1."
+      "explanation": "f = ∛(3/4) at x = 1/2 but f = 1 at x = 0 and 1, so the maximum is 1."
     }
   ]
 };

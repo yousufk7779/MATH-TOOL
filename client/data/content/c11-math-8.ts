@@ -192,7 +192,7 @@ export const c11Math8: ChapterContent = {
         "D):   A.M. × G.M. = 1"
       ],
       "correctAnswer": "C",
-      "explanation": "For distinct positive real numbers, (√a − √b)² > 0, which directly proves A.M. > G.M. (equality holds only if a = b)."
+      "explanation": "For a ≠ b, (√a − √b)² > 0 gives (a + b)/2 > √(ab), i.e. A.M. > G.M."
     },
     {
       "id": "c11-math-8-mcq-8",
@@ -264,7 +264,7 @@ export const c11Math8: ChapterContent = {
         "D):   −1"
       ],
       "correctAnswer": "C",
-      "explanation": "Equating to (a + b)/2 gives 2(aⁿ + bⁿ) = (a + b)(aⁿ⁻¹ + bⁿ⁻¹), leading to (a/b)ⁿ⁻¹ = 1 = (a/b)⁰ ⇒ n − 1 = 0 ⇒ n = 1."
+      "explanation": "Setting it equal to (a + b)/2 gives (a/b)ⁿ⁻¹ = 1, so n − 1 = 0 and n = 1."
     },
     {
       "id": "c11-math-8-mcq-14",
@@ -276,7 +276,7 @@ export const c11Math8: ChapterContent = {
         "D):   −1/2"
       ],
       "correctAnswer": "D",
-      "explanation": "Equating to √(ab) and simplifying gives aᵏ = bᵏ, where k = n + 1/2. Since a ≠ b, k = 0. So n + 1/2 = 0 and n = −1/2."
+      "explanation": "Equating to √(ab) gives aᵏ = bᵏ with k = n + 1/2; as a ≠ b, k = 0, so n = −1/2."
     },
     {
       "id": "c11-math-8-mcq-15",
@@ -288,7 +288,7 @@ export const c11Math8: ChapterContent = {
         "D):   G.P."
       ],
       "correctAnswer": "D",
-      "explanation": "y/x = ar⁹ / ar³ = r⁶, and z/y = ar¹⁵ / ar⁹ = r⁶. Since the ratios are identical, y² = xz, so x, y, z form a G.P."
+      "explanation": "y/x = r⁶ and z/y = r⁶, so y² = xz and x, y, z are in G.P."
     },
     {
       "id": "c11-math-8-mcq-16",
@@ -324,7 +324,7 @@ export const c11Math8: ChapterContent = {
         "D):   9 and 36"
       ],
       "correctAnswer": "C",
-      "explanation": "3, G₁, G₂, 81 forms a G.P. with a = 3, ar³ = 81 ⇒ r³ = 27 ⇒ r = 3. Thus G₁ = 3(3) = 9 and G₂ = 9(3) = 27."
+      "explanation": "ar³ = 81 with a = 3 gives r = 3, so the numbers are 9 and 27."
     },
     {
       "id": "c11-math-8-mcq-19",
@@ -336,7 +336,7 @@ export const c11Math8: ChapterContent = {
         "D):   (1 + √2) : (1 − √2)"
       ],
       "correctAnswer": "A",
-      "explanation": "(a + b)/(2√(ab)) = 3/1. Applying componendo and dividendo twice yields a/b = (3 + 2√2)/(3 − 2√2)."
+      "explanation": "(a + b)/(2√(ab)) = 3; componendo-dividendo gives a : b = (3 + 2√2) : (3 − 2√2)."
     },
     {
       "id": "c11-math-8-mcq-20",
@@ -348,7 +348,7 @@ export const c11Math8: ChapterContent = {
         "D):   x² − 2Gx + A² = 0"
       ],
       "correctAnswer": "B",
-      "explanation": "Sum of roots = a + b = 2A, and Product of roots = ab = G². Hence, the quadratic is x² − 2Ax + G² = 0."
+      "explanation": "The roots a, b have sum 2A and product G², so x² − 2Ax + G² = 0."
     },
     {
       "id": "c11-math-8-mcq-21",
@@ -360,7 +360,7 @@ export const c11Math8: ChapterContent = {
         "D):   2900"
       ],
       "correctAnswer": "C",
-      "explanation": "The sum of squares from 1 to 20 is (20 × 21 × 41)/6 = 2870. The sum of squares from 1 to 4 is (4 × 5 × 9)/6 = 30. So S = 2870 − 30 = 2840."
+      "explanation": "Sum of squares 1 to 20 is 2870 and 1 to 4 is 30, so the sum is 2870 − 30 = 2840."
     },
     {
       "id": "c11-math-8-mcq-22",
@@ -372,7 +372,7 @@ export const c11Math8: ChapterContent = {
         "D):   (2m − 1) : (2n − 1)"
       ],
       "correctAnswer": "D",
-      "explanation": "Sₘ/Sₙ = m²/n² gives [2a + (m − 1)d]/[2a + (n − 1)d] = m/n. Putting 2m − 1 for m and 2n − 1 for n gives the ratio of the terms as (2m − 1)/(2n − 1)."
+      "explanation": "Sₘ/Sₙ = m²/n² gives d = 2a, so tₘ = a(2m − 1): ratio (2m − 1) : (2n − 1)."
     },
     {
       "id": "c11-math-8-mcq-23",
@@ -384,7 +384,7 @@ export const c11Math8: ChapterContent = {
         "D):   8S₃(1 + S₁)"
       ],
       "correctAnswer": "A",
-      "explanation": "S₁ = n(n+1)/2, S₂ = n(n+1)(2n+1)/6, S₃ = n²(n+1)²/4. 9S₂² = n²(n+1)²(2n+1)²/4 = S₃(1 + 8S₁) since 1 + 8S₁ = (2n + 1)²."
+      "explanation": "1 + 8S₁ = (2n + 1)², so S₃(1 + 8S₁) = n²(n + 1)²(2n + 1)²/4 = 9S₂²."
     },
     {
       "id": "c11-math-8-mcq-24",
@@ -396,7 +396,7 @@ export const c11Math8: ChapterContent = {
         "D):   (8/81)(10ⁿ⁺¹ − 1) − n"
       ],
       "correctAnswer": "B",
-      "explanation": "Sₙ = (8/9)[(10 + 10² + ... + 10ⁿ) − n] = (8/9)[(10(10ⁿ − 1)/9) − n] = (80/81)(10ⁿ − 1) − 8n/9."
+      "explanation": "Sₙ = (8/9)[(10 + 10² + … + 10ⁿ) − n] = (80/81)(10ⁿ − 1) − 8n/9."
     },
     {
       "id": "c11-math-8-mcq-25",
@@ -408,7 +408,7 @@ export const c11Math8: ChapterContent = {
         "D):   n/(2n + 1)"
       ],
       "correctAnswer": "C",
-      "explanation": "Telescoping sum: aₙ = 1/n − 1/(n+1). Sₙ = (1 − 1/2) + (1/2 − 1/3) + ... + (1/n − 1/(n+1)) = 1 − 1/(n+1) = n/(n+1)."
+      "explanation": "1/(n(n + 1)) = 1/n − 1/(n + 1), so the sum telescopes to 1 − 1/(n + 1) = n/(n + 1)."
     }
   ]
 };

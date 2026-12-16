@@ -15,7 +15,7 @@ export const c12Phy1Mcqs = [
       "D):   It loses all of its conduction electrons"
     ],
     "correctAnswer": "b",
-    "explanation": "By the law of conservation of charge, electrons transferred from the glass rod to the silk cloth give the silk cloth an exactly equal amount of negative charge."
+    "explanation": "Glass loses electrons to silk, so by charge conservation silk gets equal negative charge."
   },
   {
     "id": "c12-phy-1-mcq-2",
@@ -27,7 +27,7 @@ export const c12Phy1Mcqs = [
       "D):   Perpendicular to the dipole axis"
     ],
     "correctAnswer": "a",
-    "explanation": "In electrostatics, the electric dipole moment vector p = q (2a) points along the axis from the negative charge (−q) to the positive charge (+q)."
+    "explanation": "Dipole moment p = q × 2a points along the axis from −q to +q."
   },
   {
     "id": "c12-phy-1-mcq-3",
@@ -39,7 +39,7 @@ export const c12Phy1Mcqs = [
       "D):   0.8 × 10⁻¹⁹ C"
     ],
     "correctAnswer": "c",
-    "explanation": "By quantization of charge q = n e, total charge must be an integral multiple of e = 1.6 × 10⁻¹⁹ C. Here, 3.2 × 10⁻¹⁹ C = 2 × e (where n = 2)."
+    "explanation": "q = ne with e = 1.6 × 10⁻¹⁹ C; 3.2 × 10⁻¹⁹ C = 2e, an integral multiple of e."
   },
   {
     "id": "c12-phy-1-mcq-4",
@@ -51,7 +51,7 @@ export const c12Phy1Mcqs = [
       "D):   Because at the intersection, there would be two directions of net electric field"
     ],
     "correctAnswer": "d",
-    "explanation": "If two lines cross, two tangents could be drawn at the intersection point, which would mean two different directions of resultant electric field at the exact same location, which is physically impossible."
+    "explanation": "Crossing lines would give two field directions at one point, which is impossible."
   },
   {
     "id": "c12-phy-1-mcq-5",
@@ -63,7 +63,7 @@ export const c12Phy1Mcqs = [
       "D):   Volt × meter (V m)"
     ],
     "correctAnswer": "b",
-    "explanation": "From Coulomb's law ε₀ = q₁q₂ / (4π F r²), the SI unit is C² N⁻¹ m⁻², also commonly expressed as Farad per meter (F m⁻¹)."
+    "explanation": "ε₀ = q₁q₂/(4πFr²), so its unit is C² N⁻¹ m⁻², i.e. F m⁻¹."
   },
   {
     "id": "c12-phy-1-mcq-6",
@@ -75,7 +75,7 @@ export const c12Phy1Mcqs = [
       "D):   Electrostatic Potential Energy"
     ],
     "correctAnswer": "c",
-    "explanation": "Electric dipole moment p is a vector quantity (directed from −q to +q). Potential, electric flux, and electrostatic energy are all scalar quantities."
+    "explanation": "Dipole moment p has a direction (−q to +q); potential, flux and energy are scalars."
   },
   {
     "id": "c12-phy-1-mcq-7",
@@ -87,7 +87,7 @@ export const c12Phy1Mcqs = [
       "D):   Infinite"
     ],
     "correctAnswer": "c",
-    "explanation": "Free electrons redistribute on the outer metallic surface until the induced internal field completely cancels the applied field, leaving E = 0 inside (Electrostatic Shielding)."
+    "explanation": "Charges on the outer surface cancel any field inside, so E = 0 (electrostatic shielding)."
   },
   {
     "id": "c12-phy-1-mcq-8",
@@ -99,7 +99,7 @@ export const c12Phy1Mcqs = [
       "D):   Zero"
     ],
     "correctAnswer": "d",
-    "explanation": "On an equipotential surface, potential difference ΔV = 0. Therefore, work done W = q₀ ΔV = q₀ (0) = 0."
+    "explanation": "On an equipotential surface ΔV = 0, so W = q₀ΔV = 0."
   },
   {
     "id": "c12-phy-1-mcq-9",
@@ -111,7 +111,7 @@ export const c12Phy1Mcqs = [
       "D):   180°"
     ],
     "correctAnswer": "a",
-    "explanation": "Because work done along an equipotential surface is zero (dW = E dl cos θ = 0), cos θ = 0 ⇒ θ = 90°. Field lines are always normal to equipotentials."
+    "explanation": "No work is done along an equipotential, so field lines meet it at θ = 90°."
   },
   {
     "id": "c12-phy-1-mcq-10",
@@ -147,7 +147,7 @@ export const c12Phy1Mcqs = [
       "D):   4 C"
     ],
     "correctAnswer": "b",
-    "explanation": "In parallel combination, equivalent capacitance is the direct algebraic sum: Cₚ = C₁ + C₂ = C + C = 2 C."
+    "explanation": "In parallel, Cₚ = C₁ + C₂ = C + C = 2C."
   },
   {
     "id": "c12-phy-1-mcq-13",
@@ -171,7 +171,7 @@ export const c12Phy1Mcqs = [
       "D):   Infinite"
     ],
     "correctAnswer": "a",
-    "explanation": "Every point on the equatorial line is equidistant from +q and −q. The positive potential V₊ exactly cancels the negative potential V₋, resulting in net V(equator) = 0."
+    "explanation": "Each equatorial point is equidistant from +q and −q, so the potentials cancel: V = 0."
   },
   {
     "id": "c12-phy-1-mcq-15",
@@ -183,7 +183,7 @@ export const c12Phy1Mcqs = [
       "D):   p / ε₀"
     ],
     "correctAnswer": "c",
-    "explanation": "An electric dipole consists of equal and opposite charges (+q and −q). Net enclosed charge Σq = +q + (−q) = 0. By Gauss's Law, Φ = Σq / ε₀ = 0."
+    "explanation": "Net charge of a dipole is +q − q = 0, so by Gauss's law Φ = 0."
   },
   {
     "id": "c12-phy-1-mcq-16",
@@ -195,7 +195,7 @@ export const c12Phy1Mcqs = [
       "D):   F/1600"
     ],
     "correctAnswer": "c",
-    "explanation": "In a dielectric medium of relative permittivity K, the electrostatic force is reduced by factor K: F(medium) = F(vacuum)/K = F/80."
+    "explanation": "In a medium the force falls K times: F′ = F/K = F/80."
   },
   {
     "id": "c12-phy-1-mcq-17",
@@ -207,7 +207,7 @@ export const c12Phy1Mcqs = [
       "D):   180°"
     ],
     "correctAnswer": "c",
-    "explanation": "Torque τ = p E sin θ. Torque reaches its maximum value when sin θ = 1, which occurs at θ = 90° (τₘₐₓ = p E)."
+    "explanation": "τ = pE sin θ is maximum when sin θ = 1, i.e. θ = 90°."
   },
   {
     "id": "c12-phy-1-mcq-18",
@@ -219,7 +219,7 @@ export const c12Phy1Mcqs = [
       "D):   4 : 1"
     ],
     "correctAnswer": "b",
-    "explanation": "Eₐₓᵢₐₗ = 2p/(4πε₀ r³) and E(equator) = p/(4πε₀ r³). Taking their ratio gives Eₐₓᵢₐₗ / E(equator) = 2 : 1."
+    "explanation": "E(axial) = 2p/(4πε₀r³) and E(equator) = p/(4πε₀r³), so the ratio is 2 : 1."
   },
   {
     "id": "c12-phy-1-mcq-19",
@@ -231,7 +231,7 @@ export const c12Phy1Mcqs = [
       "D):   E ∝ 1/r"
     ],
     "correctAnswer": "d",
-    "explanation": "By Gauss's Law, field around an infinite wire is E = λ / (2πε₀ r), so electric field is inversely proportional to distance r (E ∝ 1/r)."
+    "explanation": "By Gauss's law E = λ/(2πε₀r), so E ∝ 1/r."
   },
   {
     "id": "c12-phy-1-mcq-20",
@@ -243,7 +243,7 @@ export const c12Phy1Mcqs = [
       "D):   Electric field E increases 3 times"
     ],
     "correctAnswer": "b",
-    "explanation": "Because battery maintains constant voltage V = V₀, capacitance becomes C' = 3 C₀, charge increases to Q' = 3 Q₀, and stored energy multiplies to U' = 1/2 C' V² = 3 U₀."
+    "explanation": "V stays fixed and C′ = 3C₀, so Q = CV and U = ½CV² both become 3 times."
   },
   {
     "id": "c12-phy-1-mcq-21",
@@ -255,7 +255,7 @@ export const c12Phy1Mcqs = [
       "D):   K² U₀"
     ],
     "correctAnswer": "b",
-    "explanation": "With battery disconnected, charge Q remains constant. Stored energy U' = Q² / (2 C') = Q² / (2 K C₀) = U₀ / K (decreases K times)."
+    "explanation": "Q stays constant, so U′ = Q²/(2KC₀) = U₀/K."
   },
   {
     "id": "c12-phy-1-mcq-22",
@@ -279,7 +279,7 @@ export const c12Phy1Mcqs = [
       "D):   Zero"
     ],
     "correctAnswer": "b",
-    "explanation": "Between oppositely charged sheets, individual fields point in the same direction and add together: E = σ/(2ε₀) + σ/(2ε₀) = σ / ε₀."
+    "explanation": "Between the sheets the two fields add: E = σ/2ε₀ + σ/2ε₀ = σ/ε₀."
   },
   {
     "id": "c12-phy-1-mcq-24",
@@ -303,6 +303,6 @@ export const c12Phy1Mcqs = [
       "D):   Q/(4πε₀ r)"
     ],
     "correctAnswer": "a",
-    "explanation": "All charge resides on the outer boundary. A Gaussian surface of radius r < R encloses zero charge, so Eᵢₙ = 0 everywhere inside."
+    "explanation": "Charge lies on the shell; a Gaussian sphere inside encloses none, so E = 0."
   }
 ];

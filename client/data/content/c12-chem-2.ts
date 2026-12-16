@@ -10,12 +10,12 @@ export const c12Chem2Mcqs = [
     "question": "The SI unit of specific conductivity (κ − kappa) is:",
     "options": [
       "A):   S cm⁻¹",
-      "B):   S m⁻¹",
+      "B):   Ω m",
       "C):   S m² mol⁻¹",
-      "D):   Ω m"
+      "D):   S m⁻¹"
     ],
-    "correctAnswer": "b",
-    "explanation": "The SI unit of specific conductivity (κ) is Siemens per metre (S m⁻¹). In CGS units, it is S cm⁻¹."
+    "correctAnswer": "d",
+    "explanation": "The SI unit of κ is siemens per metre, S m⁻¹; S cm⁻¹ is the CGS unit."
   },
   {
     "id": "c12-chem-2-mcq-2",
@@ -27,19 +27,19 @@ export const c12Chem2Mcqs = [
       "D):   Both decrease"
     ],
     "correctAnswer": "c",
-    "explanation": "On dilution, specific conductivity (κ) decreases because the number of ions per cm³ decreases. Molar conductivity (Λm) increases because the increase in volume more than compensates for the decrease in κ."
+    "explanation": "Dilution lowers ions per cm³ (κ falls), but volume per mole rises more, so Λm increases."
   },
   {
     "id": "c12-chem-2-mcq-3",
     "question": "The cell constant (G*) of a conductivity cell is given by:",
     "options": [
       "A):   A/l",
-      "B):   l/A",
+      "B):   κ / R",
       "C):   R · A",
-      "D):   κ / R"
+      "D):   l/A"
     ],
-    "correctAnswer": "b",
-    "explanation": "Cell constant G* = l/A = R · κ, where l is distance between electrodes and A is their cross-sectional area."
+    "correctAnswer": "d",
+    "explanation": "Cell constant G* = l/A, where l is the electrode gap and A the electrode area."
   },
   {
     "id": "c12-chem-2-mcq-4",
@@ -51,19 +51,19 @@ export const c12Chem2Mcqs = [
       "D):   Λm = A / √C"
     ],
     "correctAnswer": "a",
-    "explanation": "For strong electrolytes, molar conductivity varies linearly with square root of concentration: Λm = Λ°m − A √C."
+    "explanation": "For strong electrolytes Λm falls linearly with √C: Λm = Λ°m − A √C."
   },
   {
     "id": "c12-chem-2-mcq-5",
     "question": "Limiting molar conductivity (Λ°m) of weak electrolytes like CH₃COOH is determined using:",
     "options": [
-      "A):   Debye-Hückel equation",
+      "A):   Kohlrausch's law of independent migration",
       "B):   Graphical extrapolation to zero concentration",
-      "C):   Kohlrausch's law of independent migration",
+      "C):   Debye-Hückel equation",
       "D):   Faraday's laws of electrolysis"
     ],
-    "correctAnswer": "c",
-    "explanation": "Because weak electrolyte curves are asymptotic to the y-axis, Λ°m cannot be obtained by extrapolation and is calculated using Kohlrausch's law."
+    "correctAnswer": "a",
+    "explanation": "Weak electrolyte plots cannot be extrapolated to C = 0, so Kohlrausch's law gives Λ°m."
   },
   {
     "id": "c12-chem-2-mcq-6",
@@ -71,23 +71,23 @@ export const c12Chem2Mcqs = [
     "options": [
       "A):   1 F (96500 C)",
       "B):   2 F (193000 C)",
-      "C):   3 F (289500 C)",
-      "D):   6 F (579000 C)"
+      "C):   6 F (579000 C)",
+      "D):   3 F (289500 C)"
     ],
-    "correctAnswer": "c",
-    "explanation": "Al³⁺ + 3e⁻ → Al. Deposition of 1 mole of Al requires 3 moles of electrons = 3 F = 3 × 96500 = 289500 C."
+    "correctAnswer": "d",
+    "explanation": "Al³⁺ + 3e⁻ → Al, so 1 mol Al needs 3 F = 3 × 96500 = 289500 C."
   },
   {
     "id": "c12-chem-2-mcq-7",
     "question": "During the electrolysis of aqueous NaCl (brine), the gas liberated at the anode is:",
     "options": [
-      "A):   Oxygen (O₂)",
-      "B):   Chlorine (Cl₂)",
+      "A):   Chlorine (Cl₂)",
+      "B):   Oxygen (O₂)",
       "C):   Hydrogen (H₂)",
       "D):   Nitrogen (N₂)"
     ],
-    "correctAnswer": "b",
-    "explanation": "Although oxidation of water to O₂ is thermodynamically favoured, Cl₂ gas is evolved at the anode due to the high overpotential of oxygen."
+    "correctAnswer": "a",
+    "explanation": "Oxygen has a high overpotential, so Cl⁻ is oxidised and Cl₂ forms at the anode."
   },
   {
     "id": "c12-chem-2-mcq-8",
@@ -99,7 +99,7 @@ export const c12Chem2Mcqs = [
       "D):   0.50 V"
     ],
     "correctAnswer": "b",
-    "explanation": "By IUPAC convention, the standard potential of SHE is defined as exactly 0.00 V at all temperatures."
+    "explanation": "By convention, the standard potential of SHE is taken as exactly 0.00 V."
   },
   {
     "id": "c12-chem-2-mcq-9",
@@ -111,7 +111,7 @@ export const c12Chem2Mcqs = [
       "D):   2.00 V"
     ],
     "correctAnswer": "c",
-    "explanation": "E°(cell) = E°(cathode) − E°(anode) = E°(Cu²⁺/Cu) − E°(Zn²⁺/Zn) = +0.34 − (−0.76) = +1.10 V."
+    "explanation": "E°(cell) = E°(Cu²⁺/Cu) − E°(Zn²⁺/Zn) = 0.34 − (−0.76) = 1.10 V."
   },
   {
     "id": "c12-chem-2-mcq-10",
@@ -123,7 +123,7 @@ export const c12Chem2Mcqs = [
       "D):   Stop the flow of ions between half-cells"
     ],
     "correctAnswer": "b",
-    "explanation": "A salt bridge maintains electrical neutrality in both half-cell solutions and completes the internal electrical circuit."
+    "explanation": "The salt bridge keeps both solutions electrically neutral and completes the circuit."
   },
   {
     "id": "c12-chem-2-mcq-11",
@@ -135,7 +135,7 @@ export const c12Chem2Mcqs = [
       "D):   A dead battery"
     ],
     "correctAnswer": "b",
-    "explanation": "When E(ext) > 1.10 V, the current flows in the reverse direction, and the cell functions as an electrolytic cell."
+    "explanation": "With E(ext) > 1.10 V the current reverses, so it works as an electrolytic cell."
   },
   {
     "id": "c12-chem-2-mcq-12",
@@ -159,7 +159,7 @@ export const c12Chem2Mcqs = [
       "D):   Negative"
     ],
     "correctAnswer": "c",
-    "explanation": "At equilibrium, the cell stops delivering electrical energy, current ceases, and E(cell) = 0."
+    "explanation": "At equilibrium no net reaction occurs and current stops, so E(cell) = 0."
   },
   {
     "id": "c12-chem-2-mcq-14",
@@ -171,7 +171,7 @@ export const c12Chem2Mcqs = [
       "D):   Both B and C are correct"
     ],
     "correctAnswer": "d",
-    "explanation": "ΔG° = −nFE°(cell) and ΔG° = −RT ln K(c) = −2.303 RT log K(c). Option A has the wrong sign, so B and C are both correct."
+    "explanation": "ΔG° = −nFE°(cell) = −2.303 RT log K(c), so both B and C are correct."
   },
   {
     "id": "c12-chem-2-mcq-15",
@@ -183,7 +183,7 @@ export const c12Chem2Mcqs = [
       "D):   Ni-Cd cell"
     ],
     "correctAnswer": "c",
-    "explanation": "Mercury cell voltage remains constant (1.35 V) because the overall reaction [Zn(Hg) + HgO → ZnO + Hg] involves no ions in solution whose concentration can change."
+    "explanation": "Zn(Hg) + HgO → ZnO + Hg has no ions in solution, so the voltage stays at 1.35 V."
   },
   {
     "id": "c12-chem-2-mcq-16",
@@ -195,7 +195,7 @@ export const c12Chem2Mcqs = [
       "D):   H₂SO₄"
     ],
     "correctAnswer": "b",
-    "explanation": "During discharge, both lead anode and lead dioxide cathode react with H₂SO₄ to form solid Lead sulfate (PbSO₄)."
+    "explanation": "On discharge, both the Pb anode and PbO₂ cathode react with H₂SO₄ to form PbSO₄."
   },
   {
     "id": "c12-chem-2-mcq-17",
@@ -207,7 +207,7 @@ export const c12Chem2Mcqs = [
       "D):   KOH paste"
     ],
     "correctAnswer": "a",
-    "explanation": "A fully charged lead storage battery uses 38% (w/w) aqueous sulfuric acid with a density of 1.30 g mL⁻¹."
+    "explanation": "A fully charged lead battery uses 38% H₂SO₄ of density 1.30 g mL⁻¹."
   },
   {
     "id": "c12-chem-2-mcq-18",
@@ -219,7 +219,7 @@ export const c12Chem2Mcqs = [
       "D):   100%"
     ],
     "correctAnswer": "c",
-    "explanation": "In practice H2–O2 fuel cells reach about 70% efficiency (the theoretical limit is about 83%), compared to about 40% for conventional thermal power plants."
+    "explanation": "Practical H₂–O₂ fuel cells are about 70% efficient, versus about 40% for power plants."
   },
   {
     "id": "c12-chem-2-mcq-19",
@@ -231,7 +231,7 @@ export const c12Chem2Mcqs = [
       "D):   Oxygen gas"
     ],
     "correctAnswer": "b",
-    "explanation": "2H₂ + O₂ → 2H₂O. The only by-product is pure drinking water, which was utilized by astronauts in Apollo missions."
+    "explanation": "2H₂ + O₂ → 2H₂O, so the only product is pure water."
   },
   {
     "id": "c12-chem-2-mcq-20",
@@ -255,7 +255,7 @@ export const c12Chem2Mcqs = [
       "D):   Zinc absorbs oxygen from air"
     ],
     "correctAnswer": "b",
-    "explanation": "E°(Zn²⁺/Zn) = −0.76 V is more negative than E°(Fe²⁺/Fe) = −0.44 V. Hence, zinc oxidizes sacrificially, protecting iron even if the coating is damaged."
+    "explanation": "Zn (−0.76 V) is more negative than Fe (−0.44 V), so Zn corrodes first and protects iron."
   },
   {
     "id": "c12-chem-2-mcq-22",
@@ -267,7 +267,7 @@ export const c12Chem2Mcqs = [
       "D):   12 F"
     ],
     "correctAnswer": "c",
-    "explanation": "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O. 1 mole of dichromate requires 6 moles of electrons = 6 Faradays."
+    "explanation": "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O, so 6 F are needed."
   },
   {
     "id": "c12-chem-2-mcq-23",
@@ -291,7 +291,7 @@ export const c12Chem2Mcqs = [
       "D):   E(cell) = 0, ΔG = 0"
     ],
     "correctAnswer": "c",
-    "explanation": "Because ΔG = −n F E(cell), spontaneity requires positive cell potential (E(cell) > 0) and negative free energy change (ΔG < 0)."
+    "explanation": "ΔG = −nFE(cell), so a spontaneous reaction has E(cell) > 0 and ΔG < 0."
   },
   {
     "id": "c12-chem-2-mcq-25",
@@ -303,6 +303,6 @@ export const c12Chem2Mcqs = [
       "D):   OH⁻"
     ],
     "correctAnswer": "c",
-    "explanation": "H⁺ ion exhibits an exceptionally high limiting molar conductivity (~349.8 S cm² mol⁻¹) due to the Grotthuss proton-jumping mechanism through water molecules."
+    "explanation": "H⁺ jumps between water molecules (Grotthuss mechanism), so its Λ° is the highest."
   }
 ];

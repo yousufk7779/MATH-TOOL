@@ -147,6 +147,126 @@ export const c7Sci7: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>Doctors hear heartbeats with a stethoscope.</div>"
+    },
+    {
+      "id": "c7-sci-7-mcq-11",
+      "question": "<div style='text-align: justify;'>The red pigment present in red blood cells is:</div>",
+      "options": [
+        "A):   Haemoglobin",
+        "B):   Chlorophyll",
+        "C):   Melanin",
+        "D):   Urea"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Haemoglobin in red blood cells makes the blood look red.</div>"
+    },
+    {
+      "id": "c7-sci-7-mcq-12",
+      "question": "<div style='text-align: justify;'>Which component of blood helps in clotting?</div>",
+      "options": [
+        "A):   Plasma",
+        "B):   RBC",
+        "C):   WBC",
+        "D):   Platelets"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Platelets help the blood to clot after an injury.</div>"
+    },
+    {
+      "id": "c7-sci-7-mcq-13",
+      "question": "<div style='text-align: justify;'>Blood vessels that carry blood from the heart to all parts of the body are:</div>",
+      "options": [
+        "A):   Veins",
+        "B):   Capillaries",
+        "C):   Xylem",
+        "D):   Arteries"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Arteries carry blood away from the heart to all parts of the body.</div>"
+    },
+    {
+      "id": "c7-sci-7-mcq-14",
+      "question": "<div style='text-align: justify;'>Arteries and veins are joined by a network of:</div>",
+      "options": [
+        "A):   Nerves",
+        "B):   Xylem",
+        "C):   Capillaries",
+        "D):   Phloem"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Capillaries are very thin blood vessels that join arteries and veins.</div>"
+    },
+    {
+      "id": "c7-sci-7-mcq-15",
+      "question": "<div style='text-align: justify;'>The main excretory product in human beings is:</div>",
+      "options": [
+        "A):   Ammonia",
+        "B):   Uric acid",
+        "C):   Urea",
+        "D):   Starch"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Humans remove urea from the body in urine.</div>"
+    },
+    {
+      "id": "c7-sci-7-mcq-16",
+      "question": "<div style='text-align: justify;'>The heart works as a:</div>",
+      "options": [
+        "A):   Pump",
+        "B):   Filter",
+        "C):   Storage bag",
+        "D):   Gland"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The heart pumps blood to all parts of the body.</div>"
+    },
+    {
+      "id": "c7-sci-7-mcq-17",
+      "question": "<div style='text-align: justify;'>Sweat contains water and:</div>",
+      "options": [
+        "A):   Sugar",
+        "B):   Blood",
+        "C):   Oxygen",
+        "D):   Salts"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Some salts are lost from the body along with water in sweat.</div>"
+    },
+    {
+      "id": "c7-sci-7-mcq-18",
+      "question": "<div style='text-align: justify;'>In plants, water is absorbed from the soil by:</div>",
+      "options": [
+        "A):   Root hairs",
+        "B):   Stomata",
+        "C):   Phloem",
+        "D):   Flowers"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Root hairs absorb water and minerals from the soil.</div>"
+    },
+    {
+      "id": "c7-sci-7-mcq-19",
+      "question": "<div style='text-align: justify;'>Water reaches the top of tall trees mainly due to the suction pull caused by:</div>",
+      "options": [
+        "A):   Photosynthesis",
+        "B):   Respiration",
+        "C):   Phloem",
+        "D):   Transpiration"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Transpiration creates a suction pull that lifts water up the plant.</div>"
+    },
+    {
+      "id": "c7-sci-7-mcq-20",
+      "question": "<div style='text-align: justify;'>Roots absorb more water when the plant is kept:</div>",
+      "options": [
+        "A):   In the shade",
+        "B):   In dim light",
+        "C):   Covered with a polythene bag",
+        "D):   Under a fan"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Moving air increases transpiration, so roots absorb more water.</div>"
     }
   ],
   "summary": [],

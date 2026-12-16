@@ -28,7 +28,7 @@ export const c8Hist7: ChapterContent = {
         "D):   Temple Entry Law"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Raja Rammohun Roy campaigned tirelessly against the cruel custom of Sati, which was declared illegal and banned by law in 1829.</div>"
+      "explanation": "<div style='text-align: justify;'>Rammohun Roy campaigned against Sati, which was banned in 1829.</div>"
     },
     {
       "id": "c8-hist-7-mcq-2",
@@ -40,7 +40,7 @@ export const c8Hist7: ChapterContent = {
         "D):   Swami Vivekananda"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Jyotirao Phule wrote 'Gulamgiri' (meaning Slavery) in 1873, linking the condition of lower castes in India with Black slaves in America.</div>"
+      "explanation": "<div style='text-align: justify;'>Phule's 'Gulamgiri' (Slavery) linked lower castes in India with slaves in America.</div>"
     },
     {
       "id": "c8-hist-7-mcq-3",
@@ -52,7 +52,7 @@ export const c8Hist7: ChapterContent = {
         "D):   Keshab Chunder Sen"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Swami Dayanand Saraswati established the Arya Samaj in 1875 to reform Hinduism and encourage widow remarriage.</div>"
+      "explanation": "<div style='text-align: justify;'>Swami Dayanand Saraswati founded the Arya Samaj in 1875.</div>"
     },
     {
       "id": "c8-hist-7-mcq-4",
@@ -64,7 +64,7 @@ export const c8Hist7: ChapterContent = {
         "D):   Temple Entry Movement"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Ambedkar initiated the Temple Entry Movement in 1927, leading Dalits to enter Hindu temples and draw water from sacred tanks.</div>"
+      "explanation": "<div style='text-align: justify;'>In 1927, Ambedkar started the temple entry movement with his Mahar followers.</div>"
     },
     {
       "id": "c8-hist-7-mcq-5",
@@ -76,7 +76,7 @@ export const c8Hist7: ChapterContent = {
         "D):   Ghasidas"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Ishwar Chandra Vidyasagar quoted ancient Sanskrit scriptures to show that widow remarriage was permissible, leading to the 1856 law.</div>"
+      "explanation": "<div style='text-align: justify;'>Vidyasagar used ancient texts to support widow remarriage; a law came in 1856.</div>"
     },
     {
       "id": "c8-hist-7-mcq-6",
@@ -88,7 +88,7 @@ export const c8Hist7: ChapterContent = {
         "D):   Satyarth Prakash"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Tarabai Shinde published 'Stripurushtulna' (A Comparison between Women and Men), critiquing patriarchal social prejudices.</div>"
+      "explanation": "<div style='text-align: justify;'>Tarabai Shinde wrote 'Stripurushtulna', a comparison between women and men.</div>"
     },
     {
       "id": "c8-hist-7-mcq-7",
@@ -100,7 +100,7 @@ export const c8Hist7: ChapterContent = {
         "D):   Nawab Salimullah"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Sir Sayyid Ahmad Khan founded the MAO College at Aligarh in 1875 to impart modern Western scientific education to Muslims.</div>"
+      "explanation": "<div style='text-align: justify;'>Sayyid Ahmad Khan founded the Mohammedan Anglo-Oriental College at Aligarh in 1875.</div>"
     },
     {
       "id": "c8-hist-7-mcq-8",
@@ -112,7 +112,7 @@ export const c8Hist7: ChapterContent = {
         "D):   Sri Narayana Guru"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Sri Narayana Guru preached unity for all people and rejected caste differences with the slogan 'oru jati, oru matam, oru daivam manushyanu'.</div>"
+      "explanation": "<div style='text-align: justify;'>Sri Narayana Guru preached the unity of all people and rejected caste differences.</div>"
     },
     {
       "id": "c8-hist-7-mcq-9",
@@ -124,7 +124,7 @@ export const c8Hist7: ChapterContent = {
         "D):   Collect taxes for the municipal council"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Pandita Ramabai founded the home to provide shelter, education, and livelihood skills to widows ill-treated by relatives.</div>"
+      "explanation": "<div style='text-align: justify;'>Pandita Ramabai's home at Poona gave shelter and training to ill-treated widows.</div>"
     },
     {
       "id": "c8-hist-7-mcq-10",
@@ -136,7 +136,127 @@ export const c8Hist7: ChapterContent = {
         "D):   Prarthana Samaj"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Periyar founded the Self-Respect Movement, arguing that untouchables had to free themselves from all religious and caste domination.</div>"
+      "explanation": "<div style='text-align: justify;'>Periyar founded the Self-Respect Movement for the dignity of non-Brahmans.</div>"
+    },
+    {
+      "id": "c8-hist-7-mcq-11",
+      "question": "<div style='text-align: justify;'>Which reformer founded the Brahmo Sabha (later Brahmo Samaj) in Calcutta?</div>",
+      "options": [
+        "A):   Jyotirao Phule",
+        "B):   Periyar",
+        "C):   Raja Rammohun Roy",
+        "D):   Dayanand Saraswati"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Raja Rammohun Roy founded the Brahmo Sabha in Calcutta.</div>"
+    },
+    {
+      "id": "c8-hist-7-mcq-12",
+      "question": "<div style='text-align: justify;'>Which Governor-General banned Sati in 1829?</div>",
+      "options": [
+        "A):   Lord Dalhousie",
+        "B):   Lord Curzon",
+        "C):   Lord Wellesley",
+        "D):   William Bentinck"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Governor-General William Bentinck banned Sati in 1829.</div>"
+    },
+    {
+      "id": "c8-hist-7-mcq-13",
+      "question": "<div style='text-align: justify;'>In which year was the Child Marriage Restraint Act passed?</div>",
+      "options": [
+        "A):   1929",
+        "B):   1829",
+        "C):   1856",
+        "D):   1875"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Child Marriage Restraint Act was passed in 1929.</div>"
+    },
+    {
+      "id": "c8-hist-7-mcq-14",
+      "question": "<div style='text-align: justify;'>Who formed an association for widow remarriage in the Telugu-speaking areas?</div>",
+      "options": [
+        "A):   Pandita Ramabai",
+        "B):   Veerasalingam Pantulu",
+        "C):   Mumtaz Ali",
+        "D):   Ghasidas"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Veerasalingam Pantulu worked for widow remarriage in the Telugu-speaking areas.</div>"
+    },
+    {
+      "id": "c8-hist-7-mcq-15",
+      "question": "<div style='text-align: justify;'>Who started schools for girls in Maharashtra along with Jyotirao Phule?</div>",
+      "options": [
+        "A):   Tarabai Shinde",
+        "B):   Rokeya Sakhawat Hossain",
+        "C):   Savitribai Phule",
+        "D):   Pandita Ramabai"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Jyotirao and Savitribai Phule opened schools for girls in Maharashtra.</div>"
+    },
+    {
+      "id": "c8-hist-7-mcq-16",
+      "question": "<div style='text-align: justify;'>Who started schools for Muslim girls in Patna and Calcutta?</div>",
+      "options": [
+        "A):   Tarabai Shinde",
+        "B):   Pandita Ramabai",
+        "C):   Savitribai Phule",
+        "D):   Rokeya Sakhawat Hossain"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Rokeya Sakhawat Hossain started schools for Muslim girls in Patna and Calcutta.</div>"
+    },
+    {
+      "id": "c8-hist-7-mcq-17",
+      "question": "<div style='text-align: justify;'>Which association did Jyotirao Phule found to work for caste equality?</div>",
+      "options": [
+        "A):   Satyashodhak Samaj",
+        "B):   Arya Samaj",
+        "C):   Brahmo Samaj",
+        "D):   Prarthana Samaj"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Phule founded the Satyashodhak Samaj to fight caste inequality.</div>"
+    },
+    {
+      "id": "c8-hist-7-mcq-18",
+      "question": "<div style='text-align: justify;'>Who started the Satnami movement among leather workers in Central India?</div>",
+      "options": [
+        "A):   Haridas Thakur",
+        "B):   Ghasidas",
+        "C):   Sri Narayana Guru",
+        "D):   Periyar"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Ghasidas founded the Satnami movement among the leather workers.</div>"
+    },
+    {
+      "id": "c8-hist-7-mcq-19",
+      "question": "<div style='text-align: justify;'>To which community did Dr. B.R. Ambedkar's family belong?</div>",
+      "options": [
+        "A):   Ezhava",
+        "B):   Chandala",
+        "C):   Mahar",
+        "D):   Satnami"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Dr. B.R. Ambedkar was born into a Mahar family.</div>"
+    },
+    {
+      "id": "c8-hist-7-mcq-20",
+      "question": "<div style='text-align: justify;'>Mumtaz Ali used verses from which holy book to support women's education?</div>",
+      "options": [
+        "A):   The Vedas",
+        "B):   The Bible",
+        "C):   The Guru Granth Sahib",
+        "D):   The Quran"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Mumtaz Ali quoted verses from the Quran to argue for women's education.</div>"
     }
   ],
   "summary": []

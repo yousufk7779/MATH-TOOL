@@ -15,7 +15,7 @@ export const c11Zoo2Mcqs = [
       "D):   Gall bladder"
     ],
     "correctAnswer": "a",
-    "explanation": "In amphibians like the frog, the cloaca is the common chamber into which digestive, excretory, and reproductive tracts open."
+    "explanation": "In frogs, the gut, urinary and reproductive tracts all open into the cloaca."
   },
   {
     "id": "c11-zoo-2-mcq-2",
@@ -27,7 +27,7 @@ export const c11Zoo2Mcqs = [
       "D):   Glomerulus"
     ],
     "correctAnswer": "b",
-    "explanation": "In male frogs, vasa efferentia enter the kidney and open into Bidder's canal, which connects to the urinogenital duct."
+    "explanation": "Vasa efferentia enter the kidney and open into Bidder's canal."
   },
   {
     "id": "c11-zoo-2-mcq-3",
@@ -39,7 +39,7 @@ export const c11Zoo2Mcqs = [
       "D):   Gills"
     ],
     "correctAnswer": "c",
-    "explanation": "During periods of dormancy (hibernation and aestivation) and underwater, frogs breathe exclusively through their moist, vascularized skin."
+    "explanation": "In hibernation and aestivation frogs breathe only through their moist skin."
   },
   {
     "id": "c11-zoo-2-mcq-4",
@@ -51,7 +51,7 @@ export const c11Zoo2Mcqs = [
       "D):   Sinus venosus"
     ],
     "correctAnswer": "d",
-    "explanation": "Sinus venosus is a triangular chamber that receives deoxygenated blood from three venae cavae and empties into the right atrium."
+    "explanation": "The sinus venosus collects blood from the venae cavae and passes it to the right atrium."
   },
   {
     "id": "c11-zoo-2-mcq-5",
@@ -63,7 +63,7 @@ export const c11Zoo2Mcqs = [
       "D):   Growth Hormone"
     ],
     "correctAnswer": "a",
-    "explanation": "Tadpole metamorphosis requires thyroxine produced by the thyroid gland, which is strictly dependent on iodine availability in water."
+    "explanation": "Metamorphosis needs the thyroid hormone thyroxine, which needs iodine."
   },
   {
     "id": "c11-zoo-2-mcq-6",
@@ -75,7 +75,7 @@ export const c11Zoo2Mcqs = [
       "D):   Vitamins and nucleotides"
     ],
     "correctAnswer": "b",
-    "explanation": "The acid-insoluble retentate represents the macromolecular fraction consisting of proteins, nucleic acids, polysaccharides, and lipid aggregates."
+    "explanation": "The acid-insoluble fraction holds proteins, nucleic acids, polysaccharides and lipids."
   },
   {
     "id": "c11-zoo-2-mcq-7",
@@ -87,7 +87,7 @@ export const c11Zoo2Mcqs = [
       "D):   They dissolve in trichloroacetic acid"
     ],
     "correctAnswer": "c",
-    "explanation": "Lipids are not true polymers, but during tissue homogenization, cell membranes break into hydrophobic vesicles that do not dissolve in the aqueous acid."
+    "explanation": "Broken cell membranes form water-insoluble vesicles, so lipids stay in the retentate."
   },
   {
     "id": "c11-zoo-2-mcq-8",
@@ -99,7 +99,7 @@ export const c11Zoo2Mcqs = [
       "D):   RuBisCO (Ribulose-1,5-bisphosphate carboxylase-oxygenase)"
     ],
     "correctAnswer": "d",
-    "explanation": "RuBisCO is the most abundant enzyme and protein in the biosphere; collagen is the most abundant protein in the animal kingdom."
+    "explanation": "RuBisCO is the most abundant protein in the biosphere; collagen is the most in animals."
   },
   {
     "id": "c11-zoo-2-mcq-9",
@@ -111,7 +111,7 @@ export const c11Zoo2Mcqs = [
       "D):   Morphine"
     ],
     "correctAnswer": "a",
-    "explanation": "Concanavalin A is a classic plant lectin (carbohydrate-binding protein) classified as a secondary metabolite."
+    "explanation": "Concanavalin A is a lectin, a carbohydrate-binding protein (secondary metabolite)."
   },
   {
     "id": "c11-zoo-2-mcq-10",
@@ -123,7 +123,7 @@ export const c11Zoo2Mcqs = [
       "D):   Inulin"
     ],
     "correctAnswer": "b",
-    "explanation": "Chitin is a homopolymer of N-acetylglucosamine (NAG) linked by β-glycosidic bonds, constituting the exoskeleton of arthropods."
+    "explanation": "Chitin, a polymer of N-acetylglucosamine (NAG), forms the arthropod exoskeleton."
   },
   {
     "id": "c11-zoo-2-mcq-11",
@@ -135,7 +135,7 @@ export const c11Zoo2Mcqs = [
       "D):   Micelle"
     ],
     "correctAnswer": "c",
-    "explanation": "A zwitterion possesses both positive and negative charges simultaneously, exhibiting net electrical neutrality at its isoelectric point."
+    "explanation": "At its isoelectric pH an amino acid carries both + and − charges: a zwitterion."
   },
   {
     "id": "c11-zoo-2-mcq-12",
@@ -147,7 +147,7 @@ export const c11Zoo2Mcqs = [
       "D):   5 base pairs with a pitch of 1.7 nm"
     ],
     "correctAnswer": "b",
-    "explanation": "B-DNA has 10 base pairs per pitch of 3.4 nm (34 Angstroms), with a distance of 0.34 nm (3.4 Angstroms) between successive base pairs."
+    "explanation": "B-DNA has 10 bp per turn, pitch 3.4 nm, with 0.34 nm between base pairs."
   },
   {
     "id": "c11-zoo-2-mcq-13",
@@ -159,7 +159,7 @@ export const c11Zoo2Mcqs = [
       "D):   Supplying ATP to all substrate molecules"
     ],
     "correctAnswer": "c",
-    "explanation": "Enzymes stabilize the transition state and lower the activation energy barrier, enabling rapid conversion of substrates to products."
+    "explanation": "Enzymes lower the activation energy, so substrates turn into products faster."
   },
   {
     "id": "c11-zoo-2-mcq-14",
@@ -171,7 +171,7 @@ export const c11Zoo2Mcqs = [
       "D):   1/2 Vmax (Half maximal velocity)"
     ],
     "correctAnswer": "d",
-    "explanation": "Km is the substrate concentration at which reaction velocity reaches half of Vmax; a lower Km indicates higher substrate affinity."
+    "explanation": "Km is the substrate concentration at which velocity is half of Vmax."
   },
   {
     "id": "c11-zoo-2-mcq-15",
@@ -183,7 +183,7 @@ export const c11Zoo2Mcqs = [
       "D):   Both Vmax and Km increase"
     ],
     "correctAnswer": "a",
-    "explanation": "Competitive inhibitors mimic the substrate and bind the active site, increasing apparent Km while Vmax remains achievable at high substrate levels."
+    "explanation": "The inhibitor competes for the active site, so Km rises but Vmax stays the same."
   },
   {
     "id": "c11-zoo-2-mcq-16",
@@ -195,7 +195,7 @@ export const c11Zoo2Mcqs = [
       "D):   Metal activator"
     ],
     "correctAnswer": "b",
-    "explanation": "A prosthetic group is an organic cofactor tightly and covalently bound to the apoenzyme (e.g., haem in catalase and peroxidase)."
+    "explanation": "A prosthetic group is tightly bound to the apoenzyme, e.g. haem in catalase."
   },
   {
     "id": "c11-zoo-2-mcq-17",
@@ -207,7 +207,7 @@ export const c11Zoo2Mcqs = [
       "D):   Gums"
     ],
     "correctAnswer": "c",
-    "explanation": "Vinblastine (derived from Catharanthus roseus) and Curcumin (from turmeric) are classified under secondary metabolite drugs."
+    "explanation": "Vinblastine, from Catharanthus roseus, is a secondary metabolite used as a drug."
   },
   {
     "id": "c11-zoo-2-mcq-18",
@@ -219,7 +219,7 @@ export const c11Zoo2Mcqs = [
       "D):   Glycogen"
     ],
     "correctAnswer": "a",
-    "explanation": "Inulin is a natural reserve fructan polysaccharide composed of β-(2,1)-linked D-fructose units found in dahlia tubers."
+    "explanation": "Inulin is a polymer of fructose, stored in tubers like dahlia."
   },
   {
     "id": "c11-zoo-2-mcq-19",
@@ -231,7 +231,7 @@ export const c11Zoo2Mcqs = [
       "D):   31 pairs"
     ],
     "correctAnswer": "c",
-    "explanation": "Amphibians (including frogs) possess exactly 10 pairs of cranial nerves; amniotes (reptiles, birds, mammals) possess 12 pairs."
+    "explanation": "Frogs, like other amphibians, have 10 pairs of cranial nerves; amniotes have 12."
   },
   {
     "id": "c11-zoo-2-mcq-20",
@@ -243,7 +243,7 @@ export const c11Zoo2Mcqs = [
       "D):   Phospholipid (Phosphatidylcholine)"
     ],
     "correctAnswer": "d",
-    "explanation": "Lecithin is a major membrane phospholipid comprising glycerol, two fatty acid chains, a phosphate group, and a choline molecule."
+    "explanation": "Lecithin has glycerol, 2 fatty acids, phosphate and choline: a phospholipid."
   },
   {
     "id": "c11-zoo-2-mcq-21",
@@ -255,7 +255,7 @@ export const c11Zoo2Mcqs = [
       "D):   Isomerases (Class 5)"
     ],
     "correctAnswer": "a",
-    "explanation": "Ligases (synthetases) catalyze the joining of C-O, C-S, C-N, or C-C bonds linked to the hydrolysis of ATP or similar high-energy bonds."
+    "explanation": "Ligases join two molecules using energy from breaking a pyrophosphate bond of ATP."
   },
   {
     "id": "c11-zoo-2-mcq-22",
@@ -267,7 +267,7 @@ export const c11Zoo2Mcqs = [
       "D):   24 carbons"
     ],
     "correctAnswer": "b",
-    "explanation": "Arachidonic acid has 20 carbon atoms including the carboxyl carbon; palmitic acid has 16 carbons."
+    "explanation": "Arachidonic acid has 20 carbon atoms, counting the carboxyl carbon."
   },
   {
     "id": "c11-zoo-2-mcq-23",
@@ -279,7 +279,7 @@ export const c11Zoo2Mcqs = [
       "D):   Cloacal aperture"
     ],
     "correctAnswer": "c",
-    "explanation": "Male frogs possess nuptial/copulatory pads on the first digit of each forelimb, which swell during the breeding season for amplexus."
+    "explanation": "Males have nuptial pads on the first finger of each forelimb to grip the female."
   },
   {
     "id": "c11-zoo-2-mcq-24",
@@ -291,7 +291,7 @@ export const c11Zoo2Mcqs = [
       "D):   Ribozyme (e.g., Peptidyl transferase 23S rRNA)"
     ],
     "correctAnswer": "d",
-    "explanation": "Ribozymes (discovered by Cech and Altman) are catalytic RNA molecules demonstrating that RNA can act as an enzyme."
+    "explanation": "Ribozymes are RNA molecules that act as enzymes, so not all enzymes are proteins."
   },
   {
     "id": "c11-zoo-2-mcq-25",

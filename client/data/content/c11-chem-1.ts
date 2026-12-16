@@ -10,96 +10,96 @@ export const c11Chem1Mcqs = [
     "question": "The modern atomic mass unit (u) is defined as exactly 1/12th the mass of which isotope?",
     "options": [
       "A):   Hydrogen-1",
-      "B):   Carbon-12",
+      "B):   Nitrogen-14",
       "C):   Oxygen-16",
-      "D):   Nitrogen-14"
+      "D):   Carbon-12"
     ],
-    "correctAnswer": "b",
-    "explanation": "Carbon-12 is the universal international reference standard, assigned an exact mass of 12.0000 u."
+    "correctAnswer": "d",
+    "explanation": "Carbon-12 is the reference standard; 1 u is 1/12th the mass of one C-12 atom."
   },
   {
     "id": "c11-chem-1-mcq-2",
     "question": "Which of the following concentration terms is independent of temperature changes?",
     "options": [
-      "A):   Molarity",
-      "B):   Molality",
+      "A):   Molality",
+      "B):   Molarity",
       "C):   Normality",
       "D):   Volume percentage (v/v)"
     ],
-    "correctAnswer": "b",
-    "explanation": "Molality is based on the mass of the solvent (mol/kg), and mass does not expand or contract with temperature."
+    "correctAnswer": "a",
+    "explanation": "Molality uses mass of solvent (mol/kg), and mass does not change with temperature."
   },
   {
     "id": "c11-chem-1-mcq-3",
     "question": "The number of significant figures in the measurement 0.005080 is:",
     "options": [
       "A):   3",
-      "B):   4",
-      "C):   6",
+      "B):   6",
+      "C):   4",
       "D):   7"
     ],
-    "correctAnswer": "b",
-    "explanation": "Leading zeros are not significant; the digits 5, 0, 8, and the terminal 0 after the decimal point are significant (4 figures)."
+    "correctAnswer": "c",
+    "explanation": "Leading zeros don't count; 5, 0, 8 and the final 0 are significant, so 4 figures."
   },
   {
     "id": "c11-chem-1-mcq-4",
     "question": "At STP (273.15 K and 1 bar), the volume occupied by exactly 1 mole of an ideal gas is:",
     "options": [
       "A):   22.41 L",
-      "B):   22.71 L",
+      "B):   11.20 L",
       "C):   24.45 L",
-      "D):   11.20 L"
+      "D):   22.71 L"
     ],
-    "correctAnswer": "b",
-    "explanation": "Under the IUPAC standard pressure of 1 bar (STP), the molar volume of an ideal gas is 22.71 L (at 1 atm it is 22.41 L)."
+    "correctAnswer": "d",
+    "explanation": "At 273.15 K and 1 bar, an ideal gas mole fills 22.71 L (22.41 L at 1 atm)."
   },
   {
     "id": "c11-chem-1-mcq-5",
     "question": "Which law states that equal volumes of all gases under identical temperature and pressure contain equal numbers of molecules?",
     "options": [
-      "A):   Boyle's Law",
-      "B):   Avogadro's Law",
+      "A):   Avogadro's Law",
+      "B):   Boyle's Law",
       "C):   Charles's Law",
       "D):   Gay-Lussac's Law"
     ],
-    "correctAnswer": "b",
-    "explanation": "Avogadro's law states that equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules."
+    "correctAnswer": "a",
+    "explanation": "Avogadro's law: equal gas volumes at same T and P hold equal numbers of molecules."
   },
   {
     "id": "c11-chem-1-mcq-6",
     "question": "The formation of Carbon Monoxide (CO) and Carbon Dioxide (CO₂) illustrates which law of chemical combination?",
     "options": [
       "A):   Law of Conservation of Mass",
-      "B):   Law of Multiple Proportions",
-      "C):   Law of Definite Proportions",
+      "B):   Law of Definite Proportions",
+      "C):   Law of Multiple Proportions",
       "D):   Law of Reciprocal Proportions"
     ],
-    "correctAnswer": "b",
-    "explanation": "Fixed mass of carbon (12 g) combines with oxygen in a 16 : 32 = 1 : 2 whole number ratio, demonstrating Multiple Proportions."
+    "correctAnswer": "c",
+    "explanation": "12 g C joins with 16 g or 32 g O, a simple 1 : 2 ratio: law of multiple proportions."
   },
   {
     "id": "c11-chem-1-mcq-7",
     "question": "What is the molar mass of heavy water (D₂O)?",
     "options": [
       "A):   18.016 g mol⁻¹",
-      "B):   20.028 g mol⁻¹",
+      "B):   22.000 g mol⁻¹",
       "C):   19.020 g mol⁻¹",
-      "D):   22.000 g mol⁻¹"
+      "D):   20.028 g mol⁻¹"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Deuterium has atomic mass about 2.014 u; D₂O molar mass = 2(2.014) + 16 = 20.028 g mol⁻¹."
   },
   {
     "id": "c11-chem-1-mcq-8",
     "question": "The empirical formula of Glucose (C₆H₁₂O₆) is:",
     "options": [
-      "A):   CHO",
-      "B):   CH₂O",
+      "A):   CH₂O",
+      "B):   CHO",
       "C):   C₂H₄O₂",
       "D):   CHO₂"
     ],
-    "correctAnswer": "b",
-    "explanation": "Dividing the atomic ratio 6 : 12 : 6 by the common divisor 6 gives the simplest whole-number ratio CH₂O."
+    "correctAnswer": "a",
+    "explanation": "Dividing 6 : 12 : 6 by 6 gives the simplest ratio 1 : 2 : 1, so CH₂O."
   },
   {
     "id": "c11-chem-1-mcq-9",
@@ -118,35 +118,35 @@ export const c11Chem1Mcqs = [
     "question": "How many atoms are present in 1 mole of Water (H₂O)?",
     "options": [
       "A):   6.022 × 10²³",
-      "B):   1.8066 × 10²⁴",
-      "C):   1.2044 × 10²⁴",
+      "B):   1.2044 × 10²⁴",
+      "C):   1.8066 × 10²⁴",
       "D):   3.011 × 10²³"
     ],
-    "correctAnswer": "b",
-    "explanation": "Each H₂O molecule contains 3 atoms (2 H + 1 O); total atoms = 3 × 6.022 × 10²³ = 1.8066 × 10²⁴."
+    "correctAnswer": "c",
+    "explanation": "Each H₂O has 3 atoms, so atoms = 3 × 6.022 × 10²³ = 1.8066 × 10²⁴."
   },
   {
     "id": "c11-chem-1-mcq-11",
     "question": "What mass of NaOH is present in 250 mL of a 0.5 M aqueous solution?",
     "options": [
       "A):   2.0 g",
-      "B):   5.0 g",
+      "B):   20.0 g",
       "C):   10.0 g",
-      "D):   20.0 g"
+      "D):   5.0 g"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Moles = M × V(L) = 0.5 × 0.250 = 0.125 mol; Mass = 0.125 × 40.0 g/mol = 5.0 g."
   },
   {
     "id": "c11-chem-1-mcq-12",
     "question": "If 500 mL of 1.0 M HCl is diluted to 1000 mL with water, the new Molarity is:",
     "options": [
-      "A):   2.0 M",
-      "B):   0.5 M",
+      "A):   0.5 M",
+      "B):   2.0 M",
       "C):   0.25 M",
       "D):   0.1 M"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "M₁V₁ = M₂V₂ ⇒ (1.0 × 500) = M₂ × 1000 ⇒ M₂ = 0.5 M."
   },
   {
@@ -159,18 +159,18 @@ export const c11Chem1Mcqs = [
       "D):   Neither"
     ],
     "correctAnswer": "b",
-    "explanation": "Mole/coefficient ratio for N₂ = 1/1 = 1; for H₂ = 2/3 = 0.67. Since H₂ has the smaller ratio, it is the Limiting Reagent."
+    "explanation": "Mole/coefficient ratio: N₂ = 1/1 = 1, H₂ = 2/3 = 0.67; H₂ is smaller, so it limits."
   },
   {
     "id": "c11-chem-1-mcq-14",
     "question": "The mass of one atom of Carbon-12 is approximately:",
     "options": [
       "A):   1.66 × 10⁻²⁴ g",
-      "B):   1.99 × 10⁻²³ g",
-      "C):   12.00 g",
+      "B):   12.00 g",
+      "C):   1.99 × 10⁻²³ g",
       "D):   6.02 × 10⁻²³ g"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Mass = Molar Mass/NA = 12.00/(6.022 × 10²³) = 1.9926 × 10⁻²³ g."
   },
   {
@@ -178,23 +178,23 @@ export const c11Chem1Mcqs = [
     "question": "A gaseous hydrocarbon has a Vapour Density of 29. Its Molar Mass is:",
     "options": [
       "A):   14.5 g mol⁻¹",
-      "B):   58.0 g mol⁻¹",
+      "B):   87.0 g mol⁻¹",
       "C):   29.0 g mol⁻¹",
-      "D):   87.0 g mol⁻¹"
+      "D):   58.0 g mol⁻¹"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Molar Mass = 2 × Vapour Density = 2 × 29 = 58.0 g mol⁻¹ (Butane, C₄H₁₀)."
   },
   {
     "id": "c11-chem-1-mcq-16",
     "question": "The percentage of Carbon in Methane (CH₄) is approximately:",
     "options": [
-      "A):   25%",
-      "B):   75%",
+      "A):   75%",
+      "B):   25%",
       "C):   50%",
       "D):   80%"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "% C = [12.011/(12.011 + 4(1.008))] × 100 = (12.011/16.043) × 100 = 74.87% ≈ 75%."
   },
   {
@@ -202,12 +202,12 @@ export const c11Chem1Mcqs = [
     "question": "How many moles of electrons are present in 18 mL of liquid water (density = 1.0 g mL⁻¹)?",
     "options": [
       "A):   1 mole",
-      "B):   10 moles",
-      "C):   18 moles",
+      "B):   18 moles",
+      "C):   10 moles",
       "D):   8 moles"
     ],
-    "correctAnswer": "b",
-    "explanation": "18 mL water = 18 g = 1 mol H₂O. Each H₂O molecule contains 10 electrons (2 from H + 8 from O), so 1 mol H₂O contains 10 moles of electrons."
+    "correctAnswer": "c",
+    "explanation": "18 mL water = 18 g = 1 mol H₂O; each H₂O has 10 electrons, so 10 mol electrons."
   },
   {
     "id": "c11-chem-1-mcq-18",
@@ -219,7 +219,7 @@ export const c11Chem1Mcqs = [
       "D):   1 g of Fe (atomic mass 56)"
     ],
     "correctAnswer": "c",
-    "explanation": "Atoms = (w/M) × NA. The element with the lowest atomic mass (Li, M = 7) has the highest moles (1/7 mol) and hence the most atoms."
+    "explanation": "For equal mass, moles = 1/M; Li has the lowest atomic mass (7), so the most atoms."
   },
   {
     "id": "c11-chem-1-mcq-19",
@@ -231,7 +231,7 @@ export const c11Chem1Mcqs = [
       "D):   0.3 N"
     ],
     "correctAnswer": "b",
-    "explanation": "H₃PO₄ is a tribasic acid (n-factor = 3); Normality = Molarity × n-factor = 0.3 × 3 = 0.9 N."
+    "explanation": "H₃PO₄ is tribasic, so N = M × 3 = 0.3 × 3 = 0.9 N."
   },
   {
     "id": "c11-chem-1-mcq-20",
@@ -243,7 +243,7 @@ export const c11Chem1Mcqs = [
       "D):   0.5 mol"
     ],
     "correctAnswer": "b",
-    "explanation": "Moles Al = 5.4/27 = 0.2 mol. Since 2 mol Al yields 2 mol AlCl₃, 0.2 mol Al yields exactly 0.2 mol AlCl₃."
+    "explanation": "Moles Al = 5.4/27 = 0.2 mol; 2 Al gives 2 AlCl₃, so 0.2 mol AlCl₃ forms."
   },
   {
     "id": "c11-chem-1-mcq-21",
@@ -255,7 +255,7 @@ export const c11Chem1Mcqs = [
       "D):   50.0 g"
     ],
     "correctAnswer": "b",
-    "explanation": "Moles CO₂ = 2.27/22.71 = 0.1 mol. Reaction: CaCO₃ → CaO + CO₂ (1:1 ratio); Mass CaCO₃ = 0.1 × 100 g/mol = 10.0 g."
+    "explanation": "CO₂ = 2.27/22.71 = 0.1 mol; CaCO₃ → CaO + CO₂, so mass = 0.1 × 100 = 10.0 g."
   },
   {
     "id": "c11-chem-1-mcq-22",
@@ -267,7 +267,7 @@ export const c11Chem1Mcqs = [
       "D):   CH₄ and C₂H₆"
     ],
     "correctAnswer": "b",
-    "explanation": "The Law of Definite Proportions states that samples of the same compound from different sources have identical elemental mass ratios."
+    "explanation": "Water from any source has the same fixed H : O mass ratio: law of definite proportions."
   },
   {
     "id": "c11-chem-1-mcq-23",
@@ -303,6 +303,6 @@ export const c11Chem1Mcqs = [
       "D):   Amphoteric"
     ],
     "correctAnswer": "b",
-    "explanation": "Milliequivalents of H₂SO₄ = 100 × (0.2 × 2) = 40 meq H⁺. Milliequivalents of NaOH = 100 × 0.2 = 20 meq OH⁻. Excess H⁺ = 20 meq, so the mixture is strongly acidic."
+    "explanation": "H₂SO₄ gives 100 × 0.4 = 40 meq H⁺, NaOH only 20 meq OH⁻; acid is in excess."
   }
 ];

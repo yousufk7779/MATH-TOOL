@@ -80,13 +80,13 @@ export const c7Sci3: ChapterContent = {
       "id": "c7-sci-3-mcq-5",
       "question": "<div style='text-align: justify;'>Heat transfer by conduction takes place in:</div>",
       "options": [
-        "A):   Solids only",
+        "A):   Mainly solids",
         "B):   Liquids only",
         "C):   Gases only",
         "D):   Vacuum"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>In solids, heat is transferred by conduction.</div>"
+      "explanation": "<div style='text-align: justify;'>Conduction takes place mainly in solids.</div>"
     },
     {
       "id": "c7-sci-3-mcq-6",
@@ -147,6 +147,126 @@ export const c7Sci3: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>Dark colours absorb more heat and keep us warm in winter.</div>"
+    },
+    {
+      "id": "c7-sci-3-mcq-11",
+      "question": "<div style='text-align: justify;'>Temperature is commonly measured in:</div>",
+      "options": [
+        "A):   Degree Celsius",
+        "B):   Kilogram",
+        "C):   Metre",
+        "D):   Litre"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The common unit of temperature is degree Celsius (°C).</div>"
+    },
+    {
+      "id": "c7-sci-3-mcq-12",
+      "question": "<div style='text-align: justify;'>The instrument used to measure temperature is a:</div>",
+      "options": [
+        "A):   Barometer",
+        "B):   Stethoscope",
+        "C):   Thermometer",
+        "D):   Speedometer"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Temperature is measured with a thermometer.</div>"
+    },
+    {
+      "id": "c7-sci-3-mcq-13",
+      "question": "<div style='text-align: justify;'>Which of these can measure the temperature of boiling water?</div>",
+      "options": [
+        "A):   Clinical thermometer",
+        "B):   Thermos flask",
+        "C):   Stethoscope",
+        "D):   Laboratory thermometer"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A laboratory thermometer has a wide range, so it can measure 100°C.</div>"
+    },
+    {
+      "id": "c7-sci-3-mcq-14",
+      "question": "<div style='text-align: justify;'>A kink is present in a:</div>",
+      "options": [
+        "A):   Laboratory thermometer",
+        "B):   Stethoscope",
+        "C):   Barometer",
+        "D):   Clinical thermometer"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A clinical thermometer has a kink, but a laboratory thermometer does not.</div>"
+    },
+    {
+      "id": "c7-sci-3-mcq-15",
+      "question": "<div style='text-align: justify;'>A wooden spoon is dipped in a cup of ice cream. Its other end:</div>",
+      "options": [
+        "A):   Becomes cold by conduction",
+        "B):   Becomes cold by convection",
+        "C):   Does not become cold",
+        "D):   Becomes cold by radiation"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Wood is an insulator, so heat does not flow easily through it.</div>"
+    },
+    {
+      "id": "c7-sci-3-mcq-16",
+      "question": "<div style='text-align: justify;'>Sea breeze and land breeze are caused by:</div>",
+      "options": [
+        "A):   Convection",
+        "B):   Conduction",
+        "C):   Radiation",
+        "D):   Insulation"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Sea breeze and land breeze are caused by convection of air.</div>"
+    },
+    {
+      "id": "c7-sci-3-mcq-17",
+      "question": "<div style='text-align: justify;'>In hot places, outer walls of houses are painted white because white colour:</div>",
+      "options": [
+        "A):   Absorbs heat",
+        "B):   Is cheap",
+        "C):   Makes walls strong",
+        "D):   Reflects most of the heat"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>White colour reflects most of the heat and keeps the house cool.</div>"
+    },
+    {
+      "id": "c7-sci-3-mcq-18",
+      "question": "<div style='text-align: justify;'>Many layers of clothes keep us warm in winter because the air trapped between them is:</div>",
+      "options": [
+        "A):   A good conductor of heat",
+        "B):   Very hot",
+        "C):   A poor conductor of heat",
+        "D):   Full of water vapour"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Trapped air is a poor conductor of heat, so body heat is not lost.</div>"
+    },
+    {
+      "id": "c7-sci-3-mcq-19",
+      "question": "<div style='text-align: justify;'>An iron ball at 40°C is put in water at 40°C. Heat does not flow because:</div>",
+      "options": [
+        "A):   Both are at the same temperature",
+        "B):   Iron is a metal",
+        "C):   Water is a liquid",
+        "D):   The ball is small"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Heat flows only when there is a difference in temperature.</div>"
+    },
+    {
+      "id": "c7-sci-3-mcq-20",
+      "question": "<div style='text-align: justify;'>Steel pans are given copper bottoms because copper is:</div>",
+      "options": [
+        "A):   Cheaper",
+        "B):   Colourful",
+        "C):   Easier to clean",
+        "D):   A better conductor of heat"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Copper is a better conductor of heat than stainless steel.</div>"
     }
   ],
   "summary": [],

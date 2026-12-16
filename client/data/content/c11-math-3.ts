@@ -153,7 +153,7 @@ export const c11Math3: ChapterContent = {
         "D):   36π radians"
       ],
       "correctAnswer": "A",
-      "explanation": "Revolutions in 1 second = 360/60 = 6 rev/s. In 6 revolutions, angle = 6 × 2π = 12π radians."
+      "explanation": "360/60 = 6 revolutions per second, and 6 × 2π = 12π radians."
     },
     {
       "id": "c11-math-ch3-mcq-4",
@@ -165,7 +165,7 @@ export const c11Math3: ChapterContent = {
         "D):   θ = l / r"
       ],
       "correctAnswer": "D",
-      "explanation": "By definition of radian measure, angle subtended θ = l / r, where l is arc length and r is radius."
+      "explanation": "Radian measure: θ = arc length ÷ radius = l / r."
     },
     {
       "id": "c11-math-ch3-mcq-5",
@@ -177,7 +177,7 @@ export const c11Math3: ChapterContent = {
         "D):   20π cm"
       ],
       "correctAnswer": "B",
-      "explanation": "Radius r = 20 cm. Since chord = 20 cm, the triangle with centre is equilateral ⇒ θ = 60° = π/3 rad. Arc length l = rθ = 20 × (π/3) = 20π/3 cm."
+      "explanation": "r = 20 cm = chord, so θ = 60° = π/3 and arc l = rθ = 20π/3 cm."
     },
     {
       "id": "c11-math-ch3-mcq-6",
@@ -189,7 +189,7 @@ export const c11Math3: ChapterContent = {
         "D):   −1/√3"
       ],
       "correctAnswer": "A",
-      "explanation": "In Q III, tan x is positive. sin x = −√(1 − cos² x) = −√3/2. tan x = sin x / cos x = (−√3/2) / (−1/2) = √3."
+      "explanation": "sin x = −√3/2 in Q III, so tan x = (−√3/2) ÷ (−1/2) = √3."
     },
     {
       "id": "c11-math-ch3-mcq-7",
@@ -237,7 +237,7 @@ export const c11Math3: ChapterContent = {
         "D):   4π"
       ],
       "correctAnswer": "A",
-      "explanation": "The tangent and cotangent functions repeat their values every π radians, hence their fundamental period is π."
+      "explanation": "tan x repeats its values every π radians, so its period is π."
     },
     {
       "id": "c11-math-ch3-mcq-11",
@@ -273,7 +273,7 @@ export const c11Math3: ChapterContent = {
         "D):   sin 2x sin 10x"
       ],
       "correctAnswer": "D",
-      "explanation": "Using identity sin² A − sin² B = sin(A + B) sin(A − B): sin² 6x − sin² 4x = sin 10x sin 2x."
+      "explanation": "sin² A − sin² B = sin(A + B) sin(A − B) = sin 10x sin 2x."
     },
     {
       "id": "c11-math-ch3-mcq-14",
@@ -345,7 +345,7 @@ export const c11Math3: ChapterContent = {
         "D):   −1/2"
       ],
       "correctAnswer": "C",
-      "explanation": "In Q II, π/2 < x < π ⇒ π/4 < x/2 < π/2 (Q I). cos x = −3/5. tan(x/2) = √((1 − cos x)/(1 + cos x)) = √((1 + 3/5)/(1 − 3/5)) = √(8/2) = 2."
+      "explanation": "cos x = −3/5 and x/2 is in Q I, so tan(x/2) = √((1 + 3/5)/(1 − 3/5)) = 2."
     },
     {
       "id": "c11-math-ch3-mcq-20",
@@ -357,7 +357,7 @@ export const c11Math3: ChapterContent = {
         "D):   √6/3"
       ],
       "correctAnswer": "B",
-      "explanation": "In Q III, π < x < 3π/2 ⇒ π/2 < x/2 < 3π/4 (Q II, where cos is negative). cos(x/2) = −√((1 + cos x)/2) = −√((1 − 1/3)/2) = −1/√3 = −√3/3."
+      "explanation": "x/2 is in Q II, so cos(x/2) = −√((1 − 1/3)/2) = −1/√3 = −√3/3."
     },
     {
       "id": "c11-math-ch3-mcq-21",
@@ -405,7 +405,7 @@ export const c11Math3: ChapterContent = {
         "D):   64 cos⁶ x − 48 cos⁴ x + 18 cos² x − 1"
       ],
       "correctAnswer": "B",
-      "explanation": "cos 6x = 4 cos³ 2x − 3 cos 2x = 4(2 cos² x − 1)³ − 3(2 cos² x − 1) = 32 cos⁶ x − 48 cos⁴ x + 18 cos² x − 1."
+      "explanation": "cos 6x = 4 cos³ 2x − 3 cos 2x; put cos 2x = 2 cos² x − 1 and expand."
     },
     {
       "id": "c11-math-ch3-mcq-25",
@@ -417,7 +417,7 @@ export const c11Math3: ChapterContent = {
         "D):   x = nπ/2 or x = nπ/2 + 3π/8, n ∈ ℤ"
       ],
       "correctAnswer": "D",
-      "explanation": "1 + tan² 2x = 1 − tan 2x ⇒ tan 2x(tan 2x + 1) = 0 ⇒ tan 2x = 0 (2x = nπ ⇒ x = nπ/2) or tan 2x = −1 (2x = nπ + 3π/4 ⇒ x = nπ/2 + 3π/8)."
+      "explanation": "tan 2x(tan 2x + 1) = 0 ⇒ x = nπ/2 or x = nπ/2 + 3π/8."
     }
   ]
 };

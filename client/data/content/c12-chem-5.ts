@@ -15,7 +15,7 @@ export const c12Chem5Mcqs = [
       "D):   4 and +3"
     ],
     "correctAnswer": "a",
-    "explanation": "Ethane-1,2-diamine (en) is a didentate ligand (3 × 2 = 6 donor atoms), so coordination number is 6. Oxidation state of Co is +3."
+    "explanation": "en is didentate, so 3 × 2 = 6 donor atoms; Co is +3 since en is neutral."
   },
   {
     "id": "c12-chem-5-mcq-2",
@@ -27,7 +27,7 @@ export const c12Chem5Mcqs = [
       "D):   C₂O₄²⁻ (Oxalato)"
     ],
     "correctAnswer": "b",
-    "explanation": "NO₂⁻ is ambidentate because it can coordinate through Nitrogen (−NO₂⁻ nitro) or through Oxygen (−ONO⁻ nitrito)."
+    "explanation": "NO₂⁻ can bind through N (nitro) or through O (nitrito), so it is ambidentate."
   },
   {
     "id": "c12-chem-5-mcq-3",
@@ -51,7 +51,7 @@ export const c12Chem5Mcqs = [
       "D):   2 moles"
     ],
     "correctAnswer": "d",
-    "explanation": "Only the 2 chloride ions outside the coordination sphere are ionisable and precipitate as AgCl."
+    "explanation": "Only the 2 Cl⁻ outside the coordination sphere ionise and give 2 mol AgCl."
   },
   {
     "id": "c12-chem-5-mcq-5",
@@ -63,7 +63,7 @@ export const c12Chem5Mcqs = [
       "D):   Geometrical isomerism"
     ],
     "correctAnswer": "a",
-    "explanation": "They exchange an ion inside the coordination sphere with a counter ion outside, representing Ionisation Isomerism."
+    "explanation": "SO₄²⁻ and Br⁻ swap places inside and outside the sphere: ionisation isomerism."
   },
   {
     "id": "c12-chem-5-mcq-6",
@@ -75,7 +75,7 @@ export const c12Chem5Mcqs = [
       "D):   sp³d², Diamagnetic"
     ],
     "correctAnswer": "b",
-    "explanation": "Strong CN⁻ causes pairing of 3d⁸ electrons, vacating one 3d orbital to form dsp² (Square Planar, Diamagnetic μ = 0)."
+    "explanation": "Strong CN⁻ pairs the 3d⁸ electrons, giving dsp² square planar, diamagnetic (μ = 0)."
   },
   {
     "id": "c12-chem-5-mcq-7",
@@ -87,7 +87,7 @@ export const c12Chem5Mcqs = [
       "D):   sp³d, Trigonal bipyramidal"
     ],
     "correctAnswer": "c",
-    "explanation": "In [Ni(CO)₄], Ni is in 0 oxidation state (3d⁸ 4s²). Strong CO pairs 4s electrons into 3d (3d¹⁰), giving sp³ Tetrahedral geometry."
+    "explanation": "Ni(0) is 3d⁸ 4s²; CO pairs them into 3d¹⁰, so Ni uses sp³: tetrahedral."
   },
   {
     "id": "c12-chem-5-mcq-8",
@@ -99,7 +99,7 @@ export const c12Chem5Mcqs = [
       "D):   Δt = (4/9) Δo"
     ],
     "correctAnswer": "d",
-    "explanation": "In tetrahedral fields, Δt = (4/9) Δo because there are only 4 ligands and none point directly along d-orbitals."
+    "explanation": "With only 4 ligands, none pointing at d-orbitals, Δt = (4/9) Δo."
   },
   {
     "id": "c12-chem-5-mcq-9",
@@ -111,7 +111,7 @@ export const c12Chem5Mcqs = [
       "D):   H₂O"
     ],
     "correctAnswer": "a",
-    "explanation": "Carbon monoxide (CO) is the strongest field ligand due to synergic metal-to-ligand π-backbonding."
+    "explanation": "CO is the strongest field ligand because of metal-to-ligand π-backbonding."
   },
   {
     "id": "c12-chem-5-mcq-10",
@@ -123,7 +123,7 @@ export const c12Chem5Mcqs = [
       "D):   K₂[PtCl₄]"
     ],
     "correctAnswer": "b",
-    "explanation": "Cisplatin is cis-[Pt(NH₃)₂Cl₂], a square planar complex that inhibits cancer tumor cell growth."
+    "explanation": "Cisplatin is cis-[Pt(NH₃)₂Cl₂], a square planar complex that stops tumour cell growth."
   },
   {
     "id": "c12-chem-5-mcq-11",
@@ -147,7 +147,7 @@ export const c12Chem5Mcqs = [
       "D):   cis-[Co(en)₂Cl₂]⁺"
     ],
     "correctAnswer": "d",
-    "explanation": "cis-[Co(en)₂Cl₂]⁺ lacks a plane of symmetry (chiral) and exists as d- and l- enantiomers; the trans-isomer has a plane of symmetry."
+    "explanation": "cis-[Co(en)₂Cl₂]⁺ has no plane of symmetry, so it is chiral; the trans form is not."
   },
   {
     "id": "c12-chem-5-mcq-13",
@@ -159,7 +159,7 @@ export const c12Chem5Mcqs = [
       "D):   eg⁴ t₂g⁰"
     ],
     "correctAnswer": "a",
-    "explanation": "When Δo > P (strong field), all 4 electrons pair up in the lower t₂g orbitals, giving t₂g⁴ eg⁰ (low spin)."
+    "explanation": "When Δo > P, all 4 electrons pair in t₂g, giving t₂g⁴ eg⁰ (low spin)."
   },
   {
     "id": "c12-chem-5-mcq-14",
@@ -183,7 +183,7 @@ export const c12Chem5Mcqs = [
       "D):   Ionic bonding"
     ],
     "correctAnswer": "c",
-    "explanation": "Ring formation by polydentate ligands releases more free particles into solution, causing a favourable positive entropy change (ΔS > 0)."
+    "explanation": "Chelation frees more particles into solution, so entropy increases (ΔS > 0)."
   },
   {
     "id": "c12-chem-5-mcq-16",
@@ -231,7 +231,7 @@ export const c12Chem5Mcqs = [
       "D):   Square planar, Paramagnetic"
     ],
     "correctAnswer": "c",
-    "explanation": "Co³⁺ (3d⁶) pairs all electrons in presence of strong NH₃, forming d²sp³ (Inner Orbital Octahedral, Diamagnetic μ = 0)."
+    "explanation": "Strong NH₃ pairs all six 3d electrons of Co³⁺: d²sp³ inner orbital, diamagnetic."
   },
   {
     "id": "c12-chem-5-mcq-20",
@@ -243,7 +243,7 @@ export const c12Chem5Mcqs = [
       "D):   Calcium disodium EDTA (CaNa₂EDTA)"
     ],
     "correctAnswer": "d",
-    "explanation": "CaNa₂EDTA chelates toxic Pb²⁺ from tissues into a water-soluble complex that is excreted by kidneys."
+    "explanation": "CaNa₂EDTA binds Pb²⁺ into a soluble complex that is passed out by the kidneys."
   },
   {
     "id": "c12-chem-5-mcq-21",
@@ -279,7 +279,7 @@ export const c12Chem5Mcqs = [
       "D):   DMG"
     ],
     "correctAnswer": "c",
-    "explanation": "EDTA⁴⁻ has 6 donor atoms (2 Nitrogen + 4 Oxygen atoms), acting as a hexadentate chelating ligand."
+    "explanation": "EDTA⁴⁻ has 6 donor atoms (2 N + 4 O), so it is hexadentate."
   },
   {
     "id": "c12-chem-5-mcq-24",
@@ -303,6 +303,6 @@ export const c12Chem5Mcqs = [
       "D):   Extraction of gold"
     ],
     "correctAnswer": "b",
-    "explanation": "Wilkinson's catalyst is a rhodium coordination complex widely used for homogeneous catalytic hydrogenation of alkenes."
+    "explanation": "Wilkinson's catalyst, a rhodium complex, is used for homogeneous hydrogenation of alkenes."
   }
 ];

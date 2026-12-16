@@ -134,6 +134,126 @@ export const c7Hist6: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>Guru Nanak was the first Guru of the Sikhs.</div>"
+    },
+    {
+      "id": "c7h6-mcq-11",
+      "question": "<div style='text-align: justify;'>Who preached the doctrine of Vishishtadvaita?</div>",
+      "options": [
+        "A):   Shankara",
+        "B):   Ramanuja",
+        "C):   Kabir",
+        "D):   Basavanna"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Ramanuja preached Vishishtadvaita, the doctrine of qualified oneness.</div>"
+    },
+    {
+      "id": "c7h6-mcq-12",
+      "question": "<div style='text-align: justify;'>Who started the Virashaiva movement?</div>",
+      "options": [
+        "A):   Ramanuja",
+        "B):   Tukaram",
+        "C):   Namdev",
+        "D):   Basavanna"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Basavanna started the Virashaiva movement.</div>"
+    },
+    {
+      "id": "c7h6-mcq-13",
+      "question": "<div style='text-align: justify;'>Shankaradeva set up houses of recitation and prayer called:</div>",
+      "options": [
+        "A):   Khanqahs",
+        "B):   Gurudwaras",
+        "C):   Namghars",
+        "D):   Dargahs"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Shankaradeva set up namghars, houses of recitation and prayer.</div>"
+    },
+    {
+      "id": "c7h6-mcq-14",
+      "question": "<div style='text-align: justify;'>Nizamuddin Auliya was a:</div>",
+      "options": [
+        "A):   Rajput king",
+        "B):   Sufi saint",
+        "C):   Mughal governor",
+        "D):   Maratha sant"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Nizamuddin Auliya was a famous Sufi saint.</div>"
+    },
+    {
+      "id": "c7h6-mcq-15",
+      "question": "<div style='text-align: justify;'>Which of these was a sant of Maharashtra?</div>",
+      "options": [
+        "A):   Kabir",
+        "B):   Shankara",
+        "C):   Basavanna",
+        "D):   Tukaram"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Jnaneshwar, Namdev and Tukaram were sants of Maharashtra.</div>"
+    },
+    {
+      "id": "c7h6-mcq-16",
+      "question": "<div style='text-align: justify;'>Kabir expressed his ideas through:</div>",
+      "options": [
+        "A):   Prashastis",
+        "B):   Buranjis",
+        "C):   Sakhis and pads",
+        "D):   Tawarikh"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Kabir expressed his ideas through sakhis and pads in simple language.</div>"
+    },
+    {
+      "id": "c7h6-mcq-17",
+      "question": "<div style='text-align: justify;'>Baba Guru Nanak's teaching 'Kirt-karna' means:</div>",
+      "options": [
+        "A):   Sharing with others",
+        "B):   Fasting",
+        "C):   Honest work",
+        "D):   Going on pilgrimage"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Kirt-karna means honest work; Vand-chakna means sharing with others.</div>"
+    },
+    {
+      "id": "c7h6-mcq-18",
+      "question": "<div style='text-align: justify;'>Sufism is a mystical movement in:</div>",
+      "options": [
+        "A):   Buddhism",
+        "B):   Jainism",
+        "C):   Hinduism",
+        "D):   Islam"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Sufism is a mystical movement in Islam.</div>"
+    },
+    {
+      "id": "c7h6-mcq-19",
+      "question": "<div style='text-align: justify;'>Who was the last Mughal governor of Kashmir?</div>",
+      "options": [
+        "A):   Sa'adat Khan",
+        "B):   Asaf Jah",
+        "C):   Afrasiyab Khan",
+        "D):   Murshid Quli Khan"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Afrasiyab Khan was the last Mughal governor of Kashmir.</div>"
+    },
+    {
+      "id": "c7h6-mcq-20",
+      "question": "<div style='text-align: justify;'>Ramanuja was influenced by the:</div>",
+      "options": [
+        "A):   Nayanars",
+        "B):   Sufis",
+        "C):   Nathpanthis",
+        "D):   Alvars"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Ramanuja was influenced by the Alvars, the devotees of Vishnu.</div>"
     }
   ],
   "summary": [],

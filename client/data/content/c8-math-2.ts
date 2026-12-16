@@ -71,7 +71,7 @@ export const c8Math2: ChapterContent = {
       "D):   x³ − 1 = 0"
     ],
     "correctAnswer": "A",
-    "explanation": "2x + 5 = 11 has only one variable (x) and its power is 1. Option B has power 2, option C has two variables and option D has power 3."
+    "explanation": "2x + 5 = 11 has only one variable, x, and its highest power is 1."
   },
   {
     "id": "c8-m2-q3",
@@ -215,7 +215,7 @@ export const c8Math2: ChapterContent = {
       "D):   4(x + 15) = x"
     ],
     "correctAnswer": "A",
-    "explanation": "Ravi’s age after 15 years is x + 15. It is 4 times his present age, so x + 15 = 4x."
+    "explanation": "Ravi’s age after 15 years is x + 15, and this equals 4x, so x + 15 = 4x."
   },
   {
     "id": "c8-m2-q15",
@@ -227,7 +227,67 @@ export const c8Math2: ChapterContent = {
       "D):   4"
     ],
     "correctAnswer": "B",
-    "explanation": "8x + 4 = 3x − 3 + 7 = 3x + 4, so 8x − 3x = 4 − 4, 5x = 0 and x = 0."
+    "explanation": "3(x − 1) + 7 = 3x + 4, so 8x + 4 = 3x + 4, 5x = 0 and x = 0."
+  },
+  {
+    "id": "c8-m2-q16",
+    "question": "What is the solution of x + 9 = 4?",
+    "options": [
+      "A):   13",
+      "B):   5",
+      "C):   −13",
+      "D):   −5"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Transpose 9: x = 4 − 9 = −5."
+  },
+  {
+    "id": "c8-m2-q17",
+    "question": "The sum of two numbers is 74 and one is 10 more than the other. The smaller number is:",
+    "options": [
+      "A):   32",
+      "B):   42",
+      "C):   37",
+      "D):   34"
+    ],
+    "correctAnswer": "A",
+    "explanation": "x + (x + 10) = 74 gives 2x = 64, so x = 32."
+  },
+  {
+    "id": "c8-m2-q18",
+    "question": "If 3x/2 = 9, then the value of x is:",
+    "options": [
+      "A):   27/2",
+      "B):   3",
+      "C):   18",
+      "D):   6"
+    ],
+    "correctAnswer": "D",
+    "explanation": "3x = 9 × 2 = 18, so x = 18 ÷ 3 = 6."
+  },
+  {
+    "id": "c8-m2-q19",
+    "question": "What is the solution of 4z + 3 = 6 + 2z?",
+    "options": [
+      "A):   3",
+      "B):   2/3",
+      "C):   3/2",
+      "D):   −3/2"
+    ],
+    "correctAnswer": "C",
+    "explanation": "4z − 2z = 6 − 3, so 2z = 3 and z = 3/2."
+  },
+  {
+    "id": "c8-m2-q20",
+    "question": "The ages of Rahul and Haroon are 5x and 7x years. If the sum of their ages is 48 years, x is:",
+    "options": [
+      "A):   2",
+      "B):   3",
+      "C):   6",
+      "D):   4"
+    ],
+    "correctAnswer": "D",
+    "explanation": "5x + 7x = 12x = 48, so x = 48 ÷ 12 = 4."
   }
 ],
   summary: [

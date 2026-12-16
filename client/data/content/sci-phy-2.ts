@@ -429,11 +429,11 @@ export const sciPhy2: ChapterContent = {
       "question": "The image formed on the retina of the human eye is:",
       "options": [
         "A):   Virtual and erect",
-        "B):   Real and inverted",
+        "B):   Virtual and inverted",
         "C):   Real and erect",
-        "D):   Virtual and inverted"
+        "D):   Real and inverted"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "The eye lens is a convex lens that forms a real, inverted image on the retina."
     },
     {
@@ -476,12 +476,12 @@ export const sciPhy2: ChapterContent = {
       "id": "sp2-mcq-6",
       "question": "The size of the pupil is controlled by the:",
       "options": [
-        "A):   Cornea",
-        "B):   Iris",
+        "A):   Iris",
+        "B):   Cornea",
         "C):   Retina",
         "D):   Optic nerve"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "The iris adjusts the pupil to regulate the light entering the eye."
     },
     {
@@ -506,30 +506,30 @@ export const sciPhy2: ChapterContent = {
         "D):   Neither"
       ],
       "correctAnswer": "B",
-      "explanation": "In myopia the image of a distant object forms in front of the retina, so distant objects look blurred."
+      "explanation": "In myopia, distant objects focus in front of the retina, so only near objects are clear."
     },
     {
       "id": "sp2-mcq-9",
       "question": "Myopia is corrected by using a:",
       "options": [
         "A):   Convex lens",
-        "B):   Concave lens",
+        "B):   Cylindrical lens",
         "C):   Bifocal lens",
-        "D):   Cylindrical lens"
+        "D):   Concave lens"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "A concave lens diverges the rays so the image moves back onto the retina."
     },
     {
       "id": "sp2-mcq-10",
       "question": "Hypermetropia is corrected by using a:",
       "options": [
-        "A):   Concave lens",
-        "B):   Convex lens",
+        "A):   Convex lens",
+        "B):   Concave lens",
         "C):   Plane glass",
         "D):   Prism"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "A convex lens adds converging power so near objects are focused on the retina."
     },
     {
@@ -554,30 +554,30 @@ export const sciPhy2: ChapterContent = {
         "D):   Surgery only"
       ],
       "correctAnswer": "C",
-      "explanation": "A bifocal lens has a concave upper part for far vision and a convex lower part for near vision."
+      "explanation": "A bifocal lens has a concave upper part for far vision and a convex lower part for near."
     },
     {
       "id": "sp2-mcq-13",
       "question": "The far point of a myopic person is 80 cm. The power of the corrective lens is:",
       "options": [
         "A):   +1.25 D",
-        "B):   −1.25 D",
+        "B):   +0.8 D",
         "C):   −0.8 D",
-        "D):   +0.8 D"
+        "D):   −1.25 D"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "f = −80 cm = −0.8 m, so P = 1/f = −1.25 D."
     },
     {
       "id": "sp2-mcq-14",
       "question": "A person needs a lens of power −5.5 D for distant vision. Its focal length is about:",
       "options": [
-        "A):   +18.2 cm",
-        "B):   −18.2 cm",
+        "A):   −18.2 cm",
+        "B):   +18.2 cm",
         "C):   −5.5 cm",
         "D):   +55 cm"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "f = 1/P = 1/(−5.5) ≈ −0.182 m = −18.2 cm."
     },
     {
@@ -614,19 +614,19 @@ export const sciPhy2: ChapterContent = {
         "D):   Violet"
       ],
       "correctAnswer": "D",
-      "explanation": "Violet has the shortest wavelength and the highest refractive index in glass, so it bends the most."
+      "explanation": "Violet has the shortest wavelength and highest refractive index, so it bends the most."
     },
     {
       "id": "sp2-mcq-18",
       "question": "For a prism, the angle of deviation D is given by:",
       "options": [
         "A):   D = i + e + A",
-        "B):   D = i + e − A",
-        "C):   D = i − e + A",
+        "B):   D = i − e + A",
+        "C):   D = i + e − A",
         "D):   D = A − i − e"
       ],
-      "correctAnswer": "B",
-      "explanation": "The deviation equals the sum of the angles of incidence and emergence minus the angle of the prism."
+      "correctAnswer": "C",
+      "explanation": "Deviation = angle of incidence + angle of emergence − prism angle: D = i + e − A."
     },
     {
       "id": "sp2-mcq-19",
@@ -638,7 +638,7 @@ export const sciPhy2: ChapterContent = {
         "D):   Diffraction"
       ],
       "correctAnswer": "B",
-      "explanation": "Raindrops refract and disperse sunlight, reflect it internally and refract it again as it leaves."
+      "explanation": "Raindrops refract and disperse sunlight, reflect it inside and refract it out again."
     },
     {
       "id": "sp2-mcq-20",
@@ -662,7 +662,7 @@ export const sciPhy2: ChapterContent = {
         "D):   Dispersion of light"
       ],
       "correctAnswer": "B",
-      "explanation": "Starlight is refracted by air layers of changing density, so the star's apparent position and brightness flicker."
+      "explanation": "Air layers of changing density refract starlight, so its position and brightness flicker."
     },
     {
       "id": "sp2-mcq-22",
@@ -686,7 +686,7 @@ export const sciPhy2: ChapterContent = {
         "D):   Reflection"
       ],
       "correctAnswer": "B",
-      "explanation": "Atmospheric refraction bends sunlight so the Sun appears above the horizon before it actually rises."
+      "explanation": "Atmospheric refraction bends sunlight, so the Sun appears above the horizon early."
     },
     {
       "id": "sp2-mcq-24",
@@ -698,7 +698,7 @@ export const sciPhy2: ChapterContent = {
         "D):   Blue light is absorbed"
       ],
       "correctAnswer": "B",
-      "explanation": "Very fine particles scatter shorter wavelengths (blue) much more than longer wavelengths (red)."
+      "explanation": "Air molecules scatter shorter wavelengths (blue) much more than longer ones (red)."
     },
     {
       "id": "sp2-mcq-25",

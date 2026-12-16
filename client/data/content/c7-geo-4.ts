@@ -144,6 +144,126 @@ export const c7Geo4: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>Humidity represents the amount of water vapour present in the atmosphere.</div>"
+    },
+    {
+      "id": "cg4-mcq-11",
+      "question": "<div style='text-align: justify;'>What percentage of the atmosphere is oxygen?</div>",
+      "options": [
+        "A):   21%",
+        "B):   78%",
+        "C):   0.03%",
+        "D):   0.93%"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Oxygen makes up 21% of the atmosphere.</div>"
+    },
+    {
+      "id": "cg4-mcq-12",
+      "question": "<div style='text-align: justify;'>The protective ozone layer is found in the:</div>",
+      "options": [
+        "A):   Troposphere",
+        "B):   Mesosphere",
+        "C):   Exosphere",
+        "D):   Stratosphere"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The ozone layer lies in the stratosphere.</div>"
+    },
+    {
+      "id": "cg4-mcq-13",
+      "question": "<div style='text-align: justify;'>Which gas traps the heat radiated from the Earth and causes the greenhouse effect?</div>",
+      "options": [
+        "A):   Nitrogen",
+        "B):   Oxygen",
+        "C):   Helium",
+        "D):   Carbon dioxide"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Carbon dioxide traps the Earth's heat, causing the greenhouse effect.</div>"
+    },
+    {
+      "id": "cg4-mcq-14",
+      "question": "<div style='text-align: justify;'>The ionosphere, which helps in radio transmission, is a part of the:</div>",
+      "options": [
+        "A):   Thermosphere",
+        "B):   Troposphere",
+        "C):   Stratosphere",
+        "D):   Mesosphere"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The ionosphere is a part of the thermosphere.</div>"
+    },
+    {
+      "id": "cg4-mcq-15",
+      "question": "<div style='text-align: justify;'>The uppermost layer of the atmosphere is the:</div>",
+      "options": [
+        "A):   Mesosphere",
+        "B):   Exosphere",
+        "C):   Stratosphere",
+        "D):   Troposphere"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The exosphere is the top layer, with very thin air.</div>"
+    },
+    {
+      "id": "cg4-mcq-16",
+      "question": "<div style='text-align: justify;'>The pressure exerted by the weight of air on the Earth's surface is:</div>",
+      "options": [
+        "A):   Humidity",
+        "B):   Wind",
+        "C):   Weather",
+        "D):   Air pressure"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The weight of air pressing on the Earth's surface is air pressure.</div>"
+    },
+    {
+      "id": "cg4-mcq-17",
+      "question": "<div style='text-align: justify;'>As we go up in the atmosphere, the air pressure:</div>",
+      "options": [
+        "A):   Decreases",
+        "B):   Increases",
+        "C):   Remains the same",
+        "D):   Doubles"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Air gets thinner higher up, so air pressure decreases.</div>"
+    },
+    {
+      "id": "cg4-mcq-18",
+      "question": "<div style='text-align: justify;'>The monsoon is an example of a:</div>",
+      "options": [
+        "A):   Seasonal wind",
+        "B):   Permanent wind",
+        "C):   Local wind",
+        "D):   Cyclone"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The monsoon changes direction with the season, so it is a seasonal wind.</div>"
+    },
+    {
+      "id": "cg4-mcq-19",
+      "question": "<div style='text-align: justify;'>Which of these is NOT a type of rainfall?</div>",
+      "options": [
+        "A):   Convective",
+        "B):   Orographic",
+        "C):   Cyclonic",
+        "D):   Tidal"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The three types of rainfall are convective, orographic and cyclonic.</div>"
+    },
+    {
+      "id": "cg4-mcq-20",
+      "question": "<div style='text-align: justify;'>Insolation is the highest at the:</div>",
+      "options": [
+        "A):   North Pole",
+        "B):   South Pole",
+        "C):   Arctic Circle",
+        "D):   Equator"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Sun rays fall vertically at the equator, so insolation is highest there.</div>"
     }
   ],
   "summary": []

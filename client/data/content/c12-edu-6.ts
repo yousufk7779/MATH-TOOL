@@ -18,7 +18,7 @@ export const c12Edu6Mcqs = [
       "D):   B. F. Skinner"
     ],
     "correctAnswer": "b",
-    "explanation": "Dr. Samuel A. Kirk is widely acclaimed as the father of special education and coined the term 'Learning Disability' in 1963."
+    "explanation": "Samuel A. Kirk, father of special education, coined 'Learning Disability' in 1963."
   },
   {
     "id": "c12-edu-6-mcq-2",
@@ -30,7 +30,7 @@ export const c12Edu6Mcqs = [
       "D):   IQ 70"
     ],
     "correctAnswer": "a",
-    "explanation": "In Terman's classic classification, children with an IQ of 140 and above are classified as Gifted / Genius."
+    "explanation": "On Terman's scale, an IQ of 140 and above is classed as Gifted / Genius."
   },
   {
     "id": "c12-edu-6-mcq-3",
@@ -42,7 +42,7 @@ export const c12Edu6Mcqs = [
       "D):   Hearing impaired child"
     ],
     "correctAnswer": "c",
-    "explanation": "Positive deviations represent children who deviate above the statistical norm in intelligence, talent, or creativity."
+    "explanation": "Gifted children lie above the norm on the curve: a positive deviation."
   },
   {
     "id": "c12-edu-6-mcq-4",
@@ -54,7 +54,7 @@ export const c12Edu6Mcqs = [
       "D):   Dyslexia"
     ],
     "correctAnswer": "d",
-    "explanation": "Dyslexia is a neurodevelopmental reading disability affecting phonological decoding and fluent word recognition."
+    "explanation": "Dyslexia is a learning disability in reading, decoding and word recognition."
   },
   {
     "id": "c12-edu-6-mcq-5",
@@ -66,7 +66,7 @@ export const c12Edu6Mcqs = [
       "D):   Aphasia"
     ],
     "correctAnswer": "b",
-    "explanation": "Dyscalculia is a specific mathematical learning disability affecting number comprehension and arithmetic calculation."
+    "explanation": "Dyscalculia is a learning disability in understanding numbers and arithmetic."
   },
   {
     "id": "c12-edu-6-mcq-6",
@@ -78,7 +78,7 @@ export const c12Edu6Mcqs = [
       "D):   International Educational Policy"
     ],
     "correctAnswer": "a",
-    "explanation": "IEP stands for Individualised Education Plan, a tailored written plan for a student with special needs (a legal requirement in some countries and promoted in India under the RPWD Act and Samagra Shiksha)."
+    "explanation": "IEP is an Individualised Education Plan: a written plan tailored to a special-needs child."
   },
   {
     "id": "c12-edu-6-mcq-7",
@@ -102,7 +102,7 @@ export const c12Edu6Mcqs = [
       "D):   28 categories"
     ],
     "correctAnswer": "c",
-    "explanation": "The RPWD Act 2016 significantly expanded the recognized categories of disability from 7 to 21 conditions."
+    "explanation": "The RPWD Act 2016 raised the recognised disabilities from 7 to 21."
   },
   {
     "id": "c12-edu-6-mcq-9",
@@ -114,7 +114,7 @@ export const c12Edu6Mcqs = [
       "D):   10 years"
     ],
     "correctAnswer": "b",
-    "explanation": "Unlike the general RTE Act (up to 14 years), the RPWD Act 2016 extends free education for children with benchmark disabilities up to 18 years."
+    "explanation": "RTE covers up to 14, but the RPWD Act gives free education up to 18 years."
   },
   {
     "id": "c12-edu-6-mcq-10",
@@ -126,7 +126,7 @@ export const c12Edu6Mcqs = [
       "D):   New York, USA"
     ],
     "correctAnswer": "a",
-    "explanation": "The UNESCO World Conference on Special Needs Education was held in Salamanca, Spain in 1994, issuing the historic Salamanca Statement."
+    "explanation": "The 1994 UNESCO conference in Salamanca, Spain issued the Salamanca Statement."
   },
   {
     "id": "c12-edu-6-mcq-11",
@@ -138,7 +138,7 @@ export const c12Edu6Mcqs = [
       "D):   Giftedness"
     ],
     "correctAnswer": "c",
-    "explanation": "Letter reversals, phonetic confusion and word inversions in a child of normal intelligence are typical signs of dyslexia."
+    "explanation": "Letter reversals in a child of normal intelligence are typical signs of dyslexia."
   },
   {
     "id": "c12-edu-6-mcq-12",
@@ -150,7 +150,7 @@ export const c12Edu6Mcqs = [
       "D):   Because enrichment keeps gifted children with their chronological age peers, preventing social and emotional maladjustment"
     ],
     "correctAnswer": "d",
-    "explanation": "Acceleration can cause severe socio-emotional friction when a young child is placed with older peers; enrichment nurtures intellect safely within age cohort."
+    "explanation": "Enrichment keeps gifted children with age-mates, avoiding social-emotional strain."
   },
   {
     "id": "c12-edu-6-mcq-13",
@@ -162,7 +162,7 @@ export const c12Edu6Mcqs = [
       "D):   Total inability to speak"
     ],
     "correctAnswer": "a",
-    "explanation": "A child with LD possesses normal or superior IQ, but displays an unexpected, acute discrepancy in specific academic processing areas."
+    "explanation": "An LD child has normal or higher IQ but marks far below that in specific areas."
   },
   {
     "id": "c12-edu-6-mcq-14",
@@ -174,7 +174,7 @@ export const c12Edu6Mcqs = [
       "D):   Integrated education requires no exams"
     ],
     "correctAnswer": "b",
-    "explanation": "Integration demands that the child fit into an unmodified system; Inclusion transforms the school, curriculum, and pedagogy to accommodate every unique child."
+    "explanation": "Integration makes the child fit the school; inclusion makes the school fit the child."
   },
   {
     "id": "c12-edu-6-mcq-15",
@@ -186,7 +186,7 @@ export const c12Edu6Mcqs = [
       "D):   Dysgraphia"
     ],
     "correctAnswer": "d",
-    "explanation": "Dysgraphia is a specific learning disability affecting fine motor mechanics and spatial layout of written expression."
+    "explanation": "Dysgraphia is a learning disability in handwriting and written expression."
   },
   {
     "id": "c12-edu-6-mcq-16",
@@ -198,7 +198,7 @@ export const c12Edu6Mcqs = [
       "D):   Speed, Height, and Strength"
     ],
     "correctAnswer": "c",
-    "explanation": "Renzulli's model defines giftedness as the interaction of above-average ability, high creativity, and high task commitment."
+    "explanation": "Renzulli: above-average ability, high creativity and high task commitment."
   },
   {
     "id": "c12-edu-6-mcq-17",
@@ -210,19 +210,19 @@ export const c12Edu6Mcqs = [
       "D):   10%"
     ],
     "correctAnswer": "b",
-    "explanation": "The RPWD Act 2016 increased higher education reservation from 3% to 5% for individuals with benchmark disabilities."
+    "explanation": "The RPWD Act 2016 raised higher education reservation from 3% to 5%."
   },
   {
     "id": "c12-edu-6-mcq-18",
     "question": "Which of the following is a typical accommodation in an Individualised Education Plan (IEP) for a dyslexic student during board examinations?",
     "options": [
-      "A):   Giving zero marks for spelling errors and providing extra compensatory examination time",
+      "A):   Not penalising spelling errors and providing extra compensatory examination time",
       "B):   Expelling the student from the examination center",
       "C):   Doubling the syllabus for the student",
       "D):   Forbidding the use of oral questions"
     ],
     "correctAnswer": "a",
-    "explanation": "Boards such as CBSE allow compensatory time (about 20 minutes per hour), ignore spelling errors in non-language subjects and permit scribes or readers."
+    "explanation": "Boards like CBSE give extra time and do not penalise spelling errors for dyslexia."
   },
   {
     "id": "c12-edu-6-mcq-19",
@@ -234,7 +234,7 @@ export const c12Edu6Mcqs = [
       "D):   Dyscalculia"
     ],
     "correctAnswer": "d",
-    "explanation": "Severe, isolated inability to process arithmetic symbols and mathematical borrowing despite normal verbal reasoning indicates Dyscalculia."
+    "explanation": "Trouble only with arithmetic symbols, despite good verbal skill, suggests dyscalculia."
   },
   {
     "id": "c12-edu-6-mcq-20",
@@ -246,7 +246,7 @@ export const c12Edu6Mcqs = [
       "D):   To convert schools into hospitals"
     ],
     "correctAnswer": "c",
-    "explanation": "The LRE principle means children with disabilities are educated alongside their non-disabled peers as far as possible, rather than being segregated unnecessarily."
+    "explanation": "LRE means teaching special-needs children alongside other peers as far as possible."
   },
   {
     "id": "c12-edu-6-mcq-21",
@@ -258,7 +258,7 @@ export const c12Edu6Mcqs = [
       "D):   Teach strictly from one textbook without variation"
     ],
     "correctAnswer": "b",
-    "explanation": "Universal Design for Learning (UDL) provides multiple means of representation, expression, and engagement to accommodate all diverse learners simultaneously."
+    "explanation": "UDL offers many ways to present, express and engage, suiting all learners at once."
   },
   {
     "id": "c12-edu-6-mcq-22",
@@ -270,7 +270,7 @@ export const c12Edu6Mcqs = [
       "D):   Specific Learning Disabilities and Autism Spectrum Disorder"
     ],
     "correctAnswer": "d",
-    "explanation": "The RPWD Act 2016 officially recognized Specific Learning Disabilities (SLD) and Autism Spectrum Disorder (ASD) for statutory protection for the first time."
+    "explanation": "The RPWD Act 2016 first recognised Specific Learning Disabilities and autism."
   },
   {
     "id": "c12-edu-6-mcq-23",
@@ -282,7 +282,7 @@ export const c12Edu6Mcqs = [
       "D):   Permitted if the student pays double tuition fee"
     ],
     "correctAnswer": "a",
-    "explanation": "Denying admission on grounds of disability violates the RPWD Act 2016, which requires government and aided schools to admit children with disabilities without discrimination and to make buildings accessible."
+    "explanation": "The RPWD Act bars refusing admission for disability and requires accessible schools."
   },
   {
     "id": "c12-edu-6-mcq-24",
@@ -294,7 +294,7 @@ export const c12Edu6Mcqs = [
       "D):   To take tests on behalf of special-needs students"
     ],
     "correctAnswer": "c",
-    "explanation": "Peer tutoring and peer buddy systems build collaborative academic support and nurture compassionate social attitudes."
+    "explanation": "Peers act as buddies and learning partners, building empathy and inclusion."
   },
   {
     "id": "c12-edu-6-mcq-25",
@@ -306,6 +306,6 @@ export const c12Edu6Mcqs = [
       "D):   To delay the implementation of special education"
     ],
     "correctAnswer": "b",
-    "explanation": "An effective IEP integrates insights from educators, psychologists, therapists, and parents to address all cognitive, sensory, and emotional dimensions."
+    "explanation": "No single expert covers all of a child's medical, psychological and learning needs."
   }
 ];

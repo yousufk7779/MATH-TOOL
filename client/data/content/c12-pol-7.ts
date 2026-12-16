@@ -30,7 +30,7 @@ export const c12Pol7Mcqs = [
       "D):   Silent Spring"
     ],
     "correctAnswer": "B",
-    "explanation": "'Our Common Future', authored by the Brundtland Commission in 1987, defined Sustainable Development as meeting present needs without compromising future generations."
+    "explanation": "The Brundtland Report 'Our Common Future' (1987) defined sustainable development."
   },
   {
     "id": "c12-pol-7-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol7Mcqs = [
       "D):   Outer space"
     ],
     "correctAnswer": "C",
-    "explanation": "Domestic agricultural river canals fall under sovereign national jurisdiction, whereas the Global Commons include the atmosphere, Antarctica, ocean floor, and outer space."
+    "explanation": "Canals in a country are under national control, so they are not global commons."
   },
   {
     "id": "c12-pol-7-mcq-4",
@@ -54,7 +54,7 @@ export const c12Pol7Mcqs = [
       "D):   1987"
     ],
     "correctAnswer": "D",
-    "explanation": "The Montreal Protocol was adopted in 1987 to phase out chlorofluorocarbons (CFCs) that destroy the stratospheric ozone layer."
+    "explanation": "The Montreal Protocol (1987) phases out CFCs that destroy the ozone layer."
   },
   {
     "id": "c12-pol-7-mcq-5",
@@ -66,7 +66,7 @@ export const c12Pol7Mcqs = [
       "D):   Medical oxygen"
     ],
     "correctAnswer": "A",
-    "explanation": "The Kyoto Protocol mandated legally binding emission cuts for greenhouse gases (including CO2, methane, and nitrous oxide) on industrialized countries."
+    "explanation": "The Kyoto Protocol set binding cuts in greenhouse gases for industrialised countries."
   },
   {
     "id": "c12-pol-7-mcq-6",
@@ -90,7 +90,7 @@ export const c12Pol7Mcqs = [
       "D):   Nairobi, Kenya"
     ],
     "correctAnswer": "C",
-    "explanation": "The International Solar Alliance (ISA), launched by India and France in 2015, is headquartered in Gurugram, Haryana, India."
+    "explanation": "The International Solar Alliance, launched by India and France, is based in Gurugram."
   },
   {
     "id": "c12-pol-7-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol7Mcqs = [
       "D):   Around 64%"
     ],
     "correctAnswer": "D",
-    "explanation": "Nearly two-thirds (about 64%) of the world's known conventional oil reserves are usually cited as lying in the Persian Gulf region."
+    "explanation": "About 64% of the world's known oil reserves lie in the Persian Gulf region."
   },
   {
     "id": "c12-pol-7-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol7Mcqs = [
       "D):   All environmental treaties must be drafted exclusively in English"
     ],
     "correctAnswer": "A",
-    "explanation": "CBDR establishes that all states share common ecological responsibility, but developed countries must lead cuts because of their historic role in creating pollution."
+    "explanation": "Under CBDR, all share the duty, but developed nations must do more as they polluted more."
   },
   {
     "id": "c12-pol-7-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol7Mcqs = [
       "D):   Because India produces no agricultural carbon emissions"
     ],
     "correctAnswer": "B",
-    "explanation": "India's per capita CO2 emissions (about 2 tonnes a year) are less than half the world average and a fraction of the USA's (about 14-15 tonnes), so India argues that per capita equity is the fair measure."
+    "explanation": "India's per capita emissions are less than half the world average, far below the West."
   },
   {
     "id": "c12-pol-7-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol7Mcqs = [
       "D):   The Paris Agreement (2015)"
     ],
     "correctAnswer": "C",
-    "explanation": "The 1959 Antarctic Treaty demilitarised Antarctica and reserved it for peaceful scientific research; mineral exploitation was later banned by the 1991 Madrid Environmental Protocol."
+    "explanation": "The 1959 Antarctic Treaty kept Antarctica free of military use and open to science."
   },
   {
     "id": "c12-pol-7-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol7Mcqs = [
       "D):   2008"
     ],
     "correctAnswer": "D",
-    "explanation": "The Government of India launched the National Action Plan on Climate Change (NAPCC) in 2008."
+    "explanation": "India launched its National Action Plan on Climate Change (NAPCC) in 2008."
   },
   {
     "id": "c12-pol-7-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol7Mcqs = [
       "D):   Ghana and Senegal"
     ],
     "correctAnswer": "A",
-    "explanation": "Ethiopia's mega-dam on the Blue Nile has created major geopolitical tensions with downstream Sudan and Egypt, who depend on the Nile for their water supply."
+    "explanation": "Ethiopia's dam on the Blue Nile worries downstream Egypt and Sudan about water."
   },
   {
     "id": "c12-pol-7-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol7Mcqs = [
       "D):   Mines and Minerals Act"
     ],
     "correctAnswer": "B",
-    "explanation": "The Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006 (FRA) recognises the rights of forest-dwelling tribes and other traditional forest dwellers over ancestral forest land and minor forest produce."
+    "explanation": "The Forest Rights Act, 2006 recognises forest dwellers' rights to land and produce."
   },
   {
     "id": "c12-pol-7-mcq-15",
@@ -186,7 +186,7 @@ export const c12Pol7Mcqs = [
       "D):   2050"
     ],
     "correctAnswer": "C",
-    "explanation": "Under the Panchamrit commitments announced at COP26 Glasgow in 2021, India pledged to achieve Net Zero carbon emissions by the year 2070."
+    "explanation": "At COP26 Glasgow in 2021, India pledged Net Zero emissions by 2070."
   },
   {
     "id": "c12-pol-7-mcq-16",
@@ -198,7 +198,7 @@ export const c12Pol7Mcqs = [
       "D):   Both A and R are true, and R is the correct explanation of A"
     ],
     "correctAnswer": "D",
-    "explanation": "Both statements are correct. CBDR was formulated precisely because the historical responsibility for carbon accumulation rests predominantly with developed Western nations."
+    "explanation": "Both true; CBDR came because developed nations caused most past emissions."
   },
   {
     "id": "c12-pol-7-mcq-17",
@@ -210,7 +210,7 @@ export const c12Pol7Mcqs = [
       "D):   Neither 1 nor 2"
     ],
     "correctAnswer": "A",
-    "explanation": "Statement 1 is correct. Statement 2 is false because the Montreal Protocol was enacted to protect the stratospheric ozone layer by phasing out CFCs."
+    "explanation": "1 is correct; 2 is false, as the Montreal Protocol protects the ozone layer."
   },
   {
     "id": "c12-pol-7-mcq-18",
@@ -222,7 +222,7 @@ export const c12Pol7Mcqs = [
       "D):   Because it dissolved the World Bank"
     ],
     "correctAnswer": "B",
-    "explanation": "US critics opposed the Kyoto Protocol because it exempted developing economies like India and China, even though CBDR justified this differentiation on historical grounds."
+    "explanation": "US critics disliked Kyoto because it exempted developing nations like India and China."
   },
   {
     "id": "c12-pol-7-mcq-19",
@@ -234,7 +234,7 @@ export const c12Pol7Mcqs = [
       "D):   It eliminates all national borders across South America"
     ],
     "correctAnswer": "C",
-    "explanation": "UNDRIP is a milestone human rights instrument recognizing the collective rights of indigenous peoples to self-determination, ancestral territories, and prior consent."
+    "explanation": "UNDRIP (2007) recognises indigenous rights to self-rule, land and prior consent."
   },
   {
     "id": "c12-pol-7-mcq-20",
@@ -246,6 +246,6 @@ export const c12Pol7Mcqs = [
       "D):   National Mission on Deep Sea Coal Mining"
     ],
     "correctAnswer": "D",
-    "explanation": "Deep sea coal mining is completely contrary to climate action; the NAPCC focuses on clean solar power, energy efficiency, sustainable habitats, water, and green afforestation."
+    "explanation": "Deep sea coal mining is not a NAPCC mission; NAPCC promotes clean, green growth."
   }
 ];

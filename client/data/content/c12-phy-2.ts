@@ -15,7 +15,7 @@ export const c12Phy2Mcqs = [
       "D):   Drift Velocity"
     ],
     "correctAnswer": "a",
-    "explanation": "Electric current has direction but obeys scalar algebraic addition laws rather than vector addition rules; hence it is a scalar physical quantity."
+    "explanation": "Current has direction but adds algebraically, not by vector law, so it is a scalar."
   },
   {
     "id": "c12-phy-2-mcq-2",
@@ -27,7 +27,7 @@ export const c12Phy2Mcqs = [
       "D):   10² m s⁻¹"
     ],
     "correctAnswer": "b",
-    "explanation": "Electron drift velocity under typical laboratory electric fields is very small, of the order of 10⁻⁴ m s⁻¹ (a few tenths of a millimeter per second)."
+    "explanation": "Drift velocity is very small, of the order of 10⁻⁴ m s⁻¹."
   },
   {
     "id": "c12-phy-2-mcq-3",
@@ -51,7 +51,7 @@ export const c12Phy2Mcqs = [
       "D):   Electric current"
     ],
     "correctAnswer": "d",
-    "explanation": "By conservation of charge, steady current I entering any cross-section equals current leaving. Drift velocity, current density, and electric field vary inversely with area A."
+    "explanation": "By charge conservation the same current I crosses every section; v(d), j and E vary."
   },
   {
     "id": "c12-phy-2-mcq-5",
@@ -63,7 +63,7 @@ export const c12Phy2Mcqs = [
       "D):   Become four times"
     ],
     "correctAnswer": "a",
-    "explanation": "v(d) = (e V τ)/(m L). Since v(d) is directly proportional to voltage V, doubling V doubles the drift velocity."
+    "explanation": "v(d) = eVτ/(mL) ∝ V, so doubling V doubles the drift velocity."
   },
   {
     "id": "c12-phy-2-mcq-6",
@@ -87,7 +87,7 @@ export const c12Phy2Mcqs = [
       "D):   Nichrome"
     ],
     "correctAnswer": "c",
-    "explanation": "Silicon is a semiconductor. Its covalent bonds break with rising temperature, massively increasing charge carrier density n and decreasing resistivity (α is negative)."
+    "explanation": "Silicon is a semiconductor: heating frees more carriers, so resistivity falls (α < 0)."
   },
   {
     "id": "c12-phy-2-mcq-8",
@@ -99,7 +99,7 @@ export const c12Phy2Mcqs = [
       "D):   High resistivity and nearly negligible temperature coefficient"
     ],
     "correctAnswer": "d",
-    "explanation": "Manganin has a high specific resistance and an extremely low temperature coefficient of resistance (α ≈ 10⁻⁵ K⁻¹), ensuring resistance remains stable during heating."
+    "explanation": "Manganin has high resistivity and very small α, so its resistance stays steady when hot."
   },
   {
     "id": "c12-phy-2-mcq-9",
@@ -111,7 +111,7 @@ export const c12Phy2Mcqs = [
       "D):   Angular Momentum"
     ],
     "correctAnswer": "a",
-    "explanation": "Since charge cannot accumulate or be created at any junction in steady state, entering charge equals leaving charge (Conservation of Charge)."
+    "explanation": "Charge cannot pile up at a junction, so charge in = charge out (charge conservation)."
   },
   {
     "id": "c12-phy-2-mcq-10",
@@ -123,7 +123,7 @@ export const c12Phy2Mcqs = [
       "D):   Magnetic Flux"
     ],
     "correctAnswer": "b",
-    "explanation": "The electrostatic field is conservative. The net work done in taking a unit test charge around any closed loop is zero, demonstrating Conservation of Energy."
+    "explanation": "Net work in taking a charge round a closed loop is zero: conservation of energy."
   },
   {
     "id": "c12-phy-2-mcq-11",
@@ -135,7 +135,7 @@ export const c12Phy2Mcqs = [
       "D):   V = I² r"
     ],
     "correctAnswer": "b",
-    "explanation": "During discharging, internal potential drop across the electrolyte is I r, so terminal voltage available to external load is V = ε − I r."
+    "explanation": "While discharging, Ir is lost inside the cell, so V = ε − Ir."
   },
   {
     "id": "c12-phy-2-mcq-12",
@@ -159,7 +159,7 @@ export const c12Phy2Mcqs = [
       "D):   The battery EMF is zero"
     ],
     "correctAnswer": "a",
-    "explanation": "A Wheatstone bridge gives maximum deflection per fractional change in unknown resistance when all four arm resistances P, Q, R, S are approximately equal."
+    "explanation": "The bridge is most sensitive when P, Q, R and S are all of about the same size."
   },
   {
     "id": "c12-phy-2-mcq-14",
@@ -171,7 +171,7 @@ export const c12Phy2Mcqs = [
       "D):   Changes from P/Q = R/S to P/S = R/Q"
     ],
     "correctAnswer": "b",
-    "explanation": "The galvanometer and battery arms are conjugate arms of the bridge network. Interchanging them leaves the balanced condition P/Q = R/S unaffected."
+    "explanation": "Battery and galvanometer arms are conjugate, so swapping them keeps P/Q = R/S."
   },
   {
     "id": "c12-phy-2-mcq-15",
@@ -183,7 +183,7 @@ export const c12Phy2Mcqs = [
       "D):   Neither bulb will glow"
     ],
     "correctAnswer": "c",
-    "explanation": "Bulb resistance R = V² / P, so 40 W bulb has higher resistance. In series, same current flows through both, and power dissipated P = I² R ∝ R. Hence 40 W bulb glows brighter."
+    "explanation": "R = V²/P, so the 40 W bulb has more R; in series P = I²R, so it glows brighter."
   },
   {
     "id": "c12-phy-2-mcq-16",
@@ -195,7 +195,7 @@ export const c12Phy2Mcqs = [
       "D):   4 R"
     ],
     "correctAnswer": "d",
-    "explanation": "Volume V = A L remains constant. When L' = 2 L, area A' = A/2. New resistance R' = ρ (2 L)/(A/2) = 4 (ρ L/A) = 4 R."
+    "explanation": "Volume fixed: L′ = 2L, A′ = A/2, so R′ = ρ(2L)/(A/2) = 4R."
   },
   {
     "id": "c12-phy-2-mcq-17",
@@ -207,7 +207,7 @@ export const c12Phy2Mcqs = [
       "D):   128 Ω"
     ],
     "correctAnswer": "b",
-    "explanation": "Area A ∝ r². When r' = r/2, A' = A/4. For constant volume, length becomes L' = 4 L. R' = ρ (4 L)/(A/4) = 16 R = 16 × 16 = 256 Ω."
+    "explanation": "r′ = r/2 gives A′ = A/4 and L′ = 4L, so R′ = 16R = 16 × 16 = 256 Ω."
   },
   {
     "id": "c12-phy-2-mcq-18",
@@ -219,7 +219,7 @@ export const c12Phy2Mcqs = [
       "D):   0.25 Ω"
     ],
     "correctAnswer": "a",
-    "explanation": "Internal resistance r = R [(ε / V) − 1] = 4.0 [(2.0/1.6) − 1] = 4.0 [1.25 − 1] = 4.0 × 0.25 = 1.0 Ω."
+    "explanation": "r = R(ε/V − 1) = 4.0 × (2.0/1.6 − 1) = 4.0 × 0.25 = 1.0 Ω."
   },
   {
     "id": "c12-phy-2-mcq-19",
@@ -231,7 +231,7 @@ export const c12Phy2Mcqs = [
       "D):   R = 2 r"
     ],
     "correctAnswer": "c",
-    "explanation": "By Maximum Power Transfer Theorem, power P = [ε² R] / (R + r)² reaches its peak value when dP/dR = 0 ⇒ R = r."
+    "explanation": "By maximum power transfer, P = ε²R/(R + r)² is greatest when R = r."
   },
   {
     "id": "c12-phy-2-mcq-20",
@@ -279,7 +279,7 @@ export const c12Phy2Mcqs = [
       "D):   V = I r - ε"
     ],
     "correctAnswer": "a",
-    "explanation": "During charging, external current enters the positive terminal of the cell against its EMF, so terminal voltage V = ε + I r (which is greater than ε)."
+    "explanation": "While charging, current is driven against the EMF, so V = ε + Ir."
   },
   {
     "id": "c12-phy-2-mcq-24",
@@ -291,7 +291,7 @@ export const c12Phy2Mcqs = [
       "D):   I = ε / [R + (r / n)]"
     ],
     "correctAnswer": "d",
-    "explanation": "For n identical cells in parallel, equivalent EMF is ε and equivalent internal resistance is r/n. Hence total circuit current I = ε / [R + (r/n)] = (n ε)/(n R + r)."
+    "explanation": "In parallel the EMF stays ε and internal resistance is r/n, so I = ε/[R + (r/n)]."
   },
   {
     "id": "c12-phy-2-mcq-25",
@@ -303,6 +303,6 @@ export const c12Phy2Mcqs = [
       "D):   Conductivity becomes infinite"
     ],
     "correctAnswer": "b",
-    "explanation": "In negative dynamic resistance regions (such as in Gunn diodes made of GaAs), an increase in voltage causes transferred electron effects that reduce current, giving negative slope dI/dV < 0."
+    "explanation": "In a negative resistance region current falls as voltage rises, so dI/dV < 0."
   }
 ];

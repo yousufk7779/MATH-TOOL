@@ -15,7 +15,7 @@ export const c12Bot1Mcqs = [
       "D):   Epidermis"
     ],
     "correctAnswer": "b",
-    "explanation": "The tapetum is the innermost multinucleated physiological layer of the anther wall that provides nutrition, secretes callase, and synthesizes sporopollenin precursors (Ubisch bodies)."
+    "explanation": "The tapetum is the innermost anther wall layer and nourishes the developing pollen."
   },
   {
     "id": "c12-bot-1-mcq-2",
@@ -27,7 +27,7 @@ export const c12Bot1Mcqs = [
       "D):   Lignin"
     ],
     "correctAnswer": "a",
-    "explanation": "Sporopollenin is the most resistant known biological polymer, impervious to high temperatures, concentrated acids, strong alkalis, and enzymatic degradation."
+    "explanation": "Exine is sporopollenin, which resists high heat, strong acids, alkalis and enzymes."
   },
   {
     "id": "c12-bot-1-mcq-3",
@@ -39,7 +39,7 @@ export const c12Bot1Mcqs = [
       "D):   4-celled stage"
     ],
     "correctAnswer": "c",
-    "explanation": "In >60% of flowering plants, pollen is shed at the 2-celled stage consisting of one large vegetative cell and one smaller generative cell."
+    "explanation": "In over 60% of angiosperms pollen is shed 2-celled: one vegetative, one generative cell."
   },
   {
     "id": "c12-bot-1-mcq-4",
@@ -51,7 +51,7 @@ export const c12Bot1Mcqs = [
       "D):   Filiform apparatus"
     ],
     "correctAnswer": "d",
-    "explanation": "The filiform apparatus consists of prominent finger-like projections of synergid walls that secrete chemotropic peptides (LUREs) to guide the pollen tube into the embryo sac."
+    "explanation": "The filiform apparatus is finger-like synergid thickening that guides the pollen tube."
   },
   {
     "id": "c12-bot-1-mcq-5",
@@ -63,7 +63,7 @@ export const c12Bot1Mcqs = [
       "D):   7-celled and 7-nucleate"
     ],
     "correctAnswer": "b",
-    "explanation": "The mature embryo sac contains 7 cells (3 egg apparatus cells + 3 antipodal cells + 1 large central cell) and 8 nuclei (3+3+2)."
+    "explanation": "Embryo sac: 3 egg apparatus + 3 antipodals + 1 central cell = 7 cells, with 8 nuclei."
   },
   {
     "id": "c12-bot-1-mcq-6",
@@ -75,7 +75,7 @@ export const c12Bot1Mcqs = [
       "D):   Herkogamous flowers"
     ],
     "correctAnswer": "a",
-    "explanation": "Cleistogamous flowers (e.g., in Viola, Oxalis, Commelina) remain permanently closed, guaranteeing autogamy even in the total absence of pollinators."
+    "explanation": "Cleistogamous flowers (e.g. Viola, Oxalis) never open, so only self-pollination occurs."
   },
   {
     "id": "c12-bot-1-mcq-7",
@@ -87,7 +87,7 @@ export const c12Bot1Mcqs = [
       "D):   Cleistogamy"
     ],
     "correctAnswer": "c",
-    "explanation": "Geitonogamy is ecologically cross-pollination (requires a pollinator) but genetically self-pollination because pollen originates from the same plant genotype."
+    "explanation": "Geitonogamy needs a pollinator but the pollen comes from the same plant."
   },
   {
     "id": "c12-bot-1-mcq-8",
@@ -99,7 +99,7 @@ export const c12Bot1Mcqs = [
       "D):   Feathery stigmas and lightweight non-sticky pollen"
     ],
     "correctAnswer": "d",
-    "explanation": "Wind-pollinated flowers have exposed stamens, light dry non-sticky pollen, and large feathery stigmas to efficiently trap airborne pollen grains."
+    "explanation": "Wind-pollinated flowers have light, non-sticky pollen and large feathery stigmas."
   },
   {
     "id": "c12-bot-1-mcq-9",
@@ -111,7 +111,7 @@ export const c12Bot1Mcqs = [
       "D):   Ornithophily"
     ],
     "correctAnswer": "a",
-    "explanation": "In Vallisneria, female flowers float to the surface via long stalks to meet detached floating male flowers (Epihydrophily)."
+    "explanation": "In Vallisneria, male and female flowers meet on the water surface: epihydrophily."
   },
   {
     "id": "c12-bot-1-mcq-10",
@@ -123,7 +123,7 @@ export const c12Bot1Mcqs = [
       "D):   Salvia and Ant"
     ],
     "correctAnswer": "b",
-    "explanation": "The Pronuba moth deposits eggs inside the ovary locule of Yucca while pollinating it; both species depend strictly on each other to complete their life cycles."
+    "explanation": "The moth lays eggs in the Yucca ovary while pollinating it; neither survives alone."
   },
   {
     "id": "c12-bot-1-mcq-11",
@@ -135,7 +135,7 @@ export const c12Bot1Mcqs = [
       "D):   Heterostyly"
     ],
     "correctAnswer": "a",
-    "explanation": "Protandry is an outbreeding mechanism where anthers mature and dehisce before the stigma of the same flower becomes receptive (e.g., Sunflower, Salvia)."
+    "explanation": "In protandry, anthers shed pollen before the stigma of the same flower is receptive."
   },
   {
     "id": "c12-bot-1-mcq-12",
@@ -147,7 +147,7 @@ export const c12Bot1Mcqs = [
       "D):   Triple Fusion and Parthenocarpy"
     ],
     "correctAnswer": "a",
-    "explanation": "Double fertilization consists of Syngamy (male gamete [n] + egg [n] → zygote [2n]) and Triple Fusion (male gamete [n] + 2 polar nuclei [n+n] → PEN [3n])."
+    "explanation": "Syngamy (gamete + egg → 2n zygote) and triple fusion (gamete + 2 polar nuclei → 3n PEN)."
   },
   {
     "id": "c12-bot-1-mcq-13",
@@ -159,7 +159,7 @@ export const c12Bot1Mcqs = [
       "D):   Perispermic endosperm"
     ],
     "correctAnswer": "c",
-    "explanation": "Coconut water consists of thousands of free nuclei floating in a central liquid vacuole, representing free-nuclear endosperm."
+    "explanation": "Coconut water has thousands of free nuclei in liquid, so it is free-nuclear endosperm."
   },
   {
     "id": "c12-bot-1-mcq-14",
@@ -171,7 +171,7 @@ export const c12Bot1Mcqs = [
       "D):   Scutellum"
     ],
     "correctAnswer": "d",
-    "explanation": "The Scutellum is the specialized single lateral cotyledon of monocot/grass embryos that absorbs nutrients from the adjacent endosperm."
+    "explanation": "The scutellum is the single side cotyledon of a grass embryo."
   },
   {
     "id": "c12-bot-1-mcq-15",
@@ -183,7 +183,7 @@ export const c12Bot1Mcqs = [
       "D):   Tegmen"
     ],
     "correctAnswer": "b",
-    "explanation": "Perisperm is the diploid persistent nucellar tissue that remains in certain mature seeds like black pepper and beet."
+    "explanation": "Perisperm is leftover nucellus that stays in seeds like black pepper and beet."
   },
   {
     "id": "c12-bot-1-mcq-16",
@@ -207,7 +207,7 @@ export const c12Bot1Mcqs = [
       "D):   50"
     ],
     "correctAnswer": "c",
-    "explanation": "100 seeds require 100 pollen grains (100/4 = 25 meiotic divisions in PMCs) and 100 functional megaspores (100 meiotic divisions in MMCs). Total meiotic divisions = 25 + 100 = 125."
+    "explanation": "100 pollen need 25 meioses and 100 megaspores need 100 meioses: 25 + 100 = 125."
   },
   {
     "id": "c12-bot-1-mcq-18",
@@ -219,7 +219,7 @@ export const c12Bot1Mcqs = [
       "D):   Parthenium"
     ],
     "correctAnswer": "a",
-    "explanation": "Viola (common pansy), Oxalis, and Commelina produce both open chasmogamous flowers and closed cleistogamous flowers."
+    "explanation": "Viola bears both open (chasmogamous) and closed (cleistogamous) flowers."
   },
   {
     "id": "c12-bot-1-mcq-19",
@@ -231,7 +231,7 @@ export const c12Bot1Mcqs = [
       "D):   Secondary endosperm nucleus"
     ],
     "correctAnswer": "c",
-    "explanation": "In adventive polyembryony, maternal diploid cells from the nucellus or integuments divide and protrude into the embryo sac, developing into embryos."
+    "explanation": "In Citrus and Mango, nucellus or integument cells divide and grow into extra embryos."
   },
   {
     "id": "c12-bot-1-mcq-20",
@@ -243,7 +243,7 @@ export const c12Bot1Mcqs = [
       "D):   Banana"
     ],
     "correctAnswer": "c",
-    "explanation": "In apple (also strawberry and cashew), the edible fleshy portion is derived from the enlarged thalamus surrounding the ovary, making it a false fruit."
+    "explanation": "In apple the fleshy part develops from the thalamus, so it is a false fruit."
   },
   {
     "id": "c12-bot-1-mcq-21",
@@ -255,7 +255,7 @@ export const c12Bot1Mcqs = [
       "D):   Pollination is carried out by wind"
     ],
     "correctAnswer": "a",
-    "explanation": "If the female parent produces unisexual female flowers (pistillate), there are no anthers to remove, so emasculation is unnecessary."
+    "explanation": "Unisexual female flowers have no anthers, so there is nothing to remove."
   },
   {
     "id": "c12-bot-1-mcq-22",
@@ -267,7 +267,7 @@ export const c12Bot1Mcqs = [
       "D):   Victoria amazonica"
     ],
     "correctAnswer": "b",
-    "explanation": "Seeds of Lupinus arcticus (Arctic lupine) excavated from Arctic tundra germinated and flowered after approximately 10,000 years of dormancy."
+    "explanation": "Lupinus arcticus seeds from the Arctic tundra germinated after about 10,000 years."
   },
   {
     "id": "c12-bot-1-mcq-23",
@@ -279,7 +279,7 @@ export const c12Bot1Mcqs = [
       "D):   Syngamy"
     ],
     "correctAnswer": "c",
-    "explanation": "Entry of the pollen tube via the chalaza is called Chalazogamy (e.g., in Casuarina, Betula)."
+    "explanation": "Pollen tube entry through the chalaza is called chalazogamy (e.g. Casuarina)."
   },
   {
     "id": "c12-bot-1-mcq-24",
@@ -291,7 +291,7 @@ export const c12Bot1Mcqs = [
       "D):   Aleurone layer = 3n, Scutellum = 3n"
     ],
     "correctAnswer": "a",
-    "explanation": "The aleurone layer is the protein-rich outer layer of the triploid endosperm (3n), whereas the scutellum is the cotyledon of the diploid embryo (2n)."
+    "explanation": "Aleurone is part of the triploid endosperm (3n); scutellum is in the diploid embryo (2n)."
   },
   {
     "id": "c12-bot-1-mcq-25",
@@ -303,6 +303,6 @@ export const c12Bot1Mcqs = [
       "D):   Formation of multiple embryos from cleavage of zygote"
     ],
     "correctAnswer": "b",
-    "explanation": "Apomixis is a form of asexual reproduction that produces viable seeds without meiosis and syngamy."
+    "explanation": "Apomixis is a form of asexual reproduction that gives seeds without fertilisation."
   }
 ];

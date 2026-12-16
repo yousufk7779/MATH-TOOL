@@ -15,7 +15,7 @@ export const c11Chem5Mcqs = [
       "D):   Heat capacity"
     ],
     "correctAnswer": "c",
-    "explanation": "Internal energy (U) depends only on the current thermodynamic state of the system, not on the path taken, making it a state function."
+    "explanation": "Internal energy depends only on the state of the system, not on the path taken."
   },
   {
     "id": "c11-chem-5-mcq-2",
@@ -27,7 +27,7 @@ export const c11Chem5Mcqs = [
       "D):   w = 0, q > 0, ΔU = q"
     ],
     "correctAnswer": "a",
-    "explanation": "In free expansion into vacuum, p(ext) = 0 ⇒ w = 0. Since the process is isothermal, ΔT = 0 ⇒ ΔU = 0, which means q = ΔU − w = 0."
+    "explanation": "Into vacuum p(ext) = 0, so w = 0; isothermal gives ΔU = 0, so q = 0 too."
   },
   {
     "id": "c11-chem-5-mcq-3",
@@ -39,7 +39,7 @@ export const c11Chem5Mcqs = [
       "D):   Heat capacity"
     ],
     "correctAnswer": "c",
-    "explanation": "Density is an intensive property because it does not depend on the total quantity of matter in the system."
+    "explanation": "Density does not depend on the amount of matter, so it is intensive."
   },
   {
     "id": "c11-chem-5-mcq-4",
@@ -58,11 +58,11 @@ export const c11Chem5Mcqs = [
     "question": "According to Mayer's relation, for one mole of an ideal gas:",
     "options": [
       "A):   Cₚ + Cᵥ = R",
-      "B):   Cₚ − Cᵥ = R",
+      "B):   Cₚ / Cᵥ = R",
       "C):   Cᵥ − Cₚ = R",
-      "D):   Cₚ / Cᵥ = R"
+      "D):   Cₚ − Cᵥ = R"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Mayer's equation states that Cₚ − Cᵥ = R for one mole of an ideal gas."
   },
   {
@@ -70,47 +70,47 @@ export const c11Chem5Mcqs = [
     "question": "A Bomb Calorimeter measures heat change at:",
     "options": [
       "A):   Constant pressure (ΔH)",
-      "B):   Constant volume (ΔU)",
+      "B):   Zero pressure",
       "C):   Constant temperature",
-      "D):   Zero pressure"
+      "D):   Constant volume (ΔU)"
     ],
-    "correctAnswer": "b",
-    "explanation": "A bomb calorimeter has a rigid, sealed volume (ΔV = 0), so it measures internal energy change qᵥ = ΔU."
+    "correctAnswer": "d",
+    "explanation": "A bomb calorimeter is sealed and rigid (ΔV = 0), so it measures qᵥ = ΔU."
   },
   {
     "id": "c11-chem-5-mcq-7",
     "question": "The standard enthalpy of formation (ΔfH°) is zero by convention for which of the following?",
     "options": [
       "A):   C (diamond)",
-      "B):   C (graphite)",
+      "B):   CO₂ (g)",
       "C):   H₂O (l)",
-      "D):   CO₂ (g)"
+      "D):   C (graphite)"
     ],
-    "correctAnswer": "b",
-    "explanation": "Graphite is the thermodynamically most stable standard reference state of Carbon at 298.15 K and 1 bar, so ΔfH° is zero."
+    "correctAnswer": "d",
+    "explanation": "Graphite is the most stable form of carbon at 298 K and 1 bar, so its ΔfH° = 0."
   },
   {
     "id": "c11-chem-5-mcq-8",
     "question": "Hess's Law is a direct consequence of:",
     "options": [
-      "A):   Conservation of mass",
-      "B):   First Law of Thermodynamics (Conservation of Energy)",
+      "A):   First Law of Thermodynamics (Conservation of Energy)",
+      "B):   Conservation of mass",
       "C):   Second Law of Thermodynamics",
       "D):   Le Chatelier's Principle"
     ],
-    "correctAnswer": "b",
-    "explanation": "Hess's law states that enthalpy change is independent of pathway, which is a direct manifestation of the conservation of energy (First Law)."
+    "correctAnswer": "a",
+    "explanation": "Enthalpy change does not depend on path; this follows from conservation of energy."
   },
   {
     "id": "c11-chem-5-mcq-9",
     "question": "What is the SI unit of Entropy?",
     "options": [
       "A):   J mol⁻¹",
-      "B):   J K⁻¹ mol⁻¹",
-      "C):   kJ mol⁻¹",
+      "B):   kJ mol⁻¹",
+      "C):   J K⁻¹ mol⁻¹",
       "D):   N m⁻²"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Entropy ΔS = q(rev) / T, giving units of Joules per Kelvin per mole (J K⁻¹ mol⁻¹)."
   },
   {
@@ -123,43 +123,43 @@ export const c11Chem5Mcqs = [
       "D):   Freezing of liquid water into ice"
     ],
     "correctAnswer": "d",
-    "explanation": "When liquid water freezes into crystalline ice, molecular randomness decreases, resulting in ΔS < 0."
+    "explanation": "Freezing turns random liquid into ordered crystal, so randomness falls: ΔS < 0."
   },
   {
     "id": "c11-chem-5-mcq-11",
     "question": "For a process to be spontaneous at constant temperature and pressure, the Gibbs Free Energy change must be:",
     "options": [
       "A):   ΔG > 0",
-      "B):   ΔG < 0",
+      "B):   ΔG = ΔH",
       "C):   ΔG = 0",
-      "D):   ΔG = ΔH"
+      "D):   ΔG < 0"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "The criterion for spontaneity at constant T and p is ΔG < 0 (negative)."
   },
   {
     "id": "c11-chem-5-mcq-12",
     "question": "Under what conditions is a reaction spontaneous at all temperatures?",
     "options": [
-      "A):   ΔH > 0 and ΔS > 0",
-      "B):   ΔH < 0 and ΔS > 0",
+      "A):   ΔH < 0 and ΔS > 0",
+      "B):   ΔH > 0 and ΔS > 0",
       "C):   ΔH < 0 and ΔS < 0",
       "D):   ΔH > 0 and ΔS < 0"
     ],
-    "correctAnswer": "b",
-    "explanation": "When ΔH < 0 and ΔS > 0, both terms in ΔG = ΔH − TΔS contribute negatively, making ΔG negative at every temperature."
+    "correctAnswer": "a",
+    "explanation": "With ΔH < 0 and ΔS > 0, ΔG = ΔH − TΔS is negative at every temperature."
   },
   {
     "id": "c11-chem-5-mcq-13",
     "question": "The Third Law of Thermodynamics states that the entropy of a pure, perfectly crystalline substance is zero at:",
     "options": [
       "A):   0°C",
-      "B):   0 K",
-      "C):   298 K",
+      "B):   298 K",
+      "C):   0 K",
       "D):   100 K"
     ],
-    "correctAnswer": "b",
-    "explanation": "According to the Third Law, perfect crystalline order corresponds to zero entropy at absolute zero (0 K)."
+    "correctAnswer": "c",
+    "explanation": "Third law: a perfect crystal has zero entropy at absolute zero (0 K)."
   },
   {
     "id": "c11-chem-5-mcq-14",
@@ -207,7 +207,7 @@ export const c11Chem5Mcqs = [
       "D):   −890 kJ mol⁻¹"
     ],
     "correctAnswer": "b",
-    "explanation": "The net reaction H⁺(aq) + OH⁻(aq) → H₂O(l) releases 57.1 kJ per mole (13.7 kcal per mole), so ΔH = −57.1 kJ mol⁻¹."
+    "explanation": "H⁺(aq) + OH⁻(aq) → H₂O(l) releases 57.1 kJ per mole, so ΔH = −57.1 kJ mol⁻¹."
   },
   {
     "id": "c11-chem-5-mcq-18",
@@ -231,7 +231,7 @@ export const c11Chem5Mcqs = [
       "D):   ΔvapH = ΔsubH × ΔfusH"
     ],
     "correctAnswer": "b",
-    "explanation": "Sublimation represents direct solid → vapor transition, which equals fusion (solid → liquid) plus vaporization (liquid → vapor)."
+    "explanation": "Solid → vapour equals solid → liquid plus liquid → vapour, so ΔsubH = ΔfusH + ΔvapH."
   },
   {
     "id": "c11-chem-5-mcq-20",
@@ -243,7 +243,7 @@ export const c11Chem5Mcqs = [
       "D):   ΔU = 0 and ΔS < 0"
     ],
     "correctAnswer": "a",
-    "explanation": "In an isolated system, energy cannot cross boundaries (ΔU = 0), and any spontaneous change must increase entropy (ΔS > 0)."
+    "explanation": "No energy crosses an isolated system (ΔU = 0); a spontaneous change raises S (ΔS > 0)."
   },
   {
     "id": "c11-chem-5-mcq-21",
@@ -267,7 +267,7 @@ export const c11Chem5Mcqs = [
       "D):   Entropy becomes zero"
     ],
     "correctAnswer": "a",
-    "explanation": "During expansion, gas molecules separate against intermolecular van der Waals attractions at the expense of internal kinetic energy, causing cooling."
+    "explanation": "Molecules pull apart against their attractions using their own energy, so the gas cools."
   },
   {
     "id": "c11-chem-5-mcq-23",

@@ -50,7 +50,7 @@ export const c8Sci5: ChapterContent = {
         "D):   solids, liquids and gases"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Sound needs a medium. The medium can be a solid, a liquid or a gas.</div>"
+      "explanation": "<div style='text-align: justify;'>Sound needs a medium, which can be a solid, a liquid or a gas.</div>"
     },
     {
       "id": "c8-sci-5-mcq-2",
@@ -159,6 +159,126 @@ export const c8Sci5: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>Unpleasant and unwanted sound is called noise.</div>"
+    },
+    {
+      "id": "c8-sci-5-mcq-11",
+      "question": "<div style='text-align: justify;'>The time taken to complete one oscillation is called:</div>",
+      "options": [
+        "A):   Time period",
+        "B):   Frequency",
+        "C):   Amplitude",
+        "D):   Pitch"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The time taken to complete one oscillation is called the time period.</div>"
+    },
+    {
+      "id": "c8-sci-5-mcq-12",
+      "question": "<div style='text-align: justify;'>In humans, sound is produced by the:</div>",
+      "options": [
+        "A):   Lungs",
+        "B):   Larynx (voice box)",
+        "C):   Nose",
+        "D):   Tongue"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Sound in humans is produced by the vocal cords in the larynx (voice box).</div>"
+    },
+    {
+      "id": "c8-sci-5-mcq-13",
+      "question": "<div style='text-align: justify;'>A pendulum oscillates 40 times in 4 seconds. Its frequency is:</div>",
+      "options": [
+        "A):   4 Hz",
+        "B):   40 Hz",
+        "C):   10 Hz",
+        "D):   160 Hz"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Frequency = 40 ÷ 4 = 10 Hz.</div>"
+    },
+    {
+      "id": "c8-sci-5-mcq-14",
+      "question": "<div style='text-align: justify;'>An object vibrates with a frequency of 500 Hz. Its time period is:</div>",
+      "options": [
+        "A):   0.02 s",
+        "B):   0.2 s",
+        "C):   0.05 s",
+        "D):   0.002 s"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Time period = 1 ÷ 500 = 0.002 s.</div>"
+    },
+    {
+      "id": "c8-sci-5-mcq-15",
+      "question": "<div style='text-align: justify;'>Which part of a sitar vibrates to produce sound?</div>",
+      "options": [
+        "A):   Stretched strings",
+        "B):   Wooden handle",
+        "C):   Air column",
+        "D):   Stretched skin"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>When a sitar is plucked, its stretched strings vibrate and produce sound.</div>"
+    },
+    {
+      "id": "c8-sci-5-mcq-16",
+      "question": "<div style='text-align: justify;'>The to and fro or back and forth motion of an object is called:</div>",
+      "options": [
+        "A):   Noise",
+        "B):   Frequency",
+        "C):   Amplitude",
+        "D):   Vibration"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The to and fro or back and forth motion of an object is called vibration.</div>"
+    },
+    {
+      "id": "c8-sci-5-mcq-17",
+      "question": "<div style='text-align: justify;'>Lightning is seen before thunder is heard because:</div>",
+      "options": [
+        "A):   Sound travels faster than light",
+        "B):   Thunder is produced later",
+        "C):   Light travels faster than sound",
+        "D):   Clouds stop the sound"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Light travels much faster than sound, so lightning is seen first.</div>"
+    },
+    {
+      "id": "c8-sci-5-mcq-18",
+      "question": "<div style='text-align: justify;'>Which part of the ear vibrates when sound enters it?</div>",
+      "options": [
+        "A):   Eardrum",
+        "B):   Retina",
+        "C):   Tongue",
+        "D):   Nostril"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Sound makes the eardrum vibrate, and signals go to the brain.</div>"
+    },
+    {
+      "id": "c8-sci-5-mcq-19",
+      "question": "<div style='text-align: justify;'>Hearing loud noise for a long time may cause:</div>",
+      "options": [
+        "A):   Better eyesight",
+        "B):   Hearing impairment",
+        "C):   Stronger bones",
+        "D):   Faster growth"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Loud noise for a long time can damage our hearing.</div>"
+    },
+    {
+      "id": "c8-sci-5-mcq-20",
+      "question": "<div style='text-align: justify;'>Which of these is a source of noise pollution?</div>",
+      "options": [
+        "A):   Soft flute music",
+        "B):   Chirping of birds",
+        "C):   Rustling of leaves",
+        "D):   Horns of vehicles"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Horns of vehicles make loud, unpleasant sound and cause noise pollution.</div>"
     }
   ],
   "examples": [],

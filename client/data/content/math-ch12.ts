@@ -126,7 +126,7 @@ export const mathCh12: ChapterContent = {
       "D):   54 cm²"
     ],
     "correctAnswer": "A",
-    "explanation": "Dimensions of resulting cuboid: l = 3 + 3 = 6 cm, b = 3 cm, h = 3 cm. TSA = 2(lb + bh + hl) = 2(6×3 + 3×3 + 3×6) = 2(18 + 9 + 18) = 2(45) = 90 cm²."
+    "explanation": "The cuboid is 6 × 3 × 3, so TSA = 2(18 + 9 + 18) = 90 cm²."
   },
   {
     "id": "mcq-12-2",
@@ -138,7 +138,7 @@ export const mathCh12: ChapterContent = {
       "D):   CSA of cylinder + 2 × (Base circle area)"
     ],
     "correctAnswer": "B",
-    "explanation": "When a cone is scooped out, the exposed surfaces are: (1) Outer curved surface of the cylinder (2πrh), (2) One intact flat circular base (πr²), and (3) The newly created inner curved surface of the cone (πrl)."
+    "explanation": "Exposed: curved surface of cylinder, one flat base, and curved surface of the cone."
   },
   {
     "id": "mcq-12-3",
@@ -150,7 +150,7 @@ export const mathCh12: ChapterContent = {
       "D):   Four times"
     ],
     "correctAnswer": "C",
-    "explanation": "Original volume V₁ = πr²h. New radius r' = r/2, new height h' = 2h. New volume V₂ = π(r/2)²(2h) = π(r²/4)(2h) = (1/2)πr²h = V₁/2. Hence the volume is halved."
+    "explanation": "New volume = π(r/2)²(2h) = (1/2)πr²h, so the volume is halved."
   },
   {
     "id": "mcq-12-4",
@@ -162,7 +162,7 @@ export const mathCh12: ChapterContent = {
       "D):   36 m"
     ],
     "correctAnswer": "D",
-    "explanation": "Radius of sphere R = 3 cm = 30 mm. Radius of wire r = 2/2 = 1 mm. Volume of sphere = (4/3)πR³ = (4/3)π(30)³ = 36,000π mm³. Volume of wire = πr²h = π(1)²h = πh. Equating volumes: πh = 36,000π ⇒ h = 36,000 mm = 36 m."
+    "explanation": "(4/3)π × 30³ = π × 1² × h gives h = 36000 mm = 36 m."
   },
   {
     "id": "mcq-12-5",
@@ -174,7 +174,7 @@ export const mathCh12: ChapterContent = {
       "D):   616 cm²"
     ],
     "correctAnswer": "A",
-    "explanation": "Height of cylinder h = Total height − radius = 17 − 7 = 10 cm. CSA of cylinder = 2πrh = 2 × (22/7) × 7 × 10 = 44 × 10 = 440 cm²."
+    "explanation": "Cylinder height = 17 − 7 = 10 cm, so CSA = 2 × (22/7) × 7 × 10 = 440 cm²."
   },
   {
     "id": "mcq-12-6",
@@ -186,7 +186,7 @@ export const mathCh12: ChapterContent = {
       "D):   3 : 1"
     ],
     "correctAnswer": "B",
-    "explanation": "For a solid hemisphere, TSA = 3πr² and CSA = 2πr². The ratio TSA : CSA = 3πr² : 2πr² = 3 : 2."
+    "explanation": "TSA : CSA = 3πr² : 2πr² = 3 : 2."
   },
   {
     "id": "mcq-12-7",
@@ -198,7 +198,7 @@ export const mathCh12: ChapterContent = {
       "D):   147.25 cm³"
     ],
     "correctAnswer": "B",
-    "explanation": "Diameter of cone = edge of cube = 7 cm ⇒ r = 7/2 = 3.5 cm. Height h = edge = 7 cm. Volume = (1/3)πr²h = (1/3) × (22/7) × (7/2) × (7/2) × 7 = (1/3) × 11 × 7 × 3.5 = 269.5 / 3 ≈ 89.83 cm³."
+    "explanation": "r = 3.5 cm and h = 7 cm, so V = (1/3) × (22/7) × 3.5² × 7 ≈ 89.83 cm³."
   },
   {
     "id": "mcq-12-8",
@@ -210,7 +210,7 @@ export const mathCh12: ChapterContent = {
       "D):   π cm³"
     ],
     "correctAnswer": "D",
-    "explanation": "Volume = V(cone) + V(hemi) = (1/3)πr²h + (2/3)πr³ = (1/3)π(1)²(1) + (2/3)π(1)³ = (1/3)π + (2/3)π = (3/3)π = π cm³."
+    "explanation": "V = (1/3)π(1)²(1) + (2/3)π(1)³ = (1/3)π + (2/3)π = π cm³."
   },
   {
     "id": "mcq-12-9",
@@ -222,7 +222,7 @@ export const mathCh12: ChapterContent = {
       "D):   4 cm"
     ],
     "correctAnswer": "A",
-    "explanation": "Cylinder radius R = 1 cm, H = 16 cm. Volume = π(1)²(16) = 16π cm³. Volume of 12 spheres = 12 × (4/3)πr³ = 16πr³. Equating: 16πr³ = 16π ⇒ r³ = 1 ⇒ r = 1 cm. Hence, diameter = 2r = 2 cm."
+    "explanation": "12 × (4/3)πr³ = π × 1² × 16 gives r³ = 1, so r = 1 cm and diameter = 2 cm."
   },
   {
     "id": "mcq-12-10",
@@ -234,7 +234,7 @@ export const mathCh12: ChapterContent = {
       "D):   35 cm"
     ],
     "correctAnswer": "B",
-    "explanation": "Volume of cuboid = 49 × 33 × 24 = 38,808 cm³. Volume of sphere = (4/3) × (22/7) × r³ = (88/21)r³. Equating: (88/21)r³ = 38,808 ⇒ r³ = (38,808 × 21) / 88 = 441 × 21 = (21)² × 21 = 21³. Thus r = 21 cm."
+    "explanation": "(88/21)r³ = 49 × 33 × 24 = 38808 gives r³ = 9261 = 21³, so r = 21 cm."
   },
   {
     "id": "mcq-12-11",
@@ -246,7 +246,7 @@ export const mathCh12: ChapterContent = {
       "D):   l = √(2h² + r²)"
     ],
     "correctAnswer": "C",
-    "explanation": "By Pythagoras Theorem applied to the right triangle formed by the vertical height h, base radius r, and slant height l: l² = h² + r² ⇒ l = √(h² + r²)."
+    "explanation": "By Pythagoras theorem, l² = h² + r², so l = √(h² + r²)."
   },
   {
     "id": "mcq-12-12",
@@ -258,7 +258,7 @@ export const mathCh12: ChapterContent = {
       "D):   700%"
     ],
     "correctAnswer": "D",
-    "explanation": "New radius r' = 2r. New volume V' = (4/3)π(2r)³ = 8 × [(4/3)πr³] = 8V. Increase in volume = 8V − V = 7V. Percentage increase = (7V / V) × 100% = 700%."
+    "explanation": "Radius doubles, so volume becomes 2³ = 8 times; the increase is 7 times = 700%."
   },
   {
     "id": "mcq-12-13",
@@ -270,7 +270,7 @@ export const mathCh12: ChapterContent = {
       "D):   260 mm²"
     ],
     "correctAnswer": "A",
-    "explanation": "TSA = CSA of Cylinder + 2 × (CSA of Hemisphere) = 2πrh + 4πr² = 2πr(h + 2r) = 2 × (22/7) × 2.5 × (9 + 5) = (110/7) × 14 = 220 mm²."
+    "explanation": "TSA = 2πr(h + 2r) = 2 × (22/7) × 2.5 × 14 = 220 mm²."
   },
   {
     "id": "mcq-12-14",
@@ -282,7 +282,7 @@ export const mathCh12: ChapterContent = {
       "D):   9 : 1"
     ],
     "correctAnswer": "B",
-    "explanation": "V₁ / V₂ = [(1/3)π r₁² h₁] / [(1/3)π r₂² h₂] = (r₁ / r₂)² × (h₁ / h₂) = (3 / 1)² × (1 / 3) = 9 × (1/3) = 3 / 1 = 3 : 1."
+    "explanation": "V₁/V₂ = (r₁/r₂)² × (h₁/h₂) = 9 × (1/3) = 3, so the ratio is 3 : 1."
   },
   {
     "id": "mcq-12-15",
@@ -294,7 +294,7 @@ export const mathCh12: ChapterContent = {
       "D):   2a²"
     ],
     "correctAnswer": "C",
-    "explanation": "The lateral surface area of a cube consists of its 4 vertical side walls, each of area a². Therefore, LSA = 4a²."
+    "explanation": "LSA of a cube = area of its 4 side faces = 4a²."
   },
   {
     "id": "mcq-12-16",
@@ -306,7 +306,7 @@ export const mathCh12: ChapterContent = {
       "D):   1 : 3 : 2"
     ],
     "correctAnswer": "A",
-    "explanation": "Let equal base radius be r. Since heights are equal to hemisphere's height (which is r): h = r. V(cone) = (1/3)πr³, V(hemi) = (2/3)πr³, V(cyl) = πr²(r) = πr³. Ratio = (1/3) : (2/3) : 1 = 1 : 2 : 3."
+    "explanation": "With h = r: (1/3)πr³ : (2/3)πr³ : πr³ = 1 : 2 : 3."
   },
   {
     "id": "mcq-12-17",
@@ -330,7 +330,7 @@ export const mathCh12: ChapterContent = {
       "D):   18"
     ],
     "correctAnswer": "B",
-    "explanation": "V(cylinder) = π × (6)² × 15 = 540π cm³. For 1 toy: r = 3 cm, h = 9 cm. V(toy) = (1/3)π(3)²(9) + (2/3)π(3)³ = 27π + 18π = 45π cm³. Number of toys = 540π / 45π = 12."
+    "explanation": "Cylinder = 540π cm³ and one toy = 27π + 18π = 45π cm³, so 540π ÷ 45π = 12."
   },
   {
     "id": "mcq-12-19",
@@ -342,7 +342,7 @@ export const mathCh12: ChapterContent = {
       "D):   251.2 cm²"
     ],
     "correctAnswer": "A",
-    "explanation": "Base radius r = √(l² − h²) = √(10² − 8²) = √(100 − 64) = √36 = 6 cm. CSA = πrl = 3.14 × 6 × 10 = 188.4 cm²."
+    "explanation": "r = √(10² − 8²) = 6 cm, so CSA = 3.14 × 6 × 10 = 188.4 cm²."
   },
   {
     "id": "mcq-12-20",
@@ -354,7 +354,7 @@ export const mathCh12: ChapterContent = {
       "D):   2.0 cm"
     ],
     "correctAnswer": "B",
-    "explanation": "Rise in water volume = Volume of submerged sphere. π × (R)² × h_rise = (4/3)π r³. π × (6)² × h = (4/3)π × (3)³ ⇒ 36h = 36 ⇒ h = 1 cm."
+    "explanation": "π × 6² × h = (4/3)π × 3³ gives 36h = 36, so h = 1 cm."
   },
   {
     "id": "mcq-12-21",
@@ -366,7 +366,7 @@ export const mathCh12: ChapterContent = {
       "D):   14 cm"
     ],
     "correctAnswer": "C",
-    "explanation": "The hemisphere sits entirely on the top face of the cube without hanging outside. The side of the square face is 7 cm, so the maximum diameter is exactly 7 cm."
+    "explanation": "The hemisphere must fit on a face of side 7 cm, so the greatest diameter is 7 cm."
   },
   {
     "id": "mcq-12-22",
@@ -378,7 +378,7 @@ export const mathCh12: ChapterContent = {
       "D):   14,000 liters"
     ],
     "correctAnswer": "B",
-    "explanation": "Volume V = πr²h = (22/7) × (1)² × 14 = 22 × 2 = 44 m³. Capacity in liters = 44 × 1000 = 44,000 liters."
+    "explanation": "V = (22/7) × 1² × 14 = 44 m³ = 44 × 1000 = 44,000 liters."
   },
   {
     "id": "mcq-12-23",
@@ -390,7 +390,7 @@ export const mathCh12: ChapterContent = {
       "D):   14 cm"
     ],
     "correctAnswer": "D",
-    "explanation": "Surface area of sphere = 4πr² = 616 ⇒ 4 × (22/7) × r² = 616 ⇒ (88/7)r² = 616 ⇒ r² = (616 × 7) / 88 = 7 × 7 = 49 ⇒ r = 7 cm. Hence diameter = 2r = 14 cm."
+    "explanation": "4 × (22/7) × r² = 616 gives r² = 49, so r = 7 cm and diameter = 14 cm."
   },
   {
     "id": "mcq-12-24",
@@ -402,7 +402,7 @@ export const mathCh12: ChapterContent = {
       "D):   11,400 m²"
     ],
     "correctAnswer": "A",
-    "explanation": "Radius r = 105 / 2 = 52.5 m. Canvas Area = CSA(cyl) + CSA(cone) = 2πrh + πrl = πr(2h + l) = (22/7) × (105/2) × [2(3) + 53] = 11 × 15 × [6 + 53] = 165 × 59 = 9,735 m²."
+    "explanation": "Canvas = πr(2h + l) = (22/7) × 52.5 × 59 = 9735 m²."
   },
   {
     "id": "mcq-12-25",
@@ -414,7 +414,7 @@ export const mathCh12: ChapterContent = {
       "D):   72"
     ],
     "correctAnswer": "B",
-    "explanation": "V(bowl) = (2/3)π × 9³ = (2/3)π × 729 = 486π cm³. For each bottle: r = 1.5 cm = 3/2 cm, h = 4 cm. V(bottle) = π × (3/2)² × 4 = π × (9/4) × 4 = 9π cm³. Number of bottles = 486π / 9π = 54."
+    "explanation": "Bowl = (2/3)π × 9³ = 486π and bottle = π × 1.5² × 4 = 9π, so 486π ÷ 9π = 54."
   }
 ],
   isHtmlView: true,

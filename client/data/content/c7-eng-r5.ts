@@ -208,6 +208,54 @@ export const c7EngR5: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>The lady scolded the bear without knowing the truth.</div>"
+    },
+    {
+      "id": "c7-eng-r5-mcq-17",
+      "question": "<div style='text-align: justify;'>When was the pet bear put on the chain?</div>",
+      "options": [
+        "A):   At night and on Sunday afternoons",
+        "B):   Every morning",
+        "C):   Only in winter",
+        "D):   When it was hungry"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>It was chained at night and on Sunday afternoons.</div>"
+    },
+    {
+      "id": "c7-eng-r5-mcq-18",
+      "question": "<div style='text-align: justify;'>What did the lady promise the bear if it was good?</div>",
+      "options": [
+        "A):   Some meat",
+        "B):   An apple",
+        "C):   A new collar",
+        "D):   A ride in the boat"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The lady promised it an apple if it was good.</div>"
+    },
+    {
+      "id": "c7-eng-r5-mcq-19",
+      "question": "<div style='text-align: justify;'>What was the bear not allowed to touch?</div>",
+      "options": [
+        "A):   The bread",
+        "B):   The children",
+        "C):   The beehives",
+        "D):   The porridge"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The bear was not allowed to touch the beehives.</div>"
+    },
+    {
+      "id": "c7-eng-r5-mcq-20",
+      "question": "<div style='text-align: justify;'>What does the word ‘parasol’ mean?</div>",
+      "options": [
+        "A):   a basket",
+        "B):   a walking stick",
+        "C):   a shawl",
+        "D):   an umbrella"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A parasol is an umbrella.</div>"
     }
   ],
   "summary": [],

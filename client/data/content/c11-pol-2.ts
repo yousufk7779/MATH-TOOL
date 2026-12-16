@@ -20,7 +20,7 @@ export const c11Pol2Mcqs = [
       "D):   Part IV-A"
     ],
     "correctAnswer": "A",
-    "explanation": "Fundamental Rights are enshrined in Part III of the Constitution (Articles 12 to 35), often referred to as the 'Magna Carta of India'."
+    "explanation": "Fundamental Rights are in Part III of the Constitution (Articles 12 to 35)."
   },
   {
     "id": "c11-pol-2-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol2Mcqs = [
       "D):   73rd Amendment Act (1992)"
     ],
     "correctAnswer": "B",
-    "explanation": "The 44th Constitutional Amendment Act of 1978 deleted the Right to Property from Part III and placed it as an ordinary legal right under Article 300A in Part XII."
+    "explanation": "The 44th Amendment (1978) removed it; property is now a legal right under Article 300A."
   },
   {
     "id": "c11-pol-2-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol2Mcqs = [
       "D):   Article 18"
     ],
     "correctAnswer": "C",
-    "explanation": "Article 17 of the Indian Constitution specifically abolishes 'Untouchability' and declares its practice in any form as a legally punishable offence."
+    "explanation": "Article 17 abolishes untouchability and makes its practice a punishable offence."
   },
   {
     "id": "c11-pol-2-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol2Mcqs = [
       "D):   Article 32"
     ],
     "correctAnswer": "D",
-    "explanation": "Article 32 (Right to Constitutional Remedies) was termed the 'heart and soul' by Dr. Ambedkar because it enables citizens to petition the Supreme Court directly to enforce their rights."
+    "explanation": "Ambedkar called Article 32 the heart and soul: it lets citizens go to the Supreme Court."
   },
   {
     "id": "c11-pol-2-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol2Mcqs = [
       "D):   Quo-Warranto"
     ],
     "correctAnswer": "A",
-    "explanation": "Habeas Corpus literally means 'to have the body'. It is issued to produce an illegally detained person before the court and set them free if detention lacks lawful justification."
+    "explanation": "Habeas Corpus means 'to have the body'; it frees a person who is illegally detained."
   },
   {
     "id": "c11-pol-2-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol2Mcqs = [
       "D):   Article 51A"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 21A was inserted by the 86th Amendment in 2002, making free and compulsory education for all children between 6 and 14 years a Fundamental Right."
+    "explanation": "The 86th Amendment (2002) added Article 21A: free, compulsory education for ages 6 to 14."
   },
   {
     "id": "c11-pol-2-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol2Mcqs = [
       "D):   Verma Committee"
     ],
     "correctAnswer": "C",
-    "explanation": "The Swaran Singh Committee recommended incorporating Fundamental Duties in 1976, which resulted in the enactment of the 42nd Constitutional Amendment Act."
+    "explanation": "The Swaran Singh Committee (1976) recommended adding Fundamental Duties."
   },
   {
     "id": "c11-pol-2-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol2Mcqs = [
       "D):   11 Duties"
     ],
     "correctAnswer": "D",
-    "explanation": "Originally, 10 duties were added by the 42nd Amendment in 1976. The 11th duty (duty of parents to provide educational opportunities to children aged 6–14) was added in 2002."
+    "explanation": "There are 11 duties: 10 added in 1976 and the 11th (education of children) in 2002."
   },
   {
     "id": "c11-pol-2-mcq-9",
@@ -116,7 +116,7 @@ export const c11Pol2Mcqs = [
       "D):   Ordinary rights apply only to foreigners while Fundamental Rights apply only to citizens"
     ],
     "correctAnswer": "A",
-    "explanation": "Ordinary legal rights can be amended or repealed through ordinary legislation passed by a simple majority, whereas Fundamental Rights can only be amended under Article 368 subject to the Basic Structure."
+    "explanation": "Ordinary rights change by ordinary law; Fundamental Rights need constitutional amendment."
   },
   {
     "id": "c11-pol-2-mcq-10",
@@ -128,7 +128,7 @@ export const c11Pol2Mcqs = [
       "D):   Minerva Mills Case (1980)"
     ],
     "correctAnswer": "B",
-    "explanation": "In Maneka Gandhi v. Union of India (1978), the Supreme Court held that the 'procedure established by law' under Article 21 must be just, fair, and reasonable, embedding substantive due process into Indian law."
+    "explanation": "Maneka Gandhi (1978): procedure under Article 21 must be just, fair and reasonable."
   },
   {
     "id": "c11-pol-2-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol2Mcqs = [
       "D):   To quash an order passed by a lower court without jurisdiction"
     ],
     "correctAnswer": "C",
-    "explanation": "Quo-Warranto literally means 'by what authority'. It is issued to prevent an individual from holding a public office to which they are not legally entitled."
+    "explanation": "Quo-Warranto ('by what authority') stops a person from holding a public office illegally."
   },
   {
     "id": "c11-pol-2-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol2Mcqs = [
       "D):   3 months"
     ],
     "correctAnswer": "D",
-    "explanation": "Under Article 22, a person cannot be detained under preventive detention for more than 3 months unless an independent Advisory Board approves the extension."
+    "explanation": "Under Article 22, detention beyond 3 months needs an Advisory Board's approval."
   },
   {
     "id": "c11-pol-2-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol2Mcqs = [
       "D):   Article 25"
     ],
     "correctAnswer": "A",
-    "explanation": "Article 23 prohibits traffic in human beings, begar, and other similar forms of forced labor, making any contravention punishable by law."
+    "explanation": "Article 23 prohibits human trafficking, begar and other forced labour."
   },
   {
     "id": "c11-pol-2-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol2Mcqs = [
       "D):   Economic and Social minorities"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 30 explicitly mentions two categories of minorities: Religious minorities and Linguistic minorities."
+    "explanation": "Article 30 names two kinds of minorities: religious and linguistic."
   },
   {
     "id": "c11-pol-2-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol2Mcqs = [
       "D):   Indra Sawhney Case (1992)"
     ],
     "correctAnswer": "C",
-    "explanation": "In Justice K.S. Puttaswamy v. Union of India (2017), a 9-judge constitutional bench unanimously held that privacy is a protected Fundamental Right under Article 21."
+    "explanation": "In Puttaswamy (2017), a 9-judge bench held privacy a Fundamental Right under Article 21."
   },
   {
     "id": "c11-pol-2-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol2Mcqs = [
       "D):   1 and 2 only"
     ],
     "correctAnswer": "D",
-    "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because under epistolary jurisdiction, the constitutional courts have frequently accepted letters and postcards as valid PILs."
+    "explanation": "Statements 1 and 2 are correct; courts have accepted letters and postcards as PILs."
   },
   {
     "id": "c11-pol-2-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol2Mcqs = [
       "D):   Articles 25, 26, and 27"
     ],
     "correctAnswer": "A",
-    "explanation": "Articles 14 (Equality), 19 (Six Freedoms), and 21 (Life and Liberty) are known as the 'Golden Triangle'. A law restricting freedom must satisfy all three tests simultaneously."
+    "explanation": "Articles 14, 19 and 21 together are called the 'Golden Triangle' of the Constitution."
   },
   {
     "id": "c11-pol-2-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol2Mcqs = [
       "D):   To renounce practices derogatory to the dignity of women"
     ],
     "correctAnswer": "B",
-    "explanation": "Voting in general elections is a civic responsibility and democratic right, but it was not included as a formal Fundamental Duty in Article 51A."
+    "explanation": "Voting is a civic right and responsibility, but not a Fundamental Duty in Article 51A."
   },
   {
     "id": "c11-pol-2-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol2Mcqs = [
       "D):   p-4, q-1, r-3, s-2"
     ],
     "correctAnswer": "C",
-    "explanation": "Mandamus means 'we command' (perform duty: 2), Certiorari means 'to be certified' (quash order: 1), Prohibition means 'to forbid' (restrain: 3), and Habeas Corpus means 'to have the body' (release: 4)."
+    "explanation": "Mandamus–do duty, Certiorari–quash order, Prohibition–restrain, Habeas Corpus–release."
   },
   {
     "id": "c11-pol-2-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol2Mcqs = [
       "D):   Both A and R are true, and R is the correct explanation of A"
     ],
     "correctAnswer": "D",
-    "explanation": "Both statements are true. Feudal landlords continuously used Article 19(1)(f) and Article 31 to stall Zamindari abolition and agrarian reforms, leading to the 44th Amendment removing it from Part III."
+    "explanation": "Both true: property rights blocked land reforms, so the 44th Amendment removed them."
   }
 ];

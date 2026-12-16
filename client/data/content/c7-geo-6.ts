@@ -144,6 +144,126 @@ export const c7Geo6: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>Kaziranga is a world heritage site located in Assam, famous for rhinoceros protection.</div>"
+    },
+    {
+      "id": "cg6-mcq-11",
+      "question": "<div style='text-align: justify;'>Toucans and hummingbirds of the Amazon rainforest are:</div>",
+      "options": [
+        "A):   Birds",
+        "B):   Fish",
+        "C):   Insects",
+        "D):   Trees"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Toucans and hummingbirds are birds of the Amazon rainforest.</div>"
+    },
+    {
+      "id": "cg6-mcq-12",
+      "question": "<div style='text-align: justify;'>Which cash crops are grown in the Amazon Basin?</div>",
+      "options": [
+        "A):   Sugarcane and jute",
+        "B):   Wheat and gram",
+        "C):   Maize and millets",
+        "D):   Cocoa and coffee"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>People of the Amazon Basin grow cocoa and coffee as cash crops.</div>"
+    },
+    {
+      "id": "cg6-mcq-13",
+      "question": "<div style='text-align: justify;'>The climate of the Amazon Basin throughout the year is:</div>",
+      "options": [
+        "A):   Cold and dry",
+        "B):   Cold and wet",
+        "C):   Hot and dry",
+        "D):   Hot and wet"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Amazon Basin lies near the equator, so it is hot and wet all year.</div>"
+    },
+    {
+      "id": "cg6-mcq-14",
+      "question": "<div style='text-align: justify;'>Which cash crops are grown in the Ganga-Brahmaputra Basin?</div>",
+      "options": [
+        "A):   Cocoa and coffee",
+        "B):   Tapioca and pineapple",
+        "C):   Sugarcane and jute",
+        "D):   Manioc and sweet potato"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Sugarcane and jute are cash crops of the Ganga-Brahmaputra Basin.</div>"
+    },
+    {
+      "id": "cg6-mcq-15",
+      "question": "<div style='text-align: justify;'>The largest rainforest in the world is the:</div>",
+      "options": [
+        "A):   Amazon Rainforest",
+        "B):   Kaziranga Forest",
+        "C):   Himalayan Forest",
+        "D):   Sundarbans Forest"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Amazon Basin supports the world's largest rainforest.</div>"
+    },
+    {
+      "id": "cg6-mcq-16",
+      "question": "<div style='text-align: justify;'>Deodars and firs are a type of:</div>",
+      "options": [
+        "A):   Shrubs",
+        "B):   Deciduous trees",
+        "C):   Grasses",
+        "D):   Coniferous trees"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Deodars and firs have needle-like leaves and cones, so they are coniferous.</div>"
+    },
+    {
+      "id": "cg6-mcq-17",
+      "question": "<div style='text-align: justify;'>The Bengal tiger is found in the:</div>",
+      "options": [
+        "A):   Amazon Basin",
+        "B):   Mountains",
+        "C):   Deserts",
+        "D):   Delta area of the Ganga and Brahmaputra"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Bengal tigers live in the delta area of the Ganga and the Brahmaputra.</div>"
+    },
+    {
+      "id": "cg6-mcq-18",
+      "question": "<div style='text-align: justify;'>Which of these cities is located on the River Ganga?</div>",
+      "options": [
+        "A):   Mumbai",
+        "B):   Chennai",
+        "C):   Patna",
+        "D):   Jaipur"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Patna, Varanasi, Kanpur and Haridwar lie on the River Ganga.</div>"
+    },
+    {
+      "id": "cg6-mcq-19",
+      "question": "<div style='text-align: justify;'>Paddy grows well in which type of soil?</div>",
+      "options": [
+        "A):   Alluvial soil",
+        "B):   Sandy soil",
+        "C):   Rocky soil",
+        "D):   Desert soil"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Paddy needs fertile alluvial soil and plenty of water.</div>"
+    },
+    {
+      "id": "cg6-mcq-20",
+      "question": "<div style='text-align: justify;'>The rainforests are depleting mainly because of:</div>",
+      "options": [
+        "A):   Heavy rainfall",
+        "B):   Wild animals",
+        "C):   Migrating birds",
+        "D):   Large-scale clearing of trees"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Trees are cut on a large scale for farms, roads and industries.</div>"
     }
   ],
   "summary": []

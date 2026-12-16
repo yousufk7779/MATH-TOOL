@@ -147,6 +147,126 @@ export const c7Sci10: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>An electric bell has an electromagnet. It works on the magnetic effect.</div>"
+    },
+    {
+      "id": "c7-sci-10-mcq-11",
+      "question": "<div style='text-align: justify;'>Symbols are used in circuit diagrams because they:</div>",
+      "options": [
+        "A):   Make the diagrams easy to draw",
+        "B):   Make current flow faster",
+        "C):   Save electricity",
+        "D):   Make bulbs glow brighter"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Symbols make circuit diagrams easy to draw.</div>"
+    },
+    {
+      "id": "c7-sci-10-mcq-12",
+      "question": "<div style='text-align: justify;'>To make a battery, the positive terminal of one cell is joined to the:</div>",
+      "options": [
+        "A):   Positive terminal of the next cell",
+        "B):   Bulb",
+        "C):   Switch",
+        "D):   Negative terminal of the next cell"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>In a battery, the + terminal of one cell joins the − terminal of the next.</div>"
+    },
+    {
+      "id": "c7-sci-10-mcq-13",
+      "question": "<div style='text-align: justify;'>An electromagnet is a coil of wire wound around a piece of:</div>",
+      "options": [
+        "A):   Plastic",
+        "B):   Wood",
+        "C):   Iron",
+        "D):   Glass"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>An electromagnet is a coil of wire wound around an iron core.</div>"
+    },
+    {
+      "id": "c7-sci-10-mcq-14",
+      "question": "<div style='text-align: justify;'>A compass needle near a wire deflects when current flows because the wire:</div>",
+      "options": [
+        "A):   Becomes cold",
+        "B):   Gives out light",
+        "C):   Melts",
+        "D):   Behaves like a magnet"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A current-carrying wire behaves like a magnet and deflects the needle.</div>"
+    },
+    {
+      "id": "c7-sci-10-mcq-15",
+      "question": "<div style='text-align: justify;'>A room heater becomes hot due to the:</div>",
+      "options": [
+        "A):   Heating effect of current",
+        "B):   Magnetic effect of current",
+        "C):   Light of a bulb",
+        "D):   Compass needle"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A heater becomes hot because of the heating effect of current.</div>"
+    },
+    {
+      "id": "c7-sci-10-mcq-16",
+      "question": "<div style='text-align: justify;'>A fuse wire melts when:</div>",
+      "options": [
+        "A):   The switch is off",
+        "B):   No current flows",
+        "C):   The current is too large",
+        "D):   A new bulb is used"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A large current heats the fuse wire, so it melts and breaks the circuit.</div>"
+    },
+    {
+      "id": "c7-sci-10-mcq-17",
+      "question": "<div style='text-align: justify;'>An electromagnet can separate ______ from garbage.</div>",
+      "options": [
+        "A):   Plastic bags",
+        "B):   Paper",
+        "C):   Iron pieces",
+        "D):   Cloth"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>An electromagnet attracts iron, but not plastic, paper or cloth.</div>"
+    },
+    {
+      "id": "c7-sci-10-mcq-18",
+      "question": "<div style='text-align: justify;'>A bulb in a circuit may not glow if:</div>",
+      "options": [
+        "A):   The bulb is fused",
+        "B):   The switch is ON",
+        "C):   The cells are new",
+        "D):   The connections are tight"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A fused bulb breaks the circuit, so current cannot flow.</div>"
+    },
+    {
+      "id": "c7-sci-10-mcq-19",
+      "question": "<div style='text-align: justify;'>A fuse should not be replaced by an ordinary wire because the wire:</div>",
+      "options": [
+        "A):   Is costly",
+        "B):   Glows brightly",
+        "C):   Attracts iron",
+        "D):   May not melt and can cause a fire"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>An ordinary wire may not melt in a surge and can cause fires.</div>"
+    },
+    {
+      "id": "c7-sci-10-mcq-20",
+      "question": "<div style='text-align: justify;'>Like a fuse, an MCB is used to:</div>",
+      "options": [
+        "A):   Light a room",
+        "B):   Produce heat",
+        "C):   Make a magnet",
+        "D):   Protect a circuit from damage"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Fuses and MCBs are safety devices that protect circuits from damage.</div>"
     }
   ],
   "summary": [],

@@ -18,7 +18,7 @@ export const c12Pol14Mcqs = [
       "D):   1984"
     ],
     "correctAnswer": "A",
-    "explanation": "Punjab was reorganized on linguistic lines in 1966, carving out Haryana as a separate Hindi-speaking state."
+    "explanation": "Punjab was reorganised in 1966 and Haryana became a separate Hindi-speaking state."
   },
   {
     "id": "c12-pol-14-mcq-2",
@@ -30,7 +30,7 @@ export const c12Pol14Mcqs = [
       "D):   1985"
     ],
     "correctAnswer": "B",
-    "explanation": "The Anandpur Sahib Resolution demanding greater state autonomy for Punjab was passed in 1973."
+    "explanation": "The Akali Dal passed the Anandpur Sahib Resolution for more state autonomy in 1973."
   },
   {
     "id": "c12-pol-14-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol14Mcqs = [
       "D):   Operation Cactus"
     ],
     "correctAnswer": "C",
-    "explanation": "Operation Blue Star was conducted in June 1984 to flush out armed militants from the Golden Temple complex."
+    "explanation": "Operation Blue Star (June 1984) removed armed militants from the Golden Temple."
   },
   {
     "id": "c12-pol-14-mcq-4",
@@ -54,7 +54,7 @@ export const c12Pol14Mcqs = [
       "D):   Maharaja Hari Singh"
     ],
     "correctAnswer": "D",
-    "explanation": "Maharaja Hari Singh signed the Instrument of Accession on 26 October 1947 following tribal invasion from Pakistan."
+    "explanation": "Maharaja Hari Singh signed the Instrument of Accession on 26 October 1947."
   },
   {
     "id": "c12-pol-14-mcq-5",
@@ -66,7 +66,7 @@ export const c12Pol14Mcqs = [
       "D):   SFI"
     ],
     "correctAnswer": "A",
-    "explanation": "AASU (All Assam Students Union) spearheaded the mass agitation against illegal immigrants in Assam."
+    "explanation": "AASU (All Assam Students Union) led the movement against illegal immigrants in Assam."
   },
   {
     "id": "c12-pol-14-mcq-6",
@@ -78,7 +78,7 @@ export const c12Pol14Mcqs = [
       "D):   1 January 1980"
     ],
     "correctAnswer": "B",
-    "explanation": "The Assam Accord established 24 March 1971 as the cutoff date for detecting and deporting illegal migrants."
+    "explanation": "The Assam Accord fixed 24 March 1971 as the cut-off date for detecting foreigners."
   },
   {
     "id": "c12-pol-14-mcq-7",
@@ -90,7 +90,7 @@ export const c12Pol14Mcqs = [
       "D):   Prafulla Kumar Mahanta"
     ],
     "correctAnswer": "C",
-    "explanation": "Laldenga founded the MNF following the 1959 Mautam famine and signed the 1986 Mizoram Peace Accord."
+    "explanation": "Laldenga founded the MNF and signed the Mizoram Peace Accord with Rajiv Gandhi in 1986."
   },
   {
     "id": "c12-pol-14-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol14Mcqs = [
       "D):   Asom Gana Parishad (AGP)"
     ],
     "correctAnswer": "D",
-    "explanation": "The AASU leadership founded the Asom Gana Parishad (AGP), winning the Assam state elections in December 1985."
+    "explanation": "AASU leaders formed the Asom Gana Parishad and won the Assam elections in 1985."
   },
   {
     "id": "c12-pol-14-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol14Mcqs = [
       "D):   Encouraging states to secede from the Union whenever disagreements arise"
     ],
     "correctAnswer": "A",
-    "explanation": "The Indian model views regional diversities as normal components of democracy, accommodating them through federal power sharing."
+    "explanation": "India treats regional diversity as a normal part of democracy and accommodates it."
   },
   {
     "id": "c12-pol-14-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol14Mcqs = [
       "D):   The cancellation of the Indian Constitution"
     ],
     "correctAnswer": "B",
-    "explanation": "The assassination was followed by horrific anti-Sikh riots across Delhi and northern cities resulting in over 2,000 deaths."
+    "explanation": "Indira Gandhi's assassination was followed by anti-Sikh riots killing over 2,000 Sikhs."
   },
   {
     "id": "c12-pol-14-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol14Mcqs = [
       "D):   It partitioned the state into two Union Territories"
     ],
     "correctAnswer": "C",
-    "explanation": "The agreement reached by Indira Gandhi and Sheikh Abdullah in 1974 (signed in February 1975) brought Sheikh Abdullah back as Chief Minister within the Indian constitutional framework, with J&K's relationship governed by Article 370."
+    "explanation": "The accord made Sheikh Abdullah Chief Minister again, with J&K under Article 370."
   },
   {
     "id": "c12-pol-14-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol14Mcqs = [
       "D):   The blatant rigging of the 1987 J&K Assembly elections against the Muslim United Front (MUF)"
     ],
     "correctAnswer": "D",
-    "explanation": "The widespread manipulation of the 1987 elections alienated Kashmiri youth, driving many into armed separatist militancy."
+    "explanation": "The rigged 1987 elections angered Kashmiri youth and pushed many into militancy."
   },
   {
     "id": "c12-pol-14-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol14Mcqs = [
       "D):   A cloudburst and glacial lake outburst"
     ],
     "correctAnswer": "A",
-    "explanation": "The Mautam famine of 1959 and the Assam government's apathy led Laldenga to form the Mizo National Front to fight for independence."
+    "explanation": "The 1959 Mautam famine and Assam's neglect led to the Mizo National Front's revolt."
   },
   {
     "id": "c12-pol-14-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol14Mcqs = [
       "D):   The Wagah Border Corridor"
     ],
     "correctAnswer": "B",
-    "explanation": "The Siliguri Corridor, often termed the 'Chicken's Neck', is a narrow 22-km land strip connecting the North East with mainland India."
+    "explanation": "The Siliguri Corridor or 'Chicken's Neck' links the North East with mainland India."
   },
   {
     "id": "c12-pol-14-mcq-15",
@@ -186,7 +186,7 @@ export const c12Pol14Mcqs = [
       "D):   Rehabilitation of youth affected by violence and withdrawal of AFSPA"
     ],
     "correctAnswer": "C",
-    "explanation": "The Punjab Accord was an agreement within the Indian constitutional framework; granting independence or Khalistan was never part of it."
+    "explanation": "The Punjab Accord was within the Constitution; independence was never part of it."
   },
   {
     "id": "c12-pol-14-mcq-16",
@@ -198,7 +198,7 @@ export const c12Pol14Mcqs = [
       "D):   Both (A) and (R) are true, and (R) is the correct explanation of (A)"
     ],
     "correctAnswer": "D",
-    "explanation": "The Mizo Accord was a stellar success because the MNF laid down arms, joined the electoral mainstream, and Mizoram became one of India's most peaceful states."
+    "explanation": "Both true; the MNF gave up arms, Laldenga became Chief Minister and peace returned."
   },
   {
     "id": "c12-pol-14-mcq-17",
@@ -210,7 +210,7 @@ export const c12Pol14Mcqs = [
       "D):   (A) is false, but (R) is true"
     ],
     "correctAnswer": "A",
-    "explanation": "Both statements are false. Regional aspirations are healthy democratic expressions for autonomy, and regional parties (like DMK, TDP, Akali Dal) operate within the Indian constitutional framework."
+    "explanation": "Both false; regional demands are democratic and parties work within the Constitution."
   },
   {
     "id": "c12-pol-14-mcq-18",
@@ -222,7 +222,7 @@ export const c12Pol14Mcqs = [
       "D):   1-(iv), 2-(iii), 3-(ii), 4-(i)"
     ],
     "correctAnswer": "B",
-    "explanation": "Laldenga led Mizoram; Longowal led Akali Dal in Punjab; Mahanta led AASU in Assam; Sheikh Abdullah led Kashmir."
+    "explanation": "Laldenga–Mizoram, Longowal–Punjab, Mahanta–Assam, Sheikh Abdullah–J&K."
   },
   {
     "id": "c12-pol-14-mcq-19",
@@ -234,7 +234,7 @@ export const c12Pol14Mcqs = [
       "D):   1 — 3 — 2 — 4"
     ],
     "correctAnswer": "C",
-    "explanation": "Anandpur Sahib Resolution (1973) → Operation Blue Star (June 1984) → Assam Accord (August 1985) → Mizoram Peace Accord (1986)."
+    "explanation": "Anandpur Sahib (1973) → Blue Star (1984) → Assam Accord (1985) → Mizo Accord (1986)."
   },
   {
     "id": "c12-pol-14-mcq-20",
@@ -246,6 +246,6 @@ export const c12Pol14Mcqs = [
       "D):   Autonomous District Councils with legislative and executive powers"
     ],
     "correctAnswer": "D",
-    "explanation": "The Sixth Schedule provides for Autonomous District Councils (ADCs) with powers to make laws on land, forests, and customs for tribal populations."
+    "explanation": "The Sixth Schedule gives tribal areas Autonomous District Councils with law-making powers."
   }
 ];

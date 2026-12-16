@@ -610,12 +610,16 @@ export const c9Math8: ChapterContent = {
       question: "The longest chord of a circle is its:",
       options: ["Radius", "Secant", "Diameter", "Tangent"],
       correctAnswer: "C",
+
+      explanation: "The diameter passes through the centre, so it is the longest chord.",
     },
     {
       id: "m2",
       question: "Equal chords of a circle subtend _____ angles at the centre.",
       options: ["Equal", "Complementary", "Supplementary", "90°"],
       correctAnswer: "A",
+
+      explanation: "Equal chords of a circle subtend equal angles at the centre.",
     },
     {
       id: "m3",
@@ -627,24 +631,32 @@ export const c9Math8: ChapterContent = {
         "None",
       ],
       correctAnswer: "B",
+
+      explanation: "The perpendicular from the centre to a chord bisects the chord.",
     },
     {
       id: "m4",
       question: "Angles in the same segment of a circle are:",
       options: ["Supplementary", "Complementary", "Equal", "Unequal"],
       correctAnswer: "C",
+
+      explanation: "Angles in the same segment of a circle are equal.",
     },
     {
       id: "m5",
       question: "The angle subtended by a semicircle at the circumference is:",
       options: ["45°", "60°", "90°", "180°"],
       correctAnswer: "C",
+
+      explanation: "The angle in a semicircle is a right angle, i.e. 90°.",
     },
     {
       id: "m6",
       question: "In a cyclic quadrilateral, the sum of opposite angles is:",
       options: ["90°", "180°", "270°", "360°"],
       correctAnswer: "B",
+
+      explanation: "Opposite angles of a cyclic quadrilateral add up to 180°.",
     },
     {
       id: "m7",
@@ -652,12 +664,16 @@ export const c9Math8: ChapterContent = {
         "If the radius of a circle is 5cm, the length of the diameter is:",
       options: ["2.5cm", "5cm", "10cm", "25cm"],
       correctAnswer: "C",
+
+      explanation: "Diameter = 2 × radius = 2 × 5 = 10 cm.",
     },
     {
       id: "m8",
       question: "The region between an arc and two radii is called a:",
       options: ["Segment", "Sector", "Chord", "Semicircle"],
       correctAnswer: "B",
+
+      explanation: "The region between an arc and the two radii to its ends is a sector.",
     },
     {
       id: "m9",
@@ -665,6 +681,8 @@ export const c9Math8: ChapterContent = {
         "The number of circles passing through three non-collinear points is:",
       options: ["One", "Two", "Infinite", "None"],
       correctAnswer: "A",
+
+      explanation: "Exactly one circle passes through three non-collinear points.",
     },
     {
       id: "m10",
@@ -672,6 +690,78 @@ export const c9Math8: ChapterContent = {
         "If arc AB subtends ∠AOB = 100° at the centre O, then the angle it subtends at any point on the remaining part of the circle is:",
       options: ["50°", "100°", "200°", "80°"],
       correctAnswer: "A",
+
+      explanation: "The angle on the circle is half the angle at the centre: 100° ÷ 2 = 50°.",
+    },
+    {
+      id: "m11",
+      question: "The line segment joining any two points on a circle is called a:",
+      options: ["Radius", "Arc", "Sector", "Chord"],
+      correctAnswer: "D",
+      explanation: "A chord joins any two points on the circle.",
+    },
+    {
+      id: "m12",
+      question: "The fixed distance of every point of a circle from its centre is called the:",
+      options: ["Radius", "Chord", "Arc", "Segment"],
+      correctAnswer: "A",
+      explanation: "The fixed distance from the centre to the circle is the radius.",
+    },
+    {
+      id: "m13",
+      question: "Chords that are equidistant from the centre of a circle are:",
+      options: ["Parallel", "Perpendicular", "Unequal", "Equal in length"],
+      correctAnswer: "D",
+      explanation: "Chords equidistant from the centre of a circle are equal in length.",
+    },
+    {
+      id: "m14",
+      question: "Circles having the same centre but different radii are called:",
+      options: ["Congruent circles", "Concentric circles", "Equal circles", "Cyclic circles"],
+      correctAnswer: "B",
+      explanation: "Circles with the same centre and different radii are concentric.",
+    },
+    {
+      id: "m15",
+      question: "The line from the centre of a circle to the mid-point of a chord makes an angle of ___ with the chord.",
+      options: ["45°", "60°", "90°", "180°"],
+      correctAnswer: "C",
+      explanation: "The line from the centre that bisects a chord is perpendicular to it.",
+    },
+    {
+      id: "m16",
+      question: "A chord of length 8 cm is at a distance of 3 cm from the centre. The radius of the circle is:",
+      options: ["4 cm", "5 cm", "7 cm", "11 cm"],
+      correctAnswer: "B",
+      explanation: "Half chord = 4 cm, so r = √(4² + 3²) = √25 = 5 cm.",
+    },
+    {
+      id: "m17",
+      question: "In a cyclic quadrilateral ABCD, ∠A = 70°. Then ∠C is:",
+      options: ["70°", "20°", "90°", "110°"],
+      correctAnswer: "D",
+      explanation: "Opposite angles add to 180°, so ∠C = 180° − 70° = 110°.",
+    },
+    {
+      id: "m18",
+      question: "A quadrilateral whose four vertices all lie on a circle is called a:",
+      options: ["Cyclic quadrilateral", "Concentric quadrilateral", "Trapezium", "Kite"],
+      correctAnswer: "A",
+      explanation: "A quadrilateral with all four vertices on a circle is cyclic.",
+    },
+    {
+      id: "m19",
+      question: "Two circles with equal radii are called:",
+      options: ["Concentric circles", "Cyclic circles", "Similar arcs", "Congruent circles"],
+      correctAnswer: "D",
+      explanation: "Circles with equal radii are congruent circles.",
+    },
+    {
+      id: "m20",
+      question: "A diameter divides a circle into two equal arcs. Each arc is called a:",
+      options: ["Sector", "Chord", "Segment", "Semicircle"],
+      correctAnswer: "D",
+      explanation: "Each of the two equal arcs made by a diameter is a semicircle.",
     },
   ],
 };

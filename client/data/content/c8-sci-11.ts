@@ -41,7 +41,7 @@ export const c8Sci11: ChapterContent = {
         "D):   Never"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>This is a law of reflection. It is always true.</div>"
+      "explanation": "<div style='text-align: justify;'>This is a law of reflection, so it is always true.</div>"
     },
     {
       "id": "c8-sci-11-mcq-2",
@@ -53,7 +53,7 @@ export const c8Sci11: ChapterContent = {
         "D):   real, behind the mirror and of the same size"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The image in a plane mirror is virtual, behind the mirror and of the same size as the object.</div>"
+      "explanation": "<div style='text-align: justify;'>A plane mirror forms a virtual image, behind it and of the same size as the object.</div>"
     },
     {
       "id": "c8-sci-11-mcq-3",
@@ -65,7 +65,7 @@ export const c8Sci11: ChapterContent = {
         "D):   Angle of incidence is never equal to angle of reflection"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>By the law of reflection, the angle of incidence is always equal to the angle of reflection.</div>"
+      "explanation": "<div style='text-align: justify;'>By the law of reflection, angle of incidence always equals angle of reflection.</div>"
     },
     {
       "id": "c8-sci-11-mcq-4",
@@ -113,7 +113,7 @@ export const c8Sci11: ChapterContent = {
         "D):   Optic nerves"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Rods are sensitive to dim light. Cones are sensitive to bright light and colours.</div>"
+      "explanation": "<div style='text-align: justify;'>Rods are sensitive to dim light, while cones work in bright light and see colours.</div>"
     },
     {
       "id": "c8-sci-11-mcq-8",
@@ -150,6 +150,126 @@ export const c8Sci11: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>The cornea is the front transparent part of the eye.</div>"
+    },
+    {
+      "id": "c8-sci-11-mcq-11",
+      "question": "<div style='text-align: justify;'>Reflection of light from a rough surface is called:</div>",
+      "options": [
+        "A):   Diffused reflection",
+        "B):   Regular reflection",
+        "C):   Dispersion",
+        "D):   Refraction"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A rough surface reflects rays in different directions, so it is diffused reflection.</div>"
+    },
+    {
+      "id": "c8-sci-11-mcq-12",
+      "question": "<div style='text-align: justify;'>Which of the following gives regular reflection?</div>",
+      "options": [
+        "A):   Chalk powder",
+        "B):   Cardboard",
+        "C):   A piece of paper",
+        "D):   A mirror"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A mirror is smooth and polished, so it gives regular reflection.</div>"
+    },
+    {
+      "id": "c8-sci-11-mcq-13",
+      "question": "<div style='text-align: justify;'>A person stands 1 m in front of a plane mirror. How far does he seem to be from his image?</div>",
+      "options": [
+        "A):   1 m",
+        "B):   0.5 m",
+        "C):   3 m",
+        "D):   2 m"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The image is 1 m behind the mirror, so the distance is 1 m + 1 m = 2 m.</div>"
+    },
+    {
+      "id": "c8-sci-11-mcq-14",
+      "question": "<div style='text-align: justify;'>If the reflected ray makes an angle of 90° with the incident ray, the angle of incidence is:</div>",
+      "options": [
+        "A):   45°",
+        "B):   90°",
+        "C):   30°",
+        "D):   60°"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>∠i + ∠r = 90° and ∠i = ∠r, so ∠i = 45°.</div>"
+    },
+    {
+      "id": "c8-sci-11-mcq-15",
+      "question": "<div style='text-align: justify;'>How many images of a candle are formed between two parallel plane mirrors?</div>",
+      "options": [
+        "A):   One",
+        "B):   Two",
+        "C):   Four",
+        "D):   Infinite"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Each image acts as an object for the other mirror, so the images never end.</div>"
+    },
+    {
+      "id": "c8-sci-11-mcq-16",
+      "question": "<div style='text-align: justify;'>In dim light, the size of the pupil becomes:</div>",
+      "options": [
+        "A):   Larger",
+        "B):   Smaller",
+        "C):   Zero",
+        "D):   Same as in bright light"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>In dim light the pupil becomes larger to let more light into the eye.</div>"
+    },
+    {
+      "id": "c8-sci-11-mcq-17",
+      "question": "<div style='text-align: justify;'>Night birds like the owl have:</div>",
+      "options": [
+        "A):   Fewer cones than rods",
+        "B):   More cones than rods",
+        "C):   No rods at all",
+        "D):   No retina"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Rods work in dim light, so night birds have more rods and fewer cones.</div>"
+    },
+    {
+      "id": "c8-sci-11-mcq-18",
+      "question": "<div style='text-align: justify;'>In a plane mirror, the image of your right hand looks like a:</div>",
+      "options": [
+        "A):   Right hand",
+        "B):   Bigger right hand",
+        "C):   Left hand",
+        "D):   Smaller right hand"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>In a plane mirror, right appears as left and left appears as right.</div>"
+    },
+    {
+      "id": "c8-sci-11-mcq-19",
+      "question": "<div style='text-align: justify;'>Which instrument uses mirrors to show beautiful symmetrical patterns?</div>",
+      "options": [
+        "A):   Telescope",
+        "B):   Microscope",
+        "C):   Thermometer",
+        "D):   Kaleidoscope"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A kaleidoscope uses tilted mirrors to make regular symmetrical patterns.</div>"
+    },
+    {
+      "id": "c8-sci-11-mcq-20",
+      "question": "<div style='text-align: justify;'>The retina sends signals to the brain through the:</div>",
+      "options": [
+        "A):   Iris",
+        "B):   Cornea",
+        "C):   Pupil",
+        "D):   Optic nerve"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The retina sends signals to the brain through the optic nerve.</div>"
     }
   ],
   "examples": [],

@@ -10,12 +10,12 @@ export const c12Bot3Mcqs = [
     "question": "The inherent genetic capacity of a single plant cell to regenerate into a whole complete plant is termed:",
     "options": [
       "A):   Pleiotropy",
-      "B):   Cellular Totipotency",
+      "B):   Apomixis",
       "C):   Parthenogenesis",
-      "D):   Apomixis"
+      "D):   Cellular Totipotency"
     ],
-    "correctAnswer": "b",
-    "explanation": "Cellular totipotency is the intrinsic capability of a plant cell to divide, differentiate, and regenerate an entire plant under sterile in vitro conditions."
+    "correctAnswer": "d",
+    "explanation": "Totipotency is the power of one plant cell to grow into a whole new plant."
   },
   {
     "id": "c12-bot-3-mcq-2",
@@ -27,7 +27,7 @@ export const c12Bot3Mcqs = [
       "D):   Secondary xylem"
     ],
     "correctAnswer": "a",
-    "explanation": "Apical and axillary shoot meristems are free from viruses due to rapid cell division and high auxin concentration, making meristem culture ideal for obtaining virus-free plants."
+    "explanation": "The shoot apical meristem is free of virus even in an infected plant, so it is cultured."
   },
   {
     "id": "c12-bot-3-mcq-3",
@@ -39,7 +39,7 @@ export const c12Bot3Mcqs = [
       "D):   Agar-agar"
     ],
     "correctAnswer": "c",
-    "explanation": "Polyethylene Glycol (PEG) acts as a chemical fusogen that facilitates protoplast membrane fusion during somatic hybridization."
+    "explanation": "Polyethylene glycol (PEG) is a chemical that makes naked protoplasts fuse."
   },
   {
     "id": "c12-bot-3-mcq-4",
@@ -51,7 +51,7 @@ export const c12Bot3Mcqs = [
       "D):   Vitamin A"
     ],
     "correctAnswer": "c",
-    "explanation": "LAB ferments lactose into lactic acid, coagulating milk protein while significantly enhancing Vitamin B₁₂ content."
+    "explanation": "LAB turn lactose into lactic acid, curdling milk and raising its vitamin B₁₂."
   },
   {
     "id": "c12-bot-3-mcq-5",
@@ -63,19 +63,19 @@ export const c12Bot3Mcqs = [
       "D):   Lactobacillus"
     ],
     "correctAnswer": "a",
-    "explanation": "Propionibacterium freudenreichii/shermanii produces large amounts of carbon dioxide gas during ripening, creating characteristic large holes in Swiss cheese."
+    "explanation": "Propionibacterium shermanii gives off a lot of CO₂, which makes the holes in Swiss cheese."
   },
   {
     "id": "c12-bot-3-mcq-6",
     "question": "The first commercially discovered antibiotic Penicillin was isolated by Alexander Fleming from:",
     "options": [
       "A):   Streptomyces griseus",
-      "B):   Penicillium notatum",
+      "B):   Bacillus subtilis",
       "C):   Aspergillus niger",
-      "D):   Bacillus subtilis"
+      "D):   Penicillium notatum"
     ],
-    "correctAnswer": "b",
-    "explanation": "Alexander Fleming discovered penicillin in 1928 as an antibacterial secretion from the mold Penicillium notatum."
+    "correctAnswer": "d",
+    "explanation": "Fleming discovered penicillin from the mould Penicillium notatum in 1928."
   },
   {
     "id": "c12-bot-3-mcq-7",
@@ -99,7 +99,7 @@ export const c12Bot3Mcqs = [
       "D):   Streptokinase"
     ],
     "correctAnswer": "d",
-    "explanation": "Streptokinase produced by Streptococcus bacteria dissolves intravascular blood clots in myocardial infarction patients."
+    "explanation": "Streptokinase from Streptococcus dissolves blood clots in heart attack patients."
   },
   {
     "id": "c12-bot-3-mcq-9",
@@ -111,43 +111,43 @@ export const c12Bot3Mcqs = [
       "D):   Neurospora crassa"
     ],
     "correctAnswer": "a",
-    "explanation": "Cyclosporin A is an immunosuppressive drug obtained from the fungus Trichoderma polysporum used to prevent organ rejection."
+    "explanation": "Cyclosporin A comes from the fungus Trichoderma polysporum; it stops organ rejection."
   },
   {
     "id": "c12-bot-3-mcq-10",
     "question": "Statins, which lower blood cholesterol by competitively inhibiting HMG-CoA reductase, are extracted from the yeast:",
     "options": [
       "A):   Saccharomyces cerevisiae",
-      "B):   Monascus purpureus",
+      "B):   Methanobacterium",
       "C):   Candida albicans",
-      "D):   Methanobacterium"
+      "D):   Monascus purpureus"
     ],
-    "correctAnswer": "b",
-    "explanation": "Statins are produced by the yeast Monascus purpureus and act as competitive inhibitors of the cholesterol-synthesizing enzyme HMG-CoA reductase."
+    "correctAnswer": "d",
+    "explanation": "Statins from the yeast Monascus purpureus block the enzyme that makes cholesterol."
   },
   {
     "id": "c12-bot-3-mcq-11",
     "question": "During secondary sewage treatment, 'flocs' are structurally composed of:",
     "options": [
       "A):   Anaerobic bacteria and viruses",
-      "B):   Aerobic bacteria intertwined with fungal filaments",
+      "B):   Cyanobacteria and protozoans",
       "C):   Methanogenic bacteria and algae",
-      "D):   Cyanobacteria and protozoans"
+      "D):   Aerobic bacteria intertwined with fungal filaments"
     ],
-    "correctAnswer": "b",
-    "explanation": "Flocs are mesh-like colonies of aerobic bacteria associated with fungal filaments that rapidly digest organic pollutants in aeration tanks."
+    "correctAnswer": "d",
+    "explanation": "Flocs are masses of aerobic bacteria joined with fungal threads that digest organic waste."
   },
   {
     "id": "c12-bot-3-mcq-12",
     "question": "A high value of Biochemical Oxygen Demand (BOD) in a water sample indicates:",
     "options": [
-      "A):   Water is pure and highly potable",
-      "B):   Water is heavily polluted with organic matter",
+      "A):   Water is heavily polluted with organic matter",
+      "B):   Water is pure and highly potable",
       "C):   Water has high dissolved oxygen concentration",
       "D):   Water contains zero microbial activity"
     ],
-    "correctAnswer": "b",
-    "explanation": "High BOD means that microbes require high amounts of oxygen to decompose excessive organic matter, indicating severe water pollution."
+    "correctAnswer": "a",
+    "explanation": "High BOD means microbes need much oxygen to break down a lot of organic waste."
   },
   {
     "id": "c12-bot-3-mcq-13",
@@ -159,7 +159,7 @@ export const c12Bot3Mcqs = [
       "D):   Carbon monoxide + Helium"
     ],
     "correctAnswer": "a",
-    "explanation": "Biogas generated by methanogens contains 50–70% Methane (CH₄), 30–40% CO₂, and traces of H₂ and H₂S."
+    "explanation": "Biogas from methanogens is mostly methane (50–70%) with CO₂ and traces of H₂S."
   },
   {
     "id": "c12-bot-3-mcq-14",
@@ -171,7 +171,7 @@ export const c12Bot3Mcqs = [
       "D):   Silkworm"
     ],
     "correctAnswer": "b",
-    "explanation": "Ladybird beetles with distinctive red and black markings are voracious predators of destructive agricultural aphids."
+    "explanation": "Ladybird beetles, with red and black marks, eat aphids and so control them."
   },
   {
     "id": "c12-bot-3-mcq-15",
@@ -183,7 +183,7 @@ export const c12Bot3Mcqs = [
       "D):   Soil-borne root rot fungi"
     ],
     "correctAnswer": "b",
-    "explanation": "Baculoviruses are narrow-spectrum, species-specific pathogens that kill target arthropods without harming beneficial insects, birds, fish, or mammals."
+    "explanation": "Baculoviruses are species-specific and narrow-spectrum, so they harm no non-target life."
   },
   {
     "id": "c12-bot-3-mcq-16",
@@ -195,7 +195,7 @@ export const c12Bot3Mcqs = [
       "D):   Calcium"
     ],
     "correctAnswer": "b",
-    "explanation": "Mycorrhizal fungi absorb phosphorus from soil and transfer it to the host plant while providing resistance against root-borne pathogens."
+    "explanation": "Glomus fungi absorb phosphorus from the soil and pass it to the plant."
   },
   {
     "id": "c12-bot-3-mcq-17",
@@ -207,7 +207,7 @@ export const c12Bot3Mcqs = [
       "D):   Frankia"
     ],
     "correctAnswer": "a",
-    "explanation": "Anabaena azollae fixes atmospheric nitrogen within the cavities of Azolla fronds, widely boosting soil nitrogen in rice fields."
+    "explanation": "Anabaena azollae lives in Azolla leaves and fixes nitrogen, enriching paddy fields."
   },
   {
     "id": "c12-bot-3-mcq-18",
@@ -219,7 +219,7 @@ export const c12Bot3Mcqs = [
       "D):   Presence of salivary amylase"
     ],
     "correctAnswer": "b",
-    "explanation": "The alkaline pH (pH > 8.5) in the insect midgut solubilizes Cry protein crystals, activating the toxin to bind epithelial receptors and form lethal pores."
+    "explanation": "The alkaline pH of the insect gut dissolves the crystals and activates the toxin."
   },
   {
     "id": "c12-bot-3-mcq-19",
@@ -243,7 +243,7 @@ export const c12Bot3Mcqs = [
       "D):   Lipopolysaccharides"
     ],
     "correctAnswer": "b",
-    "explanation": "RNAi is triggered by double-stranded RNA (dsRNA), which is processed into siRNAs to guide the RISC complex to cleave and silence complementary mRNA."
+    "explanation": "RNAi starts with double-stranded RNA, which silences the matching mRNA."
   },
   {
     "id": "c12-bot-3-mcq-21",
@@ -255,7 +255,7 @@ export const c12Bot3Mcqs = [
       "D):   Essential amino acid Lysine"
     ],
     "correctAnswer": "c",
-    "explanation": "Golden Rice is genetically engineered with daffodil genes to produce β-carotene (provitamin A) in the grain endosperm to prevent night blindness."
+    "explanation": "Golden Rice is engineered to make β-carotene (provitamin A) in its grain."
   },
   {
     "id": "c12-bot-3-mcq-22",
@@ -267,7 +267,7 @@ export const c12Bot3Mcqs = [
       "D):   Ancylostoma duodenale"
     ],
     "correctAnswer": "c",
-    "explanation": "Meloidogyne incognita infects roots of tobacco plants, and was controlled by introducing nematode-specific dsRNA-producing genes via Agrobacterium."
+    "explanation": "Meloidogyne incognita attacks tobacco roots and was controlled by RNAi."
   },
   {
     "id": "c12-bot-3-mcq-23",
@@ -279,7 +279,7 @@ export const c12Bot3Mcqs = [
       "D):   WHO"
     ],
     "correctAnswer": "c",
-    "explanation": "The Genetic Engineering Appraisal Committee (GEAC) under MoEFCC evaluates the safety and commercial release of GM crops in India."
+    "explanation": "GEAC, an Indian government body, decides on the safety and release of GM organisms."
   },
   {
     "id": "c12-bot-3-mcq-24",
@@ -291,7 +291,7 @@ export const c12Bot3Mcqs = [
       "D):   Bayer CropScience"
     ],
     "correctAnswer": "b",
-    "explanation": "RiceTec Inc. obtained a US patent on Basmati rice lines, which was challenged and invalidated after India proved traditional geographical heritage."
+    "explanation": "RiceTec Inc., an American company, got a US patent on Basmati rice in 1997."
   },
   {
     "id": "c12-bot-3-mcq-25",

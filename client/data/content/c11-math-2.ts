@@ -111,7 +111,7 @@ export const c11Math2: ChapterContent = {
         "D):   27"
       ],
       "correctAnswer": "B",
-      "explanation": "n(A) = 3 and n(B) = 3. By the Cartesian product cardinality theorem, n(A × B) = n(A) × n(B) = 3 × 3 = 9."
+      "explanation": "n(A × B) = n(A) × n(B) = 3 × 3 = 9."
     },
     {
       "id": "c11-math-ch2-mcq-3",
@@ -135,7 +135,7 @@ export const c11Math2: ChapterContent = {
         "D):   16"
       ],
       "correctAnswer": "D",
-      "explanation": "n(A × A) = 2 × 2 = 4. The number of subsets of any set with m elements is 2ᵐ. Hence, 2⁴ = 16 subsets."
+      "explanation": "n(A × A) = 2 × 2 = 4, so the number of subsets is 2⁴ = 16."
     },
     {
       "id": "c11-math-ch2-mcq-5",
@@ -147,7 +147,7 @@ export const c11Math2: ChapterContent = {
         "D):   pᑫ"
       ],
       "correctAnswer": "B",
-      "explanation": "A relation from A to B is a subset of A × B. Since n(A × B) = pq, the number of subsets is 2ᵖᑫ."
+      "explanation": "A relation is a subset of A × B, which has pq elements, so there are 2ᵖᑫ relations."
     },
     {
       "id": "c11-math-ch2-mcq-6",
@@ -171,7 +171,7 @@ export const c11Math2: ChapterContent = {
         "D):   [7, ∞)"
       ],
       "correctAnswer": "C",
-      "explanation": "A constant function maps every real input x to the single value 7. Hence, its range is the singleton set {7}."
+      "explanation": "f(x) = 7 for every x, so the range is the single value {7}."
     },
     {
       "id": "c11-math-ch2-mcq-8",
@@ -183,7 +183,7 @@ export const c11Math2: ChapterContent = {
         "D):   ℝ"
       ],
       "correctAnswer": "D",
-      "explanation": "The identity function f(x) = x accepts any real number as input without restriction, so Domain = ℝ."
+      "explanation": "f(x) = x works for every real x, so the domain is ℝ."
     },
     {
       "id": "c11-math-ch2-mcq-9",
@@ -207,7 +207,7 @@ export const c11Math2: ChapterContent = {
         "D):   −2.3"
       ],
       "correctAnswer": "B",
-      "explanation": "[x] represents the greatest integer less than or equal to x. The greatest integer ≤ −2.3 is −3."
+      "explanation": "[x] is the greatest integer ≤ x; the greatest integer ≤ −2.3 is −3."
     },
     {
       "id": "c11-math-ch2-mcq-11",
@@ -255,7 +255,7 @@ export const c11Math2: ChapterContent = {
         "D):   (−∞, 2)"
       ],
       "correctAnswer": "B",
-      "explanation": "The radicand in denominator must be strictly positive: x − 2 > 0 ⇒ x > 2. Hence, Domain = (2, ∞)."
+      "explanation": "The root is in the denominator, so x − 2 > 0, i.e. x > 2: domain (2, ∞)."
     },
     {
       "id": "c11-math-ch2-mcq-15",
@@ -279,7 +279,7 @@ export const c11Math2: ChapterContent = {
         "D):   [2, 6]"
       ],
       "correctAnswer": "A",
-      "explanation": "Denominator x² − 8x + 12 = (x − 2)(x − 6) = 0 when x = 2 or x = 6. Hence, Domain = ℝ − {2, 6}."
+      "explanation": "x² − 8x + 12 = (x − 2)(x − 6) = 0 at x = 2, 6, so the domain is ℝ − {2, 6}."
     },
     {
       "id": "c11-math-ch2-mcq-17",
@@ -303,7 +303,7 @@ export const c11Math2: ChapterContent = {
         "D):   [1, ∞)"
       ],
       "correctAnswer": "C",
-      "explanation": "Since x² ≥ 0, f(x) ≥ 0 with f(0) = 0. Also x² < 1 + x², so f(x) < 1. Hence, Range = [0, 1)."
+      "explanation": "f(0) = 0, and x² < 1 + x² gives f(x) < 1, so the range is [0, 1)."
     },
     {
       "id": "c11-math-ch2-mcq-19",
@@ -327,7 +327,7 @@ export const c11Math2: ChapterContent = {
         "D):   {3, 5, 6, 11, 13}"
       ],
       "correctAnswer": "C",
-      "explanation": "f(9)=3, f(10)=5, f(11)=11, f(12)=3, f(13)=13. Collecting unique values gives Range = {3, 5, 11, 13}."
+      "explanation": "f gives 3, 5, 11, 3, 13 for 9 to 13, so the range is {3, 5, 11, 13}."
     },
     {
       "id": "c11-math-ch2-mcq-21",
@@ -339,7 +339,7 @@ export const c11Math2: ChapterContent = {
         "D):   {(2, 1), (3, 1), (4, 1)}"
       ],
       "correctAnswer": "C",
-      "explanation": "In {(1, 2), (1, 3), (2, 4)}, the input 1 has two different images 2 and 3, which violates uniqueness of image."
+      "explanation": "In {(1, 2), (1, 3), (2, 4)}, the input 1 has two images, so it is not a function."
     },
     {
       "id": "c11-math-ch2-mcq-22",
@@ -375,7 +375,7 @@ export const c11Math2: ChapterContent = {
         "D):   [0, ∞)"
       ],
       "correctAnswer": "C",
-      "explanation": "We need |x| − x > 0 ⇒ |x| > x. This holds strictly when x is negative (x < 0). For x ≥ 0, |x| = x so |x| − x = 0."
+      "explanation": "Need |x| − x > 0; for x ≥ 0 it is 0, so only x < 0 works: (−∞, 0)."
     },
     {
       "id": "c11-math-ch2-mcq-25",

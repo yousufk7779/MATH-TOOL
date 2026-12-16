@@ -207,6 +207,54 @@ export const c7EngR2: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>‘Luscious’ means tasty and sweet smelling.</div>"
+    },
+    {
+      "id": "c7-eng-r2-mcq-17",
+      "question": "<div style='text-align: justify;'>How old was the author when he got Kari?</div>",
+      "options": [
+        "A):   Nine years",
+        "B):   Five years",
+        "C):   Fifteen years",
+        "D):   Twenty years"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The author was a nine-year-old boy.</div>"
+    },
+    {
+      "id": "c7-eng-r2-mcq-18",
+      "question": "<div style='text-align: justify;'>Where did the author take Kari every morning?</div>",
+      "options": [
+        "A):   To the market",
+        "B):   To the river",
+        "C):   To the jungle",
+        "D):   To the school"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Every morning he took Kari to the river for a bath.</div>"
+    },
+    {
+      "id": "c7-eng-r2-mcq-19",
+      "question": "<div style='text-align: justify;'>What did the author do when he caught Kari stealing bananas?</div>",
+      "options": [
+        "A):   He beat Kari",
+        "B):   He sold Kari",
+        "C):   He scolded Kari",
+        "D):   He gave Kari more bananas"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The author scolded Kari, and he never stole again.</div>"
+    },
+    {
+      "id": "c7-eng-r2-mcq-20",
+      "question": "<div style='text-align: justify;'>What does the word ‘twigs’ mean?</div>",
+      "options": [
+        "A):   large trees",
+        "B):   ripe bananas",
+        "C):   wet sand",
+        "D):   thin small branches"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Twigs are thin small branches.</div>"
     }
   ],
   "summary": [],

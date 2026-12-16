@@ -104,7 +104,7 @@ export const c11Edu4Mcqs = [
       "D):   Culture is transmissive across generations"
     ],
     "correctAnswer": "c",
-    "explanation": "Culture is never biologically inherited through genes; it is acquired socially through learning and socialization."
+    "explanation": "Culture is never inherited through genes; it is learned through socialisation."
   },
   {
     "id": "c11-edu-4-mcq-9",
@@ -116,7 +116,7 @@ export const c11Edu4Mcqs = [
       "D):   Wilhelm Wundt"
     ],
     "correctAnswer": "b",
-    "explanation": "French sociologist Emile Durkheim defined education as the methodical socialization of the young."
+    "explanation": "Emile Durkheim defined education as the methodical socialisation of the young."
   },
   {
     "id": "c11-edu-4-mcq-10",
@@ -140,7 +140,7 @@ export const c11Edu4Mcqs = [
       "D):   Sociology of education was invented in India only"
     ],
     "correctAnswer": "c",
-    "explanation": "Educational sociology is applied and normative, while sociology of education is theoretical general sociology."
+    "explanation": "Educational sociology is applied and practical; sociology of education is theoretical."
   },
   {
     "id": "c11-edu-4-mcq-12",
@@ -152,7 +152,7 @@ export const c11Edu4Mcqs = [
       "D):   Material culture (technology) advances rapidly, while non-material culture (customs and ethics) lags behind"
     ],
     "correctAnswer": "d",
-    "explanation": "Cultural lag arises when material technology gallops forward faster than human ethical and legal customs can adapt."
+    "explanation": "Ogburn: technology (material culture) races ahead while customs and ethics lag behind."
   },
   {
     "id": "c11-edu-4-mcq-13",
@@ -164,7 +164,7 @@ export const c11Edu4Mcqs = [
       "D):   Culture prohibits the study of science"
     ],
     "correctAnswer": "a",
-    "explanation": "Curriculum is the vehicle for transmitting the prevailing cultural heritage, ideals, and knowledge of a society."
+    "explanation": "The curriculum carries a nation's cultural values, ideals and heritage."
   },
   {
     "id": "c11-edu-4-mcq-14",
@@ -176,7 +176,7 @@ export const c11Edu4Mcqs = [
       "D):   By rejecting all scientific research"
     ],
     "correctAnswer": "b",
-    "explanation": "Education critically weeds out obsolete, harmful taboos (untouchability, child marriage) while conserving positive values."
+    "explanation": "Education removes harmful customs like untouchability while keeping noble heritage."
   },
   {
     "id": "c11-edu-4-mcq-15",
@@ -188,7 +188,7 @@ export const c11Edu4Mcqs = [
       "D):   Because it creates new scientific values, dismantles social prejudices, and trains reformers"
     ],
     "correctAnswer": "d",
-    "explanation": "Education awakens critical consciousness, equips youth with modern skills, and instills democratic ideals that reform society."
+    "explanation": "Education builds new values, breaks prejudices and trains reformers who change society."
   },
   {
     "id": "c11-edu-4-mcq-16",
@@ -200,7 +200,7 @@ export const c11Edu4Mcqs = [
       "D):   Students wearing traditional uniform"
     ],
     "correctAnswer": "c",
-    "explanation": "When external technological revolution forces schools to overhaul their curricula and classrooms, education is reacting as a product of social change."
+    "explanation": "Schools adding coding and AI after the digital revolution react to social change."
   },
   {
     "id": "c11-edu-4-mcq-17",
@@ -212,7 +212,7 @@ export const c11Edu4Mcqs = [
       "D):   Culture can be seen through an optical microscope"
     ],
     "correctAnswer": "b",
-    "explanation": "'Super-organic' means culture transcends individual biological lifespans and endures across generations as a social legacy."
+    "explanation": "'Super-organic' means culture outlives individuals and lasts across generations."
   },
   {
     "id": "c11-edu-4-mcq-18",
@@ -224,7 +224,7 @@ export const c11Edu4Mcqs = [
       "D):   Prompt distribution of school scholarships"
     ],
     "correctAnswer": "a",
-    "explanation": "Orthodoxy, fatalism, cultural inertia, and entrenched caste/gender prejudices resist progressive social transformation."
+    "explanation": "Orthodoxy, caste prejudice and fear of losing privilege resist social change."
   },
   {
     "id": "c11-edu-4-mcq-19",
@@ -236,7 +236,7 @@ export const c11Edu4Mcqs = [
       "D):   Both (A) and (R) are true, and (R) is the correct explanation of (A)"
     ],
     "correctAnswer": "d",
-    "explanation": "Smartphones (material) outpaced cyber ethics (non-material), causing a classic cultural lag that education must bridge."
+    "explanation": "Both true, and R explains A: smartphones outpaced cyber-ethics, a cultural lag."
   },
   {
     "id": "c11-edu-4-mcq-20",
@@ -248,7 +248,7 @@ export const c11Edu4Mcqs = [
       "D):   Totalitarian military indoctrination"
     ],
     "correctAnswer": "c",
-    "explanation": "Breaking entrenched gender subjugation through schooling is a prime example of education driving progressive social change."
+    "explanation": "Schooling that ends limits on girls' education is education driving social change."
   },
   {
     "id": "c11-edu-4-mcq-21",
@@ -260,7 +260,7 @@ export const c11Edu4Mcqs = [
       "D):   By mandating ancient Gurukul forest living for all students"
     ],
     "correctAnswer": "b",
-    "explanation": "NEP 2020 uniquely synthesizes rootedness in Indian cultural ethos with cutting-edge global digital skills."
+    "explanation": "NEP 2020 joins Indian Knowledge Systems and mother tongue with modern digital skills."
   },
   {
     "id": "c11-edu-4-mcq-22",
@@ -272,7 +272,7 @@ export const c11Edu4Mcqs = [
       "D):   (a)-(3), (b)-(1), (c)-(2), (d)-(4)"
     ],
     "correctAnswer": "d",
-    "explanation": "Payne: Father of Ed. Sociology; Tylor: Complex Whole Culture; Ogburn: Cultural Lag; Durkheim: Socialization."
+    "explanation": "Payne: Educational Sociology; Tylor: culture; Ogburn: cultural lag; Durkheim: socialising."
   },
   {
     "id": "c11-edu-4-mcq-23",
@@ -284,7 +284,7 @@ export const c11Edu4Mcqs = [
       "D):   Because textbooks are written in code"
     ],
     "correctAnswer": "a",
-    "explanation": "Education is intrinsically a social institution; its curriculum, language, and goals reflect societal power and cultural values."
+    "explanation": "Education is a social institution, so it always reflects its society's values."
   },
   {
     "id": "c11-edu-4-mcq-24",
@@ -296,7 +296,7 @@ export const c11Edu4Mcqs = [
       "D):   Education only prevents changes from ever taking place"
     ],
     "correctAnswer": "c",
-    "explanation": "Education and social change operate in a symbiotic, two-way loop: education causes change and is remodeled by change."
+    "explanation": "It is two-way: education causes social change and is reshaped by it."
   },
   {
     "id": "c11-edu-4-mcq-25",
@@ -308,6 +308,6 @@ export const c11Edu4Mcqs = [
       "D):   It eliminates all competitive examinations"
     ],
     "correctAnswer": "b",
-    "explanation": "Stabilizing social change means guiding society through transitions smoothly without suffering cultural breakdown or moral vacuum."
+    "explanation": "It anchors youth in core values so society adapts to change without moral breakdown."
   }
 ];

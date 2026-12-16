@@ -82,7 +82,7 @@ export const c12Math1: ChapterContent = {
         "D):   Reflexive and transitive only"
       ],
       "correctAnswer": "C",
-      "explanation": "By definition, a relation R on set A is an equivalence relation if and only if it is reflexive, symmetric, and transitive simultaneously."
+      "explanation": "An equivalence relation is reflexive, symmetric and transitive."
     },
     {
       "id": "c12-math-1-mcq-2",
@@ -94,7 +94,7 @@ export const c12Math1: ChapterContent = {
         "D):   16"
       ],
       "correctAnswer": "B",
-      "explanation": "The number of equivalence relations on a set of n elements equals the Bell number B(n). For n = 3, B(3) = 5 (corresponding to partitions: 1+1+1, 2+1, 3)."
+      "explanation": "Each equivalence relation matches a partition of {1, 2, 3}; there are 5 partitions."
     },
     {
       "id": "c12-math-1-mcq-3",
@@ -106,7 +106,7 @@ export const c12Math1: ChapterContent = {
         "D):   16⁴"
       ],
       "correctAnswer": "C",
-      "explanation": "A binary operation is a function from A × A to A. Here n(A) = 4 and n(A × A) = 16. Each of the 16 elements has 4 choices, so the number is 4¹⁶."
+      "explanation": "A binary operation sends each of the 16 pairs in A × A to 4 choices: 4¹⁶."
     },
     {
       "id": "c12-math-1-mcq-4",
@@ -118,7 +118,7 @@ export const c12Math1: ChapterContent = {
         "D):   Bijective (one-one and onto)"
       ],
       "correctAnswer": "D",
-      "explanation": "f(x₁) = f(x₂) ⇒ 3x₁ − 4 = 3x₂ − 4 ⇒ x₁ = x₂ (one-one). For any y ∈ ℝ, x = (y + 4)/3 ∈ ℝ with f(x) = y (onto). Hence, f is bijective."
+      "explanation": "3x − 4 is one-one, and x = (y + 4)/3 reaches every y, so f is bijective."
     },
     {
       "id": "c12-math-1-mcq-5",
@@ -130,7 +130,7 @@ export const c12Math1: ChapterContent = {
         "D):   Onto but not one-one"
       ],
       "correctAnswer": "B",
-      "explanation": "f(−1) = f(1) = 1 (many-one). Also, Range(f) = [0, ∞) ⊂ ℝ, so negative numbers have no pre-images (into)."
+      "explanation": "f(−1) = f(1) = 1 (many-one) and negatives have no pre-image (into)."
     },
     {
       "id": "c12-math-1-mcq-6",
@@ -154,7 +154,7 @@ export const c12Math1: ChapterContent = {
         "D):   Equivalence relation"
       ],
       "correctAnswer": "A",
-      "explanation": "(x, x) ∈ R for all x (reflexive). (1, 2) ∈ R but (2, 1) ∉ R (not symmetric). (1, 2) ∈ R and (2, 3) ∈ R but (1, 3) ∉ R (not transitive)."
+      "explanation": "(x, x) ∈ R for all x, but (2, 1) ∉ R and (1, 3) ∉ R: not symmetric or transitive."
     },
     {
       "id": "c12-math-1-mcq-8",
@@ -190,7 +190,7 @@ export const c12Math1: ChapterContent = {
         "D):   n(n − 1)"
       ],
       "correctAnswer": "C",
-      "explanation": "For a finite set with n elements, any onto function to itself must also be one-one (a bijection). The number of such permutations is n!."
+      "explanation": "An onto map from a finite set to itself is a bijection; there are n! of them."
     },
     {
       "id": "c12-math-1-mcq-11",
@@ -202,7 +202,7 @@ export const c12Math1: ChapterContent = {
         "D):   Neither injective nor surjective"
       ],
       "correctAnswer": "A",
-      "explanation": "Since x ≥ 0, x₁² = x₂² ⇒ x₁ = x₂ (one-one). Also every non-negative real y has pre-image √y ≥ 0 (onto). Hence f is bijective."
+      "explanation": "For x ≥ 0, x² is one-one, and each y ≥ 0 has pre-image √y, so f is bijective."
     },
     {
       "id": "c12-math-1-mcq-12",
@@ -214,7 +214,7 @@ export const c12Math1: ChapterContent = {
         "D):   4"
       ],
       "correctAnswer": "B",
-      "explanation": "The smallest equivalence relation is R₁ = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)}, and the largest is R₂ = A × A. Thus exactly 2 such relations exist."
+      "explanation": "Only {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)} and A × A work, so there are 2."
     },
     {
       "id": "c12-math-1-mcq-13",
@@ -238,7 +238,7 @@ export const c12Math1: ChapterContent = {
         "D):   2 − a"
       ],
       "correctAnswer": "B",
-      "explanation": "Identity e: a ∗ e = a ⇒ a + e + 1 = a ⇒ e = −1. Inverse a⁻¹: a ∗ a⁻¹ = −1 ⇒ a + a⁻¹ + 1 = −1 ⇒ a⁻¹ = −a − 2."
+      "explanation": "Identity e = −1; a + a⁻¹ + 1 = −1 gives a⁻¹ = −a − 2."
     },
     {
       "id": "c12-math-1-mcq-15",
@@ -250,7 +250,7 @@ export const c12Math1: ChapterContent = {
         "D):   Reflexive and symmetric only"
       ],
       "correctAnswer": "B",
-      "explanation": "a ≤ a (reflexive). a ≤ b and b ≤ c ⇒ a ≤ c (transitive). But 1 ≤ 2 does not imply 2 ≤ 1 (not symmetric)."
+      "explanation": "a ≤ a and ≤ is transitive, but 1 ≤ 2 does not give 2 ≤ 1."
     },
     {
       "id": "c12-math-1-mcq-16",
@@ -274,7 +274,7 @@ export const c12Math1: ChapterContent = {
         "D):   {1, 3, 5, 7, 9}"
       ],
       "correctAnswer": "B",
-      "explanation": "[1] = {x ∈ A : |x − 1| is a multiple of 4} = {1, 5, 9}, because |1 − 1| = 0, |5 − 1| = 4 and |9 − 1| = 8."
+      "explanation": "|x − 1| is a multiple of 4 for x = 1, 5, 9, so [1] = {1, 5, 9}."
     },
     {
       "id": "c12-math-1-mcq-18",
@@ -286,7 +286,7 @@ export const c12Math1: ChapterContent = {
         "D):   Neither commutative nor associative"
       ],
       "correctAnswer": "B",
-      "explanation": "a³ + b³ = b³ + a³ (commutative). But (1 ∗ 2) ∗ 3 = 9 ∗ 3 = 756, while 1 ∗ (2 ∗ 3) = 1 ∗ 35 = 42876. These are not equal (not associative)."
+      "explanation": "a³ + b³ = b³ + a³, but (1 ∗ 2) ∗ 3 = 756 while 1 ∗ (2 ∗ 3) = 42876."
     },
     {
       "id": "c12-math-1-mcq-19",
@@ -298,7 +298,7 @@ export const c12Math1: ChapterContent = {
         "D):   4"
       ],
       "correctAnswer": "A",
-      "explanation": "The relation must contain (1, 1), (2, 2), (3, 3), (1, 2), (2, 1), (1, 3), (3, 1). Here (2, 1) and (1, 3) are in R but (2, 3) ∉ R. Only 1 such relation exists."
+      "explanation": "The smallest such R lacks (2, 3); adding (2, 3), (3, 2) makes it transitive: only 1."
     },
     {
       "id": "c12-math-1-mcq-20",
@@ -310,7 +310,7 @@ export const c12Math1: ChapterContent = {
         "D):   Neither one-one nor onto"
       ],
       "correctAnswer": "B",
-      "explanation": "f(0) = 0, f(1) = 0, f(−1) = 0 (many-one). Since f(x) is an odd-degree polynomial, its range is all real numbers ℝ (onto)."
+      "explanation": "f(−1) = f(0) = f(1) = 0 (many-one), and a cubic takes every real value (onto)."
     },
     {
       "id": "c12-math-1-mcq-21",
@@ -346,7 +346,7 @@ export const c12Math1: ChapterContent = {
         "D):   ℝ and ℝ"
       ],
       "correctAnswer": "A",
-      "explanation": "Denominator x − 3 ≠ 0 ⇒ Domain = ℝ − {3}. Setting y = (x − 2)/(x − 3) gives x = (3y − 2)/(y − 1) ⇒ y ≠ 1 ⇒ Range = ℝ − {1}."
+      "explanation": "x ≠ 3 for the domain; x = (3y − 2)/(y − 1) needs y ≠ 1, so the range is ℝ − {1}."
     },
     {
       "id": "c12-math-1-mcq-24",
@@ -358,7 +358,7 @@ export const c12Math1: ChapterContent = {
         "D):   64"
       ],
       "correctAnswer": "B",
-      "explanation": "A commutative operation table has 3 independent entries (2 diagonal + 1 off-diagonal). Total number = 2³ = 8."
+      "explanation": "The table has 3 free entries (2 diagonal, 1 off-diagonal pair): 2³ = 8."
     },
     {
       "id": "c12-math-1-mcq-25",
@@ -370,7 +370,7 @@ export const c12Math1: ChapterContent = {
         "D):   x²"
       ],
       "correctAnswer": "B",
-      "explanation": "We proved f ∘ f(x) = x (Identity). Therefore, (f ∘ f ∘ f)(x) = f(f ∘ f(x)) = f(x) = (4x + 3)/(6x − 4)."
+      "explanation": "f ∘ f(x) = x, so (f ∘ f ∘ f)(x) = f(x) = (4x + 3)/(6x − 4)."
     }
   ]
 };

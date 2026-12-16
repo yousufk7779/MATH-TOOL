@@ -53,7 +53,7 @@ export const c8Math1: ChapterContent = {
       "D):   Not defined"
     ],
     "correctAnswer": "B",
-    "explanation": "For any rational number a, a × 1 = 1 × a = a. Therefore, 1 is the multiplicative identity."
+    "explanation": "For any rational number a, a × 1 = 1 × a = a, so 1 is the multiplicative identity."
   },
   {
     "id": "c8-m1-q2",
@@ -65,7 +65,7 @@ export const c8Math1: ChapterContent = {
       "D):   None of these"
     ],
     "correctAnswer": "A",
-    "explanation": "Adding 0 to any rational number leaves it unchanged (a + 0 = a), so 0 is the additive identity."
+    "explanation": "Adding 0 to any rational number leaves it unchanged: a + 0 = a."
   },
   {
     "id": "c8-m1-q3",
@@ -77,7 +77,7 @@ export const c8Math1: ChapterContent = {
       "D):   0"
     ],
     "correctAnswer": "B",
-    "explanation": "A number + its additive inverse = 0. Since −5/9 + 5/9 = 0, the additive inverse of −5/9 is 5/9."
+    "explanation": "−5/9 + 5/9 = 0, so the additive inverse of −5/9 is 5/9."
   },
   {
     "id": "c8-m1-q4",
@@ -137,7 +137,7 @@ export const c8Math1: ChapterContent = {
       "D):   Countless (Infinite)"
     ],
     "correctAnswer": "D",
-    "explanation": "Between any two different rational numbers there are infinitely many (countless) rational numbers."
+    "explanation": "Between any two rational numbers there are infinitely many rational numbers."
   },
   {
     "id": "c8-m1-q9",
@@ -161,7 +161,7 @@ export const c8Math1: ChapterContent = {
       "D):   Identity Property"
     ],
     "correctAnswer": "A",
-    "explanation": "Changing the order of factors does not change the product (a × b = b × a), which is commutativity."
+    "explanation": "Changing the order of factors does not change the product: a × b = b × a."
   },
   {
     "id": "c8-m1-q11",
@@ -185,7 +185,7 @@ export const c8Math1: ChapterContent = {
       "D):   No, because −1⅛ is greater than 1"
     ],
     "correctAnswer": "B",
-    "explanation": "−1⅛ = −9/8, and (8/9) × (−9/8) = −1. For a multiplicative inverse the product must be 1."
+    "explanation": "−1⅛ = −9/8 and (8/9) × (−9/8) = −1, but an inverse must give the product 1."
   },
   {
     "id": "c8-m1-q13",
@@ -221,7 +221,67 @@ export const c8Math1: ChapterContent = {
       "D):   Whole number"
     ],
     "correctAnswer": "C",
-    "explanation": "Rational numbers are closed under multiplication, so the product is always a rational number."
+    "explanation": "Rational numbers are closed under multiplication, so the product is rational."
+  },
+  {
+    "id": "c8-m1-q16",
+    "question": "Rational numbers are NOT closed under which operation?",
+    "options": [
+      "A):   Addition",
+      "B):   Subtraction",
+      "C):   Multiplication",
+      "D):   Division"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Division by 0 is not defined, so rational numbers are not closed under division."
+  },
+  {
+    "id": "c8-m1-q17",
+    "question": "Which rational number lies between 1/4 and 1/2?",
+    "options": [
+      "A):   3/8",
+      "B):   1/8",
+      "C):   5/8",
+      "D):   3/4"
+    ],
+    "correctAnswer": "A",
+    "explanation": "The mean (1/4 + 1/2) ÷ 2 = 3/8 lies between 1/4 and 1/2."
+  },
+  {
+    "id": "c8-m1-q18",
+    "question": "What is the value of 2/5 × (−3/7)?",
+    "options": [
+      "A):   6/35",
+      "B):   −5/12",
+      "C):   −1/35",
+      "D):   −6/35"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Multiply numerators and denominators: (2 × (−3))/(5 × 7) = −6/35."
+  },
+  {
+    "id": "c8-m1-q19",
+    "question": "Which property is shown by (a + b) + c = a + (b + c)?",
+    "options": [
+      "A):   Associative property of addition",
+      "B):   Commutative property of addition",
+      "C):   Distributive property",
+      "D):   Additive identity"
+    ],
+    "correctAnswer": "A",
+    "explanation": "Changing the grouping of the numbers does not change the sum; this is associativity."
+  },
+  {
+    "id": "c8-m1-q20",
+    "question": "Which of the following statements about 0 is true?",
+    "options": [
+      "A):   0 is not a rational number",
+      "B):   0 is the multiplicative identity",
+      "C):   0 has a reciprocal",
+      "D):   0 is a rational number"
+    ],
+    "correctAnswer": "D",
+    "explanation": "0 can be written as 0/1, which is of the form p/q with q ≠ 0."
   }
 ],
   summary: [

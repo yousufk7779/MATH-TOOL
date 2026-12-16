@@ -15,7 +15,7 @@ export const c11Phy3Mcqs = [
       "D):   Universal Law of Gravitation"
     ],
     "correctAnswer": "a",
-    "explanation": "Newton's First Law defines force qualitatively as the external agency that alters or tends to alter a body's state of rest or uniform rectilinear motion."
+    "explanation": "The first law defines force as what changes a body's state of rest or uniform motion."
   },
   {
     "id": "c11-phy-3-mcq-2",
@@ -27,7 +27,7 @@ export const c11Phy3Mcqs = [
       "D):   Density"
     ],
     "correctAnswer": "b",
-    "explanation": "Inertial mass is the fundamental scalar measure of inertia; a more massive body offers greater resistance to acceleration."
+    "explanation": "Inertial mass measures inertia: a larger mass resists acceleration more."
   },
   {
     "id": "c11-phy-3-mcq-3",
@@ -39,7 +39,7 @@ export const c11Phy3Mcqs = [
       "D):   Centripetal force"
     ],
     "correctAnswer": "c",
-    "explanation": "The passenger's body tends to continue moving forward with the original velocity due to inertia of motion while the bus floor abruptly halts."
+    "explanation": "The body keeps moving forward by inertia of motion while the bus stops suddenly."
   },
   {
     "id": "c11-phy-3-mcq-4",
@@ -51,7 +51,7 @@ export const c11Phy3Mcqs = [
       "D):   Newton second (N s)"
     ],
     "correctAnswer": "d",
-    "explanation": "Linear momentum has units of kg m s⁻¹. Since 1 N = 1 kg m s⁻², multiplying by seconds gives N s = kg m s⁻¹."
+    "explanation": "Momentum unit is kg m s⁻¹, and N s = (kg m s⁻²)(s) = kg m s⁻¹."
   },
   {
     "id": "c11-phy-3-mcq-5",
@@ -63,7 +63,7 @@ export const c11Phy3Mcqs = [
       "D):   Work done on the object"
     ],
     "correctAnswer": "a",
-    "explanation": "By Newton's Second Law of Motion: F = dp/dt. The time rate of change of momentum is identically equal to the applied net external force."
+    "explanation": "By Newton's second law, F = dp/dt: rate of change of momentum is the net force."
   },
   {
     "id": "c11-phy-3-mcq-6",
@@ -87,7 +87,7 @@ export const c11Phy3Mcqs = [
       "D):   Because they act at different instants of time"
     ],
     "correctAnswer": "c",
-    "explanation": "Forces can cancel each other only if they act simultaneously on the SAME body. Action and reaction act on two entirely distinct interacting bodies."
+    "explanation": "Action and reaction act on two different bodies, so they cannot cancel each other."
   },
   {
     "id": "c11-phy-3-mcq-8",
@@ -99,7 +99,7 @@ export const c11Phy3Mcqs = [
       "D):   Increase the impact time interval, thereby reducing the average force"
     ],
     "correctAnswer": "d",
-    "explanation": "Since Δp is fixed, increasing the stopping time Δt dramatically reduces the average impulsive force F = Δp / Δt exerted on the hands."
+    "explanation": "Δp is fixed, so a longer stopping time Δt gives a smaller force F = Δp/Δt."
   },
   {
     "id": "c11-phy-3-mcq-9",
@@ -111,7 +111,7 @@ export const c11Phy3Mcqs = [
       "D):   Total acceleration produced"
     ],
     "correctAnswer": "a",
-    "explanation": "Since J = ∫ F dt = Δp, the definite integral geometrically equals the area under the force-time curve."
+    "explanation": "Impulse J = ∫ F dt = Δp, which is the area under the F-t curve."
   },
   {
     "id": "c11-phy-3-mcq-10",
@@ -123,7 +123,7 @@ export const c11Phy3Mcqs = [
       "D):   Newton's Law of Gravitation"
     ],
     "correctAnswer": "b",
-    "explanation": "As combustion gases are ejected backward with high velocity, the rocket recoils forward to conserve the total linear momentum of the system."
+    "explanation": "Gases are thrown backward, so the rocket moves forward to conserve momentum."
   },
   {
     "id": "c11-phy-3-mcq-11",
@@ -135,7 +135,7 @@ export const c11Phy3Mcqs = [
       "D):   μₖ = 2 μₛ"
     ],
     "correctAnswer": "c",
-    "explanation": "Once relative motion begins, contacting microscopic asperities do not get enough time to form strong cold-welded junctions, so kinetic friction is always strictly less than static friction (μₖ < μₛ)."
+    "explanation": "Once sliding starts, contact bonds have less time to form, so μₖ < μₛ."
   },
   {
     "id": "c11-phy-3-mcq-12",
@@ -147,7 +147,7 @@ export const c11Phy3Mcqs = [
       "D):   Its magnitude automatically equals the applied force up to the limiting threshold"
     ],
     "correctAnswer": "d",
-    "explanation": "For any applied force below limiting friction (F < limiting friction), static friction automatically matches the applied force (fₛ = F) so the body remains in equilibrium."
+    "explanation": "Below the limiting value, static friction equals the applied force (fₛ = F)."
   },
   {
     "id": "c11-phy-3-mcq-13",
@@ -159,7 +159,7 @@ export const c11Phy3Mcqs = [
       "D):   tan θ = 2 tan α"
     ],
     "correctAnswer": "a",
-    "explanation": "Since tan θ = μₛ and tan α = μₛ, it strictly follows that the angle of friction equals the angle of repose (θ = α)."
+    "explanation": "tan θ = μₛ and tan α = μₛ, so the angle of friction equals the angle of repose."
   },
   {
     "id": "c11-phy-3-mcq-14",
@@ -171,7 +171,7 @@ export const c11Phy3Mcqs = [
       "D):   Friction acts in the forward direction during pulling"
     ],
     "correctAnswer": "b",
-    "explanation": "When pulling, the vertical component F sin θ acts upward, reducing normal reaction to N = mg − F sin θ, which lowers frictional resistance μ N."
+    "explanation": "Pulling at θ lifts by F sin θ, so N = mg − F sin θ and friction μN is smaller."
   },
   {
     "id": "c11-phy-3-mcq-15",
@@ -183,7 +183,7 @@ export const c11Phy3Mcqs = [
       "D):   Air resistance acting on the car body"
     ],
     "correctAnswer": "c",
-    "explanation": "On a flat unbanked road, normal reaction is purely vertical (N = mg). The sole horizontal force directed radially inward toward the center of curvature is static tire friction."
+    "explanation": "On a level road only static friction acts horizontally towards the centre."
   },
   {
     "id": "c11-phy-3-mcq-16",
@@ -195,7 +195,7 @@ export const c11Phy3Mcqs = [
       "D):   v₀ = √(r g tan θ)"
     ],
     "correctAnswer": "d",
-    "explanation": "In the absence of friction, N sin θ = m v₀² / r and N cos θ = mg. Dividing gives tan θ = v₀² / rg ⇒ v₀ = √(rg tan θ)."
+    "explanation": "N sin θ = mv₀²/r and N cos θ = mg give tan θ = v₀²/rg, so v₀ = √(rg tan θ)."
   },
   {
     "id": "c11-phy-3-mcq-17",
@@ -207,7 +207,7 @@ export const c11Phy3Mcqs = [
       "D):   50 N"
     ],
     "correctAnswer": "a",
-    "explanation": "Acceleration a = (v − u)/t = (20 − 0)/4 = 5 m s⁻². Force F = m a = 5 kg × 5 m s⁻² = 25 Newtons."
+    "explanation": "a = (20 − 0)/4 = 5 m s⁻²; F = ma = 5 × 5 = 25 N."
   },
   {
     "id": "c11-phy-3-mcq-18",
@@ -219,7 +219,7 @@ export const c11Phy3Mcqs = [
       "D):   −20 m s⁻¹"
     ],
     "correctAnswer": "b",
-    "explanation": "m = 0.05 kg, M = 4 kg, v = 400 m/s. Recoil velocity V = −(m/M)v = −(0.05/4) × 400 = −0.05 × 100 = −5 m s⁻¹."
+    "explanation": "V = −(m/M)v = −(0.05/4) × 400 = −5 m s⁻¹."
   },
   {
     "id": "c11-phy-3-mcq-19",
@@ -231,7 +231,7 @@ export const c11Phy3Mcqs = [
       "D):   0 N"
     ],
     "correctAnswer": "c",
-    "explanation": "Limiting friction = μₛ mg = 0.5 × 10 × 9.8 = 49 N. Since applied force (30 N) < limiting friction (49 N), the block does not move, and self-adjusting static friction equals exactly 30 N."
+    "explanation": "Limiting friction = 0.5 × 10 × 9.8 = 49 N > 30 N, so static friction = 30 N."
   },
   {
     "id": "c11-phy-3-mcq-20",
@@ -243,7 +243,7 @@ export const c11Phy3Mcqs = [
       "D):   468 N"
     ],
     "correctAnswer": "d",
-    "explanation": "In a downward accelerating elevator, apparent weight is N = m(g − a) = 60(9.8 − 2) = 60 × 7.8 = 468 Newtons."
+    "explanation": "Going down with a: N = m(g − a) = 60(9.8 − 2) = 60 × 7.8 = 468 N."
   },
   {
     "id": "c11-phy-3-mcq-21",
@@ -291,7 +291,7 @@ export const c11Phy3Mcqs = [
       "D):   Zero (Weightlessness)"
     ],
     "correctAnswer": "d",
-    "explanation": "During free fall, a = g, so normal reaction N = m(g − a) = m(g − g) = 0. The passenger experiences complete weightlessness."
+    "explanation": "In free fall a = g, so N = m(g − g) = 0: weightlessness."
   },
   {
     "id": "c11-phy-3-mcq-25",
@@ -303,6 +303,6 @@ export const c11Phy3Mcqs = [
       "D):   It remains unchanged"
     ],
     "correctAnswer": "d",
-    "explanation": "By the laws of limiting friction, frictional resistance and coefficient of friction depend solely on material nature and normal reaction; they are independent of apparent macroscopic contact area."
+    "explanation": "μₛ depends on the surfaces, not on the area of contact, so it stays the same."
   }
 ];

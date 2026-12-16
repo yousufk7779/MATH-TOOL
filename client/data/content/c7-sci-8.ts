@@ -147,6 +147,126 @@ export const c7Sci8: ChapterContent = {
       ],
       "correctAnswer": "D",
       "explanation": "<div style='text-align: justify;'>Both drumstick and maple have winged seeds, which are carried by wind.</div>"
+    },
+    {
+      "id": "c7-sci-8-mcq-11",
+      "question": "<div style='text-align: justify;'>Bryophyllum can produce new plants from the buds on its:</div>",
+      "options": [
+        "A):   Leaves",
+        "B):   Roots",
+        "C):   Flowers",
+        "D):   Seeds"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Buds on the edges of Bryophyllum leaves grow into new plants.</div>"
+    },
+    {
+      "id": "c7-sci-8-mcq-12",
+      "question": "<div style='text-align: justify;'>New potato plants are usually grown from the ______ of a potato.</div>",
+      "options": [
+        "A):   Roots",
+        "B):   Leaves",
+        "C):   Flowers",
+        "D):   Eyes"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The eyes of a potato are buds that grow into new plants.</div>"
+    },
+    {
+      "id": "c7-sci-8-mcq-13",
+      "question": "<div style='text-align: justify;'>Bread mould reproduces by:</div>",
+      "options": [
+        "A):   Budding",
+        "B):   Cutting",
+        "C):   Fragmentation",
+        "D):   Spore formation"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Bread mould forms spores, which grow into new individuals.</div>"
+    },
+    {
+      "id": "c7-sci-8-mcq-14",
+      "question": "<div style='text-align: justify;'>The transfer of pollen from the anther to the stigma is called:</div>",
+      "options": [
+        "A):   Fertilisation",
+        "B):   Germination",
+        "C):   Pollination",
+        "D):   Budding"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Pollination is the transfer of pollen from the anther to the stigma.</div>"
+    },
+    {
+      "id": "c7-sci-8-mcq-15",
+      "question": "<div style='text-align: justify;'>When pollen falls on the stigma of the same flower, it is called:</div>",
+      "options": [
+        "A):   Self-pollination",
+        "B):   Cross-pollination",
+        "C):   Fertilisation",
+        "D):   Seed dispersal"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Pollination in the same flower or plant is self-pollination.</div>"
+    },
+    {
+      "id": "c7-sci-8-mcq-16",
+      "question": "<div style='text-align: justify;'>The fusion of the male and the female gametes is called:</div>",
+      "options": [
+        "A):   Pollination",
+        "B):   Fertilisation",
+        "C):   Budding",
+        "D):   Germination"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Fertilisation is the fusion of the male and female gametes.</div>"
+    },
+    {
+      "id": "c7-sci-8-mcq-17",
+      "question": "<div style='text-align: justify;'>The stigma, the style and the ovary are parts of the:</div>",
+      "options": [
+        "A):   Stamen",
+        "B):   Sepal",
+        "C):   Pistil",
+        "D):   Petal"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The pistil has a stigma, a style and an ovary.</div>"
+    },
+    {
+      "id": "c7-sci-8-mcq-18",
+      "question": "<div style='text-align: justify;'>Coconut seeds are dispersed by:</div>",
+      "options": [
+        "A):   Water",
+        "B):   Wind",
+        "C):   Animals",
+        "D):   Explosion of fruits"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Coconut fruits float, so water carries them to new places.</div>"
+    },
+    {
+      "id": "c7-sci-8-mcq-19",
+      "question": "<div style='text-align: justify;'>Castor seeds are dispersed by:</div>",
+      "options": [
+        "A):   Wind",
+        "B):   Water",
+        "C):   Animals",
+        "D):   Sudden explosion of fruits"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Castor fruits burst suddenly and throw their seeds away.</div>"
+    },
+    {
+      "id": "c7-sci-8-mcq-20",
+      "question": "<div style='text-align: justify;'>Asexual reproduction involves:</div>",
+      "options": [
+        "A):   Two parents",
+        "B):   Flowers",
+        "C):   Seeds",
+        "D):   Only one parent"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Asexual reproduction needs only one parent and no seeds.</div>"
     }
   ],
   "summary": [],

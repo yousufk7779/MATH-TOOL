@@ -209,6 +209,54 @@ export const c7EngR1: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>‘Loyalty’ means being faithful.</div>"
+    },
+    {
+      "id": "c7-eng-r1-mcq-17",
+      "question": "<div style='text-align: justify;'>Who is the mother of the whole ant colony?</div>",
+      "options": [
+        "A):   The queen",
+        "B):   The worker",
+        "C):   The soldier",
+        "D):   The greenfly"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The queen is the mother of the whole colony.</div>"
+    },
+    {
+      "id": "c7-eng-r1-mcq-18",
+      "question": "<div style='text-align: justify;'>After how long do grubs become cocoons?</div>",
+      "options": [
+        "A):   One day",
+        "B):   Two or three weeks",
+        "C):   Six months",
+        "D):   Fifteen years"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>After two or three weeks the grubs become cocoons.</div>"
+    },
+    {
+      "id": "c7-eng-r1-mcq-19",
+      "question": "<div style='text-align: justify;'>Which insect is called the ants’ cow?</div>",
+      "options": [
+        "A):   The beetle",
+        "B):   The bee",
+        "C):   The greenfly",
+        "D):   The drone"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The greenfly gives honeydew, so it is the ants’ cow.</div>"
+    },
+    {
+      "id": "c7-eng-r1-mcq-20",
+      "question": "<div style='text-align: justify;'>What is a male ant called?</div>",
+      "options": [
+        "A):   A grub",
+        "B):   A cocoon",
+        "C):   A queen",
+        "D):   A drone"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A male ant is called a drone.</div>"
     }
   ],
   "summary": [],

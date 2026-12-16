@@ -136,6 +136,126 @@ export const c7EngM6p: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>The first sounds are changed round by mistake.</div>"
+    },
+    {
+      "id": "c7-eng-m6p-mcq-11",
+      "question": "<div style='text-align: justify;'>How many lines are there in ‘Mystery of the Talking Fan’?</div>",
+      "options": [
+        "A):   four",
+        "B):   six",
+        "C):   eight",
+        "D):   twelve"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It is a short poem of eight lines.</div>"
+    },
+    {
+      "id": "c7-eng-m6p-mcq-12",
+      "question": "<div style='text-align: justify;'>Which word in the poem rhymes with ‘oiled’?</div>",
+      "options": [
+        "A):   still",
+        "B):   fan",
+        "C):   water",
+        "D):   spoiled"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Oiled’ and ‘spoiled’ end with the same sound.</div>"
+    },
+    {
+      "id": "c7-eng-m6p-mcq-13",
+      "question": "<div style='text-align: justify;'>What does the word ‘mystery’ mean?</div>",
+      "options": [
+        "A):   something hard to understand",
+        "B):   a loud noise",
+        "C):   a kind of machine",
+        "D):   a funny song"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A mystery is something hard to understand.</div>"
+    },
+    {
+      "id": "c7-eng-m6p-mcq-14",
+      "question": "<div style='text-align: justify;'>The fan is called ‘he’ and is said to talk. This is</div>",
+      "options": [
+        "A):   simile",
+        "B):   personification",
+        "C):   rhyme",
+        "D):   spoonerism"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The fan is given a human quality, so it is personification.</div>"
+    },
+    {
+      "id": "c7-eng-m6p-mcq-15",
+      "question": "<div style='text-align: justify;'>What does ‘whirling’ mean?</div>",
+      "options": [
+        "A):   standing still",
+        "B):   making music",
+        "C):   falling down",
+        "D):   turning round very fast"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Whirling’ means turning round very fast.</div>"
+    },
+    {
+      "id": "c7-eng-m6p-mcq-16",
+      "question": "<div style='text-align: justify;'>The poet hoped that what the fan said</div>",
+      "options": [
+        "A):   was a secret",
+        "B):   was a song",
+        "C):   did not matter much",
+        "D):   was very loud"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The poet could not understand it and hoped it was not important.</div>"
+    },
+    {
+      "id": "c7-eng-m6p-mcq-17",
+      "question": "<div style='text-align: justify;'>What is a ‘motor’?</div>",
+      "options": [
+        "A):   the part that makes a machine run",
+        "B):   a kind of oil",
+        "C):   the blade of a fan",
+        "D):   a switch on the wall"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A motor is the part that makes a machine run.</div>"
+    },
+    {
+      "id": "c7-eng-m6p-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘as still as water’, the word ‘still’ means</div>",
+      "options": [
+        "A):   moving fast",
+        "B):   quiet, without noise or movement",
+        "C):   very cold",
+        "D):   full of oil"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Still’ means quiet, without noise or movement.</div>"
+    },
+    {
+      "id": "c7-eng-m6p-mcq-19",
+      "question": "<div style='text-align: justify;'>The noise of the fan sounded like</div>",
+      "options": [
+        "A):   a bird singing",
+        "B):   rain falling",
+        "C):   a dog barking",
+        "D):   someone chattering"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The fan made an electrical chatter, like someone talking.</div>"
+    },
+    {
+      "id": "c7-eng-m6p-mcq-20",
+      "question": "<div style='text-align: justify;'>What does the poem show about machines?</div>",
+      "options": [
+        "A):   They should be thrown away",
+        "B):   They always make noise",
+        "C):   They work silently when cared for",
+        "D):   They can really talk"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>When the fan was oiled, it ran quietly.</div>"
     }
   ],
   "summary": [],

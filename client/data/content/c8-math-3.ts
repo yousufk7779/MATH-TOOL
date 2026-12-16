@@ -70,7 +70,7 @@ export const c8Math3: ChapterContent = {
       "D):   720°"
     ],
     "correctAnswer": "B",
-    "explanation": "Sum of interior angles = (n − 2) × 180°. For n = 4, it is (4 − 2) × 180° = 360°."
+    "explanation": "Sum of interior angles = (n − 2) × 180° = (4 − 2) × 180° = 360°."
   },
   {
     "id": "c8-m3-q2",
@@ -82,7 +82,7 @@ export const c8Math3: ChapterContent = {
       "D):   540°"
     ],
     "correctAnswer": "C",
-    "explanation": "The sum of the exterior angles of any convex polygon is 360°, whatever the number of sides."
+    "explanation": "The exterior angles of any convex polygon always add up to 360°."
   },
   {
     "id": "c8-m3-q3",
@@ -94,7 +94,7 @@ export const c8Math3: ChapterContent = {
       "D):   Parallelogram"
     ],
     "correctAnswer": "A",
-    "explanation": "A regular polygon has all sides equal and all angles equal. Among these, only a square has both."
+    "explanation": "A square has all sides equal and all angles equal, so it is regular."
   },
   {
     "id": "c8-m3-q4",
@@ -106,7 +106,7 @@ export const c8Math3: ChapterContent = {
       "D):   12"
     ],
     "correctAnswer": "C",
-    "explanation": "Number of diagonals = n(n − 3)/2. For n = 6, it is 6 × 3/2 = 9."
+    "explanation": "Number of diagonals = n(n − 3)/2 = 6 × 3/2 = 9."
   },
   {
     "id": "c8-m3-q5",
@@ -142,7 +142,7 @@ export const c8Math3: ChapterContent = {
       "D):   120°"
     ],
     "correctAnswer": "B",
-    "explanation": "The regular polygon with the fewest sides is the equilateral triangle. Each of its angles is 180°/3 = 60°."
+    "explanation": "The equilateral triangle has the fewest sides; each angle is 180° ÷ 3 = 60°."
   },
   {
     "id": "c8-m3-q8",
@@ -178,7 +178,7 @@ export const c8Math3: ChapterContent = {
       "D):   Trapezium"
     ],
     "correctAnswer": "D",
-    "explanation": "A trapezium is a quadrilateral with a pair of parallel sides."
+    "explanation": "Of these, only a trapezium has just one pair of parallel sides."
   },
   {
     "id": "c8-m3-q11",
@@ -190,7 +190,7 @@ export const c8Math3: ChapterContent = {
       "D):   110° and 70°"
     ],
     "correctAnswer": "A",
-    "explanation": "3x + 2x = 180°, so 5x = 180° and x = 36°. The angles are 3 × 36° = 108° and 2 × 36° = 72°."
+    "explanation": "3x + 2x = 180° gives x = 36°, so the angles are 108° and 72°."
   },
   {
     "id": "c8-m3-q12",
@@ -226,7 +226,7 @@ export const c8Math3: ChapterContent = {
       "D):   3"
     ],
     "correctAnswer": "A",
-    "explanation": "Number of diagonals = n(n − 3)/2. For n = 3, it is 3 × 0/2 = 0."
+    "explanation": "Number of diagonals = n(n − 3)/2 = 3 × 0/2 = 0."
   },
   {
     "id": "c8-m3-q15",
@@ -239,6 +239,66 @@ export const c8Math3: ChapterContent = {
     ],
     "correctAnswer": "B",
     "explanation": "The diagonals of a rectangle are equal in length and bisect each other."
+  },
+  {
+    "id": "c8-m3-q16",
+    "question": "What is the sum of the interior angles of a pentagon?",
+    "options": [
+      "A):   540°",
+      "B):   360°",
+      "C):   720°",
+      "D):   180°"
+    ],
+    "correctAnswer": "A",
+    "explanation": "Angle sum = (n − 2) × 180° = (5 − 2) × 180° = 540°."
+  },
+  {
+    "id": "c8-m3-q17",
+    "question": "What is the measure of each exterior angle of a regular hexagon?",
+    "options": [
+      "A):   30°",
+      "B):   45°",
+      "C):   72°",
+      "D):   60°"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Each exterior angle = 360° ÷ 6 = 60°."
+  },
+  {
+    "id": "c8-m3-q18",
+    "question": "The opposite angles of a parallelogram are:",
+    "options": [
+      "A):   Supplementary",
+      "B):   Complementary",
+      "C):   Always 90°",
+      "D):   Equal"
+    ],
+    "correctAnswer": "D",
+    "explanation": "In a parallelogram, opposite angles are always equal."
+  },
+  {
+    "id": "c8-m3-q19",
+    "question": "A polygon with 8 sides is called a(n):",
+    "options": [
+      "A):   Octagon",
+      "B):   Hexagon",
+      "C):   Heptagon",
+      "D):   Decagon"
+    ],
+    "correctAnswer": "A",
+    "explanation": "A polygon with 8 sides is named an octagon."
+  },
+  {
+    "id": "c8-m3-q20",
+    "question": "How many pairs of equal adjacent sides does a kite have?",
+    "options": [
+      "A):   0",
+      "B):   1",
+      "C):   4",
+      "D):   2"
+    ],
+    "correctAnswer": "D",
+    "explanation": "A kite has exactly two pairs of equal adjacent sides."
   }
 ],
   summary: [

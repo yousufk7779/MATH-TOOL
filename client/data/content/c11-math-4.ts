@@ -159,7 +159,7 @@ export const c11Math4: ChapterContent = {
         "D):   2π/3"
       ],
       "correctAnswer": "A",
-      "explanation": "x = −√3 < 0 and y = 1 > 0 (Quadrant II). Reference angle α = tan⁻¹(1/√3) = π/6. In Q II, θ = π − π/6 = 5π/6."
+      "explanation": "(−√3, 1) is in Q II with reference angle π/6, so arg z = π − π/6 = 5π/6."
     },
     {
       "id": "c11-math-ch4-mcq-7",
@@ -183,7 +183,7 @@ export const c11Math4: ChapterContent = {
         "D):   √2 [cos(−3π/4) + i sin(−3π/4)]"
       ],
       "correctAnswer": "B",
-      "explanation": "r = √((−1)² + 1²) = √2. Point (−1, 1) is in Q II ⇒ θ = 3π/4. Polar form: √2[cos(3π/4) + i sin(3π/4)]."
+      "explanation": "r = √2 and (−1, 1) is in Q II, so θ = 3π/4: √2[cos(3π/4) + i sin(3π/4)]."
     },
     {
       "id": "c11-math-ch4-mcq-9",
@@ -219,7 +219,7 @@ export const c11Math4: ChapterContent = {
         "D):   4"
       ],
       "correctAnswer": "C",
-      "explanation": "(1 + i)/(1 − i) = i and (1 − i)/(1 + i) = −i. Their difference is i − (−i) = 2i. Modulus |2i| = 2."
+      "explanation": "(1 + i)/(1 − i) = i and (1 − i)/(1 + i) = −i, so the difference is 2i: modulus 2."
     },
     {
       "id": "c11-math-ch4-mcq-12",
@@ -231,7 +231,7 @@ export const c11Math4: ChapterContent = {
         "D):   Infinitely many"
       ],
       "correctAnswer": "B",
-      "explanation": "|1 − i| = √2. So the equation is (√2)ˣ = 2ˣ, which gives x/2 = x, that is x = 0. There are 0 non-zero solutions."
+      "explanation": "|1 − i| = √2, so (√2)ˣ = 2ˣ gives x/2 = x, i.e. x = 0 only."
     },
     {
       "id": "c11-math-ch4-mcq-13",
@@ -243,7 +243,7 @@ export const c11Math4: ChapterContent = {
         "D):   (x² − y²)"
       ],
       "correctAnswer": "C",
-      "explanation": "u = x³ − 3xy² ⇒ u/x = x² − 3y². v = 3x²y − y³ ⇒ v/y = 3x² − y². Sum = 4x² − 4y² = 4(x² − y²)."
+      "explanation": "u/x = x² − 3y² and v/y = 3x² − y², so the sum is 4(x² − y²)."
     },
     {
       "id": "c11-math-ch4-mcq-14",
@@ -255,7 +255,7 @@ export const c11Math4: ChapterContent = {
         "D):   2"
       ],
       "correctAnswer": "A",
-      "explanation": "|β − α|² / |1 − ᾱβ|² = (1 − βᾱ − αβ̄ + |α|²) / (1 − αβ̄ − ᾱβ + |α|²) = 1, since |β|² = 1."
+      "explanation": "With |β| = 1, |β − α|² and |1 − ᾱβ|² both equal 1 + |α|² − αβ̄ − ᾱβ: ratio 1."
     },
     {
       "id": "c11-math-ch4-mcq-15",
@@ -291,7 +291,7 @@ export const c11Math4: ChapterContent = {
         "D):   Re z₁ Im z₂ − Re z₂ Im z₁"
       ],
       "correctAnswer": "A",
-      "explanation": "(x₁ + iy₁)(x₂ + iy₂) = (x₁x₂ − y₁y₂) + i(x₁y₂ + x₂y₁). Thus, Re(z₁z₂) = Re z₁ Re z₂ − Im z₁ Im z₂."
+      "explanation": "z₁z₂ = (x₁x₂ − y₁y₂) + i(x₁y₂ + x₂y₁), so Re(z₁z₂) = x₁x₂ − y₁y₂."
     },
     {
       "id": "c11-math-ch4-mcq-18",
@@ -327,7 +327,7 @@ export const c11Math4: ChapterContent = {
         "D):   1/√2"
       ],
       "correctAnswer": "B",
-      "explanation": "Numerator = 4. Denominator = 2 − 2i = 2(1 − i). Quotient = 2/(1 − i) = 1 + i. Modulus |1 + i| = √2."
+      "explanation": "Quotient = 4/(2 − 2i) = 1 + i, and |1 + i| = √2."
     },
     {
       "id": "c11-math-ch4-mcq-21",
@@ -351,7 +351,7 @@ export const c11Math4: ChapterContent = {
         "D):   Quadrant IV"
       ],
       "correctAnswer": "C",
-      "explanation": "Both x = −1 < 0 and y = −1 < 0, which corresponds to Quadrant III. Principal argument is −3π/4."
+      "explanation": "x = −1 and y = −1 are both negative, so z lies in Quadrant III."
     },
     {
       "id": "c11-math-ch4-mcq-23",

@@ -147,6 +147,126 @@ export const c7Sci9: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>A sundial measures time with the help of shadows.</div>"
+    },
+    {
+      "id": "c7-sci-9-mcq-11",
+      "question": "<div style='text-align: justify;'>The motion of a child on a merry-go-round is:</div>",
+      "options": [
+        "A):   Circular motion",
+        "B):   Motion along a straight line",
+        "C):   Oscillatory motion",
+        "D):   No motion"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The child moves in a circle, so it is circular motion.</div>"
+    },
+    {
+      "id": "c7-sci-9-mcq-12",
+      "question": "<div style='text-align: justify;'>The time taken by a pendulum to complete one oscillation is called its:</div>",
+      "options": [
+        "A):   Time period",
+        "B):   Speed",
+        "C):   Distance",
+        "D):   Length"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Time period is the time taken to complete one oscillation.</div>"
+    },
+    {
+      "id": "c7-sci-9-mcq-13",
+      "question": "<div style='text-align: justify;'>A pendulum takes 20 s to complete 10 oscillations. Its time period is:</div>",
+      "options": [
+        "A):   2 s",
+        "B):   10 s",
+        "C):   20 s",
+        "D):   200 s"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Time period = 20 ÷ 10 = 2 s.</div>"
+    },
+    {
+      "id": "c7-sci-9-mcq-14",
+      "question": "<div style='text-align: justify;'>The distance between two cities is usually measured in:</div>",
+      "options": [
+        "A):   Kilometres",
+        "B):   Centimetres",
+        "C):   Millimetres",
+        "D):   Metres per second"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Large distances between cities are measured in kilometres.</div>"
+    },
+    {
+      "id": "c7-sci-9-mcq-15",
+      "question": "<div style='text-align: justify;'>The basic unit of speed is:</div>",
+      "options": [
+        "A):   km/h",
+        "B):   m/min",
+        "C):   km/min",
+        "D):   m/s"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The basic units of distance and time are metre and second, so m/s.</div>"
+    },
+    {
+      "id": "c7-sci-9-mcq-16",
+      "question": "<div style='text-align: justify;'>The speed of a train is usually expressed in:</div>",
+      "options": [
+        "A):   m/h",
+        "B):   cm/s",
+        "C):   mm/s",
+        "D):   km/h"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The speed of a train is usually expressed in km/h.</div>"
+    },
+    {
+      "id": "c7-sci-9-mcq-17",
+      "question": "<div style='text-align: justify;'>The distance-time graph of a parked car is:</div>",
+      "options": [
+        "A):   A slanting straight line",
+        "B):   A curved line",
+        "C):   A horizontal line parallel to the time axis",
+        "D):   A vertical line"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Its distance does not change, so the graph is parallel to the time axis.</div>"
+    },
+    {
+      "id": "c7-sci-9-mcq-18",
+      "question": "<div style='text-align: justify;'>A train covers 240 km in 4 hours. Its speed is:</div>",
+      "options": [
+        "A):   60 km/h",
+        "B):   40 km/h",
+        "C):   120 km/h",
+        "D):   960 km/h"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Speed = 240 ÷ 4 = 60 km/h.</div>"
+    },
+    {
+      "id": "c7-sci-9-mcq-19",
+      "question": "<div style='text-align: justify;'>Which relation is correct?</div>",
+      "options": [
+        "A):   Speed = Distance × Time",
+        "B):   Speed = Time ÷ Distance",
+        "C):   Speed = Distance + Time",
+        "D):   Speed = Distance ÷ Time"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Speed is distance per unit time, so Speed = Distance ÷ Time.</div>"
+    },
+    {
+      "id": "c7-sci-9-mcq-20",
+      "question": "<div style='text-align: justify;'>A boy walks at 2 m/s for 10 s. The distance he covers is:</div>",
+      "options": [
+        "A):   5 m",
+        "B):   12 m",
+        "C):   8 m",
+        "D):   20 m"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Distance = Speed × Time = 2 × 10 = 20 m.</div>"
     }
   ],
   "summary": [],

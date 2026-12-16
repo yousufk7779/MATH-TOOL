@@ -15,43 +15,43 @@ export const c12Zoo3Mcqs = [
       "D):   Cellular barrier"
     ],
     "correctAnswer": "c",
-    "explanation": "Interferons are cytokine proteins secreted by virus-infected cells that confer antiviral resistance to surrounding cells."
+    "explanation": "Interferons are cytokines from virus-infected cells that protect nearby healthy cells."
   },
   {
     "id": "c12-zoo-3-mcq-2",
     "question": "Graft rejection following allogeneic organ transplantation is primarily mediated by:",
     "options": [
-      "A):   Humoral immunity",
-      "B):   Cell-Mediated Immunity (CMI)",
+      "A):   Cell-Mediated Immunity (CMI)",
+      "B):   Humoral immunity",
       "C):   Innate physical barriers",
       "D):   IgE antibodies"
     ],
-    "correctAnswer": "b",
-    "explanation": "T-lymphocytes mediating Cell-Mediated Immunity recognize donor foreign antigens (HLA) and destroy allografts."
+    "correctAnswer": "a",
+    "explanation": "T-cells of cell-mediated immunity recognise the donor organ as foreign and reject it."
   },
   {
     "id": "c12-zoo-3-mcq-3",
     "question": "The immunoglobulin class that is a dimer and predominantly found in human Colostrum and saliva is:",
     "options": [
       "A):   IgG",
-      "B):   IgA",
+      "B):   IgM",
       "C):   IgE",
-      "D):   IgM"
+      "D):   IgA"
     ],
-    "correctAnswer": "b",
-    "explanation": "Secretory IgA is present in breast colostrum, tears, and saliva, providing mucosal passive immunity to newborns."
+    "correctAnswer": "d",
+    "explanation": "IgA is found in colostrum, tears and saliva and protects the newborn."
   },
   {
     "id": "c12-zoo-3-mcq-4",
     "question": "Allergic hypersensitivity reactions are mediated by which antibody class and which inflammatory chemicals from mast cells?",
     "options": [
-      "A):   IgG and Pepsin",
-      "B):   IgE and Histamine/Serotonin",
+      "A):   IgE and Histamine/Serotonin",
+      "B):   IgG and Pepsin",
       "C):   IgM and Renin",
       "D):   IgA and Interferon"
     ],
-    "correctAnswer": "b",
-    "explanation": "IgE antibodies bind to mast cells, stimulating the release of histamine and serotonin during allergic responses."
+    "correctAnswer": "a",
+    "explanation": "In allergy, IgE makes mast cells release histamine and serotonin."
   },
   {
     "id": "c12-zoo-3-mcq-5",
@@ -63,55 +63,55 @@ export const c12Zoo3Mcqs = [
       "D):   Tonsils"
     ],
     "correctAnswer": "c",
-    "explanation": "MALT is located within major mucosal linings and constitutes about 50% of the lymphoid tissue in the human body."
+    "explanation": "MALT lines the respiratory, digestive and urogenital tracts: about 50% of lymphoid tissue."
   },
   {
     "id": "c12-zoo-3-mcq-6",
     "question": "The diagnostic agglutination test used to confirm Typhoid fever in clinical practice is the:",
     "options": [
       "A):   ELISA test",
-      "B):   Widal test",
+      "B):   Schick test",
       "C):   Western Blot",
-      "D):   Schick test"
+      "D):   Widal test"
     ],
-    "correctAnswer": "b",
-    "explanation": "The Widal test detects agglutinating antibodies against Salmonella typhi O and H antigens in patient serum."
+    "correctAnswer": "d",
+    "explanation": "The Widal test confirms typhoid by detecting antibodies against Salmonella typhi."
   },
   {
     "id": "c12-zoo-3-mcq-7",
     "question": "Bacterial Pneumonia is caused by Streptococcus pneumoniae and:",
     "options": [
-      "A):   Salmonella typhi",
-      "B):   Haemophilus influenzae",
+      "A):   Haemophilus influenzae",
+      "B):   Salmonella typhi",
       "C):   Entamoeba histolytica",
       "D):   Wuchereria bancrofti"
     ],
-    "correctAnswer": "b",
-    "explanation": "Bacterial pneumonia is predominantly caused by Streptococcus pneumoniae and Haemophilus influenzae."
+    "correctAnswer": "a",
+    "explanation": "Pneumonia is caused by Streptococcus pneumoniae and Haemophilus influenzae."
   },
   {
     "id": "c12-zoo-3-mcq-8",
     "question": "The Common Cold differs clinically from Pneumonia because rhinoviruses:",
     "options": [
       "A):   Infect the pulmonary alveoli",
-      "B):   Infect the nose and upper respiratory tract, but NOT the lungs",
+      "B):   Can be cured with penicillin",
       "C):   Are transmitted only by mosquitoes",
-      "D):   Can be cured with penicillin"
+      "D):   Infect the nose and upper respiratory tract, but NOT the lungs"
     ],
-    "correctAnswer": "b",
-    "explanation": "Rhinoviruses infect the nasal mucosa and upper respiratory tract, whereas pneumonia infects the alveoli of the lungs."
+    "correctAnswer": "d",
+    "explanation": "Rhinoviruses infect the nose and respiratory passage, not the lungs."
   },
   {
     "id": "c12-zoo-3-mcq-9",
     "question": "In Malaria, the toxic crystalline substance released upon the cyclical rupture of red blood cells is:",
     "options": [
-      "A):   Hirudin",
-      "B):   Haemozoin",
+      "A):   Haemozoin",
+      "B):   Hirudin",
       "C):   Bilirubin",
       "D):   Histamine"
     ],
-    "correctAnswer": "b",
-    "explanation": "Haemozoin is a dark toxic pigment produced from hemoglobin degradation that triggers chills and periodic fever spikes."
+    "correctAnswer": "a",
+    "explanation": "Haemozoin, a toxin released when RBCs burst, causes the chill and high fever."
   },
   {
     "id": "c12-zoo-3-mcq-10",
@@ -123,31 +123,31 @@ export const c12Zoo3Mcqs = [
       "D):   Gametocyte"
     ],
     "correctAnswer": "c",
-    "explanation": "The female Anopheles mosquito inoculates infectious needle-like sporozoites into human blood with its saliva."
+    "explanation": "The female Anopheles injects sporozoites into human blood when it bites."
   },
   {
     "id": "c12-zoo-3-mcq-11",
     "question": "Which larvivorous biological control fish is introduced into freshwater bodies to feed on mosquito larvae?",
     "options": [
       "A):   Catla catla",
-      "B):   Gambusia",
+      "B):   Rohu",
       "C):   Clarias",
-      "D):   Rohu"
+      "D):   Gambusia"
     ],
-    "correctAnswer": "b",
-    "explanation": "Gambusia (mosquito fish) feeds voraciously on mosquito larvae, aiding in biological vector control."
+    "correctAnswer": "d",
+    "explanation": "Gambusia fish eat mosquito larvae, so they help control mosquitoes."
   },
   {
     "id": "c12-zoo-3-mcq-12",
     "question": "Amoebic Dysentery (Amoebiasis) in humans is caused by which parasitic protozoan?",
     "options": [
-      "A):   Ascaris lumbricoides",
-      "B):   Entamoeba histolytica",
+      "A):   Entamoeba histolytica",
+      "B):   Ascaris lumbricoides",
       "C):   Plasmodium vivax",
       "D):   Trichomonas vaginalis"
     ],
-    "correctAnswer": "b",
-    "explanation": "Entamoeba histolytica infects the human large intestine, producing ulcerations and bloody mucus-laden stools."
+    "correctAnswer": "a",
+    "explanation": "Entamoeba histolytica lives in the large intestine and causes amoebic dysentery."
   },
   {
     "id": "c12-zoo-3-mcq-13",
@@ -159,55 +159,55 @@ export const c12Zoo3Mcqs = [
       "D):   Housefly"
     ],
     "correctAnswer": "c",
-    "explanation": "Female Culex mosquitoes serve as biological vectors for the filarial worms Wuchereria bancrofti and W. malayi."
+    "explanation": "Female Culex mosquitoes carry the filarial worms (Wuchereria) that cause elephantiasis."
   },
   {
     "id": "c12-zoo-3-mcq-14",
     "question": "Ringworm is a contagious human skin disease caused by fungi belonging to the genera:",
     "options": [
       "A):   Puccinia and Ustilago",
-      "B):   Microsporum, Trichophyton, and Epidermophyton",
-      "C):   Rhizopus and Mucor",
+      "B):   Rhizopus and Mucor",
+      "C):   Microsporum, Trichophyton, and Epidermophyton",
       "D):   Agaricus and Penicillium"
     ],
-    "correctAnswer": "b",
-    "explanation": "Dermatophyte fungi of genera Microsporum, Trichophyton, and Epidermophyton cause ringworm lesions."
+    "correctAnswer": "c",
+    "explanation": "Ringworm is caused by the fungi Microsporum, Trichophyton and Epidermophyton."
   },
   {
     "id": "c12-zoo-3-mcq-15",
     "question": "Dengue fever is caused by a flavivirus transmitted to humans by which mosquito vector?",
     "options": [
       "A):   Anopheles stephensi",
-      "B):   Aedes aegypti",
+      "B):   Tsetse fly",
       "C):   Culex pipiens",
-      "D):   Tsetse fly"
+      "D):   Aedes aegypti"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "The female Aedes aegypti (yellow fever mosquito) transmits the Dengue virus."
   },
   {
     "id": "c12-zoo-3-mcq-16",
     "question": "The migration of malignant cancer cells to distant sites through the bloodstream to form secondary tumors is termed:",
     "options": [
-      "A):   Contact inhibition",
-      "B):   Metastasis",
+      "A):   Metastasis",
+      "B):   Contact inhibition",
       "C):   Infiltration",
       "D):   Transformation"
     ],
-    "correctAnswer": "b",
-    "explanation": "Metastasis is the most dreaded characteristic of malignant tumors, spreading neoplastic cells throughout the body."
+    "correctAnswer": "a",
+    "explanation": "Metastasis is the spread of cancer cells through blood to form new tumours elsewhere."
   },
   {
     "id": "c12-zoo-3-mcq-17",
     "question": "Which biological response modifier is clinically administered to cancer patients to activate their immune system?",
     "options": [
       "A):   Histamine",
-      "B):   α-Interferon",
-      "C):   Morphine",
+      "B):   Morphine",
+      "C):   α-Interferon",
       "D):   Penicillin"
     ],
-    "correctAnswer": "b",
-    "explanation": "α-Interferon stimulates the patient's immune system (NK cells and cytotoxic T-cells) to attack tumor cells."
+    "correctAnswer": "c",
+    "explanation": "α-Interferon activates the patient's immune system to destroy the tumour."
   },
   {
     "id": "c12-zoo-3-mcq-18",
@@ -219,7 +219,7 @@ export const c12Zoo3Mcqs = [
       "D):   Neutrophils"
     ],
     "correctAnswer": "b",
-    "explanation": "Macrophages continuously transcribe and produce HIV progeny without immediately dying, acting as HIV factories."
+    "explanation": "Macrophages keep making new HIV without dying quickly, so they act as HIV factories."
   },
   {
     "id": "c12-zoo-3-mcq-19",
@@ -231,7 +231,7 @@ export const c12Zoo3Mcqs = [
       "D):   Erythrocytes below 2 million"
     ],
     "correctAnswer": "b",
-    "explanation": "HIV selectively destroys CD4⁺ Helper T-cells; a drop below 200/μL triggers profound opportunistic infections."
+    "explanation": "HIV destroys helper T-cells (CD4⁺); below 200/μL the patient has full-blown AIDS."
   },
   {
     "id": "c12-zoo-3-mcq-20",
@@ -243,7 +243,7 @@ export const c12Zoo3Mcqs = [
       "D):   Southern blot"
     ],
     "correctAnswer": "b",
-    "explanation": "ELISA (Enzyme-Linked Immunosorbent Assay) is the gold standard initial screening test for HIV antibodies."
+    "explanation": "ELISA is the common first test used to detect HIV infection."
   },
   {
     "id": "c12-zoo-3-mcq-21",
@@ -255,7 +255,7 @@ export const c12Zoo3Mcqs = [
       "D):   Cannabinol"
     ],
     "correctAnswer": "b",
-    "explanation": "Heroin is diacetylmorphine, obtained by the chemical acetylation of natural morphine from the opium poppy."
+    "explanation": "Heroin is diacetylmorphine, made by acetylation of morphine."
   },
   {
     "id": "c12-zoo-3-mcq-22",
@@ -267,7 +267,7 @@ export const c12Zoo3Mcqs = [
       "D):   Atropa belladonna"
     ],
     "correctAnswer": "b",
-    "explanation": "Cocaine is extracted from Erythroxylum coca and interferes with dopamine neurotransmitter transport."
+    "explanation": "Cocaine comes from the coca plant Erythroxylum coca and affects dopamine transport."
   },
   {
     "id": "c12-zoo-3-mcq-23",
@@ -279,7 +279,7 @@ export const c12Zoo3Mcqs = [
       "D):   Kidney tubules"
     ],
     "correctAnswer": "b",
-    "explanation": "Cannabinoids bind to cannabinoid receptors in the central nervous system (principally the brain), affecting mood and perception."
+    "explanation": "Cannabinoids act on cannabinoid receptors present mainly in the brain."
   },
   {
     "id": "c12-zoo-3-mcq-24",
@@ -291,7 +291,7 @@ export const c12Zoo3Mcqs = [
       "D):   Reserpine"
     ],
     "correctAnswer": "b",
-    "explanation": "Nicotine stimulates the adrenal medulla to secrete adrenaline and noradrenaline, raising blood pressure and heart rate."
+    "explanation": "Nicotine makes the adrenal glands release adrenaline and noradrenaline."
   },
   {
     "id": "c12-zoo-3-mcq-25",
@@ -303,6 +303,6 @@ export const c12Zoo3Mcqs = [
       "D):   Rheumatoid arthritis"
     ],
     "correctAnswer": "b",
-    "explanation": "Chronic alcohol abuse leads to progressive accumulation of fat, necrosis, and fibrosis of hepatic parenchyma (Liver Cirrhosis)."
+    "explanation": "Heavy alcohol use for long damages the liver and causes cirrhosis."
   }
 ];

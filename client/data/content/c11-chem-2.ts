@@ -10,35 +10,35 @@ export const c11Chem2Mcqs = [
     "question": "The charge-to-mass ratio (e/m) of cathode rays was measured by:",
     "options": [
       "A):   Ernest Rutherford",
-      "B):   J.J. Thomson",
+      "B):   James Chadwick",
       "C):   Robert Millikan",
-      "D):   James Chadwick"
+      "D):   J.J. Thomson"
     ],
-    "correctAnswer": "b",
-    "explanation": "J.J. Thomson measured the e/m ratio of the electron in 1897 using mutually perpendicular electric and magnetic fields (1.7588 × 10¹¹ C/kg)."
+    "correctAnswer": "d",
+    "explanation": "J.J. Thomson measured e/m of cathode rays using electric and magnetic fields."
   },
   {
     "id": "c11-chem-2-mcq-2",
     "question": "Which of the following subatomic rays has an e/m ratio that depends on the nature of the gas inside the discharge tube?",
     "options": [
-      "A):   Cathode rays",
-      "B):   Anode rays (canal rays)",
+      "A):   Anode rays (canal rays)",
+      "B):   Cathode rays",
       "C):   X-rays",
       "D):   Gamma rays"
     ],
-    "correctAnswer": "b",
-    "explanation": "Anode rays consist of positively charged gaseous ions; their mass depends directly on the molecular mass of the gas used in the discharge tube."
+    "correctAnswer": "a",
+    "explanation": "Anode rays are positive gas ions, so their mass, and hence e/m, depends on the gas."
   },
   {
     "id": "c11-chem-2-mcq-3",
     "question": "The radius of the first stationary Bohr orbit in a Hydrogen atom is approximately:",
     "options": [
       "A):   0.529 pm",
-      "B):   52.9 pm",
-      "C):   5.29 nm",
+      "B):   5.29 nm",
+      "C):   52.9 pm",
       "D):   0.0529 pm"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Bohr radius r₁ = 0.529 Å = 52.9 pm = 5.29 × 10⁻¹¹ m."
   },
   {
@@ -46,23 +46,23 @@ export const c11Chem2Mcqs = [
     "question": "Which spectral series of the Hydrogen atom falls in the visible region of the electromagnetic spectrum?",
     "options": [
       "A):   Lyman series",
-      "B):   Balmer series",
+      "B):   Brackett series",
       "C):   Paschen series",
-      "D):   Brackett series"
+      "D):   Balmer series"
     ],
-    "correctAnswer": "b",
-    "explanation": "The Balmer series transitions down to n₁ = 2 emit photons in the visible spectrum (400 to 700 nm)."
+    "correctAnswer": "d",
+    "explanation": "Balmer series lines (transitions down to n = 2) fall in the visible region."
   },
   {
     "id": "c11-chem-2-mcq-5",
     "question": "The energy of an electron in the first Bohr orbit of Hydrogen atom is −13.6 eV. What is its energy in the second orbit (n = 2)?",
     "options": [
-      "A):   −6.8 eV",
-      "B):   −3.4 eV",
+      "A):   −3.4 eV",
+      "B):   −6.8 eV",
       "C):   −1.51 eV",
       "D):   −27.2 eV"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Eₙ = −13.6/n² eV ⇒ E₂ = −13.6/2² = −13.6/4 = −3.4 eV."
   },
   {
@@ -70,11 +70,11 @@ export const c11Chem2Mcqs = [
     "question": "The total number of spectral lines emitted when an excited electron in a Hydrogen atom drops from n = 4 to the ground state (n = 1) is:",
     "options": [
       "A):   3",
-      "B):   6",
-      "C):   4",
+      "B):   4",
+      "C):   6",
       "D):   10"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Total lines = [n(n − 1)] / 2 = [4(3)] / 2 = 6 lines."
   },
   {
@@ -87,7 +87,7 @@ export const c11Chem2Mcqs = [
       "D):   All of the above"
     ],
     "correctAnswer": "d",
-    "explanation": "All three expressions are mathematically identical formulations of de Broglie's matter wave relationship."
+    "explanation": "All three are the same relation, since p = mv = √(2m KE)."
   },
   {
     "id": "c11-chem-2-mcq-8",
@@ -99,19 +99,19 @@ export const c11Chem2Mcqs = [
       "D):   ΔE • Δt ≤ h/(2π)"
     ],
     "correctAnswer": "a",
-    "explanation": "The minimum product of uncertainty in position (Δx) and uncertainty in linear momentum (Δp) is h/(4π)."
+    "explanation": "Δx • Δp ≥ h/(4π): the product of the two uncertainties is never below h/(4π)."
   },
   {
     "id": "c11-chem-2-mcq-9",
     "question": "The maximum number of electrons that can be accommodated in a principal shell with quantum number n is:",
     "options": [
       "A):   n²",
-      "B):   2n²",
+      "B):   4l + 2",
       "C):   2l + 1",
-      "D):   4l + 2"
+      "D):   2n²"
     ],
-    "correctAnswer": "b",
-    "explanation": "A shell with principal quantum number n contains n² orbitals and can hold a maximum of 2n² electrons."
+    "correctAnswer": "d",
+    "explanation": "A shell n has n² orbitals, each holding 2 electrons, so maximum 2n² electrons."
   },
   {
     "id": "c11-chem-2-mcq-10",
@@ -129,12 +129,12 @@ export const c11Chem2Mcqs = [
     "id": "c11-chem-2-mcq-11",
     "question": "The orbital angular momentum of an electron in a 3s orbital is:",
     "options": [
-      "A):   h/2π",
-      "B):   Zero",
+      "A):   Zero",
+      "B):   h/2π",
       "C):   √2 (h/2π)",
       "D):   √6 (h/2π)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "Orbital angular momentum L = √[l(l + 1)] (h/2π). For an s orbital, l = 0, so L = 0."
   },
   {
@@ -142,48 +142,48 @@ export const c11Chem2Mcqs = [
     "question": "How many degenerate orbitals are present in a d-subshell (l = 2)?",
     "options": [
       "A):   3",
-      "B):   5",
-      "C):   7",
+      "B):   7",
+      "C):   5",
       "D):   10"
     ],
-    "correctAnswer": "b",
-    "explanation": "The number of degenerate orbitals in a subshell is 2l + 1; for l = 2, 2(2) + 1 = 5 orbitals."
+    "correctAnswer": "c",
+    "explanation": "Orbitals in a subshell = 2l + 1; for l = 2, 2(2) + 1 = 5 orbitals."
   },
   {
     "id": "c11-chem-2-mcq-13",
     "question": "Which of the following d-orbitals possesses a doughnut-shaped electron cloud in the xy-plane?",
     "options": [
       "A):   d(xy)",
-      "B):   d(z²)",
+      "B):   d(xz)",
       "C):   d(x²−y²)",
-      "D):   d(xz)"
+      "D):   d(z²)"
     ],
-    "correctAnswer": "b",
-    "explanation": "The d(z²) orbital consists of two vertical lobes along the z-axis and a doughnut-shaped ring (torus) in the xy-plane."
+    "correctAnswer": "d",
+    "explanation": "d(z²) has two lobes along the z-axis and a doughnut-shaped ring in the xy-plane."
   },
   {
     "id": "c11-chem-2-mcq-14",
     "question": "The number of radial nodes in a 3p orbital is:",
     "options": [
-      "A):   0",
-      "B):   1",
+      "A):   1",
+      "B):   0",
       "C):   2",
       "D):   3"
     ],
-    "correctAnswer": "b",
-    "explanation": "Radial nodes = n − l − 1. For a 3p orbital, n = 3 and l = 1, so radial nodes = 3 − 1 − 1 = 1."
+    "correctAnswer": "a",
+    "explanation": "Radial nodes = n − l − 1 = 3 − 1 − 1 = 1 for a 3p orbital."
   },
   {
     "id": "c11-chem-2-mcq-15",
     "question": "According to the Aufbau principle, which of the following orbitals is filled first?",
     "options": [
       "A):   3d",
-      "B):   4s",
-      "C):   4p",
+      "B):   4p",
+      "C):   4s",
       "D):   5s"
     ],
-    "correctAnswer": "b",
-    "explanation": "For 4s, (n + l) = 4 + 0 = 4; for 3d, (n + l) = 3 + 2 = 5. Lower (n + l) fills first, so 4s fills before 3d."
+    "correctAnswer": "c",
+    "explanation": "4s has (n + l) = 4, lower than 3d, 4p and 5s (all 5), so 4s fills first."
   },
   {
     "id": "c11-chem-2-mcq-16",
@@ -195,7 +195,7 @@ export const c11Chem2Mcqs = [
       "D):   6 electrons"
     ],
     "correctAnswer": "b",
-    "explanation": "An atomic orbital can accommodate at most two electrons, and they must have opposite (antiparallel) spins (+1/2 and −1/2)."
+    "explanation": "An orbital holds at most two electrons, and they must have opposite spins."
   },
   {
     "id": "c11-chem-2-mcq-17",
@@ -207,7 +207,7 @@ export const c11Chem2Mcqs = [
       "D):   [Ar] 4s² 3d⁵"
     ],
     "correctAnswer": "b",
-    "explanation": "Chromium has an anomalous ground-state configuration [Ar] 4s¹ 3d⁵ due to the extra stability of the half-filled d-subshell."
+    "explanation": "Cr is [Ar] 4s¹ 3d⁵ because a half-filled d-subshell is extra stable."
   },
   {
     "id": "c11-chem-2-mcq-18",
@@ -231,7 +231,7 @@ export const c11Chem2Mcqs = [
       "D):   20"
     ],
     "correctAnswer": "b",
-    "explanation": "Total exchanges K = [n(n − 1)] / 2 = [5(4)] / 2 = 10 exchanges, giving maximum exchange stabilization energy."
+    "explanation": "Exchanges = n(n − 1)/2 = 5 × 4/2 = 10 for five parallel d electrons."
   },
   {
     "id": "c11-chem-2-mcq-20",
@@ -243,7 +243,7 @@ export const c11Chem2Mcqs = [
       "D):   n = 4, l = 0, m(l) = 0, m(s) = −1/2"
     ],
     "correctAnswer": "c",
-    "explanation": "The value of l must be strictly less than n (l ≤ n − 1). For n = 2, l cannot be 2 (a 2d orbital does not exist)."
+    "explanation": "l must be at most n − 1; for n = 2, l = 2 is not allowed (no 2d orbital)."
   },
   {
     "id": "c11-chem-2-mcq-21",
@@ -267,7 +267,7 @@ export const c11Chem2Mcqs = [
       "D):   Compton effect"
     ],
     "correctAnswer": "b",
-    "explanation": "The Zeeman effect is the splitting of spectral lines into multiple components in the presence of a static magnetic field."
+    "explanation": "The Zeeman effect is the splitting of spectral lines in a magnetic field."
   },
   {
     "id": "c11-chem-2-mcq-23",
@@ -279,7 +279,7 @@ export const c11Chem2Mcqs = [
       "D):   6"
     ],
     "correctAnswer": "b",
-    "explanation": "Fe²⁺ has configuration [Ar] 3d⁶. By Hund's rule, 3d⁶ has one pair and 4 unpaired electrons."
+    "explanation": "Fe²⁺ is [Ar] 3d⁶: one paired and 4 unpaired electrons by Hund's rule."
   },
   {
     "id": "c11-chem-2-mcq-24",
@@ -291,7 +291,7 @@ export const c11Chem2Mcqs = [
       "D):   5g"
     ],
     "correctAnswer": "c",
-    "explanation": "The letter designations for azimuthal quantum numbers are: l = 0 (s), 1 (p), 2 (d), 3 (f). Hence, n = 5 and l = 3 is a 5f subshell."
+    "explanation": "l = 3 means an f subshell, so n = 5, l = 3 is 5f."
   },
   {
     "id": "c11-chem-2-mcq-25",

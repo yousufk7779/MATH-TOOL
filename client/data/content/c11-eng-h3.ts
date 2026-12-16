@@ -52,7 +52,7 @@ export const c11EngH3: ChapterContent = {
         "D):   20 years"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>They spent their free time for 16 years improving their seafaring skills in British waters.</div>"
+      "explanation": "<div style='text-align: justify;'>They spent 16 years of free time improving their seafaring skills in British waters.</div>"
     },
     {
       "id": "c11-eng-h3-mcq-4",
@@ -136,7 +136,7 @@ export const c11EngH3: ChapterContent = {
         "D):   The pipes froze; he thawed them with hot air"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Floating rubbish blocked the hand pumps. He found another electric pump under the chartroom floor.</div>"
+      "explanation": "<div style='text-align: justify;'>Floating rubbish blocked the hand pumps; he found a spare electric pump under the floor.</div>"
     },
     {
       "id": "c11-eng-h3-mcq-11",
@@ -196,7 +196,7 @@ export const c11EngH3: ChapterContent = {
         "D):   A cyclone warning had closed the port"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The main rib frames were broken down to the keel, so the boat could not survive a long journey.</div>"
+      "explanation": "<div style='text-align: justify;'>The main rib frames were broken down to the keel, so the boat could not go far.</div>"
     },
     {
       "id": "c11-eng-h3-mcq-16",

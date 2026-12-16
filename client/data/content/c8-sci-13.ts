@@ -71,12 +71,12 @@ export const c8Sci13: ChapterContent = {
       "id": "c8-sci-13-mcq-4",
       "question": "<div style='text-align: justify;'>An instrument used to detect whether an object is carrying a charge or not is called:</div>",
       "options": [
-        "A):   Microscope",
-        "B):   Electroscope",
+        "A):   Electroscope",
+        "B):   Microscope",
         "C):   Seismograph",
         "D):   Telescope"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>An electroscope detects whether an object is carrying a charge or not.</div>"
     },
     {
@@ -84,11 +84,11 @@ export const c8Sci13: ChapterContent = {
       "question": "<div style='text-align: justify;'>The process of transferring charge from a charged object to the Earth is known as:</div>",
       "options": [
         "A):   Charging",
-        "B):   Earthing",
-        "C):   Lightning",
-        "D):   Induction"
+        "B):   Induction",
+        "C):   Earthing",
+        "D):   Lightning"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>Transferring charge from a charged object to the Earth is called earthing.</div>"
     },
     {
@@ -108,11 +108,11 @@ export const c8Sci13: ChapterContent = {
       "question": "<div style='text-align: justify;'>The destructive energy of an earthquake is measured on the:</div>",
       "options": [
         "A):   Celsius scale",
-        "B):   Richter scale",
-        "C):   Metre scale",
-        "D):   Decibel scale"
+        "B):   Metre scale",
+        "C):   Decibel scale",
+        "D):   Richter scale"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "<div style='text-align: justify;'>The magnitude of an earthquake is measured on the Richter scale.</div>"
     },
     {
@@ -149,7 +149,127 @@ export const c8Sci13: ChapterContent = {
         "D):   On top of a building"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>A house or a closed car is safe, but an open field, a tall tree and the top of a building are not.</div>"
+      "explanation": "<div style='text-align: justify;'>A house or a closed car is safe; open fields, tall trees and rooftops are not.</div>"
+    },
+    {
+      "id": "c8-sci-13-mcq-11",
+      "question": "<div style='text-align: justify;'>Unlike charges:</div>",
+      "options": [
+        "A):   Attract each other",
+        "B):   Repel each other",
+        "C):   Destroy each other",
+        "D):   Become like charges"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Unlike charges always attract each other.</div>"
+    },
+    {
+      "id": "c8-sci-13-mcq-12",
+      "question": "<div style='text-align: justify;'>Which device protects a building from lightning?</div>",
+      "options": [
+        "A):   Lightning conductor",
+        "B):   Seismograph",
+        "C):   Electroscope",
+        "D):   Richter scale"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A lightning conductor protects a building from lightning.</div>"
+    },
+    {
+      "id": "c8-sci-13-mcq-13",
+      "question": "<div style='text-align: justify;'>The instrument that records the tremors of an earthquake is called a/an:</div>",
+      "options": [
+        "A):   Thermometer",
+        "B):   Barometer",
+        "C):   Seismograph",
+        "D):   Electroscope"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A seismograph records the tremors of an earthquake.</div>"
+    },
+    {
+      "id": "c8-sci-13-mcq-14",
+      "question": "<div style='text-align: justify;'>Earthquakes are mainly caused by the movement of:</div>",
+      "options": [
+        "A):   Clouds",
+        "B):   Winds",
+        "C):   Plates of the earth",
+        "D):   Rivers"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Earthquakes are caused by the movement of the earth's plates.</div>"
+    },
+    {
+      "id": "c8-sci-13-mcq-15",
+      "question": "<div style='text-align: justify;'>A crackling sound is heard while taking off a sweater in winter because of:</div>",
+      "options": [
+        "A):   Breaking of threads",
+        "B):   Strong wind",
+        "C):   Discharge of static charges",
+        "D):   Heat of the body"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Rubbing collects static charges, which discharge with tiny sparks and sound.</div>"
+    },
+    {
+      "id": "c8-sci-13-mcq-16",
+      "question": "<div style='text-align: justify;'>Can earthquakes be predicted in advance?</div>",
+      "options": [
+        "A):   Yes, always",
+        "B):   Yes, one week before",
+        "C):   Yes, one day before",
+        "D):   No, they cannot be predicted"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Earthquakes are unpredictable; they cannot be predicted in advance.</div>"
+    },
+    {
+      "id": "c8-sci-13-mcq-17",
+      "question": "<div style='text-align: justify;'>Carrying an umbrella during a thunderstorm is:</div>",
+      "options": [
+        "A):   Unsafe, as its metal rod can conduct lightning",
+        "B):   Safe, as it keeps us dry",
+        "C):   Safe, as it stops lightning",
+        "D):   Safe, as its cloth stops charges"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The metal rod of an umbrella can conduct lightning to the person holding it.</div>"
+    },
+    {
+      "id": "c8-sci-13-mcq-18",
+      "question": "<div style='text-align: justify;'>When a charged body touches the disc of an electroscope, its two metal leaves:</div>",
+      "options": [
+        "A):   Stick together",
+        "B):   Melt",
+        "C):   Fall off",
+        "D):   Move apart"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Both leaves get the same charge, and like charges repel, so they move apart.</div>"
+    },
+    {
+      "id": "c8-sci-13-mcq-19",
+      "question": "<div style='text-align: justify;'>A charged body loses its charge when we touch it with our hand because:</div>",
+      "options": [
+        "A):   Our body conducts the charge to the earth",
+        "B):   Our hand is cold",
+        "C):   Our hand adds more charge",
+        "D):   Our skin is dry"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Our body is a conductor, so the charge flows through it to the earth.</div>"
+    },
+    {
+      "id": "c8-sci-13-mcq-20",
+      "question": "<div style='text-align: justify;'>An earthquake measuring 3 on the Richter scale:</div>",
+      "options": [
+        "A):   Cannot be recorded by a seismograph",
+        "B):   Is a very strong earthquake",
+        "C):   Always destroys buildings",
+        "D):   Is recorded but causes little damage"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Magnitude 3 is weak; a seismograph records it, but it does little damage.</div>"
     }
   ],
   "examples": [],

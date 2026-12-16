@@ -133,7 +133,7 @@ export const mathCh5: ChapterContent = {
         "D):   0.2, 0.22, 0.222, ..."
       ],
       "correctAnswer": "C",
-      "explanation": "In sequence (C), consecutive differences are: (−6) − (−10) = 4, (−2) − (−6) = 4, 2 − (−2) = 4. Since the common difference is constant (d = 4), it is an AP."
+      "explanation": "In −10, −6, −2, 2, … each term is 4 more than the one before, so d = 4."
     },
     {
       "id": "ch5-mcq-3",
@@ -145,7 +145,7 @@ export const mathCh5: ChapterContent = {
         "D):   Positive, negative, or zero"
       ],
       "correctAnswer": "D",
-      "explanation": "By definition, the common difference d of an AP can be positive (increasing sequence), negative (decreasing sequence), or zero (constant sequence)."
+      "explanation": "d can be positive, negative or zero (increasing, decreasing or equal terms)."
     },
     {
       "id": "ch5-mcq-4",
@@ -157,7 +157,7 @@ export const mathCh5: ChapterContent = {
         "D):   6th term"
       ],
       "correctAnswer": "A",
-      "explanation": "Here a = 21 and d = 18 − 21 = −3. Setting aₙ = 0 ⇒ 21 + (n − 1)(−3) = 0 ⇒ −3(n − 1) = −21 ⇒ n − 1 = 7 ⇒ n = 8."
+      "explanation": "a = 21, d = −3: 21 + (n − 1)(−3) = 0 gives n − 1 = 7, so n = 8."
     },
     {
       "id": "ch5-mcq-5",
@@ -169,7 +169,7 @@ export const mathCh5: ChapterContent = {
         "D):   4"
       ],
       "correctAnswer": "B",
-      "explanation": "For any AP with general term an + b, the common difference is the coefficient of n. Here a₁ = 3(1)+7 = 10, a₂ = 3(2)+7 = 13 ⇒ d = 13 − 10 = 3."
+      "explanation": "a₁ = 3(1) + 7 = 10 and a₂ = 3(2) + 7 = 13, so d = 13 − 10 = 3."
     },
     {
       "id": "ch5-mcq-6",
@@ -181,7 +181,7 @@ export const mathCh5: ChapterContent = {
         "D):   b = 2(a + c)"
       ],
       "correctAnswer": "C",
-      "explanation": "Since they are in AP, b − a = c − b ⇒ 2b = a + c, which means b = (a + c)/2 is the Arithmetic Mean between a and c."
+      "explanation": "In an AP, b − a = c − b, which gives 2b = a + c."
     },
     {
       "id": "ch5-mcq-7",
@@ -193,7 +193,7 @@ export const mathCh5: ChapterContent = {
         "D):   −32"
       ],
       "correctAnswer": "D",
-      "explanation": "Using the reverse term formula: a₁₁ (from end) = l − (n − 1)d = −62 − (11 − 1)(−3) = −62 − 10(−3) = −62 + 30 = −32."
+      "explanation": "11th term from the end = l − 10d = −62 − 10(−3) = −32."
     },
     {
       "id": "ch5-mcq-8",
@@ -205,7 +205,7 @@ export const mathCh5: ChapterContent = {
         "D):   n(n + 1)(2n + 1) / 6"
       ],
       "correctAnswer": "A",
-      "explanation": "Using the sum formula Sₙ = (n/2)[a + l] where a = 1 and l = n, we get Sₙ = n(1 + n)/2 = n(n + 1)/2."
+      "explanation": "Sₙ = (n/2)(a + l) with a = 1 and l = n gives n(n + 1)/2."
     },
     {
       "id": "ch5-mcq-9",
@@ -229,7 +229,7 @@ export const mathCh5: ChapterContent = {
         "D):   500"
       ],
       "correctAnswer": "C",
-      "explanation": "The sum of the first n odd natural numbers is always equal to n². For n = 20, S₂₀ = 20² = 400."
+      "explanation": "The sum of the first n odd numbers is n², so the sum is 20² = 400."
     },
     {
       "id": "ch5-mcq-11",
@@ -265,7 +265,7 @@ export const mathCh5: ChapterContent = {
         "D):   33"
       ],
       "correctAnswer": "B",
-      "explanation": "The sequence is 12, 15, ..., 99 with a = 12, d = 3, an = 99. Then 12 + (n − 1)3 = 99 ⇒ 3(n − 1) = 87 ⇒ n − 1 = 29 ⇒ n = 30."
+      "explanation": "The AP is 12, 15, …, 99, and 12 + (n − 1)3 = 99 gives n = 30."
     },
     {
       "id": "ch5-mcq-14",
@@ -277,7 +277,7 @@ export const mathCh5: ChapterContent = {
         "D):   8"
       ],
       "correctAnswer": "C",
-      "explanation": "S₁ = a₁ = 3(1)² + 5(1) = 8. S₂ = 3(2)² + 5(2) = 12 + 10 = 22. Then a₂ = S₂ − S₁ = 22 − 8 = 14. Therefore, d = a₂ − a₁ = 14 − 8 = 6."
+      "explanation": "a₁ = S₁ = 8 and a₂ = S₂ − S₁ = 22 − 8 = 14, so d = 14 − 8 = 6."
     },
     {
       "id": "ch5-mcq-15",
@@ -289,7 +289,7 @@ export const mathCh5: ChapterContent = {
         "D):   5th term"
       ],
       "correctAnswer": "D",
-      "explanation": "a + 2d = 4 and a + 8d = −8 ⇒ 6d = −12 ⇒ d = −2, a = 8. For an = 0 ⇒ 8 + (n − 1)(−2) = 0 ⇒ −2(n − 1) = −8 ⇒ n − 1 = 4 ⇒ n = 5."
+      "explanation": "a + 2d = 4 and a + 8d = −8 give d = −2, a = 8; 8 − 2(n − 1) = 0 gives n = 5."
     },
     {
       "id": "ch5-mcq-16",
@@ -301,7 +301,7 @@ export const mathCh5: ChapterContent = {
         "D):   0, −2, −4, −6"
       ],
       "correctAnswer": "A",
-      "explanation": "Since d = 0, every term is obtained by adding 0 to the preceding term, so all terms are equal to −2."
+      "explanation": "With d = 0, every term is the same as the first term, −2."
     },
     {
       "id": "ch5-mcq-17",
@@ -337,7 +337,7 @@ export const mathCh5: ChapterContent = {
         "D):   100"
       ],
       "correctAnswer": "D",
-      "explanation": "The difference between corresponding nth terms of two APs with the same common difference is always constant and equal to the difference between their first terms (a − A = 100)."
+      "explanation": "With the same d, the difference between matching terms always stays 100."
     },
     {
       "id": "ch5-mcq-20",
@@ -349,7 +349,7 @@ export const mathCh5: ChapterContent = {
         "D):   −400"
       ],
       "correctAnswer": "A",
-      "explanation": "Here a = 10, d = 6 − 10 = −4, n = 16. S₁₆ = (16/2)[2(10) + 15(−4)] = 8[20 − 60] = 8(−40) = −320."
+      "explanation": "S₁₆ = (16/2)[2(10) + 15(−4)] = 8(−40) = −320."
     }
   ],
   "isHtmlView": true,

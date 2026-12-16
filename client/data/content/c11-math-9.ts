@@ -269,7 +269,7 @@ export const c11Math9: ChapterContent = {
         "D):   (8, 0) and (−2, 0)"
       ],
       "correctAnswer": "D",
-      "explanation": "4x + 3y − 12 = 0. Distance from (a, 0) is |4a − 12| / 5 = 4 ⇒ |4a − 12| = 20 ⇒ a = 8 or a = −2."
+      "explanation": "Line 4x + 3y − 12 = 0; |4a − 12|/5 = 4 gives a = 8 or a = −2."
     },
     {
       "id": "c11-math-9-mcq-15",
@@ -281,7 +281,7 @@ export const c11Math9: ChapterContent = {
         "D):   x + y = 9 or 2x + 2y = 9"
       ],
       "correctAnswer": "B",
-      "explanation": "x/a + y/(9 − a) = 1. Since (2, 2) lies on it, a = 3 (giving 2x + y = 6) or a = 6 (giving x + 2y = 6)."
+      "explanation": "x/a + y/(9 − a) = 1 through (2, 2) gives a = 3 or 6: 2x + y = 6 or x + 2y = 6."
     },
     {
       "id": "c11-math-9-mcq-16",
@@ -293,7 +293,7 @@ export const c11Math9: ChapterContent = {
         "D):   3x − 4y + 18 = 0"
       ],
       "correctAnswer": "D",
-      "explanation": "Line is 3x − 4y + k = 0. Substituting (−2, 3): 3(−2) − 4(3) + k = 0 ⇒ −18 + k = 0 ⇒ k = 18."
+      "explanation": "Parallel line 3x − 4y + k = 0 through (−2, 3): −6 − 12 + k = 0, so k = 18."
     },
     {
       "id": "c11-math-9-mcq-17",
@@ -353,7 +353,7 @@ export const c11Math9: ChapterContent = {
         "D):   4k²"
       ],
       "correctAnswer": "C",
-      "explanation": "The vertices are (0, 0), (k, −k), (k, k). Area = (1/2)|0 + k(k − 0) + k(0 + k)| = k² sq units."
+      "explanation": "Vertices (0, 0), (k, k), (k, −k): base 2k, height k, so area = k²."
     },
     {
       "id": "c11-math-9-mcq-22",
@@ -365,7 +365,7 @@ export const c11Math9: ChapterContent = {
         "D):   5"
       ],
       "correctAnswer": "D",
-      "explanation": "Intersection of 3x + y = 2 and 2x − y = 3 is (1, −1). Substituting into px + 2y − 3 = 0: p(1) − 2 − 3 = 0 ⇒ p = 5."
+      "explanation": "3x + y = 2 and 2x − y = 3 meet at (1, −1); p − 2 − 3 = 0 gives p = 5."
     },
     {
       "id": "c11-math-9-mcq-23",
@@ -377,7 +377,7 @@ export const c11Math9: ChapterContent = {
         "D):   (5/2, 0)"
       ],
       "correctAnswer": "A",
-      "explanation": "Mirror image of (1, 2) across x-axis is (1, −2). Line joining (1, −2) and (5, 3) meets x-axis at x = 13/5."
+      "explanation": "Join the image (1, −2) to (5, 3); this line meets the x-axis at x = 13/5."
     },
     {
       "id": "c11-math-9-mcq-24",
@@ -389,7 +389,7 @@ export const c11Math9: ChapterContent = {
         "D):   6x + 4y + 1 = 0"
       ],
       "correctAnswer": "B",
-      "explanation": "Lines are 9x + 6y − 7 = 0 and 9x + 6y + 18 = 0. Midline has constant (−7 + 18)/2 = 11/2 ⇒ 18x + 12y + 11 = 0."
+      "explanation": "Write 3x + 2y + 6 = 0 as 9x + 6y + 18 = 0; midway: 9x + 6y + 11/2 = 0."
     },
     {
       "id": "c11-math-9-mcq-25",

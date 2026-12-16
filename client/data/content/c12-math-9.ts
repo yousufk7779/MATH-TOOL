@@ -108,7 +108,7 @@ export const c12Math9: ChapterContent = {
         "D):   not defined"
       ],
       "correctAnswer": "B",
-      "explanation": "Order is the order of the highest derivative present in the equation, which is d²y/dx² (order 2). Order is always defined."
+      "explanation": "The highest derivative is d²y/dx², so the order is 2."
     },
     {
       "id": "c12-math-9-mcq-2",
@@ -120,7 +120,7 @@ export const c12Math9: ChapterContent = {
         "D):   not defined"
       ],
       "correctAnswer": "D",
-      "explanation": "Because the derivative dy/dx occurs inside the sine function, the equation is not a polynomial in derivatives. Hence degree is not defined."
+      "explanation": "dy/dx appears inside sin, so the equation is not a polynomial: degree undefined."
     },
     {
       "id": "c12-math-9-mcq-3",
@@ -132,7 +132,7 @@ export const c12Math9: ChapterContent = {
         "D):   4"
       ],
       "correctAnswer": "D",
-      "explanation": "The general solution of an nth order differential equation always contains exactly n arbitrary constants. For order 4, there are 4 constants."
+      "explanation": "The general solution of an order-n equation has n arbitrary constants: here 4."
     },
     {
       "id": "c12-math-9-mcq-4",
@@ -144,19 +144,19 @@ export const c12Math9: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "D",
-      "explanation": "A particular solution is obtained by substituting specific values for the arbitrary constants, so it contains 0 arbitrary constants."
+      "explanation": "A particular solution has no arbitrary constants left."
     },
     {
       "id": "c12-math-9-mcq-5",
       "question": "The integrating factor of the linear differential equation (dy/dx) + Py = Q is:",
       "options": [
-        "A):   e^(∫ Q dx)",
-        "B):   e^(∫ P dx)",
+        "A):   e<sup>∫ Q dx</sup>",
+        "B):   e<sup>∫ P dx</sup>",
         "C):   ∫ P dx",
-        "D):   e^(−∫ P dx)"
+        "D):   e<sup>−∫ P dx</sup>"
       ],
       "correctAnswer": "B",
-      "explanation": "The standard integrating factor for dy/dx + Py = Q is I.F. = e^(∫ P dx)."
+      "explanation": "The standard integrating factor for dy/dx + Py = Q is I.F. = e<sup>∫ P dx</sup>."
     },
     {
       "id": "c12-math-9-mcq-6",
@@ -192,7 +192,7 @@ export const c12Math9: ChapterContent = {
         "D):   x = v"
       ],
       "correctAnswer": "C",
-      "explanation": "When dx/dy is a function of (x/y), the dependent variable is x and the independent variable is y, requiring x = vy."
+      "explanation": "dx/dy = h(x/y) is solved by putting x = vy."
     },
     {
       "id": "c12-math-9-mcq-9",
@@ -204,7 +204,7 @@ export const c12Math9: ChapterContent = {
         "D):   x"
       ],
       "correctAnswer": "C",
-      "explanation": "Dividing by x gives dy/dx − (1/x)y = 2x. P = −1/x ⇒ I.F. = e^(∫ −1/x dx) = e^(−log x) = 1/x."
+      "explanation": "dy/dx − y/x = 2x, so P = −1/x, ∫ P dx = −log x and I.F. = 1/x."
     },
     {
       "id": "c12-math-9-mcq-10",
@@ -252,7 +252,7 @@ export const c12Math9: ChapterContent = {
         "D):   y/x = x⁴/4 + C"
       ],
       "correctAnswer": "A",
-      "explanation": "I.F. = e^(∫ 1/x dx) = x. Solution: y · x = ∫ x³ dx + C = x⁴/4 + C."
+      "explanation": "I.F. = e<sup>∫ 1/x dx</sup> = x. Solution: y · x = ∫ x³ dx + C = x⁴/4 + C."
     },
     {
       "id": "c12-math-9-mcq-14",
@@ -264,7 +264,7 @@ export const c12Math9: ChapterContent = {
         "D):   y² dx + (x² − xy − y²) dy = 0"
       ],
       "correctAnswer": "D",
-      "explanation": "In Option D, every term y², x², xy, y² has homogeneous degree 2. Thus dy/dx is homogeneous of degree 0."
+      "explanation": "Every term of D (y², x², xy, y²) has degree 2, so D is homogeneous."
     },
     {
       "id": "c12-math-9-mcq-15",
@@ -276,7 +276,7 @@ export const c12Math9: ChapterContent = {
         "D):   tan x / tan y = C"
       ],
       "correctAnswer": "B",
-      "explanation": "Dividing by tan x tan y gives (sec² x / tan x) dx + (sec² y / tan y) dy = 0 ⇒ log|tan x| + log|tan y| = log C ⇒ tan x tan y = C."
+      "explanation": "Divide by tan x tan y: log|tan x| + log|tan y| = log C, so tan x tan y = C."
     },
     {
       "id": "c12-math-9-mcq-16",
@@ -288,7 +288,7 @@ export const c12Math9: ChapterContent = {
         "D):   y eʸ + x² = C"
       ],
       "correctAnswer": "C",
-      "explanation": "Note that d(y eˣ) = eˣ dy + y eˣ dx. The equation becomes d(y eˣ) + 2x dx = 0 ⇒ y eˣ + x² = C."
+      "explanation": "eˣ dy + y eˣ dx = d(y eˣ), so d(y eˣ) + 2x dx = 0 gives y eˣ + x² = C."
     },
     {
       "id": "c12-math-9-mcq-17",
@@ -300,7 +300,7 @@ export const c12Math9: ChapterContent = {
         "D):   d²y/dx² + y = 0"
       ],
       "correctAnswer": "B",
-      "explanation": "Equation of a non-vertical line is y = mx + c (two arbitrary constants m and c). Differentiating twice yields d²y/dx² = 0."
+      "explanation": "y = mx + c has 2 constants; differentiating twice gives d²y/dx² = 0."
     },
     {
       "id": "c12-math-9-mcq-18",
@@ -312,7 +312,7 @@ export const c12Math9: ChapterContent = {
         "D):   1 / √(1 − y²)"
       ],
       "correctAnswer": "D",
-      "explanation": "dx/dy + (y/(1 − y²))x = ay/(1 − y²). I.F. = e^(∫ y/(1 − y²) dy) = e^(−(1/2)log(1 − y²)) = 1/√(1 − y²)."
+      "explanation": "P = y/(1 − y²), so ∫ P dy = −(1/2) log(1 − y²) and I.F. = 1/√(1 − y²)."
     },
     {
       "id": "c12-math-9-mcq-19",
@@ -372,7 +372,7 @@ export const c12Math9: ChapterContent = {
         "D):   2y = eˣ(sin x − cos x)"
       ],
       "correctAnswer": "A",
-      "explanation": "y = (eˣ / 2)(sin x − cos x) + C. At (0, 0): 0 = −1/2 + C ⇒ C = 1/2 ⇒ 2y − 1 = eˣ(sin x − cos x)."
+      "explanation": "y = (eˣ/2)(sin x − cos x) + C; (0, 0) gives C = 1/2: 2y − 1 = eˣ(sin x − cos x)."
     },
     {
       "id": "c12-math-9-mcq-24",
@@ -384,7 +384,7 @@ export const c12Math9: ChapterContent = {
         "D):   y − x = log[x(y + 2)]"
       ],
       "correctAnswer": "A",
-      "explanation": "Separating: [1 − 2/(y + 2)] dy = [1 + 2/x] dx ⇒ y − 2 log|y + 2| = x + 2 log|x| + C. Point (1, −1) gives C = −2 ⇒ y − x + 2 = log[x²(y + 2)²]."
+      "explanation": "Separating: y − 2 log|y + 2| = x + 2 log|x| + C; (1, −1) gives C = −2."
     },
     {
       "id": "c12-math-9-mcq-25",
@@ -396,7 +396,7 @@ export const c12Math9: ChapterContent = {
         "D):   xy (dy/dx) + x² + y² = 0"
       ],
       "correctAnswer": "A",
-      "explanation": "Circles: (x − a)² + y² = a² ⇒ x² + y² = 2ax. Differentiating gives a = x + y y′. Substituting gives 2xy y′ + x² − y² = 0."
+      "explanation": "x² + y² = 2ax with a = x + y y′ gives 2xy y′ + x² − y² = 0."
     }
   ]
 };

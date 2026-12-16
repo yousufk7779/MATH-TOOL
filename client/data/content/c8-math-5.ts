@@ -110,7 +110,7 @@ export const c8Math5: ChapterContent = {
       "D):   Cumulative frequency"
     ],
     "correctAnswer": "A",
-    "explanation": "Class size = upper limit − lower limit. For example, for 10–20 it is 20 − 10 = 10."
+    "explanation": "Class size = upper limit − lower limit; for 10–20 it is 20 − 10 = 10."
   },
   {
     "id": "c8-m5-q4",
@@ -122,7 +122,7 @@ export const c8Math5: ChapterContent = {
       "D):   There are no gaps between adjacent bars"
     ],
     "correctAnswer": "D",
-    "explanation": "The upper limit of one class is the lower limit of the next class, so there are no gaps between the bars."
+    "explanation": "One class ends where the next begins, so the bars touch with no gaps."
   },
   {
     "id": "c8-m5-q5",
@@ -158,7 +158,7 @@ export const c8Math5: ChapterContent = {
       "D):   100°"
     ],
     "correctAnswer": "A",
-    "explanation": "All the sectors together make a complete circle, so the sum of their central angles is 360°."
+    "explanation": "All the sectors together make a full circle, which is 360°."
   },
   {
     "id": "c8-m5-q8",
@@ -182,7 +182,7 @@ export const c8Math5: ChapterContent = {
       "D):   Certain event"
     ],
     "correctAnswer": "B",
-    "explanation": "In a random experiment, the possible outcomes are known but the exact outcome cannot be predicted. Examples: tossing a coin, throwing a die."
+    "explanation": "In a random experiment, outcomes are known but the result cannot be predicted."
   },
   {
     "id": "c8-m5-q10",
@@ -194,7 +194,7 @@ export const c8Math5: ChapterContent = {
       "D):   2/3"
     ],
     "correctAnswer": "C",
-    "explanation": "The outcomes are 1, 2, 3, 4, 5, 6. The even numbers are 2, 4 and 6. So P(even) = 3/6 = 1/2."
+    "explanation": "The even numbers are 2, 4 and 6, so P(even) = 3/6 = 1/2."
   },
   {
     "id": "c8-m5-q11",
@@ -218,7 +218,7 @@ export const c8Math5: ChapterContent = {
       "D):   1/13"
     ],
     "correctAnswer": "D",
-    "explanation": "There are 4 kings in 52 cards. So P(king) = 4/52 = 1/13."
+    "explanation": "There are 4 kings in 52 cards, so P(king) = 4/52 = 1/13."
   },
   {
     "id": "c8-m5-q13",
@@ -230,7 +230,7 @@ export const c8Math5: ChapterContent = {
       "D):   3/7"
     ],
     "correctAnswer": "B",
-    "explanation": "Total balls = 5 + 3 + 2 = 10 and green balls = 3. So P(green) = 3/10."
+    "explanation": "There are 5 + 3 + 2 = 10 balls and 3 are green, so P(green) = 3/10."
   },
   {
     "id": "c8-m5-q14",
@@ -255,6 +255,66 @@ export const c8Math5: ChapterContent = {
     ],
     "correctAnswer": "A",
     "explanation": "Number of items = (60°/360°) × 120 = (1/6) × 120 = 20."
+  },
+  {
+    "id": "c8-m5-q16",
+    "question": "The number of times an observation occurs in data is called its:",
+    "options": [
+      "A):   Range",
+      "B):   Class mark",
+      "C):   Class width",
+      "D):   Frequency"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Frequency tells how many times a value occurs in the data."
+  },
+  {
+    "id": "c8-m5-q17",
+    "question": "What is the lower class limit of the class interval 10–20?",
+    "options": [
+      "A):   10",
+      "B):   20",
+      "C):   15",
+      "D):   30"
+    ],
+    "correctAnswer": "A",
+    "explanation": "In 10–20, the smaller value 10 is the lower class limit."
+  },
+  {
+    "id": "c8-m5-q18",
+    "question": "A coin is tossed once. What is the probability of getting a head?",
+    "options": [
+      "A):   0",
+      "B):   1",
+      "C):   1/2",
+      "D):   1/4"
+    ],
+    "correctAnswer": "C",
+    "explanation": "There are 2 equally likely outcomes and 1 of them is a head, so P = 1/2."
+  },
+  {
+    "id": "c8-m5-q19",
+    "question": "A die is thrown once. What is the probability of getting a number greater than 4?",
+    "options": [
+      "A):   1/6",
+      "B):   1/2",
+      "C):   2/3",
+      "D):   1/3"
+    ],
+    "correctAnswer": "D",
+    "explanation": "The numbers greater than 4 are 5 and 6, so P = 2/6 = 1/3."
+  },
+  {
+    "id": "c8-m5-q20",
+    "question": "Data grouped into class intervals is best shown by a:",
+    "options": [
+      "A):   Pie chart",
+      "B):   Histogram",
+      "C):   Pictograph",
+      "D):   Circle graph"
+    ],
+    "correctAnswer": "B",
+    "explanation": "A histogram shows grouped data in class intervals using bars."
   }
 ],
   summary: [

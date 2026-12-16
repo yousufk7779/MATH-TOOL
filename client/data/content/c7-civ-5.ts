@@ -70,7 +70,7 @@ export const c7Civ5: ChapterContent = {
         "D):   Rashsundari Devi"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Laxmi Lakra broke gender stereotypes by becoming the first female train driver for Northern Railways.</div>"
+      "explanation": "<div style='text-align: justify;'>Laxmi Lakra became the first woman engine driver of Northern Railways.</div>"
     },
     {
       "id": "cc5-mcq-3",
@@ -94,7 +94,7 @@ export const c7Civ5: ChapterContent = {
         "D):   Rashsundari Devi"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Rashsundari Devi secretly educated herself and wrote 'Amar Jiban', the first full-length female autobiography in India.</div>"
+      "explanation": "<div style='text-align: justify;'>Rashsundari Devi taught herself to read and wrote ‘Amar Jiban’, her life story.</div>"
     },
     {
       "id": "cc5-mcq-5",
@@ -166,7 +166,127 @@ export const c7Civ5: ChapterContent = {
         "D):   26th January"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>International Women's Day is observed globally on March 8 to celebrate achievements and fight for rights.</div>"
+      "explanation": "<div style='text-align: justify;'>International Women’s Day is celebrated every year on 8th March.</div>"
+    },
+    {
+      "id": "cc5-mcq-11",
+      "question": "<div style='text-align: justify;'>Laxmi Lakra comes from a poor tribal family in:</div>",
+      "options": [
+        "A):   Kerala",
+        "B):   Jharkhand",
+        "C):   Punjab",
+        "D):   Goa"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Laxmi Lakra is from a poor tribal family in Jharkhand.</div>"
+    },
+    {
+      "id": "cc5-mcq-12",
+      "question": "<div style='text-align: justify;'>Pandita Ramabai set up a Mission for widows and poor women in:</div>",
+      "options": [
+        "A):   Delhi",
+        "B):   Kolkata",
+        "C):   Chennai",
+        "D):   Pune"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Ramabai set up a Mission in Pune to educate widows and poor women.</div>"
+    },
+    {
+      "id": "cc5-mcq-13",
+      "question": "<div style='text-align: justify;'>How did Rashsundari Devi learn to read and write?</div>",
+      "options": [
+        "A):   Secretly, in the light of candles",
+        "B):   At a city college",
+        "C):   From a TV programme",
+        "D):   At a school in England"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>She learned secretly, in the flickering light of candles.</div>"
+    },
+    {
+      "id": "cc5-mcq-14",
+      "question": "<div style='text-align: justify;'>Rashsundari Devi was a housewife from:</div>",
+      "options": [
+        "A):   Assam",
+        "B):   Kerala",
+        "C):   Bengal",
+        "D):   Gujarat"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Rashsundari Devi was a housewife from Bengal.</div>"
+    },
+    {
+      "id": "cc5-mcq-15",
+      "question": "<div style='text-align: justify;'>In which year did Rokeya Sakhawat Hossain write 'Sultana's Dream'?</div>",
+      "options": [
+        "A):   1855",
+        "B):   1905",
+        "C):   1947",
+        "D):   2006"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Rokeya wrote 'Sultana's Dream' in 1905.</div>"
+    },
+    {
+      "id": "cc5-mcq-16",
+      "question": "<div style='text-align: justify;'>In 'Sultana's Dream', the land run by women is called:</div>",
+      "options": [
+        "A):   Dreamland",
+        "B):   Wonderland",
+        "C):   Ladyland",
+        "D):   Queenland"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The story describes Ladyland, where women ran the country.</div>"
+    },
+    {
+      "id": "cc5-mcq-17",
+      "question": "<div style='text-align: justify;'>Girls from which communities drop out of school in large numbers?</div>",
+      "options": [
+        "A):   Rich city families",
+        "B):   Families living abroad",
+        "C):   Families of big traders",
+        "D):   Dalit, Adivasi and Muslim communities"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Many Dalit, Adivasi and Muslim girls leave school early.</div>"
+    },
+    {
+      "id": "cc5-mcq-18",
+      "question": "<div style='text-align: justify;'>The Domestic Violence Act was passed in the year:</div>",
+      "options": [
+        "A):   1905",
+        "B):   2006",
+        "C):   1947",
+        "D):   1990"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The women's movement campaigned for the Domestic Violence Act of 2006.</div>"
+    },
+    {
+      "id": "cc5-mcq-19",
+      "question": "<div style='text-align: justify;'>Using street plays, songs and meetings to spread a message is called:</div>",
+      "options": [
+        "A):   Raising awareness",
+        "B):   Showing anger",
+        "C):   Keeping silent",
+        "D):   Casting votes"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Street plays, songs and meetings are used to raise awareness.</div>"
+    },
+    {
+      "id": "cc5-mcq-20",
+      "question": "<div style='text-align: justify;'>Supporting other women and celebrating Women's Day together shows:</div>",
+      "options": [
+        "A):   Protest",
+        "B):   Competition",
+        "C):   Silence",
+        "D):   Solidarity"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Standing together and supporting each other is called solidarity.</div>"
     }
   ],
   "summary": [

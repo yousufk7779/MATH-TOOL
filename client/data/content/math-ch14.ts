@@ -88,7 +88,7 @@ export const mathCh14: ChapterContent = {
       "D):   Not defined"
     ],
     "correctAnswer": "C",
-    "explanation": "An impossible event has no favourable outcomes in the sample space. Therefore, P(E) = 0 / Total = 0."
+    "explanation": "An impossible event has no favourable outcome, so P(E) = 0."
   },
   {
     "id": "ch14-mcq-2",
@@ -100,7 +100,7 @@ export const mathCh14: ChapterContent = {
       "D):   0.001"
     ],
     "correctAnswer": "A",
-    "explanation": "Probability of any event is strictly bounded between 0 and 1 (0 ≤ P(E) ≤ 1). 17/16 = 1.0625 > 1, so it cannot be a probability."
+    "explanation": "17/16 is more than 1, but a probability must lie between 0 and 1."
   },
   {
     "id": "ch14-mcq-3",
@@ -112,7 +112,7 @@ export const mathCh14: ChapterContent = {
       "D):   1"
     ],
     "correctAnswer": "B",
-    "explanation": "Sample space = { HH, HT, TH, TT } (4 outcomes). 'At most one head' means 0 heads or 1 head: { TT, HT, TH } (3 outcomes). P = 3/4."
+    "explanation": "At most one head: TT, HT, TH, which is 3 of 4 outcomes, so P = 3/4."
   },
   {
     "id": "ch14-mcq-4",
@@ -124,7 +124,7 @@ export const mathCh14: ChapterContent = {
       "D):   3/13"
     ],
     "correctAnswer": "D",
-    "explanation": "There are 12 face cards in a deck (4 Jacks, 4 Queens, 4 Kings). P(Face card) = 12 / 52 = 3/13."
+    "explanation": "There are 12 face cards, so P = 12/52 = 3/13."
   },
   {
     "id": "ch14-mcq-5",
@@ -148,7 +148,7 @@ export const mathCh14: ChapterContent = {
       "D):   2/3"
     ],
     "correctAnswer": "B",
-    "explanation": "Outcomes on a die are { 1, 2, 3, 4, 5, 6 }. Numbers less than 3 are { 1, 2 } (2 outcomes). P = 2/6 = 1/3."
+    "explanation": "Numbers less than 3 are 1 and 2, so P = 2/6 = 1/3."
   },
   {
     "id": "ch14-mcq-7",
@@ -160,7 +160,7 @@ export const mathCh14: ChapterContent = {
       "D):   2/3"
     ],
     "correctAnswer": "C",
-    "explanation": "Outcomes are { 1, 2, 3, 4, 5, 6 }. Composite numbers have more than 2 factors: { 4, 6 } (2 outcomes). Note that 1 is neither prime nor composite. P = 2/6 = 1/3."
+    "explanation": "The composite numbers on a die are 4 and 6, so P = 2/6 = 1/3."
   },
   {
     "id": "ch14-mcq-8",
@@ -172,7 +172,7 @@ export const mathCh14: ChapterContent = {
       "D):   1/26"
     ],
     "correctAnswer": "D",
-    "explanation": "There are 2 red aces in a deck (Ace of Hearts and Ace of Diamonds). P(Red Ace) = 2 / 52 = 1/26."
+    "explanation": "There are 2 red aces, so P = 2/52 = 1/26."
   },
   {
     "id": "ch14-mcq-9",
@@ -184,7 +184,7 @@ export const mathCh14: ChapterContent = {
       "D):   11/26"
     ],
     "correctAnswer": "A",
-    "explanation": "There are 26 letters in total, with 5 vowels (A, E, I, O, U) and 21 consonants. P(Consonant) = 21/26."
+    "explanation": "There are 21 consonants among 26 letters, so P = 21/26."
   },
   {
     "id": "ch14-mcq-10",
@@ -196,7 +196,7 @@ export const mathCh14: ChapterContent = {
       "D):   1/12"
     ],
     "correctAnswer": "B",
-    "explanation": "Total outcomes = 36. Outcomes with sum 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) = 6 outcomes. P = 6/36 = 1/6."
+    "explanation": "Sum 7 comes in 6 of the 36 outcomes, so P = 6/36 = 1/6."
   },
   {
     "id": "ch14-mcq-11",
@@ -208,7 +208,7 @@ export const mathCh14: ChapterContent = {
       "D):   4/9"
     ],
     "correctAnswer": "C",
-    "explanation": "Total marbles = 3 + 2 + 4 = 9. Marbles that are not white = Blue + Red = 3 + 4 = 7. P(not white) = 7/9."
+    "explanation": "Not white = 3 + 4 = 7 of 9 marbles, so P = 7/9."
   },
   {
     "id": "ch14-mcq-12",
@@ -220,7 +220,7 @@ export const mathCh14: ChapterContent = {
       "D):   1/7"
     ],
     "correctAnswer": "D",
-    "explanation": "A non-leap year has 365 days = 52 weeks + 1 extra day. For 53 Sundays, the single extra day must be a Sunday. P = 1/7."
+    "explanation": "365 days = 52 weeks + 1 day, and that day is a Sunday with P = 1/7."
   },
   {
     "id": "ch14-mcq-13",
@@ -232,7 +232,7 @@ export const mathCh14: ChapterContent = {
       "D):   5/7"
     ],
     "correctAnswer": "A",
-    "explanation": "A leap year has 366 days = 52 weeks + 2 extra consecutive days. The 7 possible pairs are (Sun,Mon), (Mon,Tue)... (Sat,Sun). Favourable pairs containing Sunday are 2. P = 2/7."
+    "explanation": "366 days = 52 weeks + 2 days; 2 of the 7 possible day pairs include Sunday."
   },
   {
     "id": "ch14-mcq-14",
@@ -244,7 +244,7 @@ export const mathCh14: ChapterContent = {
       "D):   5/36"
     ],
     "correctAnswer": "B",
-    "explanation": "Doublets are (1,1), (2,2), (3,3), (4,4), (5,5), (6,6) (6 outcomes out of 36). P = 6/36 = 1/6."
+    "explanation": "There are 6 doublets out of 36 outcomes, so P = 6/36 = 1/6."
   },
   {
     "id": "ch14-mcq-15",
@@ -256,7 +256,7 @@ export const mathCh14: ChapterContent = {
       "D):   5/7"
     ],
     "correctAnswer": "C",
-    "explanation": "Total numbers = 7. |x| < 2 means −2 < x < 2. Favourable integers are { −1, 0, 1 } (3 numbers). P = 3/7."
+    "explanation": "|x| < 2 holds for −1, 0, 1, so P = 3/7."
   },
   {
     "id": "ch14-mcq-16",
@@ -268,7 +268,7 @@ export const mathCh14: ChapterContent = {
       "D):   0 ≤ P(E) ≤ 1"
     ],
     "correctAnswer": "D",
-    "explanation": "The probability of any event is always a non-negative real number not exceeding 1, i.e., 0 ≤ P(E) ≤ 1."
+    "explanation": "A probability is never negative and never more than 1, so 0 ≤ P(E) ≤ 1."
   },
   {
     "id": "ch14-mcq-17",
@@ -280,7 +280,7 @@ export const mathCh14: ChapterContent = {
       "D):   1/10"
     ],
     "correctAnswer": "A",
-    "explanation": "Total tickets = 10 + 25 = 35. Favourable (prizes) = 10. P(Prize) = 10 / 35 = 2/7."
+    "explanation": "There are 10 prizes among 35 tickets, so P = 10/35 = 2/7."
   },
   {
     "id": "ch14-mcq-18",
@@ -292,7 +292,7 @@ export const mathCh14: ChapterContent = {
       "D):   5/8"
     ],
     "correctAnswer": "C",
-    "explanation": "Total outcomes = 2³ = 8. Favourable outcomes with exactly two heads: { HHT, HTH, THH } (3 outcomes). P = 3/8."
+    "explanation": "HHT, HTH, THH give exactly two heads out of 8 outcomes, so P = 3/8."
   },
   {
     "id": "ch14-mcq-19",
@@ -304,7 +304,7 @@ export const mathCh14: ChapterContent = {
       "D):   3/4"
     ],
     "correctAnswer": "D",
-    "explanation": "Sample space = { BB, BG, GB, GG } (4 outcomes). 'At least one girl' includes { BG, GB, GG } (3 outcomes). P = 3/4."
+    "explanation": "BG, GB, GG have at least one girl: 3 of 4 outcomes, so P = 3/4."
   },
   {
     "id": "ch14-mcq-20",
@@ -316,7 +316,7 @@ export const mathCh14: ChapterContent = {
       "D):   1/13"
     ],
     "correctAnswer": "A",
-    "explanation": "Number of kings and queens = 4 + 4 = 8. Cards that are neither = 52 − 8 = 44. P = 44 / 52 = 11/13."
+    "explanation": "Neither king nor queen: 52 − 8 = 44 cards, so P = 44/52 = 11/13."
   },
   {
     "id": "ch14-mcq-21",
@@ -328,7 +328,7 @@ export const mathCh14: ChapterContent = {
       "D):   2/3"
     ],
     "correctAnswer": "B",
-    "explanation": "The numbers on a die are 1 to 6. The only even prime number is 2 (1 outcome). P = 1/6."
+    "explanation": "The only even prime on a die is 2, so P = 1/6."
   },
   {
     "id": "ch14-mcq-22",
@@ -340,7 +340,7 @@ export const mathCh14: ChapterContent = {
       "D):   5/9"
     ],
     "correctAnswer": "B",
-    "explanation": "The digits are 9 in total. The odd primes are { 3, 5, 7 } (3 digits). P = 3/9 = 1/3."
+    "explanation": "The odd primes among the 9 digits are 3, 5 and 7, so P = 3/9 = 1/3."
   },
   {
     "id": "ch14-mcq-23",
@@ -352,7 +352,7 @@ export const mathCh14: ChapterContent = {
       "D):   7/15"
     ],
     "correctAnswer": "C",
-    "explanation": "Total balls = 5 + 7 + 3 = 15. Not black = Red + White = 7 + 3 = 10. P(not black) = 10 / 15 = 2/3."
+    "explanation": "Not black = 7 + 3 = 10 of 15 balls, so P = 10/15 = 2/3."
   },
   {
     "id": "ch14-mcq-24",
@@ -364,7 +364,7 @@ export const mathCh14: ChapterContent = {
       "D):   1/9"
     ],
     "correctAnswer": "D",
-    "explanation": "Total outcomes = 36. Outcomes with product 6: (1,6), (2,3), (3,2), (6,1) = 4 outcomes. P = 4/36 = 1/9."
+    "explanation": "Product 6: (1,6), (2,3), (3,2), (6,1), so P = 4/36 = 1/9."
   },
   {
     "id": "ch14-mcq-25",
@@ -376,7 +376,7 @@ export const mathCh14: ChapterContent = {
       "D):   Getting a sum of 13 when two dice are rolled"
     ],
     "correctAnswer": "C",
-    "explanation": "Drawing a red card from a deck consisting solely of red cards is a sure (certain) event, which has probability exactly equal to 1."
+    "explanation": "A deck of only red cards always gives a red card, so it is a sure event, P = 1."
   }
 ],
   isHtmlView: true,

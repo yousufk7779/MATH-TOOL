@@ -28,7 +28,7 @@ export const c8Civ10: ChapterContent = {
         "D):   2002"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Bhopal Gas Tragedy occurred on the night of 2 December 1984, killing thousands of innocent citizens.</div>"
+      "explanation": "<div style='text-align: justify;'>The Bhopal Gas Tragedy happened on the night of 2 December 1984.</div>"
     },
     {
       "id": "c8-civ-10-mcq-2",
@@ -40,7 +40,7 @@ export const c8Civ10: ChapterContent = {
         "D):   Argon"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Methyl Isocyanate (MIC), an extremely dangerous and toxic gas used in pesticide production, leaked from storage tanks.</div>"
+      "explanation": "<div style='text-align: justify;'>Methyl Isocyanate (MIC), a deadly gas, leaked from the Union Carbide factory.</div>"
     },
     {
       "id": "c8-civ-10-mcq-3",
@@ -52,7 +52,7 @@ export const c8Civ10: ChapterContent = {
         "D):   Consumer Protection Act"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>The Minimum Wages Act sets a legal baseline wage to protect vulnerable workers from unfair exploitation by employers.</div>"
+      "explanation": "<div style='text-align: justify;'>The Minimum Wages Act says employers cannot pay below the legal minimum wage.</div>"
     },
     {
       "id": "c8-civ-10-mcq-4",
@@ -64,7 +64,7 @@ export const c8Civ10: ChapterContent = {
         "D):   The polluting factory or corporation that caused the damage"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>The 'Polluter Pays' principle dictates that whoever pollutes the air, land, or water must bear the full cost of remedying the damage.</div>"
+      "explanation": "<div style='text-align: justify;'>Under ‘Polluter Pays’, the polluter must pay to clean up the damage.</div>"
     },
     {
       "id": "c8-civ-10-mcq-5",
@@ -76,7 +76,7 @@ export const c8Civ10: ChapterContent = {
         "D):   Zero transport roads and absence of electricity grids"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Foreign companies take advantage of lower worker wages, minimal safety equipment spending, and lax environmental enforcement to maximise profits.</div>"
+      "explanation": "<div style='text-align: justify;'>Foreign firms come to India for cheap labour, lower costs and weak safety rules.</div>"
     },
     {
       "id": "c8-civ-10-mcq-6",
@@ -88,7 +88,7 @@ export const c8Civ10: ChapterContent = {
         "D):   Berubari Union Case (1960)"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>In Subhash Kumar vs. State of Bihar (1991), the Supreme Court affirmed that enjoyment of pollution-free water and air is part of Article 21.</div>"
+      "explanation": "<div style='text-align: justify;'>In Subhash Kumar vs State of Bihar, clean water and air became part of Article 21.</div>"
     },
     {
       "id": "c8-civ-10-mcq-7",
@@ -96,11 +96,11 @@ export const c8Civ10: ChapterContent = {
       "options": [
         "A):   Permitted up to 10 hours a day in factories",
         "B):   Allowed only in mining quarries",
-        "C):   Completely banned in all occupations and processes",
+        "C):   Banned in all occupations, except helping the family after school",
         "D):   Mandatory during summer vacations"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>The 2016 amendment completely banned the employment of children below 14 years of age in all types of commercial occupations and work.</div>"
+      "explanation": "<div style='text-align: justify;'>The 2016 law bans work by children below 14, except helping the family after school.</div>"
     },
     {
       "id": "c8-civ-10-mcq-8",
@@ -112,7 +112,7 @@ export const c8Civ10: ChapterContent = {
         "D):   National Green Tribunal (NGT)"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>The National Green Tribunal (NGT) was created under the NGT Act 2010 for effective and speedy disposal of environmental disputes.</div>"
+      "explanation": "<div style='text-align: justify;'>The National Green Tribunal was set up in 2010 to settle environmental cases fast.</div>"
     },
     {
       "id": "c8-civ-10-mcq-9",
@@ -124,7 +124,7 @@ export const c8Civ10: ChapterContent = {
         "D):   Tourists visiting the industrial zone"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Passing laws is not enough; the government executive branch must enforce safety laws through regular factory inspections and strict penalties.</div>"
+      "explanation": "<div style='text-align: justify;'>The government must enforce safety and labour laws through inspections.</div>"
     },
     {
       "id": "c8-civ-10-mcq-10",
@@ -136,7 +136,127 @@ export const c8Civ10: ChapterContent = {
         "D):   Australia"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Union Carbide was an American multinational chemical conglomerate headquartered in the United States.</div>"
+      "explanation": "<div style='text-align: justify;'>Union Carbide was an American company based in the USA.</div>"
+    },
+    {
+      "id": "c8-civ-10-mcq-11",
+      "question": "<div style='text-align: justify;'>What did Union Carbide do to cut costs at the Bhopal factory?</div>",
+      "options": [
+        "A):   Hired more safety staff",
+        "B):   Put in new safety systems",
+        "C):   Neglected safety measures",
+        "D):   Paid workers higher wages"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Union Carbide neglected safety to cut costs, which led to the disaster.</div>"
+    },
+    {
+      "id": "c8-civ-10-mcq-12",
+      "question": "<div style='text-align: justify;'>What does ‘law enforcement’ mean?</div>",
+      "options": [
+        "A):   Making new laws",
+        "B):   Cancelling old laws",
+        "C):   Writing textbooks",
+        "D):   Making sure that laws are followed"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Law enforcement means making sure that everyone actually follows the laws.</div>"
+    },
+    {
+      "id": "c8-civ-10-mcq-13",
+      "question": "<div style='text-align: justify;'>How much compensation did Union Carbide pay in the 1989 settlement?</div>",
+      "options": [
+        "A):   $470 million",
+        "B):   $3 billion",
+        "C):   $10 million",
+        "D):   $50 billion"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The government asked for $3 billion but settled for $470 million in 1989.</div>"
+    },
+    {
+      "id": "c8-civ-10-mcq-14",
+      "question": "<div style='text-align: justify;'>Who was the Chairman of Union Carbide who never faced trial in India?</div>",
+      "options": [
+        "A):   Rajiv Gandhi",
+        "B):   Warren Anderson",
+        "C):   Subhash Kumar",
+        "D):   C.K. Janu"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Warren Anderson, Union Carbide’s Chairman, never faced trial in India.</div>"
+    },
+    {
+      "id": "c8-civ-10-mcq-15",
+      "question": "<div style='text-align: justify;'>Which Act lets the government control the prices of food grains and medicines?</div>",
+      "options": [
+        "A):   Minimum Wages Act",
+        "B):   Factories Act",
+        "C):   Essential Commodities Act",
+        "D):   Domestic Violence Act"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Essential Commodities Act controls prices and stops hoarding.</div>"
+    },
+    {
+      "id": "c8-civ-10-mcq-16",
+      "question": "<div style='text-align: justify;'>How was the environment treated before the Bhopal tragedy?</div>",
+      "options": [
+        "A):   It was fully protected",
+        "B):   Only farmers could use it",
+        "C):   Pollution was strictly punished",
+        "D):   It was treated as ‘free’, and anyone could pollute it"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Earlier the environment was treated as ‘free’, with very few laws to protect it.</div>"
+    },
+    {
+      "id": "c8-civ-10-mcq-17",
+      "question": "<div style='text-align: justify;'>Why do many workers accept low wages and unsafe work?</div>",
+      "options": [
+        "A):   They are poor and jobs are few",
+        "B):   They do not need money",
+        "C):   The law forces them",
+        "D):   They are very rich"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Poor workers with few job options accept low wages and unsafe work.</div>"
+    },
+    {
+      "id": "c8-civ-10-mcq-18",
+      "question": "<div style='text-align: justify;'>Which cleaner fuel is used in vehicles to reduce air pollution?</div>",
+      "options": [
+        "A):   Coal",
+        "B):   CNG",
+        "C):   Kerosene",
+        "D):   Wood"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>CNG is a cleaner fuel used in vehicles to reduce air pollution.</div>"
+    },
+    {
+      "id": "c8-civ-10-mcq-19",
+      "question": "<div style='text-align: justify;'>Why does the government need laws for private companies?</div>",
+      "options": [
+        "A):   To help them pay lower wages",
+        "B):   To stop all business",
+        "C):   To protect workers, consumers and the environment",
+        "D):   To raise prices"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Laws protect workers, consumers and the environment from unfair practices.</div>"
+    },
+    {
+      "id": "c8-civ-10-mcq-20",
+      "question": "<div style='text-align: justify;'>What was left at the Bhopal factory site that still pollutes the groundwater?</div>",
+      "options": [
+        "A):   Clean water",
+        "B):   Fresh crops",
+        "C):   New schools",
+        "D):   Tons of toxic waste"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Tons of toxic waste left at the site still pollute the groundwater.</div>"
     }
   ],
   "summary": []

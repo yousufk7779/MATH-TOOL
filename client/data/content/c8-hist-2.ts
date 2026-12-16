@@ -28,7 +28,7 @@ export const c8Hist2: ChapterContent = {
         "D):   1707"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Battle of Plassey took place in 1757, where Robert Clive led the Company army to defeat Nawab Sirajuddaulah of Bengal.</div>"
+      "explanation": "<div style='text-align: justify;'>Robert Clive's army defeated Nawab Sirajuddaulah at Plassey in 1757.</div>"
     },
     {
       "id": "c8-hist-2-mcq-2",
@@ -52,7 +52,7 @@ export const c8Hist2: ChapterContent = {
         "D):   Lord Wellesley"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Lord Dalhousie devised the Doctrine of Lapse, annexing princely states whose rulers died without a natural male heir.</div>"
+      "explanation": "<div style='text-align: justify;'>Dalhousie's Doctrine of Lapse took over kingdoms whose ruler had no natural male heir.</div>"
     },
     {
       "id": "c8-hist-2-mcq-4",
@@ -64,7 +64,7 @@ export const c8Hist2: ChapterContent = {
         "D):   1764"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>The Battle of Buxar was fought in 1764, which led to the Company securing the Diwani of Bengal.</div>"
+      "explanation": "<div style='text-align: justify;'>The Battle of Buxar was fought in 1764; it led to the grant of Diwani.</div>"
     },
     {
       "id": "c8-hist-2-mcq-5",
@@ -76,7 +76,7 @@ export const c8Hist2: ChapterContent = {
         "D):   Amerigo Vespucci"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Vasco da Gama discovered the sea route to India via the Cape of Good Hope, landing at Calicut in 1498.</div>"
+      "explanation": "<div style='text-align: justify;'>Vasco da Gama found the sea route to India and reached Calicut in 1498.</div>"
     },
     {
       "id": "c8-hist-2-mcq-6",
@@ -88,7 +88,7 @@ export const c8Hist2: ChapterContent = {
         "D):   Murshid Quli Khan"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Sirajuddaulah was the Nawab of Bengal who was defeated at Plassey due to the treachery of Mir Jafar.</div>"
+      "explanation": "<div style='text-align: justify;'>Sirajuddaulah lost at Plassey because his commander Mir Jafar betrayed him.</div>"
     },
     {
       "id": "c8-hist-2-mcq-7",
@@ -100,7 +100,7 @@ export const c8Hist2: ChapterContent = {
         "D):   A military uniform"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>A farman was a royal order or charter issued by Mughal emperors, such as Aurangzeb's duty-free trade grant.</div>"
+      "explanation": "<div style='text-align: justify;'>A farman was a royal order issued by the Mughal emperor.</div>"
     },
     {
       "id": "c8-hist-2-mcq-8",
@@ -112,7 +112,7 @@ export const c8Hist2: ChapterContent = {
         "D):   Maintain their own independent armed forces"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Indian rulers entering the Subsidiary Alliance were not allowed to have independent armed forces and had to pay for British subsidiary troops.</div>"
+      "explanation": "<div style='text-align: justify;'>Rulers in the alliance could not keep their own independent armed forces.</div>"
     },
     {
       "id": "c8-hist-2-mcq-9",
@@ -124,7 +124,7 @@ export const c8Hist2: ChapterContent = {
         "D):   Awadh"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Rani Channamma took up arms and led an anti-British movement in Kitoor (in present-day Karnataka).</div>"
+      "explanation": "<div style='text-align: justify;'>Rani Channamma led an anti-British movement in Kitoor (in present-day Karnataka).</div>"
     },
     {
       "id": "c8-hist-2-mcq-10",
@@ -136,7 +136,127 @@ export const c8Hist2: ChapterContent = {
         "D):   Lord Curzon"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Under Lord Hastings (Governor-General from 1813 to 1823), a new policy of 'Paramountcy' was initiated.</div>"
+      "explanation": "<div style='text-align: justify;'>Lord Hastings (Governor-General 1813–1823) started the policy of 'Paramountcy'.</div>"
+    },
+    {
+      "id": "c8-hist-2-mcq-11",
+      "question": "<div style='text-align: justify;'>Who granted the East India Company a charter in 1600 to trade with the East?</div>",
+      "options": [
+        "A):   King George III",
+        "B):   Queen Elizabeth I",
+        "C):   Queen Victoria",
+        "D):   King Charles II"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>In 1600, Queen Elizabeth I gave the Company the sole right to trade with the East.</div>"
+    },
+    {
+      "id": "c8-hist-2-mcq-12",
+      "question": "<div style='text-align: justify;'>Where was the Company's first factory in Bengal set up in 1651?</div>",
+      "options": [
+        "A):   Calcutta",
+        "B):   Patna",
+        "C):   Dhaka",
+        "D):   On the banks of the river Hugli"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The first English factory in Bengal was set up on the river Hugli in 1651.</div>"
+    },
+    {
+      "id": "c8-hist-2-mcq-13",
+      "question": "<div style='text-align: justify;'>Which Governor-General started the system of 'subsidiary alliance'?</div>",
+      "options": [
+        "A):   Lord Wellesley",
+        "B):   Lord Dalhousie",
+        "C):   Lord Cornwallis",
+        "D):   Warren Hastings"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The subsidiary alliance was devised by Lord Wellesley.</div>"
+    },
+    {
+      "id": "c8-hist-2-mcq-14",
+      "question": "<div style='text-align: justify;'>Which Mughal Emperor made the Company the Diwan of Bengal in 1765?</div>",
+      "options": [
+        "A):   Aurangzeb",
+        "B):   Bahadur Shah Zafar",
+        "C):   Shah Alam II",
+        "D):   Akbar II"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>In 1765, Mughal Emperor Shah Alam II gave the Diwani of Bengal to the Company.</div>"
+    },
+    {
+      "id": "c8-hist-2-mcq-15",
+      "question": "<div style='text-align: justify;'>In which year did Tipu Sultan die defending his capital Seringapatam?</div>",
+      "options": [
+        "A):   1757",
+        "B):   1799",
+        "C):   1801",
+        "D):   1857"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Tipu Sultan was killed in 1799 while defending Seringapatam.</div>"
+    },
+    {
+      "id": "c8-hist-2-mcq-16",
+      "question": "<div style='text-align: justify;'>What was a 'Diwani Adalat'?</div>",
+      "options": [
+        "A):   A criminal court",
+        "B):   A tax office",
+        "C):   An army camp",
+        "D):   A civil court"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Diwani Adalat was the civil court; Faujdari Adalat was the criminal court.</div>"
+    },
+    {
+      "id": "c8-hist-2-mcq-17",
+      "question": "<div style='text-align: justify;'>Whom did the Company make the Nawab of Bengal after the Battle of Plassey?</div>",
+      "options": [
+        "A):   Mir Jafar",
+        "B):   Tipu Sultan",
+        "C):   Shah Alam II",
+        "D):   Haidar Ali"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>After Plassey, the Company made Mir Jafar the Nawab of Bengal.</div>"
+    },
+    {
+      "id": "c8-hist-2-mcq-18",
+      "question": "<div style='text-align: justify;'>Who was the main officer in charge of a district under the Company?</div>",
+      "options": [
+        "A):   The Resident",
+        "B):   The Collector",
+        "C):   The sepoy",
+        "D):   The Viceroy"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Collector collected revenue and kept law and order in the district.</div>"
+    },
+    {
+      "id": "c8-hist-2-mcq-19",
+      "question": "<div style='text-align: justify;'>Who was a 'Resident' in an Indian state?</div>",
+      "options": [
+        "A):   A soldier of the Company's army",
+        "B):   A trader who bought spices",
+        "C):   A judge of the civil court",
+        "D):   An agent of the Company at the ruler's court"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A Resident was the Company's agent who watched over the ruler's court.</div>"
+    },
+    {
+      "id": "c8-hist-2-mcq-20",
+      "question": "<div style='text-align: justify;'>Into which three Presidencies was British territory divided?</div>",
+      "options": [
+        "A):   Delhi, Agra and Lahore",
+        "B):   Punjab, Sind and Awadh",
+        "C):   Bengal, Madras and Bombay",
+        "D):   Mysore, Hyderabad and Satara"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The British divided their territory into Bengal, Madras and Bombay Presidencies.</div>"
     }
   ],
   "summary": []

@@ -28,7 +28,7 @@ export const c8Civ4: ChapterContent = {
         "D):   Consumer Protection Act"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Protection of Women from Domestic Violence Act was passed in 2005 and came into effect in 2006.</div>"
+      "explanation": "<div style='text-align: justify;'>The Domestic Violence Act was passed in 2005 and came into force in 2006.</div>"
     },
     {
       "id": "c8-civ-4-mcq-2",
@@ -40,7 +40,7 @@ export const c8Civ4: ChapterContent = {
         "D):   Vernacular Press Act"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Under the Sedition Act of 1870, any person expressing dissent or disaffection towards the British could be arrested without trial.</div>"
+      "explanation": "<div style='text-align: justify;'>The Sedition Act of 1870 let the British arrest critics without a fair trial.</div>"
     },
     {
       "id": "c8-civ-4-mcq-3",
@@ -52,7 +52,7 @@ export const c8Civ4: ChapterContent = {
         "D):   Laws apply only to common people and not government officials"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Rule of Law means that all laws apply equally to all citizens regardless of their power, status, or religion.</div>"
+      "explanation": "<div style='text-align: justify;'>Rule of Law means all citizens are equal before the law; no one is above it.</div>"
     },
     {
       "id": "c8-civ-4-mcq-4",
@@ -64,7 +64,7 @@ export const c8Civ4: ChapterContent = {
         "D):   Rosa Parks"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Rosa Parks refused to give up her bus seat to a white passenger on 1 December 1955, launching the Montgomery Bus Boycott.</div>"
+      "explanation": "<div style='text-align: justify;'>Rosa Parks refused to give up her bus seat in 1955, starting a major protest.</div>"
     },
     {
       "id": "c8-civ-4-mcq-5",
@@ -76,7 +76,7 @@ export const c8Civ4: ChapterContent = {
         "D):   Confiscate all gold from Indian temples"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Rowlatt Act authorised the British government to imprison political suspects without regular trial or bail.</div>"
+      "explanation": "<div style='text-align: justify;'>The Rowlatt Act let the British put people in jail without a trial.</div>"
     },
     {
       "id": "c8-civ-4-mcq-6",
@@ -88,7 +88,7 @@ export const c8Civ4: ChapterContent = {
         "D):   Veto Power"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Under Judicial Review, the courts can declare a legislative law unconstitutional and void if it infringes upon fundamental rights.</div>"
+      "explanation": "<div style='text-align: justify;'>Through judicial review, courts can cancel a law that violates the Constitution.</div>"
     },
     {
       "id": "c8-civ-4-mcq-7",
@@ -100,7 +100,7 @@ export const c8Civ4: ChapterContent = {
         "D):   The Police Department"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>The Parliament is the supreme legislative institution responsible for introducing, examining, and passing national laws.</div>"
+      "explanation": "<div style='text-align: justify;'>Parliament is the main body that makes new laws for the country.</div>"
     },
     {
       "id": "c8-civ-4-mcq-8",
@@ -112,7 +112,7 @@ export const c8Civ4: ChapterContent = {
         "D):   Hindu Succession Amendment Act"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>The Hindu Succession Amendment Act of 2005 removed gender discrimination in property inheritance.</div>"
+      "explanation": "<div style='text-align: justify;'>The 2005 amendment gave daughters equal rights in ancestral family property.</div>"
     },
     {
       "id": "c8-civ-4-mcq-9",
@@ -124,7 +124,7 @@ export const c8Civ4: ChapterContent = {
         "D):   By completely refusing to vote in all future elections"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Democratic dissent is peacefully expressed through protests, media campaigns, and public interest litigation in courts.</div>"
+      "explanation": "<div style='text-align: justify;'>In a democracy, people protest peacefully through rallies, the media and the courts.</div>"
     },
     {
       "id": "c8-civ-4-mcq-10",
@@ -136,7 +136,127 @@ export const c8Civ4: ChapterContent = {
         "D):   Bal Gangadhar Tilak and Motilal Nehru"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Dr. Saifuddin Kitchlew and Dr. Satyapal were arrested in Amritsar on 10 April 1919 for protesting the Rowlatt Act.</div>"
+      "explanation": "<div style='text-align: justify;'>Dr. Kitchlew and Dr. Satyapal were arrested in Amritsar in April 1919.</div>"
+    },
+    {
+      "id": "c8-civ-4-mcq-11",
+      "question": "<div style='text-align: justify;'>In which year did the Domestic Violence Act come into effect?</div>",
+      "options": [
+        "A):   1999",
+        "B):   2002",
+        "C):   2006",
+        "D):   1919"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Act was passed in 2005 and came into effect in 2006.</div>"
+    },
+    {
+      "id": "c8-civ-4-mcq-12",
+      "question": "<div style='text-align: justify;'>In which year did the British pass the Rowlatt Act?</div>",
+      "options": [
+        "A):   1870",
+        "B):   1947",
+        "C):   2005",
+        "D):   1919"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The British passed the Rowlatt Act in 1919.</div>"
+    },
+    {
+      "id": "c8-civ-4-mcq-13",
+      "question": "<div style='text-align: justify;'>Which group drafted the Domestic Violence (Prevention and Protection) Bill in 1999?</div>",
+      "options": [
+        "A):   Lawyers Collective",
+        "B):   Indian Army",
+        "C):   Election Commission",
+        "D):   Planning Commission"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>In 1999 the Lawyers Collective drafted the bill after talks across the country.</div>"
+    },
+    {
+      "id": "c8-civ-4-mcq-14",
+      "question": "<div style='text-align: justify;'>Women’s groups gave their views on the domestic violence bill to the:</div>",
+      "options": [
+        "A):   Supreme Court",
+        "B):   Parliamentary Standing Committee",
+        "C):   Election Commission",
+        "D):   District Court"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Women’s groups made submissions to the Parliamentary Standing Committee.</div>"
+    },
+    {
+      "id": "c8-civ-4-mcq-15",
+      "question": "<div style='text-align: justify;'>Why do historians say that the British did not bring the rule of law to India?</div>",
+      "options": [
+        "A):   British laws were fair to all",
+        "B):   Indians made all the laws",
+        "C):   Colonial law was arbitrary",
+        "D):   There were no courts at all"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Colonial laws like the Sedition Act were arbitrary, not based on equality.</div>"
+    },
+    {
+      "id": "c8-civ-4-mcq-16",
+      "question": "<div style='text-align: justify;'>Who usually first raises the need for a new law?</div>",
+      "options": [
+        "A):   Foreign governments",
+        "B):   Only the police",
+        "C):   Private companies",
+        "D):   Citizens and social groups"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Citizens, activists and grassroots groups often raise the need for new laws.</div>"
+    },
+    {
+      "id": "c8-civ-4-mcq-17",
+      "question": "<div style='text-align: justify;'>Under the rule of law, every violation of law has:</div>",
+      "options": [
+        "A):   a specific punishment and a process to prove guilt",
+        "B):   no punishment at all",
+        "C):   punishment without any trial",
+        "D):   different punishments for rich and poor"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Every violation has a set punishment, and guilt must be proved by a fair process.</div>"
+    },
+    {
+      "id": "c8-civ-4-mcq-18",
+      "question": "<div style='text-align: justify;'>The Domestic Violence Act protects women from violence:</div>",
+      "options": [
+        "A):   in the army",
+        "B):   in their own homes",
+        "C):   at sports events",
+        "D):   in foreign countries"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Act gives women protection against violence at home.</div>"
+    },
+    {
+      "id": "c8-civ-4-mcq-19",
+      "question": "<div style='text-align: justify;'>Who played an important role in developing the legal system in British India?</div>",
+      "options": [
+        "A):   British traders",
+        "B):   Foreign tourists",
+        "C):   Indian nationalists",
+        "D):   Kings of Nepal"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Indian nationalists used the courts and demanded laws based on justice.</div>"
+    },
+    {
+      "id": "c8-civ-4-mcq-20",
+      "question": "<div style='text-align: justify;'>A law in India cannot discriminate between people on the basis of:</div>",
+      "options": [
+        "A):   the crimes they commit",
+        "B):   traffic rules they break",
+        "C):   taxes they owe",
+        "D):   their religion, caste or gender"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The law treats all people equally, whatever their religion, caste or gender.</div>"
     }
   ],
   "summary": []

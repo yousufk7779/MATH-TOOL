@@ -176,7 +176,127 @@ export const c7Math12: ChapterContent = {
         "D):   Is a circle"
       ],
       "correctAnswer": "B",
-      "explanation": "Order 1 means the figure matches itself only after a full turn of 360°. So, it has no rotational symmetry."
+      "explanation": "Order 1 means it fits onto itself only after a full 360° turn: no rotational symmetry."
+    },
+    {
+      "id": "c7m12-mcq-11",
+      "question": "How many lines of symmetry does an equilateral triangle have?",
+      "options": [
+        "A):   3",
+        "B):   1",
+        "C):   0",
+        "D):   6"
+      ],
+      "correctAnswer": "A",
+      "explanation": "An equilateral triangle has 3 lines of symmetry, one through each vertex."
+    },
+    {
+      "id": "c7m12-mcq-12",
+      "question": "How many lines of symmetry does a rectangle have?",
+      "options": [
+        "A):   2",
+        "B):   4",
+        "C):   0",
+        "D):   1"
+      ],
+      "correctAnswer": "A",
+      "explanation": "A rectangle has 2 lines of symmetry joining midpoints of opposite sides."
+    },
+    {
+      "id": "c7m12-mcq-13",
+      "question": "How many lines of symmetry does a regular hexagon have?",
+      "options": [
+        "A):   3",
+        "B):   4",
+        "C):   8",
+        "D):   6"
+      ],
+      "correctAnswer": "D",
+      "explanation": "A regular polygon with n sides has n lines of symmetry, so 6."
+    },
+    {
+      "id": "c7m12-mcq-14",
+      "question": "What is the order of rotational symmetry of an equilateral triangle?",
+      "options": [
+        "A):   1",
+        "B):   2",
+        "C):   3",
+        "D):   6"
+      ],
+      "correctAnswer": "C",
+      "explanation": "It looks the same 3 times in one full turn (at 120°, 240°, 360°)."
+    },
+    {
+      "id": "c7m12-mcq-15",
+      "question": "The fixed point about which a figure is rotated is called the:",
+      "options": [
+        "A):   Centre of rotation",
+        "B):   Line of symmetry",
+        "C):   Vertex",
+        "D):   Mirror line"
+      ],
+      "correctAnswer": "A",
+      "explanation": "A figure turns about a fixed point called the centre of rotation."
+    },
+    {
+      "id": "c7m12-mcq-16",
+      "question": "A figure has rotational symmetry of order 4. What is its angle of rotation?",
+      "options": [
+        "A):   45°",
+        "B):   180°",
+        "C):   90°",
+        "D):   120°"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Angle of rotation = 360° ÷ 4 = 90°."
+    },
+    {
+      "id": "c7m12-mcq-17",
+      "question": "Another name for the line of symmetry is:",
+      "options": [
+        "A):   Axis of symmetry",
+        "B):   Diagonal",
+        "C):   Radius",
+        "D):   Base"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The line of symmetry is also called the axis of symmetry."
+    },
+    {
+      "id": "c7m12-mcq-18",
+      "question": "Which of these capital letters has no line of symmetry?",
+      "options": [
+        "A):   M",
+        "B):   F",
+        "C):   O",
+        "D):   T"
+      ],
+      "correctAnswer": "B",
+      "explanation": "F cannot be folded into two matching halves in any way."
+    },
+    {
+      "id": "c7m12-mcq-19",
+      "question": "What is the angle of rotation for a regular hexagon?",
+      "options": [
+        "A):   90°",
+        "B):   120°",
+        "C):   72°",
+        "D):   60°"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Angle of rotation = 360° ÷ 6 = 60°."
+    },
+    {
+      "id": "c7m12-mcq-20",
+      "question": "The line of symmetry of the capital letter A is:",
+      "options": [
+        "A):   Horizontal",
+        "B):   Slanting",
+        "C):   Vertical",
+        "D):   Not there at all"
+      ],
+      "correctAnswer": "C",
+      "explanation": "A vertical line down the middle splits A into two matching halves."
     }
   ]
 };

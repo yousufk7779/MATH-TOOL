@@ -41,7 +41,7 @@ export const c8Sci2: ChapterContent = {
         "D):   Paraffin wax"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Bitumen is a petroleum product. It is used in place of coal tar for surfacing roads.</div>"
+      "explanation": "<div style='text-align: justify;'>Bitumen, a petroleum product, is used in place of coal tar for surfacing roads.</div>"
     },
     {
       "id": "c8-sci-2-mcq-2",
@@ -53,7 +53,7 @@ export const c8Sci2: ChapterContent = {
         "D):   Photosynthesis"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Coal contains mainly carbon, so the conversion of dead vegetation into coal is called carbonisation.</div>"
+      "explanation": "<div style='text-align: justify;'>Coal is mainly carbon, so turning dead plants into coal is called carbonisation.</div>"
     },
     {
       "id": "c8-sci-2-mcq-3",
@@ -150,6 +150,126 @@ export const c8Sci2: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>Kerosene is used as a fuel for jet aircraft.</div>"
+    },
+    {
+      "id": "c8-sci-2-mcq-11",
+      "question": "<div style='text-align: justify;'>Coke is an almost pure form of:</div>",
+      "options": [
+        "A):   Sulphur",
+        "B):   Hydrogen",
+        "C):   Nitrogen",
+        "D):   Carbon"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Coke is a tough, porous, black substance that is almost pure carbon.</div>"
+    },
+    {
+      "id": "c8-sci-2-mcq-12",
+      "question": "<div style='text-align: justify;'>The process of separating the constituents of petroleum is called:</div>",
+      "options": [
+        "A):   Carbonisation",
+        "B):   Combustion",
+        "C):   Fermentation",
+        "D):   Refining"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Separating the constituents of petroleum in a refinery is called refining.</div>"
+    },
+    {
+      "id": "c8-sci-2-mcq-13",
+      "question": "<div style='text-align: justify;'>Which of these is a fossil fuel?</div>",
+      "options": [
+        "A):   Sunlight",
+        "B):   Air",
+        "C):   Natural gas",
+        "D):   Water"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Natural gas was formed from dead remains of organisms, so it is a fossil fuel.</div>"
+    },
+    {
+      "id": "c8-sci-2-mcq-14",
+      "question": "<div style='text-align: justify;'>Fossil fuels were formed from:</div>",
+      "options": [
+        "A):   Rocks and sand",
+        "B):   Dead remains of living organisms",
+        "C):   Sea water",
+        "D):   Air"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Fossil fuels formed from dead remains of living organisms over millions of years.</div>"
+    },
+    {
+      "id": "c8-sci-2-mcq-15",
+      "question": "<div style='text-align: justify;'>Coal tar is a mixture of about how many substances?</div>",
+      "options": [
+        "A):   20",
+        "B):   50",
+        "C):   100",
+        "D):   200"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Coal tar is a thick black liquid made of about 200 substances.</div>"
+    },
+    {
+      "id": "c8-sci-2-mcq-16",
+      "question": "<div style='text-align: justify;'>Petroleum was formed from organisms living in the:</div>",
+      "options": [
+        "A):   Sea",
+        "B):   Desert",
+        "C):   Mountains",
+        "D):   Forests on land"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Petroleum was formed from dead organisms that lived in the sea.</div>"
+    },
+    {
+      "id": "c8-sci-2-mcq-17",
+      "question": "<div style='text-align: justify;'>Petroleum is a:</div>",
+      "options": [
+        "A):   Clear liquid with a sweet smell",
+        "B):   Dark oily liquid with an unpleasant smell",
+        "C):   White solid",
+        "D):   Colourless gas"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Petroleum is a dark oily liquid with an unpleasant smell.</div>"
+    },
+    {
+      "id": "c8-sci-2-mcq-18",
+      "question": "<div style='text-align: justify;'>Which constituent of petroleum is used to make candles?</div>",
+      "options": [
+        "A):   Bitumen",
+        "B):   Diesel",
+        "C):   Paraffin wax",
+        "D):   Petroleum gas"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Paraffin wax from petroleum is used to make candles and vaseline.</div>"
+    },
+    {
+      "id": "c8-sci-2-mcq-19",
+      "question": "<div style='text-align: justify;'>Coal is burnt in thermal power plants to produce:</div>",
+      "options": [
+        "A):   Steel",
+        "B):   Water",
+        "C):   Oxygen",
+        "D):   Electricity"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Coal is burnt in thermal power plants to produce electricity.</div>"
+    },
+    {
+      "id": "c8-sci-2-mcq-20",
+      "question": "<div style='text-align: justify;'>CNG stands for:</div>",
+      "options": [
+        "A):   Compressed Nitrogen Gas",
+        "B):   Coal Natural Gas",
+        "C):   Clean Nitrogen Gas",
+        "D):   Compressed Natural Gas"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>CNG stands for Compressed Natural Gas.</div>"
     }
   ],
   "examples": [],

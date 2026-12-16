@@ -40,7 +40,7 @@ export const c11EngH7: ChapterContent = {
         "D):   Isaac Newton"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The author compares the new view with the change brought by Copernicus in the sixteenth century.</div>"
+      "explanation": "<div style='text-align: justify;'>Copernicus, in the sixteenth century, taught that the planets revolve around the sun.</div>"
     },
     {
       "id": "c11-eng-h7-mcq-3",
@@ -148,7 +148,7 @@ export const c11EngH7: ChapterContent = {
         "D):   Many living species develop in them"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Dr Myers called them the powerhouse of evolution because so many species come into being there.</div>"
+      "explanation": "<div style='text-align: justify;'>Dr Myers called them the powerhouse of evolution as so many species come into being there.</div>"
     },
     {
       "id": "c11-eng-h7-mcq-12",

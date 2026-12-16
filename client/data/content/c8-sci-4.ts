@@ -53,7 +53,7 @@ export const c8Sci4: ChapterContent = {
         "D):   budding"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>A tadpole is a larva. The change of a larva into an adult is called metamorphosis.</div>"
+      "explanation": "<div style='text-align: justify;'>A tadpole is a larva, and its change into an adult frog is called metamorphosis.</div>"
     },
     {
       "id": "c8-sci-4-mcq-3",
@@ -150,6 +150,126 @@ export const c8Sci4: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>Oviparous animals lay eggs.</div>"
+    },
+    {
+      "id": "c8-sci-4-mcq-11",
+      "question": "<div style='text-align: justify;'>The male gamete is called:</div>",
+      "options": [
+        "A):   Sperm",
+        "B):   Ovum",
+        "C):   Zygote",
+        "D):   Embryo"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The male gamete is the sperm and the female gamete is the ovum.</div>"
+    },
+    {
+      "id": "c8-sci-4-mcq-12",
+      "question": "<div style='text-align: justify;'>Amoeba reproduces by:</div>",
+      "options": [
+        "A):   Budding",
+        "B):   Metamorphosis",
+        "C):   Fertilization",
+        "D):   Binary fission"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Amoeba divides into two equal halves, so it reproduces by binary fission.</div>"
+    },
+    {
+      "id": "c8-sci-4-mcq-13",
+      "question": "<div style='text-align: justify;'>The embryo gets embedded in the wall of the:</div>",
+      "options": [
+        "A):   Ovary",
+        "B):   Testis",
+        "C):   Oviduct",
+        "D):   Uterus"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The embryo gets embedded in the wall of the uterus.</div>"
+    },
+    {
+      "id": "c8-sci-4-mcq-14",
+      "question": "<div style='text-align: justify;'>A fertilized egg is called a:</div>",
+      "options": [
+        "A):   Foetus",
+        "B):   Larva",
+        "C):   Zygote",
+        "D):   Gamete"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The fertilized egg formed after fertilization is called a zygote.</div>"
+    },
+    {
+      "id": "c8-sci-4-mcq-15",
+      "question": "<div style='text-align: justify;'>How many parents take part in asexual reproduction?</div>",
+      "options": [
+        "A):   One",
+        "B):   Two",
+        "C):   Three",
+        "D):   Four"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>In asexual reproduction, only a single parent takes part.</div>"
+    },
+    {
+      "id": "c8-sci-4-mcq-16",
+      "question": "<div style='text-align: justify;'>Which of these animals shows metamorphosis?</div>",
+      "options": [
+        "A):   Cow",
+        "B):   Hen",
+        "C):   Human",
+        "D):   Silk moth"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A silk moth starts as a caterpillar (larva) and changes into an adult.</div>"
+    },
+    {
+      "id": "c8-sci-4-mcq-17",
+      "question": "<div style='text-align: justify;'>Which of these animals is viviparous?</div>",
+      "options": [
+        "A):   Hen",
+        "B):   Frog",
+        "C):   Dog",
+        "D):   Lizard"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A dog gives birth to young ones, so it is viviparous.</div>"
+    },
+    {
+      "id": "c8-sci-4-mcq-18",
+      "question": "<div style='text-align: justify;'>A sperm is made up of:</div>",
+      "options": [
+        "A):   A single cell",
+        "B):   Two cells",
+        "C):   Many cells",
+        "D):   No cell"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Each sperm is a single cell with a head, a middle piece and a tail.</div>"
+    },
+    {
+      "id": "c8-sci-4-mcq-19",
+      "question": "<div style='text-align: justify;'>Which of these animals lays eggs?</div>",
+      "options": [
+        "A):   Cow",
+        "B):   Human",
+        "C):   Dog",
+        "D):   Hen"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A hen lays eggs, so it is an oviparous animal.</div>"
+    },
+    {
+      "id": "c8-sci-4-mcq-20",
+      "question": "<div style='text-align: justify;'>Reproduction is important because it:</div>",
+      "options": [
+        "A):   Makes animals strong",
+        "B):   Gives food to animals",
+        "C):   Continues the species",
+        "D):   Changes the climate"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Reproduction continues a species and prevents it from becoming extinct.</div>"
     }
   ],
   "examples": [],

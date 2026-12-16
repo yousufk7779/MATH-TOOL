@@ -28,7 +28,7 @@ export const c8Civ6: ChapterContent = {
         "D):   Fast Intelligence Report"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>An FIR (First Information Report) is the initial written document registered by the police upon receiving news of a cognizable offence.</div>"
+      "explanation": "<div style='text-align: justify;'>FIR stands for First Information Report, recorded by the police about a crime.</div>"
     },
     {
       "id": "c8-civ-6-mcq-2",
@@ -40,7 +40,7 @@ export const c8Civ6: ChapterContent = {
         "D):   Kothari Guidelines"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The D.K. Basu Guidelines specify mandatory procedures that police officers must follow during arrest and interrogation.</div>"
+      "explanation": "<div style='text-align: justify;'>The D.K. Basu Guidelines tell the police how to arrest and question people.</div>"
     },
     {
       "id": "c8-civ-6-mcq-3",
@@ -52,7 +52,7 @@ export const c8Civ6: ChapterContent = {
         "D):   The police station chief"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>A crime is considered an offence against society as a whole, hence the Public Prosecutor represents the State.</div>"
+      "explanation": "<div style='text-align: justify;'>A crime is against society, so the Public Prosecutor acts for the State.</div>"
     },
     {
       "id": "c8-civ-6-mcq-4",
@@ -64,7 +64,7 @@ export const c8Civ6: ChapterContent = {
         "D):   24 hours"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Article 22 mandates that every person arrested must be presented before a magistrate within 24 hours of arrest.</div>"
+      "explanation": "<div style='text-align: justify;'>An arrested person must be taken to a magistrate within 24 hours of arrest.</div>"
     },
     {
       "id": "c8-civ-6-mcq-5",
@@ -76,7 +76,7 @@ export const c8Civ6: ChapterContent = {
         "D):   Article 356"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Article 39A directs the State to provide free legal aid to impoverished citizens so justice is not denied due to lack of money.</div>"
+      "explanation": "<div style='text-align: justify;'>Article 39A asks the State to give free legal aid to the poor.</div>"
     },
     {
       "id": "c8-civ-6-mcq-6",
@@ -88,7 +88,7 @@ export const c8Civ6: ChapterContent = {
         "D):   Yes, if signed in front of a sub-inspector"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Confessions made in police custody cannot be used as evidence in court. This prevents torture.</div>"
+      "explanation": "<div style='text-align: justify;'>A confession made in police custody cannot be used as evidence against the accused.</div>"
     },
     {
       "id": "c8-civ-6-mcq-7",
@@ -100,7 +100,7 @@ export const c8Civ6: ChapterContent = {
         "D):   To lodge the initial FIR at the police station"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>The Judge acts like an impartial umpire, hearing all witnesses, reviewing evidence, and deciding guilt or innocence according to law.</div>"
+      "explanation": "<div style='text-align: justify;'>The Judge acts like an impartial umpire and decides the case on the evidence.</div>"
     },
     {
       "id": "c8-civ-6-mcq-8",
@@ -112,7 +112,7 @@ export const c8Civ6: ChapterContent = {
         "D):   Under 15 years"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Criminal procedure prohibits calling a boy under 15 years of age or any woman to a police station solely for interrogation.</div>"
+      "explanation": "<div style='text-align: justify;'>A boy below 15 or a woman cannot be called to a police station just for questioning.</div>"
     },
     {
       "id": "c8-civ-6-mcq-9",
@@ -124,19 +124,139 @@ export const c8Civ6: ChapterContent = {
         "D):   Ordinance"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Once investigation is completed, the police file a formal Charge Sheet in the court outlining the charges and evidence.</div>"
+      "explanation": "<div style='text-align: justify;'>After the investigation, the police file a charge sheet in court.</div>"
     },
     {
       "id": "c8-civ-6-mcq-10",
-      "question": "<div style='text-align: justify;'>In the case study featured in the textbook, domestic maid Shanti Hembram was falsely implicated in the theft of:</div>",
+      "question": "<div style='text-align: justify;'>When do the police begin their investigation of a cognizable offence?</div>",
       "options": [
-        "A):   A diamond ring",
-        "B):   A gold chain",
-        "C):   A luxury car",
-        "D):   An expensive wristwatch"
+        "A):   After the judge gives the verdict",
+        "B):   After the FIR is registered",
+        "C):   After the accused confesses",
+        "D):   After the trial is over"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Shanti was falsely accused of stealing Mrs. Shinde's gold chain, but was acquitted when the real gang of thieves was caught.</div>"
+      "explanation": "<div style='text-align: justify;'>The police begin their investigation after the FIR is registered.</div>"
+    },
+    {
+      "id": "c8-civ-6-mcq-11",
+      "question": "<div style='text-align: justify;'>Who investigates a crime in the criminal justice system?</div>",
+      "options": [
+        "A):   The Judge",
+        "B):   The Defence Lawyer",
+        "C):   The Police",
+        "D):   The Public Prosecutor"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The police investigate a crime by collecting evidence and recording statements.</div>"
+    },
+    {
+      "id": "c8-civ-6-mcq-12",
+      "question": "<div style='text-align: justify;'>Who defends the accused person in court?</div>",
+      "options": [
+        "A):   Public Prosecutor",
+        "B):   Police",
+        "C):   Judge",
+        "D):   Defence Lawyer"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The defence lawyer argues the case on behalf of the accused.</div>"
+    },
+    {
+      "id": "c8-civ-6-mcq-13",
+      "question": "<div style='text-align: justify;'>Can the police decide whether a person is guilty and punish him?</div>",
+      "options": [
+        "A):   No, only the court decides guilt and punishment",
+        "B):   Yes, always",
+        "C):   Yes, for small crimes",
+        "D):   Yes, if the person is poor"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The police only investigate; deciding guilt and punishment is for the court.</div>"
+    },
+    {
+      "id": "c8-civ-6-mcq-14",
+      "question": "<div style='text-align: justify;'>Which Article of the Constitution guarantees the Right to Life and a fair trial?</div>",
+      "options": [
+        "A):   Article 14",
+        "B):   Article 21",
+        "C):   Article 17",
+        "D):   Article 39A"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Article 21 guarantees the Right to Life, which includes a fair trial.</div>"
+    },
+    {
+      "id": "c8-civ-6-mcq-15",
+      "question": "<div style='text-align: justify;'>Under the D.K. Basu Guidelines, police officers making an arrest must:</div>",
+      "options": [
+        "A):   wear plain clothes",
+        "B):   hide their names",
+        "C):   wear clear name tags",
+        "D):   arrest only at night"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Police officers must wear clear name tags with their designations.</div>"
+    },
+    {
+      "id": "c8-civ-6-mcq-16",
+      "question": "<div style='text-align: justify;'>Under the D.K. Basu Guidelines, the arrest memo must be signed by:</div>",
+      "options": [
+        "A):   only the accused’s lawyer",
+        "B):   the judge",
+        "C):   the chief minister",
+        "D):   at least one witness"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The arrest memo must be signed by at least one witness.</div>"
+    },
+    {
+      "id": "c8-civ-6-mcq-17",
+      "question": "<div style='text-align: justify;'>Under the D.K. Basu Guidelines, the family of an arrested person must be told within:</div>",
+      "options": [
+        "A):   8 to 12 hours",
+        "B):   2 days",
+        "C):   one week",
+        "D):   one month"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The police must inform the family within 8 to 12 hours of the arrest.</div>"
+    },
+    {
+      "id": "c8-civ-6-mcq-18",
+      "question": "<div style='text-align: justify;'>In a fair trial, an accused person is considered:</div>",
+      "options": [
+        "A):   guilty until proved innocent",
+        "B):   innocent until proved guilty",
+        "C):   guilty if poor",
+        "D):   innocent only if rich"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Every accused is considered innocent until proved guilty beyond reasonable doubt.</div>"
+    },
+    {
+      "id": "c8-civ-6-mcq-19",
+      "question": "<div style='text-align: justify;'>Where is a fair trial held?</div>",
+      "options": [
+        "A):   In the police station",
+        "B):   In a secret room",
+        "C):   In an open court",
+        "D):   In the victim’s house"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A fair trial is held in an open court, where the public can watch.</div>"
+    },
+    {
+      "id": "c8-civ-6-mcq-20",
+      "question": "<div style='text-align: justify;'>In a fair trial, what does the accused get before the trial begins?</div>",
+      "options": [
+        "A):   A government job",
+        "B):   Free land",
+        "C):   A heavy fine",
+        "D):   A copy of the charge sheet"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The accused gets a copy of the charge sheet and the other evidence.</div>"
     }
   ],
   "summary": []

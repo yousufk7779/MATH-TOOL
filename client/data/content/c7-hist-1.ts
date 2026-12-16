@@ -134,6 +134,126 @@ export const c7Hist1: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>The Sultans used Persian as the language of administration.</div>"
+    },
+    {
+      "id": "c7h1-mcq-11",
+      "question": "<div style='text-align: justify;'>A patron is:</div>",
+      "options": [
+        "A):   A person who makes maps",
+        "B):   A handwritten book",
+        "C):   An influential, wealthy person who supports another person",
+        "D):   A place where records are kept"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A patron is an influential, wealthy person who supports another person.</div>"
+    },
+    {
+      "id": "c7h1-mcq-12",
+      "question": "<div style='text-align: justify;'>Which new technology was used in weaving in this period?</div>",
+      "options": [
+        "A):   Spinning wheel",
+        "B):   Persian wheel",
+        "C):   Plough",
+        "D):   Printing press"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The spinning wheel was used in weaving.</div>"
+    },
+    {
+      "id": "c7h1-mcq-13",
+      "question": "<div style='text-align: justify;'>Which new technology came into use in combat (war) in this period?</div>",
+      "options": [
+        "A):   Persian wheel",
+        "B):   Spinning wheel",
+        "C):   Plough",
+        "D):   Firearms"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Firearms came into use in combat during this period.</div>"
+    },
+    {
+      "id": "c7h1-mcq-14",
+      "question": "<div style='text-align: justify;'>In Babur's time, the term 'Hindustan' described:</div>",
+      "options": [
+        "A):   Only the city of Delhi",
+        "B):   Only Bengal",
+        "C):   Only South India",
+        "D):   The geography and culture of the whole subcontinent"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Babur used 'Hindustan' for the geography and culture of the whole subcontinent.</div>"
+    },
+    {
+      "id": "c7h1-mcq-15",
+      "question": "<div style='text-align: justify;'>In the 13th century, 'Hindustan' meant the areas of North India under:</div>",
+      "options": [
+        "A):   The Delhi Sultan",
+        "B):   The Cholas",
+        "C):   The Mughals",
+        "D):   The British"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>In the 13th century, Hindustan meant North Indian lands under the Delhi Sultan.</div>"
+    },
+    {
+      "id": "c7h1-mcq-16",
+      "question": "<div style='text-align: justify;'>The rules of a jati were enforced by an assembly of elders called the:</div>",
+      "options": [
+        "A):   Sabha",
+        "B):   Ur",
+        "C):   Jati panchayat",
+        "D):   Khanqah"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>An assembly of elders called the jati panchayat enforced the rules of a jati.</div>"
+    },
+    {
+      "id": "c7h1-mcq-17",
+      "question": "<div style='text-align: justify;'>A large empire that extends over many diverse regions is called a:</div>",
+      "options": [
+        "A):   Small kingdom",
+        "B):   Village state",
+        "C):   City state",
+        "D):   Pan-regional empire"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A pan-regional empire spreads over many diverse regions.</div>"
+    },
+    {
+      "id": "c7h1-mcq-18",
+      "question": "<div style='text-align: justify;'>In the medieval period, who was called a 'foreigner'?</div>",
+      "options": [
+        "A):   Any stranger who came to a village and was not part of it",
+        "B):   Only a person from Europe",
+        "C):   Only a trader",
+        "D):   Only a king"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Any stranger in a village who was not part of that society was a 'foreigner'.</div>"
+    },
+    {
+      "id": "c7h1-mcq-19",
+      "question": "<div style='text-align: justify;'>Before printing, manuscripts were copied by hand by:</div>",
+      "options": [
+        "A):   Cartographers",
+        "B):   Patrons",
+        "C):   Scribes",
+        "D):   Peasants"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Scribes copied manuscripts by hand, as there were no printing machines.</div>"
+    },
+    {
+      "id": "c7h1-mcq-20",
+      "question": "<div style='text-align: justify;'>Which group asserted its political importance during this period?</div>",
+      "options": [
+        "A):   Romans",
+        "B):   Greeks",
+        "C):   Mauryas",
+        "D):   Marathas"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Marathas became politically important during this period.</div>"
     }
   ],
   "summary": [],

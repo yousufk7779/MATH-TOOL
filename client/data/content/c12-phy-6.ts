@@ -10,12 +10,12 @@ export const c12Phy6Mcqs = [
     "question": "A virtual, erect, and magnified image of an object can be formed by which of the following optical elements?",
     "options": [
       "A):   A convex mirror only",
-      "B):   A concave mirror or a convex lens",
+      "B):   A concave lens only",
       "C):   A plane mirror only",
-      "D):   A concave lens only"
+      "D):   A concave mirror or a convex lens"
     ],
-    "correctAnswer": "b",
-    "explanation": "When an object is placed between the pole and focus of a concave mirror (or between optical center and focus of a convex lens), a virtual, erect, and magnified image is produced."
+    "correctAnswer": "d",
+    "explanation": "An object within the focus of a concave mirror or convex lens gives such an image."
   },
   {
     "id": "c12-phy-6-mcq-2",
@@ -34,24 +34,24 @@ export const c12Phy6Mcqs = [
     "question": "When a monochromatic light ray travels from glass (refractive index 1.5) into water (refractive index 1.33), its speed:",
     "options": [
       "A):   Decreases",
-      "B):   Increases",
+      "B):   Becomes zero",
       "C):   Remains strictly unchanged",
-      "D):   Becomes zero"
+      "D):   Increases"
     ],
-    "correctAnswer": "b",
-    "explanation": "Glass is optically denser than water (1.5 > 1.33). Traveling into a rarer medium, the speed increases: v = c/μ."
+    "correctAnswer": "d",
+    "explanation": "Water is optically rarer than glass (1.33 < 1.5), so speed v = c/μ increases."
   },
   {
     "id": "c12-phy-6-mcq-4",
     "question": "Total internal reflection can occur only when a light ray travels:",
     "options": [
       "A):   From a rarer to a denser medium at any angle",
-      "B):   From a denser to a rarer medium with angle of incidence greater than critical angle",
+      "B):   From water to diamond at angle of incidence 90°",
       "C):   In vacuum only",
-      "D):   From water to diamond at angle of incidence 90°"
+      "D):   From a denser to a rarer medium with angle of incidence greater than critical angle"
     ],
-    "correctAnswer": "b",
-    "explanation": "TIR strictly requires light traveling from an optically denser to a rarer medium with angle of incidence exceeding the critical angle (i > i(c))."
+    "correctAnswer": "d",
+    "explanation": "TIR needs light going from denser to rarer medium with i greater than the critical angle."
   },
   {
     "id": "c12-phy-6-mcq-5",
@@ -75,7 +75,7 @@ export const c12Phy6Mcqs = [
       "D):   Double refraction"
     ],
     "correctAnswer": "a",
-    "explanation": "Optical fibers transmit light along their core via repeated Total Internal Reflection (TIR) at the core-cladding boundary."
+    "explanation": "Light is guided along the core by repeated TIR at the core-cladding boundary."
   },
   {
     "id": "c12-phy-6-mcq-7",
@@ -94,23 +94,23 @@ export const c12Phy6Mcqs = [
     "question": "For a prism of angle A = 60°, the angle of minimum deviation is 30°. The angle of incidence is:",
     "options": [
       "A):   30°",
-      "B):   45°",
+      "B):   90°",
       "C):   60°",
-      "D):   90°"
+      "D):   45°"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "i = (A + D(m))/2 = (60° + 30°)/2 = 90°/2 = 45°."
   },
   {
     "id": "c12-phy-6-mcq-9",
     "question": "The magnifying power of an astronomical telescope in normal adjustment is given by:",
     "options": [
-      "A):   − f(e)/f(o)",
-      "B):   − f(o)/f(e)",
+      "A):   − f(o)/f(e)",
+      "B):   − f(e)/f(o)",
       "C):   f(o) + f(e)",
       "D):   − (f(o) − f(e))"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "In normal adjustment (image at infinity), magnifying power m = − f(o)/f(e)."
   },
   {
@@ -123,7 +123,7 @@ export const c12Phy6Mcqs = [
       "D):   Camera"
     ],
     "correctAnswer": "a",
-    "explanation": "An astronomical telescope requires a large focal length (for high magnification) and large aperture (to gather light from distant faint stars)."
+    "explanation": "A large focal length gives high magnification; a large aperture collects faint starlight."
   },
   {
     "id": "c12-phy-6-mcq-11",
@@ -135,42 +135,42 @@ export const c12Phy6Mcqs = [
       "D):   Elliptical"
     ],
     "correctAnswer": "c",
-    "explanation": "A point source in a uniform isotropic medium radiates light equally in all directions, producing spherical wavefronts."
+    "explanation": "A point source sends light equally in all directions, giving spherical wavefronts."
   },
   {
     "id": "c12-phy-6-mcq-12",
     "question": "Two sources of light are said to be coherent if they have:",
     "options": [
       "A):   Same amplitude and different frequencies",
-      "B):   Same frequency and constant or zero phase difference",
+      "B):   Randomly fluctuating phases",
       "C):   Different speeds in vacuum",
-      "D):   Randomly fluctuating phases"
+      "D):   Same frequency and constant or zero phase difference"
     ],
-    "correctAnswer": "b",
-    "explanation": "Coherent sources must emit light waves of identical frequency, wavelength, and maintain a constant or zero phase difference."
+    "correctAnswer": "d",
+    "explanation": "Coherent sources have the same frequency and a constant (or zero) phase difference."
   },
   {
     "id": "c12-phy-6-mcq-13",
     "question": "In Young's double slit experiment, if the distance between the slits (d) is doubled, the fringe width (β):",
     "options": [
-      "A):   Is doubled",
-      "B):   Is halved",
+      "A):   Is halved",
+      "B):   Is doubled",
       "C):   Remains unchanged",
       "D):   Becomes four times"
     ],
-    "correctAnswer": "b",
-    "explanation": "Fringe width β = λ D/d. Since β is inversely proportional to d, doubling d halves the fringe width."
+    "correctAnswer": "a",
+    "explanation": "β = λD/d ∝ 1/d, so doubling d halves the fringe width."
   },
   {
     "id": "c12-phy-6-mcq-14",
     "question": "In Young's double slit experiment, the path difference for the 3rd dark fringe is:",
     "options": [
       "A):   3 λ",
-      "B):   5 λ/2",
-      "C):   3 λ/2",
+      "B):   3 λ/2",
+      "C):   5 λ/2",
       "D):   7 λ/2"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "Dark fringe condition is Δx = (2n − 1) λ/2. For n = 3: Δx = (2(3) − 1) λ/2 = 5 λ/2."
   },
   {
@@ -231,7 +231,7 @@ export const c12Phy6Mcqs = [
       "D):   Dispersion into 7 colors"
     ],
     "correctAnswer": "b",
-    "explanation": "Angle of incidence on the hypotenuse is 45°, which is greater than the critical angle for glass (41.8°), causing total internal reflection."
+    "explanation": "Light meets the hypotenuse at 45°, above glass's critical angle 41.8°, so TIR occurs."
   },
   {
     "id": "c12-phy-6-mcq-20",
@@ -255,7 +255,7 @@ export const c12Phy6Mcqs = [
       "D):   Infinity"
     ],
     "correctAnswer": "b",
-    "explanation": "Cutting a lens along its principal axis does not change the radii of curvature R(1) and R(2) or refractive index, so the focal length remains f (intensity halves)."
+    "explanation": "Cutting along the axis keeps both radii and μ the same, so each half still has focus f."
   },
   {
     "id": "c12-phy-6-mcq-22",
@@ -279,7 +279,7 @@ export const c12Phy6Mcqs = [
       "D):   4 : 1"
     ],
     "correctAnswer": "b",
-    "explanation": "Central maximum width is 2 λ D/a, while secondary maximum width is λ D/a, giving a ratio of 2:1."
+    "explanation": "Central maximum width = 2λD/a and secondary width = λD/a, so the ratio is 2 : 1."
   },
   {
     "id": "c12-phy-6-mcq-24",
@@ -291,7 +291,7 @@ export const c12Phy6Mcqs = [
       "D):   Refraction of sunlight in upper ozone layer"
     ],
     "correctAnswer": "b",
-    "explanation": "Rayleigh scattering intensity is proportional to 1/λ⁴. Shorter blue wavelengths scatter much more than longer red wavelengths."
+    "explanation": "Rayleigh scattering I ∝ 1/λ⁴, so short blue wavelengths scatter far more than red."
   },
   {
     "id": "c12-phy-6-mcq-25",
@@ -303,6 +303,6 @@ export const c12Phy6Mcqs = [
       "D):   Refraction"
     ],
     "correctAnswer": "c",
-    "explanation": "Only transverse waves can be polarized. Longitudinal waves (like sound) cannot exhibit polarization."
+    "explanation": "Only transverse waves can be polarised; longitudinal waves like sound cannot."
   }
 ];

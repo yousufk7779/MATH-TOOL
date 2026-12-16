@@ -15,7 +15,7 @@ export const c11Bot4Mcqs = [
       "D):   Peroxisome"
     ],
     "correctAnswer": "a",
-    "explanation": "Glycolysis takes place in the cytoplasm (cytosol) of all living cells and is independent of molecular oxygen."
+    "explanation": "Glycolysis occurs in the cytoplasm (cytosol) and does not need oxygen."
   },
   {
     "id": "c11-bot-4-mcq-2",
@@ -27,7 +27,7 @@ export const c11Bot4Mcqs = [
       "D):   Pyruvate kinase"
     ],
     "correctAnswer": "b",
-    "explanation": "Phosphofructokinase (PFK) catalyzes the irreversible conversion of Fructose-6-phosphate to Fructose-1,6-bisphosphate."
+    "explanation": "PFK controls the irreversible step fructose-6-phosphate → fructose-1,6-bisphosphate."
   },
   {
     "id": "c11-bot-4-mcq-3",
@@ -39,7 +39,7 @@ export const c11Bot4Mcqs = [
       "D):   36 ATP"
     ],
     "correctAnswer": "c",
-    "explanation": "Glycolysis generates 4 gross ATP while consuming 2 ATP initially, resulting in a net yield of 2 ATP per glucose molecule."
+    "explanation": "Glycolysis makes 4 ATP but uses 2 ATP, so the net gain is 2 ATP per glucose."
   },
   {
     "id": "c11-bot-4-mcq-4",
@@ -51,7 +51,7 @@ export const c11Bot4Mcqs = [
       "D):   Oxidative Decarboxylation"
     ],
     "correctAnswer": "d",
-    "explanation": "Pyruvate undergoes oxidative decarboxylation via the pyruvate dehydrogenase complex to yield Acetyl-CoA, NADH, and CO₂."
+    "explanation": "Pyruvate dehydrogenase oxidatively decarboxylates pyruvate to acetyl-CoA, NADH and CO₂."
   },
   {
     "id": "c11-bot-4-mcq-5",
@@ -63,7 +63,7 @@ export const c11Bot4Mcqs = [
       "D):   GDP to GTP"
     ],
     "correctAnswer": "a",
-    "explanation": "Succinate dehydrogenase catalyzes the oxidation of succinate to fumarate while reducing FAD directly to FADH₂."
+    "explanation": "Succinate dehydrogenase oxidises succinate to fumarate, reducing FAD to FADH₂."
   },
   {
     "id": "c11-bot-4-mcq-6",
@@ -75,7 +75,7 @@ export const c11Bot4Mcqs = [
       "D):   NAD⁺"
     ],
     "correctAnswer": "b",
-    "explanation": "Molecular oxygen acts as the final electron and proton acceptor at Complex IV (Cytochrome c oxidase) to produce water."
+    "explanation": "O₂ accepts electrons and protons at Complex IV (cytochrome c oxidase), forming water."
   },
   {
     "id": "c11-bot-4-mcq-7",
@@ -87,7 +87,7 @@ export const c11Bot4Mcqs = [
       "D):   Binding of oxygen to Complex I"
     ],
     "correctAnswer": "c",
-    "explanation": "Proton extrusion creates an electrochemical proton gradient; passage of protons back via F₀–F₁ ATP synthase drives ATP production."
+    "explanation": "Protons flowing back through F₀–F₁ ATP synthase down their gradient drive ATP synthesis."
   },
   {
     "id": "c11-bot-4-mcq-8",
@@ -99,7 +99,7 @@ export const c11Bot4Mcqs = [
       "D):   0.7"
     ],
     "correctAnswer": "d",
-    "explanation": "Fats require more oxygen for complete combustion than the volume of CO₂ released; for Tripalmitin, RQ = 102 CO₂/145 O₂ = 0.7."
+    "explanation": "Fats use more O₂ than the CO₂ given out; tripalmitin RQ = 102 CO₂/145 O₂ = 0.7."
   },
   {
     "id": "c11-bot-4-mcq-9",
@@ -111,7 +111,7 @@ export const c11Bot4Mcqs = [
       "D):   It proceeds identically in light and darkness"
     ],
     "correctAnswer": "a",
-    "explanation": "Respiration is amphibolic because its catabolic breakdown intermediates serve as vital precursors for anabolic biosynthesis."
+    "explanation": "Its intermediates are broken down for energy and also used to build biomolecules."
   },
   {
     "id": "c11-bot-4-mcq-10",
@@ -123,7 +123,7 @@ export const c11Bot4Mcqs = [
       "D):   T.W. Engelmann"
     ],
     "correctAnswer": "b",
-    "explanation": "Jan Ingenhousz (1779) placed aquatic plants in light and dark, proving that oxygen bubbles form only around illuminated green parts."
+    "explanation": "Ingenhousz (1779) showed oxygen bubbles form only around green parts in light."
   },
   {
     "id": "c11-bot-4-mcq-11",
@@ -135,7 +135,7 @@ export const c11Bot4Mcqs = [
       "D):   RuBisCO in the stroma"
     ],
     "correctAnswer": "c",
-    "explanation": "The oxygen-evolving complex (OEC) with Mn, Ca, and Cl ions is located on the inner lumenal face of PSII."
+    "explanation": "The oxygen-evolving (water-splitting) complex lies on the lumen side of PS II."
   },
   {
     "id": "c11-bot-4-mcq-12",
@@ -147,7 +147,7 @@ export const c11Bot4Mcqs = [
       "D):   Glucose"
     ],
     "correctAnswer": "b",
-    "explanation": "Cyclic photophosphorylation generates ATP alone; non-cyclic photophosphorylation produces ATP, NADPH, and releases O₂."
+    "explanation": "Cyclic gives only ATP; non-cyclic also makes NADPH and releases O₂."
   },
   {
     "id": "c11-bot-4-mcq-13",
@@ -159,7 +159,7 @@ export const c11Bot4Mcqs = [
       "D):   3-Phosphoglyceric acid (3-PGA)"
     ],
     "correctAnswer": "c",
-    "explanation": "In the C₃ cycle, the 5-carbon ketose sugar Ribulose-1,5-bisphosphate (RuBP) accepts CO₂ catalyzed by RuBisCO."
+    "explanation": "In the C₃ cycle the 5-carbon RuBP accepts CO₂, catalysed by RuBisCO."
   },
   {
     "id": "c11-bot-4-mcq-14",
@@ -171,7 +171,7 @@ export const c11Bot4Mcqs = [
       "D):   18 ATP and 12 NADPH"
     ],
     "correctAnswer": "d",
-    "explanation": "Each turn of the C₃ cycle uses 3 ATP and 2 NADPH; 6 turns to fix 1 glucose consume 18 ATP and 12 NADPH."
+    "explanation": "Each CO₂ fixed uses 3 ATP and 2 NADPH; 6 turns for 1 glucose use 18 ATP and 12 NADPH."
   },
   {
     "id": "c11-bot-4-mcq-15",
@@ -183,7 +183,7 @@ export const c11Bot4Mcqs = [
       "D):   Hydrophytes like Hydrilla"
     ],
     "correctAnswer": "a",
-    "explanation": "Kranz ('wreath') anatomy is the hallmark anatomical specialization of C₄ plants (e.g., Maize, Sugarcane, Sorghum)."
+    "explanation": "Kranz (wreath) anatomy is typical of C₄ plants like maize and sugarcane."
   },
   {
     "id": "c11-bot-4-mcq-16",
@@ -195,7 +195,7 @@ export const c11Bot4Mcqs = [
       "D):   High humidity and low light"
     ],
     "correctAnswer": "b",
-    "explanation": "Under high O₂, low CO₂, and elevated temperatures, RuBisCO acts as an oxygenase, initiating the wasteful C₂ photorespiratory cycle."
+    "explanation": "With high O₂, low CO₂ and heat, RuBisCO acts as an oxygenase: photorespiration."
   },
   {
     "id": "c11-bot-4-mcq-17",
@@ -207,7 +207,7 @@ export const c11Bot4Mcqs = [
       "D):   Optically active"
     ],
     "correctAnswer": "c",
-    "explanation": "Blackman stated that when a process is governed by multiple factors, its rate is limited by the pace of the slowest factor nearest to its minimum."
+    "explanation": "Blackman: the rate is limited by the factor nearest to its minimum value."
   },
   {
     "id": "c11-bot-4-mcq-18",
@@ -219,7 +219,7 @@ export const c11Bot4Mcqs = [
       "D):   Linear Phase → Arithmetic Phase → Maturation Phase"
     ],
     "correctAnswer": "a",
-    "explanation": "The geometric sigmoid curve comprises an initial slow Lag Phase, a rapid exponential Log Phase, and a plateaued Stationary Phase."
+    "explanation": "Sigmoid growth: a slow lag phase, a fast log (exponential) phase and a stationary phase."
   },
   {
     "id": "c11-bot-4-mcq-19",
@@ -231,7 +231,7 @@ export const c11Bot4Mcqs = [
       "D):   Senescence"
     ],
     "correctAnswer": "c",
-    "explanation": "Dedifferentiation occurs when living permanent differentiated cells regain their capacity to divide under specific stimuli."
+    "explanation": "Living permanent cells regaining the power to divide is called dedifferentiation."
   },
   {
     "id": "c11-bot-4-mcq-20",
@@ -243,7 +243,7 @@ export const c11Bot4Mcqs = [
       "D):   Plasticity"
     ],
     "correctAnswer": "d",
-    "explanation": "Plasticity is the capacity of plants to form distinct structural pathways in response to environmental conditions (e.g., heterophylly)."
+    "explanation": "Forming different structures in response to the environment (heterophylly) is plasticity."
   },
   {
     "id": "c11-bot-4-mcq-21",
@@ -255,7 +255,7 @@ export const c11Bot4Mcqs = [
       "D):   Abscisic acid"
     ],
     "correctAnswer": "a",
-    "explanation": "Auxin (Indole-3-acetic acid/IAA) was isolated from human urine and by F.W. Went from oat coleoptile tips using agar blocks."
+    "explanation": "Auxin (IAA) was first isolated from human urine; Went got it from oat coleoptile tips."
   },
   {
     "id": "c11-bot-4-mcq-22",
@@ -267,7 +267,7 @@ export const c11Bot4Mcqs = [
       "D):   Abscission"
     ],
     "correctAnswer": "b",
-    "explanation": "Bolting is the rapid internodal stem elongation just prior to flowering stimulated by gibberellic acid in rosette plants."
+    "explanation": "Bolting is the sudden internode elongation before flowering, caused by gibberellins."
   },
   {
     "id": "c11-bot-4-mcq-23",
@@ -279,7 +279,7 @@ export const c11Bot4Mcqs = [
       "D):   Emerson enhancement effect"
     ],
     "correctAnswer": "c",
-    "explanation": "The Richmond-Lang effect refers to the delayed senescence and nutrient mobilization in leaves induced by cytokinins."
+    "explanation": "Cytokinins delay leaf senescence and draw nutrients in: the Richmond-Lang effect."
   },
   {
     "id": "c11-bot-4-mcq-24",
@@ -291,7 +291,7 @@ export const c11Bot4Mcqs = [
       "D):   Ethylene"
     ],
     "correctAnswer": "d",
-    "explanation": "Ethylene (C₂H₄) is a volatile hydrocarbon gas that promotes fruit ripening, leaf epinasty, and the classic seedling triple response."
+    "explanation": "Ethylene (C₂H₄), a gas, hastens fruit ripening and causes the seedling triple response."
   },
   {
     "id": "c11-bot-4-mcq-25",
@@ -303,6 +303,6 @@ export const c11Bot4Mcqs = [
       "D):   Auxin"
     ],
     "correctAnswer": "b",
-    "explanation": "Abscisic Acid (ABA) is the master stress hormone; it binds guard cell receptors to cause potassium ion efflux, closing stomata."
+    "explanation": "ABA, the stress hormone, closes stomata in drought by making guard cells lose K⁺ ions."
   }
 ];

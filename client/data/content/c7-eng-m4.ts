@@ -221,6 +221,42 @@ export const c7EngM4: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>‘Aristocrat’ begins with a vowel sound, so we use ‘an’.</div>"
+    },
+    {
+      "id": "c7-eng-m4-mcq-18",
+      "question": "<div style='text-align: justify;'>What happened when the wicked neighbour threw the ashes?</div>",
+      "options": [
+        "A):   The tree bloomed at once",
+        "B):   The ashes blew into the eyes and noses of the daimio and his wife",
+        "C):   The ashes turned into gold",
+        "D):   The daimio gave him gifts"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The tree did not change and the ashes blew into their eyes and noses.</div>"
+    },
+    {
+      "id": "c7-eng-m4-mcq-19",
+      "question": "<div style='text-align: justify;'>What does the word ‘withered’ mean?</div>",
+      "options": [
+        "A):   full of fruit",
+        "B):   tall and green",
+        "C):   bare and dry",
+        "D):   wet and cold"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Withered’ means bare and dry.</div>"
+    },
+    {
+      "id": "c7-eng-m4-mcq-20",
+      "question": "<div style='text-align: justify;'>In which season did the farmer sprinkle ashes on his bare cherry tree?</div>",
+      "options": [
+        "A):   Summer",
+        "B):   Spring",
+        "C):   Autumn",
+        "D):   Winter"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It was winter, and the bare cherry tree burst into pink blooms.</div>"
     }
   ],
   "summary": [],

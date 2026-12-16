@@ -18,7 +18,7 @@ export const c12Pol5Mcqs = [
       "D):   International non-governmental organizations"
     ],
     "correctAnswer": "A",
-    "explanation": "In traditional security realism, the sovereign nation-state is the primary referent object, focusing on defending borders and constitutional sovereignty against external military aggression."
+    "explanation": "Traditional security protects the sovereign state, mainly from external military attack."
   },
   {
     "id": "c12-pol-5-mcq-2",
@@ -30,7 +30,7 @@ export const c12Pol5Mcqs = [
       "D):   Universal Disarmament"
     ],
     "correctAnswer": "B",
-    "explanation": "Deterrence is the traditional strategy of convincing a prospective adversary that the costs of launching an attack will far outweigh any potential military gains."
+    "explanation": "Deterrence prevents war by making the cost of an attack higher than its gain."
   },
   {
     "id": "c12-pol-5-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol5Mcqs = [
       "D):   1992"
     ],
     "correctAnswer": "C",
-    "explanation": "The Biological Weapons Convention was signed in 1972 (in force 1975), outlawing the development, production and stockpiling of biological weapons."
+    "explanation": "The Biological Weapons Convention was signed in 1972 and came into force in 1975."
   },
   {
     "id": "c12-pol-5-mcq-4",
@@ -54,7 +54,7 @@ export const c12Pol5Mcqs = [
       "D):   Chemical Weapons Convention (CWC)"
     ],
     "correctAnswer": "D",
-    "explanation": "The Chemical Weapons Convention (CWC) was adopted in 1992 and opened for signature in Paris in January 1993; it requires the destruction of all chemical weapon stockpiles under the OPCW."
+    "explanation": "The Chemical Weapons Convention (1992) bans chemical weapons and orders their destruction."
   },
   {
     "id": "c12-pol-5-mcq-5",
@@ -66,7 +66,7 @@ export const c12Pol5Mcqs = [
       "D):   1998"
     ],
     "correctAnswer": "A",
-    "explanation": "India conducted its first underground peaceful nuclear explosion at Pokhran, Rajasthan in May 1974 under Prime Minister Indira Gandhi."
+    "explanation": "India held its first peaceful nuclear explosion at Pokhran in May 1974."
   },
   {
     "id": "c12-pol-5-mcq-6",
@@ -78,7 +78,7 @@ export const c12Pol5Mcqs = [
       "D):   24th October 1945"
     ],
     "correctAnswer": "B",
-    "explanation": "The NPT recognized only states that had manufactured and exploded a nuclear weapon before 1 January 1967 (the P5 powers) as nuclear weapon states."
+    "explanation": "The NPT counts as nuclear states only those that tested a weapon before 1 January 1967."
   },
   {
     "id": "c12-pol-5-mcq-7",
@@ -90,7 +90,7 @@ export const c12Pol5Mcqs = [
       "D):   Agenda for Peace"
     ],
     "correctAnswer": "C",
-    "explanation": "The 1994 UNDP Human Development Report formally introduced Human Security, shifting the focus from territorial borders to individual people."
+    "explanation": "The UNDP Human Development Report of 1994 popularised the idea of human security."
   },
   {
     "id": "c12-pol-5-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol5Mcqs = [
       "D):   Confidence Building Measures (CBMs)"
     ],
     "correctAnswer": "D",
-    "explanation": "Confidence Building Measures (CBMs) are institutionalized processes where adversaries share military data and maintain hotlines to prevent accidental conflict."
+    "explanation": "CBMs mean rivals share military information and keep hotlines to avoid accidental war."
   },
   {
     "id": "c12-pol-5-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol5Mcqs = [
       "D):   IDPs are legally prohibited from returning home"
     ],
     "correctAnswer": "A",
-    "explanation": "The basic distinction is geographical: refugees cross an international border to seek protection, while internally displaced persons remain within their own country."
+    "explanation": "Refugees cross an international border; IDPs stay within their own country."
   },
   {
     "id": "c12-pol-5-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol5Mcqs = [
       "D):   Freedom of speech and Freedom of migration"
     ],
     "correctAnswer": "B",
-    "explanation": "Human Security is defined by two foundational pillars: 'Freedom from Want' (freedom from poverty and disease) and 'Freedom from Fear' (freedom from violence and oppression)."
+    "explanation": "Human security rests on 'freedom from want' and 'freedom from fear'."
   },
   {
     "id": "c12-pol-5-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol5Mcqs = [
       "D):   Because the UN Charter prohibited Asian nations from signing nuclear treaties"
     ],
     "correctAnswer": "C",
-    "explanation": "India rejected the NPT as discriminatory because it legitimized the nuclear monopolies of the P5 powers while banning all other nations from acquiring security deterrents."
+    "explanation": "India saw the NPT as discriminatory, as it let only five powers keep nuclear weapons."
   },
   {
     "id": "c12-pol-5-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol5Mcqs = [
       "D):   Third Generation Rights"
     ],
     "correctAnswer": "D",
-    "explanation": "Third Generation rights (solidarity rights) encompass collective entitlements such as the right to development, environmental protection, and self-determination."
+    "explanation": "Third generation rights are collective rights like self-determination and environment."
   },
   {
     "id": "c12-pol-5-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol5Mcqs = [
       "D):   Pre-emption"
     ],
     "correctAnswer": "A",
-    "explanation": "The principle of non-refoulement is a cornerstone of international refugee law, prohibiting host nations from expelling or returning refugees to territories where their lives would be in danger."
+    "explanation": "Non-refoulement forbids sending refugees back to a place where they face danger."
   },
   {
     "id": "c12-pol-5-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol5Mcqs = [
       "D):   By forcing the dissolution of the United Nations Security Council"
     ],
     "correctAnswer": "B",
-    "explanation": "Poverty leads to acute malnutrition, infant mortality, and clean water shortages, while hopeless socio-economic conditions often spark domestic insurrections and crime."
+    "explanation": "Poverty causes hunger, disease and early deaths and can lead to civil conflict."
   },
   {
     "id": "c12-pol-5-mcq-15",
@@ -186,7 +186,7 @@ export const c12Pol5Mcqs = [
       "D):   Transferring atomic weapons to non-aligned nations"
     ],
     "correctAnswer": "C",
-    "explanation": "India's nuclear doctrine (2003) rests on a credible minimum deterrent and No First Use: nuclear weapons will be used only in retaliation against a nuclear attack on Indian territory or forces, with the option kept open against a major biological or chemical attack."
+    "explanation": "India's doctrine is credible minimum deterrence with a 'No First Use' pledge."
   },
   {
     "id": "c12-pol-5-mcq-16",
@@ -198,7 +198,7 @@ export const c12Pol5Mcqs = [
       "D):   Joining a Western military alliance like NATO to guarantee collective defense"
     ],
     "correctAnswer": "D",
-    "explanation": "Joining military alliances like NATO is contrary to India's core strategic autonomy and historical non-alignment philosophy; India relies on indigenous capability and autonomous diplomacy."
+    "explanation": "Joining military alliances like NATO goes against India's non-alignment and autonomy."
   },
   {
     "id": "c12-pol-5-mcq-17",
@@ -210,7 +210,7 @@ export const c12Pol5Mcqs = [
       "D):   A is false, but R is true"
     ],
     "correctAnswer": "A",
-    "explanation": "Both statements are correct. Traditional military weapons (tanks, missiles) are completely useless against biological viruses, which require international health cooperation and epidemiological surveillance."
+    "explanation": "Both true; diseases cross borders, so armies cannot stop them, only global cooperation."
   },
   {
     "id": "c12-pol-5-mcq-18",
@@ -222,7 +222,7 @@ export const c12Pol5Mcqs = [
       "D):   Neither 1 nor 2"
     ],
     "correctAnswer": "B",
-    "explanation": "Both statements are correct and summarize the fundamental divergence between traditional state-centric security and non-traditional human-centric security."
+    "explanation": "Both are correct: traditional security protects the state, non-traditional the people."
   },
   {
     "id": "c12-pol-5-mcq-19",
@@ -234,7 +234,7 @@ export const c12Pol5Mcqs = [
       "D):   Ottawa Landmine Treaty"
     ],
     "correctAnswer": "C",
-    "explanation": "The 1972 ABM Treaty barred the US and USSR from deploying nationwide defensive missile systems, preserving the concept of Mutual Assured Destruction (MAD)."
+    "explanation": "The 1972 ABM Treaty limited US and Soviet defensive missile systems."
   },
   {
     "id": "c12-pol-5-mcq-20",
@@ -246,6 +246,6 @@ export const c12Pol5Mcqs = [
       "D):   Because sudden influxes can overwhelm local economies, public utilities, and trigger social friction with native populations"
     ],
     "correctAnswer": "D",
-    "explanation": "Sudden large-scale migration places severe pressure on local water, healthcare, housing, and food supplies, often causing socio-economic friction with local host communities."
+    "explanation": "Sudden inflows strain local jobs, housing and services and cause friction with locals."
   }
 ];

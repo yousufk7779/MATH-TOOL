@@ -134,7 +134,7 @@ export const c12Math4: ChapterContent = {
         "D):   3k |A|"
       ],
       "correctAnswer": "C",
-      "explanation": "For an n × n matrix, factoring scalar k from all n rows yields |kA| = kⁿ|A|. Here n = 3, so |kA| = k³|A|."
+      "explanation": "k comes out of each of the 3 rows, so |kA| = k³|A|."
     },
     {
       "id": "c12-math-4-mcq-3",
@@ -146,7 +146,7 @@ export const c12Math4: ChapterContent = {
         "D):   A determinant is defined for any m × n matrix"
       ],
       "correctAnswer": "C",
-      "explanation": "A determinant is a unique scalar number (real or complex) uniquely associated with a square matrix."
+      "explanation": "A determinant is a number associated with a square matrix."
     },
     {
       "id": "c12-math-4-mcq-4",
@@ -170,7 +170,7 @@ export const c12Math4: ChapterContent = {
         "D):   Dependent on the elements"
       ],
       "correctAnswer": "C",
-      "explanation": "For skew-symmetric A of order n: |A| = |A'| = |−A| = (−1)ⁿ|A|. For odd n, |A| = −|A| ⇒ 2|A| = 0 ⇒ |A| = 0."
+      "explanation": "|A| = |A′| = |−A| = (−1)ⁿ|A|; for odd n this gives |A| = 0."
     },
     {
       "id": "c12-math-4-mcq-6",
@@ -182,7 +182,7 @@ export const c12Math4: ChapterContent = {
         "D):   12, 2"
       ],
       "correctAnswer": "A",
-      "explanation": "(1/2)[2(4 − 4) + 6(5 − k) + 1(20 − 4k)] = ±35 ⇒ 50 − 10k = ±70 ⇒ 5 − k = ±7 ⇒ k = −2 or k = 12."
+      "explanation": "(1/2)|50 − 10k| = 35 gives 5 − k = ±7, so k = −2 or k = 12."
     },
     {
       "id": "c12-math-4-mcq-7",
@@ -194,7 +194,7 @@ export const c12Math4: ChapterContent = {
         "D):   2"
       ],
       "correctAnswer": "C",
-      "explanation": "By the identical row/column property, interchanging identical rows gives Δ = −Δ ⇒ 2Δ = 0 ⇒ Δ = 0."
+      "explanation": "Swapping the two equal rows gives Δ = −Δ, so Δ = 0."
     },
     {
       "id": "c12-math-4-mcq-8",
@@ -218,7 +218,7 @@ export const c12Math4: ChapterContent = {
         "D):   1"
       ],
       "correctAnswer": "C",
-      "explanation": "Three points are collinear when the area of the triangle formed by them is zero, which means the determinant is 0."
+      "explanation": "Collinear points form a triangle of zero area, so the determinant is 0."
     },
     {
       "id": "c12-math-4-mcq-10",
@@ -242,7 +242,7 @@ export const c12Math4: ChapterContent = {
         "D):   3|A|"
       ],
       "correctAnswer": "B",
-      "explanation": "Since A(adj A) = |A|I, taking determinants gives |A||adj A| = |A|ⁿ ⇒ |adj A| = |A|ⁿ⁻¹. For n = 3, |adj A| = |A|²."
+      "explanation": "|adj A| = |A|ⁿ⁻¹, and with n = 3 this is |A|²."
     },
     {
       "id": "c12-math-4-mcq-12",
@@ -266,7 +266,7 @@ export const c12Math4: ChapterContent = {
         "D):   |A|²"
       ],
       "correctAnswer": "C",
-      "explanation": "The sum of the products of the elements of one row with the cofactors of another row is always 0."
+      "explanation": "Elements of one row times the cofactors of another row always sum to 0."
     },
     {
       "id": "c12-math-4-mcq-14",
@@ -278,7 +278,7 @@ export const c12Math4: ChapterContent = {
         "D):   (adj A)B ≠ O"
       ],
       "correctAnswer": "B",
-      "explanation": "When |A| ≠ 0, A is non-singular and A⁻¹ exists uniquely. Thus X = A⁻¹B is the unique consistent solution."
+      "explanation": "If |A| ≠ 0, A⁻¹ exists and X = A⁻¹B is the only solution."
     },
     {
       "id": "c12-math-4-mcq-15",
@@ -338,7 +338,7 @@ export const c12Math4: ChapterContent = {
         "D):   [2, 4]"
       ],
       "correctAnswer": "D",
-      "explanation": "Expanding yields det(A) = 2 + 2 sin² θ. Since 0 ≤ sin² θ ≤ 1, 2 ≤ 2 + 2 sin² θ ≤ 4 ⇒ det(A) ∈ [2, 4]."
+      "explanation": "det A = 2 + 2 sin² θ, and 0 ≤ sin² θ ≤ 1, so det A ∈ [2, 4]."
     },
     {
       "id": "c12-math-4-mcq-20",
@@ -350,7 +350,7 @@ export const c12Math4: ChapterContent = {
         "D):   2x"
       ],
       "correctAnswer": "A",
-      "explanation": "Applying R₁ → R₁ + R₃ − 2R₂ yields row 1 = [0, 0, 2(a + c − 2b)]. Since a, b, c are in A.P., 2b = a + c ⇒ row 1 = [0, 0, 0] ⇒ Δ = 0."
+      "explanation": "R₁ → R₁ + R₃ − 2R₂ gives [0, 0, 2(a + c − 2b)] = [0, 0, 0], so Δ = 0."
     },
     {
       "id": "c12-math-4-mcq-21",
@@ -362,7 +362,7 @@ export const c12Math4: ChapterContent = {
         "D):   diag(1/x², 1/y², 1/z²)"
       ],
       "correctAnswer": "A",
-      "explanation": "The inverse of a non-zero diagonal matrix is the diagonal matrix formed by the reciprocals of its diagonal elements."
+      "explanation": "The inverse of a diagonal matrix has the reciprocals on its diagonal."
     },
     {
       "id": "c12-math-4-mcq-22",
@@ -374,7 +374,7 @@ export const c12Math4: ChapterContent = {
         "D):   0"
       ],
       "correctAnswer": "B",
-      "explanation": "This is the classic Vandermonde determinant of order 3, whose factored form is (a − b)(b − c)(c − a)."
+      "explanation": "This Vandermonde determinant factors as (a − b)(b − c)(c − a)."
     },
     {
       "id": "c12-math-4-mcq-23",
@@ -386,7 +386,7 @@ export const c12Math4: ChapterContent = {
         "D):   8192"
       ],
       "correctAnswer": "D",
-      "explanation": "|2A| = 2³|A| = 8 × 4 = 32. |adj(2A)| = |2A|² = 32² = 1024. Then |2 adj(2A)| = 2³ × 1024 = 8 × 1024 = 8192."
+      "explanation": "|2A| = 8 × 4 = 32, |adj 2A| = 32² = 1024, so |2 adj 2A| = 8 × 1024 = 8192."
     },
     {
       "id": "c12-math-4-mcq-24",

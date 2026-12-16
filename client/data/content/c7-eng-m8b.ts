@@ -135,6 +135,126 @@ export const c7EngM8b: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>It is an idiom for a false friend.</div>"
+    },
+    {
+      "id": "c7-eng-m8b-mcq-11",
+      "question": "<div style='text-align: justify;'>How many lines are there in ‘Garden Snake’?</div>",
+      "options": [
+        "A):   four",
+        "B):   six",
+        "C):   eight",
+        "D):   ten"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Garden Snake’ is a poem of eight lines.</div>"
+    },
+    {
+      "id": "c7-eng-m8b-mcq-12",
+      "question": "<div style='text-align: justify;'>What will the child do now when the snake passes?</div>",
+      "options": [
+        "A):   Run away",
+        "B):   Shout for help",
+        "C):   Kill it",
+        "D):   Stand aside and watch it pass"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The child is not afraid now and will watch it pass.</div>"
+    },
+    {
+      "id": "c7-eng-m8b-mcq-13",
+      "question": "<div style='text-align: justify;'>What does ‘wiggles’ mean?</div>",
+      "options": [
+        "A):   moves from side to side",
+        "B):   jumps high",
+        "C):   sleeps quietly",
+        "D):   bites hard"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘Wiggles’ means moves from side to side.</div>"
+    },
+    {
+      "id": "c7-eng-m8b-mcq-14",
+      "question": "<div style='text-align: justify;'>What does ‘harmless’ mean?</div>",
+      "options": [
+        "A):   very big",
+        "B):   not able to cause harm",
+        "C):   full of poison",
+        "D):   very fast"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Harmless’ means not able to cause harm.</div>"
+    },
+    {
+      "id": "c7-eng-m8b-mcq-15",
+      "question": "<div style='text-align: justify;'>Which word in the poem rhymes with ‘good’?</div>",
+      "options": [
+        "A):   grass",
+        "B):   snake",
+        "C):   food",
+        "D):   say"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Good’ and ‘food’ end with the same sound.</div>"
+    },
+    {
+      "id": "c7-eng-m8b-mcq-16",
+      "question": "<div style='text-align: justify;'>‘The road snakes its way through the mountains’ means the road</div>",
+      "options": [
+        "A):   is full of snakes",
+        "B):   is very straight",
+        "C):   is closed to traffic",
+        "D):   follows a twisting, winding course"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Here ‘snakes’ means follows a twisting, winding course.</div>"
+    },
+    {
+      "id": "c7-eng-m8b-mcq-17",
+      "question": "<div style='text-align: justify;'>What are ‘insects’?</div>",
+      "options": [
+        "A):   small creatures with six legs",
+        "B):   large animals",
+        "C):   kinds of snakes",
+        "D):   garden plants"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Insects are small creatures with six legs.</div>"
+    },
+    {
+      "id": "c7-eng-m8b-mcq-18",
+      "question": "<div style='text-align: justify;'>What is a mongoose?</div>",
+      "options": [
+        "A):   a kind of snake",
+        "B):   a small animal that kills snakes",
+        "C):   a garden bird",
+        "D):   a large insect"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A mongoose is a small animal that kills snakes.</div>"
+    },
+    {
+      "id": "c7-eng-m8b-mcq-19",
+      "question": "<div style='text-align: justify;'>What does the poem teach us about fear?</div>",
+      "options": [
+        "A):   Fear is always good",
+        "B):   We should fear all animals",
+        "C):   Fear often comes from not knowing the truth",
+        "D):   Snakes are never dangerous"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>When we learn the facts, the fear goes away.</div>"
+    },
+    {
+      "id": "c7-eng-m8b-mcq-20",
+      "question": "<div style='text-align: justify;'>Where does the garden snake wiggle?</div>",
+      "options": [
+        "A):   In the water",
+        "B):   On a tree",
+        "C):   In the house",
+        "D):   In the grass"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The snake wiggles in the grass.</div>"
     }
   ],
   "summary": [],

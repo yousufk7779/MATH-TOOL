@@ -18,7 +18,7 @@ export const c12Pol11Mcqs = [
       "D):   Article 44"
     ],
     "correctAnswer": "A",
-    "explanation": "Article 51 in Part IV (Directive Principles of State Policy) enjoins the State to promote international peace, honorable relations, and treaty obligations."
+    "explanation": "Article 51 (a Directive Principle) asks the State to promote international peace."
   },
   {
     "id": "c12-pol-11-mcq-2",
@@ -30,7 +30,7 @@ export const c12Pol11Mcqs = [
       "D):   2 July 1972"
     ],
     "correctAnswer": "B",
-    "explanation": "The Panchsheel Agreement was signed on 29 April 1954 between Prime Minister Jawaharlal Nehru and Chinese Premier Zhou Enlai."
+    "explanation": "The Panchsheel Agreement between India and China was signed on 29 April 1954."
   },
   {
     "id": "c12-pol-11-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol11Mcqs = [
       "D):   Dr. M.S. Swaminathan"
     ],
     "correctAnswer": "C",
-    "explanation": "Dr. Homi J. Bhabha was the pioneering visionary and physicist who founded and guided India's atomic energy programme starting in the late 1940s."
+    "explanation": "Dr. Homi J. Bhabha founded and led India's nuclear energy programme from the 1940s."
   },
   {
     "id": "c12-pol-11-mcq-4",
@@ -54,7 +54,7 @@ export const c12Pol11Mcqs = [
       "D):   Indus Waters Treaty"
     ],
     "correctAnswer": "D",
-    "explanation": "The Indus Waters Treaty was signed in September 1960 between Nehru and Ayub Khan with the mediation of the World Bank."
+    "explanation": "Nehru and Ayub Khan signed the Indus Waters Treaty in 1960 with World Bank help."
   },
   {
     "id": "c12-pol-11-mcq-5",
@@ -66,7 +66,7 @@ export const c12Pol11Mcqs = [
       "D):   Y.B. Chavan"
     ],
     "correctAnswer": "A",
-    "explanation": "V.K. Krishna Menon was the Defense Minister during the 1962 war and resigned following severe criticism of military unreadiness."
+    "explanation": "Defence Minister V.K. Krishna Menon resigned after the 1962 war with China."
   },
   {
     "id": "c12-pol-11-mcq-6",
@@ -78,7 +78,7 @@ export const c12Pol11Mcqs = [
       "D):   Karachi"
     ],
     "correctAnswer": "B",
-    "explanation": "The Tashkent Declaration was signed in Tashkent (then Uzbek SSR, Soviet Union) on 10 January 1966 mediated by Soviet Premier Alexei Kosygin."
+    "explanation": "Shastri and Ayub Khan signed the Tashkent Declaration in January 1966."
   },
   {
     "id": "c12-pol-11-mcq-7",
@@ -90,7 +90,7 @@ export const c12Pol11Mcqs = [
       "D):   Operation Gibraltar"
     ],
     "correctAnswer": "C",
-    "explanation": "The May 1974 test under Indira Gandhi was officially designated as a Peaceful Nuclear Explosion code-named 'Smiling Buddha'."
+    "explanation": "India's first nuclear test at Pokhran in May 1974 was code-named 'Smiling Buddha'."
   },
   {
     "id": "c12-pol-11-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol11Mcqs = [
       "D):   Zulfikar Ali Bhutto"
     ],
     "correctAnswer": "D",
-    "explanation": "The Shimla Agreement was signed on 2 July 1972 between Prime Minister Indira Gandhi and President Zulfikar Ali Bhutto of Pakistan."
+    "explanation": "Indira Gandhi and Zulfikar Ali Bhutto signed the Shimla Agreement on 2 July 1972."
   },
   {
     "id": "c12-pol-11-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol11Mcqs = [
       "D):   The United Nations General Assembly rejected the treaty overwhelmingly"
     ],
     "correctAnswer": "A",
-    "explanation": "India rejected the NPT as discriminatory because it banned non-nuclear nations from acquiring nuclear technology while legalizing the arsenals of five pre-1967 nuclear states."
+    "explanation": "India saw the NPT as discriminatory, as it let only five powers keep nuclear weapons."
   },
   {
     "id": "c12-pol-11-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol11Mcqs = [
       "D):   Mutual non-interference in each other's internal affairs"
     ],
     "correctAnswer": "B",
-    "explanation": "Panchsheel was a non-military, peaceful coexistence treaty and never contained any collective military defense or mutual security pact clauses."
+    "explanation": "Panchsheel was about peaceful coexistence; it had no military defence clause."
   },
   {
     "id": "c12-pol-11-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol11Mcqs = [
       "D):   The nationalization of commercial banks in 1969"
     ],
     "correctAnswer": "C",
-    "explanation": "The CPI split in 1964 into the pro-Soviet CPI and the radical faction CPI(M) due to deep ideological divides regarding the 1962 China War and the global Sino-Soviet ideological split."
+    "explanation": "The CPI split in 1964 over the 1962 China war and the Soviet–China rift."
   },
   {
     "id": "c12-pol-11-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol11Mcqs = [
       "D):   The secret visit of Henry Kissinger to China facilitating a US-China-Pakistan diplomatic alignment"
     ],
     "correctAnswer": "D",
-    "explanation": "Kissinger's secret mission to Beijing through Pakistan signaled an emerging US-China-Pakistan axis against India during the East Pakistan crisis, prompting India to sign the treaty with the USSR."
+    "explanation": "Kissinger's secret China trip via Pakistan signalled a US–China–Pakistan tilt in 1971."
   },
   {
     "id": "c12-pol-11-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol11Mcqs = [
       "D):   Durand Line"
     ],
     "correctAnswer": "A",
-    "explanation": "The Shimla Agreement redesignated the Jammu & Kashmir ceasefire line as the 'Line of Control' (LoC), which both nations committed not to violate."
+    "explanation": "The Shimla Agreement renamed the ceasefire line in J&K the Line of Control (LoC)."
   },
   {
     "id": "c12-pol-11-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol11Mcqs = [
       "D):   India will use nuclear weapons only with prior authorization from the UN Security Council"
     ],
     "correctAnswer": "B",
-    "explanation": "No First Use means India will not be the first to use nuclear weapons; they are reserved for retaliation against a nuclear attack (with the option kept open against a major biological or chemical attack)."
+    "explanation": "No First Use means India will use nuclear weapons only in retaliation, never first."
   },
   {
     "id": "c12-pol-11-mcq-15",
@@ -186,7 +186,7 @@ export const c12Pol11Mcqs = [
       "D):   Jayaprakash Narayan"
     ],
     "correctAnswer": "C",
-    "explanation": "Sardar Vallabhbhai Patel wrote a prescient letter to Nehru on 7 November 1950 warning that communist China was an expansionist power threatening India's northern borders."
+    "explanation": "Patel's letter of 7 November 1950 warned Nehru that China was a threat to India."
   },
   {
     "id": "c12-pol-11-mcq-16",
@@ -198,7 +198,7 @@ export const c12Pol11Mcqs = [
       "D):   Both (A) and (R) are true, and (R) is the correct explanation of (A)"
     ],
     "correctAnswer": "D",
-    "explanation": "Non-Alignment was not passive neutrality or isolationism; India actively took dynamic diplomatic positions, such as in the Korean and Suez crises, to broker international peace."
+    "explanation": "Both true; non-alignment was active, as India mediated in Cold War crises like Korea."
   },
   {
     "id": "c12-pol-11-mcq-17",
@@ -210,7 +210,7 @@ export const c12Pol11Mcqs = [
       "D):   The dismissal of the Communist ministry in Kerala in 1959"
     ],
     "correctAnswer": "A",
-    "explanation": "The military debacle in the 1962 war with China shattered national confidence and prompted Acharya J.B. Kripalani to move the first No-Confidence Motion in August 1963."
+    "explanation": "The 1962 defeat by China led to the first No-Confidence Motion in August 1963."
   },
   {
     "id": "c12-pol-11-mcq-18",
@@ -222,7 +222,7 @@ export const c12Pol11Mcqs = [
       "D):   (A) is false, but (R) is true"
     ],
     "correctAnswer": "B",
-    "explanation": "India rejected the CTBT because it froze the technological advantages of existing nuclear weapon states without compelling them to disarm on a time-bound schedule."
+    "explanation": "Both true; India rejected the CTBT as it set no time-bound plan for disarmament."
   },
   {
     "id": "c12-pol-11-mcq-19",
@@ -234,7 +234,7 @@ export const c12Pol11Mcqs = [
       "D):   1-(iv), 2-(iii), 3-(ii), 4-(i)"
     ],
     "correctAnswer": "C",
-    "explanation": "Bandung Conference was in 1955; Tashkent Declaration in 1966; Shimla Agreement in 1972; Pokhran-II Tests in 1998."
+    "explanation": "Bandung 1955, Tashkent 1966, Shimla 1972 and Pokhran-II 1998."
   },
   {
     "id": "c12-pol-11-mcq-20",
@@ -246,6 +246,6 @@ export const c12Pol11Mcqs = [
       "D):   4 — 3 — 1 — 2"
     ],
     "correctAnswer": "D",
-    "explanation": "Panchsheel (1954) → Sino-Indian War (1962) → Bangladesh Liberation (1971) → Pokhran-I (1974)."
+    "explanation": "Panchsheel 1954 → China war 1962 → Bangladesh 1971 → Pokhran-I 1974."
   }
 ];

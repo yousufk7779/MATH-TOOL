@@ -61,7 +61,7 @@ export const c7Math8: ChapterContent = {
         "D):   All of these"
       ],
       "correctAnswer": "D",
-      "explanation": "Every integer, negative fraction, and zero can be written in p/q form (q ≠ 0), so all are rational numbers."
+      "explanation": "Integers, negative fractions and zero can all be written as p/q (q ≠ 0)."
     },
     {
       "id": "c7g8-mcq-2",
@@ -170,6 +170,126 @@ export const c7Math8: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "A positive rational number is always greater than a negative rational number."
+    },
+    {
+      "id": "c7g8-mcq-11",
+      "question": "What is the numerator of the rational number −3/8?",
+      "options": [
+        "A):   −3",
+        "B):   8",
+        "C):   3",
+        "D):   −8"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In p/q the top number p is the numerator, so it is −3."
+    },
+    {
+      "id": "c7g8-mcq-12",
+      "question": "Which of the following is a positive rational number?",
+      "options": [
+        "A):   −2/5",
+        "B):   3/−7",
+        "C):   −1/6",
+        "D):   −4/−9"
+      ],
+      "correctAnswer": "D",
+      "explanation": "−4/−9 = 4/9, as numerator and denominator have the same sign."
+    },
+    {
+      "id": "c7g8-mcq-13",
+      "question": "Which rational number is equivalent to 2/3?",
+      "options": [
+        "A):   4/6",
+        "B):   3/2",
+        "C):   2/6",
+        "D):   4/9"
+      ],
+      "correctAnswer": "A",
+      "explanation": "2/3 = (2 × 2)/(3 × 2) = 4/6."
+    },
+    {
+      "id": "c7g8-mcq-14",
+      "question": "What is the standard form of 4/−16?",
+      "options": [
+        "A):   1/4",
+        "B):   −4/16",
+        "C):   1/−4",
+        "D):   −1/4"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Make the denominator positive and divide both by HCF 4: −1/4."
+    },
+    {
+      "id": "c7g8-mcq-15",
+      "question": "Find the sum: (−3/7) + (5/7)",
+      "options": [
+        "A):   2/7",
+        "B):   8/7",
+        "C):   −2/7",
+        "D):   2/14"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Same denominator: (−3 + 5)/7 = 2/7."
+    },
+    {
+      "id": "c7g8-mcq-16",
+      "question": "Find the value of 1/3 − 5/6.",
+      "options": [
+        "A):   −1/6",
+        "B):   −1/2",
+        "C):   1/2",
+        "D):   −4/3"
+      ],
+      "correctAnswer": "B",
+      "explanation": "1/3 = 2/6, so 2/6 − 5/6 = −3/6 = −1/2."
+    },
+    {
+      "id": "c7g8-mcq-17",
+      "question": "Find the product: (−3/4) × (−2/5)",
+      "options": [
+        "A):   −3/10",
+        "B):   6/9",
+        "C):   3/10",
+        "D):   −5/9"
+      ],
+      "correctAnswer": "C",
+      "explanation": "(−3) × (−2)/(4 × 5) = 6/20 = 3/10."
+    },
+    {
+      "id": "c7g8-mcq-18",
+      "question": "Find the value of (−2/5) ÷ (4/15).",
+      "options": [
+        "A):   −8/75",
+        "B):   3/2",
+        "C):   −2/3",
+        "D):   −3/2"
+      ],
+      "correctAnswer": "D",
+      "explanation": "(−2/5) × (15/4) = −30/20 = −3/2."
+    },
+    {
+      "id": "c7g8-mcq-19",
+      "question": "Which rational number lies between −1 and 0?",
+      "options": [
+        "A):   −1/2",
+        "B):   1/2",
+        "C):   −3/2",
+        "D):   2"
+      ],
+      "correctAnswer": "A",
+      "explanation": "−1/2 is greater than −1 and less than 0."
+    },
+    {
+      "id": "c7g8-mcq-20",
+      "question": "How many rational numbers lie between any two given rational numbers?",
+      "options": [
+        "A):   None",
+        "B):   Only one",
+        "C):   Exactly ten",
+        "D):   Infinitely many"
+      ],
+      "correctAnswer": "D",
+      "explanation": "We can always find more rational numbers between any two of them."
     }
   ],
   "summary": []

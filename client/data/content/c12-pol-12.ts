@@ -18,7 +18,7 @@ export const c12Pol12Mcqs = [
       "D):   K. Kamaraj"
     ],
     "correctAnswer": "A",
-    "explanation": "Lal Bahadur Shastri was unanimously chosen as the second Prime Minister of India in June 1964 following Nehru's demise."
+    "explanation": "Lal Bahadur Shastri became the second Prime Minister in June 1964 after Nehru's death."
   },
   {
     "id": "c12-pol-12-mcq-2",
@@ -30,7 +30,7 @@ export const c12Pol12Mcqs = [
       "D):   Indira Hatao"
     ],
     "correctAnswer": "B",
-    "explanation": "'Jai Jawan, Jai Kisan' was coined by Shastri to inspire soldiers defending borders and farmers working to overcome food shortages."
+    "explanation": "Shastri's 'Jai Jawan, Jai Kisan' honoured soldiers and farmers in 1965."
   },
   {
     "id": "c12-pol-12-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol12Mcqs = [
       "D):   Acharya J.B. Kripalani"
     ],
     "correctAnswer": "C",
-    "explanation": "Socialist leader Dr. Ram Manohar Lohia propounded 'Non-Congressism', arguing that all opposition parties must unite to defeat Congress."
+    "explanation": "Ram Manohar Lohia gave 'Non-Congressism', asking the opposition to unite against Congress."
   },
   {
     "id": "c12-pol-12-mcq-4",
@@ -54,7 +54,7 @@ export const c12Pol12Mcqs = [
       "D):   Haryana"
     ],
     "correctAnswer": "D",
-    "explanation": "It originated in Haryana when MLA Gaya Lal changed parties thrice in a single fortnight, epitomizing political defection."
+    "explanation": "The phrase began in Haryana when MLA Gaya Lal changed parties three times in a fortnight."
   },
   {
     "id": "c12-pol-12-mcq-5",
@@ -66,7 +66,7 @@ export const c12Pol12Mcqs = [
       "D):   Communist Party of India"
     ],
     "correctAnswer": "A",
-    "explanation": "The DMK, led by C.N. Annadurai, swept Madras State with a full majority on an anti-Hindi platform, becoming the first non-Congress party to do so."
+    "explanation": "The DMK under C.N. Annadurai won a clear majority in Madras in 1967."
   },
   {
     "id": "c12-pol-12-mcq-6",
@@ -78,7 +78,7 @@ export const c12Pol12Mcqs = [
       "D):   Fakhruddin Ali Ahmed"
     ],
     "correctAnswer": "B",
-    "explanation": "Indira Gandhi encouraged Vice-President V.V. Giri to contest as an independent against the official Syndicate candidate N. Sanjeeva Reddy."
+    "explanation": "Indira Gandhi backed V.V. Giri against the official candidate N. Sanjeeva Reddy."
   },
   {
     "id": "c12-pol-12-mcq-7",
@@ -90,7 +90,7 @@ export const c12Pol12Mcqs = [
       "D):   42nd Amendment Act"
     ],
     "correctAnswer": "C",
-    "explanation": "The 26th Constitutional Amendment Act passed in 1971 permanently terminated the Privy Purses and princely privileges."
+    "explanation": "The 26th Amendment Act (1971) abolished the privy purses of former rulers."
   },
   {
     "id": "c12-pol-12-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol12Mcqs = [
       "D):   14 Banks"
     ],
     "correctAnswer": "D",
-    "explanation": "Prime Minister Indira Gandhi promulgated an executive ordinance nationalizing 14 major private commercial banks on 19 July 1969."
+    "explanation": "The Indira Gandhi government nationalised 14 major private banks in July 1969."
   },
   {
     "id": "c12-pol-12-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol12Mcqs = [
       "D):   General elections were cancelled across northern India"
     ],
     "correctAnswer": "A",
-    "explanation": "It was called a political earthquake because the invincible dominance of Congress was broken: it lost nine states and survived with a narrow 23-seat margin in the Lok Sabha."
+    "explanation": "In 1967 the Congress lost nine states and had a very narrow Lok Sabha majority."
   },
   {
     "id": "c12-pol-12-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol12Mcqs = [
       "D):   An agreement to establish Hindi as the sole national language"
     ],
     "correctAnswer": "B",
-    "explanation": "SVD coalitions combined mutually opposing parties (like Jana Sangh and CPI) whose sole unifying agenda was opportunistic anti-Congressism."
+    "explanation": "SVD governments joined opposing parties whose only common aim was to keep Congress out."
   },
   {
     "id": "c12-pol-12-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol12Mcqs = [
       "D):   To vote unanimously for Morarji Desai"
     ],
     "correctAnswer": "C",
-    "explanation": "Indira Gandhi appealed to legislators to vote according to their inner conscience, leading to V.V. Giri's victory over Sanjeeva Reddy."
+    "explanation": "Indira Gandhi asked members to cast a 'conscience vote', which helped V.V. Giri win."
   },
   {
     "id": "c12-pol-12-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol12Mcqs = [
       "D):   Communist Party of India (CPI) and DMK"
     ],
     "correctAnswer": "D",
-    "explanation": "Indira Gandhi's minority government survived the 1969 split with the outside parliamentary support of the CPI and the regional DMK."
+    "explanation": "The CPI and DMK gave outside support to Indira Gandhi's minority government after 1969."
   },
   {
     "id": "c12-pol-12-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol12Mcqs = [
       "D):   Samvidhan Bachao"
     ],
     "correctAnswer": "A",
-    "explanation": "The Grand Alliance campaigned on the single negative slogan 'Indira Hatao' (Remove Indira), having no coherent programmatic alternative."
+    "explanation": "The Grand Alliance campaigned on the negative slogan 'Indira Hatao'."
   },
   {
     "id": "c12-pol-12-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol12Mcqs = [
       "D):   By merging Congress (R) with the Swatantra Party"
     ],
     "correctAnswer": "B",
-    "explanation": "Garibi Hatao presented a positive, forward-looking socialist agenda that mobilized underprivileged social strata across traditional caste divides."
+    "explanation": "'Garibi Hatao' gave a positive plan that won over the poor, Dalits, Adivasis and women."
   },
   {
     "id": "c12-pol-12-mcq-15",
@@ -186,7 +186,7 @@ export const c12Pol12Mcqs = [
       "D):   Ceilings on urban property and income"
     ],
     "correctAnswer": "C",
-    "explanation": "The Ten-Point Programme was socialist and state-oriented; privatization of core sectors like railways and mining was never part of it."
+    "explanation": "The Ten-Point Programme was socialist; it never proposed privatising railways or mines."
   },
   {
     "id": "c12-pol-12-mcq-16",
@@ -198,7 +198,7 @@ export const c12Pol12Mcqs = [
       "D):   (A) is true, but (R) is false"
     ],
     "correctAnswer": "D",
-    "explanation": "(A) is true because the restored Congress was intensely centralized around Indira's personal charisma. (R) is false because it had lost its umbrella consensus nature and internal democratic factional accommodation."
+    "explanation": "A is true as the new Congress centred on Indira; R is false, it lost its umbrella form."
   },
   {
     "id": "c12-pol-12-mcq-17",
@@ -210,7 +210,7 @@ export const c12Pol12Mcqs = [
       "D):   (A) is false, but (R) is true"
     ],
     "correctAnswer": "A",
-    "explanation": "The Syndicate backed Indira Gandhi specifically because they believed she would be a pliable figurehead dependent on their counsel and organizational machinery."
+    "explanation": "Both true; the Syndicate chose Indira thinking she would depend on them."
   },
   {
     "id": "c12-pol-12-mcq-18",
@@ -222,7 +222,7 @@ export const c12Pol12Mcqs = [
       "D):   Chief Ministers who established the DMK in Tamil Nadu"
     ],
     "correctAnswer": "B",
-    "explanation": "Kamaraj (Madras), S.K. Patil (Bombay), Sanjeeva Reddy (Andhra), and Atulya Ghosh (West Bengal) were the primary regional bosses known as the Syndicate."
+    "explanation": "Kamaraj, S.K. Patil, Sanjeeva Reddy and Atulya Ghosh formed the Congress 'Syndicate'."
   },
   {
     "id": "c12-pol-12-mcq-19",
@@ -234,7 +234,7 @@ export const c12Pol12Mcqs = [
       "D):   1-(iv), 2-(i), 3-(iii), 4-(ii)"
     ],
     "correctAnswer": "C",
-    "explanation": "Non-Congressism was by Lohia; Aaya Ram Gaya Ram by Gaya Lal; Conscience vote candidate was V.V. Giri; Garibi Hatao by Indira Gandhi."
+    "explanation": "Lohia–Non-Congressism, Gaya Lal–Aaya Ram, Giri–conscience vote, Indira–Garibi Hatao."
   },
   {
     "id": "c12-pol-12-mcq-20",
@@ -246,6 +246,6 @@ export const c12Pol12Mcqs = [
       "D):   4 — 3 — 1 — 2"
     ],
     "correctAnswer": "D",
-    "explanation": "Shastri's death (Jan 1966) → 4th General Elections (Feb 1967) → Congress Split (Nov 1969) → 5th Lok Sabha Landslide (March 1971)."
+    "explanation": "Shastri's death 1966 → 1967 polls → Congress split 1969 → 1971 landslide."
   }
 ];

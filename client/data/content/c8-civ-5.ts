@@ -28,7 +28,7 @@ export const c8Civ5: ChapterContent = {
         "D):   Chennai"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Supreme Court of India was established on 26 January 1950 and is located on Tilak Marg in New Delhi.</div>"
+      "explanation": "<div style='text-align: justify;'>The Supreme Court of India is located in New Delhi.</div>"
     },
     {
       "id": "c8-civ-5-mcq-2",
@@ -40,7 +40,7 @@ export const c8Civ5: ChapterContent = {
         "D):   Solicitor General"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>The Chief Justice of India (CJI) heads the Supreme Court along with other designated judges.</div>"
+      "explanation": "<div style='text-align: justify;'>The Chief Justice of India heads the Supreme Court.</div>"
     },
     {
       "id": "c8-civ-5-mcq-3",
@@ -52,7 +52,7 @@ export const c8Civ5: ChapterContent = {
         "D):   Special Ordinance"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>Public Interest Litigation (PIL) allows any citizen or NGO to file a case directly in the High Court or Supreme Court on behalf of oppressed groups.</div>"
+      "explanation": "<div style='text-align: justify;'>Through PIL, any person or group can go to court on behalf of the poor.</div>"
     },
     {
       "id": "c8-civ-5-mcq-4",
@@ -64,7 +64,7 @@ export const c8Civ5: ChapterContent = {
         "D):   Appellate System"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>The appellate system allows higher courts (High Courts and Supreme Court) to review judgments passed by lower subordinate courts.</div>"
+      "explanation": "<div style='text-align: justify;'>Under the appellate system, a person can appeal to a higher court.</div>"
     },
     {
       "id": "c8-civ-5-mcq-5",
@@ -76,7 +76,7 @@ export const c8Civ5: ChapterContent = {
         "D):   Right to Free Travel Abroad"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>The Supreme Court ruled that no person can live without the means of living (livelihood), making it an inseparable part of Article 21.</div>"
+      "explanation": "<div style='text-align: justify;'>The court said no one can live without a livelihood, so it is part of Article 21.</div>"
     },
     {
       "id": "c8-civ-5-mcq-6",
@@ -88,7 +88,7 @@ export const c8Civ5: ChapterContent = {
         "D):   Lucknow, Hyderabad, and Bangalore"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>High Courts were first established in the three Presidency cities of Calcutta, Bombay, and Madras in 1862.</div>"
+      "explanation": "<div style='text-align: justify;'>The first High Courts were set up in 1862 in Calcutta, Bombay and Madras.</div>"
     },
     {
       "id": "c8-civ-5-mcq-7",
@@ -100,7 +100,7 @@ export const c8Civ5: ChapterContent = {
         "D):   Federal Intelligence Record"
       ],
       "correctAnswer": "C",
-      "explanation": "<div style='text-align: justify;'>An FIR (First Information Report) is the initial written document prepared by police upon receiving information about a cognizable offence.</div>"
+      "explanation": "<div style='text-align: justify;'>FIR stands for First Information Report, written by the police about a crime.</div>"
     },
     {
       "id": "c8-civ-5-mcq-8",
@@ -112,7 +112,7 @@ export const c8Civ5: ChapterContent = {
         "D):   The legislature and executive cannot interfere in judicial decisions, and judges cannot be easily removed"
       ],
       "correctAnswer": "D",
-      "explanation": "<div style='text-align: justify;'>Judicial independence shields judges from political pressure, ensuring fair and fearless administration of justice.</div>"
+      "explanation": "<div style='text-align: justify;'>An independent judiciary works without pressure from the legislature or executive.</div>"
     },
     {
       "id": "c8-civ-5-mcq-9",
@@ -124,7 +124,7 @@ export const c8Civ5: ChapterContent = {
         "D):   Bihar and Jharkhand"
       ],
       "correctAnswer": "A",
-      "explanation": "<div style='text-align: justify;'>Punjab and Haryana share a common High Court situated in the union territory of Chandigarh.</div>"
+      "explanation": "<div style='text-align: justify;'>Punjab and Haryana share one High Court at Chandigarh.</div>"
     },
     {
       "id": "c8-civ-5-mcq-10",
@@ -136,7 +136,127 @@ export const c8Civ5: ChapterContent = {
         "D):   Maritime Law"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Civil law deals with any harm or injury to the private rights of individuals, distinct from crimes like theft or murder.</div>"
+      "explanation": "<div style='text-align: justify;'>Civil law deals with harm to the rights of individuals, like property disputes.</div>"
+    },
+    {
+      "id": "c8-civ-5-mcq-11",
+      "question": "<div style='text-align: justify;'>Which court is at the top of the pyramid of courts in India?</div>",
+      "options": [
+        "A):   District Court",
+        "B):   High Court",
+        "C):   Supreme Court",
+        "D):   Panchayat"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Supreme Court of India in New Delhi is the highest court.</div>"
+    },
+    {
+      "id": "c8-civ-5-mcq-12",
+      "question": "<div style='text-align: justify;'>Which courts are at the base (lowest level) of the court system?</div>",
+      "options": [
+        "A):   Supreme Court",
+        "B):   High Courts",
+        "C):   State Assemblies",
+        "D):   District (subordinate) courts"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>District or subordinate courts form the base of the court pyramid.</div>"
+    },
+    {
+      "id": "c8-civ-5-mcq-13",
+      "question": "<div style='text-align: justify;'>Theft and murder are dealt with under which law?</div>",
+      "options": [
+        "A):   Criminal law",
+        "B):   Civil law",
+        "C):   Rent law",
+        "D):   Marriage law"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Criminal law deals with offences like theft and murder.</div>"
+    },
+    {
+      "id": "c8-civ-5-mcq-14",
+      "question": "<div style='text-align: justify;'>Which court is the highest court in a state?</div>",
+      "options": [
+        "A):   District Court",
+        "B):   High Court",
+        "C):   Supreme Court",
+        "D):   Gram Panchayat"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Each state has a High Court at the state level.</div>"
+    },
+    {
+      "id": "c8-civ-5-mcq-15",
+      "question": "<div style='text-align: justify;'>In the Sudha Goel case, what did the Trial Court decide in 1980?</div>",
+      "options": [
+        "A):   All three were acquitted",
+        "B):   Only Laxman was fined",
+        "C):   All three were sentenced to death",
+        "D):   The case was dropped"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Trial Court found all three guilty and sentenced them to death.</div>"
+    },
+    {
+      "id": "c8-civ-5-mcq-16",
+      "question": "<div style='text-align: justify;'>In the Sudha Goel case, what did the High Court decide in 1983?</div>",
+      "options": [
+        "A):   Death for all three",
+        "B):   Life imprisonment for all three",
+        "C):   A small fine for all three",
+        "D):   All three were acquitted"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The High Court called the death an accident and acquitted all three.</div>"
+    },
+    {
+      "id": "c8-civ-5-mcq-17",
+      "question": "<div style='text-align: justify;'>In the Sudha Goel case, the Supreme Court gave Laxman and his mother:</div>",
+      "options": [
+        "A):   life imprisonment",
+        "B):   the death sentence",
+        "C):   an acquittal",
+        "D):   only a warning"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>In 1985 the Supreme Court sentenced Laxman and his mother to life imprisonment.</div>"
+    },
+    {
+      "id": "c8-civ-5-mcq-18",
+      "question": "<div style='text-align: justify;'>The power of a court to strike down a law that violates the Constitution is called:</div>",
+      "options": [
+        "A):   appeal",
+        "B):   judicial review",
+        "C):   arbitration",
+        "D):   FIR"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Judicial review lets courts cancel laws that violate the Constitution.</div>"
+    },
+    {
+      "id": "c8-civ-5-mcq-19",
+      "question": "<div style='text-align: justify;'>What does the word ‘acquit’ mean?</div>",
+      "options": [
+        "A):   To punish heavily",
+        "B):   To appeal again",
+        "C):   To declare a person not guilty",
+        "D):   To arrest someone"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>To acquit means to declare that a person is not guilty.</div>"
+    },
+    {
+      "id": "c8-civ-5-mcq-20",
+      "question": "<div style='text-align: justify;'>The saying ‘Justice delayed is justice denied’ means:</div>",
+      "options": [
+        "A):   fast trials are unfair",
+        "B):   courts should be closed",
+        "C):   only the rich get justice",
+        "D):   justice that comes too late is of no use"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>If justice comes too late, it is of no use to the person who needs it.</div>"
     }
   ],
   "summary": []

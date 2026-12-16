@@ -52,7 +52,7 @@ export const c8Sci8: ChapterContent = {
         "D):   Tilling"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Depositing a layer of a desired metal on another material by means of electricity is called electroplating.</div>"
+      "explanation": "<div style='text-align: justify;'>Depositing a metal layer on another material using electricity is electroplating.</div>"
     },
     {
       "id": "c8-sci-8-mcq-3",
@@ -149,6 +149,126 @@ export const c8Sci8: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>Tap water and well water contain dissolved salts, so they are good conductors.</div>"
+    },
+    {
+      "id": "c8-sci-8-mcq-11",
+      "question": "<div style='text-align: justify;'>Most liquids that conduct electricity are solutions of:</div>",
+      "options": [
+        "A):   Sugar and water",
+        "B):   Oils and fats",
+        "C):   Alcohols",
+        "D):   Acids, bases and salts"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Solutions of acids, bases and salts are good conductors of electricity.</div>"
+    },
+    {
+      "id": "c8-sci-8-mcq-12",
+      "question": "<div style='text-align: justify;'>When current passes through copper sulphate solution, copper is deposited on the plate connected to the:</div>",
+      "options": [
+        "A):   Positive terminal",
+        "B):   Negative terminal",
+        "C):   Switch",
+        "D):   Bulb holder"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Copper moves to the plate connected to the negative terminal of the battery.</div>"
+    },
+    {
+      "id": "c8-sci-8-mcq-13",
+      "question": "<div style='text-align: justify;'>A liquid that conducts electricity and undergoes chemical changes is called a/an:</div>",
+      "options": [
+        "A):   Electrode",
+        "B):   Insulator",
+        "C):   Electrolyte",
+        "D):   Fuse"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A liquid that conducts electricity and changes chemically is an electrolyte.</div>"
+    },
+    {
+      "id": "c8-sci-8-mcq-14",
+      "question": "<div style='text-align: justify;'>A conductor through which electricity enters or leaves an electrolyte is called a/an:</div>",
+      "options": [
+        "A):   Fuse",
+        "B):   Switch",
+        "C):   Bulb",
+        "D):   Electrode"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Electricity enters or leaves an electrolyte through an electrode.</div>"
+    },
+    {
+      "id": "c8-sci-8-mcq-15",
+      "question": "<div style='text-align: justify;'>Which of the following is NOT a chemical effect of electric current?</div>",
+      "options": [
+        "A):   Formation of gas bubbles",
+        "B):   Deposit of metal on electrodes",
+        "C):   Change in colour of the solution",
+        "D):   Deflection of a magnetic needle"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Deflection of a magnetic needle is a magnetic effect, not a chemical effect.</div>"
+    },
+    {
+      "id": "c8-sci-8-mcq-16",
+      "question": "<div style='text-align: justify;'>Before using water hoses on a fire, firemen shut off the electric supply because:</div>",
+      "options": [
+        "A):   Common water conducts electricity",
+        "B):   Water does not reach the fire",
+        "C):   The hoses need electricity",
+        "D):   Water becomes very hot"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Common water conducts electricity, so firemen could get electric shocks.</div>"
+    },
+    {
+      "id": "c8-sci-8-mcq-17",
+      "question": "<div style='text-align: justify;'>The needle of a tester deflects more for seawater than for drinking water because seawater:</div>",
+      "options": [
+        "A):   Is colder",
+        "B):   Is cleaner",
+        "C):   Has more dissolved salts",
+        "D):   Is heavier"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Seawater has more dissolved salts, so it conducts electricity better.</div>"
+    },
+    {
+      "id": "c8-sci-8-mcq-18",
+      "question": "<div style='text-align: justify;'>Rainwater collected in a clean glass can conduct electricity because it:</div>",
+      "options": [
+        "A):   Is very cold",
+        "B):   Has no salts in it",
+        "C):   Falls from a great height",
+        "D):   Has dissolved gases that form mild acids"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Rainwater dissolves gases of the air, which form mild acids that conduct.</div>"
+    },
+    {
+      "id": "c8-sci-8-mcq-19",
+      "question": "<div style='text-align: justify;'>In the purification of copper, the thick rod of impure copper is connected to the:</div>",
+      "options": [
+        "A):   Positive terminal",
+        "B):   Negative terminal",
+        "C):   Bulb",
+        "D):   Switch"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Impure copper goes to the positive terminal; pure copper collects on the thin plate.</div>"
+    },
+    {
+      "id": "c8-sci-8-mcq-20",
+      "question": "<div style='text-align: justify;'>Iron cans used for storing food are electroplated with:</div>",
+      "options": [
+        "A):   Chromium",
+        "B):   Gold",
+        "C):   Silver",
+        "D):   Tin"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Iron food cans are plated with tin, so the food does not touch the iron.</div>"
     }
   ],
   "examples": [],

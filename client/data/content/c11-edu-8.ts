@@ -20,7 +20,7 @@ export const c11Edu8Mcqs = [
       "D):   Valens"
     ],
     "correctAnswer": "b",
-    "explanation": "The word 'Value' originates from the Latin verb 'Valere', which translates to 'to be of worth, to be strong, or to have excellence'."
+    "explanation": "'Value' comes from the Latin 'Valere': to be of worth or to be strong."
   },
   {
     "id": "c11-edu-8-mcq-2",
@@ -32,7 +32,7 @@ export const c11Edu8Mcqs = [
       "D):   Ecological conservation only"
     ],
     "correctAnswer": "a",
-    "explanation": "Johan Galtung defined Negative Peace strictly as the absence of direct physical violence or overt military warfare."
+    "explanation": "Galtung: Negative Peace is simply the absence of direct violence or war."
   },
   {
     "id": "c11-edu-8-mcq-3",
@@ -44,7 +44,7 @@ export const c11Edu8Mcqs = [
       "D):   Radhakrishnan Commission Report"
     ],
     "correctAnswer": "c",
-    "explanation": "The 1996 UNESCO Report 'Learning: The Treasure Within', chaired by Jacques Delors, established the four foundational pillars of learning."
+    "explanation": "The 1996 Delors Report 'Learning: The Treasure Within' gave the four pillars."
   },
   {
     "id": "c11-edu-8-mcq-4",
@@ -56,7 +56,7 @@ export const c11Edu8Mcqs = [
       "D):   Maria Montessori"
     ],
     "correctAnswer": "d",
-    "explanation": "Dr. Maria Montessori was a passionate advocate of peace education, emphasizing that real, enduring peace can only be constructed through the education of the child."
+    "explanation": "Maria Montessori held that lasting peace is built through educating the child."
   },
   {
     "id": "c11-edu-8-mcq-5",
@@ -68,7 +68,7 @@ export const c11Edu8Mcqs = [
       "D):   Non-violence (Ahimsa)"
     ],
     "correctAnswer": "b",
-    "explanation": "The five universal values recognized by NCERT are Truth, Right Conduct, Peace, Love, and Non-violence. Material wealth is not an ethical value."
+    "explanation": "NCERT's five values: Truth, Right Conduct, Peace, Love, Non-violence; not wealth."
   },
   {
     "id": "c11-edu-8-mcq-6",
@@ -92,7 +92,7 @@ export const c11Edu8Mcqs = [
       "D):   Observing and imitating the lived examples of teachers and elders"
     ],
     "correctAnswer": "d",
-    "explanation": "Values are absorbed through environmental osmosis — students internalize values by watching genuine behaviors, fair discipline, and compassionate role models."
+    "explanation": "Students absorb values by watching the real conduct of teachers and elders."
   },
   {
     "id": "c11-edu-8-mcq-8",
@@ -104,7 +104,7 @@ export const c11Edu8Mcqs = [
       "D):   Xenophobia"
     ],
     "correctAnswer": "c",
-    "explanation": "Equality of status and opportunity is guaranteed by the Constitution of India as a foundational democratic value."
+    "explanation": "The Constitution guarantees equality of status and opportunity to all citizens."
   },
   {
     "id": "c11-edu-8-mcq-9",
@@ -116,7 +116,7 @@ export const c11Edu8Mcqs = [
       "D):   Only an armed ceasefire between warring factions"
     ],
     "correctAnswer": "b",
-    "explanation": "Positive Peace demands the presence of justice, equity, human dignity, and the eradication of structural discrimination."
+    "explanation": "Positive Peace needs justice, equal opportunity and human rights, not just no war."
   },
   {
     "id": "c11-edu-8-mcq-10",
@@ -128,7 +128,7 @@ export const c11Edu8Mcqs = [
       "D):   Tamaso Ma Jyotirgamaya"
     ],
     "correctAnswer": "a",
-    "explanation": "'Vasudhaiva Kutumbakam' (from the Maha Upanishad) means 'The World is One Family', encapsulating global citizenship."
+    "explanation": "'Vasudhaiva Kutumbakam' (Maha Upanishad) means 'the world is one family'."
   },
   {
     "id": "c11-edu-8-mcq-11",
@@ -140,7 +140,7 @@ export const c11Edu8Mcqs = [
       "D):   Traffic accidents on highways"
     ],
     "correctAnswer": "c",
-    "explanation": "Structural violence refers to institutionalized systems (like poverty, casteism, gender bias) that quietly harm people by denying them fundamental human rights."
+    "explanation": "Structural violence is systemic poverty and discrimination that deny basic needs."
   },
   {
     "id": "c11-edu-8-mcq-12",
@@ -152,7 +152,7 @@ export const c11Edu8Mcqs = [
       "D):   Values permeate naturally across all subjects and activities without artificial preaching"
     ],
     "correctAnswer": "d",
-    "explanation": "The integrated approach weaves values organically through science, literature, history, and sports, making ethics an inseparable part of daily life."
+    "explanation": "The integrated approach weaves values into all subjects without preaching."
   },
   {
     "id": "c11-edu-8-mcq-13",
@@ -164,7 +164,7 @@ export const c11Edu8Mcqs = [
       "D):   Board question bank"
     ],
     "correctAnswer": "a",
-    "explanation": "The 'Hidden Curriculum' encompasses the subtle values, attitudes, and interpersonal practices transmitted by the school environment."
+    "explanation": "The hidden curriculum is the unwritten values and attitudes a school passes on."
   },
   {
     "id": "c11-edu-8-mcq-14",
@@ -176,7 +176,7 @@ export const c11Edu8Mcqs = [
       "D):   Running away from battlefield duties"
     ],
     "correctAnswer": "b",
-    "explanation": "Mahatma Gandhi emphasized that Ahimsa is the supreme courage of the soul — refusing to repay evil with evil and converting opponents through love and truth."
+    "explanation": "Gandhi saw Ahimsa as active soul-force: winning opponents with love and truth."
   },
   {
     "id": "c11-edu-8-mcq-15",
@@ -188,7 +188,7 @@ export const c11Edu8Mcqs = [
       "D):   Learning to Live Together"
     ],
     "correctAnswer": "d",
-    "explanation": "'Learning to Live Together' specifically focuses on empathy, mutual understanding, shared human projects, and peaceful conflict resolution."
+    "explanation": "'Learning to Live Together' builds empathy, understanding and conflict resolution."
   },
   {
     "id": "c11-edu-8-mcq-16",
@@ -200,7 +200,7 @@ export const c11Edu8Mcqs = [
       "D):   Eyes, Ears, and Tongue"
     ],
     "correctAnswer": "c",
-    "explanation": "True character is built when moral knowing (Head), moral feeling/empathy (Heart), and moral action/service (Hands) work together."
+    "explanation": "Character grows when Head (knowing), Heart (feeling) and Hands (acting) work together."
   },
   {
     "id": "c11-edu-8-mcq-17",
@@ -212,7 +212,7 @@ export const c11Edu8Mcqs = [
       "D):   To take over the principal's administrative duties"
     ],
     "correctAnswer": "b",
-    "explanation": "Peer mediation trains students to act as impartial facilitators, helping fellow students resolve arguments non-violently."
+    "explanation": "Peer mediators help disputing students talk and reach a solution both accept."
   },
   {
     "id": "c11-edu-8-mcq-18",
@@ -224,7 +224,7 @@ export const c11Edu8Mcqs = [
       "D):   Studying abroad after school"
     ],
     "correctAnswer": "a",
-    "explanation": "NEP 2020 mandates inculcating the Fundamental Duties enshrined in Article 51A of the Constitution of India."
+    "explanation": "NEP 2020 stresses the Fundamental Duties of Article 51A."
   },
   {
     "id": "c11-edu-8-mcq-19",
@@ -236,7 +236,7 @@ export const c11Edu8Mcqs = [
       "D):   Guiding both students to understand the emotional harm caused and collaborate on fixing the damage"
     ],
     "correctAnswer": "d",
-    "explanation": "Restorative justice focuses on healing, understanding the impact of one's actions, apologizing, and restoring positive relationships."
+    "explanation": "Restorative justice helps both see the harm caused and work together to repair it."
   },
   {
     "id": "c11-edu-8-mcq-20",
@@ -248,7 +248,7 @@ export const c11Edu8Mcqs = [
       "D):   To test lung capacity"
     ],
     "correctAnswer": "c",
-    "explanation": "Silent meditation helps quiet mental chatter, promotes self-regulation, and cultivates intrapersonal inner peace."
+    "explanation": "Silent meditation brings inner calm, self-awareness and emotional balance."
   },
   {
     "id": "c11-edu-8-mcq-21",
@@ -260,7 +260,7 @@ export const c11Edu8Mcqs = [
       "D):   Negative peace"
     ],
     "correctAnswer": "b",
-    "explanation": "Returning lost property without expectation of reward is a classic exhibition of personal honesty and moral integrity."
+    "explanation": "Returning lost money without seeking reward shows honesty and integrity."
   },
   {
     "id": "c11-edu-8-mcq-22",
@@ -272,7 +272,7 @@ export const c11Edu8Mcqs = [
       "D):   Sarcastic teacher remarks that publicly humiliate slow-learning students"
     ],
     "correctAnswer": "d",
-    "explanation": "Public sarcasm and humiliation by a teacher inflict emotional violence, destroying child self-esteem and breeding resentment."
+    "explanation": "Public sarcasm is emotional violence that hurts self-esteem and breeds resentment."
   },
   {
     "id": "c11-edu-8-mcq-23",
@@ -284,7 +284,7 @@ export const c11Edu8Mcqs = [
       "D):   Rewarding the rumor spreaders for computer proficiency"
     ],
     "correctAnswer": "a",
-    "explanation": "Helping students develop digital empathy and witness the genuine psychological suffering caused by cyber-bullying brings authentic moral awakening."
+    "explanation": "Facing the real hurt caused by cyber-bullying builds empathy and moral awakening."
   },
   {
     "id": "c11-edu-8-mcq-24",
@@ -296,7 +296,7 @@ export const c11Edu8Mcqs = [
       "D):   It reduces school electricity bills directly"
     ],
     "correctAnswer": "c",
-    "explanation": "Caring for living plants develops environmental stewardship, nurturing the ecological dimension of global peace."
+    "explanation": "Caring for trees builds reverence for nature and selfless service: ecological peace."
   },
   {
     "id": "c11-edu-8-mcq-25",
@@ -308,6 +308,6 @@ export const c11Edu8Mcqs = [
       "D):   Authoritarian censorship of newspapers"
     ],
     "correctAnswer": "b",
-    "explanation": "UNESCO defines a Culture of Peace as a set of values, attitudes, and modes of behavior based on respect for life, ending violence, and promoting human rights."
+    "explanation": "UNESCO: a culture of peace rests on non-violence, human rights and democracy."
   }
 ];

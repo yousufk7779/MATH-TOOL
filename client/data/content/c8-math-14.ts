@@ -144,7 +144,7 @@ export const c8Math14: ChapterContent = {
         "D):   A zig-zag broken line"
       ],
       "correctAnswer": "B",
-      "explanation": "Perimeter = 4 × side. The points lie on a straight line."
+      "explanation": "P = 4 × side increases evenly, so the points lie on a straight line."
     },
     {
       "id": "c8-m14-mcq-7",
@@ -156,7 +156,7 @@ export const c8Math14: ChapterContent = {
         "D):   A circle"
       ],
       "correctAnswer": "A",
-      "explanation": "Area = side². The points lie on a curve."
+      "explanation": "Area = side² does not increase evenly, so the points lie on a curve."
     },
     {
       "id": "c8-m14-mcq-8",
@@ -168,7 +168,7 @@ export const c8Math14: ChapterContent = {
         "D):   Because time cannot be represented on graphs"
       ],
       "correctAnswer": "C",
-      "explanation": "A vertical line shows many temperatures at the same time. This cannot happen."
+      "explanation": "A vertical line would show many temperatures at one instant, which cannot happen."
     },
     {
       "id": "c8-m14-mcq-9",
@@ -192,7 +192,7 @@ export const c8Math14: ChapterContent = {
         "D):   (5, 0)"
       ],
       "correctAnswer": "D",
-      "explanation": "For both the points, x + y = 5. On the x-axis y = 0, so x = 5. The point is (5, 0)."
+      "explanation": "Both points have x + y = 5, and y = 0 on the x-axis, so the point is (5, 0)."
     },
     {
       "id": "c8-m14-mcq-11",
@@ -216,7 +216,7 @@ export const c8Math14: ChapterContent = {
         "D):   30 km"
       ],
       "correctAnswer": "B",
-      "explanation": "30 minutes is half an hour. Distance = 40 × ½ = 20 km."
+      "explanation": "7.30 a.m. to 8.00 a.m. is half an hour, so distance = 40 × ½ = 20 km."
     },
     {
       "id": "c8-m14-mcq-13",
@@ -240,7 +240,7 @@ export const c8Math14: ChapterContent = {
         "D):   Any arbitrary axis"
       ],
       "correctAnswer": "A",
-      "explanation": "The independent variable is taken along the x-axis and the dependent variable along the y-axis."
+      "explanation": "The independent variable goes on the x-axis, the dependent one on the y-axis."
     },
     {
       "id": "c8-m14-mcq-15",
@@ -253,6 +253,66 @@ export const c8Math14: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "Interest on Rs 2500 = (80/1000) × 2500 = Rs 200."
+    },
+    {
+      "id": "c8-m14-mcq-16",
+      "question": "Which graph is used to show data that changes continuously over time?",
+      "options": [
+        "A):   Pie chart",
+        "B):   Histogram",
+        "C):   Pictograph",
+        "D):   Line graph"
+      ],
+      "correctAnswer": "D",
+      "explanation": "A line graph shows data that changes continuously over a period of time."
+    },
+    {
+      "id": "c8-m14-mcq-17",
+      "question": "Which graph shows grouped data in class intervals?",
+      "options": [
+        "A):   Histogram",
+        "B):   Line graph",
+        "C):   Linear graph",
+        "D):   Pictograph"
+      ],
+      "correctAnswer": "A",
+      "explanation": "A histogram uses touching bars to show data in class intervals."
+    },
+    {
+      "id": "c8-m14-mcq-18",
+      "question": "When two quantities are in direct proportion, their graph is:",
+      "options": [
+        "A):   A curve",
+        "B):   A vertical line",
+        "C):   A horizontal line",
+        "D):   A straight line through the origin"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Direct proportion y = kx gives a straight line through the origin."
+    },
+    {
+      "id": "c8-m14-mcq-19",
+      "question": "A pie chart is best used to show:",
+      "options": [
+        "A):   Change over time",
+        "B):   Parts of a whole",
+        "C):   Data in class intervals",
+        "D):   Points on a line"
+      ],
+      "correctAnswer": "B",
+      "explanation": "A pie chart compares the parts of a whole as sectors of a circle."
+    },
+    {
+      "id": "c8-m14-mcq-20",
+      "question": "On the linear graph of perimeter against side of a square (P = 4s), what is P when s = 5 cm?",
+      "options": [
+        "A):   10 cm",
+        "B):   25 cm",
+        "C):   9 cm",
+        "D):   20 cm"
+      ],
+      "correctAnswer": "D",
+      "explanation": "P = 4s = 4 × 5 = 20 cm."
     }
   ],
   "summary": [

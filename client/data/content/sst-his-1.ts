@@ -23,11 +23,11 @@ export const sstHis1: ChapterContent = {
       "question": "<div style='text-align: justify;'>Who prepared a series of four prints in 1848 visualising a world of “democratic and social Republics”?</div>",
       "options": [
         "A):   Ernst Renan",
-        "B):   Frédéric Sorrieu",
+        "B):   Karol Kurpinski",
         "C):   Philip Veit",
-        "D):   Karol Kurpinski"
+        "D):   Frédéric Sorrieu"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "<div style='text-align: justify;'>Sorrieu was a French artist; the prints show peoples marching towards the Statue of Liberty.</div>"
     },
     {
@@ -83,11 +83,11 @@ export const sstHis1: ChapterContent = {
       "question": "<div style='text-align: justify;'>The term “liberalism” is derived from the Latin root “liber”, which means:</div>",
       "options": [
         "A):   Equal",
-        "B):   Free",
+        "B):   People",
         "C):   Nation",
-        "D):   People"
+        "D):   Free"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "<div style='text-align: justify;'>For the middle classes, liberalism stood for individual freedom and equality before law.</div>"
     },
     {
@@ -107,11 +107,11 @@ export const sstHis1: ChapterContent = {
       "question": "<div style='text-align: justify;'>The Congress of Vienna (1815) was hosted by:</div>",
       "options": [
         "A):   Otto von Bismarck",
-        "B):   Duke Metternich",
+        "B):   Louis Philippe",
         "C):   Count Cavour",
-        "D):   Louis Philippe"
+        "D):   Duke Metternich"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "<div style='text-align: justify;'>The Austrian Chancellor hosted Britain, Russia, Prussia and Austria.</div>"
     },
     {

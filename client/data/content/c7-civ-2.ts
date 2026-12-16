@@ -171,6 +171,126 @@ export const c7Civ2: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>Sanitation and avoiding stagnant water prevent mosquitoes from breeding and spreading diseases.</div>"
+    },
+    {
+      "id": "cc2-mcq-11",
+      "question": "<div style='text-align: justify;'>Besides being free of disease, good health also depends on:</div>",
+      "options": [
+        "A):   Clean drinking water and enough food",
+        "B):   Owning a car",
+        "C):   Watching television",
+        "D):   Wearing costly clothes"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Health also needs clean water, enough food and a clean environment.</div>"
+    },
+    {
+      "id": "cc2-mcq-12",
+      "question": "<div style='text-align: justify;'>Public health services are spread over:</div>",
+      "options": [
+        "A):   Only big cities",
+        "B):   Only rich colonies",
+        "C):   Both rural and urban areas",
+        "D):   Only foreign countries"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Government health centres are linked to cover both villages and cities.</div>"
+    },
+    {
+      "id": "cc2-mcq-13",
+      "question": "<div style='text-align: justify;'>Treatment in public health services is:</div>",
+      "options": [
+        "A):   Very costly",
+        "B):   Free or very low-cost",
+        "C):   Only for officials",
+        "D):   Only for foreigners"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Public health services are free or low-cost so that the poor can be treated.</div>"
+    },
+    {
+      "id": "cc2-mcq-14",
+      "question": "<div style='text-align: justify;'>Private health facilities are owned and run by:</div>",
+      "options": [
+        "A):   The government",
+        "B):   The village panchayat",
+        "C):   The army",
+        "D):   Individuals or private companies"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Private facilities are run by individuals or companies, not the government.</div>"
+    },
+    {
+      "id": "cc2-mcq-15",
+      "question": "<div style='text-align: justify;'>Which is an advantage of private health facilities?</div>",
+      "options": [
+        "A):   Quick service and modern equipment",
+        "B):   Free medicines for all",
+        "C):   Run by the government",
+        "D):   Very low fees"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Private facilities offer quick service and modern machines, but at high cost.</div>"
+    },
+    {
+      "id": "cc2-mcq-16",
+      "question": "<div style='text-align: justify;'>Costa Rica's government made sure that all its people had:</div>",
+      "options": [
+        "A):   Safe drinking water, sanitation and housing",
+        "B):   Free cars",
+        "C):   A large army",
+        "D):   Free holidays abroad"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Costa Rica ensured safe drinking water, sanitation and housing for all.</div>"
+    },
+    {
+      "id": "cc2-mcq-17",
+      "question": "<div style='text-align: justify;'>Which is a common problem in public health services?</div>",
+      "options": [
+        "A):   Very high fees",
+        "B):   Open only to the rich",
+        "C):   Run by private companies",
+        "D):   Crowds and long queues"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Public services are free or low-cost, but they are often crowded with long queues.</div>"
+    },
+    {
+      "id": "cc2-mcq-18",
+      "question": "<div style='text-align: justify;'>Costa Rica spent the money saved from not having an army on:</div>",
+      "options": [
+        "A):   Weapons and tanks",
+        "B):   Health, education and basic needs",
+        "C):   Space travel",
+        "D):   War ships"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Costa Rica used that money for health, education and basic needs.</div>"
+    },
+    {
+      "id": "cc2-mcq-19",
+      "question": "<div style='text-align: justify;'>'Living standard' means:</div>",
+      "options": [
+        "A):   A person's height",
+        "B):   The number of friends a person has",
+        "C):   The comfort and basic facilities a person has",
+        "D):   How fast a person can run"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Living standard is the level of comfort and basic facilities a person has.</div>"
+    },
+    {
+      "id": "cc2-mcq-20",
+      "question": "<div style='text-align: justify;'>Which step helps the government provide healthcare for all?</div>",
+      "options": [
+        "A):   Closing village clinics",
+        "B):   Raising medicine prices",
+        "C):   Stopping garbage cleanup",
+        "D):   Organising free vaccination camps"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Free vaccination camps help protect the health of all people.</div>"
     }
   ],
   "summary": [

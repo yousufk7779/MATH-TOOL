@@ -207,6 +207,54 @@ export const c7EngR8: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>‘Wrath’ means great anger.</div>"
+    },
+    {
+      "id": "c7-eng-r8-mcq-17",
+      "question": "<div style='text-align: justify;'>What did the bishop do to the old woman?</div>",
+      "options": [
+        "A):   He kicked her and pushed her out",
+        "B):   He gave her food",
+        "C):   He thanked her",
+        "D):   He took her to Morocco"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The bishop kicked her and pushed her out of the church.</div>"
+    },
+    {
+      "id": "c7-eng-r8-mcq-18",
+      "question": "<div style='text-align: justify;'>What did the old woman carry on the journey?</div>",
+      "options": [
+        "A):   Water for everyone",
+        "B):   The bishop’s heavy luggage",
+        "C):   A lantern",
+        "D):   Cotton yarn to sell"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She carried the bishop’s heavy luggage.</div>"
+    },
+    {
+      "id": "c7-eng-r8-mcq-19",
+      "question": "<div style='text-align: justify;'>What did the old woman pray for at the well?</div>",
+      "options": [
+        "A):   For her own safety",
+        "B):   For money",
+        "C):   That her soul might save the holy men",
+        "D):   For the storm to kill the bishop"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>She prayed that her soul might save the holy men.</div>"
+    },
+    {
+      "id": "c7-eng-r8-mcq-20",
+      "question": "<div style='text-align: justify;'>What does the word ‘sinner’ mean?</div>",
+      "options": [
+        "A):   a high officer of the church",
+        "B):   a traveller in the desert",
+        "C):   a person who spreads a religion",
+        "D):   a person who has done wrong"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A sinner is a person who has done wrong.</div>"
     }
   ],
   "summary": [],

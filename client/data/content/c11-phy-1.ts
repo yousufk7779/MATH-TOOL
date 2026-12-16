@@ -15,7 +15,7 @@ export const c11Phy1Mcqs = [
       "D):   Mole (mol)"
     ],
     "correctAnswer": "a",
-    "explanation": "Newton (N = kg m s⁻²) is a derived unit of force, whereas Candela, Kelvin, and Mole are fundamental base SI units."
+    "explanation": "Newton (kg m s⁻²) is a derived unit; candela, kelvin and mole are base SI units."
   },
   {
     "id": "c11-phy-1-mcq-2",
@@ -27,7 +27,7 @@ export const c11Phy1Mcqs = [
       "D):   n is independent of u"
     ],
     "correctAnswer": "b",
-    "explanation": "Since the total physical magnitude Q = n × u is constant, the numerical value is inversely proportional to unit size: n ∝ 1/u (n₁ u₁ = n₂ u₂)."
+    "explanation": "Q = n u is constant, so n₁u₁ = n₂u₂ and n ∝ 1/u."
   },
   {
     "id": "c11-phy-1-mcq-3",
@@ -39,7 +39,7 @@ export const c11Phy1Mcqs = [
       "D):   Quantities with neither units nor dimensions"
     ],
     "correctAnswer": "c",
-    "explanation": "Plane angle (radian, s/r) and Solid angle (steradian, A/r²) both have standard SI units, but their dimensional formulas are strictly [M⁰ L⁰ T⁰]."
+    "explanation": "Radian and steradian are SI units, but both angles have dimensions [M⁰ L⁰ T⁰]."
   },
   {
     "id": "c11-phy-1-mcq-4",
@@ -51,7 +51,7 @@ export const c11Phy1Mcqs = [
       "D):   Parsec (1 pc)"
     ],
     "correctAnswer": "d",
-    "explanation": "1 Parsec ≈ 3.08 × 10¹⁶ m ≈ 3.26 light years, which is greater than 1 light year (9.46 × 10¹⁵ m) and 1 AU (1.496 × 10¹¹ m)."
+    "explanation": "1 pc ≈ 3.08 × 10¹⁶ m ≈ 3.26 ly, larger than 1 ly (9.46 × 10¹⁵ m), 1 AU and 1 Tm."
   },
   {
     "id": "c11-phy-1-mcq-5",
@@ -63,7 +63,7 @@ export const c11Phy1Mcqs = [
       "D):   7"
     ],
     "correctAnswer": "a",
-    "explanation": "Leading zeros (0.00) are not significant. Trapped zero between 3 and 4, non-zero digits 3 and 4, and trailing zero after decimal are significant. Total = 4 (digits 3, 0, 4, 0)."
+    "explanation": "Leading zeros are not significant; 3, 0, 4 and the trailing 0 are: 4 figures."
   },
   {
     "id": "c11-phy-1-mcq-6",
@@ -87,7 +87,7 @@ export const c11Phy1Mcqs = [
       "D):   Angular Momentum and Force"
     ],
     "correctAnswer": "c",
-    "explanation": "Both Work (Force × Distance) and Torque (Force × Lever arm) have the identical dimensional formula [M L² T⁻²]."
+    "explanation": "Work (F × d) and torque (F × lever arm) both have dimensions [M L² T⁻²]."
   },
   {
     "id": "c11-phy-1-mcq-8",
@@ -99,7 +99,7 @@ export const c11Phy1Mcqs = [
       "D):   Angular momentum"
     ],
     "correctAnswer": "d",
-    "explanation": "Planck's constant h = E / ν = [M L² T⁻²] / [T⁻¹] = [M L² T⁻¹], which is identically the dimensional formula of Angular Momentum (L = m v r = [M][L T⁻¹][L] = [M L² T⁻¹])."
+    "explanation": "h = E/ν = [M L² T⁻²]/[T⁻¹] = [M L² T⁻¹], the same as angular momentum (mvr)."
   },
   {
     "id": "c11-phy-1-mcq-9",
@@ -111,7 +111,7 @@ export const c11Phy1Mcqs = [
       "D):   24.35"
     ],
     "correctAnswer": "a",
-    "explanation": "The terminal digit to be dropped is 5 followed by zeros, preceded by the odd digit 3. By the even-odd rule, 3 is rounded up by 1 to make it even: 24.4."
+    "explanation": "Dropped digit is 5 (then zeros) after odd 3, so 3 is raised to make it even: 24.4."
   },
   {
     "id": "c11-phy-1-mcq-10",
@@ -147,7 +147,7 @@ export const c11Phy1Mcqs = [
       "D):   Mechanical Strain"
     ],
     "correctAnswer": "d",
-    "explanation": "Strain (ΔL/L) is a ratio of two lengths [L]/[L] = [M⁰ L⁰ T⁰]. Its value varies with applied load, so it is a dimensionless variable."
+    "explanation": "Strain = ΔL/L, a ratio of lengths, so it has no dimensions but changes with load."
   },
   {
     "id": "c11-phy-1-mcq-13",
@@ -171,7 +171,7 @@ export const c11Phy1Mcqs = [
       "D):   [M⁰ L⁰ T⁰]"
     ],
     "correctAnswer": "b",
-    "explanation": "The argument (ω t − k x) of a sine function must be dimensionless. Thus [ω t] = [1] ⇒ [ω] = 1 / [t] = [T⁻¹]."
+    "explanation": "ωt must be dimensionless, so [ω] = 1/[t] = [T⁻¹]."
   },
   {
     "id": "c11-phy-1-mcq-15",
@@ -195,7 +195,7 @@ export const c11Phy1Mcqs = [
       "D):   [M L⁻¹ T⁻¹]"
     ],
     "correctAnswer": "d",
-    "explanation": "From Stokes' Law F = 6π η r v ⇒ [η] = [F] / ([r][v]) = [M L T⁻²] / ([L][L T⁻¹]) = [M L⁻¹ T⁻¹]."
+    "explanation": "η = F/(6π r v) ⇒ [η] = [M L T⁻²]/([L][L T⁻¹]) = [M L⁻¹ T⁻¹]."
   },
   {
     "id": "c11-phy-1-mcq-17",
@@ -207,7 +207,7 @@ export const c11Phy1Mcqs = [
       "D):   4%"
     ],
     "correctAnswer": "a",
-    "explanation": "Volume V = (4/3) π r³ ⇒ ΔV/V = 3 (Δr/r). Therefore, percentage error in volume = 3 × 2% = 6%."
+    "explanation": "V = (4/3)π r³ ⇒ ΔV/V = 3 Δr/r = 3 × 2% = 6%."
   },
   {
     "id": "c11-phy-1-mcq-18",
@@ -243,7 +243,7 @@ export const c11Phy1Mcqs = [
       "D):   s = u t + ½ a t²"
     ],
     "correctAnswer": "d",
-    "explanation": "Dimensional analysis fails for equations containing multiple additive terms on one side (like s = ut + ½ at²) because it cannot generate the plus sign or determine separate numerical coefficients."
+    "explanation": "Dimensional analysis cannot give equations with added terms like ut + ½ at²."
   },
   {
     "id": "c11-phy-1-mcq-21",
@@ -255,7 +255,7 @@ export const c11Phy1Mcqs = [
       "D):   Electric field"
     ],
     "correctAnswer": "a",
-    "explanation": "From Maxwell's electromagnetic wave theory, c = 1 / √(ε₀ μ₀). Its dimensional formula is identically that of velocity: [L T⁻¹]."
+    "explanation": "c = 1/√(ε₀ μ₀) is the speed of light, so its dimensions are [L T⁻¹], as velocity."
   },
   {
     "id": "c11-phy-1-mcq-22",
@@ -267,7 +267,7 @@ export const c11Phy1Mcqs = [
       "D):   Energy [M L² T⁻²]"
     ],
     "correctAnswer": "b",
-    "explanation": "[RC] = [M L² T⁻³ A⁻²] × [M⁻¹ L⁻² T⁴ A²] = [T], which is the capacitive time constant τ = RC."
+    "explanation": "[RC] = [M L² T⁻³ A⁻²][M⁻¹ L⁻² T⁴ A²] = [T]; RC is the time constant τ."
   },
   {
     "id": "c11-phy-1-mcq-23",
@@ -279,7 +279,7 @@ export const c11Phy1Mcqs = [
       "D):   π/2 steradians"
     ],
     "correctAnswer": "c",
-    "explanation": "A full sphere subtends 4π steradians. Therefore, a hemisphere subtends exactly half: Ω = 4π / 2 = 2π steradians."
+    "explanation": "A full sphere subtends 4π sr, so a hemisphere subtends 4π/2 = 2π sr."
   },
   {
     "id": "c11-phy-1-mcq-24",
@@ -291,7 +291,7 @@ export const c11Phy1Mcqs = [
       "D):   4%"
     ],
     "correctAnswer": "d",
-    "explanation": "Density ρ = m/(π r² l) ⇒ Δρ/ρ = (Δm/m) + 2(Δr/r) + (Δl/l) = (0.003/0.3) + 2(0.005/0.5) + (0.06/6) = 1% + 2(1%) + 1% = 4%."
+    "explanation": "Δρ/ρ = Δm/m + 2Δr/r + Δl/l = 1% + 2% + 1% = 4%."
   },
   {
     "id": "c11-phy-1-mcq-25",
@@ -303,6 +303,6 @@ export const c11Phy1Mcqs = [
       "D):   All of the above"
     ],
     "correctAnswer": "d",
-    "explanation": "Pressure, Stress, and Electric Energy Density (½ ε₀ E²) all share the identical dimensional formula [M L⁻¹ T⁻²] = J m⁻³ = N m⁻²."
+    "explanation": "Pressure, stress and ½ ε₀ E² all have dimensions [M L⁻¹ T⁻²] (N m⁻² = J m⁻³)."
   }
 ];

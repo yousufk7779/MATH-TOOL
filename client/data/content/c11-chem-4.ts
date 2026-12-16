@@ -10,23 +10,23 @@ export const c11Chem4Mcqs = [
     "question": "Which of the following molecules has an incomplete octet on the central atom?",
     "options": [
       "A):   CH₄",
-      "B):   BF₃",
+      "B):   H₂O",
       "C):   NH₃",
-      "D):   H₂O"
+      "D):   BF₃"
     ],
-    "correctAnswer": "b",
-    "explanation": "In BF₃, Boron is surrounded by only 6 valence electrons (3 bond pairs), violating the octet rule as an electron-deficient species."
+    "correctAnswer": "d",
+    "explanation": "In BF₃, boron has only 6 valence electrons (3 bond pairs), so its octet is incomplete."
   },
   {
     "id": "c11-chem-4-mcq-2",
     "question": "The formal charge on the central Oxygen atom in an Ozone molecule (O₃) is:",
     "options": [
       "A):   0",
-      "B):   +1",
+      "B):   +2",
       "C):   −1",
-      "D):   +2"
+      "D):   +1"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "For central O: FC = 6 − 2 − 1/2(6) = +1."
   },
   {
@@ -39,7 +39,7 @@ export const c11Chem4Mcqs = [
       "D):   CCl₄"
     ],
     "correctAnswer": "c",
-    "explanation": "NF₃ has an asymmetric trigonal pyramidal geometry with one lone pair, giving it a net dipole moment of 0.24 D."
+    "explanation": "NF₃ is trigonal pyramidal with a lone pair, so bond dipoles don't cancel (0.24 D)."
   },
   {
     "id": "c11-chem-4-mcq-4",
@@ -51,7 +51,7 @@ export const c11Chem4Mcqs = [
       "D):   Noble gas configuration on cation"
     ],
     "correctAnswer": "b",
-    "explanation": "A small cation has high polarizing power and a large anion is easily polarizable, leading to high covalent character."
+    "explanation": "A small cation polarises strongly and a large anion is easily polarised: more covalent."
   },
   {
     "id": "c11-chem-4-mcq-5",
@@ -63,7 +63,7 @@ export const c11Chem4Mcqs = [
       "D):   Trigonal bipyramidal"
     ],
     "correctAnswer": "c",
-    "explanation": "SF₄ has 4 bond pairs and 1 lone pair (AB₄E), which adopts a See-Saw shape with the lone pair at an equatorial position."
+    "explanation": "SF₄ has 4 bond pairs and 1 lone pair (AB₄E), giving a see-saw shape."
   },
   {
     "id": "c11-chem-4-mcq-6",
@@ -75,31 +75,31 @@ export const c11Chem4Mcqs = [
       "D):   dsp²"
     ],
     "correctAnswer": "c",
-    "explanation": "XeF₄ has 4 bond pairs and 2 lone pairs (Steric Number = 6 ⇒ sp³d² hybridization) with a square planar geometry."
+    "explanation": "XeF₄ has 4 bond pairs + 2 lone pairs: steric number 6, so sp³d² (square planar)."
   },
   {
     "id": "c11-chem-4-mcq-7",
     "question": "Why are the axial bonds longer and weaker than equatorial bonds in PCl₅?",
     "options": [
-      "A):   Axial bonds have greater s-character",
-      "B):   Axial bond pairs experience greater repulsion from equatorial pairs at 90°",
+      "A):   Axial bond pairs experience greater repulsion from equatorial pairs at 90°",
+      "B):   Axial bonds have greater s-character",
       "C):   Equatorial bonds are ionic",
       "D):   Phosphorus has an odd electron"
     ],
-    "correctAnswer": "b",
-    "explanation": "Axial bond pairs suffer electrostatic repulsion from 3 equatorial pairs at 90°, forcing them outward to longer bond lengths (240 pm vs 202 pm)."
+    "correctAnswer": "a",
+    "explanation": "Axial pairs are repelled by 3 equatorial pairs at 90°, so axial bonds are longer."
   },
   {
     "id": "c11-chem-4-mcq-8",
     "question": "According to Molecular Orbital Theory, which of the following diatomic species is paramagnetic?",
     "options": [
       "A):   N₂",
-      "B):   O₂",
+      "B):   Li₂",
       "C):   C₂",
-      "D):   Li₂"
+      "D):   O₂"
     ],
-    "correctAnswer": "b",
-    "explanation": "O₂ has two unpaired electrons in degenerate π*2p(x) and π*2p(y) antibonding orbitals, making it paramagnetic."
+    "correctAnswer": "d",
+    "explanation": "O₂ has two unpaired electrons in π*2p orbitals, so it is paramagnetic."
   },
   {
     "id": "c11-chem-4-mcq-9",
@@ -117,37 +117,37 @@ export const c11Chem4Mcqs = [
     "id": "c11-chem-4-mcq-10",
     "question": "Which of the following compounds exhibits intramolecular hydrogen bonding?",
     "options": [
-      "A):   p-Nitrophenol",
-      "B):   o-Nitrophenol",
+      "A):   o-Nitrophenol",
+      "B):   p-Nitrophenol",
       "C):   Water",
       "D):   Ethanol"
     ],
-    "correctAnswer": "b",
-    "explanation": "o-Nitrophenol forms an intramolecular hydrogen bond (chelate ring) between its adjacent −OH and −NO₂ groups."
+    "correctAnswer": "a",
+    "explanation": "In o-nitrophenol the adjacent −OH and −NO₂ groups form an H-bond inside the molecule."
   },
   {
     "id": "c11-chem-4-mcq-11",
     "question": "The shape of the Triiodide ion (I₃⁻) is:",
     "options": [
       "A):   Bent",
-      "B):   Linear",
+      "B):   Trigonal planar",
       "C):   T-shaped",
-      "D):   Trigonal planar"
+      "D):   Linear"
     ],
-    "correctAnswer": "b",
-    "explanation": "Central Iodine has 2 bond pairs and 3 lone pairs (sp³d); the 3 lone pairs occupy equatorial positions, leaving a Linear geometry (180°)."
+    "correctAnswer": "d",
+    "explanation": "I₃⁻: 2 bond pairs, 3 lone pairs (sp³d); lone pairs take equatorial spots, so linear."
   },
   {
     "id": "c11-chem-4-mcq-12",
     "question": "What is the hybridization of the central atom in Chlorine Trifluoride (ClF₃)?",
     "options": [
-      "A):   sp³",
-      "B):   sp³d",
+      "A):   sp³d",
+      "B):   sp³",
       "C):   sp³d²",
       "D):   sp²"
     ],
-    "correctAnswer": "b",
-    "explanation": "ClF₃ has 3 bond pairs and 2 lone pairs (Steric Number = 5 ⇒ sp³d hybridization) with a T-shaped geometry."
+    "correctAnswer": "a",
+    "explanation": "ClF₃ has 3 bond pairs + 2 lone pairs: steric number 5, so sp³d (T-shaped)."
   },
   {
     "id": "c11-chem-4-mcq-13",
@@ -159,18 +159,18 @@ export const c11Chem4Mcqs = [
       "D):   CH₄ = NH₃ = H₂O"
     ],
     "correctAnswer": "a",
-    "explanation": "Bond angles decrease with increasing lone pairs due to lone pair-bond pair repulsion: CH₄ (109.5°) > NH₃ (107°) > H₂O (104.5°)."
+    "explanation": "More lone pairs squeeze bond angles: CH₄ 109.5° > NH₃ 107° > H₂O 104.5°."
   },
   {
     "id": "c11-chem-4-mcq-14",
     "question": "Which of the following diatomic species has a Bond Order equal to 3.0?",
     "options": [
       "A):   O₂",
-      "B):   N₂",
+      "B):   B₂",
       "C):   F₂",
-      "D):   B₂"
+      "D):   N₂"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "N₂ (14 electrons) has BO = ½(10 − 4) = 3.0, representing a strong N≡N triple bond."
   },
   {
@@ -183,7 +183,7 @@ export const c11Chem4Mcqs = [
       "D):   Ice contains dissolved air bubbles"
     ],
     "correctAnswer": "b",
-    "explanation": "In ice, each water molecule is tetrahedrally hydrogen-bonded to 4 others in an open-cage structure containing large voids, making ice less dense than water."
+    "explanation": "H-bonds hold ice in an open cage with empty spaces, so ice is less dense than water."
   },
   {
     "id": "c11-chem-4-mcq-16",
@@ -219,7 +219,7 @@ export const c11Chem4Mcqs = [
       "D):   SiF₄"
     ],
     "correctAnswer": "b",
-    "explanation": "XeF₄ has 4 bonding pairs and 2 lone pairs at trans positions, producing a square planar shape."
+    "explanation": "XeF₄ has 4 bond pairs and 2 lone pairs opposite each other: square planar."
   },
   {
     "id": "c11-chem-4-mcq-19",
@@ -243,7 +243,7 @@ export const c11Chem4Mcqs = [
       "D):   CaO"
     ],
     "correctAnswer": "c",
-    "explanation": "Lattice enthalpy is proportional to (q₁ × q₂)/r. Mg²⁺ and O²⁻ have double charges, and Mg²⁺ is smaller than Ca²⁺. So MgO has the highest lattice enthalpy."
+    "explanation": "Lattice enthalpy rises with ion charges and small size; MgO has 2+/2− and small Mg²⁺."
   },
   {
     "id": "c11-chem-4-mcq-21",
@@ -255,7 +255,7 @@ export const c11Chem4Mcqs = [
       "D):   H and N"
     ],
     "correctAnswer": "b",
-    "explanation": "Fluorine is the most electronegative and smallest atom, forming the strongest H-bond (F–H…F, ~40 kJ/mol)."
+    "explanation": "Fluorine is the smallest, most electronegative atom, so H…F bonds are strongest."
   },
   {
     "id": "c11-chem-4-mcq-22",
@@ -279,7 +279,7 @@ export const c11Chem4Mcqs = [
       "D):   Tetrahedral"
     ],
     "correctAnswer": "b",
-    "explanation": "PCl₃ has 3 bond pairs and 1 lone pair on Phosphorus (sp³), forming a trigonal pyramidal shape."
+    "explanation": "PCl₃ has 3 bond pairs and 1 lone pair on P (sp³): trigonal pyramidal."
   },
   {
     "id": "c11-chem-4-mcq-24",
@@ -291,7 +291,7 @@ export const c11Chem4Mcqs = [
       "D):   H₂O"
     ],
     "correctAnswer": "c",
-    "explanation": "Beryllium in BeCl₂ is sp hybridized with 2 bond pairs and no lone pairs, forming a 180° linear shape."
+    "explanation": "Be in BeCl₂ is sp hybridised with 2 bond pairs and no lone pair: linear (180°)."
   },
   {
     "id": "c11-chem-4-mcq-25",
@@ -303,6 +303,6 @@ export const c11Chem4Mcqs = [
       "D):   Polymeric P₂Cl₁₀"
     ],
     "correctAnswer": "b",
-    "explanation": "Solid PCl₅ is an ionic crystal composed of tetrahedral [PCl₄]⁺ cations and octahedral [PCl₆]⁻ anions."
+    "explanation": "Solid PCl₅ is ionic: tetrahedral [PCl₄]⁺ and octahedral [PCl₆]⁻ ions."
   }
 ];

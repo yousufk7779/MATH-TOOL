@@ -10,24 +10,24 @@ export const c12Zoo2Mcqs = [
     "question": "In the ZZ-ZW sex determination system found in birds, the sex of the offspring is determined by the:",
     "options": [
       "A):   Male sperm",
-      "B):   Maternal ovum",
+      "B):   Number of autosomes",
       "C):   Incubation temperature",
-      "D):   Number of autosomes"
+      "D):   Maternal ovum"
     ],
-    "correctAnswer": "b",
-    "explanation": "Female birds are heterogametic (ZW) and produce two types of eggs (50% Z and 50% W), thereby determining the offspring's sex."
+    "correctAnswer": "d",
+    "explanation": "Female birds are ZW and make two kinds of eggs, so the ovum decides the sex."
   },
   {
     "id": "c12-zoo-2-mcq-2",
     "question": "In honey bees, male drones are produced through:",
     "options": [
-      "A):   Fertilization of diploid eggs",
-      "B):   Parthenogenesis from unfertilized haploid eggs",
+      "A):   Parthenogenesis from unfertilized haploid eggs",
+      "B):   Fertilization of diploid eggs",
       "C):   Somatic hybridization",
       "D):   Mitotic cleavage of sperm"
     ],
-    "correctAnswer": "b",
-    "explanation": "Drones develop through haplodiploid parthenogenesis from unfertilized eggs, possessing n=16 chromosomes."
+    "correctAnswer": "a",
+    "explanation": "Drones develop from unfertilised eggs by parthenogenesis and are haploid (16)."
   },
   {
     "id": "c12-zoo-2-mcq-3",
@@ -39,31 +39,31 @@ export const c12Zoo2Mcqs = [
       "D):   Sex-limited on the Y chromosome"
     ],
     "correctAnswer": "b",
-    "explanation": "Tight linkage between the yellow-body and white-eye genes on the X chromosome minimized crossing over, yielding 98.7% parental types."
+    "explanation": "Both genes lie close together on the X chromosome, so they rarely cross over."
   },
   {
     "id": "c12-zoo-2-mcq-4",
     "question": "Haemophilia is transmitted in families through which classical inheritance mode?",
     "options": [
       "A):   Autosomal dominant",
-      "B):   X-linked recessive (Criss-cross inheritance)",
+      "B):   Mitochondrial maternal",
       "C):   Y-linked holandric",
-      "D):   Mitochondrial maternal"
+      "D):   X-linked recessive (Criss-cross inheritance)"
     ],
-    "correctAnswer": "b",
-    "explanation": "Haemophilia is an X-linked recessive trait transmitted from carrier mothers to affected sons in a criss-cross pattern."
+    "correctAnswer": "d",
+    "explanation": "Haemophilia is X-linked recessive: carrier mothers pass it to their sons."
   },
   {
     "id": "c12-zoo-2-mcq-5",
     "question": "In Sickle Cell Anemia, the single base-pair point mutation in the 6th codon of the β-globin gene replaces:",
     "options": [
-      "A):   Valine with Glutamic acid",
-      "B):   Glutamic acid with Valine",
+      "A):   Glutamic acid with Valine",
+      "B):   Valine with Glutamic acid",
       "C):   Lysine with Glycine",
       "D):   Alanine with Aspartic acid"
     ],
-    "correctAnswer": "b",
-    "explanation": "A GAG → GUG mutation replaces hydrophilic Glutamic acid with hydrophobic Valine at the 6th position of the β-globin chain."
+    "correctAnswer": "a",
+    "explanation": "A GAG → GUG change puts valine in place of glutamic acid at position 6 of β-globin."
   },
   {
     "id": "c12-zoo-2-mcq-6",
@@ -75,7 +75,7 @@ export const c12Zoo2Mcqs = [
       "D):   47, +18"
     ],
     "correctAnswer": "c",
-    "explanation": "Down's syndrome is caused by Trisomy of autosome 21 (47, XX/XY, +21) due to meiotic non-disjunction."
+    "explanation": "Down's syndrome is trisomy of chromosome 21: 47, XX/XY, +21."
   },
   {
     "id": "c12-zoo-2-mcq-7",
@@ -87,19 +87,19 @@ export const c12Zoo2Mcqs = [
       "D):   46, XY (Normal male)"
     ],
     "correctAnswer": "a",
-    "explanation": "Turner's syndrome is caused by Monosomy X (45, X0), resulting in sterile females with underdeveloped secondary sexual characteristics."
+    "explanation": "Turner's syndrome (45, X0) lacks one X, giving sterile females with poor ovaries."
   },
   {
     "id": "c12-zoo-2-mcq-8",
     "question": "Klinefelter's Syndrome (47, XXY) in males is characteristically marked by:",
     "options": [
       "A):   Complete lack of facial hair only",
-      "B):   Gynaecomastia (breast enlargement) and sterility",
-      "C):   Abnormal clotting time",
+      "B):   Abnormal clotting time",
+      "C):   Gynaecomastia (breast enlargement) and sterility",
       "D):   Absence of testes"
     ],
-    "correctAnswer": "b",
-    "explanation": "Males with Klinefelter's syndrome possess an extra X chromosome (47, XXY), exhibiting gynaecomastia, tall stature, and azoospermia."
+    "correctAnswer": "c",
+    "explanation": "An extra X (47, XXY) gives Klinefelter males breast development and sterility."
   },
   {
     "id": "c12-zoo-2-mcq-9",
@@ -111,115 +111,115 @@ export const c12Zoo2Mcqs = [
       "D):   98%"
     ],
     "correctAnswer": "c",
-    "explanation": "Less than 2% of the human genome codes for proteins; the vast majority comprises repetitive non-coding regulatory sequences."
+    "explanation": "Less than 2% of the human genome codes for proteins."
   },
   {
     "id": "c12-zoo-2-mcq-10",
     "question": "The largest known gene in the human genome is:",
     "options": [
       "A):   Insulin gene",
-      "B):   Dystrophin gene",
+      "B):   p53 tumor suppressor",
       "C):   β-globin gene",
-      "D):   p53 tumor suppressor"
+      "D):   Dystrophin gene"
     ],
-    "correctAnswer": "b",
-    "explanation": "The Dystrophin gene located on the human X-chromosome spans approximately 2.4 million base pairs."
+    "correctAnswer": "d",
+    "explanation": "Dystrophin is the largest human gene, about 2.4 million bases long."
   },
   {
     "id": "c12-zoo-2-mcq-11",
     "question": "In DNA Fingerprinting, the hypervariable repetitive DNA sequences that serve as molecular markers are:",
     "options": [
-      "A):   ESTs",
-      "B):   VNTRs (Minisatellites)",
+      "A):   VNTRs (Minisatellites)",
+      "B):   ESTs",
       "C):   Exons",
       "D):   tRNA genes"
     ],
-    "correctAnswer": "b",
-    "explanation": "Variable Number of Tandem Repeats (VNTRs) exhibit high degree of allelic polymorphism, generating unique DNA band profiles."
+    "correctAnswer": "a",
+    "explanation": "VNTRs differ greatly between people, so they give each person a unique DNA pattern."
   },
   {
     "id": "c12-zoo-2-mcq-12",
     "question": "In the landmark Urey-Miller experiment (1953), which gaseous mixture was subjected to spark discharges at 800 °C?",
     "options": [
       "A):   CO₂, O₂, N₂, H₂O",
-      "B):   CH₄, NH₃, H₂, H₂O",
-      "C):   SO₂, NO₂, CH₄, O₂",
+      "B):   SO₂, NO₂, CH₄, O₂",
+      "C):   CH₄, NH₃, H₂, H₂O",
       "D):   CO, NH₃, Cl₂, H₂"
     ],
-    "correctAnswer": "b",
-    "explanation": "Miller and Urey used CH₄, NH₃, H₂, and water vapor in a reducing atmosphere, synthesizing simple amino acids."
+    "correctAnswer": "c",
+    "explanation": "Miller used CH₄, NH₃, H₂ and water vapour with sparks and got amino acids."
   },
   {
     "id": "c12-zoo-2-mcq-13",
     "question": "The forelimbs of a human, cheetah, whale, and bat share a similar skeletal plan but perform different functions. These are:",
     "options": [
       "A):   Analogous organs",
-      "B):   Homologous organs",
+      "B):   Atavistic traits",
       "C):   Vestigial structures",
-      "D):   Atavistic traits"
+      "D):   Homologous organs"
     ],
-    "correctAnswer": "b",
-    "explanation": "Homologous organs share common anatomical origin and basic architecture, reflecting divergent evolution."
+    "correctAnswer": "d",
+    "explanation": "Homologous organs have the same basic structure and origin but different functions."
   },
   {
     "id": "c12-zoo-2-mcq-14",
     "question": "The eye of an octopus and the eye of a mammal represent an example of:",
     "options": [
-      "A):   Divergent evolution",
-      "B):   Convergent evolution (Analogous organs)",
+      "A):   Convergent evolution (Analogous organs)",
+      "B):   Divergent evolution",
       "C):   Homologous evolution",
       "D):   Adaptive radiation"
     ],
-    "correctAnswer": "b",
-    "explanation": "Octopus and mammalian eyes evolved independently from different origins to perform similar visual functions (Convergent Evolution)."
+    "correctAnswer": "a",
+    "explanation": "Octopus and mammal eyes arose separately but do the same job: convergent evolution."
   },
   {
     "id": "c12-zoo-2-mcq-15",
     "question": "The shift from white-winged to dark melanic peppered moths in industrial England is a classic example of:",
     "options": [
       "A):   Stabilizing selection",
-      "B):   Directional natural selection",
-      "C):   Disruptive selection",
+      "B):   Disruptive selection",
+      "C):   Directional natural selection",
       "D):   Artificial breeding"
     ],
-    "correctAnswer": "b",
-    "explanation": "Industrial melanism demonstrates directional natural selection favoring soot-camouflaged melanic moths."
+    "correctAnswer": "c",
+    "explanation": "Soot favoured dark moths over white ones: directional natural selection."
   },
   {
     "id": "c12-zoo-2-mcq-16",
     "question": "Hugo de Vries based his Mutation Theory on experiments conducted on the plant:",
     "options": [
       "A):   Pisum sativum",
-      "B):   Oenothera lamarckiana (Evening Primrose)",
+      "B):   Drosophila melanogaster",
       "C):   Mirabilis jalapa",
-      "D):   Drosophila melanogaster"
+      "D):   Oenothera lamarckiana (Evening Primrose)"
     ],
-    "correctAnswer": "b",
-    "explanation": "Hugo de Vries studied the evening primrose (Oenothera lamarckiana) and proposed that evolution occurs via discontinuous mutations."
+    "correctAnswer": "d",
+    "explanation": "De Vries studied the evening primrose (Oenothera lamarckiana) to propose mutation theory."
   },
   {
     "id": "c12-zoo-2-mcq-17",
     "question": "In a population in Hardy-Weinberg equilibrium, the frequency of heterozygous individuals (Aa) is represented by:",
     "options": [
-      "A):   p²",
-      "B):   2pq",
+      "A):   2pq",
+      "B):   p²",
       "C):   q²",
       "D):   p + q"
     ],
-    "correctAnswer": "b",
-    "explanation": "In the Hardy-Weinberg equation (p² + 2pq + q² = 1), the term 2pq represents the frequency of heterozygous genotype Aa."
+    "correctAnswer": "a",
+    "explanation": "In p² + 2pq + q² = 1, the term 2pq is the frequency of heterozygotes (Aa)."
   },
   {
     "id": "c12-zoo-2-mcq-18",
     "question": "The Sewall Wright Effect is another term for which evolutionary phenomenon?",
     "options": [
       "A):   Natural selection",
-      "B):   Genetic Drift",
-      "C):   Gene flow",
+      "B):   Gene flow",
+      "C):   Genetic Drift",
       "D):   Adaptive radiation"
     ],
-    "correctAnswer": "b",
-    "explanation": "Genetic drift (random fluctuation in allele frequency in small populations) is also known as the Sewall Wright Effect."
+    "correctAnswer": "c",
+    "explanation": "Genetic drift, a chance change in gene frequency, is called the Sewall Wright effect."
   },
   {
     "id": "c12-zoo-2-mcq-19",
@@ -231,7 +231,7 @@ export const c12Zoo2Mcqs = [
       "D):   Industrial melanism"
     ],
     "correctAnswer": "b",
-    "explanation": "Darwin's finches radiating from an ancestral seed-eating finch into diverse feeding niches represent classical Adaptive Radiation."
+    "explanation": "Finches from one seed-eating ancestor spread into many food niches: adaptive radiation."
   },
   {
     "id": "c12-zoo-2-mcq-20",
@@ -243,7 +243,7 @@ export const c12Zoo2Mcqs = [
       "D):   Ramapithecus"
     ],
     "correctAnswer": "b",
-    "explanation": "Homo habilis ('Handy Man') was the first tool-maker with a cranial capacity of 650–800 cc and did not eat meat."
+    "explanation": "Homo habilis, the first tool maker, had a brain capacity of 650–800 cc."
   },
   {
     "id": "c12-zoo-2-mcq-21",
@@ -255,7 +255,7 @@ export const c12Zoo2Mcqs = [
       "D):   1600 cc"
     ],
     "correctAnswer": "b",
-    "explanation": "Homo erectus lived about 1.5 million years ago and possessed a cranial capacity of ~900 cc."
+    "explanation": "Homo erectus, about 1.5 million years ago, had a brain of about 900 cc."
   },
   {
     "id": "c12-zoo-2-mcq-22",
@@ -267,7 +267,7 @@ export const c12Zoo2Mcqs = [
       "D):   Dryopithecus"
     ],
     "correctAnswer": "b",
-    "explanation": "Neanderthal man had a brain capacity of 1400 cc, used hides, and practiced ceremonial burial of the dead."
+    "explanation": "Neanderthal man (1400 cc) used hides to protect the body and buried the dead."
   },
   {
     "id": "c12-zoo-2-mcq-23",
@@ -279,7 +279,7 @@ export const c12Zoo2Mcqs = [
       "D):   500,000 years ago"
     ],
     "correctAnswer": "b",
-    "explanation": "Modern humans (Homo sapiens) evolved in Africa between 75,000 and 10,000 years ago during the last ice age."
+    "explanation": "Modern Homo sapiens arose in Africa in the ice age, 75,000 to 10,000 years ago."
   },
   {
     "id": "c12-zoo-2-mcq-24",
@@ -291,7 +291,7 @@ export const c12Zoo2Mcqs = [
       "D):   Cystic fibrosis"
     ],
     "correctAnswer": "b",
-    "explanation": "Thalassemia is quantitative (decreased synthesis of normal globin chains), whereas sickle cell anemia is qualitative (defective mutant globin)."
+    "explanation": "Thalassemia means too little globin is made (quantitative); sickle cell is qualitative."
   },
   {
     "id": "c12-zoo-2-mcq-25",
@@ -303,6 +303,6 @@ export const c12Zoo2Mcqs = [
       "D):   Elephanta Caves"
     ],
     "correctAnswer": "b",
-    "explanation": "The Bhimbetka rock shelters in Raisen district, Madhya Pradesh, showcase prehistoric cave paintings dating back ~18,000 years."
+    "explanation": "Bhimbetka rock shelters in Madhya Pradesh have cave paintings about 18,000 years old."
   }
 ];

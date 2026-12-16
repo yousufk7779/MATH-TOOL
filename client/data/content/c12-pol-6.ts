@@ -18,7 +18,7 @@ export const c12Pol6Mcqs = [
       "D):   Flow of ideas and capital"
     ],
     "correctAnswer": "A",
-    "explanation": "Globalization is a multidimensional process involving the cross-border flow of ideas, capital, commodities, technology, and people."
+    "explanation": "Globalisation involves flows of ideas, capital, commodities and people across borders."
   },
   {
     "id": "c12-pol-6-mcq-2",
@@ -30,7 +30,7 @@ export const c12Pol6Mcqs = [
       "D):   2001"
     ],
     "correctAnswer": "B",
-    "explanation": "India introduced the landmark New Economic Policy (LPG) in July 1991 under Prime Minister P.V. Narasimha Rao and Finance Minister Dr. Manmohan Singh."
+    "explanation": "India adopted the LPG-based New Economic Policy in July 1991."
   },
   {
     "id": "c12-pol-6-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol6Mcqs = [
       "D):   Disarmament"
     ],
     "correctAnswer": "C",
-    "explanation": "Cultural Homogenization refers to the imposition of a uniform global culture (often Americanized Western consumerism) that marginalizes indigenous traditions."
+    "explanation": "Cultural homogenisation spreads one Western culture and pushes aside local traditions."
   },
   {
     "id": "c12-pol-6-mcq-4",
@@ -54,7 +54,7 @@ export const c12Pol6Mcqs = [
       "D):   Porto Alegre, Brazil"
     ],
     "correctAnswer": "D",
-    "explanation": "The inaugural meeting of the World Social Forum took place in Porto Alegre, Brazil in 2001 under the banner 'Another World is Possible'."
+    "explanation": "The first World Social Forum met in Porto Alegre, Brazil, in 2001."
   },
   {
     "id": "c12-pol-6-mcq-5",
@@ -78,7 +78,7 @@ export const c12Pol6Mcqs = [
       "D):   World Bank Annual Meeting"
     ],
     "correctAnswer": "B",
-    "explanation": "The historic 1999 Seattle protests mobilized thousands of union workers, environmentalists, and students against the WTO Ministerial Conference."
+    "explanation": "In 1999, workers and activists protested against the WTO Ministerial Meeting in Seattle."
   },
   {
     "id": "c12-pol-6-mcq-7",
@@ -90,7 +90,7 @@ export const c12Pol6Mcqs = [
       "D):   The establishment of a single world currency"
     ],
     "correctAnswer": "C",
-    "explanation": "Glocalization describes the creative modification of global products to conform to local traditions and tastes (e.g. McVeggie burgers in India)."
+    "explanation": "Glocalisation adapts global products to local tastes, like McVeggie burgers in India."
   },
   {
     "id": "c12-pol-6-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol6Mcqs = [
       "D):   Nationalization"
     ],
     "correctAnswer": "D",
-    "explanation": "The New Economic Policy (NEP) of 1991 is founded on LPG: Liberalization, Privatization, and Globalization. Nationalization was the policy of earlier decades."
+    "explanation": "The 1991 policy rests on LPG; nationalisation was the policy of earlier decades."
   },
   {
     "id": "c12-pol-6-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol6Mcqs = [
       "D):   The state now provides free food and housing to all citizens unconditionally"
     ],
     "correctAnswer": "A",
-    "explanation": "Under neoliberal globalization, the state withdraws from welfare and industrial production, becoming a minimalist state focused on law, order, and national defense."
+    "explanation": "Under globalisation the state cuts back welfare and becomes a minimalist state."
   },
   {
     "id": "c12-pol-6-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol6Mcqs = [
       "D):   All trade tariffs have been made illegal under international maritime law"
     ],
     "correctAnswer": "B",
-    "explanation": "Developed nations advocate for free movement of capital and goods, but enforce strict visa regimes that restrict the flow of labor from developing countries."
+    "explanation": "Rich nations let capital and goods move freely but restrict the movement of labour."
   },
   {
     "id": "c12-pol-6-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol6Mcqs = [
       "D):   Because the WTO mandated universal free university education"
     ],
     "correctAnswer": "C",
-    "explanation": "Leftist critics argue that globalization enriches corporate elites while dismantling labor rights, leading to privatization of PSUs and cuts to social subsidies."
+    "explanation": "The Left says globalisation hurts workers, weakens labour rights and cuts welfare."
   },
   {
     "id": "c12-pol-6-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol6Mcqs = [
       "D):   Protests by right-wing groups against commercialized Western events like Valentine's Day"
     ],
     "correctAnswer": "D",
-    "explanation": "Right-wing cultural groups in India resist Western cultural penetration, protesting events like Valentine's Day and the commercialization of native culture."
+    "explanation": "Right-wing groups protest Western events like Valentine's Day as cultural invasion."
   },
   {
     "id": "c12-pol-6-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol6Mcqs = [
       "D):   'Survival of the Fittest'"
     ],
     "correctAnswer": "A",
-    "explanation": "'Another World is Possible' is the official motto of the WSF, expressing resistance to neoliberal corporate globalization and seeking social justice."
+    "explanation": "'Another World is Possible' is the WSF motto against neoliberal globalisation."
   },
   {
     "id": "c12-pol-6-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol6Mcqs = [
       "D):   Disarmament verification"
     ],
     "correctAnswer": "B",
-    "explanation": "Bio-piracy means foreign companies patenting indigenous biological resources and traditional knowledge without consent or compensation; India successfully challenged such patents on neem and turmeric and key claims on basmati."
+    "explanation": "Bio-piracy is foreign firms patenting native resources like neem without consent."
   },
   {
     "id": "c12-pol-6-mcq-15",
@@ -186,7 +186,7 @@ export const c12Pol6Mcqs = [
       "D):   It has prohibited states from maintaining armies"
     ],
     "correctAnswer": "C",
-    "explanation": "Information technology provides states with advanced surveillance, big data, and administrative tools, enhancing their capacity to maintain domestic governance."
+    "explanation": "Information technology helps states collect information and govern better."
   },
   {
     "id": "c12-pol-6-mcq-16",
@@ -198,7 +198,7 @@ export const c12Pol6Mcqs = [
       "D):   Both A and R are true, and R is the correct explanation of A"
     ],
     "correctAnswer": "D",
-    "explanation": "Both statements are correct. Reducing globalization to mere economics ignores its profound impacts on the welfare functions of states and cultural identities."
+    "explanation": "Both true; globalisation has political and cultural effects, not only economic ones."
   },
   {
     "id": "c12-pol-6-mcq-17",
@@ -210,7 +210,7 @@ export const c12Pol6Mcqs = [
       "D):   Neither 1 nor 2"
     ],
     "correctAnswer": "A",
-    "explanation": "Both statements are factually accurate. The WSF was launched in 2001 in Brazil as a counter to Davos, and its 4th session took place in Mumbai in 2004."
+    "explanation": "Both are correct: the WSF began in Brazil in 2001 and met in Mumbai in 2004."
   },
   {
     "id": "c12-pol-6-mcq-18",
@@ -222,7 +222,7 @@ export const c12Pol6Mcqs = [
       "D):   Economic Disinvestment"
     ],
     "correctAnswer": "B",
-    "explanation": "Combining jeans with a traditional kurta is a prime example of cultural heterogenization (hybridity), where external fashion is combined with domestic apparel."
+    "explanation": "A kurta over jeans mixes foreign and local dress, which is cultural heterogenisation."
   },
   {
     "id": "c12-pol-6-mcq-19",
@@ -234,7 +234,7 @@ export const c12Pol6Mcqs = [
       "D):   The total elimination of poverty across rural India"
     ],
     "correctAnswer": "C",
-    "explanation": "The severe 1991 balance-of-payments crisis forced India to seek an emergency IMF loan and to open its economy through the LPG reforms of the New Economic Policy."
+    "explanation": "The 1991 balance-of-payments crisis forced India to adopt the LPG reforms."
   },
   {
     "id": "c12-pol-6-mcq-20",
@@ -246,6 +246,6 @@ export const c12Pol6Mcqs = [
       "D):   Right-wing cultural conservatives"
     ],
     "correctAnswer": "D",
-    "explanation": "Right-wing critics focus on cultural protectionism, arguing that Western consumerism corrodes traditional family, community, and national values."
+    "explanation": "Right-wing critics say globalisation harms traditional culture and values."
   }
 ];

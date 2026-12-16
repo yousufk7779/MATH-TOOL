@@ -184,6 +184,126 @@ export const c7Math13: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "Using F + V − E = 2 ⇒ 5 + 6 − E = 2 ⇒ 11 − E = 2 ⇒ E = 9 edges."
+    },
+    {
+      "id": "c7m13-mcq-11",
+      "question": "On a die, the dots on opposite faces always add up to:",
+      "options": [
+        "A):   6",
+        "B):   12",
+        "C):   7",
+        "D):   10"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Opposite faces of a die always have a total of seven dots."
+    },
+    {
+      "id": "c7m13-mcq-12",
+      "question": "How many edges does a cuboid have?",
+      "options": [
+        "A):   6",
+        "B):   8",
+        "C):   10",
+        "D):   12"
+      ],
+      "correctAnswer": "D",
+      "explanation": "A cuboid has 12 edges, like a cube."
+    },
+    {
+      "id": "c7m13-mcq-13",
+      "question": "What is the shape of each face of a cube?",
+      "options": [
+        "A):   Triangle",
+        "B):   Circle",
+        "C):   Rectangle",
+        "D):   Square"
+      ],
+      "correctAnswer": "D",
+      "explanation": "A cube has 6 faces and each face is a square."
+    },
+    {
+      "id": "c7m13-mcq-14",
+      "question": "Which solid has only a curved surface and no flat face?",
+      "options": [
+        "A):   Sphere",
+        "B):   Cone",
+        "C):   Cylinder",
+        "D):   Cube"
+      ],
+      "correctAnswer": "A",
+      "explanation": "A sphere has one curved surface, with no flat face, edge or vertex."
+    },
+    {
+      "id": "c7m13-mcq-15",
+      "question": "A bulb is right above a ball. What is the shape of its shadow?",
+      "options": [
+        "A):   Square",
+        "B):   Triangle",
+        "C):   Rectangle",
+        "D):   Circle"
+      ],
+      "correctAnswer": "D",
+      "explanation": "A ball casts a circular shadow when light falls from right above."
+    },
+    {
+      "id": "c7m13-mcq-16",
+      "question": "A bulb is right above a cube. What is the shape of its shadow?",
+      "options": [
+        "A):   Circle",
+        "B):   Triangle",
+        "C):   Square",
+        "D):   Oval"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Light from right above shows the square top face as the shadow."
+    },
+    {
+      "id": "c7m13-mcq-17",
+      "question": "On which paper do we draw an isometric sketch?",
+      "options": [
+        "A):   Isometric dot paper",
+        "B):   Squared paper",
+        "C):   Lined paper",
+        "D):   Tracing paper"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Isometric sketches are drawn on isometric dot paper."
+    },
+    {
+      "id": "c7m13-mcq-18",
+      "question": "What shape do you get when you cut an ice-cream cone horizontally?",
+      "options": [
+        "A):   Triangle",
+        "B):   Square",
+        "C):   Rectangle",
+        "D):   Circle"
+      ],
+      "correctAnswer": "D",
+      "explanation": "A horizontal cut of a cone gives a circle."
+    },
+    {
+      "id": "c7m13-mcq-19",
+      "question": "How many flat faces does a cylinder have?",
+      "options": [
+        "A):   1",
+        "B):   0",
+        "C):   2",
+        "D):   3"
+      ],
+      "correctAnswer": "C",
+      "explanation": "A cylinder has 2 flat circular faces, at the top and bottom."
+    },
+    {
+      "id": "c7m13-mcq-20",
+      "question": "The net of a cylinder has two circles and one:",
+      "options": [
+        "A):   Triangle",
+        "B):   Square",
+        "C):   Cone",
+        "D):   Rectangle"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The curved surface of a cylinder opens out into a rectangle."
     }
   ]
 };

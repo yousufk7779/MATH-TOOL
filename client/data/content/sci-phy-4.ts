@@ -707,24 +707,24 @@ export const sciPhy4: ChapterContent = {
       "id": "sp4-mcq-1",
       "question": "Magnetic field lines outside a bar magnet go from:",
       "options": [
-        "A):   S to N",
-        "B):   N to S",
+        "A):   N to S",
+        "B):   S to N",
         "C):   Centre to ends",
         "D):   They do not exist outside"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Outside a magnet, field lines emerge from the north pole and enter the south pole."
     },
     {
       "id": "sp4-mcq-2",
       "question": "Two magnetic field lines never intersect because:",
       "options": [
-        "A):   They are parallel",
-        "B):   The field would have two directions at one point",
+        "A):   The field would have two directions at one point",
+        "B):   They are parallel",
         "C):   They repel each other",
         "D):   They are circles"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "At an intersection a compass would point two ways, which is impossible."
     },
     {
@@ -732,23 +732,23 @@ export const sciPhy4: ChapterContent = {
       "question": "Where the field lines are closer, the magnetic field is:",
       "options": [
         "A):   Weaker",
-        "B):   Stronger",
+        "B):   Reversed",
         "C):   Zero",
-        "D):   Reversed"
+        "D):   Stronger"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "The density of field lines indicates the strength of the field."
     },
     {
       "id": "sp4-mcq-4",
       "question": "The magnetic field around a straight current-carrying wire is in the form of:",
       "options": [
-        "A):   Straight lines",
-        "B):   Concentric circles",
+        "A):   Concentric circles",
+        "B):   Straight lines",
         "C):   Radial lines",
         "D):   Ellipses"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "The field lines are concentric circles centred on the wire."
     },
     {
@@ -756,23 +756,23 @@ export const sciPhy4: ChapterContent = {
       "question": "The direction of the field around a straight conductor is given by:",
       "options": [
         "A):   Fleming's left-hand rule",
-        "B):   Right-hand thumb rule",
+        "B):   Lenz's law",
         "C):   Fleming's right-hand rule",
-        "D):   Lenz's law"
+        "D):   Right-hand thumb rule"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Thumb along current; curled fingers give the field direction."
     },
     {
       "id": "sp4-mcq-6",
       "question": "The magnetic field inside a long solenoid is:",
       "options": [
-        "A):   Zero",
-        "B):   Uniform",
+        "A):   Uniform",
+        "B):   Zero",
         "C):   Maximum at the ends",
         "D):   Circular"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Inside a long solenoid the field lines are parallel and equally spaced."
     },
     {
@@ -780,23 +780,23 @@ export const sciPhy4: ChapterContent = {
       "question": "A soft iron core placed in a current-carrying solenoid forms:",
       "options": [
         "A):   A permanent magnet",
-        "B):   An electromagnet",
+        "B):   A fuse",
         "C):   A generator",
-        "D):   A fuse"
+        "D):   An electromagnet"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "The core gets strongly magnetised while the current flows."
     },
     {
       "id": "sp4-mcq-8",
       "question": "The force on a current-carrying conductor in a magnetic field is maximum when the current is:",
       "options": [
-        "A):   Parallel to the field",
-        "B):   Perpendicular to the field",
+        "A):   Perpendicular to the field",
+        "B):   Parallel to the field",
         "C):   At 45° to the field",
         "D):   Zero"
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "The force is largest when the current is at right angles to the field."
     },
     {
@@ -821,7 +821,7 @@ export const sciPhy4: ChapterContent = {
         "D):   Charge"
       ],
       "correctAnswer": "C",
-      "explanation": "The force is perpendicular to the motion, so only the direction (velocity) changes, not the speed."
+      "explanation": "The force is perpendicular to motion, so only direction (velocity) changes, not speed."
     },
     {
       "id": "sp4-mcq-11",
@@ -977,7 +977,7 @@ export const sciPhy4: ChapterContent = {
         "D):   The neutral wire only"
       ],
       "correctAnswer": "B",
-      "explanation": "The fuse is in series in the live wire so it can break the circuit when the current is too large."
+      "explanation": "The fuse is in series in the live wire, so it can break the circuit on excess current."
     },
     {
       "id": "sp4-mcq-24",

@@ -97,7 +97,7 @@ export const mathCh1: ChapterContent = {
       "D):   Natural numbers"
     ],
     "correctAnswer": "C",
-    "explanation": "According to the Fundamental Theorem of Arithmetic, every composite number can be uniquely factorised into prime numbers."
+    "explanation": "By the Fundamental Theorem of Arithmetic, every composite number is a product of primes."
   },
   {
     "id": "ch1-mcq-3",
@@ -109,7 +109,7 @@ export const mathCh1: ChapterContent = {
       "D):   HCF ÷ LCM = a × b"
     ],
     "correctAnswer": "C",
-    "explanation": "For any two positive integers a and b, the product of their HCF and LCM is always equal to the product of the two numbers (HCF × LCM = a × b)."
+    "explanation": "For two positive integers a and b, HCF × LCM is always equal to a × b."
   },
   {
     "id": "ch1-mcq-4",
@@ -121,7 +121,7 @@ export const mathCh1: ChapterContent = {
       "D):   An integer"
     ],
     "correctAnswer": "B",
-    "explanation": "√5 cannot be expressed as a ratio of two co-prime integers p/q. Its decimal expansion is non-terminating and non-recurring, so it is irrational."
+    "explanation": "√5 cannot be written in the form p/q, so it is an irrational number."
   },
   {
     "id": "ch1-mcq-5",
@@ -145,19 +145,19 @@ export const mathCh1: ChapterContent = {
       "D):   Both 2 and 7"
     ],
     "correctAnswer": "B",
-    "explanation": "Any number ending in 0 is divisible by 10. Since 10 = 2 × 5, its prime factorisation must contain both 2 and 5."
+    "explanation": "A number ending in 0 is divisible by 10 = 2 × 5, so it has both 2 and 5 as factors."
   },
   {
     "id": "ch1-mcq-7",
     "question": "The sum of a rational number and an irrational number is always:",
     "options": [
       "A):   Rational",
-      "B):   Irrational",
+      "B):   Zero",
       "C):   An integer",
-      "D):   Zero"
+      "D):   Irrational"
     ],
-    "correctAnswer": "B",
-    "explanation": "The sum or difference of a rational number and an irrational number is always an irrational number."
+    "correctAnswer": "D",
+    "explanation": "The sum of a rational number and an irrational number is always irrational."
   },
   {
     "id": "ch1-mcq-8",
@@ -169,7 +169,7 @@ export const mathCh1: ChapterContent = {
       "D):   √4"
     ],
     "correctAnswer": "C",
-    "explanation": "√4 = 2 (rational). 2 and 0.5 are rational. √2 is irrational because 2 is a non-square prime."
+    "explanation": "√2 is irrational, while 2, 0.5 and √4 = 2 are all rational."
   },
   {
     "id": "ch1-mcq-9",
@@ -188,12 +188,12 @@ export const mathCh1: ChapterContent = {
     "question": "The product of a non-zero rational number and an irrational number is:",
     "options": [
       "A):   Always rational",
-      "B):   Always irrational",
-      "C):   Sometimes rational",
-      "D):   Zero"
+      "B):   Sometimes rational",
+      "C):   Zero",
+      "D):   Always irrational"
     ],
-    "correctAnswer": "B",
-    "explanation": "Multiplying any non-zero rational number with an irrational number always yields an irrational number."
+    "correctAnswer": "D",
+    "explanation": "A non-zero rational number times an irrational number is always irrational."
   },
   {
     "id": "ch1-mcq-11",
@@ -229,7 +229,7 @@ export const mathCh1: ChapterContent = {
       "D):   p / q"
     ],
     "correctAnswer": "B",
-    "explanation": "By definition, two numbers are co-prime if their Highest Common Factor (HCF) is strictly 1."
+    "explanation": "Co-prime numbers have no common factor other than 1, so their HCF is 1."
   },
   {
     "id": "ch1-mcq-14",
@@ -241,7 +241,7 @@ export const mathCh1: ChapterContent = {
       "D):   Neither prime nor composite"
     ],
     "correctAnswer": "B",
-    "explanation": "7 × 11 × 13 + 13 = 13 × (77 + 1) = 13 × 78. Since it has factors 13 and 78 other than 1 and itself, it is a composite number."
+    "explanation": "7 × 11 × 13 + 13 = 13 × 78, so it is a composite number."
   },
   {
     "id": "ch1-mcq-15",
@@ -254,6 +254,66 @@ export const mathCh1: ChapterContent = {
     ],
     "correctAnswer": "C",
     "explanation": "144 = 2 × 2 × 2 × 2 × 3 × 3 = 2⁴ × 3². The exponent of 2 is 4."
+  },
+  {
+    "id": "ch1-mcq-16",
+    "question": "The prime factorisation of 156 is:",
+    "options": [
+      "A):   2² × 3 × 13",
+      "B):   2 × 3² × 13",
+      "C):   2² × 3² × 13",
+      "D):   2³ × 3 × 13"
+    ],
+    "correctAnswer": "A",
+    "explanation": "156 = 2 × 2 × 3 × 13 = 2² × 3 × 13."
+  },
+  {
+    "id": "ch1-mcq-17",
+    "question": "Why can the number 6ⁿ never end with the digit 0?",
+    "options": [
+      "A):   Its prime factors do not include 5",
+      "B):   It is always an odd number",
+      "C):   It is always a prime number",
+      "D):   Its prime factors include 7"
+    ],
+    "correctAnswer": "A",
+    "explanation": "6ⁿ = 2ⁿ × 3ⁿ has no factor 5, so it is not divisible by 10."
+  },
+  {
+    "id": "ch1-mcq-18",
+    "question": "If HCF(a, b) = 4 and a × b = 96, then LCM(a, b) is:",
+    "options": [
+      "A):   12",
+      "B):   384",
+      "C):   92",
+      "D):   24"
+    ],
+    "correctAnswer": "D",
+    "explanation": "LCM = (a × b) ÷ HCF = 96 ÷ 4 = 24."
+  },
+  {
+    "id": "ch1-mcq-19",
+    "question": "The HCF of 8, 9 and 25 is:",
+    "options": [
+      "A):   0",
+      "B):   2",
+      "C):   5",
+      "D):   1"
+    ],
+    "correctAnswer": "D",
+    "explanation": "8 = 2³, 9 = 3² and 25 = 5² have no common prime factor, so HCF = 1."
+  },
+  {
+    "id": "ch1-mcq-20",
+    "question": "To prove that √2 is irrational, we first assume that √2 is:",
+    "options": [
+      "A):   irrational",
+      "B):   a prime number",
+      "C):   an integer",
+      "D):   rational"
+    ],
+    "correctAnswer": "D",
+    "explanation": "We assume √2 is rational and then reach a contradiction."
   }
 ],
   isHtmlView: true,

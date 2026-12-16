@@ -134,6 +134,126 @@ export const c7Hist5: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>Tribal societies passed on their traditions by word of mouth.</div>"
+    },
+    {
+      "id": "c7h5-mcq-11",
+      "question": "<div style='text-align: justify;'>A chaurasi in the Gond kingdom was a unit of how many villages?</div>",
+      "options": [
+        "A):   12",
+        "B):   50",
+        "C):   84",
+        "D):   100"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A chaurasi was a unit of 84 villages.</div>"
+    },
+    {
+      "id": "c7h5-mcq-12",
+      "question": "<div style='text-align: justify;'>Which tribes were powerful in North-West India?</div>",
+      "options": [
+        "A):   Ahoms and Gonds",
+        "B):   Bhils and Gonds",
+        "C):   Nagas and Ahoms",
+        "D):   Khokhars and Gakkhars"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Khokhars, Gakkhars and Balochis were powerful in North-West India.</div>"
+    },
+    {
+      "id": "c7h5-mcq-13",
+      "question": "<div style='text-align: justify;'>People who move from one place to another for their livelihood are called:</div>",
+      "options": [
+        "A):   Nomads",
+        "B):   Peasants",
+        "C):   Zamindars",
+        "D):   Scribes"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Nomads move from place to place for their livelihood.</div>"
+    },
+    {
+      "id": "c7h5-mcq-14",
+      "question": "<div style='text-align: justify;'>What kind of farming did the Gonds practise?</div>",
+      "options": [
+        "A):   Terrace farming",
+        "B):   Plantation farming",
+        "C):   Shifting cultivation",
+        "D):   Irrigated rice farming"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Gonds practised shifting cultivation.</div>"
+    },
+    {
+      "id": "c7h5-mcq-15",
+      "question": "<div style='text-align: justify;'>In Ahom society, a clan was called a:</div>",
+      "options": [
+        "A):   Tanda",
+        "B):   Paik",
+        "C):   Garh",
+        "D):   Khel"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A khel was a clan in Ahom society.</div>"
+    },
+    {
+      "id": "c7h5-mcq-16",
+      "question": "<div style='text-align: justify;'>Sib Singh was a ruler of which state?</div>",
+      "options": [
+        "A):   Garha Katanga",
+        "B):   Awadh",
+        "C):   Mewar",
+        "D):   Ahom state"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Sib Singh was a ruler of the Ahom state.</div>"
+    },
+    {
+      "id": "c7h5-mcq-17",
+      "question": "<div style='text-align: justify;'>Rani Durgawati ruled which kingdom?</div>",
+      "options": [
+        "A):   Garha Katanga",
+        "B):   Ahom state",
+        "C):   Bengal",
+        "D):   Kashmir"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Rani Durgawati was the ruler of Garha Katanga.</div>"
+    },
+    {
+      "id": "c7h5-mcq-18",
+      "question": "<div style='text-align: justify;'>Where did the Bhils mainly live?</div>",
+      "options": [
+        "A):   North-east India",
+        "B):   Kashmir",
+        "C):   Western and central India",
+        "D):   Sri Lanka"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Bhils lived mainly in western and central India.</div>"
+    },
+    {
+      "id": "c7h5-mcq-19",
+      "question": "<div style='text-align: justify;'>What did nomads give to settled farmers in exchange for grain?</div>",
+      "options": [
+        "A):   Iron tools",
+        "B):   Gold coins",
+        "C):   Wool, ghee and milk",
+        "D):   Printed books"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Nomads gave wool, ghee and milk for grain, cloth and utensils.</div>"
+    },
+    {
+      "id": "c7h5-mcq-20",
+      "question": "<div style='text-align: justify;'>When tribes formed states, many tribal chiefs became:</div>",
+      "options": [
+        "A):   Banjaras",
+        "B):   Nomads",
+        "C):   Paiks",
+        "D):   Rajputs"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>As tribal states grew, tribal chiefs became Rajputs.</div>"
     }
   ],
   "summary": [],

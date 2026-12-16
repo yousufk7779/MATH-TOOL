@@ -102,7 +102,7 @@ export const mathCh13: ChapterContent = {
       "D):   Mode = 2 Mean − 3 Median"
     ],
     "correctAnswer": "A",
-    "explanation": "Karl Pearson's empirical formula states that 3 Median = Mode + 2 Mean. Rearranging gives Mode = 3 Median − 2 Mean."
+    "explanation": "3 Median = Mode + 2 Mean, so Mode = 3 Median − 2 Mean."
   },
   {
     "id": "ch13-mcq-2",
@@ -114,7 +114,7 @@ export const mathCh13: ChapterContent = {
       "D):   5"
     ],
     "correctAnswer": "A",
-    "explanation": "The frequency of 2 is 3, frequency of 3 is 2, and other numbers appear once. Since 2 occurs most frequently (3 times), the mode is 2."
+    "explanation": "2 occurs three times, more than any other number, so the mode is 2."
   },
   {
     "id": "ch13-mcq-3",
@@ -126,7 +126,7 @@ export const mathCh13: ChapterContent = {
       "D):   4"
     ],
     "correctAnswer": "B",
-    "explanation": "Σfi = 3 + 2 + 3 + 1 + 2 = 11. Σfixi = (2×3) + (4×2) + (6×3) + (10×1) + 2(p+5) = 6 + 8 + 18 + 10 + 2p + 10 = 52 + 2p. Mean = (52 + 2p)/11 = 6 ⇒ 52 + 2p = 66 ⇒ 2p = 14 ⇒ p = 7."
+    "explanation": "Σfi = 11 and Σfixi = 52 + 2p, so (52 + 2p)/11 = 6 gives p = 7."
   },
   {
     "id": "ch13-mcq-4",
@@ -138,7 +138,7 @@ export const mathCh13: ChapterContent = {
       "D):   Equal to total frequency"
     ],
     "correctAnswer": "C",
-    "explanation": "By the fundamental mathematical property of arithmetic mean, Σfi(xi − x̄) = Σfixi − x̄Σfi = Nx̄ − Nx̄ = 0."
+    "explanation": "Σfi(xi − x̄) = Σfixi − x̄Σfi = 0, so the sum is always zero."
   },
   {
     "id": "ch13-mcq-5",
@@ -150,7 +150,7 @@ export const mathCh13: ChapterContent = {
       "D):   (xi − a) / h"
     ],
     "correctAnswer": "D",
-    "explanation": "In the step-deviation method, ui represents the reduced deviation of class mark xi from assumed mean a divided by the common class size h, i.e., ui = (xi − a)/h."
+    "explanation": "In the step-deviation method, ui = (xi − a)/h, where h is the class size."
   },
   {
     "id": "ch13-mcq-6",
@@ -162,7 +162,7 @@ export const mathCh13: ChapterContent = {
       "D):   Evenly distributed throughout the whole distribution"
     ],
     "correctAnswer": "A",
-    "explanation": "For grouped frequency distributions, we replace the entire class interval by its mid-point (class mark xi = (upper + lower)/2) as the single representative value."
+    "explanation": "Each class is represented by its class mark, the mid-point of the class."
   },
   {
     "id": "ch13-mcq-7",
@@ -174,7 +174,7 @@ export const mathCh13: ChapterContent = {
       "D):   Class mark"
     ],
     "correctAnswer": "B",
-    "explanation": "To find the median of grouped data, we need cumulative frequencies (cf) to locate the median class where cf first exceeds or equals n/2."
+    "explanation": "Cumulative frequencies are needed to find the median class."
   },
   {
     "id": "ch13-mcq-8",
@@ -186,7 +186,7 @@ export const mathCh13: ChapterContent = {
       "D):   Quartiles"
     ],
     "correctAnswer": "A",
-    "explanation": "The median is the abscissa where the less-than and more-than ogives intersect, the total frequency n is the last cumulative frequency, and quartiles are read at n/4 and 3n/4. The mean cannot be read directly from an ogive."
+    "explanation": "Median, n and quartiles can be read from an ogive, but the mean cannot."
   },
   {
     "id": "ch13-mcq-9",
@@ -198,7 +198,7 @@ export const mathCh13: ChapterContent = {
       "D):   Range"
     ],
     "correctAnswer": "C",
-    "explanation": "The intersection point of the 'less than' and 'more than' ogives occurs at cumulative frequency n/2 on the y-axis, and its corresponding x-coordinate (abscissa) gives the Median."
+    "explanation": "The two ogives meet at cf = n/2, and the x-coordinate of that point is the median."
   },
   {
     "id": "ch13-mcq-10",
@@ -210,7 +210,7 @@ export const mathCh13: ChapterContent = {
       "D):   10"
     ],
     "correctAnswer": "C",
-    "explanation": "Mean of first n natural numbers = [n(n+1)/2] / n = (n+1)/2. Given (n+1)/2 = 5n/9 ⇒ 9(n+1) = 10n ⇒ 9n + 9 = 10n ⇒ n = 9."
+    "explanation": "(n + 1)/2 = 5n/9 gives 9n + 9 = 10n, so n = 9."
   },
   {
     "id": "ch13-mcq-11",
@@ -234,7 +234,7 @@ export const mathCh13: ChapterContent = {
       "D):   25"
     ],
     "correctAnswer": "D",
-    "explanation": "Modal class has max frequency (20) ⇒ Modal class = 15–20 (lower limit = 15). Total frequency n = 66, n/2 = 33. cf: 10, 25, 37. cf ≥ 33 is 37 ⇒ Median class = 10–15 (lower limit = 10). Sum = 15 + 10 = 25."
+    "explanation": "Modal class 15–20 (f = 20); n/2 = 33 gives median class 10–15; 15 + 10 = 25."
   },
   {
     "id": "ch13-mcq-13",
@@ -258,7 +258,7 @@ export const mathCh13: ChapterContent = {
       "D):   11"
     ],
     "correctAnswer": "C",
-    "explanation": "The first 8 primes in order are 2, 3, 5, 7, 11, 13, 17, 19. Since n = 8 (even), Median = average of 4th and 5th terms = (7 + 11) / 2 = 18 / 2 = 9."
+    "explanation": "n = 8, so median = (4th + 5th)/2 = (7 + 11)/2 = 9."
   },
   {
     "id": "ch13-mcq-15",
@@ -270,7 +270,7 @@ export const mathCh13: ChapterContent = {
       "D):   x̄"
     ],
     "correctAnswer": "C",
-    "explanation": "If every observation xi is multiplied by k, new sum = Σkxi = kΣxi. Dividing by n gives New Mean = k(Σxi/n) = kx̄."
+    "explanation": "Multiplying every value by k makes the sum k times, so the mean becomes kx̄."
   },
   {
     "id": "ch13-mcq-16",
@@ -282,7 +282,7 @@ export const mathCh13: ChapterContent = {
       "D):   Frequency of the class preceding the modal class"
     ],
     "correctAnswer": "D",
-    "explanation": "In the mode formula, f₁ is the frequency of the modal class, f₀ is the frequency of the preceding class, and f₂ is the frequency of the succeeding class."
+    "explanation": "f₀ is the frequency of the class just before the modal class."
   },
   {
     "id": "ch13-mcq-17",
@@ -294,7 +294,7 @@ export const mathCh13: ChapterContent = {
       "D):   17"
     ],
     "correctAnswer": "B",
-    "explanation": "Sum = 5x + 20. Mean = (5x + 20)/5 = x + 4 = 11 ⇒ x = 7. The last three observations are x+4, x+6, x+8 = 11, 13, 15. Their mean = (11 + 13 + 15)/3 = 39/3 = 13."
+    "explanation": "x + 4 = 11 gives x = 7, so the last three are 11, 13, 15 with mean 13."
   },
   {
     "id": "ch13-mcq-18",
@@ -306,7 +306,7 @@ export const mathCh13: ChapterContent = {
       "D):   Standard Deviation"
     ],
     "correctAnswer": "D",
-    "explanation": "Mean, Median, and Mode are measures of central tendency (location). Standard Deviation is a measure of dispersion (spread)."
+    "explanation": "Standard deviation measures spread, not central tendency."
   },
   {
     "id": "ch13-mcq-19",
@@ -318,19 +318,19 @@ export const mathCh13: ChapterContent = {
       "D):   30–40"
     ],
     "correctAnswer": "A",
-    "explanation": "Frequencies: 0–10: 3; 10–20: 12 − 3 = 9; 20–30: 20 − 12 = 8; 30–40: 25 − 20 = 5. The highest frequency is 9 in the interval 10–20, so 10–20 is the modal class."
+    "explanation": "Frequencies are 3, 9, 8, 5; the highest is 9, so 10–20 is the modal class."
   },
   {
     "id": "ch13-mcq-20",
-    "question": "If a variable takes values 0, 1, 2, ..., n with frequencies proportional to binomial coefficients nC0, nC1, ..., nCn, the mean is:",
+    "question": "The mean of 2, 4, 6, 8 and 10 is:",
     "options": [
-      "A):   n / 2",
-      "B):   (n + 1) / 2",
-      "C):   n",
-      "D):   2n"
+      "A):   6",
+      "B):   5",
+      "C):   8",
+      "D):   30"
     ],
     "correctAnswer": "A",
-    "explanation": "For a symmetric binomial distribution with p = 1/2, the mean is E[X] = np = n(1/2) = n/2."
+    "explanation": "Mean = (2 + 4 + 6 + 8 + 10)/5 = 30/5 = 6."
   },
   {
     "id": "ch13-mcq-21",
@@ -342,7 +342,7 @@ export const mathCh13: ChapterContent = {
       "D):   25.0"
     ],
     "correctAnswer": "D",
-    "explanation": "Median = l + [(n/2 − cf)/f] × h = 20 + [(25 − 18)/14] × 10 = 20 + [7/14] × 10 = 20 + (1/2) × 10 = 20 + 5 = 25.0."
+    "explanation": "Median = 20 + [(25 − 18)/14] × 10 = 20 + 5 = 25."
   },
   {
     "id": "ch13-mcq-22",
@@ -366,7 +366,7 @@ export const mathCh13: ChapterContent = {
       "D):   24"
     ],
     "correctAnswer": "B",
-    "explanation": "By empirical formula: Mode = 3 Median − 2 Mean ⇒ Mode − Median = 2 Median − 2 Mean = 2(Median − Mean). Given Mode − Median = 24 ⇒ 2(Median − Mean) = 24 ⇒ Median − Mean = 12."
+    "explanation": "Mode − Median = 2(Median − Mean) = 24, so Median − Mean = 12."
   },
   {
     "id": "ch13-mcq-24",
@@ -378,7 +378,7 @@ export const mathCh13: ChapterContent = {
       "D):   Neither change of origin nor scale"
     ],
     "correctAnswer": "C",
-    "explanation": "Subtracting assumed mean 'a' is a change of origin, and dividing by class size 'h' is a change of scale. Step-deviation utilizes both transformations."
+    "explanation": "Subtracting a shifts the origin and dividing by h changes the scale."
   },
   {
     "id": "ch13-mcq-25",
@@ -390,7 +390,7 @@ export const mathCh13: ChapterContent = {
       "D):   36"
     ],
     "correctAnswer": "D",
-    "explanation": "Initial sum = 20 × 35 = 700. Correct sum = 700 − 25 + 45 = 720. Correct mean = 720 / 20 = 36."
+    "explanation": "Correct sum = 700 − 25 + 45 = 720, so mean = 720/20 = 36."
   }
 ],
   isHtmlView: true,

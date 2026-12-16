@@ -169,6 +169,126 @@ export const c7Math5: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "If two parallel lines are cut by a transversal, the interior angles on the same side add up to 180°."
+    },
+    {
+      "id": "m11",
+      "question": "Which pair of angles is complementary?",
+      "options": [
+        "A):   40°, 50°",
+        "B):   60°, 60°",
+        "C):   100°, 80°",
+        "D):   30°, 70°"
+      ],
+      "correctAnswer": "A",
+      "explanation": "40° + 50° = 90°, so the two angles are complementary."
+    },
+    {
+      "id": "m12",
+      "question": "Which pair of angles is supplementary?",
+      "options": [
+        "A):   50°, 40°",
+        "B):   110°, 70°",
+        "C):   90°, 45°",
+        "D):   120°, 70°"
+      ],
+      "correctAnswer": "B",
+      "explanation": "110° + 70° = 180°, so the two angles are supplementary."
+    },
+    {
+      "id": "m13",
+      "question": "An angle that is equal to its complement measures:",
+      "options": [
+        "A):   90°",
+        "B):   30°",
+        "C):   60°",
+        "D):   45°"
+      ],
+      "correctAnswer": "D",
+      "explanation": "x + x = 90° gives x = 45°."
+    },
+    {
+      "id": "m14",
+      "question": "Adjacent angles have a common vertex and a common:",
+      "options": [
+        "A):   interior point",
+        "B):   measure",
+        "C):   arm",
+        "D):   supplement"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Adjacent angles share a common vertex and a common arm."
+    },
+    {
+      "id": "m15",
+      "question": "One angle of a linear pair is 70°. The other angle is:",
+      "options": [
+        "A):   20°",
+        "B):   110°",
+        "C):   70°",
+        "D):   290°"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Angles of a linear pair add up to 180°: 180° − 70° = 110°."
+    },
+    {
+      "id": "m16",
+      "question": "Two lines intersect and one angle formed is 40°. Its vertically opposite angle is:",
+      "options": [
+        "A):   140°",
+        "B):   50°",
+        "C):   320°",
+        "D):   40°"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Vertically opposite angles are equal, so it is also 40°."
+    },
+    {
+      "id": "m17",
+      "question": "A line that cuts two or more lines at different points is called a:",
+      "options": [
+        "A):   transversal",
+        "B):   ray",
+        "C):   linear pair",
+        "D):   diagonal"
+      ],
+      "correctAnswer": "A",
+      "explanation": "A transversal intersects two or more lines at different points."
+    },
+    {
+      "id": "m18",
+      "question": "If a ∥ b, corresponding angles are:",
+      "options": [
+        "A):   Supplementary",
+        "B):   Complementary",
+        "C):   Equal",
+        "D):   Always 90°"
+      ],
+      "correctAnswer": "C",
+      "explanation": "When a transversal cuts parallel lines, corresponding angles are equal."
+    },
+    {
+      "id": "m19",
+      "question": "Two parallel lines are cut by a transversal. One interior angle on the same side is 75°. The other is:",
+      "options": [
+        "A):   105°",
+        "B):   75°",
+        "C):   15°",
+        "D):   285°"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Interior angles on the same side add up to 180°: 180° − 75° = 105°."
+    },
+    {
+      "id": "m20",
+      "question": "Two lines are parallel if a pair of alternate interior angles is:",
+      "options": [
+        "A):   supplementary",
+        "B):   unequal",
+        "C):   complementary",
+        "D):   equal"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Equal alternate interior angles show that the two lines are parallel."
     }
   ],
   "summary": []

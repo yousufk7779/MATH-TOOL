@@ -20,7 +20,7 @@ export const c11Pol15Mcqs = [
       "D):   Karl Marx"
     ],
     "correctAnswer": "A",
-    "explanation": "Harold J. Laski in 'A Grammar of Politics' (1925) emphasized that the ethical benchmark and legitimacy of a state lie in the rights it protects."
+    "explanation": "In 'A Grammar of Politics' (1925), Laski judged a state by the rights it maintains."
   },
   {
     "id": "c11-pol-15-mcq-2",
@@ -32,7 +32,7 @@ export const c11Pol15Mcqs = [
       "D):   Right to Liberty"
     ],
     "correctAnswer": "B",
-    "explanation": "John Locke's classical 17th-century triad of natural rights consisted of Life, Liberty, and Estate (Property). Right to employment is a modern socio-economic right."
+    "explanation": "Locke's natural rights were life, liberty and estate; employment is a modern right."
   },
   {
     "id": "c11-pol-15-mcq-3",
@@ -44,7 +44,7 @@ export const c11Pol15Mcqs = [
       "D):   26 January 1950"
     ],
     "correctAnswer": "C",
-    "explanation": "The UDHR was proclaimed by the UN General Assembly in Paris on 10 December 1948, celebrated worldwide as International Human Rights Day."
+    "explanation": "The UN adopted the UDHR on 10 December 1948, now Human Rights Day."
   },
   {
     "id": "c11-pol-15-mcq-4",
@@ -56,7 +56,7 @@ export const c11Pol15Mcqs = [
       "D):   A right is a morally justified, universally applicable claim recognized by society and enforced by law"
     ],
     "correctAnswer": "D",
-    "explanation": "A claim is merely a subjective demand; it becomes a right only when it is morally defensible, serves common well-being, and is legally enforced."
+    "explanation": "A claim becomes a right when it is morally justified, accepted by society and enforced."
   },
   {
     "id": "c11-pol-15-mcq-5",
@@ -68,7 +68,7 @@ export const c11Pol15Mcqs = [
       "D):   Survival of the fittest"
     ],
     "correctAnswer": "A",
-    "explanation": "Kant's moral law states that every human being possesses intrinsic dignity and must be treated as an end in themselves, not as a tool for others."
+    "explanation": "Kant said each person has dignity and must be treated as an end, never only as a means."
   },
   {
     "id": "c11-pol-15-mcq-6",
@@ -80,7 +80,7 @@ export const c11Pol15Mcqs = [
       "D):   Right to clean air and water"
     ],
     "correctAnswer": "B",
-    "explanation": "Political rights are entitlements enabling citizens to participate in governing the state, such as voting, contesting office, and forming political parties."
+    "explanation": "Political rights let citizens take part in government, like voting and contesting."
   },
   {
     "id": "c11-pol-15-mcq-7",
@@ -92,7 +92,7 @@ export const c11Pol15Mcqs = [
       "D):   To collect taxes efficiently"
     ],
     "correctAnswer": "C",
-    "explanation": "Civil rights (liberties) shield the individual's private sphere, body, speech, and conscience from arbitrary state intrusion."
+    "explanation": "Civil rights protect a person's body, liberty and speech from arbitrary State action."
   },
   {
     "id": "c11-pol-15-mcq-8",
@@ -104,7 +104,7 @@ export const c11Pol15Mcqs = [
       "D):   Because voting and free speech cannot be meaningfully exercised by a person dying of starvation and illiteracy"
     ],
     "correctAnswer": "D",
-    "explanation": "Without basic economic security, food, and education, formal political liberties like voting or publishing articles remain inaccessible to the destitute."
+    "explanation": "A starving, illiterate person cannot really use the right to vote or free speech."
   },
   {
     "id": "c11-pol-15-mcq-9",
@@ -128,7 +128,7 @@ export const c11Pol15Mcqs = [
       "D):   No resolution is possible"
     ],
     "correctAnswer": "B",
-    "explanation": "Constitutional democracy holds that harmful practices (e.g., honor killings or untouchability) cannot be protected under community traditions."
+    "explanation": "Human dignity and non-discrimination come before harmful customs in a democracy."
   },
   {
     "id": "c11-pol-15-mcq-11",
@@ -140,7 +140,7 @@ export const c11Pol15Mcqs = [
       "D):   By appointing military generals as judges"
     ],
     "correctAnswer": "C",
-    "explanation": "The state enables rights by enacting constitutional guarantees, enforcing laws through police, and providing independent courts for remedies."
+    "explanation": "The State enables rights through the constitution, rule of law and courts."
   },
   {
     "id": "c11-pol-15-mcq-12",
@@ -152,7 +152,7 @@ export const c11Pol15Mcqs = [
       "D):   By using draconian preventive detention laws, censorship, and surveillance to crush political dissent"
     ],
     "correctAnswer": "D",
-    "explanation": "States obstruct rights when governments abuse coercive security laws, wiretapping, and police detention to suppress democratic opposition."
+    "explanation": "States obstruct rights when they misuse detention, censorship and surveillance."
   },
   {
     "id": "c11-pol-15-mcq-13",
@@ -164,7 +164,7 @@ export const c11Pol15Mcqs = [
       "D):   Right to bear ancient arms"
     ],
     "correctAnswer": "A",
-    "explanation": "With the digital revolution, the right to privacy, data autonomy, and protection against algorithm surveillance has emerged as a crucial new right."
+    "explanation": "In the digital age, privacy and protection of personal data are new rights."
   },
   {
     "id": "c11-pol-15-mcq-14",
@@ -176,7 +176,7 @@ export const c11Pol15Mcqs = [
       "D):   Right to dual citizenship"
     ],
     "correctAnswer": "B",
-    "explanation": "A nine-judge bench unanimously ruled that the Right to Privacy is an intrinsic part of the Right to Life and Personal Liberty under Article 21."
+    "explanation": "Puttaswamy (2017): a 9-judge bench held privacy a Fundamental Right under Article 21."
   },
   {
     "id": "c11-pol-15-mcq-15",
@@ -188,7 +188,7 @@ export const c11Pol15Mcqs = [
       "D):   Rights can exist without any laws or duties"
     ],
     "correctAnswer": "C",
-    "explanation": "Rights and duties are interdependent; my right to speech requires that I respect your right to speak without violent disruption."
+    "explanation": "My right brings a duty to respect the same right of others."
   },
   {
     "id": "c11-pol-15-mcq-16",
@@ -200,7 +200,7 @@ export const c11Pol15Mcqs = [
       "D):   42nd Amendment Act, 1976"
     ],
     "correctAnswer": "D",
-    "explanation": "The 42nd Amendment Act (1976) introduced Part IVA and Article 51A containing 10 Fundamental Duties on the recommendation of the Swaran Singh Committee."
+    "explanation": "The 42nd Amendment (1976) added Article 51A with 10 Fundamental Duties."
   },
   {
     "id": "c11-pol-15-mcq-17",
@@ -212,7 +212,7 @@ export const c11Pol15Mcqs = [
       "D):   Because matches are prohibited in cities"
     ],
     "correctAnswer": "A",
-    "explanation": "An individual desire that directly harms the health and safety of others cannot be recognized as a right under the Harm Principle."
+    "explanation": "Smoke harms other passengers' health, so smoking in a bus cannot be a right."
   },
   {
     "id": "c11-pol-15-mcq-18",
@@ -224,7 +224,7 @@ export const c11Pol15Mcqs = [
       "D):   Trust the government blindly"
     ],
     "correctAnswer": "B",
-    "explanation": "'Eternal vigilance is the price of liberty' reminds citizens that without constant alertness, governments will inevitably erode human rights."
+    "explanation": "'Eternal vigilance is the price of liberty': citizens must always guard their rights."
   },
   {
     "id": "c11-pol-15-mcq-19",
@@ -236,7 +236,7 @@ export const c11Pol15Mcqs = [
       "D):   Articles 352 and 356"
     ],
     "correctAnswer": "C",
-    "explanation": "Articles 29 and 30 guarantee the right of minorities to conserve their culture, language, and script, and establish educational institutions."
+    "explanation": "Articles 29 and 30 protect minorities' culture and their right to run institutions."
   },
   {
     "id": "c11-pol-15-mcq-20",
@@ -248,6 +248,6 @@ export const c11Pol15Mcqs = [
       "D):   Demanding the freedom to practice untouchability based on caste customs"
     ],
     "correctAnswer": "D",
-    "explanation": "Untouchability violates basic human dignity and equality, and is prohibited by law (Article 17); it can never be claimed as a right."
+    "explanation": "Untouchability violates dignity and is banned by Article 17, so it cannot be a right."
   }
 ];

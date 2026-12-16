@@ -134,6 +134,126 @@ export const c7Hist8: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>The subadar was the provincial governor under the Mughals.</div>"
+    },
+    {
+      "id": "c7h8-mcq-11",
+      "question": "<div style='text-align: justify;'>Who founded the state of Bengal in the 18th century?</div>",
+      "options": [
+        "A):   Asaf Jah",
+        "B):   Sa'adat Khan",
+        "C):   Murshid Quli Khan",
+        "D):   Ranjit Dev"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Murshid Quli Khan founded the state of Bengal.</div>"
+    },
+    {
+      "id": "c7h8-mcq-12",
+      "question": "<div style='text-align: justify;'>The extra 9–10 per cent tax claimed by the Marathas was called:</div>",
+      "options": [
+        "A):   Chauth",
+        "B):   Sardeshmukhi",
+        "C):   Kharaj",
+        "D):   Vetti"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Sardeshmukhi was an extra 9–10 per cent tax claimed by the Marathas.</div>"
+    },
+    {
+      "id": "c7h8-mcq-13",
+      "question": "<div style='text-align: justify;'>A band of Sikh warriors was called a:</div>",
+      "options": [
+        "A):   Misl",
+        "B):   Tanda",
+        "C):   Paik",
+        "D):   Khel"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A misl was a band of Sikh warriors.</div>"
+    },
+    {
+      "id": "c7h8-mcq-14",
+      "question": "<div style='text-align: justify;'>Into how many misls were the Sikhs organised?</div>",
+      "options": [
+        "A):   Five",
+        "B):   Seven",
+        "C):   Ten",
+        "D):   Twelve"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Sikhs were organised into twelve misls.</div>"
+    },
+    {
+      "id": "c7h8-mcq-15",
+      "question": "<div style='text-align: justify;'>Poona became the capital of the Marathas under the:</div>",
+      "options": [
+        "A):   Mughals",
+        "B):   Peshwas",
+        "C):   Nawabs",
+        "D):   Sikhs"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Poona became the Maratha capital under the Peshwas.</div>"
+    },
+    {
+      "id": "c7h8-mcq-16",
+      "question": "<div style='text-align: justify;'>Under ijaradari, the right to collect revenue was given to:</div>",
+      "options": [
+        "A):   The eldest son",
+        "B):   The village priest",
+        "C):   The emperor's family",
+        "D):   The highest bidder"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>In ijaradari, revenue rights were auctioned to the highest bidder.</div>"
+    },
+    {
+      "id": "c7h8-mcq-17",
+      "question": "<div style='text-align: justify;'>Sawai Raja Jai Singh was the ruler of:</div>",
+      "options": [
+        "A):   Indore",
+        "B):   Poona",
+        "C):   Amber (Jaipur)",
+        "D):   Awadh"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Sawai Raja Jai Singh was the ruler of Amber (Jaipur).</div>"
+    },
+    {
+      "id": "c7h8-mcq-18",
+      "question": "<div style='text-align: justify;'>Besides Nadir Shah, who raided Delhi in the 18th century?</div>",
+      "options": [
+        "A):   Ahmad Shah Abdali",
+        "B):   Babur",
+        "C):   Mahmud of Ghazni",
+        "D):   Muhammad Ghori"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Nadir Shah and Ahmad Shah Abdali raided Delhi in the 18th century.</div>"
+    },
+    {
+      "id": "c7h8-mcq-19",
+      "question": "<div style='text-align: justify;'>A faujdar was a:</div>",
+      "options": [
+        "A):   Revenue farmer",
+        "B):   High noble",
+        "C):   Maratha peasant warrior",
+        "D):   Mughal military commander"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A faujdar was a Mughal military commander.</div>"
+    },
+    {
+      "id": "c7h8-mcq-20",
+      "question": "<div style='text-align: justify;'>Where did the Dal Khalsa meet twice a year?</div>",
+      "options": [
+        "A):   Lahore",
+        "B):   Delhi",
+        "C):   Amritsar",
+        "D):   Poona"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Dal Khalsa met twice a year at Amritsar.</div>"
     }
   ],
   "summary": [],

@@ -15,7 +15,7 @@ export const c11Phy6Mcqs = [
       "D):   Exponentially"
     ],
     "correctAnswer": "c",
-    "explanation": "Gravitational force is an intrinsic property of mass and remains entirely unaffected by the nature or presence of any intervening physical medium."
+    "explanation": "Gravitational force does not depend on the medium between the masses."
   },
   {
     "id": "c11-phy-6-mcq-2",
@@ -27,7 +27,7 @@ export const c11Phy6Mcqs = [
       "D):   Mass"
     ],
     "correctAnswer": "b",
-    "explanation": "The gravitational force exerted by the Sun on a planet is purely central (directed along the radius vector). Hence, torque is zero, conserving orbital angular momentum."
+    "explanation": "The Sun's pull is central, so torque is zero and angular momentum is conserved."
   },
   {
     "id": "c11-phy-6-mcq-3",
@@ -51,7 +51,7 @@ export const c11Phy6Mcqs = [
       "D):   One-fourth"
     ],
     "correctAnswer": "d",
-    "explanation": "By Newton's inverse-square law, F is proportional to 1/r². Doubling separation r reduces the force to 1/(2)² = 1/4 of its initial value."
+    "explanation": "F ∝ 1/r²; doubling r makes F = 1/2² = 1/4 of its value."
   },
   {
     "id": "c11-phy-6-mcq-5",
@@ -63,7 +63,7 @@ export const c11Phy6Mcqs = [
       "D):   At the Tropic of Cancer"
     ],
     "correctAnswer": "b",
-    "explanation": "Due to Earth's equatorial bulge, polar radius is ~21 km smaller than equatorial radius, and centrifugal force from rotation vanishes at the poles (cos 90° = 0), making g maximum."
+    "explanation": "Polar radius is smaller and rotation has no effect at the poles, so g is greatest there."
   },
   {
     "id": "c11-phy-6-mcq-6",
@@ -87,7 +87,7 @@ export const c11Phy6Mcqs = [
       "D):   The surface of the Sun"
     ],
     "correctAnswer": "c",
-    "explanation": "At infinite distance (r → ∞), gravitational attraction drops to zero, making infinity the natural reference point where V = 0 and U = 0."
+    "explanation": "At r → ∞ the gravitational pull is zero, so V = 0 and U = 0 are taken there."
   },
   {
     "id": "c11-phy-6-mcq-8",
@@ -111,7 +111,7 @@ export const c11Phy6Mcqs = [
       "D):   Mass of the projected projectile"
     ],
     "correctAnswer": "d",
-    "explanation": "From vₑ = √(2GM/R), escape speed depends solely on the mass and radius of the planet, and is completely independent of the mass or launch angle of the projectile."
+    "explanation": "vₑ = √(2GM/R) depends only on the planet's M and R, not on the projectile's mass."
   },
   {
     "id": "c11-phy-6-mcq-10",
@@ -135,7 +135,7 @@ export const c11Phy6Mcqs = [
       "D):   84.6 minutes"
     ],
     "correctAnswer": "c",
-    "explanation": "A geostationary satellite matches the Earth's diurnal rotational period of 24 hours (more exactly one sidereal day, 23 h 56 min), remaining permanently fixed above a point on the equator."
+    "explanation": "It turns with the Earth once in 24 hours, so it stays above one point on the equator."
   },
   {
     "id": "c11-phy-6-mcq-12",
@@ -159,7 +159,7 @@ export const c11Phy6Mcqs = [
       "D):   The astronaut and spacecraft are both in perpetual free fall toward Earth"
     ],
     "correctAnswer": "d",
-    "explanation": "Both the spacecraft and the astronaut experience the same gravitational acceleration, so no normal contact reaction force is exerted between them (N = 0)."
+    "explanation": "Both are in free fall with the same acceleration, so no contact force acts (N = 0)."
   },
   {
     "id": "c11-phy-6-mcq-14",
@@ -171,7 +171,7 @@ export const c11Phy6Mcqs = [
       "D):   Zero"
     ],
     "correctAnswer": "a",
-    "explanation": "E = K + U = GMm/(2r) − GMm/r = −GMm/(2r). The negative total energy indicates that the satellite is gravitationally bound to Earth."
+    "explanation": "E = K + U = GMm/(2r) − GMm/r = −GMm/(2r); negative energy means a bound orbit."
   },
   {
     "id": "c11-phy-6-mcq-15",
@@ -183,7 +183,7 @@ export const c11Phy6Mcqs = [
       "D):   42,000 km"
     ],
     "correctAnswer": "c",
-    "explanation": "Orbital radius is r ≈ 42,200 km, so height above Earth's surface is h = r − R ≈ 42,200 − 6,400 ≈ 35,800 km ≈ 36,000 km."
+    "explanation": "r ≈ 42,200 km, so h = r − R ≈ 42,200 − 6,400 ≈ 35,800 km ≈ 36,000 km."
   },
   {
     "id": "c11-phy-6-mcq-16",
@@ -243,7 +243,7 @@ export const c11Phy6Mcqs = [
       "D):   11.2 km/s"
     ],
     "correctAnswer": "d",
-    "explanation": "vₑ = √(2GM/R). For M' = 2M and R' = 2R, ratio M'/R' = M/R, so escape speed remains exactly 11.2 km/s."
+    "explanation": "vₑ = √(2GM/R); M/R is unchanged (2M/2R), so vₑ stays 11.2 km/s."
   },
   {
     "id": "c11-phy-6-mcq-21",
@@ -267,7 +267,7 @@ export const c11Phy6Mcqs = [
       "D):   √(g × R)"
     ],
     "correctAnswer": "a",
-    "explanation": "The centripetal acceleration in orbit is vₒ² / (R + h) = gₕ, which yields vₒ = √(gₕ × (R + h))."
+    "explanation": "In orbit vₒ²/(R + h) = gₕ, so vₒ = √(gₕ × (R + h))."
   },
   {
     "id": "c11-phy-6-mcq-23",
@@ -291,7 +291,7 @@ export const c11Phy6Mcqs = [
       "D):   R"
     ],
     "correctAnswer": "d",
-    "explanation": "1/2 m v² = mgh/(1 + h/R). Since v² = gR, 1/2 mgR = mgh/(1 + h/R) ⇒ 1/2 = (h/R)/(1 + h/R) ⇒ 1 + h/R = 2h/R ⇒ h = R."
+    "explanation": "½mv² = mgh/(1 + h/R) with v² = gR gives 1 + h/R = 2h/R, so h = R."
   },
   {
     "id": "c11-phy-6-mcq-25",
@@ -303,6 +303,6 @@ export const c11Phy6Mcqs = [
       "D):   √(vₑ² − 2vₒ²)"
     ],
     "correctAnswer": "d",
-    "explanation": "By conservation of energy: E = 0 − GMm/r = 1/2 m v² − GMm/R ⇒ v² = 2GM/R − 2GM/r = vₑ² − 2vₒ² ⇒ v = √(vₑ² − 2vₒ²)."
+    "explanation": "Energy: −GMm/r = ½mv² − GMm/R ⇒ v² = vₑ² − 2vₒ², so v = √(vₑ² − 2vₒ²)."
   }
 ];

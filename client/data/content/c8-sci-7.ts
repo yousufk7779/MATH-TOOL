@@ -155,6 +155,126 @@ export const c8Sci7: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>A good fuel should give a large amount of heat, so its calorific value should be high.</div>"
+    },
+    {
+      "id": "c8-sci-7-mcq-11",
+      "question": "<div style='text-align: justify;'>Combustion needs fuel, air (oxygen) and:</div>",
+      "options": [
+        "A):   Water",
+        "B):   Sand",
+        "C):   Carbon dioxide",
+        "D):   Heat"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Combustion needs fuel, air and heat to reach the ignition temperature.</div>"
+    },
+    {
+      "id": "c8-sci-7-mcq-12",
+      "question": "<div style='text-align: justify;'>4.5 kg of a fuel on burning gives 180,000 kJ of heat. Its calorific value is:</div>",
+      "options": [
+        "A):   40,000 kJ/kg",
+        "B):   4,000 kJ/kg",
+        "C):   810,000 kJ/kg",
+        "D):   18,000 kJ/kg"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Calorific value = 180,000 ÷ 4.5 = 40,000 kJ/kg.</div>"
+    },
+    {
+      "id": "c8-sci-7-mcq-13",
+      "question": "<div style='text-align: justify;'>A fire produced by oil cannot be controlled by:</div>",
+      "options": [
+        "A):   Sand",
+        "B):   Carbon dioxide",
+        "C):   A blanket",
+        "D):   Water"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Oil is lighter than water, so it floats on water and keeps burning.</div>"
+    },
+    {
+      "id": "c8-sci-7-mcq-14",
+      "question": "<div style='text-align: justify;'>The colour of the outermost zone of a candle flame is:</div>",
+      "options": [
+        "A):   Blue",
+        "B):   Yellow",
+        "C):   Black",
+        "D):   Red"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The outermost zone of a candle flame is blue and the hottest.</div>"
+    },
+    {
+      "id": "c8-sci-7-mcq-15",
+      "question": "<div style='text-align: justify;'>The innermost zone of a candle flame has:</div>",
+      "options": [
+        "A):   Complete combustion",
+        "B):   Pure oxygen",
+        "C):   Only carbon dioxide",
+        "D):   Unburnt wax vapours"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The innermost zone is black and has unburnt wax vapours.</div>"
+    },
+    {
+      "id": "c8-sci-7-mcq-16",
+      "question": "<div style='text-align: justify;'>Rusting of iron is an example of:</div>",
+      "options": [
+        "A):   Slow combustion",
+        "B):   Explosion",
+        "C):   Rapid combustion",
+        "D):   Spontaneous combustion"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>In rusting, heat is given out very slowly, so it is a slow combustion.</div>"
+    },
+    {
+      "id": "c8-sci-7-mcq-17",
+      "question": "<div style='text-align: justify;'>Which of these is the cleanest domestic fuel?</div>",
+      "options": [
+        "A):   Wood",
+        "B):   Coal",
+        "C):   Cow-dung cake",
+        "D):   LPG"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>LPG burns without smoke or ash, so it is a clean domestic fuel.</div>"
+    },
+    {
+      "id": "c8-sci-7-mcq-18",
+      "question": "<div style='text-align: justify;'>Green leaves do not catch fire easily because they:</div>",
+      "options": [
+        "A):   Are hard",
+        "B):   Contain a lot of water",
+        "C):   Are green in colour",
+        "D):   Have no carbon"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Water in green leaves keeps them below their ignition temperature.</div>"
+    },
+    {
+      "id": "c8-sci-7-mcq-19",
+      "question": "<div style='text-align: justify;'>Bursting of crackers with heat, light and sound is an example of:</div>",
+      "options": [
+        "A):   Explosion",
+        "B):   Rusting",
+        "C):   Slow combustion",
+        "D):   Melting"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A sudden reaction giving heat, light and sound, as in crackers, is an explosion.</div>"
+    },
+    {
+      "id": "c8-sci-7-mcq-20",
+      "question": "<div style='text-align: justify;'>Burning of wood and coal causes:</div>",
+      "options": [
+        "A):   More soil fertility",
+        "B):   More rainfall",
+        "C):   Cleaner air",
+        "D):   Air pollution"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Burning wood and coal gives out smoke and harmful gases that pollute the air.</div>"
     }
   ],
   "examples": [],

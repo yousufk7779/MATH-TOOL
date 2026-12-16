@@ -9,24 +9,24 @@ export const c12Phy8Mcqs = [
     "id": "c12-phy-8-mcq-1",
     "question": "In the Geiger-Marsden scattering experiment, the fraction of α-particles scattered through angles greater than 90° is approximately:",
     "options": [
-      "A):   1 in 8000",
+      "A):   99.86%",
       "B):   1 in 100",
       "C):   50%",
-      "D):   99.86%"
+      "D):   1 in 8000"
     ],
-    "correctAnswer": "a",
-    "explanation": "Only about 1 in 8,000 α-particles suffers large-angle deflection (>90°), proving the nucleus is extremely tiny compared to the atom."
+    "correctAnswer": "d",
+    "explanation": "Only about 1 in 8000 α-particles turn back beyond 90°, so the nucleus is very tiny."
   },
   {
     "id": "c12-phy-8-mcq-2",
     "question": "According to Bohr's model, the radius of the n-th orbit of hydrogen atom is proportional to:",
     "options": [
       "A):   1/n",
-      "B):   n²",
-      "C):   n",
+      "B):   n",
+      "C):   n²",
       "D):   1/n²"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "r(n) = n² a(0) = 0.529 n² Å. The orbit radius is directly proportional to n²."
   },
   {
@@ -34,11 +34,11 @@ export const c12Phy8Mcqs = [
     "question": "The total energy of an electron in the ground state of hydrogen atom is −13.6 eV. Its kinetic energy is:",
     "options": [
       "A):   − 13.6 eV",
-      "B):   + 13.6 eV",
+      "B):   + 6.8 eV",
       "C):   − 27.2 eV",
-      "D):   + 6.8 eV"
+      "D):   + 13.6 eV"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "Kinetic energy K = − E(total) = −(−13.6 eV) = + 13.6 eV."
   },
   {
@@ -46,47 +46,47 @@ export const c12Phy8Mcqs = [
     "question": "The spectral series of hydrogen spectrum lying in the visible region is:",
     "options": [
       "A):   Lyman series",
-      "B):   Balmer series",
-      "C):   Paschen series",
+      "B):   Paschen series",
+      "C):   Balmer series",
       "D):   Pfund series"
     ],
-    "correctAnswer": "b",
-    "explanation": "The Balmer series (transitions ending at n = 2) lies in the visible light region of the electromagnetic spectrum."
+    "correctAnswer": "c",
+    "explanation": "The Balmer series (transitions ending at n = 2) lies in the visible region."
   },
   {
     "id": "c12-phy-8-mcq-5",
     "question": "The ratio of the radii of two nuclei with mass numbers 1 and 27 is:",
     "options": [
       "A):   1 : 27",
-      "B):   1 : 3",
+      "B):   3 : 1",
       "C):   1 : 9",
-      "D):   3 : 1"
+      "D):   1 : 3"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "R = R₀A¹ᐟ³, so R₁/R₂ = (1/27)¹ᐟ³ = 1/3, that is 1 : 3."
   },
   {
     "id": "c12-phy-8-mcq-6",
     "question": "Nuclear density of an atomic nucleus of mass number A is proportional to:",
     "options": [
-      "A):   A⁰ (constant)",
+      "A):   A",
       "B):   A¹/³",
-      "C):   A",
+      "C):   A⁰ (constant)",
       "D):   A²/³"
     ],
-    "correctAnswer": "a",
+    "correctAnswer": "c",
     "explanation": "ρ = 3m/(4πR₀³) ≈ 2.3 × 10¹⁷ kg m⁻³ does not depend on A (ρ ∝ A⁰)."
   },
   {
     "id": "c12-phy-8-mcq-7",
     "question": "The energy equivalent of 1 atomic mass unit (1 u) is approximately:",
     "options": [
-      "A):   931.5 MeV",
+      "A):   1.6 × 10⁻¹⁹ J",
       "B):   9.315 MeV",
       "C):   13.6 eV",
-      "D):   1.6 × 10⁻¹⁹ J"
+      "D):   931.5 MeV"
     ],
-    "correctAnswer": "a",
+    "correctAnswer": "d",
     "explanation": "1 u = 1.6605 × 10⁻²⁷ kg ⇒ E = m c² = 931.5 MeV."
   },
   {
@@ -105,12 +105,12 @@ export const c12Phy8Mcqs = [
     "id": "c12-phy-8-mcq-9",
     "question": "The average energy released per fission of one Uranium-235 nucleus is approximately:",
     "options": [
-      "A):   200 MeV",
+      "A):   26.7 MeV",
       "B):   13.6 eV",
-      "C):   26.7 MeV",
+      "C):   200 MeV",
       "D):   2.2 MeV"
     ],
-    "correctAnswer": "a",
+    "correctAnswer": "c",
     "explanation": "Each 235U fission releases approximately 200 MeV of energy."
   },
   {
@@ -123,7 +123,7 @@ export const c12Phy8Mcqs = [
       "D):   Boron steel"
     ],
     "correctAnswer": "b",
-    "explanation": "Heavy water (D₂O) and graphite slow down fast neutrons to thermal energies without absorbing them."
+    "explanation": "Heavy water (D₂O) slows fast neutrons to thermal speeds without absorbing them."
   },
   {
     "id": "c12-phy-8-mcq-11",
@@ -159,7 +159,7 @@ export const c12Phy8Mcqs = [
       "D):   Inversely proportional to square of distance"
     ],
     "correctAnswer": "a",
-    "explanation": "Strong nuclear force acts equally between p-p, p-n, and n-n (charge-independent) over a very short range (~1-2 fm)."
+    "explanation": "It acts equally on p-p, p-n and n-n pairs, and only over about 1–2 fm."
   },
   {
     "id": "c12-phy-8-mcq-14",
@@ -195,7 +195,7 @@ export const c12Phy8Mcqs = [
       "D):   16 : 9"
     ],
     "correctAnswer": "a",
-    "explanation": "1/λ(max) = R(1 − 1/4) = 3R/4 ⇒ λ(max) = 4/(3R). 1/λ(min) = R(1 − 0) = R ⇒ λ(min) = 1/R. Ratio = [4/(3R)] / [1/R] = 4 : 3."
+    "explanation": "λ(max) = 4/(3R) for n = 2 → 1 and λ(min) = 1/R for n = ∞ → 1, so the ratio is 4 : 3."
   },
   {
     "id": "c12-phy-8-mcq-17",
@@ -231,7 +231,7 @@ export const c12Phy8Mcqs = [
       "D):   Sodium or Lead"
     ],
     "correctAnswer": "a",
-    "explanation": "Cadmium and Boron have very large neutron capture cross-sections, making them ideal control rod materials."
+    "explanation": "Cadmium and boron absorb neutrons strongly, so they make good control rods."
   },
   {
     "id": "c12-phy-8-mcq-20",
@@ -279,7 +279,7 @@ export const c12Phy8Mcqs = [
       "D):   2000 MeV"
     ],
     "correctAnswer": "a",
-    "explanation": "Gain in BE per nucleon = 8.5 − 7.6 = 0.9 MeV/nucleon. Total energy released = 240 × 0.9 = 216 MeV."
+    "explanation": "Gain = 8.5 − 7.6 = 0.9 MeV per nucleon, so energy = 240 × 0.9 = 216 MeV."
   },
   {
     "id": "c12-phy-8-mcq-24",

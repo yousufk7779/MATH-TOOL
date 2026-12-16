@@ -15,7 +15,7 @@ export const c12Phy3Mcqs = [
       "D):   Magnetic Dipole Moment"
     ],
     "correctAnswer": "b",
-    "explanation": "Magnetic field intensity (magnetic flux density) B has the SI unit Tesla (T), where 1 T = 1 N A⁻¹ m⁻¹ = 1 Wb m⁻²."
+    "explanation": "B is measured in tesla: 1 T = 1 N A⁻¹ m⁻¹ = 1 Wb m⁻²."
   },
   {
     "id": "c12-phy-3-mcq-2",
@@ -39,7 +39,7 @@ export const c12Phy3Mcqs = [
       "D):   Becomes zero"
     ],
     "correctAnswer": "c",
-    "explanation": "Because magnetic Lorentz force F = q(v × B) is always strictly perpendicular to velocity v, work done is zero (dW = F · dr = 0), keeping speed and kinetic energy unchanged."
+    "explanation": "F = q(v × B) is always ⊥ v, so it does no work and kinetic energy stays constant."
   },
   {
     "id": "c12-phy-3-mcq-4",
@@ -51,7 +51,7 @@ export const c12Phy3Mcqs = [
       "D):   Attract each other"
     ],
     "correctAnswer": "d",
-    "explanation": "Parallel currents in the same direction attract each other with force per unit length F/L = (μ₀ I₁ I₂)/(2π d)."
+    "explanation": "Parallel currents in the same direction attract: F/L = μ₀I₁I₂/(2πd)."
   },
   {
     "id": "c12-phy-3-mcq-5",
@@ -63,7 +63,7 @@ export const c12Phy3Mcqs = [
       "D):   A Pure Circle"
     ],
     "correctAnswer": "a",
-    "explanation": "Velocity component perpendicular to B creates circular motion while the parallel component provides uniform translational motion along B, resulting in a helical trajectory."
+    "explanation": "The ⊥ part of v gives a circle, the parallel part a drift along B: the path is a helix."
   },
   {
     "id": "c12-phy-3-mcq-6",
@@ -75,7 +75,7 @@ export const c12Phy3Mcqs = [
       "D):   Particle mass m"
     ],
     "correctAnswer": "b",
-    "explanation": "Time period T = (2π m)/(q B) depends only on mass m, charge q, and magnetic field B, being strictly independent of velocity v and orbit radius r."
+    "explanation": "T = 2πm/(qB) has no v or r in it, so it is independent of speed and radius."
   },
   {
     "id": "c12-phy-3-mcq-7",
@@ -99,7 +99,7 @@ export const c12Phy3Mcqs = [
       "D):   Low resistance in parallel (shunt)"
     ],
     "correctAnswer": "d",
-    "explanation": "A low resistance (shunt S) connected in parallel with the galvanometer coil bypasses the bulk of circuit current, converting it into an ammeter."
+    "explanation": "A low shunt S in parallel carries most of the current, turning it into an ammeter."
   },
   {
     "id": "c12-phy-3-mcq-9",
@@ -111,7 +111,7 @@ export const c12Phy3Mcqs = [
       "D):   High resistance in parallel"
     ],
     "correctAnswer": "a",
-    "explanation": "A high resistance R connected in series with the galvanometer allows it to measure potential differences up to range V without drawing significant branch current: R = (V/I(g)) − G."
+    "explanation": "A high resistance R = V/I(g) − G in series turns a galvanometer into a voltmeter."
   },
   {
     "id": "c12-phy-3-mcq-10",
@@ -123,7 +123,7 @@ export const c12Phy3Mcqs = [
       "D):   Toroidal solenoid"
     ],
     "correctAnswer": "b",
-    "explanation": "Cylindrical concave pole pieces together with a soft iron cylindrical core channel field lines radially so the plane of the coil is always parallel to the field (θ = 90°)."
+    "explanation": "Concave pole pieces with a soft iron core make the field radial."
   },
   {
     "id": "c12-phy-3-mcq-11",
@@ -135,7 +135,7 @@ export const c12Phy3Mcqs = [
       "D):   Magnetic poles can be isolated by cutting a magnet"
     ],
     "correctAnswer": "b",
-    "explanation": "Net magnetic flux through any closed Gaussian surface is zero because magnetic field lines form continuous closed loops and isolated magnetic monopoles do not exist in nature."
+    "explanation": "Zero net flux through a closed surface means field lines are closed loops: no monopoles."
   },
   {
     "id": "c12-phy-3-mcq-12",
@@ -159,7 +159,7 @@ export const c12Phy3Mcqs = [
       "D):   Negative and small"
     ],
     "correctAnswer": "d",
-    "explanation": "Diamagnetic materials develop induced magnetic moments opposing the external field; hence susceptibility is negative and small (χₘ ≈ −10⁻⁵)."
+    "explanation": "Induced moments oppose the field, so χₘ is small and negative (≈ −10⁻⁵)."
   },
   {
     "id": "c12-phy-3-mcq-14",
@@ -171,7 +171,7 @@ export const c12Phy3Mcqs = [
       "D):   Liquid Oxygen (Paramagnetic)"
     ],
     "correctAnswer": "a",
-    "explanation": "Diamagnetism arises from fundamental orbital electron dynamics and is strictly independent of thermal agitation and temperature."
+    "explanation": "Diamagnetism comes from orbital motion of electrons and does not depend on temperature."
   },
   {
     "id": "c12-phy-3-mcq-15",
@@ -183,7 +183,7 @@ export const c12Phy3Mcqs = [
       "D):   Perfect insulator"
     ],
     "correctAnswer": "b",
-    "explanation": "Above Curie temperature T(c), thermal energy destroys domain alignment, transforming the ferromagnetic material into a paramagnetic substance obeying Curie-Weiss law."
+    "explanation": "Above Curie temperature heat breaks domain alignment, so it becomes paramagnetic."
   },
   {
     "id": "c12-phy-3-mcq-16",

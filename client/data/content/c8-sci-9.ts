@@ -131,7 +131,7 @@ export const c8Sci9: ChapterContent = {
         "D):   Becomes zero"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>As we go higher, there is less air above us. So the atmospheric pressure decreases.</div>"
+      "explanation": "<div style='text-align: justify;'>Higher up there is less air above us, so the atmospheric pressure decreases.</div>"
     },
     {
       "id": "c8-sci-9-mcq-9",
@@ -143,7 +143,7 @@ export const c8Sci9: ChapterContent = {
         "D):   First increases then decreases"
       ],
       "correctAnswer": "B",
-      "explanation": "<div style='text-align: justify;'>Deeper in a liquid, there is more liquid above. So the pressure increases.</div>"
+      "explanation": "<div style='text-align: justify;'>Deeper in a liquid there is more liquid above, so the pressure increases.</div>"
     },
     {
       "id": "c8-sci-9-mcq-10",
@@ -156,6 +156,126 @@ export const c8Sci9: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "<div style='text-align: justify;'>A push or a pull on an object is called a force.</div>"
+    },
+    {
+      "id": "c8-sci-9-mcq-11",
+      "question": "<div style='text-align: justify;'>To draw water from a well, we have to ________ the rope.</div>",
+      "options": [
+        "A):   Pull",
+        "B):   Push",
+        "C):   Cut",
+        "D):   Twist"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The rope has to come towards us, so we pull it.</div>"
+    },
+    {
+      "id": "c8-sci-9-mcq-12",
+      "question": "<div style='text-align: justify;'>The north pole of a magnet ________ the north pole of another magnet.</div>",
+      "options": [
+        "A):   Attracts",
+        "B):   Repels",
+        "C):   Melts",
+        "D):   Charges"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Like poles of magnets repel each other.</div>"
+    },
+    {
+      "id": "c8-sci-9-mcq-13",
+      "question": "<div style='text-align: justify;'>A balloon rubbed with a synthetic cloth sticks to a wall because of:</div>",
+      "options": [
+        "A):   Magnetic force",
+        "B):   Muscular force",
+        "C):   Electrostatic force",
+        "D):   Friction"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The charged balloon attracts the wall by electrostatic force.</div>"
+    },
+    {
+      "id": "c8-sci-9-mcq-14",
+      "question": "<div style='text-align: justify;'>When a blacksmith hammers a hot piece of iron, the force changes its:</div>",
+      "options": [
+        "A):   Colour",
+        "B):   Mass",
+        "C):   Shape",
+        "D):   Material"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The force of hammering changes the shape of the hot iron.</div>"
+    },
+    {
+      "id": "c8-sci-9-mcq-15",
+      "question": "<div style='text-align: justify;'>The same force produces more pressure when it acts on a:</div>",
+      "options": [
+        "A):   Smaller area",
+        "B):   Larger area",
+        "C):   Wet surface",
+        "D):   Cold surface"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Pressure = Force ÷ Area, so a smaller area gives more pressure.</div>"
+    },
+    {
+      "id": "c8-sci-9-mcq-16",
+      "question": "<div style='text-align: justify;'>Forces that act only when objects touch each other are called:</div>",
+      "options": [
+        "A):   Contact forces",
+        "B):   Non-contact forces",
+        "C):   Magnetic forces",
+        "D):   Gravitational forces"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Forces that act only when objects touch are contact forces.</div>"
+    },
+    {
+      "id": "c8-sci-9-mcq-17",
+      "question": "<div style='text-align: justify;'>While an arrow moves through the air, the force that opposes its motion is:</div>",
+      "options": [
+        "A):   Magnetic force",
+        "B):   Muscular force",
+        "C):   Friction of air",
+        "D):   Electrostatic force"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The friction of air opposes the motion of the arrow.</div>"
+    },
+    {
+      "id": "c8-sci-9-mcq-18",
+      "question": "<div style='text-align: justify;'>Liquids exert pressure on:</div>",
+      "options": [
+        "A):   Only the top surface",
+        "B):   Only the bottom of the container",
+        "C):   Nothing at all",
+        "D):   The walls of their container"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Liquids exert pressure on the walls of their container as well.</div>"
+    },
+    {
+      "id": "c8-sci-9-mcq-19",
+      "question": "<div style='text-align: justify;'>A bucket of water held still in the hand does not move because the net force on it is:</div>",
+      "options": [
+        "A):   Zero",
+        "B):   Double",
+        "C):   Upwards",
+        "D):   Downwards"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Gravity and muscular force are equal and opposite, so the net force is zero.</div>"
+    },
+    {
+      "id": "c8-sci-9-mcq-20",
+      "question": "<div style='text-align: justify;'>The pressure exerted by the weight of air is called:</div>",
+      "options": [
+        "A):   Liquid pressure",
+        "B):   Muscular force",
+        "C):   Friction",
+        "D):   Atmospheric pressure"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The pressure due to the weight of air is atmospheric pressure.</div>"
     }
   ],
   "examples": [],

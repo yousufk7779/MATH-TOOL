@@ -168,7 +168,7 @@ export const c7Math6: ChapterContent = {
         "D):   Only if it is equilateral"
       ],
       "correctAnswer": "B",
-      "explanation": "No, because the sum of two right angles is already 180°, leaving 0° for the third angle, which is impossible."
+      "explanation": "Two right angles already make 180°, leaving 0° for the third angle: impossible."
     },
     {
       "id": "c7m6-mcq-9",
@@ -180,7 +180,7 @@ export const c7Math6: ChapterContent = {
         "D):   perpendicular"
       ],
       "correctAnswer": "A",
-      "explanation": "A median connects a vertex to the exact mid-point of the opposite side, dividing it into two equal parts."
+      "explanation": "A median joins a vertex to the mid-point of the opposite side."
     },
     {
       "id": "c7m6-mcq-10",
@@ -193,6 +193,126 @@ export const c7Math6: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "By Pythagoras Theorem: 3² + 4² = 9 + 16 = 25. The square root of 25 is 5 cm."
+    },
+    {
+      "id": "c7m6-mcq-11",
+      "question": "An exterior angle of a triangle is 110° and one interior opposite angle is 50°. The other interior opposite angle is:",
+      "options": [
+        "A):   70°",
+        "B):   160°",
+        "C):   60°",
+        "D):   50°"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Exterior angle = sum of interior opposite angles: 110° − 50° = 60°."
+    },
+    {
+      "id": "c7m6-mcq-12",
+      "question": "Which set of lengths can form a triangle?",
+      "options": [
+        "A):   1 cm, 2 cm, 3 cm",
+        "B):   2 cm, 2 cm, 5 cm",
+        "C):   3 cm, 4 cm, 8 cm",
+        "D):   4 cm, 5 cm, 6 cm"
+      ],
+      "correctAnswer": "D",
+      "explanation": "4 + 5 > 6, 4 + 6 > 5 and 5 + 6 > 4, so these sides form a triangle."
+    },
+    {
+      "id": "c7m6-mcq-13",
+      "question": "How many medians does a triangle have?",
+      "options": [
+        "A):   1",
+        "B):   2",
+        "C):   3",
+        "D):   4"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Each vertex has one median, so a triangle has 3 medians."
+    },
+    {
+      "id": "c7m6-mcq-14",
+      "question": "Each angle of an equilateral triangle measures:",
+      "options": [
+        "A):   90°",
+        "B):   45°",
+        "C):   30°",
+        "D):   60°"
+      ],
+      "correctAnswer": "D",
+      "explanation": "All three angles are equal and add to 180°, so each is 180° ÷ 3 = 60°."
+    },
+    {
+      "id": "c7m6-mcq-15",
+      "question": "A right-angled triangle has hypotenuse 13 cm and one leg 5 cm. The other leg is:",
+      "options": [
+        "A):   8 cm",
+        "B):   18 cm",
+        "C):   12 cm",
+        "D):   144 cm"
+      ],
+      "correctAnswer": "C",
+      "explanation": "13² − 5² = 169 − 25 = 144, and √144 = 12 cm."
+    },
+    {
+      "id": "c7m6-mcq-16",
+      "question": "Which set of sides forms a right-angled triangle?",
+      "options": [
+        "A):   6 cm, 8 cm, 10 cm",
+        "B):   2 cm, 3 cm, 4 cm",
+        "C):   4 cm, 5 cm, 7 cm",
+        "D):   5 cm, 6 cm, 8 cm"
+      ],
+      "correctAnswer": "A",
+      "explanation": "6² + 8² = 36 + 64 = 100 = 10², so it is right-angled."
+    },
+    {
+      "id": "c7m6-mcq-17",
+      "question": "In a right-angled triangle, one acute angle is 35°. The other acute angle is:",
+      "options": [
+        "A):   145°",
+        "B):   35°",
+        "C):   65°",
+        "D):   55°"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The two acute angles add up to 90°: 90° − 35° = 55°."
+    },
+    {
+      "id": "c7m6-mcq-18",
+      "question": "The difference of any two sides of a triangle is ______ the third side.",
+      "options": [
+        "A):   greater than",
+        "B):   equal to",
+        "C):   less than",
+        "D):   double"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The difference of any two sides is always less than the third side."
+    },
+    {
+      "id": "c7m6-mcq-19",
+      "question": "An exterior angle and its adjacent interior angle of a triangle add up to:",
+      "options": [
+        "A):   180°",
+        "B):   90°",
+        "C):   360°",
+        "D):   270°"
+      ],
+      "correctAnswer": "A",
+      "explanation": "They form a linear pair, so they add up to 180°."
+    },
+    {
+      "id": "c7m6-mcq-20",
+      "question": "Two angles of a triangle are equal and the third angle is 80°. Each equal angle is:",
+      "options": [
+        "A):   100°",
+        "B):   40°",
+        "C):   80°",
+        "D):   50°"
+      ],
+      "correctAnswer": "D",
+      "explanation": "180° − 80° = 100°, and 100° ÷ 2 = 50° for each equal angle."
     }
   ],
   "summary": []

@@ -187,6 +187,126 @@ export const c7Math9: ChapterContent = {
       ],
       "correctAnswer": "C",
       "explanation": "The perimeter or boundary length of a circle is called its circumference."
+    },
+    {
+      "id": "c7g9-mcq-11",
+      "question": "What is the circumference of a circle of radius 7 cm? (Take π = 22/7)",
+      "options": [
+        "A):   22 cm",
+        "B):   154 cm",
+        "C):   44 cm",
+        "D):   49 cm"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Circumference = 2πr = 2 × 22/7 × 7 = 44 cm."
+    },
+    {
+      "id": "c7g9-mcq-12",
+      "question": "The diameter of a circle is 14 cm. What is its radius?",
+      "options": [
+        "A):   28 cm",
+        "B):   14 cm",
+        "C):   21 cm",
+        "D):   7 cm"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Radius = diameter ÷ 2 = 14 ÷ 2 = 7 cm."
+    },
+    {
+      "id": "c7g9-mcq-13",
+      "question": "A parallelogram has area 48 cm² and base 8 cm. What is its height?",
+      "options": [
+        "A):   6 cm",
+        "B):   40 cm",
+        "C):   12 cm",
+        "D):   384 cm"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Height = Area ÷ Base = 48 ÷ 8 = 6 cm."
+    },
+    {
+      "id": "c7g9-mcq-14",
+      "question": "A triangle has area 36 cm² and base 9 cm. What is its height?",
+      "options": [
+        "A):   4 cm",
+        "B):   6 cm",
+        "C):   8 cm",
+        "D):   18 cm"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Height = (2 × Area) ÷ Base = 72 ÷ 9 = 8 cm."
+    },
+    {
+      "id": "c7g9-mcq-15",
+      "question": "What is the circumference of a circle of diameter 21 m? (Take π = 22/7)",
+      "options": [
+        "A):   33 m",
+        "B):   132 m",
+        "C):   42 m",
+        "D):   66 m"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Circumference = πd = 22/7 × 21 = 66 m."
+    },
+    {
+      "id": "c7g9-mcq-16",
+      "question": "The value of π is about:",
+      "options": [
+        "A):   3.14",
+        "B):   2.14",
+        "C):   7/22",
+        "D):   4.13"
+      ],
+      "correctAnswer": "A",
+      "explanation": "π is about 22/7, which is about 3.14."
+    },
+    {
+      "id": "c7g9-mcq-17",
+      "question": "For every circle, circumference ÷ diameter is equal to:",
+      "options": [
+        "A):   2",
+        "B):   r",
+        "C):   π",
+        "D):   2π"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Circumference = πd, so circumference ÷ diameter = π."
+    },
+    {
+      "id": "c7g9-mcq-18",
+      "question": "In a parallelogram, which side can be taken as the base?",
+      "options": [
+        "A):   Only the longest side",
+        "B):   Only the shortest side",
+        "C):   Only the bottom side",
+        "D):   Any side"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Any side of a parallelogram can be chosen as its base."
+    },
+    {
+      "id": "c7g9-mcq-19",
+      "question": "A diagonal divides a parallelogram into two triangles. The area of each triangle is:",
+      "options": [
+        "A):   Twice the parallelogram",
+        "B):   Equal to the parallelogram",
+        "C):   Half the parallelogram",
+        "D):   One-fourth of the parallelogram"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The two triangles are equal, so each is half of the parallelogram."
+    },
+    {
+      "id": "c7g9-mcq-20",
+      "question": "If the radius of a circle is doubled, its circumference becomes:",
+      "options": [
+        "A):   The same",
+        "B):   Half",
+        "C):   Four times",
+        "D):   Double"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Circumference = 2πr, so doubling r doubles the circumference."
     }
   ],
   "summary": []

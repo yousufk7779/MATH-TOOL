@@ -10,23 +10,23 @@ export const c12Phy9Mcqs = [
     "question": "At absolute zero temperature (0 K), an intrinsic semiconductor behaves as a:",
     "options": [
       "A):   Superconductor",
-      "B):   Perfect insulator",
+      "B):   Resistor of zero resistance",
       "C):   Good conductor",
-      "D):   Resistor of zero resistance"
+      "D):   Perfect insulator"
     ],
-    "correctAnswer": "b",
-    "explanation": "At 0 K, thermal energy is zero and all valence electrons are locked in covalent bonds, so the conduction band is completely empty (perfect insulator)."
+    "correctAnswer": "d",
+    "explanation": "At 0 K no electron can break its bond, so the conduction band is empty: an insulator."
   },
   {
     "id": "c12-phy-9-mcq-2",
     "question": "The forbidden energy gap in Silicon and Germanium are approximately:",
     "options": [
       "A):   5.4 eV and 1.1 eV",
-      "B):   1.1 eV and 0.7 eV",
-      "C):   0.7 eV and 1.1 eV",
+      "B):   0.7 eV and 1.1 eV",
+      "C):   1.1 eV and 0.7 eV",
       "D):   Zero and 3.0 eV"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "E(g) is approximately 1.1 eV for Silicon and 0.7 eV for Germanium at room temperature."
   },
   {
@@ -39,7 +39,7 @@ export const c12Phy9Mcqs = [
       "D):   Indium (In)"
     ],
     "correctAnswer": "b",
-    "explanation": "Phosphorus (P), Arsenic (As), and Antimony (Sb) are Group 15 pentavalent donor impurities that produce n-type semiconductors."
+    "explanation": "Phosphorus is pentavalent (Group 15), a donor that gives n-type silicon."
   },
   {
     "id": "c12-phy-9-mcq-4",
@@ -51,18 +51,18 @@ export const c12Phy9Mcqs = [
       "D):   Dependent on temperature"
     ],
     "correctAnswer": "c",
-    "explanation": "The semiconductor remains strictly electrically neutral because the charge of free electrons is balanced by the positive donor atomic cores."
+    "explanation": "Free electrons' charge is balanced by the positive donor ions, so the crystal is neutral."
   },
   {
     "id": "c12-phy-9-mcq-5",
     "question": "In a p-type semiconductor, the majority charge carriers are:",
     "options": [
       "A):   Free electrons",
-      "B):   Holes",
+      "B):   Negative ions",
       "C):   Positive ions",
-      "D):   Negative ions"
+      "D):   Holes"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "In p-type semiconductors, holes in the valence band are majority carriers (n(h) >> n(e))."
   },
   {
@@ -75,18 +75,18 @@ export const c12Phy9Mcqs = [
       "D):   Increases to infinity"
     ],
     "correctAnswer": "a",
-    "explanation": "In forward bias, applied voltage opposes the internal barrier potential, narrowing the depletion layer width."
+    "explanation": "Forward bias opposes the barrier potential, so the depletion layer becomes narrower."
   },
   {
     "id": "c12-phy-9-mcq-7",
     "question": "The barrier potential of a Silicon p-n junction diode is approximately:",
     "options": [
       "A):   0.3 V",
-      "B):   0.7 V",
-      "C):   1.1 V",
+      "B):   1.1 V",
+      "C):   0.7 V",
       "D):   5.0 V"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "The barrier potential V(0) is approximately 0.7 V for Silicon and 0.3 V for Germanium."
   },
   {
@@ -94,11 +94,11 @@ export const c12Phy9Mcqs = [
     "question": "The maximum theoretical rectification efficiency of a half-wave rectifier is:",
     "options": [
       "A):   50.0%",
-      "B):   40.6%",
+      "B):   100%",
       "C):   81.2%",
-      "D):   100%"
+      "D):   40.6%"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "d",
     "explanation": "η(max) = 40.6% for a half-wave rectifier (4/π² ≈ 0.406)."
   },
   {
@@ -106,11 +106,11 @@ export const c12Phy9Mcqs = [
     "question": "The maximum theoretical rectification efficiency of a full-wave rectifier is:",
     "options": [
       "A):   40.6%",
-      "B):   81.2%",
-      "C):   50.0%",
+      "B):   50.0%",
+      "C):   81.2%",
       "D):   90.0%"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "c",
     "explanation": "η(max) = 81.2% for a full-wave rectifier (8/π² ≈ 0.812)."
   },
   {
@@ -123,7 +123,7 @@ export const c12Phy9Mcqs = [
       "D):   200 Hz"
     ],
     "correctAnswer": "c",
-    "explanation": "A full-wave rectifier outputs two DC pulses per AC cycle, so ripple frequency f(out) = 2 × f(in) = 2 × 50 = 100 Hz."
+    "explanation": "Full-wave gives two pulses per AC cycle, so ripple f = 2 × 50 = 100 Hz."
   },
   {
     "id": "c12-phy-9-mcq-11",
@@ -135,30 +135,30 @@ export const c12Phy9Mcqs = [
       "D):   Inside the conduction band"
     ],
     "correctAnswer": "a",
-    "explanation": "Donor levels E(d) lie just below the bottom of the conduction band (~0.05 eV below CB in Si)."
+    "explanation": "Donor level E(d) lies just below the conduction band (about 0.05 eV below in Si)."
   },
   {
     "id": "c12-phy-9-mcq-12",
     "question": "In a reverse-biased p-n junction diode, the current is primarily due to:",
     "options": [
       "A):   Majority charge carriers",
-      "B):   Thermally generated minority charge carriers",
+      "B):   Immobile ions",
       "C):   Diffusion of electrons",
-      "D):   Immobile ions"
+      "D):   Thermally generated minority charge carriers"
     ],
-    "correctAnswer": "b",
-    "explanation": "Reverse current is a tiny saturation current carried by thermally generated minority carriers swept across by the barrier field."
+    "correctAnswer": "d",
+    "explanation": "Reverse current is a tiny current of thermally generated minority carriers."
   },
   {
     "id": "c12-phy-9-mcq-13",
     "question": "According to the Mass Action Law for semiconductors under thermal equilibrium:",
     "options": [
-      "A):   n(e) + n(h) = n(i)",
-      "B):   n(e) × n(h) = n(i)²",
+      "A):   n(e) × n(h) = n(i)²",
+      "B):   n(e) + n(h) = n(i)",
       "C):   n(e)/n(h) = n(i)",
       "D):   n(e) × n(h) = n(i)"
     ],
-    "correctAnswer": "b",
+    "correctAnswer": "a",
     "explanation": "The product of electron and hole concentrations is constant: n(e) × n(h) = n(i)²."
   },
   {
@@ -166,12 +166,12 @@ export const c12Phy9Mcqs = [
     "question": "The direction of the built-in electric field in the depletion layer of a p-n junction is:",
     "options": [
       "A):   From p-side to n-side",
-      "B):   From n-side to p-side",
-      "C):   Perpendicular to the junction plane",
+      "B):   Perpendicular to the junction plane",
+      "C):   From n-side to p-side",
       "D):   Alternating"
     ],
-    "correctAnswer": "b",
-    "explanation": "The field points from the positive uncompensated donor ions on n-side to negative acceptor ions on p-side."
+    "correctAnswer": "c",
+    "explanation": "The field points from positive donor ions (n-side) to negative acceptor ions (p-side)."
   },
   {
     "id": "c12-phy-9-mcq-15",
@@ -183,7 +183,7 @@ export const c12Phy9Mcqs = [
       "D):   Heavily doped"
     ],
     "correctAnswer": "b",
-    "explanation": "In reverse bias, a diode offers virtually infinite resistance (about 1 MΩ), acting as an open switch."
+    "explanation": "In reverse bias the diode has very high resistance, so it acts as an open switch."
   },
   {
     "id": "c12-phy-9-mcq-16",
@@ -195,7 +195,7 @@ export const c12Phy9Mcqs = [
       "D):   1.5 × 10¹⁶ m⁻³"
     ],
     "correctAnswer": "a",
-    "explanation": "n(e) = n(i)² / n(h) = (1.5 × 10¹⁶)² / (4.5 × 10²²) = (2.25 × 10³²)/(4.5 × 10²²) = 5.0 × 10⁹ m⁻³."
+    "explanation": "n(e) = n(i)²/n(h) = (2.25 × 10³²)/(4.5 × 10²²) = 5.0 × 10⁹ m⁻³."
   },
   {
     "id": "c12-phy-9-mcq-17",
@@ -207,7 +207,7 @@ export const c12Phy9Mcqs = [
       "D):   Silicon forms ionic bonds"
     ],
     "correctAnswer": "b",
-    "explanation": "Due to smaller atomic radius, carbon valence electrons are tightly bound, creating a wide band gap (5.4 eV) making it an insulator."
+    "explanation": "Carbon's band gap (~5.4 eV) is far wider than silicon's (~1.1 eV), so it insulates."
   },
   {
     "id": "c12-phy-9-mcq-18",
@@ -219,7 +219,7 @@ export const c12Phy9Mcqs = [
       "D):   0 Hz"
     ],
     "correctAnswer": "b",
-    "explanation": "For a half-wave rectifier, one output pulse occurs per AC cycle, so f(out) = f(in) = 50 Hz."
+    "explanation": "Half-wave gives one pulse per AC cycle, so f(out) = f(in) = 50 Hz."
   },
   {
     "id": "c12-phy-9-mcq-19",
@@ -243,7 +243,7 @@ export const c12Phy9Mcqs = [
       "D):   V(m)/π"
     ],
     "correctAnswer": "b",
-    "explanation": "In a center-tapped full-wave rectifier, the non-conducting diode experiences a maximum reverse voltage of 2 V(m)."
+    "explanation": "The non-conducting diode faces the whole secondary peak, a reverse voltage of 2V(m)."
   },
   {
     "id": "c12-phy-9-mcq-21",
@@ -255,7 +255,7 @@ export const c12Phy9Mcqs = [
       "D):   Rectifier diode"
     ],
     "correctAnswer": "b",
-    "explanation": "Photodiodes are operated in reverse bias where fractional change in dark saturation current is directly proportional to incident light intensity."
+    "explanation": "In reverse bias the photodiode current changes in proportion to light intensity."
   },
   {
     "id": "c12-phy-9-mcq-22",
@@ -267,7 +267,7 @@ export const c12Phy9Mcqs = [
       "D):   There are no holes on p-side"
     ],
     "correctAnswer": "b",
-    "explanation": "At dynamic equilibrium in an unbiased junction, forward majority diffusion current equals reverse minority drift current."
+    "explanation": "At equilibrium diffusion current exactly balances drift current, so net current is 0."
   },
   {
     "id": "c12-phy-9-mcq-23",
@@ -279,7 +279,7 @@ export const c12Phy9Mcqs = [
       "D):   Both B and C"
     ],
     "correctAnswer": "d",
-    "explanation": "Electrons move freely in empty conduction band states while holes travel via valence bond replacements with larger effective mass (μ(e) > μ(h))."
+    "explanation": "Electrons move freely in the conduction band; holes are heavier and hop bond to bond."
   },
   {
     "id": "c12-phy-9-mcq-24",
@@ -303,6 +303,6 @@ export const c12Phy9Mcqs = [
       "D):   Decreases to zero"
     ],
     "correctAnswer": "a",
-    "explanation": "For an intrinsic semiconductor, n(e) = n(h) at all temperatures, so the Fermi level remains virtually in the center of the forbidden energy gap."
+    "explanation": "In an intrinsic semiconductor n(e) = n(h) always, so E(F) stays at the gap's centre."
   }
 ];

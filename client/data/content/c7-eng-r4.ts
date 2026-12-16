@@ -208,6 +208,54 @@ export const c7EngR4: ChapterContent = {
       ],
       "correctAnswer": "A",
       "explanation": "<div style='text-align: justify;'>‘Devour’ means to eat up.</div>"
+    },
+    {
+      "id": "c7-eng-r4-mcq-17",
+      "question": "<div style='text-align: justify;'>What was the colour of Chandni?</div>",
+      "options": [
+        "A):   White as snow",
+        "B):   Black as night",
+        "C):   Brown as mud",
+        "D):   Red as fire"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Chandni was a young goat, white as snow.</div>"
+    },
+    {
+      "id": "c7-eng-r4-mcq-18",
+      "question": "<div style='text-align: justify;'>Why did Chandni stop eating and grow thin?</div>",
+      "options": [
+        "A):   She was ill",
+        "B):   She longed to go to the hills",
+        "C):   The grass was dry",
+        "D):   Abbu Khan gave her no food"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Chandni longed for freedom in the hills, so she stopped eating.</div>"
+    },
+    {
+      "id": "c7-eng-r4-mcq-19",
+      "question": "<div style='text-align: justify;'>Where did Abbu Khan shut Chandni?</div>",
+      "options": [
+        "A):   In a cage",
+        "B):   In his kitchen",
+        "C):   In a small hut",
+        "D):   In the compound"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Abbu Khan shut her in a small hut.</div>"
+    },
+    {
+      "id": "c7-eng-r4-mcq-20",
+      "question": "<div style='text-align: justify;'>What does ‘obstinate’ mean?</div>",
+      "options": [
+        "A):   very hungry",
+        "B):   very kind",
+        "C):   very small",
+        "D):   not ready to change one’s mind"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Obstinate’ means not ready to change one’s mind.</div>"
     }
   ],
   "summary": [],

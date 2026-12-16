@@ -147,6 +147,126 @@ export const c7Sci12: ChapterContent = {
       ],
       "correctAnswer": "B",
       "explanation": "<div style='text-align: justify;'>A food chain is the sequence of eating and being eaten.</div>"
+    },
+    {
+      "id": "c7-sci-12-mcq-11",
+      "question": "<div style='text-align: justify;'>Herbs form the ______ layer in a forest.</div>",
+      "options": [
+        "A):   Lowest",
+        "B):   Uppermost",
+        "C):   Middle",
+        "D):   Canopy"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Herbs are the smallest plants, so they form the lowest layer.</div>"
+    },
+    {
+      "id": "c7-sci-12-mcq-12",
+      "question": "<div style='text-align: justify;'>During photosynthesis, plants release:</div>",
+      "options": [
+        "A):   Carbon dioxide",
+        "B):   Oxygen",
+        "C):   Smoke",
+        "D):   Dust"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Plants take in carbon dioxide and release oxygen in photosynthesis.</div>"
+    },
+    {
+      "id": "c7-sci-12-mcq-13",
+      "question": "<div style='text-align: justify;'>Insects, butterflies, honeybees and birds help flowering plants in:</div>",
+      "options": [
+        "A):   Decomposition",
+        "B):   Pollination",
+        "C):   Soil erosion",
+        "D):   Deforestation"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>They carry pollen from one flower to another.</div>"
+    },
+    {
+      "id": "c7-sci-12-mcq-14",
+      "question": "<div style='text-align: justify;'>A forest is a purifier of:</div>",
+      "options": [
+        "A):   Petrol and diesel",
+        "B):   Sand and rocks",
+        "C):   Plastic and glass",
+        "D):   Air and water"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Forests clean the air we breathe and the water seeping into the ground.</div>"
+    },
+    {
+      "id": "c7-sci-12-mcq-15",
+      "question": "<div style='text-align: justify;'>Decaying leaves and animal droppings in a forest enrich the:</div>",
+      "options": [
+        "A):   Air",
+        "B):   Rain",
+        "C):   Canopy",
+        "D):   Soil"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>They change into humus, which adds nutrients to the soil.</div>"
+    },
+    {
+      "id": "c7-sci-12-mcq-16",
+      "question": "<div style='text-align: justify;'>Green plants in a forest that make their own food are called:</div>",
+      "options": [
+        "A):   Autotrophs",
+        "B):   Decomposers",
+        "C):   Carnivores",
+        "D):   Herbivores"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Green plants make their own food, so they are autotrophs.</div>"
+    },
+    {
+      "id": "c7-sci-12-mcq-17",
+      "question": "<div style='text-align: justify;'>Forests help to prevent floods because they:</div>",
+      "options": [
+        "A):   Make rivers deeper",
+        "B):   Let rain water seep into the ground",
+        "C):   Stop the rain",
+        "D):   Release carbon dioxide"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Tree roots let rain water seep into the ground, so floods are prevented.</div>"
+    },
+    {
+      "id": "c7-sci-12-mcq-18",
+      "question": "<div style='text-align: justify;'>Which of the following is an effect of deforestation?</div>",
+      "options": [
+        "A):   Loss of wildlife",
+        "B):   More rainfall",
+        "C):   Less carbon dioxide in air",
+        "D):   Less soil erosion"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Cutting forests destroys the homes of wild animals.</div>"
+    },
+    {
+      "id": "c7-sci-12-mcq-19",
+      "question": "<div style='text-align: justify;'>Animals help a forest to grow and regenerate by:</div>",
+      "options": [
+        "A):   Cutting trees",
+        "B):   Causing floods",
+        "C):   Burning dry leaves",
+        "D):   Dispersing seeds"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Animals carry seeds to new places, where new plants grow.</div>"
+    },
+    {
+      "id": "c7-sci-12-mcq-20",
+      "question": "<div style='text-align: justify;'>In the food chain grass → deer → lion, the deer eats:</div>",
+      "options": [
+        "A):   Lion",
+        "B):   Fungi",
+        "C):   Meat",
+        "D):   Grass"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>In this food chain, the deer eats grass and the lion eats the deer.</div>"
     }
   ],
   "summary": [],

@@ -58,6 +58,8 @@ export const c9Math10: ChapterContent = {
         "The slant height of a cone with base radius 5 cm and height 12 cm is:",
       options: ["7 cm", "13 cm", "17 cm", "60 cm"],
       correctAnswer: "B",
+
+      explanation: "l = √(r² + h²) = √(5² + 12²) = √169 = 13 cm.",
     },
     {
       id: "m2",
@@ -65,6 +67,8 @@ export const c9Math10: ChapterContent = {
         "The curved surface area of a cone with radius 7 cm and slant height 10 cm is (π = 22/7):",
       options: ["154 cm²", "440 cm²", "220 cm²", "70 cm²"],
       correctAnswer: "C",
+
+      explanation: "CSA = πrl = 22/7 × 7 × 10 = 220 cm².",
     },
     {
       id: "m3",
@@ -72,6 +76,8 @@ export const c9Math10: ChapterContent = {
         "The total surface area of a cone whose radius is r/2 and slant height 2l is:",
       options: ["2πr(l + r)", "πr(l + r/4)", "πr(l + r)", "πr(l + r/2)"],
       correctAnswer: "B",
+
+      explanation: "TSA = π(r/2)(2l) + π(r/2)² = πrl + πr²/4 = πr(l + r/4).",
     },
     {
       id: "m4",
@@ -79,12 +85,16 @@ export const c9Math10: ChapterContent = {
         "A hemispherical bowl is made of steel 0.25 cm thick. The inner radius is 5 cm. The outer curved surface area is:",
       options: ["173.25 cm²", "183.25 cm²", "273.25 cm²", "None of these"],
       correctAnswer: "A",
+
+      explanation: "Outer radius = 5.25 cm, so outer CSA = 2πr² = 2 × 22/7 × 5.25² = 173.25 cm².",
     },
     {
       id: "m5",
       question: "The volume of a sphere of radius 2r is:",
       options: ["(4/3)πr³", "32/3 πr³", "8/3 πr³", "16/3 πr³"],
       correctAnswer: "B",
+
+      explanation: "V = (4/3)π(2r)³ = (4/3)π × 8r³ = (32/3)πr³.",
     },
     {
       id: "m6",
@@ -92,6 +102,8 @@ export const c9Math10: ChapterContent = {
         "The volume of a cone with radius 3 cm and height 7 cm is (π = 22/7):",
       options: ["22 cm³", "132 cm³", "198 cm³", "66 cm³"],
       correctAnswer: "D",
+
+      explanation: "V = 1/3 × 22/7 × 3² × 7 = 66 cm³.",
     },
     {
       id: "m7",
@@ -99,6 +111,8 @@ export const c9Math10: ChapterContent = {
         "The ratio of surface areas of two spheres is 4:9. The ratio of their volumes is:",
       options: ["2:3", "4:9", "8:27", "16:81"],
       correctAnswer: "C",
+
+      explanation: "Areas 4 : 9 give radii 2 : 3, so volumes are 2³ : 3³ = 8 : 27.",
     },
     {
       id: "m8",
@@ -106,12 +120,16 @@ export const c9Math10: ChapterContent = {
         "The total surface area of a solid hemisphere of radius r is:",
       options: ["2πr²", "3πr²", "4πr²", "πr²"],
       correctAnswer: "B",
+
+      explanation: "TSA = curved surface 2πr² + flat face πr² = 3πr².",
     },
     {
       id: "m9",
       question: "The radius of a sphere whose surface area is 154 cm² is:",
       options: ["7 cm", "3.5 cm", "14 cm", "10.5 cm"],
       correctAnswer: "B",
+
+      explanation: "4πr² = 154 gives r² = 12.25, so r = 3.5 cm.",
     },
     {
       id: "m10",
@@ -119,6 +137,78 @@ export const c9Math10: ChapterContent = {
         "The volume of a hemisphere of radius 21 cm is (π = 22/7):",
       options: ["19404 cm³", "38808 cm³", "9702 cm³", "1386 cm³"],
       correctAnswer: "A",
+
+      explanation: "V = (2/3)πr³ = 2/3 × 22/7 × 21 × 21 × 21 = 19404 cm³.",
+    },
+    {
+      id: "m11",
+      question: "The surface area of a sphere of radius r is:",
+      options: ["4πr²", "2πr²", "3πr²", "πr²"],
+      correctAnswer: "A",
+      explanation: "The surface area of a sphere is 4πr².",
+    },
+    {
+      id: "m12",
+      question: "The curved surface area of a hemisphere of radius r is:",
+      options: ["πr²", "4πr²", "3πr²", "2πr²"],
+      correctAnswer: "D",
+      explanation: "A hemisphere has half the sphere's surface: 4πr² ÷ 2 = 2πr².",
+    },
+    {
+      id: "m13",
+      question: "The volume of a cone of radius r and height h is:",
+      options: ["πr²h", "(4/3)πr³", "(1/3)πr²h", "πrl"],
+      correctAnswer: "C",
+      explanation: "The volume of a cone is (1/3)πr²h.",
+    },
+    {
+      id: "m14",
+      question: "1 litre is equal to:",
+      options: ["100 cm³", "10 cm³", "1000 cm³", "10000 cm³"],
+      correctAnswer: "C",
+      explanation: "1 litre = 1000 cm³.",
+    },
+    {
+      id: "m15",
+      question: "The slant height l of a cone with radius r and height h is:",
+      options: ["r + h", "√(r² − h²)", "r² + h²", "√(r² + h²)"],
+      correctAnswer: "D",
+      explanation: "By Pythagoras theorem, l² = r² + h², so l = √(r² + h²).",
+    },
+    {
+      id: "m16",
+      question: "The volume of a sphere of radius 3 cm is (in terms of π):",
+      options: ["36π cm³", "12π cm³", "27π cm³", "108π cm³"],
+      correctAnswer: "A",
+      explanation: "V = (4/3)π × 3³ = (4/3)π × 27 = 36π cm³.",
+    },
+    {
+      id: "m17",
+      question: "The surface area of a sphere of radius 7 cm is (π = 22/7):",
+      options: ["154 cm²", "308 cm²", "1232 cm²", "616 cm²"],
+      correctAnswer: "D",
+      explanation: "Surface area = 4 × 22/7 × 7 × 7 = 616 cm².",
+    },
+    {
+      id: "m18",
+      question: "The volume of a hemisphere of radius r is:",
+      options: ["(2/3)πr³", "(4/3)πr³", "(1/3)πr³", "2πr³"],
+      correctAnswer: "A",
+      explanation: "A hemisphere is half a sphere: (1/2) × (4/3)πr³ = (2/3)πr³.",
+    },
+    {
+      id: "m19",
+      question: "1 m³ is equal to:",
+      options: ["10 litres", "100 litres", "1000 litres", "10000 litres"],
+      correctAnswer: "C",
+      explanation: "1 m³ = 1000 litres.",
+    },
+    {
+      id: "m20",
+      question: "If the radius of a sphere is doubled, its surface area becomes:",
+      options: ["2 times", "8 times", "3 times", "4 times"],
+      correctAnswer: "D",
+      explanation: "4π(2r)² = 16πr², which is 4 times 4πr².",
     },
   ],
   summary: [
