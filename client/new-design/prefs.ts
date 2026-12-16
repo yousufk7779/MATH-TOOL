@@ -80,6 +80,10 @@ export const designStore = new Store<DesignMode>(
   "@jiguu_design_mode_v1",
   "old",
 );
+/** the chapter opened last in each class: { "Class 10": { id, name } } (Continue Reading tile) */
+export const lastChapterStore = new Store<
+  Record<string, { id: string; name: string }>
+>("@jiguu_nd_last_chapter_v1", {});
 // v2: the default changed to light, so earlier saved choices start again from light
 export const themeStore = new Store<ThemeMode>("@jiguu_nd_theme_v2", "light");
 export const profileStore = new Store<{ name: string; photo?: string }>(

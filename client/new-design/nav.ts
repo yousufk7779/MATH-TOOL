@@ -76,7 +76,7 @@ function subjectName(listKey: string, topic: string): string {
 let chapterIndex: Record<string, { subject: string; number: number }> | null =
   null;
 /** chapter id -> its subject name and chapter number (built once, on first use) */
-function chapterInfo(id: string) {
+export function chapterInfo(id: string) {
   if (!chapterIndex) {
     const idx: Record<string, { subject: string; number: number }> = {};
     class10Chapters.forEach((c) => {

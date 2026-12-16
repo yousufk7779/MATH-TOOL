@@ -157,6 +157,8 @@ export const SUBJECT_COLOURS = {
   polScience: BRONZE,
   quiz: BLUE,
   important: GOLD,
+  /** Continue Reading: a rich deep teal, unlike every other tile on a class screen */
+  continue: ["#1FA2A0", "#0B5F6F"],
 };
 
 /** the same colours by the app's quiz subject names (Quiz, Exam Mode, My Progress, My Mistakes) */

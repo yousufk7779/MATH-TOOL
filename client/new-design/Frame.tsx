@@ -32,7 +32,7 @@ import {
   accentText,
   withAlpha,
 } from "@/new-design/theme";
-import { useStore, lastClassStore } from "@/new-design/prefs";
+import { useStore, lastChapterStore, lastClassStore } from "@/new-design/prefs";
 import {
   CLASS_ROUTE,
   FooterTab,
@@ -85,6 +85,20 @@ export function Frame({
       navigation.reset({ index: 0, routes: [{ name: "ClassSelector" }] }),
     );
   const cls = classOf(route);
+  // Continue Reading: remember the chapter page opened last in this class (on this phone only)
+  const chapterId: string | undefined =
+    route.name === "Solution" ? route.params?.chapterId : undefined;
+  const chapterName: string = route.params?.chapterName || "";
+  useEffect(() => {
+    if (!chapterId || !cls) return;
+    lastChapterStore.load().then((all) => {
+      if (all[cls]?.id === chapterId) return;
+      lastChapterStore.set({
+        ...all,
+        [cls]: { id: chapterId, name: chapterName },
+      });
+    });
+  }, [chapterId, chapterName, cls]);
   const hideFooter = land && !!focusLandscape;
   const follows = themed || FOLLOWS_THEME.includes(route.name);
   const contentBg = follows ? p.bg : READING_BG;

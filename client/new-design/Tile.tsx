@@ -37,6 +37,8 @@ export interface TileItem {
   badge?: string | number;
   onPress: () => void;
   testID?: string;
+  /** at most this many lines for the name (default 3) */
+  lines?: number;
   /** a tile drawn as an outline (screen colour, coloured border), never like a gradient tile beside it */
   outline?: boolean;
 }
@@ -86,7 +88,13 @@ export function labelSizeFor(
 ): number {
   return Math.min(
     ...items.map((it) =>
-      fitFont(it.label, cell - 24 - leadOf(it) - badgeOf(it), base),
+      fitFont(
+        it.label,
+        cell - 24 - leadOf(it) - badgeOf(it),
+        base,
+        10.5,
+        it.lines,
+      ),
     ),
     base,
   );
@@ -128,10 +136,11 @@ export function fitFont(
   lineWidth: number,
   base: number,
   min = 10.5,
+  maxLines = MAX_LINES,
 ): number {
   const longest = Math.max(...label.split(/\s+/).map(wordWidth), 1);
   for (let s = base; s > min; s -= 0.5) {
-    if (longest * s <= lineWidth && linesAt(label, lineWidth, s) <= MAX_LINES)
+    if (longest * s <= lineWidth && linesAt(label, lineWidth, s) <= maxLines)
       return s;
   }
   return min;
@@ -230,7 +239,7 @@ export const GridTile = memo(function GridTile({
           color={ink}
           onLayout={onLayout}
           // class names stay on one line; any name shrinks a little rather than being cut or hidden
-          numberOfLines={centerLabel ? 1 : MAX_LINES + 1}
+          numberOfLines={centerLabel ? 1 : (item.lines ?? MAX_LINES + 1)}
           adjustsFontSizeToFit={!urdu}
           minimumFontScale={0.6}
           textBreakStrategy="simple"

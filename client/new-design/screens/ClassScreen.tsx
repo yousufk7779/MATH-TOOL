@@ -4,6 +4,7 @@
  * Class 11 and 12: no Science tile; Physics, Chemistry, Zoology and Botany sit directly here.
  */
 import React, { useCallback, useState } from "react";
+import { View } from "react-native";
 import {
   useFocusEffect,
   useNavigation,
@@ -13,8 +14,8 @@ import {
 import { getBookmarks } from "@/utils/bookmarks";
 import { C7_URDU_TOPIC } from "@/data/c7Urdu";
 import { SUBJECT_COLOURS as S } from "@/new-design/theme";
-import { lastClassStore } from "@/new-design/prefs";
-import { classOf } from "@/new-design/nav";
+import { lastChapterStore, lastClassStore, useStore } from "@/new-design/prefs";
+import { chapterInfo, classOf } from "@/new-design/nav";
 import { TileGrid, TileItem } from "@/new-design/Tile";
 import { TileScreen, useContentWidth } from "@/new-design/screens/TileScreen";
 
@@ -193,6 +194,7 @@ export default function NewClassScreen() {
   const cls = classOf(route) || "Class 10";
   const width = useContentWidth();
   const [saved, setSaved] = useState(0);
+  const last = useStore(lastChapterStore)[cls];
 
   // this class is "My Class" now; refresh the starred-question count when the screen comes back
   useFocusEffect(
@@ -222,9 +224,39 @@ export default function NewClassScreen() {
     },
   ];
 
+  // Continue Reading: the chapter opened last in this class; hidden until one has been opened
+  const info = last ? chapterInfo(last.id) : undefined;
+  const continueTile: TileItem | null = last
+    ? {
+        key: "continue",
+        label: info
+          ? `Continue: ${info.subject} · Ch ${info.number} ${last.name}`
+          : `Continue: ${last.name}`,
+        lines: 2,
+        iconName: "book-open",
+        colors: S.continue,
+        onPress: () =>
+          go("Solution", {
+            chapterId: last.id,
+            chapterName: last.name,
+            className: cls,
+          }),
+      }
+    : null;
+
   return (
     <TileScreen label={cls}>
-      <TileGrid items={items} width={width} />
+      <View style={{ width, gap: 10 }}>
+        <TileGrid items={items} width={width} />
+        {/* the last tile, across the full row so its name keeps to 2 lines */}
+        {continueTile ? (
+          <TileGrid
+            items={[continueTile]}
+            width={width}
+            indexOffset={items.length}
+          />
+        ) : null}
+      </View>
     </TileScreen>
   );
 }
