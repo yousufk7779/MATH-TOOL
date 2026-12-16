@@ -242,7 +242,7 @@ export default function PanelsScreen() {
       );
   // one tile height for every panel, known before drawing (Urdu tiles are measured)
   const tileH = urdu
-    ? 70
+    ? 72
     : Math.max(
         72,
         ...cfg.parts.map(

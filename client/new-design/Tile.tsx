@@ -5,7 +5,8 @@
  * Owner rules (2026-12-16): every tile on one screen has the SAME height and the same font size.
  * Heights are fixed, never stretched to fill the screen: class and subject tiles 76 px, chapter tiles
  * 72 px (84 px for a whole list when one of its names needs 3 lines); chapter names semibold, ≤ 3 lines.
- * Urdu tiles keep their measured height (the owner likes them as they are).
+ * Urdu chapter tiles (owner 2026-12-17): the number small in the top right corner, the name below it over
+ * the full width (so long names take fewer lines); one measured height per screen, no letter clipped.
  */
 import React, { createContext, memo, useContext, useState } from "react";
 import {
@@ -49,6 +50,12 @@ const PAD_V = 12;
 const MAX_LINES = 3;
 /** tallest tile: a list whose longest name needs 3 lines */
 const TALL = 84;
+/** Urdu chapter tiles: the strip at the top that holds the small corner number, and the bottom margin */
+const URDU_NUM_ROW = 16;
+const URDU_BOTTOM = 4;
+/** Urdu chapter names: size and line height (Nastaliq needs tall lines) */
+const URDU_NAME = 14;
+const urduLine = (size: number) => Math.round(size * 1.85);
 
 /** label heights of every tile on the screen (all grids share them, so every tile gets one height) */
 type Group = {
@@ -215,11 +222,28 @@ export const GridTile = memo(function GridTile({
 }) {
   const p = usePalette();
   const hasNum = item.number !== undefined;
+  // Urdu chapter tile: the number in the corner, the name over the full width below it
+  const urduNum = urdu && hasNum;
+  // a very long Urdu name that would need 3 lines gets a little smaller on its own tile (at most 2 steps)
+  const [shrink, setShrink] = useState(0);
+  const urduSize = Math.min(size, URDU_NAME) - shrink;
+  const urduBox = urduTextBox(urduSize, urduLine(urduSize), 2.2, 0.7);
   const dark = item.colors[item.colors.length - 1];
   const line = item.outline ? strongColour(item.colors, p) : undefined;
   const ink = item.outline ? p.text : "#FFFFFF";
-  const onLayout = (e: LayoutChangeEvent) =>
-    onTextHeight?.(item.key, e.nativeEvent.layout.height);
+  const onLayout = (e: LayoutChangeEvent) => {
+    const th = e.nativeEvent.layout.height;
+    if (urduNum && shrink < 2) {
+      const lines = Math.round(
+        (th - urduBox.paddingTop - urduBox.paddingBottom) / urduBox.lineHeight,
+      );
+      if (lines > 2) {
+        setShrink(shrink + 1);
+        return;
+      }
+    }
+    onTextHeight?.(item.key, th);
+  };
 
   return (
     <View style={{ width }}>
@@ -232,6 +256,7 @@ export const GridTile = memo(function GridTile({
         style={[
           styles.tile,
           urdu && styles.tileRtl,
+          urduNum && styles.tileUrduNum,
           centerLabel && styles.tileCenter,
           stacked && styles.tileStacked,
           { height, shadowColor: dark },
@@ -285,7 +310,7 @@ export const GridTile = memo(function GridTile({
           <T
             weight="bold"
             color="#FFFFFF"
-            style={styles.num}
+            style={urduNum ? styles.numCorner : styles.num}
             maxFontSizeMultiplier={1}
           >
             {urdu ? toUrduDigits(item.number!) : item.number}
@@ -307,14 +332,16 @@ export const GridTile = memo(function GridTile({
               : stacked
                 ? styles.labelStacked
                 : styles.label,
-            urdu
-              ? [styles.urdu, urduTextBox(size, 30, 2.2, 0.7)]
-              : {
-                  // chapter names: semibold (owner: not bold); subject and class names: bold
-                  fontFamily: hasNum ? FONT.semi : FONT.bold,
-                  fontSize: size,
-                  lineHeight: Math.round(size * 1.3),
-                },
+            urduNum
+              ? [styles.urdu, styles.urduName, urduBox]
+              : urdu
+                ? [styles.urdu, urduTextBox(size, 30, 2.2, 0.7)]
+                : {
+                    // chapter names: semibold (owner: not bold); subject and class names: bold
+                    fontFamily: hasNum ? FONT.semi : FONT.bold,
+                    fontSize: size,
+                    lineHeight: Math.round(size * 1.3),
+                  },
           ]}
         >
           {item.label}
@@ -362,7 +389,7 @@ export function gridLayout(
   const height = urdu
     ? normal
     : tileHeightFor(items, cell, size, normal, stacked);
-  return { cols, cell, stacked, size, normal, height };
+  return { cols, cell, stacked, size, normal, height, numbered };
 }
 
 export function TileGrid({
@@ -387,7 +414,7 @@ export function TileGrid({
   const group = useContext(TileGroup);
   const heights = group.h;
 
-  const { cols, cell, stacked, size, normal, height } = gridLayout(
+  const { cols, cell, stacked, size, normal, height, numbered } = gridLayout(
     items,
     width,
     land,
@@ -399,7 +426,13 @@ export function TileGrid({
 
   // one height for the whole screen, known before drawing (Urdu: measured, hidden until then)
   const tallest = Math.max(0, ...Object.values(heights));
-  const h = urdu ? Math.max(normal, Math.ceil(tallest) + PAD_V * 2) : height;
+  const h = urdu
+    ? Math.max(
+        normal,
+        Math.ceil(tallest) +
+          (numbered ? URDU_NUM_ROW + URDU_BOTTOM : PAD_V * 2),
+      )
+    : height;
   const urduWaiting = urdu && items.some((it) => heights[it.key] === undefined);
 
   const onTextHeight = group.report;
@@ -420,7 +453,8 @@ export function TileGrid({
           >
             {row.map((it, c) => (
               <GridTile
-                key={it.key}
+                // a new width (rotation) measures the names again from their full size
+                key={urdu ? `${it.key}@${cell}` : it.key}
                 item={it}
                 index={indexOffset + r * cols + c}
                 width={full ? width : cell}
@@ -455,6 +489,23 @@ const styles = StyleSheet.create({
     elevation: 5,
   },
   tileRtl: { flexDirection: "row-reverse" },
+  tileUrduNum: {
+    flexDirection: "column",
+    alignItems: "stretch",
+    justifyContent: "center",
+    paddingTop: URDU_NUM_ROW,
+    paddingBottom: URDU_BOTTOM,
+  },
+  numCorner: {
+    position: "absolute",
+    top: 4,
+    right: 11,
+    fontSize: 12,
+    lineHeight: 15,
+    includeFontPadding: false,
+  },
+  // its own height (measured), never stretched to the tile
+  urduName: { flex: 0, flexGrow: 0, flexShrink: 0 },
   tileCenter: { justifyContent: "center" },
   tileStacked: {
     flexDirection: "column",

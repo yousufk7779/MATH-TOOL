@@ -562,52 +562,69 @@ function Footer({
 }
 
 /** "Please select your class": a small bubble just above the footer, pointing at the tapped button */
-const TIP_W = 190;
+// a small one-line bubble just above the tapped footer button, with a pointer to it
+const TIP_H = 30;
 function Tooltip({ centre, width }: { centre: number; width: number }) {
-  const left = Math.max(8, Math.min(centre - TIP_W / 2, width - TIP_W - 8));
+  const [w, setW] = useState(0);
+  const left = Math.max(8, Math.min(centre - w / 2, width - w - 8));
   return (
     <Animated.View
       entering={FadeIn.duration(180)}
-      exiting={FadeOut.duration(220)}
+      exiting={FadeOut.duration(260)}
       pointerEvents="none"
-      style={[styles.tip, { left }]}
+      style={styles.tip}
     >
-      <View style={styles.tipBubble}>
+      <View style={[styles.tipPointer, { left: centre - 6 }]} />
+      <View
+        onLayout={(e) => setW(e.nativeEvent.layout.width)}
+        style={[styles.tipBubble, { left: w ? left : 0, opacity: w ? 1 : 0 }]}
+      >
         <T
           weight="semi"
           size={12.5}
           color="#FFFFFF"
+          numberOfLines={1}
           maxFontSizeMultiplier={1.1}
+          style={styles.tipText}
         >
           Please select your class
         </T>
       </View>
-      <View style={[styles.tipPointer, { left: centre - left - 6 }]} />
     </Animated.View>
   );
 }
 
 const styles = StyleSheet.create({
-  tip: { position: "absolute", bottom: "100%", marginBottom: 8, width: TIP_W },
+  tip: {
+    position: "absolute",
+    left: 0,
+    right: 0,
+    top: -(TIP_H + 12),
+    height: TIP_H + 8,
+  },
   tipBubble: {
+    position: "absolute",
+    top: 0,
+    height: TIP_H,
+    borderRadius: TIP_H / 2,
+    paddingHorizontal: 14,
+    justifyContent: "center",
     backgroundColor: ACCENT[1],
-    borderRadius: 14,
-    paddingVertical: 8,
-    paddingHorizontal: 12,
-    alignItems: "center",
     shadowColor: "#000",
     shadowOpacity: 0.18,
     shadowRadius: 8,
     shadowOffset: { width: 0, height: 3 },
     elevation: 6,
   },
+  tipText: { lineHeight: 16, includeFontPadding: false },
   tipPointer: {
     position: "absolute",
-    bottom: -5,
+    top: TIP_H - 8,
     width: 12,
     height: 12,
     backgroundColor: ACCENT[1],
     transform: [{ rotate: "45deg" }],
+    elevation: 6,
   },
   root: { flex: 1 },
   content: { flex: 1 },

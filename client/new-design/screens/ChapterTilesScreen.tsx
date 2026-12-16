@@ -146,7 +146,7 @@ export default function ChapterTilesScreen() {
       <TileGrid
         width={width}
         urdu={urdu}
-        minHeight={urdu ? 70 : 72}
+        minHeight={72}
         labelSize={urdu ? 15 : 13}
         items={chapters.map(tile)}
       />
