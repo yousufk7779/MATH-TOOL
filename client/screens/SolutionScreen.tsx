@@ -50,6 +50,15 @@ import { ListenPlayer, ListenSpacer } from "@/components/ListenPlayer";
 import { useIsLandscape } from "@/hooks/useIsLandscape";
 import { pageBookmarks, toggleBookmark } from "@/utils/bookmarks";
 import { loadFontSize, useFontSize } from "@/utils/font-size";
+// NEW DESIGN trial: its light theme recolours the (dark) chapter page at render time; content unchanged
+import {
+  isNdLight,
+  ndBg,
+  ndBorder,
+  ndStyles,
+  ndText,
+} from "@/new-design/lightStyles";
+import { LIGHT_PAGE_CSS, LIGHT_PAGE_JS } from "@/new-design/lightPage";
 import {
   addMistakes,
   chapterMcqToQuestion,
@@ -103,7 +112,7 @@ const HtmlText = memo(
     const baseStyle = {
       ...Typography.body,
       lineHeight: isJustified ? 26 : 24, // 1.6x line-height for science/math
-      color: JiguuColors.textPrimary,
+      color: ndText(JiguuColors.textPrimary),
       fontFamily: "NotoSans_400Regular",
       textAlign: isJustified ? ("justify" as const) : ("left" as const),
       ...flat,
@@ -142,7 +151,7 @@ const HtmlText = memo(
       sub: { fontSize: 12, lineHeight: 16 },
       View: { flexDirection: "column" },
       Text: {
-        color: JiguuColors.textPrimary,
+        color: ndText(JiguuColors.textPrimary),
         fontFamily: textFont,
       },
       webview: { flex: 1, height: 250, marginVertical: 10 },
@@ -205,11 +214,13 @@ const HtmlText = memo(
                         color: black; 
                       }
                     </style>
+                    ${isNdLight() ? LIGHT_PAGE_CSS : ""}
                   </head>
                   <body>${htmlContent}</body>
                 </html>
               `,
               }}
+              injectedJavaScript={isNdLight() ? LIGHT_PAGE_JS : undefined}
               style={{ backgroundColor: "transparent" }}
               scrollEnabled={true}
             />
@@ -292,7 +303,12 @@ const TabButton = memo(
           </View>
         ) : (
           <ThemedText
-            style={[styles.tabText, textStyle]}
+            // NEW DESIGN trial: an inactive tab's white label turns dark in its light theme
+            style={[
+              styles.tabText,
+              textStyle,
+              isNdLight() && { color: ndText("#FFFFFF") },
+            ]}
             numberOfLines={1}
             adjustsFontSizeToFit={!urdu}
             minimumFontScale={0.75}
@@ -358,7 +374,13 @@ const SubTabButton = memo(
             />
           )}
           <ThemedText
-            style={[styles.tabText, textStyle, styles.urduSubTabText, isActive && styles.tabTextActive]}
+            style={[
+              styles.tabText,
+              textStyle,
+              styles.urduSubTabText,
+              !isActive && isNdLight() && { color: ndText("#FFFFFF") },
+              isActive && styles.tabTextActive,
+            ]}
             numberOfLines={1}
             maxFontSizeMultiplier={1.1}
           >
@@ -414,7 +436,12 @@ const SubTabButton = memo(
           </View>
         ) : (
           <ThemedText
-            style={[styles.tabText, textStyle, labelStyle]}
+            style={[
+              styles.tabText,
+              textStyle,
+              labelStyle,
+              isNdLight() && { color: ndText("#FFFFFF") },
+            ]}
             numberOfLines={1}
             adjustsFontSizeToFit
             minimumFontScale={0.78}
@@ -516,7 +543,8 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
     () => getChapterGradient(chapterId),
     [chapterId],
   );
-  const accentColor = chapterGradient[0];
+  // NEW DESIGN trial: in its light theme the chapter colour is darkened (same hue) to read on white
+  const accentColor = ndText(chapterGradient[0]);
 
   // Listen button: stop reading when the tab changes, the app goes to the background or the screen closes
   const listenEnabled = !isMathsChapter(chapterId);
@@ -872,14 +900,14 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
             >
               <HtmlText
                 html={chapterData.introduction}
-                style={[scaledBody, { color: JiguuColors.textPrimary }]}
+                style={[scaledBody, { color: ndText(JiguuColors.textPrimary) }]}
               />
               {chapterData.summary && (
                 <View
                   style={{
                     marginTop: Spacing.lg,
                     padding: Spacing.lg,
-                    backgroundColor: JiguuColors.surfaceLight,
+                    backgroundColor: ndBg(JiguuColors.surfaceLight),
                     borderRadius: BorderRadius.md,
                   }}
                 >
@@ -905,7 +933,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                   <View
                     style={{
                       marginTop: Spacing.md,
-                      backgroundColor: JiguuColors.surface,
+                      backgroundColor: ndBg(JiguuColors.surface),
                       padding: Spacing.md,
                       borderRadius: BorderRadius.md,
                     }}
@@ -926,7 +954,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                             scaledBody,
                             {
                               fontFamily: "NotoSans_400Regular",
-                              color: JiguuColors.textPrimary,
+                              color: ndText(JiguuColors.textPrimary),
                             },
                           ]}
                         />
@@ -934,7 +962,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                           html={def.description ?? ""}
                           style={[
                             scaledSmall,
-                            { color: JiguuColors.textSecondary },
+                            { color: ndText(JiguuColors.textSecondary) },
                           ]}
                         />
                       </View>
@@ -971,7 +999,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                           html={kp}
                           style={[
                             scaledBody,
-                            { color: JiguuColors.textPrimary },
+                            { color: ndText(JiguuColors.textPrimary) },
                           ]}
                         />
                       </View>
@@ -1020,7 +1048,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                       <View
                         key={q.id}
                         style={{
-                          backgroundColor: JiguuColors.surface,
+                          backgroundColor: ndBg(JiguuColors.surface),
                           padding: Spacing.md,
                           borderRadius: BorderRadius.md,
                         }}
@@ -1044,7 +1072,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                             marginTop: Spacing.sm,
                             paddingLeft: Spacing.sm,
                             borderLeftWidth: 2,
-                            borderLeftColor: JiguuColors.border,
+                            borderLeftColor: ndBorder(JiguuColors.border),
                           }}
                         >
                           {q.solution?.map((step: string, sIdx: number) => (
@@ -1058,7 +1086,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                                 style={[
                                   scaledBody,
                                   {
-                                    color: JiguuColors.textSecondary,
+                                    color: ndText(JiguuColors.textSecondary),
                                     marginBottom: Spacing.xs,
                                   },
                                 ]}
@@ -1093,7 +1121,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                       transform: [
                         { translateX: shakeAnimRefs.current[mcq.id] },
                       ],
-                      backgroundColor: JiguuColors.surface,
+                      backgroundColor: ndBg(JiguuColors.surface),
                       padding: Spacing.md,
                       borderRadius: BorderRadius.md,
                     }}
@@ -1131,7 +1159,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                         }
                         const isCorrect = opt === correctOptionText;
                         const isWrong = isSelected && !isCorrect;
-                        let borderColor = JiguuColors.border;
+                        let borderColor = ndBorder(JiguuColors.border);
                         let backgroundColor = "transparent";
                         if (isSubmitted) {
                           if (isSelected && isCorrect) {
@@ -1221,8 +1249,8 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                                         ? "#4CAF50"
                                         : isWrong
                                           ? "#F44336"
-                                          : JiguuColors.textSecondary
-                                      : JiguuColors.textSecondary,
+                                          : ndText(JiguuColors.textSecondary)
+                                      : ndText(JiguuColors.textSecondary),
                                     lineHeight: isTallMathChapter
                                       ? 28
                                       : isMathSection
@@ -1277,7 +1305,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                           style={{
                             marginTop: Spacing.md,
                             padding: Spacing.md,
-                            backgroundColor: "rgba(0, 0, 0, 0.35)",
+                            backgroundColor: ndBg("rgba(0, 0, 0, 0.35)"),
                             ...(isUrdu
                               ? { borderRightWidth: 4, borderRightColor: accentColor }
                               : { borderLeftWidth: 4, borderLeftColor: accentColor }),
@@ -1301,7 +1329,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                             <View style={{ marginTop: 2 }}>
                               <ThemedText
                                 style={{
-                                  color: "#FFFFFF",
+                                  color: ndText("#FFFFFF"),
                                   fontFamily: isUrdu ? URDU_FONT_BOLD : "NotoSans_700Bold",
                                   fontSize: 14,
                                   marginBottom: 3,
@@ -1314,7 +1342,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                                 chapterId={chapterId}
                                 html={mcq.explanation}
                                 style={{
-                                  color: "#FFFFFF",
+                                  color: ndText("#FFFFFF"),
                                   fontFamily: "NotoSans_400Regular",
                                   fontSize: 14,
                                   lineHeight: 22,
@@ -1699,7 +1727,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
               return (
                 <View
                   style={{
-                    backgroundColor: "#0F172A",
+                    backgroundColor: ndBg("#0F172A"),
                     borderWidth: 2,
                     borderColor: tierBorder,
                     padding: Spacing.xl,
@@ -1751,7 +1779,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                     style={{
                       flexDirection: rowDir,
                       alignItems: "center",
-                      backgroundColor: "rgba(255, 255, 255, 0.08)",
+                      backgroundColor: ndBg("rgba(255, 255, 255, 0.08)"),
                       paddingHorizontal: 16,
                       paddingVertical: 6,
                       borderRadius: BorderRadius.full,
@@ -1764,7 +1792,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                   >
                     <ThemedText
                       style={{
-                        color: "#FFFFFF",
+                        color: ndText("#FFFFFF"),
                         fontFamily: "NotoSans_700Bold",
                         fontSize: isUrdu ? 26 : 22,
                       }}
@@ -1773,7 +1801,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                     </ThemedText>
                     <ThemedText
                       style={{
-                        color: JiguuColors.textSecondary,
+                        color: ndText(JiguuColors.textSecondary),
                         fontFamily: "NotoSans_400Regular",
                         fontSize: 14,
                         ...(isUrdu ? { marginRight: 8 } : { marginLeft: 8 }),
@@ -1789,7 +1817,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                     style={{
                       flexDirection: rowDir,
                       width: "100%",
-                      backgroundColor: "rgba(0, 0, 0, 0.3)",
+                      backgroundColor: ndBg("rgba(0, 0, 0, 0.3)"),
                       borderRadius: BorderRadius.md,
                       padding: Spacing.sm,
                       marginVertical: Spacing.md,
@@ -1808,7 +1836,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                       </ThemedText>
                       <ThemedText
                         style={{
-                          color: JiguuColors.textSecondary,
+                          color: ndText(JiguuColors.textSecondary),
                           fontSize: 12,
                           ...ur(13),
                         }}
@@ -1819,7 +1847,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                     <View
                       style={{
                         width: 1,
-                        backgroundColor: "rgba(255,255,255,0.1)",
+                        backgroundColor: ndBg("rgba(255,255,255,0.1)"),
                       }}
                     />
                     <View style={{ alignItems: "center" }}>
@@ -1834,7 +1862,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                       </ThemedText>
                       <ThemedText
                         style={{
-                          color: JiguuColors.textSecondary,
+                          color: ndText(JiguuColors.textSecondary),
                           fontSize: 12,
                           ...ur(13),
                         }}
@@ -1845,7 +1873,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                     <View
                       style={{
                         width: 1,
-                        backgroundColor: "rgba(255,255,255,0.1)",
+                        backgroundColor: ndBg("rgba(255,255,255,0.1)"),
                       }}
                     />
                     <View style={{ alignItems: "center" }}>
@@ -1860,7 +1888,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                       </ThemedText>
                       <ThemedText
                         style={{
-                          color: JiguuColors.textSecondary,
+                          color: ndText(JiguuColors.textSecondary),
                           fontSize: 12,
                           ...ur(13),
                         }}
@@ -1939,7 +1967,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                     delayPressIn={0}
                     activeOpacity={0.7}
                     style={{
-                      backgroundColor: "rgba(255, 255, 255, 0.08)",
+                      backgroundColor: ndBg("rgba(255, 255, 255, 0.08)"),
                       paddingVertical: isUrdu ? 6 : 10,
                       borderRadius: BorderRadius.md,
                       width: "100%",
@@ -1951,7 +1979,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
                       // full width + one line: the whole label "بند کیجیے اور جائزہ لیجیے" always shows
                       numberOfLines={1}
                       style={{
-                        color: JiguuColors.textSecondary,
+                        color: ndText(JiguuColors.textSecondary),
                         fontFamily: "NotoSans_700Bold",
                         fontSize: 14,
                         ...ur(14, true),
@@ -2255,6 +2283,8 @@ const MathWebView = memo(
   ({ chapterData, activeSection, activeSubSection, onScrollTop, listen, star, bmRef, jumpRef, onCardY, fontLevel = 1, scrollYRef, onKeepY }: any) => {
     const [height, setHeight] = useState(500);
     const webRef = useRef<any>(null);
+    // NEW DESIGN trial: light theme (the screen is mounted again on a theme switch)
+    const ndLight = isNdLight();
     // where this page sits in the chapter's scroll view (to scroll to a bookmarked card)
     const topRef = useRef(0);
 
@@ -2596,6 +2626,7 @@ const MathWebView = memo(
           }
         </style>
         ${urduCss ? `<style>${urduCss}</style>` : ""}
+        ${ndLight ? LIGHT_PAGE_CSS : ""}
       </head>
       <body${isUrduPage ? ' dir="rtl" lang="ur"' : ""}>
         ${htmlContent}
@@ -2752,7 +2783,7 @@ const MathWebView = memo(
           source={{ html: fullHtml, baseUrl: isUrduPage ? urduBaseUrl : "" }}
           ref={webRef}
           textZoom={zoom}
-          injectedJavaScript={injectedJS}
+          injectedJavaScript={ndLight ? injectedJS + LIGHT_PAGE_JS : injectedJS}
           onMessage={(event) => {
             if (event.nativeEvent.data) {
               if (event.nativeEvent.data.startsWith("{")) {
@@ -2803,7 +2834,7 @@ const MathWebView = memo(
   },
 );
 
-const styles = StyleSheet.create({
+const darkStyles = StyleSheet.create({
   staticContainer: { flex: 1 },
   header: {
     flexDirection: "row",
@@ -2830,7 +2861,7 @@ const styles = StyleSheet.create({
     ...Typography.h4,
     fontSize: 16,
     lineHeight: 22,
-    color: JiguuColors.textPrimary,
+    color: ndText(JiguuColors.textPrimary),
     textAlign: "center",
   },
   tabContainerLand: {
@@ -2935,3 +2966,5 @@ const styles = StyleSheet.create({
     backgroundColor: "rgba(255, 255, 255, 0.3)",
   },
 });
+// NEW DESIGN trial: a light copy in the new design's light theme
+const styles = ndStyles(darkStyles);

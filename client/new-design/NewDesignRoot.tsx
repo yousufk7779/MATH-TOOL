@@ -67,6 +67,7 @@ const ProgressT = followTheme(ProgressScreen);
 const AboutT = followTheme(AboutEducatorScreen);
 const SearchT = followTheme(SearchScreen);
 const QuizT = followTheme(QuizRoute);
+const SolutionT = followTheme(SolutionScreen);
 
 const PANEL_ROUTES = [
   "Class7English",
@@ -121,7 +122,7 @@ export default function NewDesignRoot() {
             <Stack.Screen name="Quiz" component={QuizT} />
             <Stack.Screen name="Profile" component={ProfileScreen} />
 
-            <Stack.Screen name="Solution" component={SolutionScreen} />
+            <Stack.Screen name="Solution" component={SolutionT} />
             <Stack.Screen name="Mistakes" component={MistakesT} />
             <Stack.Screen name="Exam" component={ExamT} />
             <Stack.Screen name="Bookmarks" component={BookmarksT} />

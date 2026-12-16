@@ -79,7 +79,14 @@ function fromLch(L: number, C: number, H: number): string {
     -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s,
     -0.0041960863 * l - 0.7034186147 * m + 1.707614701 * s,
   ].map((c) => Math.round(Math.min(1, Math.max(0, gam(c))) * 255));
-  return `rgb(${rgb.join(", ")})`;
+  // hex, so old code can still append a two-digit alpha ("#RRGGBB" + "20")
+  return (
+    "#" +
+    rgb
+      .map((v) => v.toString(16).padStart(2, "0"))
+      .join("")
+      .toUpperCase()
+  );
 }
 
 const navy = (a: number) => `rgba(${NAVY_RGB}, ${+a.toFixed(3)})`;
@@ -169,3 +176,9 @@ export function ndStyles<T extends Record<string, any>>(
 /** an inline colour of an old screen, as text, for the current theme */
 export const ndText = (c: string) =>
   isNdLight() ? (textColour(c) as string) : c;
+/** … as a background */
+export const ndBg = (c: string) =>
+  isNdLight() ? (backgroundColour(c) as string) : c;
+/** … as a border */
+export const ndBorder = (c: string) =>
+  isNdLight() ? (borderColour(c) as string) : c;

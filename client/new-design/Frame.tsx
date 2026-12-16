@@ -61,6 +61,8 @@ const FOLLOWS_THEME = [
   "AboutEducator",
   "Quiz",
   "Exam",
+  // chapter pages too (owner, 2026-12-16 night); their HTML gets new-design/lightPage.ts
+  "Solution",
 ];
 
 export function Frame({

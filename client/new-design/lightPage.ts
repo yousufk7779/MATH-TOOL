@@ -1,0 +1,211 @@
+/**
+ * NEW DESIGN light theme for the chapter reading pages (owner, 2026-12-16 night).
+ * The chapter HTML (client/data/content) is written for a dark page and is NOT changed. In the new
+ * design's light theme the page's WebView gets this CSS + script, which recolour it at render time:
+ *   - dark boxes and cards -> light surfaces; faint white overlays -> faint navy overlays
+ *   - white / light-grey text -> dark ink; bright theme colours (question text, headings, borders …)
+ *     -> the same hue, darker, until they read on white (contrast >= 4.5:1)
+ *   - text on a coloured badge or button keeps its colour
+ *   - figures (svg): only near-white strokes and fills -> dark ink; a figure with its own dark
+ *     background is left exactly as drawn; coloured fills are never touched
+ *   - images: a dark rounded backing, so white line art stays visible
+ * When an element's class changes (an MCQ answered right or wrong), it is recoloured again.
+ * The old design and the dark theme never load any of this.
+ */
+
+/** goes in the page <head>: the first paint is already light (before the script runs) */
+export const LIGHT_PAGE_CSS = `<style id="nd-light-css">
+  html, body { background: transparent !important; color: #1B2333 !important; }
+  .tts-btn, .tts-star { background: rgba(14,26,43,0.07) !important; }
+  * { text-shadow: none !important; }
+</style>`;
+
+/** runs after the page has loaded (appended to the page's own injected script) */
+export const LIGHT_PAGE_JS = String.raw`
+(function () {
+  if (window.__ndLight) return;
+  window.__ndLight = true;
+  var INK = "rgb(27, 35, 51)";
+  var INK2 = "rgb(74, 85, 104)";
+  var MARK = "data-nd";
+  var PAGE = 0.915; // luminance of #F5F6FA
+
+  function parse(c) {
+    if (!c) return null;
+    var m = c.match(/rgba?\(([^)]+)\)/);
+    if (!m) return null;
+    var p = m[1].split(/[ ,\/]+/).filter(Boolean).map(parseFloat);
+    return { r: p[0], g: p[1], b: p[2], a: p.length > 3 ? p[3] : 1 };
+  }
+  function ch(v) { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }
+  function lum(c) { return 0.2126 * ch(c.r) + 0.7152 * ch(c.g) + 0.0722 * ch(c.b); }
+  function contrast(a, b) { var x = Math.max(a, b), y = Math.min(a, b); return (x + 0.05) / (y + 0.05); }
+  function hsl(c) {
+    var r = c.r / 255, g = c.g / 255, b = c.b / 255;
+    var max = Math.max(r, g, b), min = Math.min(r, g, b), l = (max + min) / 2, h = 0, s = 0;
+    if (max !== min) {
+      var d = max - min;
+      s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+      h = max === r ? (g - b) / d + (g < b ? 6 : 0) : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+      h /= 6;
+    }
+    return { h: h, s: s, l: l };
+  }
+  function rgbOf(h, s, l) {
+    function f(p, q, t) {
+      if (t < 0) t += 1; if (t > 1) t -= 1;
+      if (t < 1 / 6) return p + (q - p) * 6 * t;
+      if (t < 1 / 2) return q;
+      if (t < 2 / 3) return p + (q - p) * (2 / 3 - t) * 6;
+      return p;
+    }
+    if (s === 0) return { r: l * 255, g: l * 255, b: l * 255, a: 1 };
+    var q = l < 0.5 ? l * (1 + s) : l + s - l * s, p = 2 * l - q;
+    return { r: f(p, q, h + 1 / 3) * 255, g: f(p, q, h) * 255, b: f(p, q, h - 1 / 3) * 255, a: 1 };
+  }
+  function css(c, a) {
+    return "rgba(" + Math.round(c.r) + ", " + Math.round(c.g) + ", " + Math.round(c.b) + ", " + (a === undefined ? c.a : a) + ")";
+  }
+  function whiteish(c) { var x = hsl(c); return x.l > 0.9 || (x.l > 0.8 && x.s < 0.25); }
+  function greyish(c) { var x = hsl(c); return x.s < 0.18 && x.l > 0.5; }
+  function darkish(c) { return lum(c) < 0.06; }
+  /** the same hue, darker, until it reads on white */
+  function readable(c) {
+    // measured on the screen's light grey (#F5F6FA), a little darker than white
+    if (contrast(lum(c), PAGE) >= 4.5) return null;
+    var x = hsl(c), l = x.l, s = Math.min(1, x.s * 1.05), out = c;
+    for (var i = 0; i < 60 && l > 0.05; i++) {
+      l -= 0.02;
+      out = rgbOf(x.h, s, l);
+      if (contrast(lum(out), PAGE) >= 4.6) break;
+    }
+    out.a = c.a;
+    return out;
+  }
+  function set(el, prop, val) {
+    el.style.setProperty(prop, val, "important");
+    var had = el.getAttribute(MARK);
+    var list = had ? had.split(",") : [];
+    if (list.indexOf(prop) < 0) { list.push(prop); el.setAttribute(MARK, list.join(",")); }
+  }
+  function clear(el) {
+    var had = el.getAttribute(MARK);
+    if (!had) return;
+    had.split(",").forEach(function (p) { el.style.removeProperty(p); });
+    el.removeAttribute(MARK);
+  }
+  function inSvg(el) { return !!(el.ownerSVGElement || (el.closest && el.closest("svg") && el.tagName.toLowerCase() !== "svg")); }
+
+  // 1) backgrounds and borders
+  function boxes(el) {
+    var cs = getComputedStyle(el);
+    var bg = parse(cs.backgroundColor);
+    if (bg && bg.a > 0) {
+      if (bg.a > 0.3 && darkish(bg)) set(el, "background-color", bg.a > 0.85 ? "#FFFFFF" : "rgba(255, 255, 255, 0.9)");
+      else if (bg.a <= 0.5 && whiteish(bg)) set(el, "background-color", "rgba(14, 26, 43, " + Math.min(0.08, bg.a + 0.02).toFixed(3) + ")");
+      else if (bg.a <= 0.5 && lum(bg) < 0.02) set(el, "background-color", "rgba(14, 26, 43, " + (bg.a * 0.2).toFixed(3) + ")");
+    }
+    var img = cs.backgroundImage;
+    if (img && img.indexOf("gradient") >= 0) {
+      var cols = (img.match(/rgba?\([^)]+\)/g) || []).map(parse).filter(Boolean);
+      if (cols.length && cols.every(function (c) { return darkish(c) || c.a < 0.2; })) {
+        set(el, "background-image", "none");
+        set(el, "background-color", "#FFFFFF");
+      }
+    }
+    ["top", "right", "bottom", "left"].forEach(function (side) {
+      if (parseFloat(cs["border-" + side + "-width"]) <= 0) return;
+      var b = parse(cs["border-" + side + "-color"]);
+      if (!b || b.a === 0) return;
+      if (darkish(b) || (greyish(b) && b.a < 0.6) || (whiteish(b) && b.a < 1)) set(el, "border-" + side + "-color", "rgba(14, 26, 43, 0.14)");
+      else if (whiteish(b)) set(el, "border-" + side + "-color", "rgba(14, 26, 43, 0.2)");
+      else { var r = readable(b); if (r && hsl(b).l > 0.7) set(el, "border-" + side + "-color", css(readable({ r: b.r, g: b.g, b: b.b, a: 1 }) || b, b.a)); }
+    });
+  }
+  // the colour behind an element (after step 1), or null for the light page
+  function behind(el) {
+    for (var e = el; e && e !== document.documentElement; e = e.parentElement) {
+      var c = parse(getComputedStyle(e).backgroundColor);
+      if (c && c.a > 0.5) return c;
+      var im = getComputedStyle(e).backgroundImage;
+      if (im && im.indexOf("gradient") >= 0) {
+        var g = (im.match(/rgba?\([^)]+\)/g) || []).map(parse).filter(Boolean);
+        if (g.length && g.some(function (x) { return x.a > 0.5; })) return g[0];
+      }
+    }
+    return null;
+  }
+  // 2) text colour
+  function text(el) {
+    var c = parse(getComputedStyle(el).color);
+    if (!c || c.a === 0) return;
+    var bg = behind(el);
+    if (bg && lum(bg) < 0.6) return; // a badge, button or dark figure box: keep its own colours
+    if (whiteish(c)) set(el, "color", INK);
+    else if (greyish(c)) set(el, "color", INK2);
+    else { var r = readable(c); if (r) set(el, "color", css(r)); }
+  }
+  // 3) figures: near-white strokes and fills only, never coloured ones
+  function figure(svg) {
+    if (svg.__ndDone) return;
+    svg.__ndDone = true;
+    var box = svg.getBoundingClientRect();
+    var area = Math.max(1, box.width * box.height);
+    var shapes = svg.querySelectorAll("rect, path, circle, ellipse, polygon");
+    for (var i = 0; i < shapes.length; i++) {
+      var f = parse(getComputedStyle(shapes[i]).fill);
+      if (!f || f.a < 0.6 || !darkish(f)) continue;
+      var r = shapes[i].getBoundingClientRect();
+      if (r.width * r.height >= area * 0.6) return; // drawn on its own dark background: leave as is
+    }
+    var all = svg.querySelectorAll("*");
+    for (var j = 0; j < all.length; j++) {
+      var cs = getComputedStyle(all[j]);
+      var fill = parse(cs.fill), stroke = parse(cs.stroke);
+      if (fill && fill.a > 0 && whiteish(fill)) set(all[j], "fill", INK);
+      if (stroke && stroke.a > 0 && whiteish(stroke) && cs.stroke !== "none") set(all[j], "stroke", INK);
+    }
+    var sc = parse(getComputedStyle(svg).color);
+    if (sc && whiteish(sc)) set(svg, "color", INK);
+  }
+  function images(root) {
+    var imgs = root.querySelectorAll ? root.querySelectorAll("img") : [];
+    for (var i = 0; i < imgs.length; i++) {
+      var src = imgs[i].getAttribute("src") || "";
+      if (/^data:image\/(png|svg|gif|webp)|\.(png|svg|gif|webp)(\?|$)/i.test(src)) {
+        set(imgs[i], "background-color", "#1B2333");
+        set(imgs[i], "padding", "6px");
+        set(imgs[i], "border-radius", "10px");
+      }
+    }
+  }
+  function run(root) {
+    var els = [root].concat(Array.prototype.slice.call(root.querySelectorAll("*")));
+    els.forEach(function (el) { if (el.nodeType === 1 && !inSvg(el) && el.tagName.toLowerCase() !== "svg") boxes(el); });
+    els.forEach(function (el) { if (el.nodeType === 1 && !inSvg(el) && el.tagName.toLowerCase() !== "svg") text(el); });
+    (root.tagName && root.tagName.toLowerCase() === "svg" ? [root] : Array.prototype.slice.call(root.querySelectorAll("svg"))).forEach(figure);
+    images(root);
+  }
+  function redo(el) {
+    var els = [el].concat(Array.prototype.slice.call(el.querySelectorAll("*")));
+    els.forEach(clear);
+    run(el);
+  }
+  try { run(document.body); } catch (e) {}
+  setTimeout(function () { try { run(document.body); } catch (e) {} }, 400);
+  // an answer marked right or wrong (class change) or new parts added: recolour those
+  var busy = false;
+  new MutationObserver(function (list) {
+    if (busy) return;
+    busy = true;
+    try {
+      list.forEach(function (m) {
+        if (m.type === "attributes" && m.target.nodeType === 1 && !inSvg(m.target)) redo(m.target);
+        if (m.type === "childList") m.addedNodes.forEach(function (n) { if (n.nodeType === 1) run(n); });
+      });
+    } catch (e) {}
+    busy = false;
+  }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ["class"] });
+})();
+true;
+`;
