@@ -663,157 +663,160 @@ export default function QuizScreen() {
         </View>
 
         {/* Question + options, then the bottom panel */}
-        <View style={styles.quizArea} onLayout={nd ? (e) => setAreaH(e.nativeEvent.layout.height) : undefined}>
         <View
-          style={midFixed !== undefined ? { height: midFixed } : styles.quizMiddle}
-          onLayout={(e) => setMidBoxH(e.nativeEvent.layout.height)}
+          style={styles.quizArea}
+          onLayout={nd ? (e) => setAreaH(e.nativeEvent.layout.height) : undefined}
         >
-          <ScrollView
-            ref={midScrollRef}
-            scrollEnabled={middleScrolls}
-            showsVerticalScrollIndicator={middleScrolls}
-            onContentSizeChange={(_, h) => setMidContentH(h)}
-            bounces={false}
-            overScrollMode="never"
-          >
-            <LinearGradient
-              colors={theme.colors as any}
-              start={{ x: 0, y: 0 }}
-              end={{ x: 1, y: 1 }}
-              style={styles.questionFrame}
-            >
-              <View style={styles.questionCard}>
-                {isUrdu ? (
-                  <ThemedText style={styles.urQuestion}>{edgeSafe(plainText(question.question))}</ThemedText>
-                ) : (
-                  <ParsedText style={styles.questionText}>{caretToSup(withBreaks(question.question))}</ParsedText>
-                )}
-              </View>
-            </LinearGradient>
-
-            {/* Options: letter badge + text; after answering, green = correct, red = the wrong pick */}
-            <View style={[styles.optionsContainer, land && styles.optionsGrid, land && isUrdu && styles.rowReverse]}>
-              {question.options.map((option, index) => {
-                const isSelected = selectedIndex === index;
-                const isCorrect = index === correctIdx;
-                const state = !showAnswer
-                  ? "idle"
-                  : isCorrect
-                    ? "correct"
-                    : isSelected
-                      ? "wrong"
-                      : "dim";
-                const badgeColor =
-                  state === "correct" ? QUIZ_GREEN : state === "wrong" ? QUIZ_RED : (nd ? ND_LETTER_COLORS : LETTER_COLORS)[index % 4];
-
-                return (
-                  <Pressable
-                    key={index}
-                    style={({ pressed }) => [
-                      styles.optionButton,
-                      land && styles.optionHalf,
-                      isUrdu && styles.rowReverse,
-                      state === "correct" && styles.optionCorrect,
-                      state === "wrong" && styles.optionWrong,
-                      state === "dim" && styles.optionDim,
-                      pressed && !showAnswer && styles.optionPressed,
-                    ]}
-                    onPress={() => handleOptionSelect(index)}
-                    disabled={showAnswer}
-                  >
-                    <View style={[styles.letterBadge, isUrdu && styles.letterBadgeRtl, { backgroundColor: badgeColor }]}>
-                      {state === "correct" ? (
-                        <Feather name="check" size={15} color="#FFF" />
-                      ) : state === "wrong" ? (
-                        <Feather name="x" size={15} color="#FFF" />
-                      ) : (
-                        <ThemedText style={[styles.letterText, isUrdu && styles.urLetter]}>{letterOf(index)}</ThemedText>
-                      )}
-                    </View>
-                    <View style={styles.optionTextWrap}>
-                      {isUrdu ? (
-                        <ThemedText style={styles.urOption}>{edgeSafe(plainText(opts[index]))}</ThemedText>
-                      ) : (
-                        <ParsedText
-                          style={styles.optionText}
-                          tagsStyles={{
-                            div: { margin: 0, padding: 0, color: ndText(JiguuColors.textPrimary) },
-                            span: { margin: 0, padding: 0, color: ndText(JiguuColors.textPrimary) },
-                          }}
-                        >
-                          {caretToSup(opts[index])}
-                        </ParsedText>
-                      )}
-                    </View>
-                  </Pressable>
-                );
-              })}
-            </View>
-          </ScrollView>
-        </View>
-
-        {/* Bottom panel: appears only after an answer (feedback + Next). It takes room from the bottom of the
-            question area, which scrolls internally only if it no longer fits — the page itself never scrolls. */}
-        {showAnswer && (
           <View
-            style={[styles.bottomPanel, land && styles.bottomPanelLand, land && isUrdu && styles.rowReverse]}
-            onLayout={nd ? (e) => setBottomH(e.nativeEvent.layout.height) : undefined}
+            style={midFixed !== undefined ? { height: midFixed } : styles.quizMiddle}
+            onLayout={(e) => setMidBoxH(e.nativeEvent.layout.height)}
           >
-              <View style={[styles.feedbackCard, land && styles.feedbackLand, lastAnswerCorrect ? styles.feedbackGood : styles.feedbackBad]}>
-                {feedbackHtml ? (
-                  <>
-                    <ThemedText style={[styles.feedbackTitle, { color: ndText(lastAnswerCorrect ? QUIZ_GREEN : QUIZ_RED) }]}>
+            <ScrollView
+              ref={midScrollRef}
+              scrollEnabled={middleScrolls}
+              showsVerticalScrollIndicator={middleScrolls}
+              onContentSizeChange={(_, h) => setMidContentH(h)}
+              bounces={false}
+              overScrollMode="never"
+            >
+              <LinearGradient
+                colors={theme.colors as any}
+                start={{ x: 0, y: 0 }}
+                end={{ x: 1, y: 1 }}
+                style={styles.questionFrame}
+              >
+                <View style={styles.questionCard}>
+                  {isUrdu ? (
+                    <ThemedText style={styles.urQuestion}>{edgeSafe(plainText(question.question))}</ThemedText>
+                  ) : (
+                    <ParsedText style={styles.questionText}>{caretToSup(withBreaks(question.question))}</ParsedText>
+                  )}
+                </View>
+              </LinearGradient>
+
+              {/* Options: letter badge + text; after answering, green = correct, red = the wrong pick */}
+              <View style={[styles.optionsContainer, land && styles.optionsGrid, land && isUrdu && styles.rowReverse]}>
+                {question.options.map((option, index) => {
+                  const isSelected = selectedIndex === index;
+                  const isCorrect = index === correctIdx;
+                  const state = !showAnswer
+                    ? "idle"
+                    : isCorrect
+                      ? "correct"
+                      : isSelected
+                        ? "wrong"
+                        : "dim";
+                  const badgeColor =
+                    state === "correct" ? QUIZ_GREEN : state === "wrong" ? QUIZ_RED : (nd ? ND_LETTER_COLORS : LETTER_COLORS)[index % 4];
+
+                  return (
+                    <Pressable
+                      key={index}
+                      style={({ pressed }) => [
+                        styles.optionButton,
+                        land && styles.optionHalf,
+                        isUrdu && styles.rowReverse,
+                        state === "correct" && styles.optionCorrect,
+                        state === "wrong" && styles.optionWrong,
+                        state === "dim" && styles.optionDim,
+                        pressed && !showAnswer && styles.optionPressed,
+                      ]}
+                      onPress={() => handleOptionSelect(index)}
+                      disabled={showAnswer}
+                    >
+                      <View style={[styles.letterBadge, isUrdu && styles.letterBadgeRtl, { backgroundColor: badgeColor }]}>
+                        {state === "correct" ? (
+                          <Feather name="check" size={15} color="#FFF" />
+                        ) : state === "wrong" ? (
+                          <Feather name="x" size={15} color="#FFF" />
+                        ) : (
+                          <ThemedText style={[styles.letterText, isUrdu && styles.urLetter]}>{letterOf(index)}</ThemedText>
+                        )}
+                      </View>
+                      <View style={styles.optionTextWrap}>
+                        {isUrdu ? (
+                          <ThemedText style={styles.urOption}>{edgeSafe(plainText(opts[index]))}</ThemedText>
+                        ) : (
+                          <ParsedText
+                            style={styles.optionText}
+                            tagsStyles={{
+                              div: { margin: 0, padding: 0, color: ndText(JiguuColors.textPrimary) },
+                              span: { margin: 0, padding: 0, color: ndText(JiguuColors.textPrimary) },
+                            }}
+                          >
+                            {caretToSup(opts[index])}
+                          </ParsedText>
+                        )}
+                      </View>
+                    </Pressable>
+                  );
+                })}
+              </View>
+            </ScrollView>
+          </View>
+
+          {/* Bottom panel: appears only after an answer (feedback + Next). It takes room from the bottom of the
+              question area, which scrolls internally only if it no longer fits — the page itself never scrolls. */}
+          {showAnswer && (
+            <View
+              style={[styles.bottomPanel, land && styles.bottomPanelLand, land && isUrdu && styles.rowReverse]}
+              onLayout={nd ? (e) => setBottomH(e.nativeEvent.layout.height) : undefined}
+            >
+                <View style={[styles.feedbackCard, land && styles.feedbackLand, lastAnswerCorrect ? styles.feedbackGood : styles.feedbackBad]}>
+                  {feedbackHtml ? (
+                    <>
+                      <ThemedText style={[styles.feedbackTitle, { color: ndText(lastAnswerCorrect ? QUIZ_GREEN : QUIZ_RED) }]}>
+                        {verdict}
+                      </ThemedText>
+                      <ParsedText
+                        style={styles.feedbackText}
+                        tagsStyles={{ body: { fontSize: 14, lineHeight: 20, color: ndText(JiguuColors.textPrimary) } }}
+                      >
+                        {detail}
+                      </ParsedText>
+                    </>
+                  ) : (
+                  <ThemedText
+                    style={[styles.feedbackText, isUrdu && styles.urFeedback]}
+                    numberOfLines={isUrdu ? 2 : explanationQuiz ? 3 : 2}
+                  >
+                    <ThemedText
+                      style={[
+                        styles.feedbackTitle,
+                        isUrdu && styles.urFeedbackTitle,
+                        { color: ndText(lastAnswerCorrect ? QUIZ_GREEN : QUIZ_RED) },
+                      ]}
+                    >
                       {verdict}
                     </ThemedText>
-                    <ParsedText
-                      style={styles.feedbackText}
-                      tagsStyles={{ body: { fontSize: 14, lineHeight: 20, color: ndText(JiguuColors.textPrimary) } }}
-                    >
-                      {detail}
-                    </ParsedText>
-                  </>
-                ) : (
-                <ThemedText
-                  style={[styles.feedbackText, isUrdu && styles.urFeedback]}
-                  numberOfLines={isUrdu ? 2 : explanationQuiz ? 3 : 2}
+                    {detail}
+                  </ThemedText>
+                  )}
+                </View>
+                <Pressable
+                  style={({ pressed }) => [styles.nextWrap, land && styles.nextWrapLand, pressed && { opacity: 0.85 }]}
+                  onPress={handleNext}
                 >
-                  <ThemedText
-                    style={[
-                      styles.feedbackTitle,
-                      isUrdu && styles.urFeedbackTitle,
-                      { color: ndText(lastAnswerCorrect ? QUIZ_GREEN : QUIZ_RED) },
-                    ]}
+                  <LinearGradient
+                    colors={(nd ? ND_ACCENT : theme.colors) as any}
+                    start={{ x: 0, y: 0 }}
+                    end={{ x: 1, y: 0 }}
+                    style={[styles.nextButton, isUrdu && styles.nextButtonUr]}
                   >
-                    {verdict}
-                  </ThemedText>
-                  {detail}
-                </ThemedText>
-                )}
-              </View>
-              <Pressable
-                style={({ pressed }) => [styles.nextWrap, land && styles.nextWrapLand, pressed && { opacity: 0.85 }]}
-                onPress={handleNext}
-              >
-                <LinearGradient
-                  colors={(nd ? ND_ACCENT : theme.colors) as any}
-                  start={{ x: 0, y: 0 }}
-                  end={{ x: 1, y: 0 }}
-                  style={[styles.nextButton, isUrdu && styles.nextButtonUr]}
-                >
-                  <ThemedText style={[styles.nextText, isUrdu && styles.urNext]} numberOfLines={1}>
-                    {isLast
-                      ? isUrdu
-                        ? "نتیجہ دیکھیں 🏁"
-                        : "See Result 🏁"
-                      : isUrdu
-                        ? "اگلا سوال"
-                        : "Next Question"}
-                  </ThemedText>
-                  {!isLast && <Feather name={isUrdu ? "arrow-left" : "arrow-right"} size={20} color="#FFF" />}
-                </LinearGradient>
-              </Pressable>
-          </View>
-        )}
+                    <ThemedText style={[styles.nextText, isUrdu && styles.urNext]} numberOfLines={1}>
+                      {isLast
+                        ? isUrdu
+                          ? "نتیجہ دیکھیں 🏁"
+                          : "See Result 🏁"
+                        : isUrdu
+                          ? "اگلا سوال"
+                          : "Next Question"}
+                    </ThemedText>
+                    {!isLast && <Feather name={isUrdu ? "arrow-left" : "arrow-right"} size={20} color="#FFF" />}
+                  </LinearGradient>
+                </Pressable>
+            </View>
+          )}
         </View>
       </View>
     );
