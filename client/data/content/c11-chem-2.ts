@@ -15,7 +15,7 @@ export const c11Chem2Mcqs = [
       "D):   James Chadwick"
     ],
     "correctAnswer": "b",
-    "explanation": "J.J. Thomson measured the e/m ratio of the electron in 1897 using mutually perpendicular electric and magnetic fields (1.7588 × 10¹¹ C/kg)."
+    "explanation": "J.J. Thomson measured e/m of cathode rays using electric and magnetic fields."
   },
   {
     "id": "c11-chem-2-mcq-2",
@@ -27,7 +27,7 @@ export const c11Chem2Mcqs = [
       "D):   Gamma rays"
     ],
     "correctAnswer": "b",
-    "explanation": "Anode rays consist of positively charged gaseous ions; their mass depends directly on the molecular mass of the gas used in the discharge tube."
+    "explanation": "Anode rays are positive gas ions, so their mass, and hence e/m, depends on the gas."
   },
   {
     "id": "c11-chem-2-mcq-3",
@@ -51,7 +51,7 @@ export const c11Chem2Mcqs = [
       "D):   Brackett series"
     ],
     "correctAnswer": "b",
-    "explanation": "The Balmer series transitions down to n₁ = 2 emit photons in the visible spectrum (400 to 700 nm)."
+    "explanation": "Balmer series lines (transitions down to n = 2) fall in the visible region."
   },
   {
     "id": "c11-chem-2-mcq-5",
@@ -87,7 +87,7 @@ export const c11Chem2Mcqs = [
       "D):   All of the above"
     ],
     "correctAnswer": "d",
-    "explanation": "All three expressions are mathematically identical formulations of de Broglie's matter wave relationship."
+    "explanation": "All three are the same relation, since p = mv = √(2m KE)."
   },
   {
     "id": "c11-chem-2-mcq-8",
@@ -99,7 +99,7 @@ export const c11Chem2Mcqs = [
       "D):   ΔE • Δt ≤ h/(2π)"
     ],
     "correctAnswer": "a",
-    "explanation": "The minimum product of uncertainty in position (Δx) and uncertainty in linear momentum (Δp) is h/(4π)."
+    "explanation": "Δx • Δp ≥ h/(4π): the product of the two uncertainties is never below h/(4π)."
   },
   {
     "id": "c11-chem-2-mcq-9",
@@ -111,7 +111,7 @@ export const c11Chem2Mcqs = [
       "D):   4l + 2"
     ],
     "correctAnswer": "b",
-    "explanation": "A shell with principal quantum number n contains n² orbitals and can hold a maximum of 2n² electrons."
+    "explanation": "A shell n has n² orbitals, each holding 2 electrons, so maximum 2n² electrons."
   },
   {
     "id": "c11-chem-2-mcq-10",
@@ -147,7 +147,7 @@ export const c11Chem2Mcqs = [
       "D):   10"
     ],
     "correctAnswer": "b",
-    "explanation": "The number of degenerate orbitals in a subshell is 2l + 1; for l = 2, 2(2) + 1 = 5 orbitals."
+    "explanation": "Orbitals in a subshell = 2l + 1; for l = 2, 2(2) + 1 = 5 orbitals."
   },
   {
     "id": "c11-chem-2-mcq-13",
@@ -159,7 +159,7 @@ export const c11Chem2Mcqs = [
       "D):   d(xz)"
     ],
     "correctAnswer": "b",
-    "explanation": "The d(z²) orbital consists of two vertical lobes along the z-axis and a doughnut-shaped ring (torus) in the xy-plane."
+    "explanation": "d(z²) has two lobes along the z-axis and a doughnut-shaped ring in the xy-plane."
   },
   {
     "id": "c11-chem-2-mcq-14",
@@ -171,7 +171,7 @@ export const c11Chem2Mcqs = [
       "D):   3"
     ],
     "correctAnswer": "b",
-    "explanation": "Radial nodes = n − l − 1. For a 3p orbital, n = 3 and l = 1, so radial nodes = 3 − 1 − 1 = 1."
+    "explanation": "Radial nodes = n − l − 1 = 3 − 1 − 1 = 1 for a 3p orbital."
   },
   {
     "id": "c11-chem-2-mcq-15",
@@ -183,7 +183,7 @@ export const c11Chem2Mcqs = [
       "D):   5s"
     ],
     "correctAnswer": "b",
-    "explanation": "For 4s, (n + l) = 4 + 0 = 4; for 3d, (n + l) = 3 + 2 = 5. Lower (n + l) fills first, so 4s fills before 3d."
+    "explanation": "4s has (n + l) = 4, lower than 3d, 4p and 5s (all 5), so 4s fills first."
   },
   {
     "id": "c11-chem-2-mcq-16",
@@ -195,7 +195,7 @@ export const c11Chem2Mcqs = [
       "D):   6 electrons"
     ],
     "correctAnswer": "b",
-    "explanation": "An atomic orbital can accommodate at most two electrons, and they must have opposite (antiparallel) spins (+1/2 and −1/2)."
+    "explanation": "An orbital holds at most two electrons, and they must have opposite spins."
   },
   {
     "id": "c11-chem-2-mcq-17",
@@ -207,7 +207,7 @@ export const c11Chem2Mcqs = [
       "D):   [Ar] 4s² 3d⁵"
     ],
     "correctAnswer": "b",
-    "explanation": "Chromium has an anomalous ground-state configuration [Ar] 4s¹ 3d⁵ due to the extra stability of the half-filled d-subshell."
+    "explanation": "Cr is [Ar] 4s¹ 3d⁵ because a half-filled d-subshell is extra stable."
   },
   {
     "id": "c11-chem-2-mcq-18",
@@ -231,7 +231,7 @@ export const c11Chem2Mcqs = [
       "D):   20"
     ],
     "correctAnswer": "b",
-    "explanation": "Total exchanges K = [n(n − 1)] / 2 = [5(4)] / 2 = 10 exchanges, giving maximum exchange stabilization energy."
+    "explanation": "Exchanges = n(n − 1)/2 = 5 × 4/2 = 10 for five parallel d electrons."
   },
   {
     "id": "c11-chem-2-mcq-20",
@@ -243,7 +243,7 @@ export const c11Chem2Mcqs = [
       "D):   n = 4, l = 0, m(l) = 0, m(s) = −1/2"
     ],
     "correctAnswer": "c",
-    "explanation": "The value of l must be strictly less than n (l ≤ n − 1). For n = 2, l cannot be 2 (a 2d orbital does not exist)."
+    "explanation": "l must be at most n − 1; for n = 2, l = 2 is not allowed (no 2d orbital)."
   },
   {
     "id": "c11-chem-2-mcq-21",
@@ -267,7 +267,7 @@ export const c11Chem2Mcqs = [
       "D):   Compton effect"
     ],
     "correctAnswer": "b",
-    "explanation": "The Zeeman effect is the splitting of spectral lines into multiple components in the presence of a static magnetic field."
+    "explanation": "The Zeeman effect is the splitting of spectral lines in a magnetic field."
   },
   {
     "id": "c11-chem-2-mcq-23",
@@ -279,7 +279,7 @@ export const c11Chem2Mcqs = [
       "D):   6"
     ],
     "correctAnswer": "b",
-    "explanation": "Fe²⁺ has configuration [Ar] 3d⁶. By Hund's rule, 3d⁶ has one pair and 4 unpaired electrons."
+    "explanation": "Fe²⁺ is [Ar] 3d⁶: one paired and 4 unpaired electrons by Hund's rule."
   },
   {
     "id": "c11-chem-2-mcq-24",
@@ -291,7 +291,7 @@ export const c11Chem2Mcqs = [
       "D):   5g"
     ],
     "correctAnswer": "c",
-    "explanation": "The letter designations for azimuthal quantum numbers are: l = 0 (s), 1 (p), 2 (d), 3 (f). Hence, n = 5 and l = 3 is a 5f subshell."
+    "explanation": "l = 3 means an f subshell, so n = 5, l = 3 is 5f."
   },
   {
     "id": "c11-chem-2-mcq-25",

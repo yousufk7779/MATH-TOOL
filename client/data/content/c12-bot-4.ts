@@ -15,7 +15,7 @@ export const c12Bot4Mcqs = [
       "D):   dN/dt = r/K"
     ],
     "correctAnswer": "b",
-    "explanation": "Verhulst-Pearl logistic growth accounts for carrying capacity (K) with environmental resistance ((K-N)/K), producing an S-shaped sigmoid curve."
+    "explanation": "Logistic growth includes carrying capacity: dN/dt = rN((K-N)/K), an S-shaped curve."
   },
   {
     "id": "c12-bot-4-mcq-2",
@@ -27,7 +27,7 @@ export const c12Bot4Mcqs = [
       "D):   Predation prevents competition among prey"
     ],
     "correctAnswer": "b",
-    "explanation": "Gause's principle states that two species with identical niche requirements for a limiting resource cannot coexist; the competitively inferior species is excluded."
+    "explanation": "Two species competing for the same limiting resource cannot live together for long."
   },
   {
     "id": "c12-bot-4-mcq-3",
@@ -39,7 +39,7 @@ export const c12Bot4Mcqs = [
       "D):   Amensalism"
     ],
     "correctAnswer": "a",
-    "explanation": "Ophrys uses sexual deceit: one petal looks and smells like the female bee, so male bees attempt to mate with it (pseudocopulation) and carry its pollen."
+    "explanation": "An Ophrys petal looks like a female bee; males try to mate with it and carry its pollen."
   },
   {
     "id": "c12-bot-4-mcq-4",
@@ -51,7 +51,7 @@ export const c12Bot4Mcqs = [
       "D):   Amensalism"
     ],
     "correctAnswer": "c",
-    "explanation": "Commensalism is a (+/0) interaction (e.g., an orchid growing as an epiphyte on a mango tree branch)."
+    "explanation": "Commensalism is (+/0), e.g. an orchid growing on a mango branch."
   },
   {
     "id": "c12-bot-4-mcq-5",
@@ -63,7 +63,7 @@ export const c12Bot4Mcqs = [
       "D):   NPP = GPP/R"
     ],
     "correctAnswer": "b",
-    "explanation": "Net Primary Productivity is the organic biomass remaining after autotrophic respiratory losses (R), so NPP = GPP − R."
+    "explanation": "NPP is what remains of GPP after respiration loss (R), so NPP = GPP − R."
   },
   {
     "id": "c12-bot-4-mcq-6",
@@ -75,7 +75,7 @@ export const c12Bot4Mcqs = [
       "D):   250 billion tons total, 100 billion tons by oceans"
     ],
     "correctAnswer": "a",
-    "explanation": "Total biosphere NPP is ~170 billion tons (dry weight), of which oceans contribute 55 billion tons despite covering 70% of Earth's surface."
+    "explanation": "Total NPP of the biosphere is about 170 billion tons, of which oceans give 55."
   },
   {
     "id": "c12-bot-4-mcq-7",
@@ -87,7 +87,7 @@ export const c12Bot4Mcqs = [
       "D):   Humification"
     ],
     "correctAnswer": "c",
-    "explanation": "Leaching is the downward movement of water-soluble inorganic nutrients into the soil horizon where they precipitate as unavailable salts."
+    "explanation": "In leaching, water-soluble nutrients go down into the soil and settle as salts."
   },
   {
     "id": "c12-bot-4-mcq-8",
@@ -99,7 +99,7 @@ export const c12Bot4Mcqs = [
       "D):   Bell-shaped"
     ],
     "correctAnswer": "b",
-    "explanation": "The pyramid of biomass in the sea is inverted because the small standing crop of fast-reproducing phytoplankton supports a larger biomass of zooplankton and fish."
+    "explanation": "In the sea, a small biomass of phytoplankton supports a larger fish biomass: inverted."
   },
   {
     "id": "c12-bot-4-mcq-9",
@@ -111,7 +111,7 @@ export const c12Bot4Mcqs = [
       "D):   Pyramid of Nutrients"
     ],
     "correctAnswer": "a",
-    "explanation": "The pyramid of energy is always upright because energy is lost as metabolic heat at each trophic transfer in accordance with the Second Law of Thermodynamics."
+    "explanation": "Energy is lost as heat at every level, so the energy pyramid is always upright."
   },
   {
     "id": "c12-bot-4-mcq-10",
@@ -123,7 +123,7 @@ export const c12Bot4Mcqs = [
       "D):   50 million"
     ],
     "correctAnswer": "c",
-    "explanation": "Robert May estimated the total global species richness to be approximately 7 million species."
+    "explanation": "Robert May estimated about 7 million species on Earth."
   },
   {
     "id": "c12-bot-4-mcq-11",
@@ -135,7 +135,7 @@ export const c12Bot4Mcqs = [
       "D):   Land = 1.0%, Species = 10%"
     ],
     "correctAnswer": "a",
-    "explanation": "India occupies 2.4% of the world's land area but contributes an impressive 8.1% of global species diversity, ranking among the 12 mega-diversity nations."
+    "explanation": "India has only 2.4% of the world's land but 8.1% of its species diversity."
   },
   {
     "id": "c12-bot-4-mcq-12",
@@ -147,7 +147,7 @@ export const c12Bot4Mcqs = [
       "D):   0.01 − 0.05"
     ],
     "correctAnswer": "b",
-    "explanation": "For very large areas like entire continents, the regression slope z is significantly steeper, ranging between 0.6 and 1.2."
+    "explanation": "For very large areas like whole continents, z is steeper: 0.6 to 1.2."
   },
   {
     "id": "c12-bot-4-mcq-13",
@@ -159,7 +159,7 @@ export const c12Bot4Mcqs = [
       "D):   Robert MacArthur"
     ],
     "correctAnswer": "b",
-    "explanation": "Stanford ecologist Paul Ehrlich proposed the Rivet Popper Hypothesis to illustrate how loss of key species threatens overall ecosystem integrity."
+    "explanation": "Paul Ehrlich compared an ecosystem to an airplane and its species to rivets."
   },
   {
     "id": "c12-bot-4-mcq-14",
@@ -171,7 +171,7 @@ export const c12Bot4Mcqs = [
       "D):   Over-exploitation"
     ],
     "correctAnswer": "c",
-    "explanation": "Habitat loss and fragmentation (e.g., clearance of Amazon rainforest for soybean and cattle) is the single most destructive driver of species extinction."
+    "explanation": "Habitat loss and fragmentation is the most important cause of species extinction."
   },
   {
     "id": "c12-bot-4-mcq-15",
@@ -183,7 +183,7 @@ export const c12Bot4Mcqs = [
       "D):   Water lilies"
     ],
     "correctAnswer": "a",
-    "explanation": "The predatory Nile perch caused the mass extinction of more than 200 endemic cichlid fish species in Lake Victoria."
+    "explanation": "The predatory Nile perch wiped out more than 200 cichlid fish species in Lake Victoria."
   },
   {
     "id": "c12-bot-4-mcq-16",
@@ -195,7 +195,7 @@ export const c12Bot4Mcqs = [
       "D):   Cryopreservation bank"
     ],
     "correctAnswer": "c",
-    "explanation": "National Parks, Sanctuaries, and Biosphere Reserves conserve species within their natural ecosystems (In-situ)."
+    "explanation": "National parks protect species in their natural home, so this is in-situ."
   },
   {
     "id": "c12-bot-4-mcq-17",
@@ -207,7 +207,7 @@ export const c12Bot4Mcqs = [
       "D):   18 globally, 4 in India"
     ],
     "correctAnswer": "a",
-    "explanation": "There are 36 global biodiversity hotspots, of which 3 cover India (Western Ghats-Sri Lanka, Indo-Burma, Himalaya)."
+    "explanation": "There are 36 hotspots; 3 cover India: Western Ghats-Sri Lanka, Indo-Burma, Himalaya."
   },
   {
     "id": "c12-bot-4-mcq-18",
@@ -219,7 +219,7 @@ export const c12Bot4Mcqs = [
       "D):   Botanical Garden"
     ],
     "correctAnswer": "b",
-    "explanation": "Sacred groves in Meghalaya are undisturbed forest patches protected by indigenous tribal communities due to religious beliefs."
+    "explanation": "Sacred groves in Khasi and Jaintia Hills are forests protected by tribal beliefs."
   },
   {
     "id": "c12-bot-4-mcq-19",
@@ -231,7 +231,7 @@ export const c12Bot4Mcqs = [
       "D):   −196°C"
     ],
     "correctAnswer": "d",
-    "explanation": "Cryopreservation maintains tissues and gametes at −196°C in liquid nitrogen, suspending all metabolic and enzymatic activity."
+    "explanation": "Cryopreservation stores tissues and gametes in liquid nitrogen at −196°C."
   },
   {
     "id": "c12-bot-4-mcq-20",
@@ -243,7 +243,7 @@ export const c12Bot4Mcqs = [
       "D):   Montreal"
     ],
     "correctAnswer": "b",
-    "explanation": "The landmark Earth Summit (United Nations Conference on Environment and Development) was held in Rio de Janeiro in 1992."
+    "explanation": "The Earth Summit on biodiversity was held at Rio de Janeiro in 1992."
   },
   {
     "id": "c12-bot-4-mcq-21",
@@ -255,7 +255,7 @@ export const c12Bot4Mcqs = [
       "D):   50%"
     ],
     "correctAnswer": "c",
-    "explanation": "Lindeman's 10% law states that only ~10% of energy is transferred to the next trophic level, with 90% lost as metabolic heat."
+    "explanation": "Lindeman's 10% law: only about 10% of energy passes to the next trophic level."
   },
   {
     "id": "c12-bot-4-mcq-22",
@@ -267,7 +267,7 @@ export const c12Bot4Mcqs = [
       "D):   Fluctuating population"
     ],
     "correctAnswer": "c",
-    "explanation": "An urn-shaped age pyramid with a constricted base indicates a declining population because fewer young individuals enter reproductive age."
+    "explanation": "A narrow base means fewer young individuals, so the population is declining."
   },
   {
     "id": "c12-bot-4-mcq-23",
@@ -279,7 +279,7 @@ export const c12Bot4Mcqs = [
       "D):   Bioremediation"
     ],
     "correctAnswer": "b",
-    "explanation": "Biomagnification refers to the progressive increase in concentration of non-metabolizable toxicants (like DDT) along food chain trophic levels."
+    "explanation": "Biomagnification is the rise of toxins like DDT at each higher trophic level."
   },
   {
     "id": "c12-bot-4-mcq-24",
@@ -291,7 +291,7 @@ export const c12Bot4Mcqs = [
       "D):   UNESCO"
     ],
     "correctAnswer": "b",
-    "explanation": "The International Union for Conservation of Nature (IUCN) maintains and publishes the Red Data Book."
+    "explanation": "The Red Data Book is kept by the IUCN (International Union for Conservation of Nature)."
   },
   {
     "id": "c12-bot-4-mcq-25",
@@ -303,6 +303,6 @@ export const c12Bot4Mcqs = [
       "D):   Tundra"
     ],
     "correctAnswer": "c",
-    "explanation": "Tropical rainforests have optimal temperature, abundant moisture, and high solar radiation year-round, yielding the highest NPP per unit area."
+    "explanation": "Tropical rainforests have warmth, rain and sunlight all year, so NPP is highest."
   }
 ];

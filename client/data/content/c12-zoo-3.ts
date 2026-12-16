@@ -15,7 +15,7 @@ export const c12Zoo3Mcqs = [
       "D):   Cellular barrier"
     ],
     "correctAnswer": "c",
-    "explanation": "Interferons are cytokine proteins secreted by virus-infected cells that confer antiviral resistance to surrounding cells."
+    "explanation": "Interferons are cytokines from virus-infected cells that protect nearby healthy cells."
   },
   {
     "id": "c12-zoo-3-mcq-2",
@@ -27,7 +27,7 @@ export const c12Zoo3Mcqs = [
       "D):   IgE antibodies"
     ],
     "correctAnswer": "b",
-    "explanation": "T-lymphocytes mediating Cell-Mediated Immunity recognize donor foreign antigens (HLA) and destroy allografts."
+    "explanation": "T-cells of cell-mediated immunity recognise the donor organ as foreign and reject it."
   },
   {
     "id": "c12-zoo-3-mcq-3",
@@ -39,7 +39,7 @@ export const c12Zoo3Mcqs = [
       "D):   IgM"
     ],
     "correctAnswer": "b",
-    "explanation": "Secretory IgA is present in breast colostrum, tears, and saliva, providing mucosal passive immunity to newborns."
+    "explanation": "IgA is found in colostrum, tears and saliva and protects the newborn."
   },
   {
     "id": "c12-zoo-3-mcq-4",
@@ -51,7 +51,7 @@ export const c12Zoo3Mcqs = [
       "D):   IgA and Interferon"
     ],
     "correctAnswer": "b",
-    "explanation": "IgE antibodies bind to mast cells, stimulating the release of histamine and serotonin during allergic responses."
+    "explanation": "In allergy, IgE makes mast cells release histamine and serotonin."
   },
   {
     "id": "c12-zoo-3-mcq-5",
@@ -63,7 +63,7 @@ export const c12Zoo3Mcqs = [
       "D):   Tonsils"
     ],
     "correctAnswer": "c",
-    "explanation": "MALT is located within major mucosal linings and constitutes about 50% of the lymphoid tissue in the human body."
+    "explanation": "MALT lines the respiratory, digestive and urogenital tracts: about 50% of lymphoid tissue."
   },
   {
     "id": "c12-zoo-3-mcq-6",
@@ -75,7 +75,7 @@ export const c12Zoo3Mcqs = [
       "D):   Schick test"
     ],
     "correctAnswer": "b",
-    "explanation": "The Widal test detects agglutinating antibodies against Salmonella typhi O and H antigens in patient serum."
+    "explanation": "The Widal test confirms typhoid by detecting antibodies against Salmonella typhi."
   },
   {
     "id": "c12-zoo-3-mcq-7",
@@ -87,7 +87,7 @@ export const c12Zoo3Mcqs = [
       "D):   Wuchereria bancrofti"
     ],
     "correctAnswer": "b",
-    "explanation": "Bacterial pneumonia is predominantly caused by Streptococcus pneumoniae and Haemophilus influenzae."
+    "explanation": "Pneumonia is caused by Streptococcus pneumoniae and Haemophilus influenzae."
   },
   {
     "id": "c12-zoo-3-mcq-8",
@@ -99,7 +99,7 @@ export const c12Zoo3Mcqs = [
       "D):   Can be cured with penicillin"
     ],
     "correctAnswer": "b",
-    "explanation": "Rhinoviruses infect the nasal mucosa and upper respiratory tract, whereas pneumonia infects the alveoli of the lungs."
+    "explanation": "Rhinoviruses infect the nose and respiratory passage, not the lungs."
   },
   {
     "id": "c12-zoo-3-mcq-9",
@@ -111,7 +111,7 @@ export const c12Zoo3Mcqs = [
       "D):   Histamine"
     ],
     "correctAnswer": "b",
-    "explanation": "Haemozoin is a dark toxic pigment produced from hemoglobin degradation that triggers chills and periodic fever spikes."
+    "explanation": "Haemozoin, a toxin released when RBCs burst, causes the chill and high fever."
   },
   {
     "id": "c12-zoo-3-mcq-10",
@@ -123,7 +123,7 @@ export const c12Zoo3Mcqs = [
       "D):   Gametocyte"
     ],
     "correctAnswer": "c",
-    "explanation": "The female Anopheles mosquito inoculates infectious needle-like sporozoites into human blood with its saliva."
+    "explanation": "The female Anopheles injects sporozoites into human blood when it bites."
   },
   {
     "id": "c12-zoo-3-mcq-11",
@@ -135,7 +135,7 @@ export const c12Zoo3Mcqs = [
       "D):   Rohu"
     ],
     "correctAnswer": "b",
-    "explanation": "Gambusia (mosquito fish) feeds voraciously on mosquito larvae, aiding in biological vector control."
+    "explanation": "Gambusia fish eat mosquito larvae, so they help control mosquitoes."
   },
   {
     "id": "c12-zoo-3-mcq-12",
@@ -147,7 +147,7 @@ export const c12Zoo3Mcqs = [
       "D):   Trichomonas vaginalis"
     ],
     "correctAnswer": "b",
-    "explanation": "Entamoeba histolytica infects the human large intestine, producing ulcerations and bloody mucus-laden stools."
+    "explanation": "Entamoeba histolytica lives in the large intestine and causes amoebic dysentery."
   },
   {
     "id": "c12-zoo-3-mcq-13",
@@ -159,7 +159,7 @@ export const c12Zoo3Mcqs = [
       "D):   Housefly"
     ],
     "correctAnswer": "c",
-    "explanation": "Female Culex mosquitoes serve as biological vectors for the filarial worms Wuchereria bancrofti and W. malayi."
+    "explanation": "Female Culex mosquitoes carry the filarial worms (Wuchereria) that cause elephantiasis."
   },
   {
     "id": "c12-zoo-3-mcq-14",
@@ -171,7 +171,7 @@ export const c12Zoo3Mcqs = [
       "D):   Agaricus and Penicillium"
     ],
     "correctAnswer": "b",
-    "explanation": "Dermatophyte fungi of genera Microsporum, Trichophyton, and Epidermophyton cause ringworm lesions."
+    "explanation": "Ringworm is caused by the fungi Microsporum, Trichophyton and Epidermophyton."
   },
   {
     "id": "c12-zoo-3-mcq-15",
@@ -195,7 +195,7 @@ export const c12Zoo3Mcqs = [
       "D):   Transformation"
     ],
     "correctAnswer": "b",
-    "explanation": "Metastasis is the most dreaded characteristic of malignant tumors, spreading neoplastic cells throughout the body."
+    "explanation": "Metastasis is the spread of cancer cells through blood to form new tumours elsewhere."
   },
   {
     "id": "c12-zoo-3-mcq-17",
@@ -207,7 +207,7 @@ export const c12Zoo3Mcqs = [
       "D):   Penicillin"
     ],
     "correctAnswer": "b",
-    "explanation": "α-Interferon stimulates the patient's immune system (NK cells and cytotoxic T-cells) to attack tumor cells."
+    "explanation": "α-Interferon activates the patient's immune system to destroy the tumour."
   },
   {
     "id": "c12-zoo-3-mcq-18",
@@ -219,7 +219,7 @@ export const c12Zoo3Mcqs = [
       "D):   Neutrophils"
     ],
     "correctAnswer": "b",
-    "explanation": "Macrophages continuously transcribe and produce HIV progeny without immediately dying, acting as HIV factories."
+    "explanation": "Macrophages keep making new HIV without dying quickly, so they act as HIV factories."
   },
   {
     "id": "c12-zoo-3-mcq-19",
@@ -231,7 +231,7 @@ export const c12Zoo3Mcqs = [
       "D):   Erythrocytes below 2 million"
     ],
     "correctAnswer": "b",
-    "explanation": "HIV selectively destroys CD4⁺ Helper T-cells; a drop below 200/μL triggers profound opportunistic infections."
+    "explanation": "HIV destroys helper T-cells (CD4⁺); below 200/μL the patient has full-blown AIDS."
   },
   {
     "id": "c12-zoo-3-mcq-20",
@@ -243,7 +243,7 @@ export const c12Zoo3Mcqs = [
       "D):   Southern blot"
     ],
     "correctAnswer": "b",
-    "explanation": "ELISA (Enzyme-Linked Immunosorbent Assay) is the gold standard initial screening test for HIV antibodies."
+    "explanation": "ELISA is the common first test used to detect HIV infection."
   },
   {
     "id": "c12-zoo-3-mcq-21",
@@ -255,7 +255,7 @@ export const c12Zoo3Mcqs = [
       "D):   Cannabinol"
     ],
     "correctAnswer": "b",
-    "explanation": "Heroin is diacetylmorphine, obtained by the chemical acetylation of natural morphine from the opium poppy."
+    "explanation": "Heroin is diacetylmorphine, made by acetylation of morphine."
   },
   {
     "id": "c12-zoo-3-mcq-22",
@@ -267,7 +267,7 @@ export const c12Zoo3Mcqs = [
       "D):   Atropa belladonna"
     ],
     "correctAnswer": "b",
-    "explanation": "Cocaine is extracted from Erythroxylum coca and interferes with dopamine neurotransmitter transport."
+    "explanation": "Cocaine comes from the coca plant Erythroxylum coca and affects dopamine transport."
   },
   {
     "id": "c12-zoo-3-mcq-23",
@@ -279,7 +279,7 @@ export const c12Zoo3Mcqs = [
       "D):   Kidney tubules"
     ],
     "correctAnswer": "b",
-    "explanation": "Cannabinoids bind to cannabinoid receptors in the central nervous system (principally the brain), affecting mood and perception."
+    "explanation": "Cannabinoids act on cannabinoid receptors present mainly in the brain."
   },
   {
     "id": "c12-zoo-3-mcq-24",
@@ -291,7 +291,7 @@ export const c12Zoo3Mcqs = [
       "D):   Reserpine"
     ],
     "correctAnswer": "b",
-    "explanation": "Nicotine stimulates the adrenal medulla to secrete adrenaline and noradrenaline, raising blood pressure and heart rate."
+    "explanation": "Nicotine makes the adrenal glands release adrenaline and noradrenaline."
   },
   {
     "id": "c12-zoo-3-mcq-25",
@@ -303,6 +303,6 @@ export const c12Zoo3Mcqs = [
       "D):   Rheumatoid arthritis"
     ],
     "correctAnswer": "b",
-    "explanation": "Chronic alcohol abuse leads to progressive accumulation of fat, necrosis, and fibrosis of hepatic parenchyma (Liver Cirrhosis)."
+    "explanation": "Heavy alcohol use for long damages the liver and causes cirrhosis."
   }
 ];

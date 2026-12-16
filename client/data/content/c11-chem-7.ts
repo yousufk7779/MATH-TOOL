@@ -27,7 +27,7 @@ export const c11Chem7Mcqs = [
       "D):   +2"
     ],
     "correctAnswer": "c",
-    "explanation": "In superoxides, the superoxide ion is O₂⁻, giving each oxygen atom an oxidation number of −1/2."
+    "explanation": "In KO₂ the ion is O₂⁻, so each oxygen has oxidation number −1/2."
   },
   {
     "id": "c11-chem-7-mcq-3",
@@ -39,7 +39,7 @@ export const c11Chem7Mcqs = [
       "D):   +3"
     ],
     "correctAnswer": "b",
-    "explanation": "CrO₅ contains one oxo oxygen (=O, −2) and two peroxide linkages (–O–O–, four oxygens at −1 each): Cr + (−2) + 4(−1) = 0 ⇒ Cr = +6."
+    "explanation": "CrO₅ has one O at −2 and four peroxide O at −1: Cr − 2 − 4 = 0, so Cr = +6."
   },
   {
     "id": "c11-chem-7-mcq-4",
@@ -51,7 +51,7 @@ export const c11Chem7Mcqs = [
       "D):   Zn + CuSO₄ → ZnSO₄ + Cu"
     ],
     "correctAnswer": "c",
-    "explanation": "In H₂O₂, oxygen has O.N. −1 and is simultaneously reduced to −2 (in H₂O) and oxidized to 0 (in O₂)."
+    "explanation": "O in H₂O₂ (−1) is reduced to −2 in H₂O and oxidised to 0 in O₂ at the same time."
   },
   {
     "id": "c11-chem-7-mcq-5",
@@ -63,7 +63,7 @@ export const c11Chem7Mcqs = [
       "D):   Fluorine has d-orbitals"
     ],
     "correctAnswer": "b",
-    "explanation": "As the most electronegative element, Fluorine cannot show positive oxidation states, making simultaneous oxidation impossible."
+    "explanation": "F is the most electronegative element, so it can't take a positive state to be oxidised."
   },
   {
     "id": "c11-chem-7-mcq-6",
@@ -75,7 +75,7 @@ export const c11Chem7Mcqs = [
       "D):   Salt bridge"
     ],
     "correctAnswer": "b",
-    "explanation": "Zinc has a lower reduction potential (−0.76 V) and oxidizes readily, acting as the negative anode."
+    "explanation": "Zinc (E° = −0.76 V) is oxidised more easily, so it is the negative anode."
   },
   {
     "id": "c11-chem-7-mcq-7",
@@ -99,7 +99,7 @@ export const c11Chem7Mcqs = [
       "D):   +0.34 V"
     ],
     "correctAnswer": "b",
-    "explanation": "By international IUPAC agreement, the potential of the standard hydrogen electrode is assigned exactly 0.000 V at all temperatures."
+    "explanation": "By convention, the standard hydrogen electrode is given exactly 0.000 V."
   },
   {
     "id": "c11-chem-7-mcq-9",
@@ -123,7 +123,7 @@ export const c11Chem7Mcqs = [
       "D):   Zinc is a noble metal"
     ],
     "correctAnswer": "b",
-    "explanation": "Because E°(Zn²⁺/Zn) = −0.76 V is more negative than E°(Fe²⁺/Fe) = −0.44 V, zinc oxidizes sacrificially in preference to iron."
+    "explanation": "E°(Zn²⁺/Zn) = −0.76 V is below E°(Fe²⁺/Fe) = −0.44 V, so zinc oxidises first."
   },
   {
     "id": "c11-chem-7-mcq-11",
@@ -135,7 +135,7 @@ export const c11Chem7Mcqs = [
       "D):   CH₃COOH"
     ],
     "correctAnswer": "b",
-    "explanation": "KCl is preferred because K⁺ and Cl⁻ ions have almost identical ionic mobilities, minimizing junction potentials."
+    "explanation": "K⁺ and Cl⁻ move at almost the same speed, so KCl gives little junction potential."
   },
   {
     "id": "c11-chem-7-mcq-12",
@@ -171,7 +171,7 @@ export const c11Chem7Mcqs = [
       "D):   Concentrated HCl"
     ],
     "correctAnswer": "c",
-    "explanation": "Dilute H₂SO₄ is not oxidized by KMnO₄, unlike HCl, which is oxidized to Cl₂, or HNO₃ which interferes as an oxidant."
+    "explanation": "Dil. H₂SO₄ is not oxidised by KMnO₄; HCl gives Cl₂ and HNO₃ is itself an oxidant."
   },
   {
     "id": "c11-chem-7-mcq-15",
@@ -207,7 +207,7 @@ export const c11Chem7Mcqs = [
       "D):   Oxygen"
     ],
     "correctAnswer": "b",
-    "explanation": "Fluorine has E° = +2.87 V, making it the strongest oxidizing agent in the electrochemical series."
+    "explanation": "Fluorine has E° = +2.87 V, the highest, so it is the strongest oxidising agent."
   },
   {
     "id": "c11-chem-7-mcq-18",
@@ -255,7 +255,7 @@ export const c11Chem7Mcqs = [
       "D):   Starch"
     ],
     "correctAnswer": "b",
-    "explanation": "Diphenylamine is the standard internal redox indicator for dichromate titrations, producing a deep violet color at end point."
+    "explanation": "Diphenylamine is the redox indicator for dichromate; it turns deep violet at end point."
   },
   {
     "id": "c11-chem-7-mcq-22",
@@ -267,7 +267,7 @@ export const c11Chem7Mcqs = [
       "D):   High electronegativity"
     ],
     "correctAnswer": "b",
-    "explanation": "The exceptionally high hydration energy of tiny Li⁺ drives its overall oxidation potential to the most negative value in aqueous solution."
+    "explanation": "Tiny Li⁺ has a very high hydration enthalpy, so Li has the most negative E°."
   },
   {
     "id": "c11-chem-7-mcq-23",
@@ -279,7 +279,7 @@ export const c11Chem7Mcqs = [
       "D):   +4"
     ],
     "correctAnswer": "b",
-    "explanation": "Marshall's acid has a peroxo bridge (–O–O–): 2(+1) + 2S + 6(−2) + 2(−1) = 0 ⇒ 2S = 12 ⇒ S = +6."
+    "explanation": "With one peroxo link: 2(+1) + 2S + 6(−2) + 2(−1) = 0, so S = +6."
   },
   {
     "id": "c11-chem-7-mcq-24",
@@ -291,7 +291,7 @@ export const c11Chem7Mcqs = [
       "D):   Before adding KI"
     ],
     "correctAnswer": "b",
-    "explanation": "Starch is added near the end point to prevent irreversible adsorption of high concentration of iodine onto the starch matrix."
+    "explanation": "Starch is added near the end point so that much iodine does not stick to it."
   },
   {
     "id": "c11-chem-7-mcq-25",
@@ -303,6 +303,6 @@ export const c11Chem7Mcqs = [
       "D):   Hydrogen gas is evolved"
     ],
     "correctAnswer": "b",
-    "explanation": "Because E°(Cu²⁺/Cu) = +0.34 V is lower than E°(Ag⁺/Ag) = +0.80 V, Copper displaces Silver: Cu + 2Ag⁺ → Cu²⁺ + 2Ag."
+    "explanation": "E°(Cu²⁺/Cu) = +0.34 V < E°(Ag⁺/Ag) = +0.80 V, so Cu + 2Ag⁺ → Cu²⁺ + 2Ag."
   }
 ];

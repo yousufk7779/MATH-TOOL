@@ -15,7 +15,7 @@ export const c11Chem6Mcqs = [
       "D):   Reactions stop completely"
     ],
     "correctAnswer": "b",
-    "explanation": "At dynamic equilibrium, forward and reverse reactions proceed at equal rates, keeping macroscopic concentrations constant."
+    "explanation": "At dynamic equilibrium, forward and reverse rates are equal, so concentrations stay fixed."
   },
   {
     "id": "c11-chem-6-mcq-2",
@@ -39,7 +39,7 @@ export const c11Chem6Mcqs = [
       "D):   Stop reacting"
     ],
     "correctAnswer": "b",
-    "explanation": "When Qc < Kc, products must accumulate and reactants must be consumed to reach equilibrium, driving the reaction forward."
+    "explanation": "Qc < Kc means too few products, so the reaction moves forward to reach equilibrium."
   },
   {
     "id": "c11-chem-6-mcq-4",
@@ -51,7 +51,7 @@ export const c11Chem6Mcqs = [
       "D):   Decrease the rate of reaction"
     ],
     "correctAnswer": "a",
-    "explanation": "Increasing pressure shifts equilibrium toward the side with fewer gas moles (4 moles on left → 2 moles on right), favoring the forward direction."
+    "explanation": "Higher pressure favours fewer gas moles (4 on left → 2 on right), so it shifts forward."
   },
   {
     "id": "c11-chem-6-mcq-5",
@@ -63,7 +63,7 @@ export const c11Chem6Mcqs = [
       "D):   Accelerates attainment of equilibrium without shifting position"
     ],
     "correctAnswer": "d",
-    "explanation": "A catalyst lowers activation energy equally for both forward and reverse paths, speeding up the approach to equilibrium without changing Kc or position."
+    "explanation": "A catalyst speeds both directions equally: equilibrium comes sooner, Kc stays the same."
   },
   {
     "id": "c11-chem-6-mcq-6",
@@ -75,7 +75,7 @@ export const c11Chem6Mcqs = [
       "D):   1/C"
     ],
     "correctAnswer": "c",
-    "explanation": "α = √(Ka / C), so α is inversely proportional to √C (directly proportional to square root of dilution √V)."
+    "explanation": "α = √(Ka/C), so α is proportional to 1/√C."
   },
   {
     "id": "c11-chem-6-mcq-7",
@@ -99,7 +99,7 @@ export const c11Chem6Mcqs = [
       "D):   OH⁻"
     ],
     "correctAnswer": "c",
-    "explanation": "BF₃ has an incomplete octet (6 valence electrons) with a vacant 2p orbital, allowing it to accept an electron pair as a Lewis acid."
+    "explanation": "BF₃ has an incomplete octet with an empty 2p orbital, so it accepts an electron pair."
   },
   {
     "id": "c11-chem-6-mcq-9",
@@ -135,7 +135,7 @@ export const c11Chem6Mcqs = [
       "D):   NH₄OH and NH₄Cl"
     ],
     "correctAnswer": "b",
-    "explanation": "An acidic buffer consists of a weak acid and its salt with a strong base (CH₃COOH + CH₃COONa)."
+    "explanation": "An acidic buffer is a weak acid with its salt of a strong base: CH₃COOH + CH₃COONa."
   },
   {
     "id": "c11-chem-6-mcq-12",
@@ -159,7 +159,7 @@ export const c11Chem6Mcqs = [
       "D):   Strongly basic"
     ],
     "correctAnswer": "b",
-    "explanation": "NH₄Cl is the salt of a strong acid (HCl) and a weak base (NH₄OH). The NH₄⁺ cation undergoes hydrolysis to yield H⁺, making the solution acidic."
+    "explanation": "NH₄Cl is a salt of strong acid and weak base; NH₄⁺ hydrolyses to give H⁺, so acidic."
   },
   {
     "id": "c11-chem-6-mcq-14",
@@ -171,7 +171,7 @@ export const c11Chem6Mcqs = [
       "D):   pH = 7.0"
     ],
     "correctAnswer": "a",
-    "explanation": "For the salt of a weak acid and strong base, anionic hydrolysis produces an alkaline solution: pH = 7 + ½ pKa + ½ log C."
+    "explanation": "Salt of weak acid and strong base gives a basic solution: pH = 7 + ½ pKa + ½ log C."
   },
   {
     "id": "c11-chem-6-mcq-15",
@@ -183,7 +183,7 @@ export const c11Chem6Mcqs = [
       "D):   Ksp = 0"
     ],
     "correctAnswer": "c",
-    "explanation": "When the ionic product Qsp exceeds the equilibrium solubility product Ksp, the solution becomes supersaturated and precipitate forms."
+    "explanation": "A precipitate forms when the ionic product Qsp becomes greater than Ksp."
   },
   {
     "id": "c11-chem-6-mcq-16",
@@ -207,7 +207,7 @@ export const c11Chem6Mcqs = [
       "D):   AgCl dissociates completely"
     ],
     "correctAnswer": "b",
-    "explanation": "The presence of common Cl⁻ ions from NaCl shifts the dissolution equilibrium of AgCl backward, drastically lowering its solubility."
+    "explanation": "Common Cl⁻ ions from NaCl push AgCl's dissolving equilibrium back, lowering solubility."
   },
   {
     "id": "c11-chem-6-mcq-18",
@@ -219,7 +219,7 @@ export const c11Chem6Mcqs = [
       "D):   Oxidize metal ions"
     ],
     "correctAnswer": "b",
-    "explanation": "The H⁺ ions from HCl suppress the ionization of weak acid H₂S, keeping [S²⁻] low so that only Group II sulfides with very low Ksp precipitate."
+    "explanation": "H⁺ from HCl suppresses H₂S ionisation, keeping [S²⁻] low so only Group II sulphides form."
   },
   {
     "id": "c11-chem-6-mcq-19",
@@ -231,7 +231,7 @@ export const c11Chem6Mcqs = [
       "D):   1.0"
     ],
     "correctAnswer": "b",
-    "explanation": "In extremely dilute acid, H⁺ from water auto-ionization (10⁻⁷ M) must be added, yielding [H⁺] ≈ 1.05 × 10⁻⁷ M ⇒ pH = 6.98."
+    "explanation": "Water's own 10⁻⁷ M H⁺ must be added: [H⁺] ≈ 1.05 × 10⁻⁷ M, so pH = 6.98."
   },
   {
     "id": "c11-chem-6-mcq-20",
@@ -243,7 +243,7 @@ export const c11Chem6Mcqs = [
       "D):   Becomes zero"
     ],
     "correctAnswer": "a",
-    "explanation": "According to Van't Hoff isochore, d(ln K)/dT = ΔH° / RT² > 0 for endothermic reactions, so K increases with rising temperature."
+    "explanation": "For endothermic reactions (ΔH° > 0), K increases as temperature rises (van 't Hoff)."
   },
   {
     "id": "c11-chem-6-mcq-21",
@@ -255,7 +255,7 @@ export const c11Chem6Mcqs = [
       "D):   5.5"
     ],
     "correctAnswer": "b",
-    "explanation": "Human blood is tightly buffered at pH 7.40 ± 0.05 by the carbonic acid-bicarbonate buffer system."
+    "explanation": "The carbonic acid–bicarbonate buffer keeps human blood at pH about 7.4."
   },
   {
     "id": "c11-chem-6-mcq-22",
@@ -279,7 +279,7 @@ export const c11Chem6Mcqs = [
       "D):   FeCl₃"
     ],
     "correctAnswer": "c",
-    "explanation": "KNO₃ is formed from strong base (KOH) and strong acid (HNO₃); neither K⁺ nor NO₃⁻ hydrolyzes in water."
+    "explanation": "KNO₃ comes from strong base KOH and strong acid HNO₃, so neither ion hydrolyses."
   },
   {
     "id": "c11-chem-6-mcq-24",
@@ -291,7 +291,7 @@ export const c11Chem6Mcqs = [
       "D):   Kc increases"
     ],
     "correctAnswer": "c",
-    "explanation": "At constant volume, the partial pressures and molar concentrations of reacting gases remain unchanged, so the equilibrium position does not shift."
+    "explanation": "At constant volume, concentrations of reacting gases don't change, so no shift occurs."
   },
   {
     "id": "c11-chem-6-mcq-25",

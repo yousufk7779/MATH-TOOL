@@ -15,7 +15,7 @@ export const c11Chem8Mcqs = [
       "D):   dsp²"
     ],
     "correctAnswer": "c",
-    "explanation": "In ethyne, each carbon forms 2 σ-bonds and 2 π-bonds, resulting in sp hybridization with a 180° linear geometry."
+    "explanation": "Each carbon in ethyne forms 2 σ and 2 π bonds, so it is sp hybridised (linear)."
   },
   {
     "id": "c11-chem-8-mcq-2",
@@ -27,7 +27,7 @@ export const c11Chem8Mcqs = [
       "D):   All have identical electronegativity"
     ],
     "correctAnswer": "c",
-    "explanation": "Electronegativity increases with greater s-character: sp (50% s) > sp² (33.3% s) > sp³ (25% s)."
+    "explanation": "More s-character means more electronegative: sp (50% s) > sp² (33%) > sp³ (25%)."
   },
   {
     "id": "c11-chem-8-mcq-3",
@@ -39,7 +39,7 @@ export const c11Chem8Mcqs = [
       "D):   Metamers"
     ],
     "correctAnswer": "c",
-    "explanation": "They possess the identical molecular formula (C₂H₆O) but belong to different functional group families (alcohol vs ether)."
+    "explanation": "Both are C₂H₆O but one is an alcohol and the other an ether: functional isomers."
   },
   {
     "id": "c11-chem-8-mcq-4",
@@ -51,7 +51,7 @@ export const c11Chem8Mcqs = [
       "D):   −F"
     ],
     "correctAnswer": "c",
-    "explanation": "The nitro group (−NO₂) possesses a formal positive charge on nitrogen, making it the most powerful −I group listed."
+    "explanation": "The nitro group (−NO₂) has a positive nitrogen, so it is the strongest −I group here."
   },
   {
     "id": "c11-chem-8-mcq-5",
@@ -63,7 +63,7 @@ export const c11Chem8Mcqs = [
       "D):   2° > 3° > 1° > CH₃⁺"
     ],
     "correctAnswer": "b",
-    "explanation": "Tertiary (3°) carbocations are stabilized by 9 hyperconjugative α-hydrogens and cumulative +I effects, giving the stability order 3° > 2° > 1° > CH₃⁺."
+    "explanation": "More alkyl groups give more hyperconjugation and +I effect: 3° > 2° > 1° > CH₃⁺."
   },
   {
     "id": "c11-chem-8-mcq-6",
@@ -75,7 +75,7 @@ export const c11Chem8Mcqs = [
       "D):   Linear and sp"
     ],
     "correctAnswer": "b",
-    "explanation": "A carbocation possesses 3 σ-bonds and a vacant 2p orbital, adopting sp² trigonal planar geometry with 120° bond angles."
+    "explanation": "A carbocation has 3 σ bonds and an empty p orbital: sp², trigonal planar (120°)."
   },
   {
     "id": "c11-chem-8-mcq-7",
@@ -87,7 +87,7 @@ export const c11Chem8Mcqs = [
       "D):   OH⁻"
     ],
     "correctAnswer": "c",
-    "explanation": "AlCl₃ has an incomplete octet (6 valence electrons around Al) and acts as an electron-pair acceptor (Lewis acid/electrophile)."
+    "explanation": "Al in AlCl₃ has only 6 valence electrons, so it accepts an electron pair: electrophile."
   },
   {
     "id": "c11-chem-8-mcq-8",
@@ -99,7 +99,7 @@ export const c11Chem8Mcqs = [
       "D):   T-shaped"
     ],
     "correctAnswer": "b",
-    "explanation": "A carbanion has 3 σ-bonds and one lone pair (8 electrons), adopting sp³ pyramidal geometry like ammonia."
+    "explanation": "A carbanion has 3 σ bonds and one lone pair, so it is sp³ and pyramidal, like NH₃."
   },
   {
     "id": "c11-chem-8-mcq-9",
@@ -111,7 +111,7 @@ export const c11Chem8Mcqs = [
       "D):   Carbocation intermediate formation"
     ],
     "correctAnswer": "b",
-    "explanation": "SN2 involves concerted backside attack by the nucleophile, causing complete inversion of configuration (Walden Inversion)."
+    "explanation": "In SN2 the nucleophile attacks from the back, so configuration is fully inverted."
   },
   {
     "id": "c11-chem-8-mcq-10",
@@ -123,7 +123,7 @@ export const c11Chem8Mcqs = [
       "D):   Propane"
     ],
     "correctAnswer": "b",
-    "explanation": "The electrophilic H⁺ attaches to CH₂ to form the more stable 2° carbocation, which then captures Br⁻ to yield 2-Bromopropane."
+    "explanation": "H⁺ adds to CH₂ to give the more stable 2° carbocation, which takes Br⁻: 2-bromopropane."
   },
   {
     "id": "c11-chem-8-mcq-11",
@@ -159,7 +159,7 @@ export const c11Chem8Mcqs = [
       "D):   Acetonitrile (CH₃CN)"
     ],
     "correctAnswer": "c",
-    "explanation": "Hydrazine contains nitrogen but no carbon, so it cannot form sodium cyanide (NaCN) on fusion."
+    "explanation": "Hydrazine has N but no carbon, so it cannot form NaCN on fusion with sodium."
   },
   {
     "id": "c11-chem-8-mcq-14",
@@ -183,7 +183,7 @@ export const c11Chem8Mcqs = [
       "D):   Steam distillation"
     ],
     "correctAnswer": "c",
-    "explanation": "Glycerol decomposes near its normal boiling point (290°C), so it is distilled undecomposed at 180°C under reduced pressure."
+    "explanation": "Glycerol breaks down at its boiling point (290°C), so it is distilled at low pressure."
   },
   {
     "id": "c11-chem-8-mcq-16",
@@ -195,7 +195,7 @@ export const c11Chem8Mcqs = [
       "D):   Chromatography only"
     ],
     "correctAnswer": "a",
-    "explanation": "Aniline is steam-volatile and immiscible with water, boiling below 100°C during steam distillation."
+    "explanation": "Aniline is steam-volatile and does not mix with water, so it is steam distilled."
   },
   {
     "id": "c11-chem-8-mcq-17",
@@ -207,7 +207,7 @@ export const c11Chem8Mcqs = [
       "D):   Zero always"
     ],
     "correctAnswer": "c",
-    "explanation": "Rf is the ratio of solute distance to solvent front distance, so it always lies between 0.0 and 1.0."
+    "explanation": "Rf = distance moved by solute ÷ distance moved by solvent, so it lies between 0 and 1."
   },
   {
     "id": "c11-chem-8-mcq-18",
@@ -219,7 +219,7 @@ export const c11Chem8Mcqs = [
       "D):   Glycine"
     ],
     "correctAnswer": "b",
-    "explanation": "Nitrogen in nitro groups (–NO₂), azo groups (–N=N–), and heterocyclic rings (pyridine) does not convert to ammonium sulfate under Kjeldahl digestion."
+    "explanation": "Nitrogen of nitro groups, as in nitrobenzene, is not changed to (NH₄)₂SO₄ in Kjeldahl."
   },
   {
     "id": "c11-chem-8-mcq-19",
@@ -231,7 +231,7 @@ export const c11Chem8Mcqs = [
       "D):   SO₂"
     ],
     "correctAnswer": "b",
-    "explanation": "Sulfur is oxidized to sulfate and precipitated with BaCl₂ as insoluble Barium sulfate (BaSO₄)."
+    "explanation": "Sulphur is oxidised to sulphate and precipitated with BaCl₂ as BaSO₄."
   },
   {
     "id": "c11-chem-8-mcq-20",
@@ -279,7 +279,7 @@ export const c11Chem8Mcqs = [
       "D):   Electromeric effect"
     ],
     "correctAnswer": "d",
-    "explanation": "The electromeric effect is a temporary polarizability involving complete shift of π-electrons upon approach of a reagent."
+    "explanation": "The electromeric effect is a temporary shift of π electrons when a reagent comes near."
   },
   {
     "id": "c11-chem-8-mcq-24",
@@ -291,7 +291,7 @@ export const c11Chem8Mcqs = [
       "D):   An alkane"
     ],
     "correctAnswer": "b",
-    "explanation": "Saytzeff rule dictates that the more alkyl-substituted alkene possessing greater hyperconjugative stabilization is the major product."
+    "explanation": "Saytzeff rule: the more substituted, more stable alkene is the major product."
   },
   {
     "id": "c11-chem-8-mcq-25",
@@ -303,6 +303,6 @@ export const c11Chem8Mcqs = [
       "D):   N₂O"
     ],
     "correctAnswer": "c",
-    "explanation": "In Dumas' method, all organic nitrogen is converted to elemental nitrogen gas (N₂) and measured over KOH solution."
+    "explanation": "In Dumas' method, the nitrogen of the compound is set free as N₂ gas and measured."
   }
 ];

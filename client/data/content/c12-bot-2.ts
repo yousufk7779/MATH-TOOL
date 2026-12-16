@@ -15,7 +15,7 @@ export const c12Bot2Mcqs = [
       "D):   1 : 1 : 1 : 1"
     ],
     "correctAnswer": "b",
-    "explanation": "In a dihybrid cross (RrYy × RrYy), independent assortment of two gene pairs yields a 9 : 3 : 3 : 1 phenotypic ratio in F₂."
+    "explanation": "Two gene pairs assorting independently give 9 : 3 : 3 : 1 in the F₂ generation."
   },
   {
     "id": "c12-bot-2-mcq-2",
@@ -27,7 +27,7 @@ export const c12Bot2Mcqs = [
       "D):   Back cross"
     ],
     "correctAnswer": "a",
-    "explanation": "A test cross involves crossing an individual showing a dominant phenotype with its homozygous recessive parent to determine whether it is homozygous or heterozygous."
+    "explanation": "A test cross with the recessive parent shows whether a dominant plant is pure or hybrid."
   },
   {
     "id": "c12-bot-2-mcq-3",
@@ -39,7 +39,7 @@ export const c12Bot2Mcqs = [
       "D):   Pleiotropy"
     ],
     "correctAnswer": "c",
-    "explanation": "Incomplete dominance occurs when the dominant allele does not completely mask the recessive allele, producing an intermediate pink phenotype in the heterozygote."
+    "explanation": "R does not fully mask r, so Rr shows an in-between colour, pink: incomplete dominance."
   },
   {
     "id": "c12-bot-2-mcq-4",
@@ -51,7 +51,7 @@ export const c12Bot2Mcqs = [
       "D):   3 alleles and 6 genotypes"
     ],
     "correctAnswer": "d",
-    "explanation": "The ABO system is controlled by 3 alleles (Iᴬ, Iᴮ, i), giving rise to 6 genotypes (Iᴬ Iᴬ, Iᴬ i, Iᴮ Iᴮ, Iᴮ i, Iᴬ Iᴮ, ii) and 4 phenotypes (A, B, AB, O)."
+    "explanation": "Three alleles (Iᴬ, Iᴮ, i) make 6 genotypes and 4 blood groups."
   },
   {
     "id": "c12-bot-2-mcq-5",
@@ -63,7 +63,7 @@ export const c12Bot2Mcqs = [
       "D):   Epistatic gene"
     ],
     "correctAnswer": "b",
-    "explanation": "Pleiotropy refers to a single genetic locus influencing multiple, seemingly unrelated phenotypic traits (e.g., Phenylketonuria)."
+    "explanation": "A pleiotropic gene affects many traits, e.g. phenylketonuria."
   },
   {
     "id": "c12-bot-2-mcq-6",
@@ -75,7 +75,7 @@ export const c12Bot2Mcqs = [
       "D):   Theodore Boveri"
     ],
     "correctAnswer": "a",
-    "explanation": "Thomas Hunt Morgan provided experimental proof of the Chromosomal Theory and discovered sex-linkage and crossing-over using Drosophila melanogaster."
+    "explanation": "T.H. Morgan proved the chromosomal theory with Drosophila experiments."
   },
   {
     "id": "c12-bot-2-mcq-7",
@@ -87,7 +87,7 @@ export const c12Bot2Mcqs = [
       "D):   0.1%"
     ],
     "correctAnswer": "c",
-    "explanation": "Alfred Sturtevant defined 1 map unit (1 cM) as 1% recombination frequency between two linked genes on a chromosome."
+    "explanation": "Sturtevant set 1 map unit (1 cM) equal to 1% recombination between linked genes."
   },
   {
     "id": "c12-bot-2-mcq-8",
@@ -99,7 +99,7 @@ export const c12Bot2Mcqs = [
       "D):   Heat-killed S-strain and live R-strain"
     ],
     "correctAnswer": "d",
-    "explanation": "Heat-killed virulent S-strain transformed live non-virulent R-strain into live virulent S-strain, killing the mice."
+    "explanation": "Heat-killed S-strain turned live R-strain into virulent S-strain, so the mice died."
   },
   {
     "id": "c12-bot-2-mcq-9",
@@ -111,7 +111,7 @@ export const c12Bot2Mcqs = [
       "D):   Lipase"
     ],
     "correctAnswer": "a",
-    "explanation": "Only treatment with the enzyme deoxyribonuclease (DNase) destroyed transforming activity, proving DNA is the transforming substance."
+    "explanation": "Only DNase stopped transformation, so DNA is the transforming principle."
   },
   {
     "id": "c12-bot-2-mcq-10",
@@ -123,7 +123,7 @@ export const c12Bot2Mcqs = [
       "D):   ¹⁴C for DNA and ³H for protein"
     ],
     "correctAnswer": "b",
-    "explanation": "Phosphorus (³²P) is present in DNA but absent in proteins; Sulfur (³⁵S) is present in proteins (cysteine/methionine) but absent in DNA."
+    "explanation": "DNA has phosphorus but no sulphur; protein has sulphur but no phosphorus."
   },
   {
     "id": "c12-bot-2-mcq-11",
@@ -135,7 +135,7 @@ export const c12Bot2Mcqs = [
       "D):   60%"
     ],
     "correctAnswer": "a",
-    "explanation": "If A = 20%, then T = 20%. Remaining G+C = 100 − 40 = 60%. Since G=C, Cytosine is 60/2 = 30%."
+    "explanation": "A = T = 20%, so G + C = 60%; since G = C, cytosine = 30%."
   },
   {
     "id": "c12-bot-2-mcq-12",
@@ -147,7 +147,7 @@ export const c12Bot2Mcqs = [
       "D):   34 nm and 100 bp"
     ],
     "correctAnswer": "a",
-    "explanation": "B-DNA has a pitch of 3.4 nm (34 Å) containing ~10 base pairs per turn, with an inter-base pair distance of 0.34 nm."
+    "explanation": "B-DNA has a pitch of 3.4 nm with about 10 bp per turn (0.34 nm apart)."
   },
   {
     "id": "c12-bot-2-mcq-13",
@@ -159,7 +159,7 @@ export const c12Bot2Mcqs = [
       "D):   Two molecules each of H⁠1, H⁠2A, H⁠3, H⁠4"
     ],
     "correctAnswer": "c",
-    "explanation": "The histone octamer comprises two molecules each of the core histones H⁠2A, H⁠2B, H⁠3, and H⁠4."
+    "explanation": "The histone octamer has two molecules each of H⁠2A, H⁠2B, H⁠3 and H⁠4."
   },
   {
     "id": "c12-bot-2-mcq-14",
@@ -171,7 +171,7 @@ export const c12Bot2Mcqs = [
       "D):   ¹⁵N and CsCl density gradient centrifugation"
     ],
     "correctAnswer": "d",
-    "explanation": "Meselson and Stahl cultured E. coli in ¹⁵NH⁠4Cl and separated heavy, hybrid, and light DNA using CsCl density gradient centrifugation."
+    "explanation": "They grew E. coli in ¹⁵N and separated heavy, hybrid and light DNA in CsCl gradient."
   },
   {
     "id": "c12-bot-2-mcq-15",
@@ -183,7 +183,7 @@ export const c12Bot2Mcqs = [
       "D):   RNA Primase"
     ],
     "correctAnswer": "b",
-    "explanation": "DNA Ligase catalyzes phosphodiester bond formation between adjacent Okazaki fragments on the lagging strand."
+    "explanation": "DNA ligase forms phosphodiester bonds that join Okazaki fragments."
   },
   {
     "id": "c12-bot-2-mcq-16",
@@ -195,7 +195,7 @@ export const c12Bot2Mcqs = [
       "D):   snRNA"
     ],
     "correctAnswer": "c",
-    "explanation": "RNA Polymerase II synthesizes heterogeneous nuclear RNA (hnRNA), which is processed into mature mRNA."
+    "explanation": "RNA polymerase II makes hnRNA, which is processed into mRNA."
   },
   {
     "id": "c12-bot-2-mcq-17",
@@ -207,7 +207,7 @@ export const c12Bot2Mcqs = [
       "D):   AUG"
     ],
     "correctAnswer": "d",
-    "explanation": "AUG is the initiator codon (coding for Methionine). UAA, UAG, and UGA are the three stop codons."
+    "explanation": "AUG is the start codon (methionine); UAA, UAG and UGA are the stop codons."
   },
   {
     "id": "c12-bot-2-mcq-18",
@@ -219,7 +219,7 @@ export const c12Bot2Mcqs = [
       "D):   Phosphorylation of cytosine"
     ],
     "correctAnswer": "b",
-    "explanation": "Capping involves adding an unusual nucleotide, 7-methylguanosine triphosphate (m⁷Gppp), to the 5'-end of hnRNA."
+    "explanation": "In capping, methyl guanosine triphosphate (m⁷Gppp) is added to the 5'-end of hnRNA."
   },
   {
     "id": "c12-bot-2-mcq-19",
@@ -243,7 +243,7 @@ export const c12Bot2Mcqs = [
       "D):   Inducer gene"
     ],
     "correctAnswer": "c",
-    "explanation": "The active repressor binds to the operator (O) region, preventing RNA Polymerase from transcribing structural genes z, y, a."
+    "explanation": "The repressor binds the operator, so RNA polymerase cannot transcribe z, y and a."
   },
   {
     "id": "c12-bot-2-mcq-21",
@@ -255,7 +255,7 @@ export const c12Bot2Mcqs = [
       "D):   3'-AUGCAUGC-5'"
     ],
     "correctAnswer": "b",
-    "explanation": "The mRNA sequence is identical to the coding strand in the 5' → 3' direction, with Thymine (T) replaced by Uracil (U): 5'-AUGCAUGC-3'."
+    "explanation": "mRNA has the same sequence as the coding strand, with T replaced by U: 5'-AUGCAUGC-3'."
   },
   {
     "id": "c12-bot-2-mcq-22",
@@ -267,7 +267,7 @@ export const c12Bot2Mcqs = [
       "D):   28S rRNA"
     ],
     "correctAnswer": "a",
-    "explanation": "In prokaryotes, 23S rRNA in the 50S large ribosomal subunit acts as the peptidyl transferase ribozyme (in eukaryotes, it is 28S rRNA)."
+    "explanation": "In bacteria, 23S rRNA of the large subunit acts as the ribozyme for peptide bonds."
   },
   {
     "id": "c12-bot-2-mcq-23",
@@ -291,7 +291,7 @@ export const c12Bot2Mcqs = [
       "D):   Methionine"
     ],
     "correctAnswer": "d",
-    "explanation": "Methionine (AUG) and Tryptophan (UGG) are the only two amino acids specified by single codons."
+    "explanation": "Methionine (AUG) and tryptophan (UGG) are each coded by just one codon."
   },
   {
     "id": "c12-bot-2-mcq-25",
@@ -303,6 +303,6 @@ export const c12Bot2Mcqs = [
       "D):   Hershey and Chase"
     ],
     "correctAnswer": "c",
-    "explanation": "Howard Temin and David Baltimore discovered reverse transcription (Teminism) in retroviruses catalyzed by reverse transcriptase."
+    "explanation": "Temin and Baltimore discovered reverse transcription by reverse transcriptase."
   }
 ];

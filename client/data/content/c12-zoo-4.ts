@@ -15,7 +15,7 @@ export const c12Zoo4Mcqs = [
       "D):   5'-CTGCAG-3'"
     ],
     "correctAnswer": "b",
-    "explanation": "EcoRI recognizes the 6 bp palindrome 5'-GAATTC-3' and cuts between G and A, generating cohesive sticky ends."
+    "explanation": "EcoRI cuts the palindrome 5'-GAATTC-3' between G and A, giving sticky ends."
   },
   {
     "id": "c12-zoo-4-mcq-2",
@@ -27,7 +27,7 @@ export const c12Zoo4Mcqs = [
       "D):   Chloramphenicol"
     ],
     "correctAnswer": "b",
-    "explanation": "The BamHI recognition site is situated inside the tetracycline resistance gene (tetᴿ); inserting foreign DNA here inactivates tetracycline resistance."
+    "explanation": "The BamHI site lies inside the tetracycline resistance gene, so an insert inactivates it."
   },
   {
     "id": "c12-zoo-4-mcq-3",
@@ -39,7 +39,7 @@ export const c12Zoo4Mcqs = [
       "D):   DNA ligase gene"
     ],
     "correctAnswer": "b",
-    "explanation": "Insertion of foreign DNA into the lacZ gene prevents synthesis of functional β-galactosidase, so colonies cannot cleave X-gal and remain white."
+    "explanation": "An insert in lacZ stops β-galactosidase, so X-gal is not broken and colonies stay white."
   },
   {
     "id": "c12-zoo-4-mcq-4",
@@ -51,7 +51,7 @@ export const c12Zoo4Mcqs = [
       "D):   Agrobacterium tumefaciens"
     ],
     "correctAnswer": "b",
-    "explanation": "Taq Polymerase is extracted from Thermus aquaticus, a thermophilic bacterium that thrives in hot springs."
+    "explanation": "Taq polymerase comes from Thermus aquaticus, a bacterium of hot springs."
   },
   {
     "id": "c12-zoo-4-mcq-5",
@@ -63,7 +63,7 @@ export const c12Zoo4Mcqs = [
       "D):   Elution"
     ],
     "correctAnswer": "b",
-    "explanation": "Annealing occurs at 50–60 °C, allowing forward and reverse primers to hybridize with complementary sequences on template DNA."
+    "explanation": "In annealing (50–60 °C), the primers join the matching parts of single-stranded DNA."
   },
   {
     "id": "c12-zoo-4-mcq-6",
@@ -75,7 +75,7 @@ export const c12Zoo4Mcqs = [
       "D):   Sulfuric acid"
     ],
     "correctAnswer": "b",
-    "explanation": "Addition of chilled/ice-cold ethanol reduces the dielectric constant of the solution, causing pure DNA to precipitate out (spooling)."
+    "explanation": "Chilled ethanol makes purified DNA come out as fine threads (spooling)."
   },
   {
     "id": "c12-zoo-4-mcq-7",
@@ -87,7 +87,7 @@ export const c12Zoo4Mcqs = [
       "D):   Lipofection"
     ],
     "correctAnswer": "b",
-    "explanation": "Biolistics (Gene Gun) shoots microscopic gold or tungsten micro-projectiles coated with recombinant DNA into plant cells."
+    "explanation": "In biolistics (gene gun), DNA-coated gold or tungsten particles are shot into cells."
   },
   {
     "id": "c12-zoo-4-mcq-8",
@@ -99,7 +99,7 @@ export const c12Zoo4Mcqs = [
       "D):   Lacks disulfide bonds"
     ],
     "correctAnswer": "b",
-    "explanation": "Proinsulin contains an extra 31-amino-acid C-peptide that is cleaved off during maturation to yield active insulin (A + B chains)."
+    "explanation": "Proinsulin has an extra C-peptide, which is removed to give mature insulin."
   },
   {
     "id": "c12-zoo-4-mcq-9",
@@ -111,7 +111,7 @@ export const c12Zoo4Mcqs = [
       "D):   Extracted from transgenic sheep milk"
     ],
     "correctAnswer": "b",
-    "explanation": "Eli Lilly produced A and B chains separately in transgenic E. coli and linked them chemically in vitro with disulfide bonds."
+    "explanation": "Eli Lilly made chains A and B separately in E. coli and joined them by disulphide bonds."
   },
   {
     "id": "c12-zoo-4-mcq-10",
@@ -123,7 +123,7 @@ export const c12Zoo4Mcqs = [
       "D):   Thalassemia"
     ],
     "correctAnswer": "b",
-    "explanation": "W. French Anderson administered gene therapy to a patient suffering from ADA-deficient Severe Combined Immunodeficiency (SCID)."
+    "explanation": "In 1990, gene therapy was first given to a 4-year-old girl with ADA deficiency."
   },
   {
     "id": "c12-zoo-4-mcq-11",
@@ -135,7 +135,7 @@ export const c12Zoo4Mcqs = [
       "D):   pBR322"
     ],
     "correctAnswer": "b",
-    "explanation": "A disarmed retroviral vector was used to deliver functional human ADA cDNA into cultured patient lymphocytes."
+    "explanation": "A disarmed retrovirus carried functional ADA cDNA into the patient's lymphocytes."
   },
   {
     "id": "c12-zoo-4-mcq-12",
@@ -147,7 +147,7 @@ export const c12Zoo4Mcqs = [
       "D):   Non-dividing"
     ],
     "correctAnswer": "b",
-    "explanation": "Embryonic stem cells in the inner cell mass are pluripotent, capable of differentiating into all cell types of the three germ layers."
+    "explanation": "Inner cell mass cells are pluripotent: they can form all cell types of the body."
   },
   {
     "id": "c12-zoo-4-mcq-13",
@@ -171,7 +171,7 @@ export const c12Zoo4Mcqs = [
       "D):   SCID"
     ],
     "correctAnswer": "b",
-    "explanation": "Human α-1-antitrypsin is a protease inhibitor produced in transgenic animals to treat pulmonary emphysema."
+    "explanation": "α-1-antitrypsin from transgenic animals is used to treat emphysema."
   },
   {
     "id": "c12-zoo-4-mcq-15",
@@ -183,7 +183,7 @@ export const c12Zoo4Mcqs = [
       "D):   Hemoglobin"
     ],
     "correctAnswer": "b",
-    "explanation": "Rosie's milk contained 2.4 grams per liter of human α-lactalbumin, making it nutritionally superior for infants."
+    "explanation": "Rosie's milk had 2.4 g/L of human α-lactalbumin, better for human babies."
   },
   {
     "id": "c12-zoo-4-mcq-16",
@@ -195,7 +195,7 @@ export const c12Zoo4Mcqs = [
       "D):   Pigs"
     ],
     "correctAnswer": "b",
-    "explanation": "Transgenic mice expressing human poliovirus receptors replaced monkeys for batch testing of polio vaccine safety."
+    "explanation": "Transgenic mice are now used instead of monkeys to test polio vaccine safety."
   },
   {
     "id": "c12-zoo-4-mcq-17",
@@ -207,7 +207,7 @@ export const c12Zoo4Mcqs = [
       "D):   Ministry of Health"
     ],
     "correctAnswer": "b",
-    "explanation": "GEAC under MoEFCC regulates and evaluates the environmental and commercial safety of GMOs in India."
+    "explanation": "GEAC decides on the safety of GM research and the release of GMOs in India."
   },
   {
     "id": "c12-zoo-4-mcq-18",
@@ -219,7 +219,7 @@ export const c12Zoo4Mcqs = [
       "D):   Bt Cotton"
     ],
     "correctAnswer": "b",
-    "explanation": "RiceTec obtained a patent on Basmati rice lines, and India challenged it with evidence of traditional cultivation, after which key claims were withdrawn."
+    "explanation": "RiceTec, an American company, got a US patent on Basmati rice in 1997."
   },
   {
     "id": "c12-zoo-4-mcq-19",
@@ -231,7 +231,7 @@ export const c12Zoo4Mcqs = [
       "D):   Biosensing"
     ],
     "correctAnswer": "b",
-    "explanation": "Biopiracy refers to the unauthorized commercial exploitation of indigenous biological resources and traditional knowledge."
+    "explanation": "Biopiracy is using bio-resources without permission or payment to the owners."
   },
   {
     "id": "c12-zoo-4-mcq-20",
@@ -243,7 +243,7 @@ export const c12Zoo4Mcqs = [
       "D):   Ribonuclease"
     ],
     "correctAnswer": "c",
-    "explanation": "Chitinase hydrolyzes the chitin-rich cell wall of fungal hyphae to liberate intracellular contents."
+    "explanation": "Chitinase breaks down the chitin cell wall of fungi to release the DNA."
   },
   {
     "id": "c12-zoo-4-mcq-21",
@@ -255,7 +255,7 @@ export const c12Zoo4Mcqs = [
       "D):   Zwitterionic"
     ],
     "correctAnswer": "b",
-    "explanation": "DNA carries a net negative charge due to its sugar-phosphate backbone, so it migrates toward the positive anode."
+    "explanation": "DNA is negatively charged due to phosphate groups, so it moves to the positive anode."
   },
   {
     "id": "c12-zoo-4-mcq-22",
@@ -267,7 +267,7 @@ export const c12Zoo4Mcqs = [
       "D):   Transgenic sheep"
     ],
     "correctAnswer": "b",
-    "explanation": "The Hepatitis B surface antigen (HBsAg) subunit vaccine is produced by recombinant baker's yeast."
+    "explanation": "Hepatitis B vaccine is made from the HBsAg protein produced in recombinant yeast."
   },
   {
     "id": "c12-zoo-4-mcq-23",
@@ -279,7 +279,7 @@ export const c12Zoo4Mcqs = [
       "D):   Filter out dead cells automatically"
     ],
     "correctAnswer": "b",
-    "explanation": "The curved base and motor-driven impeller ensure uniform mixing and oxygen dispersion throughout the vessel."
+    "explanation": "The curved base and stirrer mix the contents well and spread oxygen evenly."
   },
   {
     "id": "c12-zoo-4-mcq-24",
@@ -291,7 +291,7 @@ export const c12Zoo4Mcqs = [
       "D):   Homo sapiens"
     ],
     "correctAnswer": "a",
-    "explanation": "Cohen and Boyer linked an antibiotic-resistance gene with a native plasmid of Salmonella typhimurium and transferred it into E. coli."
+    "explanation": "Cohen and Boyer joined an antibiotic resistance gene to a Salmonella typhimurium plasmid."
   },
   {
     "id": "c12-zoo-4-mcq-25",
@@ -303,6 +303,6 @@ export const c12Zoo4Mcqs = [
       "D):   10,000 copies"
     ],
     "correctAnswer": "c",
-    "explanation": "Because amplification is exponential (2ⁿ), 30 cycles of PCR generate 2³⁰ ≈ 1.07 × 10⁹ (over 1 billion) copies."
+    "explanation": "Copies double every cycle, so 30 cycles give 2³⁰ ≈ 1.07 × 10⁹ copies."
   }
 ];

@@ -15,7 +15,7 @@ export const c11Chem9Mcqs = [
       "D):   All have identical stability"
     ],
     "correctAnswer": "a",
-    "explanation": "In the staggered conformation, the dihedral angle is 60°, maximizing distance between C-H bonds and minimizing torsional strain."
+    "explanation": "In staggered form the C–H bonds are farthest apart, so torsional strain is least."
   },
   {
     "id": "c11-chem-9-mcq-2",
@@ -27,7 +27,7 @@ export const c11Chem9Mcqs = [
       "D):   0 kJ/mol"
     ],
     "correctAnswer": "b",
-    "explanation": "The energy difference between staggered and eclipsed conformations of ethane is ~12.5 kJ/mol (3.0 kcal/mol)."
+    "explanation": "Staggered and eclipsed ethane differ in energy by about 12.5 kJ/mol."
   },
   {
     "id": "c11-chem-9-mcq-3",
@@ -39,7 +39,7 @@ export const c11Chem9Mcqs = [
       "D):   Hexane"
     ],
     "correctAnswer": "c",
-    "explanation": "Wurtz reaction involves coupling of two alkyl radicals (2R-X → R-R); methane has only one carbon and cannot be synthesized this way."
+    "explanation": "Wurtz joins two alkyl groups (2R–X → R–R), so it can't give one-carbon methane."
   },
   {
     "id": "c11-chem-9-mcq-4",
@@ -51,7 +51,7 @@ export const c11Chem9Mcqs = [
       "D):   Anode"
     ],
     "correctAnswer": "d",
-    "explanation": "Acetate ions lose electrons at the anode to form acetate radicals, which decarboxylate and dimerize into ethane: 2CH₃COO⁻ → C₂H₆ + 2CO₂ + 2e⁻."
+    "explanation": "Acetate ions lose electrons at the anode and give ethane: 2CH₃COO⁻ → C₂H₆ + 2CO₂ + 2e⁻."
   },
   {
     "id": "c11-chem-9-mcq-5",
@@ -63,7 +63,7 @@ export const c11Chem9Mcqs = [
       "D):   But-2-ene"
     ],
     "correctAnswer": "d",
-    "explanation": "In But-2-ene (CH₃-CH=CH-CH₃), both double-bonded carbons hold two distinct groups (−H and −CH₃), allowing cis and trans forms."
+    "explanation": "In but-2-ene each double-bond carbon has two different groups (H and CH₃): cis-trans."
   },
   {
     "id": "c11-chem-9-mcq-6",
@@ -75,7 +75,7 @@ export const c11Chem9Mcqs = [
       "D):   trans-Isomer has weaker intermolecular forces"
     ],
     "correctAnswer": "a",
-    "explanation": "The symmetrical trans geometry allows tighter, more efficient crystal packing, requiring more thermal energy to melt."
+    "explanation": "The symmetrical trans isomer packs better in the crystal, so it melts higher."
   },
   {
     "id": "c11-chem-9-mcq-7",
@@ -87,7 +87,7 @@ export const c11Chem9Mcqs = [
       "D):   Polymer"
     ],
     "correctAnswer": "b",
-    "explanation": "Lindlar's catalyst causes stereoselective syn-addition of hydrogen, producing the cis-alkene."
+    "explanation": "Lindlar's catalyst adds hydrogen on one side (syn addition), giving the cis-alkene."
   },
   {
     "id": "c11-chem-9-mcq-8",
@@ -99,7 +99,7 @@ export const c11Chem9Mcqs = [
       "D):   Kharasch effect"
     ],
     "correctAnswer": "c",
-    "explanation": "Markownikoff's rule dictates that the electrophilic H⁺ attaches to CH₂ to form the more stable secondary carbocation, giving 2-bromopropane."
+    "explanation": "Markownikoff: H⁺ goes to CH₂, giving the more stable 2° carbocation, so 2-bromopropane."
   },
   {
     "id": "c11-chem-9-mcq-9",
@@ -111,7 +111,7 @@ export const c11Chem9Mcqs = [
       "D):   HBr"
     ],
     "correctAnswer": "d",
-    "explanation": "Only for HBr are both propagation steps in the free-radical chain mechanism thermodynamically exothermic."
+    "explanation": "Only with HBr are both free-radical chain steps exothermic, so the effect is seen."
   },
   {
     "id": "c11-chem-9-mcq-10",
@@ -123,7 +123,7 @@ export const c11Chem9Mcqs = [
       "D):   Hex-3-ene"
     ],
     "correctAnswer": "a",
-    "explanation": "Joining two acetone units at the carbonyl carbons: (CH₃)₂C=C(CH₃)₂ (2,3-Dimethylbut-2-ene)."
+    "explanation": "Joining two acetone units at C=O gives (CH₃)₂C=C(CH₃)₂: 2,3-dimethylbut-2-ene."
   },
   {
     "id": "c11-chem-9-mcq-11",
@@ -159,7 +159,7 @@ export const c11Chem9Mcqs = [
       "D):   Acetaldehyde (Ethanal)"
     ],
     "correctAnswer": "d",
-    "explanation": "Hydration gives unstable vinyl alcohol (CH₂=CH-OH) which rapidly tautomerizes into acetaldehyde (CH₃CHO)."
+    "explanation": "Vinyl alcohol (CH₂=CH–OH) forms first and quickly changes to acetaldehyde (CH₃CHO)."
   },
   {
     "id": "c11-chem-9-mcq-14",
@@ -183,7 +183,7 @@ export const c11Chem9Mcqs = [
       "D):   0 kJ/mol"
     ],
     "correctAnswer": "b",
-    "explanation": "Benzene has a resonance energy of 150.6 kJ/mol (36 kcal/mol), accounting for its exceptional chemical stability."
+    "explanation": "Benzene's resonance energy is 150.6 kJ/mol, which makes it very stable."
   },
   {
     "id": "c11-chem-9-mcq-16",
@@ -195,7 +195,7 @@ export const c11Chem9Mcqs = [
       "D):   2n π-electrons"
     ],
     "correctAnswer": "c",
-    "explanation": "Hückel's aromaticity criterion requires (4n + 2) delocalized π-electrons (n = 0, 1, 2, 3...)."
+    "explanation": "Hückel's rule: a planar cyclic aromatic system has (4n + 2) π-electrons."
   },
   {
     "id": "c11-chem-9-mcq-17",
@@ -219,7 +219,7 @@ export const c11Chem9Mcqs = [
       "D):   Oxidize benzene"
     ],
     "correctAnswer": "a",
-    "explanation": "AlCl₃ is a Lewis acid that abstracts chloride from R-Cl to generate the carbocation: R-Cl + AlCl₃ → R⁺ + AlCl₄⁻."
+    "explanation": "AlCl₃, a Lewis acid, makes the electrophile: R–Cl + AlCl₃ → R⁺ + AlCl₄⁻."
   },
   {
     "id": "c11-chem-9-mcq-19",
@@ -231,7 +231,7 @@ export const c11Chem9Mcqs = [
       "D):   −CH₃"
     ],
     "correctAnswer": "c",
-    "explanation": "The −NO₂ group exerts powerful −R and −I electron-withdrawing effects, deactivating the ring and directing substitution to meta."
+    "explanation": "−NO₂ withdraws electrons (−R, −I), so it deactivates the ring and directs to meta."
   },
   {
     "id": "c11-chem-9-mcq-20",
@@ -243,7 +243,7 @@ export const c11Chem9Mcqs = [
       "D):   Inductive effect"
     ],
     "correctAnswer": "b",
-    "explanation": "Chlorine donates its unshared 3p lone pair into the π-system (+R effect), selectively stabilizing the arenium intermediate at ortho/para positions."
+    "explanation": "Cl gives its lone pair to the ring (+R), which favours ortho and para attack."
   },
   {
     "id": "c11-chem-9-mcq-21",
@@ -255,7 +255,7 @@ export const c11Chem9Mcqs = [
       "D):   Benzene hexachloride (BHC/Gammaxene/C₆H₆Cl₆)"
     ],
     "correctAnswer": "d",
-    "explanation": "Under UV light, chlorine undergoes free-radical addition across all three double bonds to produce C₆H₆Cl₆ (Gammaxene/BHC)."
+    "explanation": "In UV light, Cl₂ adds across all three double bonds to give C₆H₆Cl₆ (BHC)."
   },
   {
     "id": "c11-chem-9-mcq-22",
@@ -279,7 +279,7 @@ export const c11Chem9Mcqs = [
       "D):   Tropylium cation"
     ],
     "correctAnswer": "b",
-    "explanation": "Cyclobutadiene is a planar cyclic conjugated ring with 4 π-electrons (4n with n = 1), making it antiaromatic and highly unstable."
+    "explanation": "Cyclobutadiene is planar and cyclic with 4 π-electrons (4n), so it is antiaromatic."
   },
   {
     "id": "c11-chem-9-mcq-24",
@@ -291,7 +291,7 @@ export const c11Chem9Mcqs = [
       "D):   Kharasch rule"
     ],
     "correctAnswer": "c",
-    "explanation": "Saytzeff's rule dictates that the more alkyl-substituted alkene (But-2-ene, having 6 α-hydrogens) is formed preferentially."
+    "explanation": "Saytzeff rule: the more substituted alkene, but-2-ene, is the major product."
   },
   {
     "id": "c11-chem-9-mcq-25",
@@ -303,6 +303,6 @@ export const c11Chem9Mcqs = [
       "D):   They are explosive gases"
     ],
     "correctAnswer": "b",
-    "explanation": "Fused polynuclear aromatics formed by incomplete combustion are metabolically converted to reactive epoxides that covalently bind to DNA, causing cancer."
+    "explanation": "Benzpyrene and similar fused aromatics damage DNA and cause cancer."
   }
 ];

@@ -15,7 +15,7 @@ export const c12Zoo1Mcqs = [
       "D):   10 °C"
     ],
     "correctAnswer": "b",
-    "explanation": "The scrotum maintains an intratesticular temperature 2–2.5 °C lower than core body temperature, which is essential for viable spermatogenesis."
+    "explanation": "The scrotum keeps the testes 2–2.5 °C below body temperature, needed for sperm formation."
   },
   {
     "id": "c12-zoo-1-mcq-2",
@@ -27,7 +27,7 @@ export const c12Zoo1Mcqs = [
       "D):   Primary spermatocytes"
     ],
     "correctAnswer": "b",
-    "explanation": "Leydig cells located in interstitial spaces between seminiferous tubules produce testosterone when stimulated by LH (ICSH)."
+    "explanation": "Leydig cells, between the seminiferous tubules, make testosterone under LH (ICSH)."
   },
   {
     "id": "c12-zoo-1-mcq-3",
@@ -39,7 +39,7 @@ export const c12Zoo1Mcqs = [
       "D):   Vas deferens"
     ],
     "correctAnswer": "b",
-    "explanation": "Sperms undergo physiological maturation and acquire flagellar motility during their transit through the epididymis."
+    "explanation": "Sperms mature and gain the power to swim while passing through the epididymis."
   },
   {
     "id": "c12-zoo-1-mcq-4",
@@ -51,7 +51,7 @@ export const c12Zoo1Mcqs = [
       "D):   Sertoli cells"
     ],
     "correctAnswer": "c",
-    "explanation": "Seminal vesicles secrete alkaline fluid containing high concentrations of fructose to nourish swimming sperms."
+    "explanation": "Seminal vesicles secrete fluid rich in fructose, which gives sperms energy."
   },
   {
     "id": "c12-zoo-1-mcq-5",
@@ -75,7 +75,7 @@ export const c12Zoo1Mcqs = [
       "D):   Perivitelline space"
     ],
     "correctAnswer": "b",
-    "explanation": "The antrum is the fluid-filled cavity filled with liquor folliculi in tertiary and Graafian follicles."
+    "explanation": "The antrum is the fluid-filled cavity of tertiary and Graafian follicles."
   },
   {
     "id": "c12-zoo-1-mcq-7",
@@ -87,7 +87,7 @@ export const c12Zoo1Mcqs = [
       "D):   Insemination"
     ],
     "correctAnswer": "b",
-    "explanation": "Spermiogenesis is the morphological remodeling of round spermatids into specialized flagellated spermatozoa."
+    "explanation": "Spermiogenesis changes round spermatids into tailed, motile spermatozoa."
   },
   {
     "id": "c12-zoo-1-mcq-8",
@@ -99,7 +99,7 @@ export const c12Zoo1Mcqs = [
       "D):   Corona radiata"
     ],
     "correctAnswer": "b",
-    "explanation": "The acrosome is a Golgi-derived vesicle packed with hyaluronidase and proteases that digest egg coats during fertilization."
+    "explanation": "The acrosome is a cap of enzymes that help the sperm digest the egg coverings."
   },
   {
     "id": "c12-zoo-1-mcq-9",
@@ -111,7 +111,7 @@ export const c12Zoo1Mcqs = [
       "D):   Telophase II"
     ],
     "correctAnswer": "b",
-    "explanation": "Primary oocytes enter Meiosis I during fetal embryonic life and remain arrested at Diplotene of Prophase I until puberty."
+    "explanation": "Primary oocytes start meiosis I before birth and stay arrested in prophase I."
   },
   {
     "id": "c12-zoo-1-mcq-10",
@@ -123,7 +123,7 @@ export const c12Zoo1Mcqs = [
       "D):   Prolactin"
     ],
     "correctAnswer": "b",
-    "explanation": "The mid-cycle LH surge induces the rupture of the mature Graafian follicle and release of the secondary oocyte (Ovulation)."
+    "explanation": "The mid-cycle LH surge bursts the Graafian follicle and releases the egg (ovulation)."
   },
   {
     "id": "c12-zoo-1-mcq-11",
@@ -135,7 +135,7 @@ export const c12Zoo1Mcqs = [
       "D):   Zona pellucida"
     ],
     "correctAnswer": "b",
-    "explanation": "The ruptured follicle develops into the Corpus Luteum, which secretes abundant progesterone to sustain the endometrium."
+    "explanation": "The ruptured follicle becomes the corpus luteum, which secretes progesterone."
   },
   {
     "id": "c12-zoo-1-mcq-12",
@@ -147,7 +147,7 @@ export const c12Zoo1Mcqs = [
       "D):   Foetal ejection reflex"
     ],
     "correctAnswer": "b",
-    "explanation": "The cortical reaction releases enzymes that harden the zona pellucida and destroy sperm receptors, blocking polyspermy."
+    "explanation": "The cortical reaction changes the zona pellucida so no more sperms can enter."
   },
   {
     "id": "c12-zoo-1-mcq-13",
@@ -171,7 +171,7 @@ export const c12Zoo1Mcqs = [
       "D):   Mesoderm"
     ],
     "correctAnswer": "b",
-    "explanation": "The outer trophoblast layer adheres to and invades the endometrium, establishing implantation."
+    "explanation": "The outer trophoblast layer sticks to the endometrium, causing implantation."
   },
   {
     "id": "c12-zoo-1-mcq-15",
@@ -183,7 +183,7 @@ export const c12Zoo1Mcqs = [
       "D):   Oxytocin"
     ],
     "correctAnswer": "b",
-    "explanation": "hCG produced by the syncytiotrophoblast of the implanted blastocyst is excreted in maternal urine, confirming pregnancy."
+    "explanation": "hCG made by the implanted embryo appears in the mother's urine, confirming pregnancy."
   },
   {
     "id": "c12-zoo-1-mcq-16",
@@ -195,7 +195,7 @@ export const c12Zoo1Mcqs = [
       "D):   Relaxin"
     ],
     "correctAnswer": "b",
-    "explanation": "The foetal ejection reflex stimulates the maternal posterior pituitary to release Oxytocin, inducing vigorous labor contractions."
+    "explanation": "The foetal ejection reflex releases oxytocin, which causes strong uterine contractions."
   },
   {
     "id": "c12-zoo-1-mcq-17",
@@ -207,7 +207,7 @@ export const c12Zoo1Mcqs = [
       "D):   Histamines"
     ],
     "correctAnswer": "b",
-    "explanation": "Colostrum provides passive immunity via abundant Secretory IgA antibodies that protect the infant's mucosal surfaces."
+    "explanation": "Colostrum has many IgA antibodies, which give the newborn resistance to disease."
   },
   {
     "id": "c12-zoo-1-mcq-18",
@@ -231,7 +231,7 @@ export const c12Zoo1Mcqs = [
       "D):   Progestasert"
     ],
     "correctAnswer": "b",
-    "explanation": "CuT, Cu7, and Multiload 375 release copper ions that suppress sperm motility and fertilizing capacity."
+    "explanation": "CuT and Multiload 375 release copper ions that reduce sperm motility."
   },
   {
     "id": "c12-zoo-1-mcq-20",
@@ -243,7 +243,7 @@ export const c12Zoo1Mcqs = [
       "D):   ICMR New Delhi"
     ],
     "correctAnswer": "b",
-    "explanation": "Saheli (Centchroman) was formulated by scientists at the Central Drug Research Institute (CDRI) in Lucknow."
+    "explanation": "Saheli (Centchroman) was developed by CDRI, Lucknow."
   },
   {
     "id": "c12-zoo-1-mcq-21",
@@ -255,7 +255,7 @@ export const c12Zoo1Mcqs = [
       "D):   Hysterectomy"
     ],
     "correctAnswer": "b",
-    "explanation": "Vasectomy is the permanent male sterilization procedure wherein both vasa deferentia are ligated."
+    "explanation": "In vasectomy, a part of each vas deferens is cut and tied."
   },
   {
     "id": "c12-zoo-1-mcq-22",
@@ -267,7 +267,7 @@ export const c12Zoo1Mcqs = [
       "D):   Any time before labor"
     ],
     "correctAnswer": "a",
-    "explanation": "MTP carries the lowest risk of maternal complications during the first trimester (up to 12 weeks) of pregnancy."
+    "explanation": "MTP is safest in the first trimester, up to 12 weeks of pregnancy."
   },
   {
     "id": "c12-zoo-1-mcq-23",
@@ -279,7 +279,7 @@ export const c12Zoo1Mcqs = [
       "D):   Fetal heart rate"
     ],
     "correctAnswer": "b",
-    "explanation": "Amniocentesis analyzes fetal chromosomes in amniotic fluid to diagnose genetic disorders like Down syndrome."
+    "explanation": "Amniocentesis checks foetal cells in amniotic fluid for disorders like Down syndrome."
   },
   {
     "id": "c12-zoo-1-mcq-24",
@@ -291,7 +291,7 @@ export const c12Zoo1Mcqs = [
       "D):   Vagina"
     ],
     "correctAnswer": "b",
-    "explanation": "ZIFT (Zygote Intra-Fallopian Transfer) transfers a zygote or early embryo (≤ 8 blastomeres) into the fallopian tube."
+    "explanation": "In ZIFT, a zygote or early embryo (up to 8 blastomeres) goes into the fallopian tube."
   },
   {
     "id": "c12-zoo-1-mcq-25",
@@ -303,6 +303,6 @@ export const c12Zoo1Mcqs = [
       "D):   ZIFT"
     ],
     "correctAnswer": "c",
-    "explanation": "Intra-Cytoplasmic Sperm Injection (ICSI) involves direct laboratory microinjection of a sperm into an ovum."
+    "explanation": "In ICSI, one sperm is injected directly into the ovum in the laboratory."
   }
 ];

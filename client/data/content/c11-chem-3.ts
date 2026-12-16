@@ -15,7 +15,7 @@ export const c11Chem3Mcqs = [
       "D):   Density"
     ],
     "correctAnswer": "b",
-    "explanation": "Moseley established that properties of elements are periodic functions of their atomic number (Z), which represents nuclear charge."
+    "explanation": "Modern periodic law: properties are periodic functions of atomic number (Z)."
   },
   {
     "id": "c11-chem-3-mcq-2",
@@ -27,7 +27,7 @@ export const c11Chem3Mcqs = [
       "D):   1/ν = a(Z − b)"
     ],
     "correctAnswer": "b",
-    "explanation": "Moseley's law states that √ν = a(Z − b), yielding a straight line when plotted against atomic number."
+    "explanation": "Moseley's law is √ν = a(Z − b): √ν against Z gives a straight line."
   },
   {
     "id": "c11-chem-3-mcq-3",
@@ -63,7 +63,7 @@ export const c11Chem3Mcqs = [
       "D):   Al³⁺"
     ],
     "correctAnswer": "d",
-    "explanation": "All these ions have 10 electrons. Al³⁺ has the highest nuclear charge (Z = 13), so it pulls the electrons closest and has the smallest radius (54 pm)."
+    "explanation": "All have 10 electrons; Al³⁺ has the most protons (13), so it is the smallest."
   },
   {
     "id": "c11-chem-3-mcq-6",
@@ -75,7 +75,7 @@ export const c11Chem3Mcqs = [
       "D):   Beryllium is a non-metal"
     ],
     "correctAnswer": "b",
-    "explanation": "Beryllium has a stable fully-filled 2s² configuration with high penetration, while Boron loses an easily removed, shielded 2p¹ electron."
+    "explanation": "Be has a stable, fully filled 2s²; B loses a single, easily removed 2p electron."
   },
   {
     "id": "c11-chem-3-mcq-7",
@@ -87,7 +87,7 @@ export const c11Chem3Mcqs = [
       "D):   Iodine"
     ],
     "correctAnswer": "b",
-    "explanation": "Chlorine has the highest negative electron gain enthalpy (−349 kJ/mol) because its larger 3p subshell avoids the high inter-electronic repulsion seen in Fluorine's compact 2p subshell."
+    "explanation": "Cl has the most negative ΔegH (−349 kJ/mol); small F has more electron repulsion."
   },
   {
     "id": "c11-chem-3-mcq-8",
@@ -99,7 +99,7 @@ export const c11Chem3Mcqs = [
       "D):   2.5"
     ],
     "correctAnswer": "b",
-    "explanation": "Linus Pauling arbitrarily assigned Fluorine the maximum value of 4.0 as the most electronegative element."
+    "explanation": "Pauling gave fluorine, the most electronegative element, the value 4.0."
   },
   {
     "id": "c11-chem-3-mcq-9",
@@ -123,7 +123,7 @@ export const c11Chem3Mcqs = [
       "D):   Na and Mg"
     ],
     "correctAnswer": "b",
-    "explanation": "Beryllium (Period 2, Group 2) and Aluminium (Period 3, Group 13) exhibit a strong diagonal relationship due to comparable polarizing powers."
+    "explanation": "Be (Group 2) and Al (Group 13) are diagonal neighbours with similar polarising power."
   },
   {
     "id": "c11-chem-3-mcq-11",
@@ -135,7 +135,7 @@ export const c11Chem3Mcqs = [
       "D):   van der Waals > Covalent > Metallic"
     ],
     "correctAnswer": "b",
-    "explanation": "van der Waals radius involves non-bonded contact (largest), metallic radius involves touching cations, and covalent radius involves orbital overlap (smallest)."
+    "explanation": "van der Waals radius (non-bonded) is largest; covalent (orbital overlap) is smallest."
   },
   {
     "id": "c11-chem-3-mcq-12",
@@ -171,7 +171,7 @@ export const c11Chem3Mcqs = [
       "D):   Aluminium is smaller than Boron"
     ],
     "correctAnswer": "b",
-    "explanation": "Boron belongs to Period 2 (n = 2) and lacks d-orbitals, limiting its covalency to 4; Aluminium (Period 3) has vacant 3d orbitals to expand its octet."
+    "explanation": "Boron (n = 2) has no d-orbitals, so max covalency is 4; Al can use 3d orbitals."
   },
   {
     "id": "c11-chem-3-mcq-15",
@@ -183,7 +183,7 @@ export const c11Chem3Mcqs = [
       "D):   Equal to the first ionization energy"
     ],
     "correctAnswer": "b",
-    "explanation": "Adding an electron to an already negatively charged O⁻ anion encounters severe electrostatic repulsion, making ΔegH₂ strongly endothermic (+780 kJ/mol)."
+    "explanation": "Adding an electron to negative O⁻ meets strong repulsion, so ΔegH₂ is positive."
   },
   {
     "id": "c11-chem-3-mcq-16",
@@ -195,7 +195,7 @@ export const c11Chem3Mcqs = [
       "D):   Period 3, Group 15"
     ],
     "correctAnswer": "b",
-    "explanation": "Principal quantum number n = 4 (Period 4); Group number for p-block = 12 + np electrons = 12 + 3 = 15 (Arsenic, As)."
+    "explanation": "n = 4 gives Period 4; group = 12 + 3 p-electrons = 15 (arsenic)."
   },
   {
     "id": "c11-chem-3-mcq-17",
@@ -207,7 +207,7 @@ export const c11Chem3Mcqs = [
       "D):   High electronegativity"
     ],
     "correctAnswer": "a",
-    "explanation": "Due to the diffused spatial shapes of 4f orbitals, 4f electrons shield the nuclear charge very poorly, resulting in steady size contraction."
+    "explanation": "4f electrons shield the nuclear charge poorly, so size decreases steadily."
   },
   {
     "id": "c11-chem-3-mcq-18",
@@ -219,7 +219,7 @@ export const c11Chem3Mcqs = [
       "D):   Fluorine"
     ],
     "correctAnswer": "b",
-    "explanation": "Helium has the highest ionization enthalpy (2372 kJ/mol) due to its 1s² closed shell and tiny radius."
+    "explanation": "Helium has the highest IE (2372 kJ/mol): closed 1s² shell and very small size."
   },
   {
     "id": "c11-chem-3-mcq-19",
@@ -231,7 +231,7 @@ export const c11Chem3Mcqs = [
       "D):   Same crystal structure"
     ],
     "correctAnswer": "b",
-    "explanation": "Lithium and magnesium have similar ionic potential (polarising power, φ = charge/radius), so their chemical properties are similar."
+    "explanation": "Li and Mg have nearly equal ionic potential (charge/radius), so they behave alike."
   },
   {
     "id": "c11-chem-3-mcq-20",
@@ -243,7 +243,7 @@ export const c11Chem3Mcqs = [
       "D):   Noble gases"
     ],
     "correctAnswer": "b",
-    "explanation": "In heavier p-block elements like Tl, Pb, and Bi, the outer ns² electrons remain inert due to relativistic contraction and poor 4f/5d shielding."
+    "explanation": "In heavy p-block elements (Tl, Pb, Bi), the ns² pair stays inert due to poor shielding."
   },
   {
     "id": "c11-chem-3-mcq-21",
@@ -279,7 +279,7 @@ export const c11Chem3Mcqs = [
       "D):   Decreases then increases"
     ],
     "correctAnswer": "b",
-    "explanation": "Because same-shell electrons shield poorly (S increases by ~0.35 while Z increases by 1), Z(eff) increases by ~0.65 per element."
+    "explanation": "Each step adds 1 proton but same-shell electrons shield poorly, so Z(eff) rises."
   },
   {
     "id": "c11-chem-3-mcq-24",
@@ -291,7 +291,7 @@ export const c11Chem3Mcqs = [
       "D):   [Xe] 4f⁹ 6s¹"
     ],
     "correctAnswer": "b",
-    "explanation": "Gadolinium maintains an extra-stable half-filled 4f⁷ subshell by placing one electron in 5d: [Xe] 4f⁷ 5d¹ 6s²."
+    "explanation": "Gd puts one electron in 5d to keep a stable half-filled 4f⁷: [Xe] 4f⁷ 5d¹ 6s²."
   },
   {
     "id": "c11-chem-3-mcq-25",
