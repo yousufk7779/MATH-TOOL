@@ -2,7 +2,7 @@
  * NEW DESIGN Profile: photo + name, saved only on this phone (no number, no registration, nothing
  * uploaded). The theme switch is only in the side menu.
  */
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import {
   Keyboard,
   ScrollView,
@@ -16,7 +16,12 @@ import { useNavigation } from "@react-navigation/native";
 import { FONT, PINK, accentText } from "@/new-design/theme";
 import { useStore, profileStore, updateProfile } from "@/new-design/prefs";
 import { showToast } from "@/new-design/toast";
-import { pickPhoto, removePhoto } from "@/new-design/photo";
+import {
+  choosePhoto,
+  discardPhoto,
+  removePhoto,
+  savePhoto,
+} from "@/new-design/photo";
 import { Frame } from "@/new-design/Frame";
 import {
   Avatar,
@@ -33,6 +38,25 @@ export default function ProfileScreen() {
   const profile = useStore(profileStore);
   const width = useContentWidth();
   const [askRemove, setAskRemove] = useState(false);
+  // the photo just picked: shown at once, kept only when Save is pressed
+  const [preview, setPreview] = useState<string | null>(null);
+  const previewRef = useRef<string | null>(null);
+  const savedRef = useRef(false);
+  // leaving without Save: the picked photo is deleted again
+  useEffect(
+    () => () => {
+      if (previewRef.current && !savedRef.current)
+        discardPhoto(previewRef.current);
+    },
+    [],
+  );
+  const pick = async () => {
+    const uri = await choosePhoto();
+    if (!uri) return;
+    if (previewRef.current) discardPhoto(previewRef.current);
+    previewRef.current = uri;
+    setPreview(uri);
+  };
 
   return (
     <Frame themed label="My Profile">
@@ -43,18 +67,25 @@ export default function ProfileScreen() {
       >
         <View style={{ width, alignItems: "center" }}>
           <Pressy
-            onPress={() => pickPhoto()}
+            onPress={pick}
             scaleTo={0.95}
             accessibilityLabel="Choose a photo"
           >
-            <Avatar size={112} />
+            <Avatar size={112} uri={preview} />
             <View style={[styles.cam, { borderColor: p.bg }]}>
               <Feather name="camera" size={15} color="#FFFFFF" />
             </View>
           </Pressy>
-          {profile.photo ? (
+          {preview || profile.photo ? (
             <Pressy
-              onPress={() => setAskRemove(true)}
+              onPress={() => {
+                // a photo picked but not saved yet: just drop it
+                if (preview) {
+                  discardPhoto(preview);
+                  previewRef.current = null;
+                  setPreview(null);
+                } else setAskRemove(true);
+              }}
               hitSlop={8}
               style={styles.remove}
             >
@@ -76,7 +107,12 @@ export default function ProfileScreen() {
               YOUR NAME
             </T>
             {/* keyed by the saved name, so a name read a moment late still shows */}
-            <NameField key={profile.name} saved={profile.name} />
+            <NameField
+              key={profile.name}
+              saved={profile.name}
+              preview={preview}
+              onSaved={() => (savedRef.current = true)}
+            />
             <T size={12} color={p.text3} style={{ marginTop: 8 }}>
               Stays only on this phone; nothing is uploaded.
             </T>
@@ -114,7 +150,16 @@ export default function ProfileScreen() {
   );
 }
 
-function NameField({ saved }: { saved: string }) {
+function NameField({
+  saved,
+  preview,
+  onSaved,
+}: {
+  saved: string;
+  /** a picked photo waiting for Save */
+  preview: string | null;
+  onSaved: () => void;
+}) {
   const p = usePalette();
   const navigation = useNavigation<any>();
   const [name, setName] = useState(saved);
@@ -128,6 +173,10 @@ function NameField({ saved }: { saved: string }) {
       return;
     }
     await updateProfile({ name: n });
+    if (preview) {
+      await savePhoto(preview);
+      onSaved();
+    }
     showToast("Profile saved successfully");
     navigation.reset({ index: 0, routes: [{ name: "ClassSelector" }] });
   };

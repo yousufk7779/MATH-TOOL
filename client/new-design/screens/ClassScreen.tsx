@@ -16,7 +16,8 @@ import { C7_URDU_TOPIC } from "@/data/c7Urdu";
 import { SUBJECT_COLOURS as S } from "@/new-design/theme";
 import { lastChapterStore, lastClassStore, useStore } from "@/new-design/prefs";
 import { chapterInfo, classOf } from "@/new-design/nav";
-import { TileGrid, TileItem } from "@/new-design/Tile";
+import { TileGrid, TileItem, gridLayout } from "@/new-design/Tile";
+import { useIsLandscape } from "@/hooks/useIsLandscape";
 import { TileScreen, useContentWidth } from "@/new-design/screens/TileScreen";
 
 type Go = (route: string, params?: any) => void;
@@ -193,6 +194,7 @@ export default function NewClassScreen() {
   const route = useRoute<any>();
   const cls = classOf(route) || "Class 10";
   const width = useContentWidth();
+  const land = useIsLandscape();
   const [saved, setSaved] = useState(0);
   const last = useStore(lastChapterStore)[cls];
 
@@ -220,6 +222,7 @@ export default function NewClassScreen() {
       iconName: "star",
       colors: S.important,
       badge: saved > 0 ? saved : undefined,
+      badgeSlot: true,
       onPress: () => go("Bookmarks", { className: cls }),
     },
   ];
@@ -244,15 +247,22 @@ export default function NewClassScreen() {
       }
     : null;
 
+  // the subject tiles and Continue Reading: one height, known before drawing
+  const tileH = Math.max(
+    gridLayout(items, width, land).height,
+    continueTile ? gridLayout([continueTile], width, land).height : 0,
+  );
+
   return (
     <TileScreen label={cls}>
       <View style={{ width, gap: 10 }}>
-        <TileGrid items={items} width={width} />
+        <TileGrid items={items} width={width} minHeight={tileH} />
         {/* the last tile, across the full row so its name keeps to 2 lines */}
         {continueTile ? (
           <TileGrid
             items={[continueTile]}
             width={width}
+            minHeight={tileH}
             indexOffset={items.length}
           />
         ) : null}

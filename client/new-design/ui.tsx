@@ -170,9 +170,17 @@ export function Popup({
 }
 
 /** Profile photo: a very thin solid JiGUU-pink ring, the student's photo or a simple head outline */
-export function Avatar({ size = 36 }: { size?: number }) {
+export function Avatar({
+  size = 36,
+  uri,
+}: {
+  size?: number;
+  /** a photo to show in place of the saved one (My Profile: the picked photo before Save) */
+  uri?: string | null;
+}) {
   const p = usePalette();
-  const { photo } = useStore(profileStore);
+  const saved = useStore(profileStore).photo;
+  const photo = uri || saved;
   return (
     <View
       style={{
@@ -189,6 +197,7 @@ export function Avatar({ size = 36 }: { size?: number }) {
     >
       {photo ? (
         <Image
+          key={photo}
           source={{ uri: photo }}
           style={{ width: "100%", height: "100%" }}
         />

@@ -13,7 +13,13 @@ import { useUrduFonts } from "@/utils/urduFont";
 import { Panel } from "@/new-design/Panel";
 import { useIsLandscape } from "@/hooks/useIsLandscape";
 import { PART_COLOURS as C } from "@/new-design/theme";
-import { TileGrid, TileItem, cellOf, labelSizeFor } from "@/new-design/Tile";
+import {
+  TileGrid,
+  TileItem,
+  cellOf,
+  gridLayout,
+  labelSizeFor,
+} from "@/new-design/Tile";
 import { usePalette } from "@/new-design/ui";
 import { TileScreen, useContentWidth } from "@/new-design/screens/TileScreen";
 
@@ -234,6 +240,19 @@ export default function PanelsScreen() {
         cellOf(inner, land, true),
         13,
       );
+  // one tile height for every panel, known before drawing (Urdu tiles are measured)
+  const tileH = urdu
+    ? 70
+    : Math.max(
+        72,
+        ...cfg.parts.map(
+          (part) =>
+            gridLayout(tilesOf(part.topic), inner, land, {
+              labelSize: size,
+              minHeight: 72,
+            }).height,
+        ),
+      );
   // tile fade-in keeps counting across panels
   const offsets: number[] = [];
   cfg.parts.reduce((n, part, i) => {
@@ -261,7 +280,7 @@ export default function PanelsScreen() {
                 <TileGrid
                   width={inner}
                   urdu={urdu}
-                  minHeight={urdu ? 70 : 72}
+                  minHeight={tileH}
                   labelSize={size}
                   indexOffset={offsets[i]}
                   items={items}

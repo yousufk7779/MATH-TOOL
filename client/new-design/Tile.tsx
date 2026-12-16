@@ -16,7 +16,6 @@ import {
 } from "react-native";
 import { LinearGradient } from "expo-linear-gradient";
 import Feather from "@expo/vector-icons/Feather";
-import Animated, { FadeInDown } from "react-native-reanimated";
 
 import { useIsLandscape } from "@/hooks/useIsLandscape";
 import { URDU_FONT_BOLD, toUrduDigits, urduTextBox } from "@/utils/urduFont";
@@ -35,6 +34,8 @@ export interface TileItem {
   number?: number;
   /** a small white badge on the right (e.g. a count) */
   badge?: string | number;
+  /** keep room for a badge that may appear later, so the name never reflows */
+  badgeSlot?: boolean;
   onPress: () => void;
   testID?: string;
   /** at most this many lines for the name (default 3) */
@@ -78,7 +79,7 @@ export function useTileGroup(): Group {
  * A very narrow phone (a large "display size": about 280–320 dp wide) gives tiles under this width.
  * Then chapter tiles go one per row and subject tiles put the icon above the name, so no name is cut.
  */
-const NARROW = 150;
+const NARROW = 135;
 const narrowFor = (width: number) => (width - GAP) / 2 < NARROW;
 
 /** columns of a grid (numbered = chapter tiles) */
@@ -160,7 +161,31 @@ export function fitFont(
 /** width left for the label in a tile */
 const leadOf = (it: TileItem) =>
   it.icon || it.iconName ? 34 + 10 : it.number !== undefined ? 24 + 8 : 0;
-const badgeOf = (it: TileItem) => (it.badge !== undefined ? 34 : 0);
+const badgeOf = (it: TileItem) =>
+  it.badge !== undefined || it.badgeSlot ? 34 : 0;
+
+/**
+ * The one height for these tiles, worked out before they are drawn (no jump after layout): the normal
+ * height, or TALL when a name needs 3 lines (or 2 lines under the icon of a narrow-phone tile).
+ * Screens with several grids pass all their tiles, so every tile on the screen gets the same height.
+ */
+export function tileHeightFor(
+  items: TileItem[],
+  cell: number,
+  size: number,
+  normal: number,
+  stacked = false,
+): number {
+  const lh = Math.round(size * 1.3);
+  let need = normal;
+  for (const it of items) {
+    const lw = stacked ? cell - 16 : cell - 24 - leadOf(it) - badgeOf(it);
+    const lines = Math.min(it.lines ?? MAX_LINES, linesAt(it.label, lw, size));
+    const n = stacked ? 28 + 4 + lines * lh + 16 : lines * lh + PAD_V * 2;
+    if (n > need) need = n;
+  }
+  return need > normal ? TALL : normal;
+}
 
 export const GridTile = memo(function GridTile({
   item,
@@ -197,10 +222,7 @@ export const GridTile = memo(function GridTile({
     onTextHeight?.(item.key, e.nativeEvent.layout.height);
 
   return (
-    <Animated.View
-      entering={FadeInDown.delay(Math.min(index, 12) * 35).duration(360)}
-      style={{ width }}
-    >
+    <View style={{ width }}>
       <Pressy
         testID={item.testID}
         onPress={item.onPress}
@@ -305,11 +327,44 @@ export const GridTile = memo(function GridTile({
           </View>
         ) : null}
       </Pressy>
-    </Animated.View>
+    </View>
   );
 });
 
 /** Tiles in rows: 2 per row in portrait (odd last tile full width), 3 per row in landscape */
+/** How a grid of these tiles will be laid out (the same sums TileGrid uses) */
+export function gridLayout(
+  items: TileItem[],
+  width: number,
+  land: boolean,
+  opts: {
+    labelSize?: number;
+    minHeight?: number;
+    urdu?: boolean;
+    centerLabel?: boolean;
+  } = {},
+) {
+  const { urdu = false, centerLabel = false } = opts;
+  const numbered = items.some((it) => it.number !== undefined);
+  const cols = colsOf(land, width, numbered);
+  const cell = cellOf(width, land, numbered);
+  // narrow phone: subject tiles put the icon above the name
+  const stacked =
+    !land &&
+    !urdu &&
+    !centerLabel &&
+    !numbered &&
+    cell < NARROW &&
+    items.some((it) => it.icon || it.iconName);
+  const base = opts.labelSize ?? (urdu ? 15 : 14.5);
+  const size = urdu ? base : labelSizeFor(items, cell, base, stacked);
+  const normal = opts.minHeight ?? (land ? 64 : 76);
+  const height = urdu
+    ? normal
+    : tileHeightFor(items, cell, size, normal, stacked);
+  return { cols, cell, stacked, size, normal, height };
+}
+
 export function TileGrid({
   items,
   width,
@@ -332,35 +387,25 @@ export function TileGrid({
   const group = useContext(TileGroup);
   const heights = group.h;
 
-  const numbered = items.some((it) => it.number !== undefined);
-  const cols = colsOf(land, width, numbered);
-  const cell = cellOf(width, land, numbered);
-  // narrow phone: subject tiles put the icon above the name
-  const stacked =
-    !land &&
-    !urdu &&
-    !centerLabel &&
-    !numbered &&
-    cell < NARROW &&
-    items.some((it) => it.icon || it.iconName);
+  const { cols, cell, stacked, size, normal, height } = gridLayout(
+    items,
+    width,
+    land,
+    { labelSize, minHeight, urdu, centerLabel },
+  );
   const rows: TileItem[][] = [];
   for (let i = 0; i < items.length; i += cols)
     rows.push(items.slice(i, i + cols));
 
-  // one label size for the whole screen: the size the longest name needs (tiles are 24 px padded)
-  const base = labelSize ?? (urdu ? 15 : 14.5);
-  const size = urdu ? base : labelSizeFor(items, cell, base, stacked);
-
-  // one height for the whole screen: the normal height, or TALL when a name needs 3 lines
-  const normal = minHeight ?? (land ? 64 : 76);
+  // one height for the whole screen, known before drawing (Urdu: measured, hidden until then)
   const tallest = Math.max(0, ...Object.values(heights));
-  const need = Math.ceil(tallest) + (stacked ? 28 + 4 + 16 : PAD_V * 2);
-  const h = urdu ? Math.max(normal, need) : need > normal ? TALL : normal;
+  const h = urdu ? Math.max(normal, Math.ceil(tallest) + PAD_V * 2) : height;
+  const urduWaiting = urdu && items.some((it) => heights[it.key] === undefined);
 
   const onTextHeight = group.report;
 
   return (
-    <View style={{ gap: GAP, width }}>
+    <View style={{ gap: GAP, width, opacity: urduWaiting ? 0 : 1 }}>
       {rows.map((row, r) => {
         // portrait: an odd last tile spans the row; landscape: a short last row stays centred
         const full = !land && row.length === 1;

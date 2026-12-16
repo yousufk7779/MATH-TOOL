@@ -55,13 +55,8 @@ export default function MistakeBookScreen() {
         contentContainerStyle={[styles.content, nd && styles.ndCentre]}
         showsVerticalScrollIndicator={false}
       >
-        {nd ? (
-          total > 0 && (
-            <ThemedText style={styles.sub}>
-              {`${total} ${total === 1 ? "question" : "questions"} to revise`}
-            </ThemedText>
-          )
-        ) : (
+        {/* new design: no title or total line, only the subject panels */}
+        {nd ? null : (
           <View style={styles.header}>
             <ThemedText style={styles.title}>📕 My Mistake Book</ThemedText>
             <ThemedText style={styles.sub}>

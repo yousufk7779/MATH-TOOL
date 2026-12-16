@@ -2329,6 +2329,14 @@ const MathWebView = memo(
 
     // Listen button: mark the card that is being read (no re-render of the page)
     const sectionKey = `${activeSection}/${activeSubSection}`;
+    // NEW DESIGN trial: a new tab is shown only once its page has its height (no jump, no flash)
+    const [shownKey, setShownKey] = useState("");
+    const waiting = nd && shownKey !== sectionKey;
+    useEffect(() => {
+      if (!waiting) return;
+      const t = setTimeout(() => setShownKey(sectionKey), 1500);
+      return () => clearTimeout(t);
+    }, [waiting, sectionKey]);
     useEffect(() => {
       if (!listen) return;
       let last = "";
@@ -2638,6 +2646,7 @@ const MathWebView = memo(
       </head>
       <body${isUrduPage ? ' dir="rtl" lang="ur"' : ""}>
         ${htmlContent}
+        ${ndLight ? `<script>${LIGHT_PAGE_JS}</script>` : ""}
       </body>
     </html>
   `;
@@ -2779,6 +2788,7 @@ const MathWebView = memo(
           height: Math.max(height + 10, 100),
           width: "100%",
           paddingBottom: 10,
+          opacity: waiting ? 0 : 1,
         }}
       >
         <WebView
@@ -2814,6 +2824,7 @@ const MathWebView = memo(
                     setZoom(wantZoomRef.current);
                   } else if (typeof m.fsH === "number") {
                     if (m.fsH > 0) setHeight(m.fsH);
+                    setShownKey(sectionKey);
                     if (typeof m.fsY === "number" && onKeepY) {
                       const y = topRef.current + m.fsY;
                       setTimeout(() => onKeepY(y), 80);
@@ -2824,7 +2835,10 @@ const MathWebView = memo(
                 if (onScrollTop) onScrollTop();
               } else {
                 const numericHeight = Number(event.nativeEvent.data);
-                if (!isNaN(numericHeight)) setHeight(numericHeight);
+                if (!isNaN(numericHeight)) {
+                  setHeight(numericHeight);
+                  setShownKey(sectionKey);
+                }
               }
             }
           }}

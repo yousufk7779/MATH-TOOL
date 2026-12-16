@@ -7,7 +7,6 @@ import { StyleSheet, View, useWindowDimensions } from "react-native";
 import { LinearGradient } from "expo-linear-gradient";
 import Feather from "@expo/vector-icons/Feather";
 import { useFocusEffect } from "@react-navigation/native";
-import Animated, { FadeInDown } from "react-native-reanimated";
 
 import {
   DAILY_CLASSES,
@@ -60,7 +59,7 @@ export function DailyTile({ onStart }: { onStart: (cls: string) => void }) {
 
   return (
     <>
-      <Animated.View entering={FadeInDown.duration(360)}>
+      <View>
         <Pressy
           onPress={open}
           scaleTo={0.97}
@@ -140,7 +139,7 @@ export function DailyTile({ onStart }: { onStart: (cls: string) => void }) {
             </View>
           )}
         </Pressy>
-      </Animated.View>
+      </View>
 
       <Popup
         visible={picker}

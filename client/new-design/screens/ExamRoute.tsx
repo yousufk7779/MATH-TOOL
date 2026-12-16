@@ -7,22 +7,20 @@
  *      chapter: 10 min · 20 min      whole subject: 30 min · 1 hour   (1 question = 1 minute)
  * Each step is its own screen on the "Exam" route, so Back goes one step back.
  */
-import React, { useEffect, useState } from "react";
-import { ActivityIndicator, StyleSheet, View } from "react-native";
+import React, { useMemo, useState } from "react";
+import { StyleSheet, View } from "react-native";
+import { LinearGradient } from "expo-linear-gradient";
+import Feather from "@expo/vector-icons/Feather";
 import { useNavigation, useRoute } from "@react-navigation/native";
 
 import ExamScreen from "@/screens/ExamScreen";
-import { getChapterGradient } from "@/data/chapters";
-import { examChapters, examSupply } from "@/utils/exam-engine";
+import { CHAPTER_PALETTE } from "@/data/chapterColours";
+import { examChapters } from "@/utils/exam-engine";
 import { SUBJECT_THEME, quizSubjectsFor } from "@/utils/quizSubjects";
 import { useUrduFonts } from "@/utils/urduFont";
-import {
-  PINK,
-  SUBJECT_BY_NAME,
-  accentText,
-  withAlpha,
-} from "@/new-design/theme";
-import { TileGrid, TileItem } from "@/new-design/Tile";
+import { SUBJECT_BY_NAME, SUBJECT_COLOURS } from "@/new-design/theme";
+import { TileGrid, TileItem, gridLayout } from "@/new-design/Tile";
+import { useIsLandscape } from "@/hooks/useIsLandscape";
 import { PinkButton, Pressy, T, usePalette } from "@/new-design/ui";
 import { TileScreen, useContentWidth } from "@/new-design/screens/TileScreen";
 import { Frame } from "@/new-design/Frame";
@@ -31,6 +29,13 @@ import { Frame } from "@/new-design/Frame";
 const CHAPTER_SIZES = [10, 20];
 const WHOLE_SIZES = [30, 60];
 const timeText = (n: number) => (n === 60 ? "1 hour" : `${n} min`);
+/** each time box its own gradient (no two alike) */
+const TIME_COLOURS: Record<number, string[]> = {
+  10: SUBJECT_COLOURS.quiz,
+  20: SUBJECT_COLOURS.english,
+  30: SUBJECT_COLOURS.social,
+  60: SUBJECT_COLOURS.maths,
+};
 
 export default function ExamRoute() {
   const route = useRoute<any>();
@@ -70,33 +75,23 @@ function SubjectStep() {
 function ChapterStep() {
   const navigation = useNavigation<any>();
   const route = useRoute<any>();
-  const pal = usePalette();
   const width = useContentWidth();
+  const land = useIsLandscape();
   const cls: string = route.params?.className || "Class 10";
   const subject: string = route.params.subject;
   const urdu = subject === "Urdu";
   useUrduFonts(urdu);
-  const [offered, setOffered] = useState<
-    { id: string; name: string; n: number }[] | null
-  >(null);
-
-  useEffect(() => {
-    let alive = true;
-    const chapters = examChapters(cls, subject);
-    Promise.all(
-      chapters.map(async (c, i) => ({
+  // the chapters at once (every chapter has its MCQs now): no waiting, no spinner; the exam screen
+  // itself still says so if a chapter's questions cannot be loaded
+  const offered = useMemo(
+    () =>
+      examChapters(cls, subject).map((c, i) => ({
         id: c.id,
         name: c.name,
         n: i + 1,
-        has: (await examSupply([c])) > 0,
       })),
-    ).then((list) => {
-      if (alive) setOffered(list.filter((c) => c.has));
-    });
-    return () => {
-      alive = false;
-    };
-  }, [cls, subject]);
+    [cls, subject],
+  );
 
   const go = (chapterId: string, chapterLabel: string) =>
     navigation.push("Exam", {
@@ -113,31 +108,36 @@ function ChapterStep() {
     outline: true,
     onPress: () => go("all", "Whole subject"),
   };
-  const chapters: TileItem[] = (offered || []).map((c) => ({
+  // one colour per tile by its place in the list: a subject's parts (History 1, Geography 1 …) would
+  // otherwise repeat their chapter colours on this one screen
+  const chapters: TileItem[] = offered.map((c, i) => ({
     key: c.id,
     label: c.name,
     number: c.n,
-    colors: getChapterGradient(c.id),
+    colors: CHAPTER_PALETTE[i % CHAPTER_PALETTE.length],
     onPress: () => go(c.id, `Chapter ${c.n}`),
   }));
 
+  // the Whole subject tile and the chapter tiles: one height, known before drawing
+  const tileH = Math.max(
+    gridLayout([whole], width, land, { minHeight: 72 }).height,
+    gridLayout(chapters, width, land, { labelSize: 13, minHeight: 72, urdu })
+      .height,
+  );
+
   return (
     <TileScreen label={`${cls} Exam Mode · ${subject}`}>
-      {!offered ? (
-        <ActivityIndicator size="large" color={accentText(pal)} />
-      ) : (
-        <View style={{ width, gap: 10 }}>
-          <TileGrid items={[whole]} width={width} minHeight={72} />
-          <TileGrid
-            items={chapters}
-            width={width}
-            minHeight={72}
-            labelSize={13}
-            indexOffset={1}
-            urdu={urdu}
-          />
-        </View>
-      )}
+      <View style={{ width, gap: 10 }}>
+        <TileGrid items={[whole]} width={width} minHeight={tileH} />
+        <TileGrid
+          items={chapters}
+          width={width}
+          minHeight={tileH}
+          labelSize={13}
+          indexOffset={1}
+          urdu={urdu}
+        />
+      </View>
     </TileScreen>
   );
 }
@@ -172,21 +172,33 @@ function TimeStep() {
                   accessibilityLabel={timeText(n)}
                   style={[
                     styles.box,
-                    {
-                      borderColor: on ? PINK : pal.line,
-                      backgroundColor: on
-                        ? withAlpha(PINK, pal.mode === "dark" ? 0.16 : 0.1)
-                        : pal.surface,
-                    },
+                    // the chosen one: a ring in the text colour and a tick
+                    { borderColor: on ? pal.text : "transparent" },
                   ]}
                 >
-                  <T
-                    weight="bold"
-                    size={20}
-                    color={on ? accentText(pal) : pal.text}
+                  <LinearGradient
+                    colors={TIME_COLOURS[n] as any}
+                    start={{ x: 0, y: 0 }}
+                    end={{ x: 1, y: 1 }}
+                    style={styles.boxFill}
                   >
-                    {timeText(n)}
-                  </T>
+                    {on ? (
+                      <Feather
+                        name="check-circle"
+                        size={16}
+                        color="#FFFFFF"
+                        style={styles.tick}
+                      />
+                    ) : null}
+                    <T
+                      weight="bold"
+                      size={20}
+                      color="#FFFFFF"
+                      maxFontSizeMultiplier={1}
+                    >
+                      {timeText(n)}
+                    </T>
+                  </LinearGradient>
                 </Pressy>
               );
             })}
@@ -227,10 +239,16 @@ const styles = StyleSheet.create({
     width: 124,
     height: 60,
     borderRadius: 18,
-    borderWidth: 1.5,
+    borderWidth: 2.5,
+    padding: 2,
+  },
+  boxFill: {
+    flex: 1,
+    borderRadius: 14,
     alignItems: "center",
     justifyContent: "center",
   },
+  tick: { position: "absolute", top: 4, right: 6 },
   start: { alignSelf: "stretch", marginTop: 26 },
   note: { textAlign: "center", lineHeight: 18, marginTop: 14 },
 });

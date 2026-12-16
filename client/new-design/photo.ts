@@ -17,8 +17,9 @@ function removeFile(uri?: string) {
   }
 }
 
-/** Opens the gallery; returns true when a new photo was saved */
-export async function pickPhoto(): Promise<boolean> {
+/** Opens the system photo picker (square crop) and copies the photo into the app's own folder.
+ * Returns its address, or null when nothing was picked. Not saved to the profile yet. */
+export async function choosePhoto(): Promise<string | null> {
   try {
     const res = await ImagePicker.launchImageLibraryAsync({
       mediaTypes: ["images"],
@@ -26,16 +27,31 @@ export async function pickPhoto(): Promise<boolean> {
       aspect: [1, 1],
       quality: 0.6,
     });
-    if (res.canceled || !res.assets?.[0]?.uri) return false;
+    if (res.canceled || !res.assets?.[0]?.uri) return null;
     const dest = new File(Paths.document, `jiguu-profile-${Date.now()}.jpg`);
     new File(res.assets[0].uri).copy(dest);
-    const old = (await profileStore.load()).photo;
-    await updateProfile({ photo: dest.uri });
-    removeFile(old);
-    return true;
+    return dest.uri;
   } catch {
-    return false;
+    return null;
   }
+}
+
+/** Makes a chosen photo the profile photo (the old one is deleted) */
+export async function savePhoto(uri: string) {
+  const old = (await profileStore.load()).photo;
+  await updateProfile({ photo: uri });
+  if (old && old !== uri) removeFile(old);
+}
+
+/** Deletes a chosen photo that was not saved */
+export const discardPhoto = (uri: string) => removeFile(uri);
+
+/** Side menu: pick and save at once; returns true when a new photo was saved */
+export async function pickPhoto(): Promise<boolean> {
+  const uri = await choosePhoto();
+  if (!uri) return false;
+  await savePhoto(uri);
+  return true;
 }
 
 export async function removePhoto() {

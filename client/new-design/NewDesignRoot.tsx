@@ -42,8 +42,14 @@ import { Frame } from "@/new-design/Frame";
 import { NewFrameContext } from "@/new-design/frameContext";
 import { navRef } from "@/new-design/nav";
 import { SideMenuProvider } from "@/new-design/SideMenu";
-import { READING_BG } from "@/new-design/theme";
 import { usePalette } from "@/new-design/ui";
+import {
+  lastChapterStore,
+  lastClassStore,
+  profileStore,
+  themeStore,
+  useStoreLoaded,
+} from "@/new-design/prefs";
 // swaps the reused screens' purple subject colours while the new design is on
 import "@/new-design/subjectColours";
 import { ToastHost } from "@/new-design/toast";
@@ -94,12 +100,21 @@ const CLASS_ROUTES = [
   "Class12",
 ];
 
+// the saved settings the first screens show (name, last chapter …) are read at start, so nothing
+// pops in or shifts a moment after a screen opens
+profileStore.load();
+lastChapterStore.load();
+lastClassStore.load();
+
 export default function NewDesignRoot() {
   const p = usePalette();
+  // wait (a few ms) for the saved theme, so a dark choice never shows light first
+  const savedTheme = useStoreLoaded(themeStore);
   const navTheme = {
     ...DefaultTheme,
     colors: { ...DefaultTheme.colors, background: p.bg, card: p.bg },
   };
+  if (savedTheme === undefined) return null;
   return (
     <NewFrameContext.Provider value={Frame}>
       <NavigationContainer ref={navRef} theme={navTheme}>
@@ -108,7 +123,8 @@ export default function NewDesignRoot() {
             screenOptions={{
               headerShown: false,
               animation: "none",
-              contentStyle: { backgroundColor: READING_BG },
+              // the theme's own background behind every screen, so no dark flash between screens
+              contentStyle: { backgroundColor: p.bg },
             }}
           >
             <Stack.Screen name="ClassSelector" component={NewHomeScreen} />

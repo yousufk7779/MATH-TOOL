@@ -32,8 +32,8 @@ export function NdLogo({
   room?: number;
 }) {
   const full = height ?? (land ? 42 : 58);
-  // the subtitle needs about 185 px at its normal 12.5 px size
-  const fit = room ? Math.min(1, (room - 6) / 185) : 1;
+  // the subtitle needs about 185 px at its normal 12.5 px size (200 leaves a margin)
+  const fit = room ? Math.min(1, (room - 6) / 200) : 1;
   const h = room ? Math.min(full, Math.round(room / RATIO)) : full;
   const sub = Math.max(9, Math.round(12.5 * fit * 2) / 2);
   const w = Math.round(h * RATIO);

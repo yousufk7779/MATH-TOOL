@@ -16,11 +16,15 @@
 /** goes in the page <head>: the first paint is already light (before the script runs) */
 export const LIGHT_PAGE_CSS = `<style id="nd-light-css">
   html, body { background: transparent !important; color: #1B2333 !important; }
+  /* nothing is shown until the page has been made light (no dark flash); a timer shows it anyway */
+  html:not(.nd-ready) body { visibility: hidden !important; }
   .tts-btn, .tts-star { background: rgba(14,26,43,0.07) !important; }
   * { text-shadow: none !important; }
-</style>`;
+</style>
+<script>setTimeout(function () { document.documentElement.classList.add("nd-ready"); }, 1500);</script>`;
 
-/** runs after the page has loaded (appended to the page's own injected script) */
+/** runs at the end of the page body, before the page is first shown (and again from the injected
+ * script, where it does nothing the second time) */
 export const LIGHT_PAGE_JS = String.raw`
 (function () {
   if (window.__ndLight) return;
@@ -236,6 +240,7 @@ export const LIGHT_PAGE_JS = String.raw`
     run(el);
   }
   try { run(document.body); } catch (e) {}
+  document.documentElement.classList.add("nd-ready");
   setTimeout(function () { try { run(document.body); } catch (e) {} }, 400);
   // an answer marked right or wrong (class change) or new parts added: recolour those
   var busy = false;

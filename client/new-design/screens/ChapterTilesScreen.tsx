@@ -17,7 +17,13 @@ import { isUrduSubject, useUrduFonts } from "@/utils/urduFont";
 import { Panel } from "@/new-design/Panel";
 import { PART_COLOURS } from "@/new-design/theme";
 import { useIsLandscape } from "@/hooks/useIsLandscape";
-import { TileGrid, TileItem, cellOf, labelSizeFor } from "@/new-design/Tile";
+import {
+  TileGrid,
+  TileItem,
+  cellOf,
+  gridLayout,
+  labelSizeFor,
+} from "@/new-design/Tile";
 import { T, usePalette } from "@/new-design/ui";
 import { TileScreen, useContentWidth } from "@/new-design/screens/TileScreen";
 
@@ -110,13 +116,23 @@ export default function ChapterTilesScreen() {
       cellOf(inner, land, true),
       13,
     );
+    // one tile height for both parts, known before drawing
+    const tileH = Math.max(
+      ...groups.map(
+        ([, list]) =>
+          gridLayout(list.map(tile), inner, land, {
+            labelSize: size,
+            minHeight: 72,
+          }).height,
+      ),
+    );
     body = (
       <View style={{ width, gap: 12 }}>
         {groups.map(([t, list, colors], g) => (
           <Panel key={t} title={t} colors={colors} palette={p}>
             <TileGrid
               width={inner}
-              minHeight={72}
+              minHeight={tileH}
               labelSize={size}
               items={list.map(tile)}
               indexOffset={g * 8}
