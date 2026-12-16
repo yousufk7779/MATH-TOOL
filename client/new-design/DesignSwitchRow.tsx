@@ -1,6 +1,6 @@
 /**
- * NEW DESIGN trial: the "Try new design" row shown on the About page (dark, like that page).
- * In the new design the same row switches back to the old capsule design.
+ * NEW DESIGN trial: the "Try new design" row shown on the OLD design's About page (dark, like that page).
+ * In the new design there is no row (owner, 2026-12-16: no "Back to old design").
  */
 import React from "react";
 import { StyleSheet, View } from "react-native";
@@ -12,10 +12,10 @@ import { useStore, designStore, setDesignMode } from "@/new-design/prefs";
 import { Pressy, T } from "@/new-design/ui";
 
 export function DesignSwitchRow() {
-  const isNew = useStore(designStore) === "new";
+  if (useStore(designStore) === "new") return null;
   return (
     <Pressy
-      onPress={() => setDesignMode(isNew ? "old" : "new")}
+      onPress={() => setDesignMode("new")}
       scaleTo={0.97}
       style={styles.wrap}
       accessibilityRole="button"
@@ -32,12 +32,10 @@ export function DesignSwitchRow() {
         </View>
         <View style={{ flex: 1 }}>
           <T weight="bold" size={15.5} color="#FFFFFF">
-            {isNew ? "Back to old design" : "Try new design"}
+            Try new design
           </T>
           <T size={12} color="rgba(255,255,255,0.88)">
-            {isNew
-              ? "Capsule buttons, as before"
-              : "Tiles, side menu and a Home button (trial)"}
+            Tiles, side menu and a Home button (trial)
           </T>
         </View>
         <Feather name="chevron-right" size={18} color="#FFFFFF" />
