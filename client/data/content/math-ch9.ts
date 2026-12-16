@@ -88,7 +88,7 @@ export const mathCh9: ChapterContent = {
       "D):   90°"
     ],
     "correctAnswer": "A",
-    "explanation": "tan θ = Height / Shadow = 6 / (2√3) = 3 / √3 = √3. Since tan 60° = √3, the sun's elevation is 60°."
+    "explanation": "tan θ = 6/(2√3) = √3, and tan 60° = √3, so the elevation is 60°."
   },
   {
     "id": "ch9-mcq-3",
@@ -112,7 +112,7 @@ export const mathCh9: ChapterContent = {
       "D):   45°"
     ],
     "correctAnswer": "D",
-    "explanation": "tan θ = Height / Shadow. Since Height = Shadow, tan θ = 1, which gives θ = 45°."
+    "explanation": "Height = Shadow gives tan θ = 1, so θ = 45°."
   },
   {
     "id": "ch9-mcq-5",
@@ -124,7 +124,7 @@ export const mathCh9: ChapterContent = {
       "D):   50√3 m"
     ],
     "correctAnswer": "A",
-    "explanation": "Angle of elevation from object = angle of depression = 30°. tan 30° = 75 / d ⇒ 1/√3 = 75 / d ⇒ d = 75√3 m."
+    "explanation": "tan 30° = 75/d, so 1/√3 = 75/d and d = 75√3 m."
   },
   {
     "id": "ch9-mcq-6",
@@ -136,7 +136,7 @@ export const mathCh9: ChapterContent = {
       "D):   7.5√3 m"
     ],
     "correctAnswer": "B",
-    "explanation": "The angle with the wall is 60°, so the angle with the ground is 90° − 60° = 30°. Height of wall = 15 × sin 30° = 15 × (1/2) = 7.5 m. (Or cos 60° = h / 15 ⇒ h = 15 × 0.5 = 7.5 m)."
+    "explanation": "The ladder makes 30° with the ground, so height = 15 × sin 30° = 7.5 m."
   },
   {
     "id": "ch9-mcq-7",
@@ -148,7 +148,7 @@ export const mathCh9: ChapterContent = {
       "D):   s²t²"
     ],
     "correctAnswer": "C",
-    "explanation": "tan θ = h/s and tan(90° − θ) = cot θ = h/t. Multiplying: tan θ · cot θ = (h/s)(h/t) ⇒ 1 = h² / (st) ⇒ h = √(st)."
+    "explanation": "tan θ = h/s and cot θ = h/t; multiplying gives 1 = h²/(st), so h = √(st)."
   },
   {
     "id": "ch9-mcq-8",
@@ -160,7 +160,7 @@ export const mathCh9: ChapterContent = {
       "D):   First increasing then decreasing"
     ],
     "correctAnswer": "C",
-    "explanation": "Since shadow length s = h cot θ, as shadow length s increases, cot θ increases, which means the angle of elevation θ decreases."
+    "explanation": "Shadow = h cot θ, so a longer shadow means a larger cot θ and a smaller θ."
   },
   {
     "id": "ch9-mcq-9",
@@ -184,7 +184,7 @@ export const mathCh9: ChapterContent = {
       "D):   31.5 m"
     ],
     "correctAnswer": "A",
-    "explanation": "Height above eye level = 28.5 × tan 45° = 28.5 m. Total height = 28.5 + 1.5 = 30 m."
+    "explanation": "Height = 28.5 × tan 45° + 1.5 = 28.5 + 1.5 = 30 m."
   },
   {
     "id": "ch9-mcq-11",
@@ -196,7 +196,7 @@ export const mathCh9: ChapterContent = {
       "D):   Normal line"
     ],
     "correctAnswer": "B",
-    "explanation": "By definition, the line drawn from the observer's eye to the point of observation is called the line of sight."
+    "explanation": "The line from the eye of the observer to the object is the line of sight."
   },
   {
     "id": "ch9-mcq-12",
@@ -208,7 +208,7 @@ export const mathCh9: ChapterContent = {
       "D):   45°"
     ],
     "correctAnswer": "D",
-    "explanation": "tan θ = Height / Distance = 20 / 20 = 1. Since tan 45° = 1, θ = 45°."
+    "explanation": "tan θ = 20/20 = 1, so θ = 45°."
   },
   {
     "id": "ch9-mcq-13",
@@ -220,7 +220,7 @@ export const mathCh9: ChapterContent = {
       "D):   90°"
     ],
     "correctAnswer": "A",
-    "explanation": "sin θ = Height / Rope = 5 / 10 = 1/2. Since sin 30° = 1/2, θ = 30°."
+    "explanation": "sin θ = 5/10 = 1/2, so θ = 30°."
   },
   {
     "id": "ch9-mcq-14",
@@ -232,7 +232,7 @@ export const mathCh9: ChapterContent = {
       "D):   8 m"
     ],
     "correctAnswer": "B",
-    "explanation": "Let standing part be h, broken part is (30 − h). sin 30° = h / (30 − h) ⇒ 1/2 = h / (30 − h) ⇒ 30 − h = 2h ⇒ 3h = 30 ⇒ h = 10 m."
+    "explanation": "sin 30° = h/(30 − h) gives 30 − h = 2h, so 3h = 30 and h = 10 m."
   },
   {
     "id": "ch9-mcq-15",
@@ -244,7 +244,7 @@ export const mathCh9: ChapterContent = {
       "D):   75√3 m"
     ],
     "correctAnswer": "C",
-    "explanation": "Angle of elevation from car = 30°. tan 30° = 150 / d ⇒ 1/√3 = 150 / d ⇒ d = 150√3 m."
+    "explanation": "tan 30° = 150/d, so 1/√3 = 150/d and d = 150√3 m."
   },
   {
     "id": "ch9-mcq-16",
@@ -256,7 +256,7 @@ export const mathCh9: ChapterContent = {
       "D):   20 m"
     ],
     "correctAnswer": "B",
-    "explanation": "Let the point be at distance x from the 60° pole: h = x√3 and h = (80 − x)/√3 ⇒ 3x = 80 − x ⇒ x = 20 m. Height h = 20√3 m."
+    "explanation": "h = x√3 = (80 − x)/√3 gives 3x = 80 − x, so x = 20 m and h = 20√3 m."
   },
   {
     "id": "ch9-mcq-17",
@@ -268,7 +268,7 @@ export const mathCh9: ChapterContent = {
       "D):   14 m"
     ],
     "correctAnswer": "A",
-    "explanation": "tan 30° = h / d ⇒ d = h√3. tan 45° = (h + 7) / d ⇒ d = h + 7. Equating: h√3 = h + 7 ⇒ h(√3 − 1) = 7 ⇒ h = 7 / (√3 − 1) m."
+    "explanation": "tan 30° gives d = h√3 and tan 45° gives d = h + 7, so h(√3 − 1) = 7."
   },
   {
     "id": "ch9-mcq-18",
@@ -280,7 +280,7 @@ export const mathCh9: ChapterContent = {
       "D):   8(√3 − 1) m"
     ],
     "correctAnswer": "A",
-    "explanation": "tan 45° = H / d ⇒ H = d. tan 30° = (H − 8)/d = (d − 8)/d ⇒ d / √3 = d − 8 ⇒ d(1 − 1/√3) = 8 ⇒ d(√3 − 1) = 8√3 ⇒ d = 4(3 + √3) m."
+    "explanation": "tan 45° gives H = d; tan 30° = (d − 8)/d gives d(√3 − 1) = 8√3, so d = 4(3 + √3) m."
   },
   {
     "id": "ch9-mcq-19",
@@ -304,7 +304,7 @@ export const mathCh9: ChapterContent = {
       "D):   60 m"
     ],
     "correctAnswer": "D",
-    "explanation": "At the same time, sun's elevation θ is the same: tan θ = 12 / 8 = H / 40 ⇒ H = (12 × 40) / 8 = 60 m."
+    "explanation": "The sun angle is the same, so 12/8 = H/40 and H = (12 × 40)/8 = 60 m."
   },
   {
     "id": "ch9-mcq-21",
@@ -316,7 +316,7 @@ export const mathCh9: ChapterContent = {
       "D):   90°"
     ],
     "correctAnswer": "A",
-    "explanation": "tan θ = Length / Shadow = 1 / √3. Since tan 30° = 1/√3, the angle of elevation is 30°."
+    "explanation": "tan θ = 1/√3, so the angle of elevation is 30°."
   },
   {
     "id": "ch9-mcq-22",
@@ -328,7 +328,7 @@ export const mathCh9: ChapterContent = {
       "D):   7(√3 − 1) m"
     ],
     "correctAnswer": "B",
-    "explanation": "Horizontal distance = 7 / tan 45° = 7 m. Height above building = 7 × tan 60° = 7√3 m. Total height = 7 + 7√3 = 7(√3 + 1) m."
+    "explanation": "Distance = 7/tan 45° = 7 m; extra height = 7 tan 60° = 7√3 m; total = 7(√3 + 1) m."
   },
   {
     "id": "ch9-mcq-23",
@@ -352,7 +352,7 @@ export const mathCh9: ChapterContent = {
       "D):   40 m"
     ],
     "correctAnswer": "D",
-    "explanation": "Horizontal distance = 10 / tan 30° = 10√3 m. Height above deck = (10√3) × tan 60° = 10√3 × √3 = 30 m. Total height of hill = 30 + 10 = 40 m."
+    "explanation": "Distance = 10/tan 30° = 10√3 m; height above deck = 10√3 × √3 = 30 m; total = 40 m."
   },
   {
     "id": "ch9-mcq-25",
@@ -364,7 +364,7 @@ export const mathCh9: ChapterContent = {
       "D):   5 m"
     ],
     "correctAnswer": "A",
-    "explanation": "For complementary angles of elevation at distances a and b, the height is h = √(a · b) = √(4 × 9) = √36 = 6 m."
+    "explanation": "For complementary angles, h = √(4 × 9) = √36 = 6 m."
   }
 ],
   isHtmlView: true,

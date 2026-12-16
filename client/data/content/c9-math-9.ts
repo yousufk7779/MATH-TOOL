@@ -296,6 +296,8 @@ export const c9Math9: ChapterContent = {
         "None of these",
       ],
       correctAnswer: "B",
+
+      explanation: "Heron's formula: Area = √[s(s − a)(s − b)(s − c)].",
     },
     {
       id: "m2",
@@ -303,24 +305,32 @@ export const c9Math9: ChapterContent = {
         "If the perimeter of an equilateral triangle is 60cm, then its side is:",
       options: ["10cm", "20cm", "30cm", "60cm"],
       correctAnswer: "B",
+
+      explanation: "All three sides are equal, so side = 60 ÷ 3 = 20 cm.",
     },
     {
       id: "m3",
       question: "Semi-perimeter 's' is equal to:",
       options: ["a + b + c", "(a+b+c)/2", "(a+b+c)/3", "2(a+b+c)"],
       correctAnswer: "B",
+
+      explanation: "Semi-perimeter is half the perimeter: s = (a + b + c)/2.",
     },
     {
       id: "m4",
       question: "Area of an equilateral triangle with side 'a' is:",
       options: ["(√3/4)a²", "(√3/2)a²", "a²/4", "√3a²"],
       correctAnswer: "A",
+
+      explanation: "For an equilateral triangle of side a, area = (√3/4)a².",
     },
     {
       id: "m5",
       question: "If sides of a triangle are 3cm, 4cm, 5cm, its area is:",
       options: ["6 cm²", "12 cm²", "15 cm²", "20 cm²"],
       correctAnswer: "A",
+
+      explanation: "s = 6, so area = √(6 × 3 × 2 × 1) = √36 = 6 cm².",
     },
     {
       id: "m6",
@@ -332,6 +342,8 @@ export const c9Math9: ChapterContent = {
         "Angle is given",
       ],
       correctAnswer: "B",
+
+      explanation: "Heron's formula needs only the three sides, not the height.",
     },
     {
       id: "m7",
@@ -339,18 +351,24 @@ export const c9Math9: ChapterContent = {
         "If semi-perimeter is 15 and sides are 10, 10, 10, then area is:",
       options: ["√[15×5×5×5]", "15√5", "25√15", "None"],
       correctAnswer: "A",
+
+      explanation: "s − a = 15 − 10 = 5 for each side, so area = √[15×5×5×5].",
     },
     {
       id: "m8",
       question: "The unit of area in Heron's formula will be:",
       options: ["cm", "cm²", "cm³", "Any of these"],
       correctAnswer: "B",
+
+      explanation: "Area is always in square units, so the unit is cm².",
     },
     {
       id: "m9",
       question: "If a = b = c, then s − a is:",
       options: ["a/2", "s/2", "0", "a"],
       correctAnswer: "A",
+
+      explanation: "s = 3a/2, so s − a = 3a/2 − a = a/2.",
     },
     {
       id: "m10",
@@ -358,6 +376,78 @@ export const c9Math9: ChapterContent = {
         "A quadrilateral can be divided into _____ triangles to find its area using Heron's formula.",
       options: ["Two", "Three", "Four", "One"],
       correctAnswer: "A",
+
+      explanation: "A diagonal divides a quadrilateral into two triangles.",
+    },
+    {
+      id: "m11",
+      question: "The perimeter of a triangle with sides 5 cm, 6 cm and 7 cm is:",
+      options: ["11 cm", "9 cm", "18 cm", "30 cm"],
+      correctAnswer: "C",
+      explanation: "Perimeter = 5 + 6 + 7 = 18 cm.",
+    },
+    {
+      id: "m12",
+      question: "The semi-perimeter of a triangle with sides 7 cm, 8 cm and 9 cm is:",
+      options: ["24 cm", "8 cm", "16 cm", "12 cm"],
+      correctAnswer: "D",
+      explanation: "s = (7 + 8 + 9)/2 = 24/2 = 12 cm.",
+    },
+    {
+      id: "m13",
+      question: "A diagonal divides a quadrilateral into two triangles of areas 20 cm² and 15 cm². The area of the quadrilateral is:",
+      options: ["5 cm²", "300 cm²", "35 cm²", "70 cm²"],
+      correctAnswer: "C",
+      explanation: "Area of the quadrilateral = 20 + 15 = 35 cm².",
+    },
+    {
+      id: "m14",
+      question: "The area of a triangle with sides 5 cm, 12 cm and 13 cm is:",
+      options: ["60 cm²", "65 cm²", "15 cm²", "30 cm²"],
+      correctAnswer: "D",
+      explanation: "s = 15, so area = √(15 × 10 × 3 × 2) = √900 = 30 cm².",
+    },
+    {
+      id: "m15",
+      question: "The area of an equilateral triangle of side 4 cm is:",
+      options: ["16√3 cm²", "2√3 cm²", "4√3 cm²", "8√3 cm²"],
+      correctAnswer: "C",
+      explanation: "Area = (√3/4) × 4² = (√3/4) × 16 = 4√3 cm².",
+    },
+    {
+      id: "m16",
+      question: "In Heron's formula, the letters a, b and c stand for the:",
+      options: ["Angles", "Heights", "Medians", "Sides"],
+      correctAnswer: "D",
+      explanation: "a, b and c are the lengths of the three sides of the triangle.",
+    },
+    {
+      id: "m17",
+      question: "If s = 9 cm and a = 5 cm, then s − a is:",
+      options: ["14 cm", "45 cm", "4 cm", "9/5 cm"],
+      correctAnswer: "C",
+      explanation: "s − a = 9 − 5 = 4 cm.",
+    },
+    {
+      id: "m18",
+      question: "An isosceles triangle has perimeter 30 cm and each equal side 12 cm. Its base is:",
+      options: ["18 cm", "12 cm", "8 cm", "6 cm"],
+      correctAnswer: "D",
+      explanation: "Base = 30 − (12 + 12) = 30 − 24 = 6 cm.",
+    },
+    {
+      id: "m19",
+      question: "The area of a triangle with sides 5 cm, 5 cm and 6 cm is:",
+      options: ["15 cm²", "30 cm²", "12 cm²", "24 cm²"],
+      correctAnswer: "C",
+      explanation: "s = 8, so area = √(8 × 3 × 3 × 2) = √144 = 12 cm².",
+    },
+    {
+      id: "m20",
+      question: "The sides of a triangle are in the ratio 3 : 4 : 5 and its perimeter is 24 cm. Its longest side is:",
+      options: ["5 cm", "8 cm", "6 cm", "10 cm"],
+      correctAnswer: "D",
+      explanation: "Each part = 24 ÷ 12 = 2 cm, so the longest side = 5 × 2 = 10 cm.",
     },
   ],
 };

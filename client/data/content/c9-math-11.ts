@@ -18,6 +18,8 @@ export const c9Math11: ChapterContent = {
         "The range of the data: 25, 18, 20, 22, 16, 6, 17, 15, 12, 30, 32, 10, 19, 8, 11, 20 is:",
       options: ["10", "15", "18", "26"],
       correctAnswer: "D",
+
+      explanation: "Range = highest − lowest = 32 − 6 = 26.",
     },
     {
       id: "m2",
@@ -25,6 +27,8 @@ export const c9Math11: ChapterContent = {
         "In a frequency distribution, the mid value of a class is 10 and the width of the class is 6. The lower limit of the class is:",
       options: ["6", "7", "8", "12"],
       correctAnswer: "B",
+
+      explanation: "Lower limit = 10 − 6/2 = 7, so the class is 7 – 13.",
     },
     {
       id: "m3",
@@ -32,6 +36,8 @@ export const c9Math11: ChapterContent = {
         "In a histogram with unequal class widths, the heights of the rectangles are taken as the:",
       options: ["Class marks", "Class widths", "Adjusted frequencies", "Upper class limits"],
       correctAnswer: "C",
+
+      explanation: "For unequal class widths, rectangle heights use adjusted frequencies.",
     },
     {
       id: "m4",
@@ -39,18 +45,24 @@ export const c9Math11: ChapterContent = {
         "Data collected by the investigator with a definite objective in mind is called:",
       options: ["Primary Data", "Secondary Data", "Raw Data", "None"],
       correctAnswer: "A",
+
+      explanation: "Data collected by the investigator for a definite purpose is primary data.",
     },
     {
       id: "m5",
       question: "The class mark of the class 90 – 120 is:",
       options: ["90", "105", "115", "120"],
       correctAnswer: "B",
+
+      explanation: "Class mark = (90 + 120)/2 = 210/2 = 105.",
     },
     {
       id: "m6",
       question: "The range of the data: 10, 20, 30, 40, 50 is:",
       options: ["10", "40", "50", "60"],
       correctAnswer: "B",
+
+      explanation: "Range = 50 − 10 = 40.",
     },
     {
       id: "m7",
@@ -58,6 +70,8 @@ export const c9Math11: ChapterContent = {
         "In a bar graph, the bars:",
       options: ["Must touch each other", "Have equal widths with equal gaps between them", "Have widths equal to the class size", "Are drawn only for continuous classes"],
       correctAnswer: "B",
+
+      explanation: "Bars in a bar graph have equal widths and equal gaps between them.",
     },
     {
       id: "m8",
@@ -65,6 +79,8 @@ export const c9Math11: ChapterContent = {
         "In a histogram, the minimum class width is 2. The class 6 – 10 has frequency 16. The adjusted frequency (height of its rectangle) is:",
       options: ["4", "8", "16", "32"],
       correctAnswer: "B",
+
+      explanation: "Width of 6 – 10 is 4, so height = 16/4 × 2 = 8.",
     },
     {
       id: "m9",
@@ -72,12 +88,86 @@ export const c9Math11: ChapterContent = {
         "In a frequency polygon, the frequencies are plotted against the:",
       options: ["Upper class limits", "Lower class limits", "Class marks", "Class widths"],
       correctAnswer: "C",
+
+      explanation: "In a frequency polygon, frequencies are plotted against class marks.",
     },
     {
       id: "m10",
       question: "The mid-point of a class interval is called:",
       options: ["Class limit", "Class mark", "Class size", "Range"],
       correctAnswer: "B",
+
+      explanation: "The mid-point of a class interval is its class mark.",
+    },
+    {
+      id: "m11",
+      question: "Data collected from a source which already had the information is called:",
+      options: ["Secondary data", "Primary data", "Raw data", "Grouped data"],
+      correctAnswer: "A",
+      explanation: "Data taken from an existing source is called secondary data.",
+    },
+    {
+      id: "m12",
+      question: "The number of times an observation occurs is called its:",
+      options: ["Range", "Class mark", "Frequency", "Class size"],
+      correctAnswer: "C",
+      explanation: "The number of times an observation occurs is its frequency.",
+    },
+    {
+      id: "m13",
+      question: "The class size of the class 10 – 20 is:",
+      options: ["10", "15", "20", "30"],
+      correctAnswer: "A",
+      explanation: "Class size = 20 − 10 = 10.",
+    },
+    {
+      id: "m14",
+      question: "In the class 30 – 40, the lower class limit is:",
+      options: ["40", "35", "10", "30"],
+      correctAnswer: "D",
+      explanation: "In 30 – 40, the lower class limit is 30 and the upper limit is 40.",
+    },
+    {
+      id: "m15",
+      question: "A histogram is used to show data with:",
+      options: ["Continuous class intervals", "Only two observations", "No classes at all", "Names of places"],
+      correctAnswer: "A",
+      explanation: "A histogram shows continuous class intervals with touching rectangles.",
+    },
+    {
+      id: "m16",
+      question: "In a histogram, the rectangles are drawn:",
+      options: ["With gaps between them", "One inside another", "Without gaps between them", "As circles"],
+      correctAnswer: "C",
+      explanation: "Histogram rectangles touch each other, as the classes are continuous.",
+    },
+    {
+      id: "m17",
+      question: "To close a frequency polygon, one class is added before the first class and one after the last, each with frequency:",
+      options: ["1", "10", "100", "0"],
+      correctAnswer: "D",
+      explanation: "The two added classes have frequency 0, which closes the polygon.",
+    },
+    {
+      id: "m18",
+      question: "The difference between the upper and lower limits of a class is called its:",
+      options: ["Class size", "Class mark", "Frequency", "Range"],
+      correctAnswer: "A",
+      explanation: "Class size (width) = upper class limit − lower class limit.",
+    },
+    {
+      id: "m19",
+      question: "A frequency polygon can be drawn by joining the mid-points of the tops of the rectangles of a:",
+      options: ["Bar graph", "Pie chart", "Histogram", "Table"],
+      correctAnswer: "C",
+      explanation: "Joining mid-points of the tops of histogram rectangles gives a frequency polygon.",
+    },
+    {
+      id: "m20",
+      question: "The class marks of a distribution are 15, 25, 35 and 45. The class size is:",
+      options: ["5", "15", "20", "10"],
+      correctAnswer: "D",
+      explanation: "Class size = difference of consecutive class marks = 25 − 15 = 10.",
     },
   ],
   summary: [

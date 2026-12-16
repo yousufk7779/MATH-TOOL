@@ -607,6 +607,8 @@ export const c9Math7: ChapterContent = {
       question: "The sum of all angles of a quadrilateral is:",
       options: ["180°", "270°", "360°", "400°"],
       correctAnswer: "C",
+
+      explanation: "A diagonal splits a quadrilateral into two triangles: 2 × 180° = 360°.",
     },
     {
       id: "m2",
@@ -614,18 +616,24 @@ export const c9Math7: ChapterContent = {
         "If the diagonals of a quadrilateral bisect each other, then it is a:",
       options: ["Trapezium", "Parallelogram", "Kite", "None"],
       correctAnswer: "B",
+
+      explanation: "A quadrilateral whose diagonals bisect each other is a parallelogram.",
     },
     {
       id: "m3",
       question: "A quadrilateral with all sides equal and one angle 90° is a:",
       options: ["Rhombus", "Rectangle", "Square", "Trapezium"],
       correctAnswer: "C",
+
+      explanation: "All sides equal with a right angle makes the quadrilateral a square.",
     },
     {
       id: "m4",
       question: "The diagonals of a rhombus bisect each other at:",
       options: ["30°", "45°", "60°", "90°"],
       correctAnswer: "D",
+
+      explanation: "The diagonals of a rhombus bisect each other at right angles, i.e. 90°.",
     },
     {
       id: "m5",
@@ -633,6 +641,8 @@ export const c9Math7: ChapterContent = {
         "If three angles of a quadrilateral are 75°, 90°, and 75°, the fourth angle is:",
       options: ["90°", "95°", "105°", "120°"],
       correctAnswer: "D",
+
+      explanation: "Fourth angle = 360° − (75° + 90° + 75°) = 360° − 240° = 120°.",
     },
     {
       id: "m6",
@@ -645,12 +655,16 @@ export const c9Math7: ChapterContent = {
         "None",
       ],
       correctAnswer: "C",
+
+      explanation: "Mid-point Theorem: the line is parallel to the third side and half of it.",
     },
     {
       id: "m7",
       question: "Diagonals of which quadrilateral are always equal?",
       options: ["Parallelogram", "Rhombus", "Rectangle", "Trapezium"],
       correctAnswer: "C",
+
+      explanation: "The diagonals of a rectangle are always equal in length.",
     },
     {
       id: "m8",
@@ -662,18 +676,94 @@ export const c9Math7: ChapterContent = {
         "Right triangles",
       ],
       correctAnswer: "B",
+
+      explanation: "A diagonal divides a parallelogram into two congruent triangles.",
     },
     {
       id: "m9",
       question: "In a parallelogram ABCD, if ∠A = 100°, then ∠B is:",
       options: ["80°", "100°", "90°", "180°"],
       correctAnswer: "A",
+
+      explanation: "Adjacent angles of a parallelogram add to 180°, so ∠B = 180° − 100° = 80°.",
     },
     {
       id: "m10",
       question: "Every square is a:",
       options: ["Rhombus", "Rectangle", "Parallelogram", "All of these"],
       correctAnswer: "D",
+
+      explanation: "A square is a rhombus, a rectangle and a parallelogram, all at once.",
+    },
+    {
+      id: "m11",
+      question: "In a parallelogram, the opposite sides are:",
+      options: ["Equal", "Perpendicular to each other", "Of different lengths", "Half of each other"],
+      correctAnswer: "A",
+      explanation: "In a parallelogram, each pair of opposite sides is equal.",
+    },
+    {
+      id: "m12",
+      question: "In a parallelogram ABCD, if ∠A = 70°, then ∠C is:",
+      options: ["110°", "70°", "140°", "20°"],
+      correctAnswer: "B",
+      explanation: "Opposite angles of a parallelogram are equal, so ∠C = ∠A = 70°.",
+    },
+    {
+      id: "m13",
+      question: "A quadrilateral with exactly one pair of parallel sides is a:",
+      options: ["Rhombus", "Square", "Rectangle", "Trapezium"],
+      correctAnswer: "D",
+      explanation: "A trapezium has only one pair of parallel sides.",
+    },
+    {
+      id: "m14",
+      question: "Each angle of a rectangle is:",
+      options: ["90°", "60°", "120°", "180°"],
+      correctAnswer: "A",
+      explanation: "A rectangle is a parallelogram with every angle equal to 90°.",
+    },
+    {
+      id: "m15",
+      question: "The angles of a quadrilateral are in the ratio 1 : 2 : 3 : 4. The largest angle is:",
+      options: ["36°", "108°", "144°", "160°"],
+      correctAnswer: "C",
+      explanation: "360° ÷ 10 = 36°, so the angles are 36°, 72°, 108° and 144°.",
+    },
+    {
+      id: "m16",
+      question: "In △ABC, D and E are the mid-points of AB and AC. If BC = 10 cm, then DE is:",
+      options: ["20 cm", "5 cm", "10 cm", "2.5 cm"],
+      correctAnswer: "B",
+      explanation: "By the Mid-point Theorem, DE = 1/2 × BC = 1/2 × 10 = 5 cm.",
+    },
+    {
+      id: "m17",
+      question: "If each pair of opposite sides of a quadrilateral is equal, then it is a:",
+      options: ["Parallelogram", "Trapezium", "Kite", "General quadrilateral"],
+      correctAnswer: "A",
+      explanation: "A quadrilateral with both pairs of opposite sides equal is a parallelogram.",
+    },
+    {
+      id: "m18",
+      question: "A line through the mid-point of one side of a triangle, parallel to another side, bisects the:",
+      options: ["Third side", "Opposite angle", "Opposite vertex", "Perimeter"],
+      correctAnswer: "A",
+      explanation: "By the converse of the Mid-point Theorem, it bisects the third side.",
+    },
+    {
+      id: "m19",
+      question: "Two adjacent angles of a parallelogram are equal. Each of them is:",
+      options: ["45°", "90°", "60°", "120°"],
+      correctAnswer: "B",
+      explanation: "Adjacent angles add to 180°; if equal, each is 180° ÷ 2 = 90°.",
+    },
+    {
+      id: "m20",
+      question: "The diagonals of a square are:",
+      options: ["Unequal and perpendicular", "Equal but not perpendicular", "Unequal and not perpendicular", "Equal and perpendicular"],
+      correctAnswer: "D",
+      explanation: "The diagonals of a square are equal and bisect each other at right angles.",
     },
   ],
 };
