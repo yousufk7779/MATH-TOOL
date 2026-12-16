@@ -22,13 +22,20 @@ export function NdLogo({
   p,
   land = false,
   height,
+  room,
 }: {
   p: Palette;
   land?: boolean;
   /** image height (default: the header's) */
   height?: number;
+  /** the width free for the logo (narrow phones): logo and subtitle shrink to fit it */
+  room?: number;
 }) {
-  const h = height ?? (land ? 42 : 58);
+  const full = height ?? (land ? 42 : 58);
+  // the subtitle needs about 185 px at its normal 12.5 px size
+  const fit = room ? Math.min(1, (room - 6) / 185) : 1;
+  const h = room ? Math.min(full, Math.round(room / RATIO)) : full;
+  const sub = Math.max(9, Math.round(12.5 * fit * 2) / 2);
   const w = Math.round(h * RATIO);
   const ink = p.mode === "dark" ? "#FFFFFF" : NAVY;
   return (
@@ -39,23 +46,34 @@ export function NdLogo({
         resizeMode="contain"
       />
       <View
-        style={[styles.subtitleWrapper, { marginTop: -Math.round(h * 0.34) }]}
+        style={[
+          styles.subtitleWrapper,
+          { marginTop: -Math.round(h * 0.34) },
+          room ? { width: room, paddingHorizontal: 0 } : null,
+        ]}
       >
         <Text
-          style={[styles.subtitle, { color: ink }]}
+          // fixed-size header: the phone's font setting never makes it bigger
+          style={[
+            styles.subtitle,
+            { color: ink, fontSize: sub, lineHeight: Math.round(sub * 1.3) },
+          ]}
           numberOfLines={1}
           adjustsFontSizeToFit
           minimumFontScale={0.8}
-          maxFontSizeMultiplier={1.15}
+          maxFontSizeMultiplier={1}
         >
           Learn Smart{" "}
           <Text
-            style={[styles.dot, { color: ink }]}
-            maxFontSizeMultiplier={1.15}
+            style={[styles.dot, { color: ink, fontSize: sub + 2.5 }]}
+            maxFontSizeMultiplier={1}
           >
             .
           </Text>{" "}
-          <Text style={styles.suffix} maxFontSizeMultiplier={1.15}>
+          <Text
+            style={[styles.suffix, { fontSize: sub }]}
+            maxFontSizeMultiplier={1}
+          >
             Study Smarter
           </Text>
         </Text>

@@ -74,23 +74,34 @@ export function useTileGroup(): Group {
   };
 }
 
-/** columns of a grid */
-export const colsOf = (land: boolean) => (land ? 3 : 2);
+/**
+ * A very narrow phone (a large "display size": about 280–320 dp wide) gives tiles under this width.
+ * Then chapter tiles go one per row and subject tiles put the icon above the name, so no name is cut.
+ */
+const NARROW = 150;
+const narrowFor = (width: number) => (width - GAP) / 2 < NARROW;
+
+/** columns of a grid (numbered = chapter tiles) */
+export const colsOf = (land: boolean, width = 1000, numbered = false) =>
+  land ? 3 : numbered && narrowFor(width) ? 1 : 2;
 /** one cell's width */
-export const cellOf = (width: number, land: boolean) =>
-  Math.floor((width - GAP * (colsOf(land) - 1)) / colsOf(land));
+export const cellOf = (width: number, land: boolean, numbered = false) => {
+  const c = colsOf(land, width, numbered);
+  return Math.floor((width - GAP * (c - 1)) / c);
+};
 
 /** the one label size for these tiles (screens with several grids pass all their tiles) */
 export function labelSizeFor(
   items: TileItem[],
   cell: number,
   base: number,
+  stacked = false,
 ): number {
   return Math.min(
     ...items.map((it) =>
       fitFont(
         it.label,
-        cell - 24 - leadOf(it) - badgeOf(it),
+        stacked ? cell - 16 : cell - 24 - leadOf(it) - badgeOf(it),
         base,
         10.5,
         it.lines,
@@ -110,7 +121,7 @@ function wordWidth(word: string): number {
     else if (ch >= "A" && ch <= "Z") w += 0.7;
     else w += 0.6;
   }
-  return w * 1.08;
+  return w * 1.12;
 }
 
 /** lines a label needs at this size when it wraps only between words */
@@ -159,6 +170,7 @@ export const GridTile = memo(function GridTile({
   index = 0,
   urdu = false,
   centerLabel = false,
+  stacked = false,
   onTextHeight,
 }: {
   item: TileItem;
@@ -171,6 +183,8 @@ export const GridTile = memo(function GridTile({
   urdu?: boolean;
   /** no icon or number: the label sits in the middle (class tiles) */
   centerLabel?: boolean;
+  /** narrow phone: the icon above the name, both centred */
+  stacked?: boolean;
   /** reports the label's own height, so the grid can give every tile the tallest one's height */
   onTextHeight?: (key: string, h: number) => void;
 }) {
@@ -197,6 +211,7 @@ export const GridTile = memo(function GridTile({
           styles.tile,
           urdu && styles.tileRtl,
           centerLabel && styles.tileCenter,
+          stacked && styles.tileStacked,
           { height, shadowColor: dark },
           item.outline && {
             backgroundColor: p.surface,
@@ -216,12 +231,31 @@ export const GridTile = memo(function GridTile({
           />
         )}
         {item.iconName ? (
-          <View style={[styles.iconBox, line ? { borderColor: line } : null]}>
-            <Feather name={item.iconName} size={18} color="#FFFFFF" />
+          <View
+            style={[
+              styles.iconBox,
+              stacked && styles.iconSmall,
+              line ? { borderColor: line } : null,
+            ]}
+          >
+            <Feather
+              name={item.iconName}
+              size={stacked ? 15 : 18}
+              color="#FFFFFF"
+            />
           </View>
         ) : item.icon ? (
-          <View style={[styles.iconBox, line ? { borderColor: line } : null]}>
-            <T style={styles.emoji} maxFontSizeMultiplier={1}>
+          <View
+            style={[
+              styles.iconBox,
+              stacked && styles.iconSmall,
+              line ? { borderColor: line } : null,
+            ]}
+          >
+            <T
+              style={[styles.emoji, stacked && styles.emojiSmall]}
+              maxFontSizeMultiplier={1}
+            >
               {item.icon}
             </T>
           </View>
@@ -230,7 +264,7 @@ export const GridTile = memo(function GridTile({
             weight="bold"
             color="#FFFFFF"
             style={styles.num}
-            maxFontSizeMultiplier={1.1}
+            maxFontSizeMultiplier={1}
           >
             {urdu ? toUrduDigits(item.number!) : item.number}
           </T>
@@ -244,9 +278,13 @@ export const GridTile = memo(function GridTile({
           minimumFontScale={0.6}
           textBreakStrategy="simple"
           android_hyphenationFrequency="none"
-          maxFontSizeMultiplier={1.1}
+          maxFontSizeMultiplier={1}
           style={[
-            centerLabel ? styles.labelCenter : styles.label,
+            centerLabel
+              ? styles.labelCenter
+              : stacked
+                ? styles.labelStacked
+                : styles.label,
             urdu
               ? [styles.urdu, urduTextBox(size, 30, 2.2, 0.7)]
               : {
@@ -294,20 +332,29 @@ export function TileGrid({
   const group = useContext(TileGroup);
   const heights = group.h;
 
-  const cols = colsOf(land);
-  const cell = cellOf(width, land);
+  const numbered = items.some((it) => it.number !== undefined);
+  const cols = colsOf(land, width, numbered);
+  const cell = cellOf(width, land, numbered);
+  // narrow phone: subject tiles put the icon above the name
+  const stacked =
+    !land &&
+    !urdu &&
+    !centerLabel &&
+    !numbered &&
+    cell < NARROW &&
+    items.some((it) => it.icon || it.iconName);
   const rows: TileItem[][] = [];
   for (let i = 0; i < items.length; i += cols)
     rows.push(items.slice(i, i + cols));
 
   // one label size for the whole screen: the size the longest name needs (tiles are 24 px padded)
   const base = labelSize ?? (urdu ? 15 : 14.5);
-  const size = urdu ? base : labelSizeFor(items, cell, base);
+  const size = urdu ? base : labelSizeFor(items, cell, base, stacked);
 
   // one height for the whole screen: the normal height, or TALL when a name needs 3 lines
   const normal = minHeight ?? (land ? 64 : 76);
   const tallest = Math.max(0, ...Object.values(heights));
-  const need = Math.ceil(tallest) + PAD_V * 2;
+  const need = Math.ceil(tallest) + (stacked ? 28 + 4 + 16 : PAD_V * 2);
   const h = urdu ? Math.max(normal, need) : need > normal ? TALL : normal;
 
   const onTextHeight = group.report;
@@ -336,6 +383,7 @@ export function TileGrid({
                 size={size}
                 urdu={urdu}
                 centerLabel={centerLabel}
+                stacked={stacked}
                 onTextHeight={onTextHeight}
               />
             ))}
@@ -363,6 +411,15 @@ const styles = StyleSheet.create({
   },
   tileRtl: { flexDirection: "row-reverse" },
   tileCenter: { justifyContent: "center" },
+  tileStacked: {
+    flexDirection: "column",
+    justifyContent: "center",
+    gap: 4,
+    paddingHorizontal: 8,
+  },
+  iconSmall: { width: 28, height: 28, borderRadius: 8 },
+  emojiSmall: { fontSize: 14, lineHeight: 18 },
+  labelStacked: { textAlign: "center", includeFontPadding: false },
   iconBox: {
     width: 34,
     height: 34,

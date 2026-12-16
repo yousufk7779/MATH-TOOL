@@ -3,7 +3,7 @@
  * questions, utils/daily-challenge.ts) drawn as one full-width tile in its original "fire" colours.
  */
 import React, { useCallback, useState } from "react";
-import { StyleSheet, View } from "react-native";
+import { StyleSheet, View, useWindowDimensions } from "react-native";
 import { LinearGradient } from "expo-linear-gradient";
 import Feather from "@expo/vector-icons/Feather";
 import { useFocusEffect } from "@react-navigation/native";
@@ -49,6 +49,8 @@ export function DailyTile({ onStart }: { onStart: (cls: string) => void }) {
   };
 
   const streak = status?.streak ?? 0;
+  // narrow phone (large display size): a little smaller title
+  const narrow = useWindowDimensions().width < 340;
   const done = !!status?.doneToday;
   const subtitle = !status?.cls
     ? "10 quick questions every day"
@@ -89,18 +91,22 @@ export function DailyTile({ onStart }: { onStart: (cls: string) => void }) {
           <View style={{ flex: 1 }}>
             <T
               weight="bold"
-              size={17}
+              size={narrow ? 15 : 17}
               color="#FFFFFF"
               numberOfLines={1}
-              maxFontSizeMultiplier={1.1}
+              adjustsFontSizeToFit
+              minimumFontScale={0.7}
+              maxFontSizeMultiplier={1}
             >
               Daily Challenge
             </T>
             <T
               size={12.5}
               color="rgba(255,255,255,0.92)"
-              numberOfLines={1}
-              maxFontSizeMultiplier={1.1}
+              numberOfLines={narrow ? 2 : 1}
+              adjustsFontSizeToFit
+              minimumFontScale={0.7}
+              maxFontSizeMultiplier={1}
             >
               {subtitle}
             </T>
@@ -123,13 +129,16 @@ export function DailyTile({ onStart }: { onStart: (cls: string) => void }) {
               <Feather name="chevron-down" size={12} color="#FFFFFF" />
             </Pressy>
           ) : null}
-          <View style={styles.go}>
-            <Feather
-              name={done ? "check" : "play"}
-              size={16}
-              color={done ? "#2E9E5B" : "#FF6D00"}
-            />
-          </View>
+          {/* narrow phone: the whole tile is the button, so the play circle steps aside for the title */}
+          {narrow ? null : (
+            <View style={styles.go}>
+              <Feather
+                name={done ? "check" : "play"}
+                size={16}
+                color={done ? "#2E9E5B" : "#FF6D00"}
+              />
+            </View>
+          )}
         </Pressy>
       </Animated.View>
 

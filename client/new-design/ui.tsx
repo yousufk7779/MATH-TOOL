@@ -37,7 +37,8 @@ export function usePalette(): Palette {
   return useStore(themeStore) === "light" ? LIGHT : DARK;
 }
 
-/** Text in Noto Sans that never grows past 1.2× with the phone's font setting */
+/** Text in Noto Sans that never grows past 1.15× with the phone's font setting (owner: a large system
+ * font must never cut or distort the design) */
 export function T({
   style,
   weight = "regular",
@@ -51,7 +52,7 @@ export function T({
 }) {
   return (
     <Text
-      maxFontSizeMultiplier={1.2}
+      maxFontSizeMultiplier={1.15}
       {...rest}
       style={[{ fontFamily: FONT[weight], color, fontSize: size }, style]}
     />

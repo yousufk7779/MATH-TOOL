@@ -11,7 +11,13 @@
  * and pass their own `label`.
  */
 import React, { useEffect, useState } from "react";
-import { LayoutChangeEvent, Pressable, StyleSheet, View } from "react-native";
+import {
+  LayoutChangeEvent,
+  Pressable,
+  StyleSheet,
+  View,
+  useWindowDimensions,
+} from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useNavigation, useRoute } from "@react-navigation/native";
 import { LinearGradient } from "expo-linear-gradient";
@@ -235,6 +241,13 @@ function Header({
 }) {
   const insets = useSafeAreaInsets();
   const menu = useSideMenu();
+  // narrow phone (large display size): the logo sits between the buttons and shrinks to that room
+  const { width: W } = useWindowDimensions();
+  const narrow = W - insets.left - insets.right < 340;
+  const leftW = canBack ? 80 : 40;
+  const room = narrow
+    ? W - insets.left - insets.right - 20 - leftW - (land ? 32 : 36) - 8
+    : undefined;
   return (
     <View
       style={[
@@ -249,7 +262,7 @@ function Header({
       ]}
     >
       <View style={[styles.bar, { height: land ? 52 : 68 }]}>
-        <View style={styles.side}>
+        <View style={[styles.side, narrow && styles.sideNarrow]}>
           <IconBtn name="menu" onPress={menu.open} p={p} label="Menu" />
           {canBack ? (
             <IconBtn
@@ -267,9 +280,11 @@ function Header({
           accessibilityLabel="JiGUU home"
           style={styles.logoWrap}
         >
-          <NdLogo p={p} land={land} />
+          <NdLogo p={p} land={land} room={room} />
         </Pressable>
-        <View style={[styles.side, styles.sideRight]}>
+        <View
+          style={[styles.side, styles.sideRight, narrow && styles.sideNarrow]}
+        >
           {/* only shows the photo; it is changed from the side menu */}
           <View accessibilityLabel="Profile photo">
             <Avatar size={land ? 32 : 36} />
@@ -336,6 +351,10 @@ function Footer({
 }) {
   const insets = useSafeAreaInsets();
   const navigation = useNavigation<any>();
+  // narrow phone (large display size): slightly smaller labels, so all five fit
+  const { width: W } = useWindowDimensions();
+  // each of the 5 slots is (W - 8) / 5 wide; "My Mistakes" needs about 6.4 × the font size
+  const labelSize = Math.min(10.5, Math.floor(((W - 8) / 5 / 6.4) * 2) / 2);
   const lastClass = useStore(lastClassStore);
   const [pickFor, setPickFor] = useState<Tab | null>(null);
   const active = footerTabOf(routeName);
@@ -389,7 +408,7 @@ function Footer({
           <TabIcon k={t.key} size={land ? 18 : 21} colour={colour} />
         </View>
         <T
-          size={10.5}
+          size={labelSize}
           weight={on ? "bold" : "semi"}
           color={on ? colour : p.text2}
           numberOfLines={1}
@@ -453,7 +472,7 @@ function Footer({
         </LinearGradient>
       </View>
       <T
-        size={10.5}
+        size={labelSize}
         weight="bold"
         color={accentText(p)}
         style={{ marginTop: -2 }}
@@ -596,6 +615,7 @@ const styles = StyleSheet.create({
   bar: { flexDirection: "row", alignItems: "center" },
   side: { flexDirection: "row", alignItems: "center", minWidth: 84, zIndex: 2 },
   sideRight: { justifyContent: "flex-end" },
+  sideNarrow: { minWidth: 0 },
   iconBtn: {
     width: 40,
     height: 40,

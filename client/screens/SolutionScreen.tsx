@@ -59,6 +59,10 @@ import {
   ndText,
 } from "@/new-design/lightStyles";
 import { LIGHT_PAGE_CSS, LIGHT_PAGE_JS } from "@/new-design/lightPage";
+import { useInNewDesign } from "@/new-design/frameContext";
+import { designStore } from "@/new-design/prefs";
+// NEW DESIGN trial: tab pills are fixed-size, so the phone's font setting does not enlarge them
+const ndTabs = () => designStore.get() === "new";
 import {
   addMistakes,
   chapterMcqToQuestion,
@@ -294,7 +298,7 @@ const TabButton = memo(
                 numberOfLines={1}
                 adjustsFontSizeToFit={!urdu}
                 minimumFontScale={0.75}
-                maxFontSizeMultiplier={urdu ? 1 : 1.12}
+                maxFontSizeMultiplier={urdu || ndTabs() ? 1 : 1.12}
               >
                 {title}
               </ThemedText>
@@ -312,7 +316,7 @@ const TabButton = memo(
             numberOfLines={1}
             adjustsFontSizeToFit={!urdu}
             minimumFontScale={0.75}
-            maxFontSizeMultiplier={urdu ? 1 : 1.12}
+            maxFontSizeMultiplier={urdu || ndTabs() ? 1 : 1.12}
           >
             {title}
           </ThemedText>
@@ -382,7 +386,7 @@ const SubTabButton = memo(
               isActive && styles.tabTextActive,
             ]}
             numberOfLines={1}
-            maxFontSizeMultiplier={1.1}
+            maxFontSizeMultiplier={ndTabs() ? 1 : 1.1}
           >
             {/* A label starting with Nastaliq ک / گ: its stroke reaches past the right (start) edge of the text box,
                 where Android cuts it. No-break spaces on both sides give it room and keep the label centred. */}
@@ -427,7 +431,7 @@ const SubTabButton = memo(
                 numberOfLines={1}
                 adjustsFontSizeToFit
                 minimumFontScale={0.78}
-                maxFontSizeMultiplier={1.12}
+                maxFontSizeMultiplier={ndTabs() ? 1 : 1.12}
               >
                 {title}
               </ThemedText>
@@ -445,7 +449,7 @@ const SubTabButton = memo(
             numberOfLines={1}
             adjustsFontSizeToFit
             minimumFontScale={0.78}
-            maxFontSizeMultiplier={1.12}
+            maxFontSizeMultiplier={ndTabs() ? 1 : 1.12}
           >
             {title}
           </ThemedText>
@@ -2290,7 +2294,11 @@ const MathWebView = memo(
 
     // Aa font size → the WebView's own text zoom (all text, maths and tables grow; layout reflows).
     // 100% = the phone's font setting, exactly as the page looked before this feature.
-    const wantZoom = Math.round(fontLevel * 100 * PixelRatio.getFontScale());
+    // NEW DESIGN trial: the phone's font setting does not zoom the page; "Aa" is the only text size control
+    const nd = useInNewDesign();
+    const wantZoom = Math.round(
+      fontLevel * 100 * (nd ? 1 : PixelRatio.getFontScale()),
+    );
     const [zoom, setZoom] = useState(wantZoom);
     const wantZoomRef = useRef(wantZoom);
     wantZoomRef.current = wantZoom;

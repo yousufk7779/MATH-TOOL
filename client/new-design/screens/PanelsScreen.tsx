@@ -231,7 +231,7 @@ export default function PanelsScreen() {
     ? 15
     : labelSizeFor(
         cfg.parts.flatMap((part) => tilesOf(part.topic)),
-        cellOf(inner, land),
+        cellOf(inner, land, true),
         13,
       );
   // tile fade-in keeps counting across panels

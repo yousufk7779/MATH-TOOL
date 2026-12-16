@@ -180,7 +180,18 @@ function ContactBody({
       <T size={14} color={p.text2}>
         Write to us at
       </T>
-      <T selectable weight="bold" size={17} color={p.text} style={styles.mail}>
+      <T
+        selectable
+        weight="bold"
+        size={16}
+        color={p.text}
+        style={styles.mail}
+        // one line, never split: shrinks on a narrow phone instead
+        numberOfLines={1}
+        adjustsFontSizeToFit
+        minimumFontScale={0.6}
+        maxFontSizeMultiplier={1}
+      >
         {SUPPORT}
       </T>
       <PinkButton

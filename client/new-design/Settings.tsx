@@ -56,11 +56,26 @@ export function Row({
         </View>
       )}
       <View style={{ flex: 1 }}>
-        <T weight="semi" size={15} color={p.text} numberOfLines={2}>
+        <T
+          weight="semi"
+          size={15}
+          color={p.text}
+          numberOfLines={2}
+          adjustsFontSizeToFit
+          minimumFontScale={0.8}
+          maxFontSizeMultiplier={1}
+        >
           {label}
         </T>
         {sub ? (
-          <T size={12} color={p.text3} numberOfLines={1}>
+          <T
+            size={12}
+            color={p.text3}
+            numberOfLines={1}
+            adjustsFontSizeToFit
+            minimumFontScale={0.75}
+            maxFontSizeMultiplier={1}
+          >
             {sub}
           </T>
         ) : null}

@@ -134,6 +134,7 @@ function NameField({ saved }: { saved: string }) {
   return (
     <>
       <TextInput
+        maxFontSizeMultiplier={1.15}
         value={name}
         onChangeText={(t) => {
           setName(t);

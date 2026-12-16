@@ -105,7 +105,11 @@ export default function ChapterTilesScreen() {
       [parts.titleB, chapters.slice(iB), PART_COLOURS.amber],
     ];
     // one label size for both parts
-    const size = labelSizeFor(chapters.map(tile), cellOf(inner, land), 13);
+    const size = labelSizeFor(
+      chapters.map(tile),
+      cellOf(inner, land, true),
+      13,
+    );
     body = (
       <View style={{ width, gap: 12 }}>
         {groups.map(([t, list, colors], g) => (
