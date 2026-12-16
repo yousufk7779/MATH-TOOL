@@ -10,6 +10,11 @@ import { Palette, Radius, strongColour, withAlpha } from "@/new-design/theme";
 import { T } from "@/new-design/ui";
 
 const BORDER = 1.5;
+// Urdu legend: a text box tall enough for the whole Nastaliq heading (tall ک / ل above, deep ے / ی
+// below), so nothing is cut; the legend is exactly this tall, so it still sits centred on the line
+const URDU_BOX = urduTextBox(16, 34, 2.4, 1.05);
+const URDU_LEGEND_H =
+  URDU_BOX.lineHeight + URDU_BOX.paddingTop + URDU_BOX.paddingBottom;
 
 export function Panel({
   title,
@@ -26,7 +31,7 @@ export function Panel({
 }) {
   const c = strongColour(colors, p);
   const tint = withAlpha(c, p.mode === "dark" ? 0.07 : 0.06);
-  const legendH = urdu ? 40 : 24;
+  const legendH = urdu ? URDU_LEGEND_H : 24;
   return (
     <View
       style={[
@@ -55,9 +60,7 @@ export function Panel({
           numberOfLines={1}
           maxFontSizeMultiplier={1.1}
           color={c}
-          style={
-            urdu ? [styles.urdu, urduTextBox(17, 34, 2.1, 0.7)] : styles.text
-          }
+          style={urdu ? [styles.urdu, URDU_BOX] : styles.text}
         >
           {title}
         </T>

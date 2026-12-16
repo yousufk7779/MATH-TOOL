@@ -16,6 +16,8 @@ import { RootStackParamList } from "@/navigation/RootStackNavigator";
 import { SUBJECT_THEME, quizSubjectsFor } from "@/utils/quizSubjects";
 import { mistakeCounts } from "@/utils/mistake-book";
 import { getHomeRoute } from "@/utils/navigation-utils";
+// NEW DESIGN trial: the page title shows only in the new design's label line; no purple
+import { useInNewDesign } from "@/new-design/frameContext";
 
 const BOOK = ["#FF5252", "#D32F2F", "#8E0000"];
 
@@ -24,6 +26,7 @@ export default function MistakeBookScreen() {
   const navigation = useNavigation<any>();
   const route = useRoute<RouteProp<RootStackParamList, "Mistakes">>();
   const className = route.params?.className || "Class 10";
+  const nd = useInNewDesign();
   const [counts, setCounts] = useState<Record<string, number> | null>(null);
 
   // refresh when coming back from a practice
@@ -50,14 +53,22 @@ export default function MistakeBookScreen() {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
-        <View style={styles.header}>
-          <ThemedText style={styles.title}>📕 My Mistake Book</ThemedText>
-          <ThemedText style={styles.sub}>
-            {total > 0
-              ? `${total} ${total === 1 ? "question" : "questions"} to revise · ${className}`
-              : className}
-          </ThemedText>
-        </View>
+        {nd ? (
+          total > 0 && (
+            <ThemedText style={styles.sub}>
+              {`${total} ${total === 1 ? "question" : "questions"} to revise`}
+            </ThemedText>
+          )
+        ) : (
+          <View style={styles.header}>
+            <ThemedText style={styles.title}>📕 My Mistake Book</ThemedText>
+            <ThemedText style={styles.sub}>
+              {total > 0
+                ? `${total} ${total === 1 ? "question" : "questions"} to revise · ${className}`
+                : className}
+            </ThemedText>
+          </View>
+        )}
 
         {counts && total === 0 ? (
           <View style={styles.empty}>

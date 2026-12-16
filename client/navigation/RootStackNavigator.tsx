@@ -94,7 +94,14 @@ export type RootStackParamList = {
       }
     | undefined;
   Mistakes: { className: string };
-  Exam: { className: string };
+  Exam: {
+    className: string;
+    /** NEW DESIGN trial: the new Exam Mode steps (subject → chapter or "all" → time, then start) */
+    subject?: string;
+    chapterId?: string;
+    chapterLabel?: string;
+    size?: number;
+  };
   Bookmarks: { className: string };
   Search: { className?: string } | undefined;
   Progress: { className?: string } | undefined;

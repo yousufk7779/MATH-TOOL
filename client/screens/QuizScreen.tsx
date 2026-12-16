@@ -34,6 +34,9 @@ import {
   MISTAKE_CLASSES,
 } from "@/utils/mistake-book";
 import { SUBJECT_THEME, baseClass, isSeniorClass, quizSubjectsFor } from "@/utils/quizSubjects";
+// NEW DESIGN trial: main buttons in JiGUU pink, no purple
+import { useInNewDesign } from "@/new-design/frameContext";
+import { ACCENT as ND_ACCENT } from "@/new-design/theme";
 import { stripOptionLabels } from "@/utils/option-labels";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 import { generateChapterQuiz, hasChapterQuiz } from "@/utils/languageQuiz";
@@ -60,6 +63,8 @@ const QUIZ_GREEN = "#22C55E";
 const QUIZ_RED = "#EF4444";
 // A / B / C / D badge colours
 const LETTER_COLORS = ["#F59E0B", "#14B8A6", "#8B5CF6", "#EC4899"];
+// NEW DESIGN trial: the same badges without the purple C
+const ND_LETTER_COLORS = ["#F59E0B", "#14B8A6", "#3B82F6", "#EC4899"];
 // Quiz menu sizes: tools row, gaps, and the tallest a subject tile gets (below TILE_COMPACT it turns compact)
 const TOOLS_H = 64;
 const TOOLS_H_LAND = 44;
@@ -117,6 +122,7 @@ export default function QuizScreen() {
   // NEW DESIGN trial: a subject tile opens this screen with the subject chosen; its quiz starts at once
   const preset = route.params?.subject;
   const direct = mixed || !!preset;
+  const nd = useInNewDesign();
 
   const [viewState, setViewState] = useState<QuizState>("menu");
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
@@ -650,7 +656,7 @@ export default function QuizScreen() {
                       ? "wrong"
                       : "dim";
                 const badgeColor =
-                  state === "correct" ? QUIZ_GREEN : state === "wrong" ? QUIZ_RED : LETTER_COLORS[index % 4];
+                  state === "correct" ? QUIZ_GREEN : state === "wrong" ? QUIZ_RED : (nd ? ND_LETTER_COLORS : LETTER_COLORS)[index % 4];
 
                 return (
                   <Pressable
@@ -738,7 +744,7 @@ export default function QuizScreen() {
                 onPress={handleNext}
               >
                 <LinearGradient
-                  colors={theme.colors as any}
+                  colors={(nd ? ND_ACCENT : theme.colors) as any}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 0 }}
                   style={[styles.nextButton, isUrdu && styles.nextButtonUr]}
@@ -915,7 +921,7 @@ export default function QuizScreen() {
                     onPress={loadPractice}
                   >
                     <LinearGradient
-                      colors={theme.colors as any}
+                      colors={(nd ? ND_ACCENT : theme.colors) as any}
                       start={{ x: 0, y: 0 }}
                       end={{ x: 1, y: 0 }}
                       style={styles.resultPrimary}
@@ -941,7 +947,7 @@ export default function QuizScreen() {
                   onPress={resetQuiz}
                 >
                   <LinearGradient
-                    colors={theme.colors as any}
+                    colors={(nd ? ND_ACCENT : theme.colors) as any}
                     start={{ x: 0, y: 0 }}
                     end={{ x: 1, y: 0 }}
                     style={styles.resultPrimary}
@@ -959,7 +965,7 @@ export default function QuizScreen() {
                 onPress={() => startQuiz(quizSubject)}
               >
                 <LinearGradient
-                  colors={theme.colors as any}
+                  colors={(nd ? ND_ACCENT : theme.colors) as any}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 0 }}
                   style={[styles.resultPrimary, isUrdu && styles.resultPrimaryUr]}

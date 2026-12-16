@@ -1,7 +1,8 @@
 /**
- * NEW DESIGN side menu (☰ in the header): slides in from the left.
- * Photo + name (saved only on this phone), preferences, Share App (the EXISTING ShareModal),
- * About (the EXISTING About page), version.
+ * NEW DESIGN side menu (☰ in the header): slides in from the left. App items only, nothing that
+ * repeats the footer, the class screen or About (owner's list, 2026-12-16):
+ * photo + name (saved only on this phone) · Light theme · Share app (the EXISTING ShareModal) ·
+ * Rate / Update on Play Store · Privacy Policy (jiguuedtech.com) · About (the EXISTING page) · version.
  */
 import React, {
   ReactNode,
@@ -12,6 +13,7 @@ import React, {
 } from "react";
 import {
   Image,
+  Linking,
   Modal,
   Pressable,
   ScrollView,
@@ -29,14 +31,43 @@ import Feather from "@expo/vector-icons/Feather";
 import Constants from "expo-constants";
 
 import { ShareModal } from "@/components/ShareModal";
-import { ACCENT } from "@/new-design/theme";
+import { PINK } from "@/new-design/theme";
 import { useStore, profileStore } from "@/new-design/prefs";
 import { pickPhoto } from "@/new-design/photo";
 import { navRef } from "@/new-design/nav";
-import { PreferenceRows, Row } from "@/new-design/Settings";
+import { Row, ThemeRow } from "@/new-design/Settings";
 import { Avatar, Pressy, T, usePalette } from "@/new-design/ui";
 
 const sameerPhoto = require("../../assets/images/sameer-photo.jpg");
+const PLAY_STORE =
+  "https://play.google.com/store/apps/details?id=com.jiguu.mathtool";
+const PRIVACY = "https://jiguuedtech.com/privacy/";
+
+/** Sameer Sir's photo in a small circle: the whole head, centred, with a little of the shoulders */
+function SameerPhoto({ size = 40 }: { size?: number }) {
+  // the photo is 1080 × 1337; a little smaller than the circle and a little lower, so the top of the
+  // head is not cut by the circle
+  const w = size * 0.92;
+  return (
+    <View
+      style={[
+        styles.sameer,
+        { width: size, height: size, borderRadius: size / 2 },
+      ]}
+    >
+      <Image
+        source={sameerPhoto}
+        style={{
+          position: "absolute",
+          width: w,
+          height: (w * 1337) / 1080,
+          left: (size - w) / 2,
+          top: size * 0.07,
+        }}
+      />
+    </View>
+  );
+}
 
 const Ctx = createContext<{ open: () => void }>({ open: () => {} });
 /** opens the side menu */
@@ -140,9 +171,6 @@ function Drawer({
               <T weight="bold" size={17} color={p.text} numberOfLines={1}>
                 {name || "Your name"}
               </T>
-              <T size={12} color={p.text3}>
-                {name ? "My profile" : "Tap to add your name"}
-              </T>
             </Pressy>
           </View>
         </View>
@@ -155,35 +183,41 @@ function Drawer({
           }}
           showsVerticalScrollIndicator={false}
         >
-          <Row
-            icon="user"
-            colour="#4F8BFF"
-            label="Profile"
-            onPress={() => go("Profile")}
-          />
-          <View style={[styles.line, { backgroundColor: p.line }]} />
-          <PreferenceRows />
+          <ThemeRow />
           <View style={[styles.line, { backgroundColor: p.line }]} />
           <Row
             icon="share-2"
             colour="#FF7EB3"
-            label="Share App"
+            label="Share app"
             onPress={onShare}
+          />
+          <Row
+            icon="star"
+            colour="#FFB300"
+            label="Rate / Update on Play Store"
+            onPress={() => {
+              onClose();
+              Linking.openURL(PLAY_STORE).catch(() => {});
+            }}
+          />
+          <Row
+            icon="shield"
+            colour="#2ED19A"
+            label="Privacy Policy"
+            onPress={() => {
+              onClose();
+              Linking.openURL(PRIVACY).catch(() => {});
+            }}
           />
           <Row
             colour="#00C6FF"
             label="About"
             sub="Sameer Sir · Founder & Educator"
             onPress={() => go("AboutEducator")}
-            left={
-              <Image
-                source={sameerPhoto}
-                style={[styles.sameer, { borderColor: p.line }]}
-              />
-            }
+            left={<SameerPhoto />}
           />
           <T size={11.5} color={p.text3} style={styles.version}>
-            {`JiGUU · version ${Constants.expoConfig?.version ?? ""} · new design (trial)`}
+            {`JiGUU · version ${Constants.expoConfig?.version ?? ""}`}
           </T>
         </ScrollView>
       </Animated.View>
@@ -211,11 +245,11 @@ const styles = StyleSheet.create({
     height: 22,
     borderRadius: 11,
     borderWidth: 2,
-    backgroundColor: ACCENT[1],
+    backgroundColor: PINK,
     alignItems: "center",
     justifyContent: "center",
   },
   line: { height: 1, marginVertical: 6 },
-  sameer: { width: 34, height: 34, borderRadius: 17, borderWidth: 1 },
+  sameer: { overflow: "hidden", backgroundColor: "#F2F3F5" },
   version: { textAlign: "center", marginTop: 16 },
 });

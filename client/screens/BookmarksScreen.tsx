@@ -15,6 +15,8 @@ import { JiguuColors, Spacing, BorderRadius } from "@/constants/theme";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 import { Bookmark, getBookmarks, removeBookmark } from "@/utils/bookmarks";
 import { getHomeRoute } from "@/utils/navigation-utils";
+// NEW DESIGN trial: the page title shows only in the new design's label line; no purple
+import { useInNewDesign } from "@/new-design/frameContext";
 import { URDU_FONT, useUrduFonts } from "@/utils/urduFont";
 
 const GOLD = ["#FFE082", "#FFB300", "#FF8F00"];
@@ -33,6 +35,11 @@ const SUBJECT_STYLE: Record<string, { emoji: string; color: string }> = {
 };
 const styleOf = (s: string) =>
   SUBJECT_STYLE[s] || { emoji: "📘", color: "#FFB300" };
+// NEW DESIGN trial: the two purple subjects in other colours
+const ND_STYLE: Record<string, { emoji: string; color: string }> = {
+  "Social Science": { emoji: "🌍", color: "#FF8A65" },
+  "Political Science": { emoji: "🏛️", color: "#EF5350" },
+};
 const isUrdu = (t: string) => /[؀-ۿ]/.test(t);
 
 /** ⭐ My Important: the cards a student starred, for one class */
@@ -40,6 +47,8 @@ export default function BookmarksScreen() {
   const navigation = useNavigation<any>();
   const route = useRoute<RouteProp<RootStackParamList, "Bookmarks">>();
   const className = route.params?.className || "Class 10";
+  const nd = useInNewDesign();
+  const sOf = (s: string) => (nd && ND_STYLE[s]) || styleOf(s);
   const [items, setItems] = useState<Bookmark[] | null>(null);
   const [filter, setFilter] = useState("All");
   useUrduFonts(!!items?.some((b) => isUrdu(b.snippet + b.title)));
@@ -90,22 +99,30 @@ export default function BookmarksScreen() {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
-        <View style={styles.header}>
-          <LinearGradient
-            colors={GOLD as any}
-            start={{ x: 0, y: 0 }}
-            end={{ x: 1, y: 1 }}
-            style={styles.badge}
-          >
-            <ThemedText style={styles.badgeStar}>⭐</ThemedText>
-          </LinearGradient>
-          <ThemedText style={styles.title}>My Imp. Questions</ThemedText>
-          <ThemedText style={styles.sub}>
-            {items && items.length > 0
-              ? `${items.length} saved · ${className}`
-              : className}
-          </ThemedText>
-        </View>
+        {nd ? (
+          !!items?.length && (
+            <ThemedText
+              style={styles.sub}
+            >{`${items.length} saved`}</ThemedText>
+          )
+        ) : (
+          <View style={styles.header}>
+            <LinearGradient
+              colors={GOLD as any}
+              start={{ x: 0, y: 0 }}
+              end={{ x: 1, y: 1 }}
+              style={styles.badge}
+            >
+              <ThemedText style={styles.badgeStar}>⭐</ThemedText>
+            </LinearGradient>
+            <ThemedText style={styles.title}>My Imp. Questions</ThemedText>
+            <ThemedText style={styles.sub}>
+              {items && items.length > 0
+                ? `${items.length} saved · ${className}`
+                : className}
+            </ThemedText>
+          </View>
+        )}
 
         {items && items.length === 0 && (
           <View style={styles.empty}>
@@ -135,7 +152,7 @@ export default function BookmarksScreen() {
                   <ThemedText
                     style={[styles.filterText, on && styles.filterTextOn]}
                   >
-                    {s === "All" ? "All" : `${styleOf(s).emoji} ${s}`}
+                    {s === "All" ? "All" : `${sOf(s).emoji} ${s}`}
                   </ThemedText>
                 </Pressable>
               );
@@ -145,7 +162,7 @@ export default function BookmarksScreen() {
 
         {groups.map((g) => {
           const first = g[0];
-          const st = styleOf(first.subject);
+          const st = sOf(first.subject);
           return (
             <View key={first.chapterId} style={styles.group}>
               <View style={styles.groupHead}>

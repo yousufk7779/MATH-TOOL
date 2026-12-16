@@ -2,7 +2,7 @@
  * The one link between the old screens and the new design: ScreenWrapper looks for a frame here.
  * Only the new design's navigator provides one; the old design never does, so it is unchanged.
  */
-import { ComponentType, ReactNode, createContext } from "react";
+import { ComponentType, ReactNode, createContext, useContext } from "react";
 
 export interface FrameProps {
   children: ReactNode;
@@ -19,3 +19,6 @@ export interface FrameProps {
 export const NewFrameContext = createContext<ComponentType<FrameProps> | null>(
   null,
 );
+
+/** true inside the new design (old screens use it to hide their own page title, recolour purple) */
+export const useInNewDesign = () => useContext(NewFrameContext) !== null;

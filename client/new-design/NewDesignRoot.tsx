@@ -5,7 +5,8 @@
  * ScreenWrapper (frameContext.ts).
  *
  * To remove the trial: delete client/new-design/ and the small hooks marked "NEW DESIGN" in
- * App.tsx, ScreenWrapper.tsx, AboutEducatorScreen.tsx and QuizScreen.tsx.
+ * App.tsx, ScreenWrapper.tsx, RootStackNavigator.tsx (route params) and the reused screens
+ * (About, Quiz, Exam, Progress, Mistakes, Bookmarks).
  */
 import React from "react";
 import { DefaultTheme, NavigationContainer } from "@react-navigation/native";
@@ -15,7 +16,6 @@ import { StatusBar } from "expo-status-bar";
 // reused old screens
 import SolutionScreen from "@/screens/SolutionScreen";
 import MistakeBookScreen from "@/screens/MistakeBookScreen";
-import ExamScreen from "@/screens/ExamScreen";
 import BookmarksScreen from "@/screens/BookmarksScreen";
 import SearchScreen from "@/screens/SearchScreen";
 import ProgressScreen from "@/screens/ProgressScreen";
@@ -35,6 +35,7 @@ import NewClassScreen from "@/new-design/screens/ClassScreen";
 import PanelsScreen from "@/new-design/screens/PanelsScreen";
 import ChapterTilesScreen from "@/new-design/screens/ChapterTilesScreen";
 import QuizRoute from "@/new-design/screens/QuizRoute";
+import ExamRoute from "@/new-design/screens/ExamRoute";
 import ProfileScreen from "@/new-design/screens/ProfileScreen";
 
 import { Frame } from "@/new-design/Frame";
@@ -43,6 +44,8 @@ import { navRef } from "@/new-design/nav";
 import { SideMenuProvider } from "@/new-design/SideMenu";
 import { READING_BG } from "@/new-design/theme";
 import { usePalette } from "@/new-design/ui";
+// swaps the reused screens' purple subject colours while the new design is on
+import "@/new-design/subjectColours";
 
 const Stack = createNativeStackNavigator<any>();
 
@@ -101,7 +104,7 @@ export default function NewDesignRoot() {
 
             <Stack.Screen name="Solution" component={SolutionScreen} />
             <Stack.Screen name="Mistakes" component={MistakeBookScreen} />
-            <Stack.Screen name="Exam" component={ExamScreen} />
+            <Stack.Screen name="Exam" component={ExamRoute} />
             <Stack.Screen name="Bookmarks" component={BookmarksScreen} />
             <Stack.Screen name="Progress" component={ProgressScreen} />
             <Stack.Screen name="QuickNotes" component={QuickNotesScreen} />
@@ -136,16 +139,8 @@ export default function NewDesignRoot() {
               name="Class11Biology"
               component={Class11BiologyScreen}
             />
-            {/* the existing Search, shown as a centred pop-up over the current screen */}
-            <Stack.Screen
-              name="Search"
-              component={SearchScreen}
-              options={{
-                presentation: "transparentModal",
-                animation: "fade",
-                contentStyle: { backgroundColor: "transparent" },
-              }}
-            />
+            {/* the existing Search (footer "Search" tab) */}
+            <Stack.Screen name="Search" component={SearchScreen} />
           </Stack.Navigator>
         </SideMenuProvider>
       </NavigationContainer>

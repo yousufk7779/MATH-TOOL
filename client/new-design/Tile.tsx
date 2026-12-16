@@ -1,10 +1,18 @@
 /**
- * NEW DESIGN grid tile: two-tone diagonal gradient (the item's own old capsule colours), soft shine,
+ * NEW DESIGN grid tile: two-tone diagonal gradient (the item's own colours), soft shine,
  * icon (emoji in an outlined box) or a plain chapter number, white label that never breaks mid-word.
  * TileGrid lays tiles 2 per row (3 in landscape); an odd last tile spans the full row.
+ * Owner rules (2026-12-16): every tile on one screen has the SAME height (the height its longest name
+ * needs) and the same font size; chapter names are semibold, at most 3 lines; on a short list the tiles
+ * grow (up to 1.8×) to fill the screen between the header and the footer.
  */
-import React, { memo } from "react";
-import { StyleSheet, View } from "react-native";
+import React, { createContext, memo, useContext, useState } from "react";
+import {
+  LayoutChangeEvent,
+  StyleSheet,
+  View,
+  useWindowDimensions,
+} from "react-native";
 import { LinearGradient } from "expo-linear-gradient";
 import Animated, { FadeInDown } from "react-native-reanimated";
 
@@ -28,8 +36,59 @@ export interface TileItem {
 }
 
 const GAP = 10;
+const PAD_V = 12;
+const MAX_LINES = 3;
+const GROW = 1.8;
 
-// rough Noto Sans Bold glyph widths (em), to keep the longest word of a label on one line
+/** the height the tiles of a screen may fill (set by TileScreen; 0 = unknown) */
+export const FillHeight = createContext(0);
+
+/** label heights of every tile on the screen (all grids share them, so every tile gets one height) */
+type Group = {
+  h: Record<string, number>;
+  report: (key: string, h: number) => void;
+};
+export const TileGroup = createContext<Group>({ h: {}, report: () => {} });
+
+/** the screen-wide store behind TileGroup (TileScreen); starts again when the window width changes */
+export function useTileGroup(): Group {
+  const { width } = useWindowDimensions();
+  const [m, setM] = useState<{ w: number; h: Record<string, number> }>({
+    w: width,
+    h: {},
+  });
+  return {
+    h: m.w === width ? m.h : {},
+    report: (key, th) =>
+      setM((cur) => {
+        const h = cur.w === width ? cur.h : {};
+        if (Math.abs((h[key] ?? -1) - th) < 0.5) return cur;
+        return { w: width, h: { ...h, [key]: th } };
+      }),
+  };
+}
+
+/** columns of a grid */
+export const colsOf = (land: boolean) => (land ? 3 : 2);
+/** one cell's width */
+export const cellOf = (width: number, land: boolean) =>
+  Math.floor((width - GAP * (colsOf(land) - 1)) / colsOf(land));
+
+/** the one label size for these tiles (screens with several grids pass all their tiles) */
+export function labelSizeFor(
+  items: TileItem[],
+  cell: number,
+  base: number,
+): number {
+  return Math.min(
+    ...items.map((it) =>
+      fitFont(it.label, cell - 24 - leadOf(it) - badgeOf(it), base),
+    ),
+    base,
+  );
+}
+
+// rough Noto Sans glyph widths (em), to keep every word of a label on one line
 function wordWidth(word: string): number {
   let w = 0;
   for (const ch of word) {
@@ -42,7 +101,24 @@ function wordWidth(word: string): number {
   return w * 1.08;
 }
 
-/** font size at which every word of the label fits the line (labels wrap only between words) */
+/** lines a label needs at this size when it wraps only between words */
+function linesAt(label: string, lineWidth: number, size: number): number {
+  const space = 0.28 * size;
+  let lines = 1;
+  let cur = 0;
+  for (const word of label.split(/\s+/)) {
+    const w = wordWidth(word) * size;
+    if (cur === 0) cur = w;
+    else if (cur + space + w <= lineWidth) cur += space + w;
+    else {
+      lines++;
+      cur = w;
+    }
+  }
+  return lines;
+}
+
+/** the largest size (≤ base) at which every word fits a line and the label takes ≤ 3 lines */
 export function fitFont(
   label: string,
   lineWidth: number,
@@ -50,36 +126,45 @@ export function fitFont(
   min = 10.5,
 ): number {
   const longest = Math.max(...label.split(/\s+/).map(wordWidth), 1);
-  return Math.max(
-    min,
-    Math.min(base, Math.floor((lineWidth / longest) * 2) / 2),
-  );
+  for (let s = base; s > min; s -= 0.5) {
+    if (longest * s <= lineWidth && linesAt(label, lineWidth, s) <= MAX_LINES)
+      return s;
+  }
+  return min;
 }
+
+/** width left for the label in a tile */
+const leadOf = (it: TileItem) =>
+  it.icon ? 34 + 10 : it.number !== undefined ? 24 + 8 : 0;
+const badgeOf = (it: TileItem) => (it.badge !== undefined ? 34 : 0);
 
 export const GridTile = memo(function GridTile({
   item,
   width,
+  height,
+  size,
   index = 0,
-  minHeight = 80,
   urdu = false,
   centerLabel = false,
-  labelSize = 14.5,
+  onTextHeight,
 }: {
   item: TileItem;
   width: number;
+  /** the screen's one tile height */
+  height: number;
+  /** the screen's one label size */
+  size: number;
   index?: number;
-  minHeight?: number;
   urdu?: boolean;
   /** no icon or number: the label sits in the middle (class tiles) */
   centerLabel?: boolean;
-  labelSize?: number;
+  /** reports the label's own height, so the grid can give every tile the tallest one's height */
+  onTextHeight?: (key: string, h: number) => void;
 }) {
   const hasNum = item.number !== undefined;
-  const lead = item.icon ? 34 + 10 : hasNum ? 26 + 8 : 0;
-  const badgeW = item.badge !== undefined ? 34 : 0;
-  const lineWidth = width - 24 - lead - badgeW;
-  const size = urdu ? 15 : fitFont(item.label, lineWidth, labelSize);
   const dark = item.colors[item.colors.length - 1];
+  const onLayout = (e: LayoutChangeEvent) =>
+    onTextHeight?.(item.key, e.nativeEvent.layout.height);
 
   return (
     <Animated.View
@@ -96,7 +181,7 @@ export const GridTile = memo(function GridTile({
           styles.tile,
           urdu && styles.tileRtl,
           centerLabel && styles.tileCenter,
-          { minHeight, shadowColor: dark },
+          { height, shadowColor: dark },
         ]}
       >
         <LinearGradient
@@ -124,7 +209,8 @@ export const GridTile = memo(function GridTile({
         ) : null}
         <T
           color="#FFFFFF"
-          numberOfLines={urdu ? 3 : 4}
+          onLayout={onLayout}
+          numberOfLines={MAX_LINES + 1}
           textBreakStrategy="simple"
           android_hyphenationFrequency="none"
           maxFontSizeMultiplier={1.1}
@@ -133,7 +219,8 @@ export const GridTile = memo(function GridTile({
             urdu
               ? [styles.urdu, urduTextBox(size, 30, 2.2, 0.7)]
               : {
-                  fontFamily: FONT.bold,
+                  // chapter names: semibold (owner: not bold); subject and class names: bold
+                  fontFamily: hasNum ? FONT.semi : FONT.bold,
                   fontSize: size,
                   lineHeight: Math.round(size * 1.3),
                 },
@@ -162,6 +249,8 @@ export function TileGrid({
   centerLabel = false,
   labelSize,
   indexOffset = 0,
+  fill = false,
+  reserve = 0,
 }: {
   items: TileItem[];
   /** the width the grid may use */
@@ -171,14 +260,37 @@ export function TileGrid({
   centerLabel?: boolean;
   labelSize?: number;
   indexOffset?: number;
+  /** short lists: grow the tiles to fill the screen (portrait) */
+  fill?: boolean;
+  /** height of other content on the screen that the tiles must leave room for */
+  reserve?: number;
 }) {
   const land = useIsLandscape();
-  const cols = land ? 3 : 2;
-  const cell = Math.floor((width - GAP * (cols - 1)) / cols);
+  const fillHeight = useContext(FillHeight);
+  const group = useContext(TileGroup);
+  const heights = group.h;
+
+  const cols = colsOf(land);
+  const cell = cellOf(width, land);
   const rows: TileItem[][] = [];
   for (let i = 0; i < items.length; i += cols)
     rows.push(items.slice(i, i + cols));
-  const h = minHeight ?? (land ? 64 : 80);
+
+  // one label size for the whole screen: the size the longest name needs (tiles are 24 px padded)
+  const base = labelSize ?? (urdu ? 15 : 14.5);
+  const size = urdu ? base : labelSizeFor(items, cell, base);
+
+  // one height for the whole screen: the tallest label, at least the normal height
+  const normal = minHeight ?? (land ? 64 : 80);
+  const tallest = Math.max(0, ...Object.values(heights));
+  let h = Math.max(normal, Math.ceil(tallest) + PAD_V * 2);
+  if (fill && !land && fillHeight > 0 && rows.length) {
+    const room = (fillHeight - reserve - GAP * (rows.length - 1)) / rows.length;
+    h = Math.max(h, Math.min(room, h * GROW));
+  }
+  h = Math.floor(h);
+
+  const onTextHeight = group.report;
 
   return (
     <View style={{ gap: GAP, width }}>
@@ -200,10 +312,11 @@ export function TileGrid({
                 item={it}
                 index={indexOffset + r * cols + c}
                 width={full ? width : cell}
-                minHeight={h}
+                height={h}
+                size={size}
                 urdu={urdu}
                 centerLabel={centerLabel}
-                labelSize={labelSize}
+                onTextHeight={onTextHeight}
               />
             ))}
           </View>
@@ -217,13 +330,11 @@ const styles = StyleSheet.create({
   row: { flexDirection: "row", gap: GAP, alignItems: "stretch" },
   rowRtl: { flexDirection: "row-reverse" },
   tile: {
-    flex: 1,
     borderRadius: Radius.tile,
     flexDirection: "row",
     alignItems: "center",
     gap: 10,
     paddingHorizontal: 12,
-    paddingVertical: 8,
     overflow: "hidden",
     shadowOpacity: 0.35,
     shadowRadius: 8,
@@ -253,13 +364,13 @@ const styles = StyleSheet.create({
   },
   emoji: { fontSize: 17, lineHeight: 22, textAlign: "center" },
   num: {
-    minWidth: 26,
-    fontSize: 18,
-    lineHeight: 24,
+    minWidth: 24,
+    fontSize: 17,
+    lineHeight: 22,
     textAlign: "center",
     includeFontPadding: false,
   },
-  label: { flex: 1, includeFontPadding: false, textAlignVertical: "center" },
+  label: { flex: 1, includeFontPadding: false },
   labelCenter: { textAlign: "center", includeFontPadding: false },
   urdu: {
     flex: 1,

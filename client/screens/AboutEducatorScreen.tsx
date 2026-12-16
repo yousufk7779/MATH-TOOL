@@ -25,6 +25,8 @@ import sameerPhoto from "../../assets/images/sameer-photo.jpg";
 import { JiguuLogo } from "@/components/JiguuLogo";
 import { useIsLandscape } from "@/hooks/useIsLandscape";
 import { DesignSwitchRow } from "@/new-design/DesignSwitchRow"; // NEW DESIGN trial
+// NEW DESIGN trial: the page title shows only in the new design's label line; no purple
+import { useInNewDesign } from "@/new-design/frameContext";
 
 const OFFLINE_TITLE = "You're Currently Offline";
 const OFFLINE_MESSAGE =
@@ -39,6 +41,9 @@ const SECTION = {
   sources: ["#00F260", "#0575E6"],
   thanks: ["#FDC830", "#F37335"],
 } as const;
+
+// NEW DESIGN trial: Official Portals without purple
+const ND_SECTION = { ...SECTION, portals: ["#FF5F6D", "#C62828"] } as const;
 
 // "Why JiGUU?" points: icon, its colours, title and one short line
 const FEATURES: {
@@ -133,6 +138,15 @@ const FEATURES: {
   },
 ];
 
+// NEW DESIGN trial: the two purple feature colours swapped
+const ND_FEATURES = FEATURES.map((f) =>
+  f.colors[0] === "#8E2DE2"
+    ? { ...f, colors: ["#FF5F6D", "#C62828"] as const }
+    : f.colors[0] === "#E040FB"
+      ? { ...f, colors: ["#1DE9B6", "#00897B"] as const }
+      : f,
+);
+
 // Lightweight connectivity check: a quick request to google.com with a short timeout.
 async function isOnline(): Promise<boolean> {
   const controller = new AbortController();
@@ -152,6 +166,10 @@ async function isOnline(): Promise<boolean> {
 }
 
 function AboutEducatorScreen() {
+  // NEW DESIGN trial: purple colours swapped
+  const nd = useInNewDesign();
+  const SECTION_C = nd ? ND_SECTION : SECTION;
+  const FEATURES_C = nd ? ND_FEATURES : FEATURES;
   const [offlineVisible, setOfflineVisible] = useState(false);
   // landscape: the feature list in two columns
   const land = useIsLandscape();
@@ -183,7 +201,7 @@ function AboutEducatorScreen() {
         onRequestClose={() => setOfflineVisible(false)}
       >
         <View style={styles.modalOverlay}>
-          <Card colors={SECTION.educator} style={styles.modalCard}>
+          <Card colors={SECTION_C.educator} style={styles.modalCard}>
             <ThemedText style={styles.modalTitle}>{OFFLINE_TITLE}</ThemedText>
             <ThemedText style={styles.modalMessage}>
               {OFFLINE_MESSAGE}
@@ -206,10 +224,10 @@ function AboutEducatorScreen() {
         {/* NEW DESIGN trial */}
         <DesignSwitchRow />
         {/* 1. About Educator */}
-        <Section title="ABOUT EDUCATOR" colors={SECTION.educator}>
-          <Card colors={SECTION.educator}>
+        <Section title="ABOUT EDUCATOR" colors={SECTION_C.educator}>
+          <Card colors={SECTION_C.educator}>
             <LinearGradient
-              colors={SECTION.educator as any}
+              colors={SECTION_C.educator as any}
               start={{ x: 0, y: 0 }}
               end={{ x: 1, y: 1 }}
               style={styles.photoRing}
@@ -226,7 +244,7 @@ function AboutEducatorScreen() {
             <ThemedText style={styles.role}>
               {"Founder & Lead Educator, JiGUU EdTech\nTechnology Educator, Author and Mentor"}
             </ThemedText>
-            <Divider colors={SECTION.educator} />
+            <Divider colors={SECTION_C.educator} />
             <ThemedText style={styles.bodyText}>
               Sameer Sir (Sameer Khan / Sumeer Yousaf Khan) is a Technology
               Educator, Author and Mentor with over a decade of
@@ -248,8 +266,8 @@ function AboutEducatorScreen() {
         </Section>
 
         {/* 2. About JiGUU */}
-        <Section title="ABOUT JiGUU" colors={SECTION.about}>
-          <Card colors={SECTION.about}>
+        <Section title="ABOUT JiGUU" colors={SECTION_C.about}>
+          <Card colors={SECTION_C.about}>
             <View style={styles.logoCenter}>
               <JiguuLogo
                 size="medium"
@@ -257,7 +275,7 @@ function AboutEducatorScreen() {
                 subtitleSuffix="Study Smarter"
               />
             </View>
-            <Divider colors={SECTION.about} />
+            <Divider colors={SECTION_C.about} />
             <ThemedText style={styles.bodyText}>
               JiGUU is an ultra-lightweight, 100% offline, and completely free &
               ad-free Android learning platform designed for students of Classes
@@ -276,15 +294,15 @@ function AboutEducatorScreen() {
         </Section>
 
         {/* 3. Why JiGUU? */}
-        <Section title="WHY JiGUU?" colors={SECTION.why}>
-          <Card colors={SECTION.why} tight>
+        <Section title="WHY JiGUU?" colors={SECTION_C.why}>
+          <Card colors={SECTION_C.why} tight>
             <View style={land ? styles.featureGrid : undefined}>
-              {FEATURES.map((f, i) => (
+              {FEATURES_C.map((f, i) => (
                 <FeatureRow
                   key={f.title}
                   {...f}
                   half={land}
-                  last={i >= FEATURES.length - (land ? 2 : 1)}
+                  last={i >= FEATURES_C.length - (land ? 2 : 1)}
                 />
               ))}
             </View>
@@ -292,8 +310,8 @@ function AboutEducatorScreen() {
         </Section>
 
         {/* 4. Official Portals & Connect */}
-        <Section title="OFFICIAL PORTALS & CONNECT" colors={SECTION.portals}>
-          <Card colors={SECTION.portals} tight>
+        <Section title="OFFICIAL PORTALS & CONNECT" colors={SECTION_C.portals}>
+          <Card colors={SECTION_C.portals} tight>
             <PortalLink
               icon="globe"
               colors={["#00C6FF", "#0072FF"]}
@@ -320,8 +338,8 @@ function AboutEducatorScreen() {
         </Section>
 
         {/* 5. Disclaimer & Official Sources (Google Play: government information policy) */}
-        <Section title="DISCLAIMER & SOURCES" colors={SECTION.sources}>
-          <Card colors={SECTION.sources}>
+        <Section title="DISCLAIMER & SOURCES" colors={SECTION_C.sources}>
+          <Card colors={SECTION_C.sources}>
             <ThemedText style={styles.bodyText}>
               JiGUU is an independent, private educational app made by JiGUU
               EdTech. It does not represent any government entity and is not
@@ -334,7 +352,7 @@ function AboutEducatorScreen() {
               bodies. Visit their websites for the original textbooks and
               official information:
             </ThemedText>
-            <Divider colors={SECTION.sources} />
+            <Divider colors={SECTION_C.sources} />
             <PortalLink
               icon="book"
               colors={["#F7971E", "#FFD200"]}
@@ -361,8 +379,8 @@ function AboutEducatorScreen() {
         </Section>
 
         {/* 6. Note of Thanks */}
-        <Section title="NOTE OF THANKS" colors={SECTION.thanks} last>
-          <Card colors={SECTION.thanks}>
+        <Section title="NOTE OF THANKS" colors={SECTION_C.thanks} last>
+          <Card colors={SECTION_C.thanks}>
             <ThemedText style={styles.quoteMark}>“</ThemedText>
             <ThemedText style={styles.quoteText}>
               I am sincerely grateful to my students, fellow educators, and

@@ -1,70 +1,63 @@
 /**
  * NEW DESIGN one-screen panels: tapping Science (9–10), Social Science (7–10), English (all classes)
  * or Urdu (8–10) opens ONE screen where every part (Physics, History, Prose, حصۂ نثر …) is a panel with
- * its chapter tiles. Parts, names, topics and colours are those of the old chooser screens.
+ * its chapter tiles. Parts, names and topics are those of the old chooser screens; their colours too,
+ * except that purple ones are replaced (owner: no purple in the new design).
  */
 import React from "react";
 import { ActivityIndicator, View } from "react-native";
 import { useNavigation, useRoute } from "@react-navigation/native";
 
-import { JiguuColors } from "@/constants/theme";
 import { otherSubjectsData, getChapterGradient } from "@/data/chapters";
 import { useUrduFonts } from "@/utils/urduFont";
 import { Panel } from "@/new-design/Panel";
-import { TileGrid } from "@/new-design/Tile";
+import { useIsLandscape } from "@/hooks/useIsLandscape";
+import { PART_COLOURS as C } from "@/new-design/theme";
+import { TileGrid, TileItem, cellOf, labelSizeFor } from "@/new-design/Tile";
 import { usePalette } from "@/new-design/ui";
 import { TileScreen, useContentWidth } from "@/new-design/screens/TileScreen";
 
-const G = JiguuColors.gradients;
 type Part = { topic: string; title: string; colors: string[] };
 
 // old chooser screens, part by part (same names, topics and capsule colours)
 const ENGLISH_5: Part[] = [
-  { topic: "Prose", title: "Prose", colors: ["#EC008C", "#FC6767"] },
-  { topic: "Poetry", title: "Poetry", colors: ["#00C6FF", "#0072FF"] },
-  {
-    topic: "Short Stories",
-    title: "Short Stories",
-    colors: ["#F39C12", "#D35400"],
-  },
-  { topic: "Play", title: "Play", colors: ["#00B09B", "#96C93D"] },
+  { topic: "Prose", title: "Prose", colors: C.pink },
+  { topic: "Poetry", title: "Poetry", colors: C.sky },
+  { topic: "Short Stories", title: "Short Stories", colors: C.amber },
+  { topic: "Play", title: "Play", colors: C.green },
   {
     topic: "Grammar & Writing Skills",
     title: "Grammar & Writing",
-    colors: ["#E040FB", "#7B1FA2"],
+    colors: C.teal,
   },
 ];
 const SENIOR_ENGLISH = (a: string, b: string): Part[] => [
-  { topic: a, title: a, colors: ["#FF416C", "#FF4B2B"] },
-  { topic: b, title: b, colors: ["#4776E6", "#8E54E9"] },
-  {
-    topic: "Writing & Grammar",
-    title: "Writing & Grammar",
-    colors: ["#F39C12", "#D35400"],
-  },
+  { topic: a, title: a, colors: C.red },
+  { topic: b, title: b, colors: C.sky },
+  { topic: "Writing & Grammar", title: "Writing & Grammar", colors: C.amber },
 ];
 const SST = (polTitle: string, economics: boolean): Part[] => [
-  { topic: "History", title: "History", colors: G.deepOrange },
-  { topic: "Geography", title: "Geography", colors: G.green },
-  { topic: "Civics", title: polTitle, colors: G.purple },
+  { topic: "History", title: "History", colors: C.orange },
+  { topic: "Geography", title: "Geography", colors: C.greenLeaf },
+  { topic: "Civics", title: polTitle, colors: C.sky },
   ...(economics
-    ? [{ topic: "Economics", title: "Economics", colors: G.gold }]
+    ? [{ topic: "Economics", title: "Economics", colors: C.gold }]
     : []),
 ];
 const URDU_PROSE: Part = {
   topic: "Prose",
   title: "حصۂ نثر",
-  colors: ["#EC008C", "#FC6767"],
+  colors: C.pink,
 };
 const URDU_GHAZALS: Part = {
   topic: "Ghazals",
   title: "غزلیات",
-  colors: ["#00C6FF", "#0072FF"],
+  colors: C.sky,
 };
 const URDU_GRAMMAR: Part = {
   topic: "Grammar & Writing",
   title: "قواعد اور تخلیقی کام",
-  colors: ["#E040FB", "#7B1FA2"],
+  colors: C.teal,
 };
 
 const SCREENS: Record<
@@ -82,12 +75,8 @@ const SCREENS: Record<
     className: "Class 7",
     title: "English",
     parts: [
-      { topic: "Melody", title: "Melody", colors: ["#EC008C", "#FC6767"] },
-      {
-        topic: "Let's Read",
-        title: "Let's Read",
-        colors: ["#00C6FF", "#0072FF"],
-      },
+      { topic: "Melody", title: "Melody", colors: C.pink },
+      { topic: "Let's Read", title: "Let's Read", colors: C.sky },
     ],
   },
   Class8English: {
@@ -149,17 +138,14 @@ const SCREENS: Record<
   Class8Urdu: {
     subject: "Class 8 Urdu",
     className: "Class 8",
-    title: "اردو",
+    title: "Urdu",
     urdu: true,
-    parts: [
-      URDU_PROSE,
-      { topic: "Nazms", title: "حصۂ نظم", colors: ["#F39C12", "#D35400"] },
-    ],
+    parts: [URDU_PROSE, { topic: "Nazms", title: "حصۂ نظم", colors: C.amber }],
   },
   Class9Urdu: {
     subject: "Class 9 Urdu",
     className: "Class 9",
-    title: "اردو",
+    title: "Urdu",
     urdu: true,
     parts: [
       URDU_PROSE,
@@ -167,7 +153,7 @@ const SCREENS: Record<
       {
         topic: "Nazms",
         title: "نظمیں اور مثنوی",
-        colors: ["#F39C12", "#D35400"],
+        colors: C.amber,
       },
       URDU_GRAMMAR,
     ],
@@ -175,7 +161,7 @@ const SCREENS: Record<
   Class10Urdu: {
     subject: "Class 10 Urdu",
     className: "Class 10",
-    title: "اردو",
+    title: "Urdu",
     urdu: true,
     parts: [
       URDU_PROSE,
@@ -183,12 +169,12 @@ const SCREENS: Record<
       {
         topic: "Qasida, Naat & Marsiya",
         title: "قصیدہ، نعت اور مرثیہ",
-        colors: ["#00B09B", "#96C93D"],
+        colors: C.green,
       },
       {
         topic: "Nazms, Rubaiyat & Qita",
         title: "نظمیں، رباعیات اور قطعہ",
-        colors: ["#F39C12", "#D35400"],
+        colors: C.amber,
       },
       URDU_GRAMMAR,
     ],
@@ -196,9 +182,9 @@ const SCREENS: Record<
 };
 
 const SCIENCE_PARTS: Part[] = [
-  { topic: "Physics", title: "Physics", colors: G.deepOrange },
-  { topic: "Chemistry", title: "Chemistry", colors: G.purple },
-  { topic: "Biology", title: "Life Science", colors: G.green },
+  { topic: "Physics", title: "Physics", colors: C.orange },
+  { topic: "Chemistry", title: "Chemistry", colors: C.sky },
+  { topic: "Biology", title: "Life Science", colors: C.greenLeaf },
 ];
 
 export default function PanelsScreen() {
@@ -206,6 +192,7 @@ export default function PanelsScreen() {
   const route = useRoute<any>();
   const p = usePalette();
   const width = useContentWidth();
+  const land = useIsLandscape();
 
   // Science (Class 9 and 10) keeps the old ScienceTopics route and its params
   const cfg =
@@ -225,6 +212,28 @@ export default function PanelsScreen() {
   const urdu = !!cfg.urdu;
   // panel padding (12) + border on each side
   const inner = width - 2 * 12 - 3;
+  const tilesOf = (topic: string): TileItem[] =>
+    (otherSubjectsData[cfg.subject]?.[topic] ?? []).map((c) => ({
+      key: c.id,
+      label: c.name,
+      number: c.number,
+      colors: getChapterGradient(c.id),
+      testID: `chapter-card-${c.id}`,
+      onPress: () =>
+        navigation.navigate("Solution", {
+          chapterId: c.id,
+          chapterName: c.name,
+          className: cfg.className,
+        }),
+    }));
+  // one label size for every panel of the screen
+  const size = urdu
+    ? 15
+    : labelSizeFor(
+        cfg.parts.flatMap((part) => tilesOf(part.topic)),
+        cellOf(inner, land),
+        13,
+      );
   // tile fade-in keeps counting across panels
   const offsets: number[] = [];
   cfg.parts.reduce((n, part, i) => {
@@ -233,14 +242,14 @@ export default function PanelsScreen() {
   }, 0);
 
   return (
-    <TileScreen title={cfg.title} urdu={urdu}>
+    <TileScreen label={`${cfg.className} ${cfg.title}`}>
       {urdu && !urduReady ? (
         <ActivityIndicator size="large" color={p.text2} />
       ) : (
         <View style={{ width, gap: 12 }}>
           {cfg.parts.map((part, i) => {
-            const chapters = otherSubjectsData[cfg.subject]?.[part.topic] ?? [];
-            if (!chapters.length) return null;
+            const items = tilesOf(part.topic);
+            if (!items.length) return null;
             return (
               <Panel
                 key={part.topic}
@@ -253,21 +262,9 @@ export default function PanelsScreen() {
                   width={inner}
                   urdu={urdu}
                   minHeight={urdu ? 70 : 66}
-                  labelSize={13.5}
+                  labelSize={size}
                   indexOffset={offsets[i]}
-                  items={chapters.map((c) => ({
-                    key: c.id,
-                    label: c.name,
-                    number: c.number,
-                    colors: getChapterGradient(c.id),
-                    testID: `chapter-card-${c.id}`,
-                    onPress: () =>
-                      navigation.navigate("Solution", {
-                        chapterId: c.id,
-                        chapterName: c.name,
-                        className: cfg.className,
-                      }),
-                  }))}
+                  items={items}
                 />
               </Panel>
             );

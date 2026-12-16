@@ -1,10 +1,14 @@
 /**
  * NEW DESIGN frame, the same on every screen:
- *   header (☰, ‹ back on inner screens, JiGUU logo, student photo)
- *   thin line under it (🔍 search pop-up · small title · Aa on chapter pages)
+ *   header (☰, ‹ back on inner screens, JiGUU logo with "Learn Smart . Study Smarter", student photo),
+ *   ending with ONE thin light line
+ *   grey label line on the plain screen background: where you are ("Class 12 English · Chapter 1"),
+ *   left-aligned; "Aa" at its right end on chapter pages
  *   content
- *   footer: My Progress · Exam Mode · (HOME) · My Mistakes · My Class
- * Old screens get it through ScreenWrapper (frameContext.ts); new screens use it directly with `themed`.
+ *   footer: My Progress · Exam Mode · (HOME) · My Mistakes · Search
+ * Dark theme: header and footer are the screen's own navy. Light theme: they are white. Never grey.
+ * Old screens get the frame through ScreenWrapper (frameContext.ts); new screens use it with `themed`
+ * and pass their own `label`.
  */
 import React, { useState } from "react";
 import { Pressable, StyleSheet, View } from "react-native";
@@ -14,37 +18,42 @@ import { LinearGradient } from "expo-linear-gradient";
 import Feather from "@expo/vector-icons/Feather";
 
 import { FontSizeButton } from "@/components/FontSizeButton";
-import { JiguuLogo } from "@/components/JiguuLogo";
 import { useIsLandscape } from "@/hooks/useIsLandscape";
-import { URDU_FONT_BOLD, urduTextBox } from "@/utils/urduFont";
-import { followClass } from "@/utils/daily-challenge";
 import {
   ACCENT,
   CLASS_TILES,
+  DARK,
+  FONT,
   FOOTER_COLOURS,
   FOOTER_COLOURS_LIGHT,
   Palette,
   READING_BG,
-  DARK,
   accentText,
   withAlpha,
 } from "@/new-design/theme";
 import { useStore, lastClassStore } from "@/new-design/prefs";
-import { CLASS_ROUTE, FooterTab, classOf, footerTabOf } from "@/new-design/nav";
+import {
+  CLASS_ROUTE,
+  FooterTab,
+  classOf,
+  footerTabOf,
+  routeLabel,
+} from "@/new-design/nav";
 import { useSideMenu } from "@/new-design/SideMenu";
+import { NdLogo } from "@/new-design/Logo";
 import { Avatar, Popup, Pressy, T, usePalette } from "@/new-design/ui";
 import type { FrameProps } from "@/new-design/frameContext";
 
 export function Frame({
   children,
-  title,
-  titleColor,
+  label,
   confirmLeave,
-  urdu,
   fontSize,
   focusLandscape,
   themed = false,
 }: FrameProps & {
+  /** the grey "where you are" line; reused old screens get it from their route */
+  label?: string;
   /** new screens: the content follows the theme (light / dark); old screens stay dark */
   themed?: boolean;
 }) {
@@ -53,10 +62,6 @@ export function Frame({
   const navigation = useNavigation<any>();
   const insets = useSafeAreaInsets();
   const land = useIsLandscape();
-
-  if (route.name === "Search") {
-    return <SearchPopup p={p}>{children}</SearchPopup>;
-  }
 
   const leave = (go: () => void) => (confirmLeave ? confirmLeave(go) : go());
   const isHome = route.name === "ClassSelector";
@@ -67,29 +72,48 @@ export function Frame({
       navigation.reset({ index: 0, routes: [{ name: "ClassSelector" }] }),
     );
   const cls = classOf(route);
-  const openSearch = () =>
-    navigation.navigate(
-      "Search",
-      cls && !isHome ? { className: cls } : undefined,
-    );
   const hideFooter = land && !!focusLandscape;
+  const contentBg = themed ? p.bg : READING_BG;
+  // the label sits on the content's background: old screens are navy in both themes
+  const labelColour = themed ? p.label : DARK.label;
+  const text = label ?? routeLabel(route);
 
   return (
-    <View
-      style={[styles.root, { backgroundColor: themed ? p.bg : READING_BG }]}
-    >
-      <Header
-        p={DARK}
-        land={land}
-        canBack={canBack}
-        onBack={back}
-        onHome={home}
-        onSearch={openSearch}
-        title={title}
-        titleColor={titleColor}
-        urdu={urdu}
-        fontSize={fontSize}
-      />
+    <View style={[styles.root, { backgroundColor: contentBg }]}>
+      <Header p={p} land={land} canBack={canBack} onBack={back} onHome={home} />
+      <View
+        style={[
+          styles.labelLine,
+          {
+            height: land ? 26 : 32,
+            paddingLeft: insets.left + 16,
+            paddingRight: insets.right + 10,
+          },
+        ]}
+      >
+        <T
+          numberOfLines={1}
+          adjustsFontSizeToFit
+          minimumFontScale={0.75}
+          maxFontSizeMultiplier={1.1}
+          color={labelColour}
+          style={styles.label}
+        >
+          {text}
+        </T>
+        {fontSize ? (
+          <FontSizeButton
+            small
+            style={[
+              styles.aa,
+              {
+                backgroundColor: withAlpha("#00C6FF", 0.12),
+                borderColor: withAlpha("#00C6FF", 0.45),
+              },
+            ]}
+          />
+        ) : null}
+      </View>
       <View
         style={[
           styles.content,
@@ -99,12 +123,7 @@ export function Frame({
         {children}
       </View>
       {hideFooter ? (
-        <View
-          style={{
-            height: insets.bottom,
-            backgroundColor: themed ? p.bg : READING_BG,
-          }}
-        />
+        <View style={{ height: insets.bottom, backgroundColor: contentBg }} />
       ) : (
         <Footer
           p={p}
@@ -119,7 +138,7 @@ export function Frame({
   );
 }
 
-/* ───────────── header + the thin line under it ───────────── */
+/* ───────────── header ───────────── */
 
 function IconBtn({
   name,
@@ -153,62 +172,16 @@ function Header({
   canBack,
   onBack,
   onHome,
-  onSearch,
-  title,
-  titleColor,
-  urdu,
-  fontSize,
 }: {
   p: Palette;
   land: boolean;
   canBack: boolean;
   onBack: () => void;
   onHome: () => void;
-  onSearch: () => void;
-  title?: string;
-  titleColor?: string;
-  urdu?: boolean;
-  fontSize?: boolean;
 }) {
   const insets = useSafeAreaInsets();
   const menu = useSideMenu();
   const navigation = useNavigation<any>();
-  const titleText = title ? (
-    <T
-      numberOfLines={1}
-      maxFontSizeMultiplier={1.1}
-      color={titleColor || p.text}
-      style={
-        urdu ? [styles.urduTitle, urduTextBox(15, 30, 2.1, 0.6)] : styles.title
-      }
-    >
-      {title}
-    </T>
-  ) : null;
-  const aa = fontSize ? (
-    <FontSizeButton
-      small
-      style={[
-        styles.aa,
-        {
-          backgroundColor: withAlpha("#00C6FF", 0.12),
-          borderColor: withAlpha("#00C6FF", 0.45),
-        },
-      ]}
-    />
-  ) : null;
-  const search = (
-    <Pressy
-      onPress={onSearch}
-      hitSlop={8}
-      scaleTo={0.9}
-      style={styles.search}
-      accessibilityLabel="Search"
-    >
-      <Feather name="search" size={land ? 17 : 18} color={accentText(p)} />
-    </Pressy>
-  );
-
   return (
     <View
       style={[
@@ -216,10 +189,9 @@ function Header({
         {
           paddingTop: insets.top,
           paddingLeft: insets.left + 8,
-          paddingRight: insets.right + 10,
-          backgroundColor: p.surface,
-          borderBottomColor: p.line,
-          shadowColor: p.shadow,
+          paddingRight: insets.right + 12,
+          backgroundColor: p.bar,
+          borderBottomColor: p.barLine,
         },
       ]}
     >
@@ -235,7 +207,6 @@ function Header({
               label="Back"
             />
           ) : null}
-          {land ? search : null}
         </View>
         <Pressable
           onPress={onHome}
@@ -243,15 +214,9 @@ function Header({
           accessibilityLabel="JiGUU home"
           style={styles.logoWrap}
         >
-          {land && title ? (
-            titleText
-          ) : (
-            // the original JiGUU logo and subtitle, unchanged (white letters: the header stays navy)
-            <JiguuLogo size="small" showSubtitle />
-          )}
+          <NdLogo p={p} />
         </Pressable>
         <View style={[styles.side, styles.sideRight]}>
-          {land ? aa : null}
           <Pressy
             onPress={() => navigation.navigate("Profile")}
             scaleTo={0.92}
@@ -261,52 +226,48 @@ function Header({
           </Pressy>
         </View>
       </View>
-      {land ? null : (
-        <View style={[styles.subline, { borderTopColor: p.line }]}>
-          {search}
-          <View style={styles.subTitle} pointerEvents="none">
-            {titleText}
-          </View>
-          <View style={styles.subRight}>{aa}</View>
-        </View>
-      )}
     </View>
   );
 }
 
 /* ───────────── footer with the raised Home button ───────────── */
 
-const TABS: {
-  key: Exclude<FooterTab, "home">;
-  label: string;
-  icon: keyof typeof Feather.glyphMap;
-}[] = [
-  {
-    key: "progress",
-    label: "My Progress",
-    icon: "bar-chart-2",
-  },
-  {
-    key: "exam",
-    label: "Exam Mode",
-    icon: "clock",
-  },
-  {
-    key: "mistakes",
-    label: "My Mistakes",
-    icon: "x-octagon",
-  },
-  {
-    key: "myClass",
-    label: "My Class",
-    icon: "grid",
-  },
+type Tab = Exclude<FooterTab, "home">;
+const TABS: { key: Tab; label: string }[] = [
+  { key: "progress", label: "My Progress" },
+  { key: "exam", label: "Exam Mode" },
+  { key: "mistakes", label: "My Mistakes" },
+  { key: "search", label: "Search" },
 ];
-const ROUTE_OF: Record<string, string> = {
+const ROUTE_OF: Record<Tab, string> = {
   progress: "Progress",
   exam: "Exam",
   mistakes: "Mistakes",
+  search: "Search",
 };
+
+/** footer icons; My Mistakes = a notebook with a small ✕ */
+function TabIcon({
+  k,
+  size,
+  colour,
+}: {
+  k: Tab;
+  size: number;
+  colour: string;
+}) {
+  if (k === "mistakes")
+    return (
+      <View>
+        <Feather name="book" size={size} color={colour} />
+        <View style={[styles.xBadge, { backgroundColor: colour }]}>
+          <Feather name="x" size={9} color="#FFFFFF" />
+        </View>
+      </View>
+    );
+  const name = { progress: "bar-chart-2", exam: "clock", search: "search" }[k];
+  return <Feather name={name as any} size={size} color={colour} />;
+}
 
 function Footer({
   p,
@@ -326,25 +287,21 @@ function Footer({
   const insets = useSafeAreaInsets();
   const navigation = useNavigation<any>();
   const lastClass = useStore(lastClassStore);
-  const [pickFor, setPickFor] = useState<string | null>(null);
+  const [pickFor, setPickFor] = useState<Tab | null>(null);
   const active = footerTabOf(routeName);
 
-  const open = (key: string, c: string) => {
+  const open = (key: Tab, c: string) => {
     lastClassStore.set(c);
-    if (key === "myClass") {
-      followClass(c);
-      leave(() =>
-        navigation.reset({
-          index: 1,
-          routes: [{ name: "ClassSelector" }, { name: CLASS_ROUTE[c] }],
-        }),
-      );
-    } else leave(() => navigation.navigate(ROUTE_OF[key], { className: c }));
+    leave(() => navigation.navigate(ROUTE_OF[key], { className: c }));
   };
-  const press = (key: string) => {
-    // the class of the screen in front, else the class opened last, else ask once
-    const c = (key === "myClass" ? lastClass || cls : cls || lastClass) || "";
-    if (c && CLASS_ROUTE[c]) open(key, c);
+  const press = (key: Tab) => {
+    // the class of the screen in front, else the class opened last
+    const c = cls || lastClass || "";
+    if (key === "search")
+      leave(() =>
+        navigation.navigate("Search", c ? { className: c } : undefined),
+      );
+    else if (c && CLASS_ROUTE[c]) open(key, c);
     else setPickFor(key);
   };
 
@@ -367,10 +324,10 @@ function Footer({
           style={[
             styles.pill,
             land && styles.pillLand,
-            on && { backgroundColor: withAlpha(colour, 0.14) },
+            on && { backgroundColor: withAlpha(colour, 0.16) },
           ]}
         >
-          <Feather name={t.icon} size={land ? 18 : 21} color={colour} />
+          <TabIcon k={t.key} size={land ? 18 : 21} colour={colour} />
         </View>
         <T
           size={10.5}
@@ -391,8 +348,8 @@ function Footer({
       style={[
         styles.footer,
         {
-          backgroundColor: p.surface,
-          borderTopColor: p.line,
+          backgroundColor: p.bar,
+          borderTopColor: p.barLine,
           paddingBottom: Math.max(insets.bottom, land ? 4 : 8),
           paddingTop: land ? 4 : 7,
           paddingLeft: insets.left + 4,
@@ -417,7 +374,7 @@ function Footer({
               height: ring,
               borderRadius: ring / 2,
               marginTop: land ? -20 : -28,
-              backgroundColor: p.surface,
+              backgroundColor: p.bar,
             },
           ]}
         >
@@ -447,7 +404,7 @@ function Footer({
         visible={!!pickFor}
         onClose={() => setPickFor(null)}
         title="Choose your class"
-        subtitle="My Progress, Exam Mode, My Mistakes and My Class open for this class"
+        subtitle="My Progress, Exam Mode and My Mistakes open for this class"
       >
         <View style={styles.pickGrid}>
           {CLASS_TILES.map((c) => (
@@ -478,72 +435,13 @@ function Footer({
   );
 }
 
-/* ───────────── Search: the existing Search screen as a centred pop-up ───────────── */
-
-function SearchPopup({
-  p,
-  children,
-}: {
-  p: Palette;
-  children: React.ReactNode;
-}) {
-  const navigation = useNavigation<any>();
-  const insets = useSafeAreaInsets();
-  return (
-    <View
-      style={[
-        styles.searchScrim,
-        {
-          backgroundColor: p.scrim,
-          paddingTop: insets.top + 14,
-          paddingBottom: insets.bottom + 14,
-          paddingLeft: insets.left + 12,
-          paddingRight: insets.right + 12,
-        },
-      ]}
-    >
-      <Pressable
-        style={StyleSheet.absoluteFill}
-        onPress={() => navigation.goBack()}
-        accessibilityLabel="Close search"
-      />
-      <View
-        style={[styles.searchCard, { borderColor: withAlpha("#FFFFFF", 0.14) }]}
-      >
-        <View style={styles.searchHead}>
-          <Feather name="search" size={18} color="#8C9EFF" />
-          <T weight="bold" size={17} color="#FFFFFF" style={{ flex: 1 }}>
-            Search
-          </T>
-          <Pressy
-            onPress={() => navigation.goBack()}
-            hitSlop={8}
-            style={styles.searchClose}
-            accessibilityLabel="Close"
-          >
-            <Feather name="x" size={17} color="#C3CADB" />
-          </Pressy>
-        </View>
-        <View style={{ flex: 1 }}>{children}</View>
-      </View>
-    </View>
-  );
-}
-
 const styles = StyleSheet.create({
   root: { flex: 1 },
   content: { flex: 1 },
-  header: {
-    borderBottomWidth: 1,
-    shadowOpacity: 0.08,
-    shadowRadius: 10,
-    shadowOffset: { width: 0, height: 3 },
-    elevation: 4,
-    zIndex: 10,
-  },
+  header: { borderBottomWidth: 1, zIndex: 10 },
   bar: { flexDirection: "row", alignItems: "center" },
   side: { flexDirection: "row", alignItems: "center", minWidth: 84, zIndex: 2 },
-  sideRight: { justifyContent: "flex-end", gap: 8 },
+  sideRight: { justifyContent: "flex-end" },
   iconBtn: {
     width: 40,
     height: 40,
@@ -556,32 +454,20 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     paddingHorizontal: 4,
   },
-  subline: {
-    flexDirection: "row",
-    alignItems: "center",
-    height: 36,
-    borderTopWidth: StyleSheet.hairlineWidth,
-    paddingLeft: 2,
-  },
-  search: {
-    width: 36,
-    height: 34,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  subTitle: { position: "absolute", left: 48, right: 48, alignItems: "center" },
-  subRight: { marginLeft: "auto" },
-  title: {
-    fontFamily: "NotoSans_700Bold",
-    fontSize: 15,
-    lineHeight: 20,
+  labelLine: { flexDirection: "row", alignItems: "center", gap: 10 },
+  // the same size and weight as the logo's subtitle (small JiguuLogo: 12.5, regular)
+  label: {
+    flex: 1,
+    fontFamily: FONT.regular,
+    fontSize: 12.5,
+    lineHeight: 16,
+    letterSpacing: 0.3,
     includeFontPadding: false,
   },
-  urduTitle: { fontFamily: URDU_FONT_BOLD, writingDirection: "rtl" },
   aa: {
     width: 32,
-    height: 30,
-    borderRadius: 15,
+    height: 26,
+    borderRadius: 13,
     alignItems: "center",
     justifyContent: "center",
     borderWidth: 1,
@@ -600,6 +486,16 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   pillLand: { height: 24 },
+  xBadge: {
+    position: "absolute",
+    right: -5,
+    bottom: -3,
+    width: 13,
+    height: 13,
+    borderRadius: 7,
+    alignItems: "center",
+    justifyContent: "center",
+  },
   homeRing: {
     padding: 5,
     shadowColor: ACCENT[1],
@@ -617,31 +513,4 @@ const styles = StyleSheet.create({
   pickGrid: { flexDirection: "row", flexWrap: "wrap", gap: 10 },
   pickItem: { width: "48%", flexGrow: 1 },
   pickInner: { borderRadius: 12, paddingVertical: 14, alignItems: "center" },
-  searchScrim: { flex: 1, alignItems: "center", justifyContent: "center" },
-  searchCard: {
-    width: "100%",
-    maxWidth: 560,
-    flex: 1,
-    maxHeight: 720,
-    borderRadius: 28,
-    borderWidth: 1,
-    backgroundColor: READING_BG,
-    overflow: "hidden",
-  },
-  searchHead: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 10,
-    paddingHorizontal: 16,
-    paddingTop: 14,
-    paddingBottom: 4,
-  },
-  searchClose: {
-    width: 32,
-    height: 32,
-    borderRadius: 16,
-    alignItems: "center",
-    justifyContent: "center",
-    backgroundColor: "rgba(255,255,255,0.08)",
-  },
 });

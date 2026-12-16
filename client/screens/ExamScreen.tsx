@@ -55,6 +55,9 @@ import {
   getExamHistory,
   saveExam,
 } from "@/utils/exam-engine";
+// NEW DESIGN trial: its Exam Mode steps pick subject, chapter and time, then open this screen to start
+import { useInNewDesign } from "@/new-design/frameContext";
+import { ACCENT as ND_ACCENT } from "@/new-design/theme";
 
 const EXAM = ["#7C4DFF", "#536DFE"];
 const GREEN = "#4CAF50";
@@ -92,12 +95,18 @@ export default function ExamScreen() {
   // landscape: answer options two by two, so a question and its options fit the short screen
   const land = useIsLandscape();
   const subjects = quizSubjectsFor(className).map((m) => m.subject);
+  // NEW DESIGN trial: chosen in the new steps (subject, chapter or "all", questions); pink, no purple
+  const nd = useInNewDesign();
+  const preset = route.params?.size ? route.params : undefined;
+  const EXAMC = nd ? ND_ACCENT : EXAM;
 
   // ---- setup ----
   const [phase, setPhase] = useState<Phase>("setup");
-  const [subject, setSubject] = useState(subjects[0] || "Mathematics");
+  const [subject, setSubject] = useState(
+    preset?.subject || subjects[0] || "Mathematics",
+  );
   const [chapterId, setChapterId] = useState<string | "all">("all");
-  const [size, setSize] = useState(10);
+  const [size, setSize] = useState(preset?.size || 10);
   const [supply, setSupply] = useState<Record<string, number> | null>(null);
   const [history, setHistory] = useState<ExamRecord[]>([]);
   const [loading, setLoading] = useState(false);
@@ -158,12 +167,13 @@ export default function ExamScreen() {
     added: number;
   } | null>(null);
 
-  const start = async () => {
+  const start = async (pick?: { chapterId: string; size: number }) => {
+    const cid = pick?.chapterId ?? chapterId;
     const chosen =
-      chapterId === "all" ? offered : offered.filter((c) => c.id === chapterId);
+      cid === "all" ? offered : offered.filter((c) => c.id === cid);
     if (!chosen.length) return;
     setLoading(true);
-    const qs = await buildExam(chosen as ExamChapter[], size);
+    const qs = await buildExam(chosen as ExamChapter[], pick?.size ?? size);
     setLoading(false);
     if (!qs.length) {
       Alert.alert(
@@ -183,6 +193,19 @@ export default function ExamScreen() {
     setResult(null);
     setPhase("exam");
   };
+
+  // NEW DESIGN trial: start the chosen exam as soon as the chapters' MCQs are counted
+  const presetStarted = useRef(false);
+  useEffect(() => {
+    if (!preset || !supply || presetStarted.current) return;
+    presetStarted.current = true;
+    const pick = { chapterId: preset.chapterId || "all", size: preset.size! };
+    const t = setTimeout(() => {
+      setChapterId(pick.chapterId);
+      start(pick);
+    }, 0);
+    return () => clearTimeout(t);
+  }, [supply]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const submit = useCallback(
     async (auto = false) => {
@@ -414,7 +437,7 @@ export default function ExamScreen() {
       )}
 
       <Pressable
-        onPress={start}
+        onPress={() => start()}
         disabled={!supply || available === 0 || loading}
         style={({ pressed }) => [
           styles.startWrap,
@@ -422,7 +445,7 @@ export default function ExamScreen() {
         ]}
       >
         <LinearGradient
-          colors={EXAM as any}
+          colors={EXAMC as any}
           start={{ x: 0, y: 0 }}
           end={{ x: 1, y: 0 }}
           style={styles.start}
@@ -482,7 +505,9 @@ export default function ExamScreen() {
     return (
       <View style={styles.examScreen}>
         <View style={styles.examTop}>
-          <View style={[styles.timer, low && styles.timerLow]}>
+          <View
+            style={[styles.timer, nd && styles.ndTimer, low && styles.timerLow]}
+          >
             <Feather name="clock" size={16} color={low ? RED : "#FFFFFF"} />
             <ThemedText style={[styles.timerText, low && { color: RED }]}>
               {mmss(left)}
@@ -492,7 +517,13 @@ export default function ExamScreen() {
             {answered}/{questions.length} answered
           </ThemedText>
           {!noVoice && <QuizVoiceButton onTurnOn={readQuestion} />}
-          <Pressable onPress={askSubmit} style={styles.submitSmall}>
+          <Pressable
+            onPress={askSubmit}
+            style={[
+              styles.submitSmall,
+              nd && { backgroundColor: ND_ACCENT[1] },
+            ]}
+          >
             <ThemedText style={styles.submitSmallText}>Submit</ThemedText>
           </Pressable>
         </View>
@@ -609,7 +640,7 @@ export default function ExamScreen() {
               style={styles.navBtnMain}
             >
               <LinearGradient
-                colors={theme.colors as any}
+                colors={(nd ? ND_ACCENT : theme.colors) as any}
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 0 }}
                 style={[styles.navGrad, land && styles.navTight]}
@@ -621,7 +652,7 @@ export default function ExamScreen() {
           ) : (
             <Pressable onPress={askSubmit} style={styles.navBtnMain}>
               <LinearGradient
-                colors={EXAM as any}
+                colors={EXAMC as any}
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 0 }}
                 style={[styles.navGrad, land && styles.navTight]}
@@ -824,14 +855,14 @@ export default function ExamScreen() {
         )}
 
         <Pressable
-          onPress={() => setPhase("setup")}
+          onPress={() => (preset ? navigation.goBack() : setPhase("setup"))}
           style={({ pressed }) => [
             styles.startWrap,
             pressed && { transform: [{ scale: 0.97 }] },
           ]}
         >
           <LinearGradient
-            colors={EXAM as any}
+            colors={EXAMC as any}
             start={{ x: 0, y: 0 }}
             end={{ x: 1, y: 0 }}
             style={styles.start}
@@ -846,6 +877,18 @@ export default function ExamScreen() {
     );
   };
 
+  // NEW DESIGN trial: a chosen exam shows a spinner, not the old setup, until it starts
+  const renderStart = () =>
+    preset ? (
+      <ActivityIndicator
+        color={ND_ACCENT[0]}
+        size="large"
+        style={{ flex: 1 }}
+      />
+    ) : (
+      renderSetup()
+    );
+
   return (
     <ScreenWrapper
       showBackButton
@@ -854,7 +897,7 @@ export default function ExamScreen() {
       focusLandscape={phase === "exam"}
     >
       {phase === "setup"
-        ? renderSetup()
+        ? renderStart()
         : phase === "exam"
           ? renderExam()
           : renderResult()}
@@ -1046,6 +1089,10 @@ const styles = StyleSheet.create({
     borderWidth: 1.5,
     borderColor: "#7C4DFF",
     backgroundColor: "rgba(124,77,255,0.15)",
+  },
+  ndTimer: {
+    borderColor: ND_ACCENT[0],
+    backgroundColor: "rgba(240,98,181,0.15)",
   },
   timerLow: { borderColor: RED, backgroundColor: "rgba(244,67,54,0.15)" },
   timerText: {

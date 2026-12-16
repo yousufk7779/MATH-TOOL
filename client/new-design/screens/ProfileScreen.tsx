@@ -1,17 +1,23 @@
 /**
  * NEW DESIGN Profile: photo + name, saved only on this phone (no number, no registration, nothing
- * uploaded), and the same preferences as the side menu.
+ * uploaded), and the Light theme switch.
  */
 import React, { useState } from "react";
-import { ScrollView, StyleSheet, TextInput, View } from "react-native";
+import {
+  Keyboard,
+  ScrollView,
+  StyleSheet,
+  TextInput,
+  View,
+} from "react-native";
 import Feather from "@expo/vector-icons/Feather";
 
-import { ACCENT, FONT } from "@/new-design/theme";
+import { FONT, PINK } from "@/new-design/theme";
 import { useStore, profileStore } from "@/new-design/prefs";
 import { pickPhoto, removePhoto } from "@/new-design/photo";
-import { PreferenceRows } from "@/new-design/Settings";
+import { ThemeRow } from "@/new-design/Settings";
 import { Frame } from "@/new-design/Frame";
-import { Avatar, Pressy, T, usePalette } from "@/new-design/ui";
+import { Avatar, PinkButton, Pressy, T, usePalette } from "@/new-design/ui";
 import { useContentWidth } from "@/new-design/screens/TileScreen";
 
 export default function ProfileScreen() {
@@ -20,7 +26,7 @@ export default function ProfileScreen() {
   const width = useContentWidth();
 
   return (
-    <Frame themed title="My Profile">
+    <Frame themed label="My Profile">
       <ScrollView
         contentContainerStyle={styles.content}
         keyboardShouldPersistTaps="handled"
@@ -72,7 +78,7 @@ export default function ProfileScreen() {
             <T size={11} weight="bold" color={p.text3} style={styles.overline}>
               PREFERENCES
             </T>
-            <PreferenceRows />
+            <ThemeRow />
           </View>
         </View>
       </ScrollView>
@@ -88,20 +94,31 @@ function NameField({ saved }: { saved: string }) {
     if (n !== saved) profileStore.set({ ...profileStore.get(), name: n });
   };
   return (
-    <TextInput
-      value={name}
-      onChangeText={setName}
-      onBlur={save}
-      onSubmitEditing={save}
-      placeholder="Type your name"
-      placeholderTextColor={p.text3}
-      maxLength={30}
-      returnKeyType="done"
-      style={[
-        styles.input,
-        { color: p.text, borderColor: p.line, backgroundColor: p.surface2 },
-      ]}
-    />
+    <>
+      <TextInput
+        value={name}
+        onChangeText={setName}
+        onBlur={save}
+        onSubmitEditing={save}
+        placeholder="Type your name"
+        placeholderTextColor={p.text3}
+        maxLength={30}
+        returnKeyType="done"
+        style={[
+          styles.input,
+          { color: p.text, borderColor: p.line, backgroundColor: p.surface2 },
+        ]}
+      />
+      <PinkButton
+        label="Save"
+        icon="check"
+        onPress={() => {
+          Keyboard.dismiss();
+          save();
+        }}
+        style={{ marginTop: 12 }}
+      />
+    </>
   );
 }
 
@@ -120,7 +137,7 @@ const styles = StyleSheet.create({
     height: 32,
     borderRadius: 16,
     borderWidth: 3,
-    backgroundColor: ACCENT[1],
+    backgroundColor: PINK,
     alignItems: "center",
     justifyContent: "center",
   },

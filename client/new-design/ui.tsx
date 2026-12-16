@@ -3,6 +3,7 @@
  */
 import React, { ReactNode } from "react";
 import {
+  ActivityIndicator,
   Image,
   Modal,
   Pressable,
@@ -25,6 +26,7 @@ import {
   DARK,
   FONT,
   LIGHT,
+  PINK,
   Palette,
   accentText,
 } from "@/new-design/theme";
@@ -166,43 +168,78 @@ export function Popup({
   );
 }
 
-/** Profile photo: accent ring, the student's photo or a simple head outline */
+/** Profile photo: a very thin solid JiGUU-pink ring, the student's photo or a simple head outline */
 export function Avatar({ size = 36 }: { size?: number }) {
   const p = usePalette();
   const { photo } = useStore(profileStore);
-  const ring = size >= 56 ? 2.5 : 1.5;
   return (
-    <LinearGradient
-      colors={ACCENT}
-      start={{ x: 0, y: 0 }}
-      end={{ x: 1, y: 1 }}
+    <View
       style={{
         width: size,
         height: size,
         borderRadius: size / 2,
-        padding: ring,
+        borderWidth: size >= 56 ? 1.5 : 1.25,
+        borderColor: PINK,
+        backgroundColor: p.surface,
+        alignItems: "center",
+        justifyContent: "center",
+        overflow: "hidden",
       }}
     >
-      <View
-        style={{
-          flex: 1,
-          borderRadius: size / 2,
-          backgroundColor: p.surface,
-          alignItems: "center",
-          justifyContent: "center",
-          overflow: "hidden",
-        }}
+      {photo ? (
+        <Image
+          source={{ uri: photo }}
+          style={{ width: "100%", height: "100%" }}
+        />
+      ) : (
+        <Feather name="user" size={size * 0.5} color={accentText(p)} />
+      )}
+    </View>
+  );
+}
+
+/** The one main action button of the new design (Start exam, Save, OK …): JiGUU pink */
+export function PinkButton({
+  label,
+  onPress,
+  icon,
+  disabled,
+  loading,
+  style,
+}: {
+  label: string;
+  onPress: () => void;
+  icon?: keyof typeof Feather.glyphMap;
+  disabled?: boolean;
+  loading?: boolean;
+  style?: StyleProp<ViewStyle>;
+}) {
+  return (
+    <Pressy
+      onPress={() => !disabled && !loading && onPress()}
+      scaleTo={0.97}
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      style={[{ opacity: disabled ? 0.5 : 1 }, style]}
+    >
+      <LinearGradient
+        colors={ACCENT}
+        start={{ x: 0, y: 0 }}
+        end={{ x: 1, y: 0 }}
+        style={styles.pinkBtn}
       >
-        {photo ? (
-          <Image
-            source={{ uri: photo }}
-            style={{ width: "100%", height: "100%" }}
-          />
+        {loading ? (
+          <ActivityIndicator color="#FFFFFF" />
         ) : (
-          <Feather name="user" size={size * 0.5} color={accentText(p)} />
+          <>
+            {icon ? <Feather name={icon} size={18} color="#FFFFFF" /> : null}
+            <T weight="bold" size={16} color="#FFFFFF">
+              {label}
+            </T>
+          </>
         )}
-      </View>
-    </LinearGradient>
+      </LinearGradient>
+    </Pressy>
   );
 }
 
@@ -227,6 +264,15 @@ const styles = StyleSheet.create({
   },
   title: { lineHeight: 26 },
   subtitle: { lineHeight: 19, marginTop: 2 },
+  pinkBtn: {
+    height: 52,
+    borderRadius: 26,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 8,
+    paddingHorizontal: 24,
+  },
   close: {
     width: 34,
     height: 34,

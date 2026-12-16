@@ -1,6 +1,6 @@
 /**
  * NEW DESIGN class screen (Class 7–12). Same subjects and the same destinations as the old class
- * screens, in their old capsule colours, plus Start Quiz and My Imp. Questions.
+ * screens, plus Start Quiz and My Imp. Questions. Colours: theme.ts SUBJECT_COLOURS (all different).
  * Class 11 and 12: no Science tile; Physics, Chemistry, Zoology and Botany sit directly here.
  */
 import React, { useCallback, useState } from "react";
@@ -223,8 +223,8 @@ export default function NewClassScreen() {
   ];
 
   return (
-    <TileScreen title={cls}>
-      <TileGrid items={items} width={width} />
+    <TileScreen label={cls}>
+      <TileGrid items={items} width={width} fill />
     </TileScreen>
   );
 }

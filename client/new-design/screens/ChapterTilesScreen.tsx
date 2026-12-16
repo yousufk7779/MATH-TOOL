@@ -15,7 +15,9 @@ import {
 } from "@/data/chapters";
 import { isUrduSubject, useUrduFonts } from "@/utils/urduFont";
 import { Panel } from "@/new-design/Panel";
-import { TileGrid, TileItem } from "@/new-design/Tile";
+import { PART_COLOURS } from "@/new-design/theme";
+import { useIsLandscape } from "@/hooks/useIsLandscape";
+import { TileGrid, TileItem, cellOf, labelSizeFor } from "@/new-design/Tile";
 import { T, usePalette } from "@/new-design/ui";
 import { TileScreen, useContentWidth } from "@/new-design/screens/TileScreen";
 
@@ -43,6 +45,7 @@ export default function ChapterTilesScreen() {
   const route = useRoute<any>();
   const p = usePalette();
   const width = useContentWidth();
+  const land = useIsLandscape();
 
   const subject: string = route.params?.subject || "Mathematics";
   const topic: string = route.params?.topic || "";
@@ -58,7 +61,7 @@ export default function ChapterTilesScreen() {
       : (otherSubjectsData[subject]?.[topic] ?? []);
 
   const title = urdu
-    ? "اردو"
+    ? "Urdu"
     : topic === "Civics" &&
         (className === "Class 10" || className === "Class 9")
       ? "Political Science"
@@ -98,9 +101,11 @@ export default function ChapterTilesScreen() {
     const iB = chapters.findIndex((c) => c.id === parts.b);
     const inner = width - 2 * 12 - 3;
     const groups: [string, Chapter[], string[]][] = [
-      [parts.titleA, chapters.slice(0, iB), ["#00E5FF", "#0072FF"]],
-      [parts.titleB, chapters.slice(iB), ["#FFA000", "#FF6D00"]],
+      [parts.titleA, chapters.slice(0, iB), PART_COLOURS.sky],
+      [parts.titleB, chapters.slice(iB), PART_COLOURS.amber],
     ];
+    // one label size for both parts
+    const size = labelSizeFor(chapters.map(tile), cellOf(inner, land), 13);
     body = (
       <View style={{ width, gap: 12 }}>
         {groups.map(([t, list, colors], g) => (
@@ -108,7 +113,7 @@ export default function ChapterTilesScreen() {
             <TileGrid
               width={inner}
               minHeight={66}
-              labelSize={13.5}
+              labelSize={size}
               items={list.map(tile)}
               indexOffset={g * 8}
             />
@@ -122,15 +127,12 @@ export default function ChapterTilesScreen() {
         width={width}
         urdu={urdu}
         minHeight={urdu ? 70 : 66}
-        labelSize={13.5}
+        labelSize={urdu ? 15 : 13}
         items={chapters.map(tile)}
+        fill
       />
     );
   }
 
-  return (
-    <TileScreen title={title} urdu={urdu}>
-      {body}
-    </TileScreen>
-  );
+  return <TileScreen label={`${className} ${title}`}>{body}</TileScreen>;
 }

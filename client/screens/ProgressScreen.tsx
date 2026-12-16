@@ -15,6 +15,8 @@ import { JiguuColors, Spacing, BorderRadius } from "@/constants/theme";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 import { clearProgress, getProgress, ProgressRecord, summarize } from "@/utils/progress-storage";
 import { SUBJECT_THEME, quizSubjectsFor } from "@/utils/quizSubjects";
+// NEW DESIGN trial: the page title shows only in the new design's label line; no purple
+import { useInNewDesign } from "@/new-design/frameContext";
 import { URDU_FONT, urduTextBox, useUrduFonts } from "@/utils/urduFont";
 
 // Level badge from the average of the last 5 quizzes (same bands as the quiz result card)
@@ -31,6 +33,7 @@ const edgeSafe = (t: string) => (/^[کگ]/.test(t) ? "\u00A0\u00A0\u00A0\u00A0" 
 export default function ProgressScreen() {
   const route = useRoute<RouteProp<RootStackParamList, "Progress">>();
   const className = route.params?.className || "Class 10";
+  const nd = useInNewDesign();
   const subjects = quizSubjectsFor(className);
   const [records, setRecords] = useState<ProgressRecord[] | null>(null);
   useUrduFonts(subjects.some((s) => s.subject === "Urdu"));
@@ -73,13 +76,21 @@ export default function ProgressScreen() {
       <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
         {/* Summary banner */}
         <LinearGradient
-          colors={["#7C3AED", "#DB2777", "#F59E0B"]}
+          colors={
+            nd
+              ? ["#F062B5", "#FF6D00", "#F59E0B"]
+              : ["#7C3AED", "#DB2777", "#F59E0B"]
+          }
           start={{ x: 0, y: 0 }}
           end={{ x: 1, y: 1 }}
           style={styles.banner}
         >
-          <ThemedText style={styles.bannerTitle}>📊 My Progress</ThemedText>
-          <ThemedText style={styles.bannerClass}>{className}</ThemedText>
+          {!nd && (
+            <ThemedText style={styles.bannerTitle}>📊 My Progress</ThemedText>
+          )}
+          {!nd && (
+            <ThemedText style={styles.bannerClass}>{className}</ThemedText>
+          )}
           <View style={styles.bannerStats}>
             <View style={styles.bannerPill}>
               <ThemedText style={styles.bannerPillText}>📝 {totalQuizzes} quizzes</ThemedText>
