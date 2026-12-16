@@ -7,13 +7,14 @@
  * Old screens get it through ScreenWrapper (frameContext.ts); new screens use it directly with `themed`.
  */
 import React, { useState } from "react";
-import { Image, Pressable, StyleSheet, View } from "react-native";
+import { Pressable, StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useNavigation, useRoute } from "@react-navigation/native";
 import { LinearGradient } from "expo-linear-gradient";
 import Feather from "@expo/vector-icons/Feather";
 
 import { FontSizeButton } from "@/components/FontSizeButton";
+import { JiguuLogo } from "@/components/JiguuLogo";
 import { useIsLandscape } from "@/hooks/useIsLandscape";
 import { URDU_FONT_BOLD, urduTextBox } from "@/utils/urduFont";
 import { followClass } from "@/utils/daily-challenge";
@@ -24,6 +25,7 @@ import {
   FOOTER_COLOURS_LIGHT,
   Palette,
   READING_BG,
+  DARK,
   accentText,
   withAlpha,
 } from "@/new-design/theme";
@@ -32,10 +34,6 @@ import { CLASS_ROUTE, FooterTab, classOf, footerTabOf } from "@/new-design/nav";
 import { useSideMenu } from "@/new-design/SideMenu";
 import { Avatar, Popup, Pressy, T, usePalette } from "@/new-design/ui";
 import type { FrameProps } from "@/new-design/frameContext";
-
-const logoLight = require("./assets/jiguu-logo-light.png");
-const logoDark = require("./assets/jiguu-logo-dark.png");
-const LOGO_RATIO = 2.018;
 
 export function Frame({
   children,
@@ -81,7 +79,7 @@ export function Frame({
       style={[styles.root, { backgroundColor: themed ? p.bg : READING_BG }]}
     >
       <Header
-        p={p}
+        p={DARK}
         land={land}
         canBack={canBack}
         onBack={back}
@@ -175,7 +173,6 @@ function Header({
   const insets = useSafeAreaInsets();
   const menu = useSideMenu();
   const navigation = useNavigation<any>();
-  const logoH = land ? 26 : 34;
   const titleText = title ? (
     <T
       numberOfLines={1}
@@ -226,7 +223,7 @@ function Header({
         },
       ]}
     >
-      <View style={[styles.bar, { height: land ? 44 : 54 }]}>
+      <View style={[styles.bar, { height: land ? 50 : 58 }]}>
         <View style={styles.side}>
           <IconBtn name="menu" onPress={menu.open} p={p} label="Menu" />
           {canBack ? (
@@ -249,11 +246,8 @@ function Header({
           {land && title ? (
             titleText
           ) : (
-            <Image
-              source={p.mode === "dark" ? logoLight : logoDark}
-              style={{ height: logoH, width: logoH * LOGO_RATIO }}
-              resizeMode="contain"
-            />
+            // the original JiGUU logo and subtitle, unchanged (white letters: the header stays navy)
+            <JiguuLogo size="small" showSubtitle />
           )}
         </Pressable>
         <View style={[styles.side, styles.sideRight]}>
