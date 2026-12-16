@@ -153,7 +153,7 @@ export function Frame({
             minimumFontScale={0.75}
             maxFontSizeMultiplier={1.1}
             color={labelColour}
-            style={[styles.label, styles.welcome]}
+            style={styles.welcome}
           >
             {first ? "Welcome, " : "Welcome"}
             {first ? <T color={PINK}>{first}</T> : null}
@@ -655,11 +655,16 @@ const styles = StyleSheet.create({
     letterSpacing: 0.3,
     includeFontPadding: false,
   },
+  // its own style, never mixed with the label's flex: 1 (on Android, flex: 1 with flexBasis "auto"
+  // and flexGrow 0 lays the text out at no size at all)
   welcome: {
-    flexGrow: 0,
     flexShrink: 1,
-    flexBasis: "auto",
     maxWidth: "60%",
+    fontFamily: FONT.regular,
+    fontSize: 12.5,
+    lineHeight: 16,
+    letterSpacing: 0.3,
+    includeFontPadding: false,
     textAlign: "right",
   },
   aa: {

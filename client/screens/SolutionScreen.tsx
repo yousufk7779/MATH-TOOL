@@ -59,6 +59,7 @@ import {
   ndText,
 } from "@/new-design/lightStyles";
 import { LIGHT_PAGE_CSS, LIGHT_PAGE_JS } from "@/new-design/lightPage";
+import { PAGE_EDGES_JS } from "@/new-design/pageEdges";
 import { useInNewDesign } from "@/new-design/frameContext";
 import { designStore } from "@/new-design/prefs";
 // NEW DESIGN trial: tab pills are fixed-size, so the phone's font setting does not enlarge them
@@ -2647,6 +2648,7 @@ const MathWebView = memo(
       <body${isUrduPage ? ' dir="rtl" lang="ur"' : ""}>
         ${htmlContent}
         ${ndLight ? `<script>${LIGHT_PAGE_JS}</script>` : ""}
+        ${nd ? `<script>${PAGE_EDGES_JS}</script>` : ""}
       </body>
     </html>
   `;

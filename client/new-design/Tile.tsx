@@ -95,7 +95,7 @@ function UrduMeasure({
         textBreakStrategy="simple"
         android_hyphenationFrequency="none"
         maxFontSizeMultiplier={1}
-        style={[styles.urdu, styles.urduName, box]}
+        style={[styles.urduName, box]}
       >
         {label}
       </T>
@@ -378,7 +378,7 @@ export const GridTile = memo(function GridTile({
                 ? styles.labelStacked
                 : styles.label,
             urduNum
-              ? [styles.urdu, styles.urduName, urduBox]
+              ? [styles.urduName, urduBox]
               : urdu
                 ? [styles.urdu, urduTextBox(size, 30, 2.2, 0.7)]
                 : {
@@ -575,8 +575,13 @@ const styles = StyleSheet.create({
     lineHeight: 15,
     includeFontPadding: false,
   },
-  // its own height, never stretched to the tile
-  urduName: { flex: 0, flexGrow: 0, flexShrink: 0 },
+  // an Urdu chapter name: its own height, never stretched or shrunk (its own style, never mixed
+  // with the flex: 1 of the other labels)
+  urduName: {
+    fontFamily: URDU_FONT_BOLD,
+    writingDirection: "rtl",
+    textAlign: "right",
+  },
   // the hidden measuring copy: out of the layout, no height limit
   measure: { position: "absolute", left: 0, top: 0, opacity: 0 },
   tileCenter: { justifyContent: "center" },
