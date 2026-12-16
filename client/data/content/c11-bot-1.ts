@@ -15,7 +15,7 @@ export const c11Bot1Mcqs = [
       "D):   John Ray"
     ],
     "correctAnswer": "b",
-    "explanation": "Carolus Linnaeus established binomial nomenclature in his seminal work 'Species Plantarum' (1753)."
+    "explanation": "Linnaeus introduced binomial nomenclature in his book Species Plantarum (1753)."
   },
   {
     "id": "c11-bot-1-mcq-2",
@@ -27,7 +27,7 @@ export const c11Bot1Mcqs = [
       "D):   35 × 50 cm"
     ],
     "correctAnswer": "c",
-    "explanation": "International botanical standards fix herbarium sheet dimensions at exactly 29 × 41.5 cm (11.5 × 16.5 inches)."
+    "explanation": "Herbarium sheets have a standard size of 29 × 41.5 cm (11.5 × 16.5 inches)."
   },
   {
     "id": "c11-bot-1-mcq-3",
@@ -39,7 +39,7 @@ export const c11Bot1Mcqs = [
       "D):   Strictly rejected and invalid in botany"
     ],
     "correctAnswer": "d",
-    "explanation": "Tautonyms (identical genus and species names, e.g., Malus malus) are strictly invalid and rejected in plant nomenclature."
+    "explanation": "Tautonyms (same genus and species name, e.g. Malus malus) are not allowed in botany."
   },
   {
     "id": "c11-bot-1-mcq-4",
@@ -51,7 +51,7 @@ export const c11Bot1Mcqs = [
       "D):   John Hutchinson"
     ],
     "correctAnswer": "a",
-    "explanation": "Bentham and Hooker published their comprehensive Natural System in 'Genera Plantarum' (1862–1883)."
+    "explanation": "Bentham and Hooker gave this natural system in Genera Plantarum (1862–1883)."
   },
   {
     "id": "c11-bot-1-mcq-5",
@@ -63,7 +63,7 @@ export const c11Bot1Mcqs = [
       "D):   It was based entirely on cladistic evolutionary lineages"
     ],
     "correctAnswer": "b",
-    "explanation": "The Two Kingdom system failed to segregate prokaryotes from eukaryotes, unicellular from multicellular organisms, and heterotrophic fungi from photosynthetic plants."
+    "explanation": "It grouped prokaryotes with eukaryotes and fungi with green plants."
   },
   {
     "id": "c11-bot-1-mcq-6",
@@ -75,7 +75,7 @@ export const c11Bot1Mcqs = [
       "D):   Pure Acetic Acid"
     ],
     "correctAnswer": "a",
-    "explanation": "A 0.1% Mercuric Chloride (HgCl₂) solution is applied to dehydrated specimens to prevent insect and fungal degradation."
+    "explanation": "0.1% mercuric chloride (HgCl₂) poisons specimens, protecting them from insects and fungi."
   },
   {
     "id": "c11-bot-1-mcq-7",
@@ -87,7 +87,7 @@ export const c11Bot1Mcqs = [
       "D):   Bottom Right Corner"
     ],
     "correctAnswer": "d",
-    "explanation": "The standard 7 × 12 cm identification label is permanently pasted at the Bottom Right Corner of the sheet."
+    "explanation": "The 7 × 12 cm identification label is pasted at the bottom right corner of the sheet."
   },
   {
     "id": "c11-bot-1-mcq-8",
@@ -99,7 +99,7 @@ export const c11Bot1Mcqs = [
       "D):   Phylogenetic relationships"
     ],
     "correctAnswer": "c",
-    "explanation": "Whittaker's 5 criteria are: cell structure, body organization, mode of nutrition, reproduction/ecological roles, and phylogenetic relationships."
+    "explanation": "Whittaker used cell structure, body organisation, nutrition, reproduction and phylogeny."
   },
   {
     "id": "c11-bot-1-mcq-9",
@@ -111,7 +111,7 @@ export const c11Bot1Mcqs = [
       "D):   Presence of eukaryotic 80S ribosomes"
     ],
     "correctAnswer": "b",
-    "explanation": "Branched phytanyl ether lipids form stable monolayer membranes that resist thermal disintegration and extreme osmotic pressures."
+    "explanation": "Branched ether-linked lipids keep their membranes stable in heat and harsh conditions."
   },
   {
     "id": "c11-bot-1-mcq-10",
@@ -123,7 +123,7 @@ export const c11Bot1Mcqs = [
       "D):   Mycoplasmas; Pleuropneumonia"
     ],
     "correctAnswer": "c",
-    "explanation": "Methanogens are obligate anaerobic Archaebacteria that produce methane biogas in marshlands and the rumen of cattle."
+    "explanation": "Methanogens are anaerobic archaebacteria that make methane (biogas) in the gut of cattle."
   },
   {
     "id": "c11-bot-1-mcq-11",
@@ -135,7 +135,7 @@ export const c11Bot1Mcqs = [
       "D):   Mesosomes"
     ],
     "correctAnswer": "b",
-    "explanation": "Heterocysts are pale, thick-walled cells lacking PS-II that provide an anaerobic chamber for the oxygen-sensitive enzyme nitrogenase."
+    "explanation": "Heterocysts lack PS-II, so they stay oxygen-free for the enzyme nitrogenase to fix N₂."
   },
   {
     "id": "c11-bot-1-mcq-12",
@@ -147,7 +147,7 @@ export const c11Bot1Mcqs = [
       "D):   Rhizopus"
     ],
     "correctAnswer": "a",
-    "explanation": "Mycoplasma lacks a peptidoglycan cell wall; because penicillin specifically targets cell wall synthesis, Mycoplasma is totally resistant."
+    "explanation": "Mycoplasma has no cell wall, and penicillin acts on cell wall making, so it has no effect."
   },
   {
     "id": "c11-bot-1-mcq-13",
@@ -159,7 +159,7 @@ export const c11Bot1Mcqs = [
       "D):   Calcium carbonate"
     ],
     "correctAnswer": "b",
-    "explanation": "Diatom walls are impregnated with silica, forming indestructible frustules that accumulate over geological epochs as diatomaceous earth."
+    "explanation": "Diatom cell walls contain silica, which piles up over ages as diatomaceous earth."
   },
   {
     "id": "c11-bot-1-mcq-14",
@@ -171,7 +171,7 @@ export const c11Bot1Mcqs = [
       "D):   Slime moulds"
     ],
     "correctAnswer": "c",
-    "explanation": "Rapid population explosions of red dinoflagellates such as Gonyaulax discolor the sea and release the deadly neurotoxin saxitoxin."
+    "explanation": "Fast-multiplying red dinoflagellates like Gonyaulax colour the sea red and release toxins."
   },
   {
     "id": "c11-bot-1-mcq-15",
@@ -183,7 +183,7 @@ export const c11Bot1Mcqs = [
       "D):   Pellicle"
     ],
     "correctAnswer": "d",
-    "explanation": "Euglenoids possess an elastic, protein-rich sub-membranous layer called the pellicle that enables flexible body movements."
+    "explanation": "Euglenoids have a flexible protein-rich layer, the pellicle, instead of a cell wall."
   },
   {
     "id": "c11-bot-1-mcq-16",
@@ -195,7 +195,7 @@ export const c11Bot1Mcqs = [
       "D):   Siliceous shells"
     ],
     "correctAnswer": "a",
-    "explanation": "While the vegetative plasmodium lacks walls, slime mould spores possess true cellulosic walls that survive extreme desiccation."
+    "explanation": "The plasmodium has no wall, but slime mould spores have true walls and survive drought."
   },
   {
     "id": "c11-bot-1-mcq-17",
@@ -207,7 +207,7 @@ export const c11Bot1Mcqs = [
       "D):   Plasmodium vivax"
     ],
     "correctAnswer": "b",
-    "explanation": "Paramecium has a polyploid macronucleus for metabolic control and a diploid micronucleus for sexual reproduction (conjugation)."
+    "explanation": "Paramecium has a macronucleus for daily metabolism and a micronucleus for conjugation."
   },
   {
     "id": "c11-bot-1-mcq-18",
@@ -219,7 +219,7 @@ export const c11Bot1Mcqs = [
       "D):   Unicellular and pseudomycelial"
     ],
     "correctAnswer": "c",
-    "explanation": "Phycomycetes (e.g., Rhizopus, Mucor, Albugo) possess primitive, continuous, multinucleate hyphae lacking transverse septa."
+    "explanation": "Phycomycete hyphae (e.g. Rhizopus, Mucor) have no septa and are multinucleate."
   },
   {
     "id": "c11-bot-1-mcq-19",
@@ -231,7 +231,7 @@ export const c11Bot1Mcqs = [
       "D):   Endogenously inside sac-like asci (typically 8 per ascus)"
     ],
     "correctAnswer": "d",
-    "explanation": "Ascospores are formed endogenously within asci (usually 8 per ascus) inside ascocarps following karyogamy and meiosis."
+    "explanation": "Ascospores form inside sac-like asci, usually 8 per ascus, after meiosis."
   },
   {
     "id": "c11-bot-1-mcq-20",
@@ -243,7 +243,7 @@ export const c11Bot1Mcqs = [
       "D):   Deuteromycetes"
     ],
     "correctAnswer": "a",
-    "explanation": "Basidiomycetes (mushrooms, rusts, smuts) uniquely possess barrel-shaped dolipore septa and clamp connections in their dikaryotic hyphae."
+    "explanation": "Basidiomycetes like mushrooms, rusts and smuts have dolipore septa and clamp connections."
   },
   {
     "id": "c11-bot-1-mcq-21",
@@ -255,7 +255,7 @@ export const c11Bot1Mcqs = [
       "D):   They reproduce exclusively by flagellated zoospores"
     ],
     "correctAnswer": "b",
-    "explanation": "Deuteromycetes are termed imperfect because they lack a known sexual (perfect) stage. When sexual stages are found, they are moved to Ascomycetes or Basidiomycetes."
+    "explanation": "Their sexual (perfect) stage is not known, so they are called Fungi Imperfecti."
   },
   {
     "id": "c11-bot-1-mcq-22",
@@ -267,7 +267,7 @@ export const c11Bot1Mcqs = [
       "D):   They secrete thick cuticles in polluted air"
     ],
     "correctAnswer": "c",
-    "explanation": "Lichens absorb moisture directly from the atmosphere; toxic SO₂ destroys algal chlorophyll, causing lichens to completely vanish from polluted areas."
+    "explanation": "Lichens do not grow in polluted areas because SO₂ damages their algal chlorophyll."
   },
   {
     "id": "c11-bot-1-mcq-23",
@@ -279,7 +279,7 @@ export const c11Bot1Mcqs = [
       "D):   T.O. Diener"
     ],
     "correctAnswer": "a",
-    "explanation": "W.M. Stanley (1935) successfully crystallized TMV and proved that the crystals consist predominantly of proteins (Nobel Prize 1946)."
+    "explanation": "W.M. Stanley crystallised TMV in 1935 and showed the crystals are mostly protein."
   },
   {
     "id": "c11-bot-1-mcq-24",
@@ -291,7 +291,7 @@ export const c11Bot1Mcqs = [
       "D):   Viroid has a much higher molecular weight than any virus"
     ],
     "correctAnswer": "b",
-    "explanation": "Discovered by T.O. Diener (1971), viroids are free, low-molecular-weight circular single-stranded RNA molecules devoid of any protein capsid."
+    "explanation": "Viroids (Diener, 1971) are free, small circular RNA molecules with no protein coat."
   },
   {
     "id": "c11-bot-1-mcq-25",
@@ -303,6 +303,6 @@ export const c11Bot1Mcqs = [
       "D):   Prion"
     ],
     "correctAnswer": "d",
-    "explanation": "Prions are abnormally folded infectious proteins devoid of nucleic acids that induce spongiform neurodegenerative encephalopathies."
+    "explanation": "Prions are abnormally folded infectious proteins with no nucleic acid; they cause BSE."
   }
 ];

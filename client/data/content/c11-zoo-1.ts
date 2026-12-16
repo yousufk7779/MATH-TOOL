@@ -15,7 +15,7 @@ export const c11Zoo1Mcqs = [
       "D):   Ctenophora"
     ],
     "correctAnswer": "a",
-    "explanation": "Sponges (Phylum Porifera) exhibit a loose cellular aggregate body plan without true tissues."
+    "explanation": "Sponges (Porifera) are loose groups of cells with no true tissues: cellular level."
   },
   {
     "id": "c11-zoo-1-mcq-2",
@@ -27,7 +27,7 @@ export const c11Zoo1Mcqs = [
       "D):   Arthropoda"
     ],
     "correctAnswer": "b",
-    "explanation": "Adult echinoderms (e.g., Starfish) are pentamerously radial, whereas their ciliated larvae (e.g., Bipinnaria) are bilateral."
+    "explanation": "Adult echinoderms like starfish are radial, but their larvae are bilaterally symmetrical."
   },
   {
     "id": "c11-zoo-1-mcq-3",
@@ -39,7 +39,7 @@ export const c11Zoo1Mcqs = [
       "D):   Chordata"
     ],
     "correctAnswer": "c",
-    "explanation": "Aschelminthes (Nematodes) possess a false body cavity or pseudocoelom not completely lined by mesodermal peritoneum."
+    "explanation": "Roundworms have a pseudocoelom: mesoderm lies in scattered pouches, not a full lining."
   },
   {
     "id": "c11-zoo-1-mcq-4",
@@ -51,7 +51,7 @@ export const c11Zoo1Mcqs = [
       "D):   Sponges (Porifera)"
     ],
     "correctAnswer": "d",
-    "explanation": "Choanocytes (collar cells) maintain water flow through ostia into the spongocoel for filter feeding in Porifera."
+    "explanation": "Choanocytes (collar cells) of sponges keep water flowing through the spongocoel."
   },
   {
     "id": "c11-zoo-1-mcq-5",
@@ -63,7 +63,7 @@ export const c11Zoo1Mcqs = [
       "D):   Ctenophora"
     ],
     "correctAnswer": "a",
-    "explanation": "Cnidocytes (stinging cells) with nematocysts are the hallmark diagnostic feature of Phylum Cnidaria."
+    "explanation": "Cnidocytes with nematocysts are the special feature of Phylum Cnidaria."
   },
   {
     "id": "c11-zoo-1-mcq-6",
@@ -75,7 +75,7 @@ export const c11Zoo1Mcqs = [
       "D):   Echinodermata"
     ],
     "correctAnswer": "b",
-    "explanation": "Ctenophores (e.g., Pleurobrachia) possess 8 ciliated comb plates and emit living biological light (bioluminescence)."
+    "explanation": "Ctenophores like Pleurobrachia have 8 rows of ciliated comb plates and bioluminescence."
   },
   {
     "id": "c11-zoo-1-mcq-7",
@@ -87,7 +87,7 @@ export const c11Zoo1Mcqs = [
       "D):   Molluscs"
     ],
     "correctAnswer": "c",
-    "explanation": "Flatworms (Phylum Platyhelminthes) possess flame cells (solenocytes/protonephridia) for osmoregulation and excretion."
+    "explanation": "Flatworms have flame cells (protonephridia) for osmoregulation and excretion."
   },
   {
     "id": "c11-zoo-1-mcq-8",
@@ -99,7 +99,7 @@ export const c11Zoo1Mcqs = [
       "D):   Arthropoda"
     ],
     "correctAnswer": "d",
-    "explanation": "Phylum Arthropoda is the largest phylum, characterized by chitinous exoskeletons and jointed appendages."
+    "explanation": "Arthropoda is the largest phylum, with a chitinous exoskeleton and jointed legs."
   },
   {
     "id": "c11-zoo-1-mcq-9",
@@ -111,7 +111,7 @@ export const c11Zoo1Mcqs = [
       "D):   Statocyst"
     ],
     "correctAnswer": "a",
-    "explanation": "The radula is a chitinous ribbon armed with microscopic transverse teeth used by molluscs to scrape food."
+    "explanation": "The radula is a file-like ribbon with tiny teeth that molluscs use to scrape food."
   },
   {
     "id": "c11-zoo-1-mcq-10",
@@ -123,7 +123,7 @@ export const c11Zoo1Mcqs = [
       "D):   Porifera"
     ],
     "correctAnswer": "b",
-    "explanation": "Echinoderms possess a hydraulic water vascular system derived from coelom terminating in contractile tube feet (podia)."
+    "explanation": "Echinoderms have a water vascular system ending in tube feet (podia)."
   },
   {
     "id": "c11-zoo-1-mcq-11",
@@ -135,7 +135,7 @@ export const c11Zoo1Mcqs = [
       "D):   Hemichordata"
     ],
     "correctAnswer": "c",
-    "explanation": "In Cephalochordata (Amphioxus), the rod-like notochord extends along the entire length from rostrum to tail throughout life."
+    "explanation": "In Amphioxus (Cephalochordata) the notochord runs from head to tail throughout life."
   },
   {
     "id": "c11-zoo-1-mcq-12",
@@ -147,7 +147,7 @@ export const c11Zoo1Mcqs = [
       "D):   External fertilization and pneumatic bones"
     ],
     "correctAnswer": "b",
-    "explanation": "Chondrichthyes (sharks, rays) possess placoid denticles, ventral mouths, exposed gill slits without opercula, and pelvic claspers in males."
+    "explanation": "Sharks and rays have placoid scales, a ventral mouth and gill slits with no operculum."
   },
   {
     "id": "c11-zoo-1-mcq-13",
@@ -159,7 +159,7 @@ export const c11Zoo1Mcqs = [
       "D):   Chelone (Turtle)"
     ],
     "correctAnswer": "c",
-    "explanation": "Crocodilians are the only living reptiles with an anatomically complete 4-chambered heart separating systemic and pulmonary circuits."
+    "explanation": "Crocodiles are the only reptiles with a complete four-chambered heart."
   },
   {
     "id": "c11-zoo-1-mcq-14",
@@ -171,7 +171,7 @@ export const c11Zoo1Mcqs = [
       "D):   Birds (Class Aves)"
     ],
     "correctAnswer": "d",
-    "explanation": "Class Aves possesses lightweight pneumatic bones connected to respiratory air sacs to reduce body weight for flight."
+    "explanation": "Birds have light pneumatic bones (air spaces) and other features that aid flight."
   },
   {
     "id": "c11-zoo-1-mcq-15",
@@ -183,7 +183,7 @@ export const c11Zoo1Mcqs = [
       "D):   It was established by ten village councils"
     ],
     "correctAnswer": "a",
-    "explanation": "The Maharaja of Kashmir relocated ten villages from the valley in 1910 to safeguard Srinagar's clean drinking water supply."
+    "explanation": "Ten villages were moved in 1910 to protect the catchment supplying Srinagar's water."
   },
   {
     "id": "c11-zoo-1-mcq-16",
@@ -195,7 +195,7 @@ export const c11Zoo1Mcqs = [
       "D):   Chiru (Tibetan Antelope)"
     ],
     "correctAnswer": "b",
-    "explanation": "Hangul (Cervus hanglu hanglu) is an IUCN Critically Endangered deer endemic to Kashmir, primarily found in Dachigam."
+    "explanation": "The Hangul, a critically endangered deer found only in Kashmir, lives mainly in Dachigam."
   },
   {
     "id": "c11-zoo-1-mcq-17",
@@ -207,7 +207,7 @@ export const c11Zoo1Mcqs = [
       "D):   Sundarbans National Park"
     ],
     "correctAnswer": "c",
-    "explanation": "Kishtwar National Park in Jammu province features steep glacial terrain harboring the endangered Himalayan Musk Deer."
+    "explanation": "Kishtwar National Park's steep glacial terrain shelters the endangered musk deer."
   },
   {
     "id": "c11-zoo-1-mcq-18",
@@ -219,7 +219,7 @@ export const c11Zoo1Mcqs = [
       "D):   Great Indian Bustard"
     ],
     "correctAnswer": "a",
-    "explanation": "Kazinag National Park was established to protect the endangered Markhor, the world's largest wild goat with spiral horns."
+    "explanation": "Kazinag National Park was set up to protect the Markhor, a wild goat with spiral horns."
   },
   {
     "id": "c11-zoo-1-mcq-19",
@@ -231,7 +231,7 @@ export const c11Zoo1Mcqs = [
       "D):   Salim Ali National Park"
     ],
     "correctAnswer": "c",
-    "explanation": "Hemis National Park (4,400 km²) in Ladakh is India's largest national park, housing the highest density of wild Snow Leopards."
+    "explanation": "Hemis (about 4,400 km²) is India's largest national park, with many snow leopards."
   },
   {
     "id": "c11-zoo-1-mcq-20",
@@ -243,7 +243,7 @@ export const c11Zoo1Mcqs = [
       "D):   Srinagar"
     ],
     "correctAnswer": "d",
-    "explanation": "Salim Ali National Park is situated in Srinagar city, named in honor of the renowned Indian ornithologist Dr. Salim Ali."
+    "explanation": "Salim Ali National Park is in Srinagar, named after ornithologist Dr. Salim Ali."
   },
   {
     "id": "c11-zoo-1-mcq-21",
@@ -255,7 +255,7 @@ export const c11Zoo1Mcqs = [
       "D):   National Parks protect only single endangered species"
     ],
     "correctAnswer": "a",
-    "explanation": "National Parks have statutory inviolate boundaries with zero private rights or grazing; Sanctuaries allow limited sustainable rights."
+    "explanation": "National parks allow no settlement or grazing; sanctuaries allow some limited rights."
   },
   {
     "id": "c11-zoo-1-mcq-22",
@@ -267,7 +267,7 @@ export const c11Zoo1Mcqs = [
       "D):   Cooperation Area"
     ],
     "correctAnswer": "b",
-    "explanation": "The Core Zone is strictly protected and non-manipulative, dedicated exclusively to conserving pristine ecosystems and wildlife."
+    "explanation": "The core zone is strictly protected, with no human activity allowed."
   },
   {
     "id": "c11-zoo-1-mcq-23",
@@ -279,7 +279,7 @@ export const c11Zoo1Mcqs = [
       "D):   IUCN Red Data Program"
     ],
     "correctAnswer": "c",
-    "explanation": "UNESCO launched the Man and the Biosphere (MAB) Program in 1971 to promote sustainable socio-ecological conservation."
+    "explanation": "UNESCO started the Man and the Biosphere (MAB) Programme in 1971."
   },
   {
     "id": "c11-zoo-1-mcq-24",
@@ -291,7 +291,7 @@ export const c11Zoo1Mcqs = [
       "D):   Buffer Zone"
     ],
     "correctAnswer": "d",
-    "explanation": "The Buffer Zone surrounds the core zone, permitting controlled educational activities, scientific research, and ecotourism."
+    "explanation": "The buffer zone around the core allows controlled research, education and ecotourism."
   },
   {
     "id": "c11-zoo-1-mcq-25",
@@ -303,6 +303,6 @@ export const c11Zoo1Mcqs = [
       "D):   Buffer Zone"
     ],
     "correctAnswer": "a",
-    "explanation": "The Transition Zone (Area of Cooperation) allows sustainable agricultural, forestry, and human settlements in harmony with conservation."
+    "explanation": "The outer transition zone allows farming, forestry and settlements with conservation."
   }
 ];

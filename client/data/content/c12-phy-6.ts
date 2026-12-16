@@ -15,7 +15,7 @@ export const c12Phy6Mcqs = [
       "D):   A concave lens only"
     ],
     "correctAnswer": "b",
-    "explanation": "When an object is placed between the pole and focus of a concave mirror (or between optical center and focus of a convex lens), a virtual, erect, and magnified image is produced."
+    "explanation": "An object within the focus of a concave mirror or convex lens gives such an image."
   },
   {
     "id": "c12-phy-6-mcq-2",
@@ -39,7 +39,7 @@ export const c12Phy6Mcqs = [
       "D):   Becomes zero"
     ],
     "correctAnswer": "b",
-    "explanation": "Glass is optically denser than water (1.5 > 1.33). Traveling into a rarer medium, the speed increases: v = c/μ."
+    "explanation": "Water is optically rarer than glass (1.33 < 1.5), so speed v = c/μ increases."
   },
   {
     "id": "c12-phy-6-mcq-4",
@@ -51,7 +51,7 @@ export const c12Phy6Mcqs = [
       "D):   From water to diamond at angle of incidence 90°"
     ],
     "correctAnswer": "b",
-    "explanation": "TIR strictly requires light traveling from an optically denser to a rarer medium with angle of incidence exceeding the critical angle (i > i(c))."
+    "explanation": "TIR needs light going from denser to rarer medium with i greater than the critical angle."
   },
   {
     "id": "c12-phy-6-mcq-5",
@@ -75,7 +75,7 @@ export const c12Phy6Mcqs = [
       "D):   Double refraction"
     ],
     "correctAnswer": "a",
-    "explanation": "Optical fibers transmit light along their core via repeated Total Internal Reflection (TIR) at the core-cladding boundary."
+    "explanation": "Light is guided along the core by repeated TIR at the core-cladding boundary."
   },
   {
     "id": "c12-phy-6-mcq-7",
@@ -123,7 +123,7 @@ export const c12Phy6Mcqs = [
       "D):   Camera"
     ],
     "correctAnswer": "a",
-    "explanation": "An astronomical telescope requires a large focal length (for high magnification) and large aperture (to gather light from distant faint stars)."
+    "explanation": "A large focal length gives high magnification; a large aperture collects faint starlight."
   },
   {
     "id": "c12-phy-6-mcq-11",
@@ -135,7 +135,7 @@ export const c12Phy6Mcqs = [
       "D):   Elliptical"
     ],
     "correctAnswer": "c",
-    "explanation": "A point source in a uniform isotropic medium radiates light equally in all directions, producing spherical wavefronts."
+    "explanation": "A point source sends light equally in all directions, giving spherical wavefronts."
   },
   {
     "id": "c12-phy-6-mcq-12",
@@ -147,7 +147,7 @@ export const c12Phy6Mcqs = [
       "D):   Randomly fluctuating phases"
     ],
     "correctAnswer": "b",
-    "explanation": "Coherent sources must emit light waves of identical frequency, wavelength, and maintain a constant or zero phase difference."
+    "explanation": "Coherent sources have the same frequency and a constant (or zero) phase difference."
   },
   {
     "id": "c12-phy-6-mcq-13",
@@ -159,7 +159,7 @@ export const c12Phy6Mcqs = [
       "D):   Becomes four times"
     ],
     "correctAnswer": "b",
-    "explanation": "Fringe width β = λ D/d. Since β is inversely proportional to d, doubling d halves the fringe width."
+    "explanation": "β = λD/d ∝ 1/d, so doubling d halves the fringe width."
   },
   {
     "id": "c12-phy-6-mcq-14",
@@ -231,7 +231,7 @@ export const c12Phy6Mcqs = [
       "D):   Dispersion into 7 colors"
     ],
     "correctAnswer": "b",
-    "explanation": "Angle of incidence on the hypotenuse is 45°, which is greater than the critical angle for glass (41.8°), causing total internal reflection."
+    "explanation": "Light meets the hypotenuse at 45°, above glass's critical angle 41.8°, so TIR occurs."
   },
   {
     "id": "c12-phy-6-mcq-20",
@@ -255,7 +255,7 @@ export const c12Phy6Mcqs = [
       "D):   Infinity"
     ],
     "correctAnswer": "b",
-    "explanation": "Cutting a lens along its principal axis does not change the radii of curvature R(1) and R(2) or refractive index, so the focal length remains f (intensity halves)."
+    "explanation": "Cutting along the axis keeps both radii and μ the same, so each half still has focus f."
   },
   {
     "id": "c12-phy-6-mcq-22",
@@ -279,7 +279,7 @@ export const c12Phy6Mcqs = [
       "D):   4 : 1"
     ],
     "correctAnswer": "b",
-    "explanation": "Central maximum width is 2 λ D/a, while secondary maximum width is λ D/a, giving a ratio of 2:1."
+    "explanation": "Central maximum width = 2λD/a and secondary width = λD/a, so the ratio is 2 : 1."
   },
   {
     "id": "c12-phy-6-mcq-24",
@@ -291,7 +291,7 @@ export const c12Phy6Mcqs = [
       "D):   Refraction of sunlight in upper ozone layer"
     ],
     "correctAnswer": "b",
-    "explanation": "Rayleigh scattering intensity is proportional to 1/λ⁴. Shorter blue wavelengths scatter much more than longer red wavelengths."
+    "explanation": "Rayleigh scattering I ∝ 1/λ⁴, so short blue wavelengths scatter far more than red."
   },
   {
     "id": "c12-phy-6-mcq-25",
@@ -303,6 +303,6 @@ export const c12Phy6Mcqs = [
       "D):   Refraction"
     ],
     "correctAnswer": "c",
-    "explanation": "Only transverse waves can be polarized. Longitudinal waves (like sound) cannot exhibit polarization."
+    "explanation": "Only transverse waves can be polarised; longitudinal waves like sound cannot."
   }
 ];

@@ -15,7 +15,7 @@ export const c12Phy8Mcqs = [
       "D):   99.86%"
     ],
     "correctAnswer": "a",
-    "explanation": "Only about 1 in 8,000 α-particles suffers large-angle deflection (>90°), proving the nucleus is extremely tiny compared to the atom."
+    "explanation": "Only about 1 in 8000 α-particles turn back beyond 90°, so the nucleus is very tiny."
   },
   {
     "id": "c12-phy-8-mcq-2",
@@ -51,7 +51,7 @@ export const c12Phy8Mcqs = [
       "D):   Pfund series"
     ],
     "correctAnswer": "b",
-    "explanation": "The Balmer series (transitions ending at n = 2) lies in the visible light region of the electromagnetic spectrum."
+    "explanation": "The Balmer series (transitions ending at n = 2) lies in the visible region."
   },
   {
     "id": "c12-phy-8-mcq-5",
@@ -123,7 +123,7 @@ export const c12Phy8Mcqs = [
       "D):   Boron steel"
     ],
     "correctAnswer": "b",
-    "explanation": "Heavy water (D₂O) and graphite slow down fast neutrons to thermal energies without absorbing them."
+    "explanation": "Heavy water (D₂O) slows fast neutrons to thermal speeds without absorbing them."
   },
   {
     "id": "c12-phy-8-mcq-11",
@@ -159,7 +159,7 @@ export const c12Phy8Mcqs = [
       "D):   Inversely proportional to square of distance"
     ],
     "correctAnswer": "a",
-    "explanation": "Strong nuclear force acts equally between p-p, p-n, and n-n (charge-independent) over a very short range (~1-2 fm)."
+    "explanation": "It acts equally on p-p, p-n and n-n pairs, and only over about 1–2 fm."
   },
   {
     "id": "c12-phy-8-mcq-14",
@@ -195,7 +195,7 @@ export const c12Phy8Mcqs = [
       "D):   16 : 9"
     ],
     "correctAnswer": "a",
-    "explanation": "1/λ(max) = R(1 − 1/4) = 3R/4 ⇒ λ(max) = 4/(3R). 1/λ(min) = R(1 − 0) = R ⇒ λ(min) = 1/R. Ratio = [4/(3R)] / [1/R] = 4 : 3."
+    "explanation": "λ(max) = 4/(3R) for n = 2 → 1 and λ(min) = 1/R for n = ∞ → 1, so the ratio is 4 : 3."
   },
   {
     "id": "c12-phy-8-mcq-17",
@@ -231,7 +231,7 @@ export const c12Phy8Mcqs = [
       "D):   Sodium or Lead"
     ],
     "correctAnswer": "a",
-    "explanation": "Cadmium and Boron have very large neutron capture cross-sections, making them ideal control rod materials."
+    "explanation": "Cadmium and boron absorb neutrons strongly, so they make good control rods."
   },
   {
     "id": "c12-phy-8-mcq-20",
@@ -279,7 +279,7 @@ export const c12Phy8Mcqs = [
       "D):   2000 MeV"
     ],
     "correctAnswer": "a",
-    "explanation": "Gain in BE per nucleon = 8.5 − 7.6 = 0.9 MeV/nucleon. Total energy released = 240 × 0.9 = 216 MeV."
+    "explanation": "Gain = 8.5 − 7.6 = 0.9 MeV per nucleon, so energy = 240 × 0.9 = 216 MeV."
   },
   {
     "id": "c12-phy-8-mcq-24",

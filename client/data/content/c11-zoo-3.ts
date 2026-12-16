@@ -15,7 +15,7 @@ export const c11Zoo3Mcqs = [
       "D):   Robert Brown"
     ],
     "correctAnswer": "a",
-    "explanation": "Rudolf Virchow in 1855 modified the classical Cell Theory by establishing that all new cells originate from the division of pre-existing cells."
+    "explanation": "Virchow (1855) added that new cells arise only from pre-existing cells."
   },
   {
     "id": "c11-zoo-3-mcq-2",
@@ -27,7 +27,7 @@ export const c11Zoo3Mcqs = [
       "D):   A static solid layer of cholesterol and glycolipids"
     ],
     "correctAnswer": "b",
-    "explanation": "Singer and Nicolson described cell membranes as a quasi-fluid phospholipid bilayer in which peripheral and integral proteins float laterally."
+    "explanation": "Proteins float in a quasi-fluid phospholipid bilayer like icebergs in a sea."
   },
   {
     "id": "c11-zoo-3-mcq-3",
@@ -39,7 +39,7 @@ export const c11Zoo3Mcqs = [
       "D):   Lysosomes"
     ],
     "correctAnswer": "c",
-    "explanation": "The endomembrane system includes ER, Golgi apparatus, lysosomes, and vacuoles; mitochondria and chloroplasts are autonomous organelles."
+    "explanation": "ER, Golgi, lysosomes and vacuoles form the endomembrane system; mitochondria do not."
   },
   {
     "id": "c11-zoo-3-mcq-4",
@@ -51,7 +51,7 @@ export const c11Zoo3Mcqs = [
       "D):   Protein synthesis and processing"
     ],
     "correctAnswer": "d",
-    "explanation": "RER is studded with ribosomes and specializes in the synthesis, folding, and translocation of secretory and membrane proteins."
+    "explanation": "RER has ribosomes on its surface, so it makes and processes proteins."
   },
   {
     "id": "c11-zoo-3-mcq-5",
@@ -63,7 +63,7 @@ export const c11Zoo3Mcqs = [
       "D):   Hydrolyzing waste macromolecules into amino acids"
     ],
     "correctAnswer": "a",
-    "explanation": "The convex cis face receives transport vesicles from the ER, while the concave trans face buds off mature modified secretory vesicles."
+    "explanation": "The cis face receives vesicles from the ER; the trans face releases secretory vesicles."
   },
   {
     "id": "c11-zoo-3-mcq-6",
@@ -75,7 +75,7 @@ export const c11Zoo3Mcqs = [
       "D):   pH 11.0 (Strongly basic)"
     ],
     "correctAnswer": "b",
-    "explanation": "Lysosomal acid hydrolases (lipases, proteases, nucleases, carbohydrases) are maximally active in an acidic lumen around pH 5.0."
+    "explanation": "Lysosomal acid hydrolases work best in an acidic interior, about pH 5.0."
   },
   {
     "id": "c11-zoo-3-mcq-7",
@@ -87,7 +87,7 @@ export const c11Zoo3Mcqs = [
       "D):   Granal lamellae"
     ],
     "correctAnswer": "c",
-    "explanation": "Cristae are tubular or lamellar infoldings of the inner mitochondrial membrane studded with F₀–F₁ ATP synthase particles."
+    "explanation": "Cristae are infoldings of the inner mitochondrial membrane that hold ATP synthase."
   },
   {
     "id": "c11-zoo-3-mcq-8",
@@ -99,7 +99,7 @@ export const c11Zoo3Mcqs = [
       "D):   Amyloplasts"
     ],
     "correctAnswer": "d",
-    "explanation": "Amyloplasts store starch (carbohydrates); elaioplasts store oils/fats; aleuroplasts store proteins."
+    "explanation": "Amyloplasts store starch; elaioplasts store oils and aleuroplasts store proteins."
   },
   {
     "id": "c11-zoo-3-mcq-9",
@@ -111,7 +111,7 @@ export const c11Zoo3Mcqs = [
       "D):   60S and 30S subunits"
     ],
     "correctAnswer": "a",
-    "explanation": "Eukaryotic 80S ribosomes dissociate into a large 60S subunit and a small 40S subunit; prokaryotic 70S ribosomes consist of 50S and 30S."
+    "explanation": "Eukaryotic 80S ribosomes have 60S and 40S subunits; prokaryotic 70S have 50S and 30S."
   },
   {
     "id": "c11-zoo-3-mcq-10",
@@ -123,7 +123,7 @@ export const c11Zoo3Mcqs = [
       "D):   8 doublets + 1 central singlet"
     ],
     "correctAnswer": "b",
-    "explanation": "Cilia and flagella have an axoneme featuring 9 peripheral doublet microtubules surrounding 2 central singlet microtubules (9+2 pattern)."
+    "explanation": "Cilia and flagella have 9 outer doublets around 2 central singlets: the 9 + 2 pattern."
   },
   {
     "id": "c11-zoo-3-mcq-11",
@@ -135,7 +135,7 @@ export const c11Zoo3Mcqs = [
       "D):   12 peripheral singlets"
     ],
     "correctAnswer": "c",
-    "explanation": "Centrioles possess a 9+0 cartwheel structure consisting of 9 peripheral triplets of tubulin microtubules with no central tubule."
+    "explanation": "Centrioles have 9 evenly spaced outer triplets and no central tubule: 9 + 0, cartwheel."
   },
   {
     "id": "c11-zoo-3-mcq-12",
@@ -147,7 +147,7 @@ export const c11Zoo3Mcqs = [
       "D):   Acrocentric"
     ],
     "correctAnswer": "b",
-    "explanation": "Telocentric chromosomes have a terminal centromere; acrocentric has centromere close to end; metacentric has median centromere."
+    "explanation": "A telocentric chromosome has its centromere at the very tip, so it has one arm."
   },
   {
     "id": "c11-zoo-3-mcq-13",
@@ -159,7 +159,7 @@ export const c11Zoo3Mcqs = [
       "D):   M Phase"
     ],
     "correctAnswer": "c",
-    "explanation": "During the S (Synthesis) phase of interphase, nuclear DNA replicates (2C to 4C) and the centrosome/centrioles duplicate in the cytoplasm."
+    "explanation": "DNA replicates in the S phase, doubling the amount from 2C to 4C."
   },
   {
     "id": "c11-zoo-3-mcq-14",
@@ -171,7 +171,7 @@ export const c11Zoo3Mcqs = [
       "D):   G₀ Phase (Quiescent stage)"
     ],
     "correctAnswer": "d",
-    "explanation": "Cells in G₀ (quiescent stage, such as mature heart muscle cells and neurons) remain metabolically active but do not divide; some other cells return to the cycle after tissue injury."
+    "explanation": "G₀ cells (e.g. heart cells, neurons) stay metabolically active but do not divide."
   },
   {
     "id": "c11-zoo-3-mcq-15",
@@ -183,7 +183,7 @@ export const c11Zoo3Mcqs = [
       "D):   Prophase"
     ],
     "correctAnswer": "a",
-    "explanation": "During metaphase, chromosomes assemble at the spindle equator (metaphase plate) with kinetochores attached to spindle microtubules."
+    "explanation": "At metaphase all chromosomes line up at the equator to form the metaphase plate."
   },
   {
     "id": "c11-zoo-3-mcq-16",
@@ -195,7 +195,7 @@ export const c11Zoo3Mcqs = [
       "D):   Metaphase"
     ],
     "correctAnswer": "b",
-    "explanation": "At anaphase, each centromere splits simultaneously, allowing daughter chromosomes (separated sister chromatids) to migrate to opposite poles."
+    "explanation": "At anaphase centromeres split and sister chromatids move to opposite poles."
   },
   {
     "id": "c11-zoo-3-mcq-17",
@@ -207,7 +207,7 @@ export const c11Zoo3Mcqs = [
       "D):   Synaptonemal complex"
     ],
     "correctAnswer": "c",
-    "explanation": "Plant cytokinesis proceeds centrifugally (from center outward) via Golgi-derived vesicles coalescing into a cell plate (phragmoplast)."
+    "explanation": "In plants, Golgi vesicles fuse into a cell plate that grows from the centre outwards."
   },
   {
     "id": "c11-zoo-3-mcq-18",
@@ -219,7 +219,7 @@ export const c11Zoo3Mcqs = [
       "D):   Diplotene"
     ],
     "correctAnswer": "a",
-    "explanation": "Synapsis (homologous chromosome pairing) mediated by the synaptonemal complex takes place during zygotene of prophase I."
+    "explanation": "Homologous chromosomes pair (synapsis) in zygotene, forming bivalents."
   },
   {
     "id": "c11-zoo-3-mcq-19",
@@ -231,7 +231,7 @@ export const c11Zoo3Mcqs = [
       "D):   Diakinesis"
     ],
     "correctAnswer": "c",
-    "explanation": "Pachytene is characterized by the exchange of genetic material (crossing over) between non-sister chromatids catalyzed by recombinase."
+    "explanation": "Crossing over between non-sister chromatids, by recombinase, occurs in pachytene."
   },
   {
     "id": "c11-zoo-3-mcq-20",
@@ -243,7 +243,7 @@ export const c11Zoo3Mcqs = [
       "D):   Diplotene"
     ],
     "correctAnswer": "d",
-    "explanation": "During diplotene, homologous chromosomes separate except at points of crossing over, revealing X-shaped chiasmata."
+    "explanation": "In diplotene the synaptonemal complex dissolves and X-shaped chiasmata appear."
   },
   {
     "id": "c11-zoo-3-mcq-21",
@@ -255,7 +255,7 @@ export const c11Zoo3Mcqs = [
       "D):   Dissolution of the nuclear envelope"
     ],
     "correctAnswer": "a",
-    "explanation": "In Anaphase I, homologous chromosome pairs separate to opposite poles without centromere cleavage, halving the chromosome number."
+    "explanation": "Homologues move to opposite poles with centromeres intact, halving chromosome number."
   },
   {
     "id": "c11-zoo-3-mcq-22",
@@ -267,7 +267,7 @@ export const c11Zoo3Mcqs = [
       "D):   Diakinesis"
     ],
     "correctAnswer": "b",
-    "explanation": "Interkinesis is a short pause between Telophase I and Prophase II; it involves protein synthesis but strictly no DNA replication."
+    "explanation": "Interkinesis is a short pause between meiosis I and II with no DNA replication."
   },
   {
     "id": "c11-zoo-3-mcq-23",
@@ -279,7 +279,7 @@ export const c11Zoo3Mcqs = [
       "D):   Synthesizes cell wall pectin"
     ],
     "correctAnswer": "c",
-    "explanation": "Meiosis halves chromosome number in gametes (ensuring constant 2n on fertilization) and generates genetic variations via crossing over."
+    "explanation": "Meiosis halves chromosome number in gametes and adds variation through crossing over."
   },
   {
     "id": "c11-zoo-3-mcq-24",
@@ -291,7 +291,7 @@ export const c11Zoo3Mcqs = [
       "D):   Kinetochore"
     ],
     "correctAnswer": "d",
-    "explanation": "Kinetochores are specialized disc-like protein assemblies flanking the centromere where spindle microtubules attach during cell division."
+    "explanation": "Kinetochores are disc-shaped structures on centromeres where spindle fibres attach."
   },
   {
     "id": "c11-zoo-3-mcq-25",
@@ -303,6 +303,6 @@ export const c11Zoo3Mcqs = [
       "D):   Chitin polymers"
     ],
     "correctAnswer": "b",
-    "explanation": "The middle lamella is composed of calcium and magnesium pectate, functioning as an intercellular cement between plant cells."
+    "explanation": "The middle lamella of calcium and magnesium pectate cements neighbouring cells together."
   }
 ];

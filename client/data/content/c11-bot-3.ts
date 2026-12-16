@@ -15,7 +15,7 @@ export const c11Bot3Mcqs = [
       "D):   Robert Hooke"
     ],
     "correctAnswer": "a",
-    "explanation": "Nehemiah Grew (1641–1712) published 'The Anatomy of Plants' and is celebrated as the Father of Plant Anatomy."
+    "explanation": "Nehemiah Grew wrote The Anatomy of Plants and is called the Father of Plant Anatomy."
   },
   {
     "id": "c11-bot-3-mcq-2",
@@ -27,7 +27,7 @@ export const c11Bot3Mcqs = [
       "D):   Hanstein"
     ],
     "correctAnswer": "b",
-    "explanation": "Julius von Sachs (1875) classified all plant tissues into Epidermal, Ground, and Vascular tissue systems."
+    "explanation": "Julius von Sachs (1875) grouped plant tissues into epidermal, ground and vascular systems."
   },
   {
     "id": "c11-bot-3-mcq-3",
@@ -39,7 +39,7 @@ export const c11Bot3Mcqs = [
       "D):   Spherical"
     ],
     "correctAnswer": "c",
-    "explanation": "In grasses and monocots, guard cells are dumb-bell shaped with bulbous ends and a narrow middle pore."
+    "explanation": "Grass guard cells are dumb-bell shaped: bulging ends with a narrow middle."
   },
   {
     "id": "c11-bot-3-mcq-4",
@@ -51,7 +51,7 @@ export const c11Bot3Mcqs = [
       "D):   Root epidermis (Epiblema)"
     ],
     "correctAnswer": "d",
-    "explanation": "Cuticle is absent in subterranean roots (epiblema) to allow unrestricted absorption of water from soil."
+    "explanation": "Roots have no cuticle, so their epidermis can absorb water from the soil freely."
   },
   {
     "id": "c11-bot-3-mcq-5",
@@ -63,7 +63,7 @@ export const c11Bot3Mcqs = [
       "D):   Chitin and Calcium carbonate"
     ],
     "correctAnswer": "a",
-    "explanation": "Collenchyma cells are living with localized corner wall thickenings of cellulose, hemicellulose, and pectin."
+    "explanation": "Collenchyma has corner thickenings of cellulose, hemicellulose and pectin."
   },
   {
     "id": "c11-bot-3-mcq-6",
@@ -75,7 +75,7 @@ export const c11Bot3Mcqs = [
       "D):   Aleurone grains"
     ],
     "correctAnswer": "b",
-    "explanation": "Sclereids (brachysclereids/stone cells) are extremely thick-walled, lignified cells providing the characteristic gritty texture of pears and guavas."
+    "explanation": "Sclereids (stone cells) are thick-walled, lignified cells that make the pulp gritty."
   },
   {
     "id": "c11-bot-3-mcq-7",
@@ -87,7 +87,7 @@ export const c11Bot3Mcqs = [
       "D):   Xylem completely surrounds the central phloem"
     ],
     "correctAnswer": "c",
-    "explanation": "In Exarch xylem (characteristic of roots), earliest-formed protoxylem faces the outer periphery while metaxylem faces inward."
+    "explanation": "In exarch xylem, protoxylem faces the periphery and metaxylem faces the centre."
   },
   {
     "id": "c11-bot-3-mcq-8",
@@ -99,7 +99,7 @@ export const c11Bot3Mcqs = [
       "D):   Xylem Parenchyma"
     ],
     "correctAnswer": "d",
-    "explanation": "Xylem parenchyma consists of living cells that store starch and fats, and mediate radial conduction of water via ray cells."
+    "explanation": "Xylem parenchyma cells are living; they store food and conduct water sideways in rays."
   },
   {
     "id": "c11-bot-3-mcq-9",
@@ -111,7 +111,7 @@ export const c11Bot3Mcqs = [
       "D):   Concentric Amphicribral"
     ],
     "correctAnswer": "a",
-    "explanation": "An open vascular bundle possesses intrafascicular cambium between xylem and phloem, capable of secondary growth (Dicot stems)."
+    "explanation": "An open bundle has cambium between xylem and phloem, so it can form secondary tissues."
   },
   {
     "id": "c11-bot-3-mcq-10",
@@ -123,7 +123,7 @@ export const c11Bot3Mcqs = [
       "D):   Silica"
     ],
     "correctAnswer": "b",
-    "explanation": "Casparian strips are composed of suberin, an impermeable waxy substance that blocks the apoplastic movement of water."
+    "explanation": "Casparian strips are made of suberin, a waterproof substance that blocks water in walls."
   },
   {
     "id": "c11-bot-3-mcq-11",
@@ -135,7 +135,7 @@ export const c11Bot3Mcqs = [
       "D):   General cortex"
     ],
     "correctAnswer": "c",
-    "explanation": "Lateral roots arise endogenously through the mitotic division of thick-walled pericycle cells opposite protoxylem points."
+    "explanation": "Lateral roots arise endogenously from pericycle cells lying opposite the protoxylem."
   },
   {
     "id": "c11-bot-3-mcq-12",
@@ -147,7 +147,7 @@ export const c11Bot3Mcqs = [
       "D):   Monocot Stem"
     ],
     "correctAnswer": "b",
-    "explanation": "Dicot roots characteristically possess 2 to 6 (diarch to hexarch) radial bundles and a tiny or absent central pith."
+    "explanation": "Dicot roots have 2 to 4 radial bundles (diarch to tetrarch) and a small or no pith."
   },
   {
     "id": "c11-bot-3-mcq-13",
@@ -159,7 +159,7 @@ export const c11Bot3Mcqs = [
       "D):   Endarch xylem with starch sheath"
     ],
     "correctAnswer": "c",
-    "explanation": "Monocot roots possess polyarch vascular bundles (more than 6) and a prominent, well-developed central parenchymatous pith."
+    "explanation": "Monocot roots have more than 6 (polyarch) radial bundles and a large, clear pith."
   },
   {
     "id": "c11-bot-3-mcq-14",
@@ -171,7 +171,7 @@ export const c11Bot3Mcqs = [
       "D):   Collenchyma"
     ],
     "correctAnswer": "d",
-    "explanation": "The hypodermis of dicot stems consists of 3–5 layers of collenchyma providing flexible mechanical support."
+    "explanation": "The dicot stem hypodermis is a few layers of collenchyma for flexible support."
   },
   {
     "id": "c11-bot-3-mcq-15",
@@ -183,7 +183,7 @@ export const c11Bot3Mcqs = [
       "D):   Pericycle"
     ],
     "correctAnswer": "a",
-    "explanation": "In dicot stems, the endodermal cells are packed with starch grains and are referred to as the Starch Sheath."
+    "explanation": "The dicot stem endodermis is rich in starch grains, so it is called the starch sheath."
   },
   {
     "id": "c11-bot-3-mcq-16",
@@ -195,7 +195,7 @@ export const c11Bot3Mcqs = [
       "D):   Bicollateral and open"
     ],
     "correctAnswer": "b",
-    "explanation": "Monocot stems have an atactostele: numerous conjoint, collateral, closed vascular bundles scattered across the ground tissue."
+    "explanation": "Monocot stems have many closed, conjoint, collateral bundles scattered in ground tissue."
   },
   {
     "id": "c11-bot-3-mcq-17",
@@ -207,7 +207,7 @@ export const c11Bot3Mcqs = [
       "D):   Central medullary ray"
     ],
     "correctAnswer": "c",
-    "explanation": "Disintegration of the lowest protoxylem element and surrounding cells creates a lysigenous water cavity in monocot bundles."
+    "explanation": "Breakdown of protoxylem cells leaves a water-containing cavity in maize bundles."
   },
   {
     "id": "c11-bot-3-mcq-18",
@@ -219,7 +219,7 @@ export const c11Bot3Mcqs = [
       "D):   Bulliform cells and collenchyma"
     ],
     "correctAnswer": "a",
-    "explanation": "Dicot leaves have mesophyll differentiated into an upper closely packed columnar palisade layer and a lower loose spongy layer."
+    "explanation": "Dicot mesophyll has columnar palisade cells above and loose spongy cells below."
   },
   {
     "id": "c11-bot-3-mcq-19",
@@ -231,7 +231,7 @@ export const c11Bot3Mcqs = [
       "D):   Astomatic"
     ],
     "correctAnswer": "c",
-    "explanation": "Monocot leaves (isobilateral) are amphistomatic, bearing stomata in nearly equal numbers on both upper and lower surfaces."
+    "explanation": "Isobilateral (monocot) leaves have stomata about equally on both surfaces: amphistomatic."
   },
   {
     "id": "c11-bot-3-mcq-20",
@@ -243,7 +243,7 @@ export const c11Bot3Mcqs = [
       "D):   Roll the leaf inward during drought to minimize transpirational water loss"
     ],
     "correctAnswer": "d",
-    "explanation": "When flaccid from water deficit, bulliform cells cause the leaf to curl inward, reducing exposed surface area and transpiration."
+    "explanation": "When water is short, bulliform cells go flaccid and the leaf rolls in, cutting water loss."
   },
   {
     "id": "c11-bot-3-mcq-21",
@@ -255,7 +255,7 @@ export const c11Bot3Mcqs = [
       "D):   Intrafascicular cambium"
     ],
     "correctAnswer": "d",
-    "explanation": "Intrafascicular cambium is primary meristematic tissue present between xylem and phloem inside the open vascular bundle."
+    "explanation": "Cambium inside a vascular bundle, between its xylem and phloem, is intrafascicular."
   },
   {
     "id": "c11-bot-3-mcq-22",
@@ -267,7 +267,7 @@ export const c11Bot3Mcqs = [
       "D):   Periderm"
     ],
     "correctAnswer": "a",
-    "explanation": "The vascular cambium ring is far more active internally, generating copious amounts of secondary xylem (wood) relative to secondary phloem."
+    "explanation": "The cambium is more active on its inner side, so it forms much more secondary xylem."
   },
   {
     "id": "c11-bot-3-mcq-23",
@@ -279,7 +279,7 @@ export const c11Bot3Mcqs = [
       "D):   Paleobotany"
     ],
     "correctAnswer": "b",
-    "explanation": "Dendrochronology uses annual growth rings (one spring wood + one autumn wood ring per year) to calculate tree age."
+    "explanation": "Dendrochronology counts annual rings (spring + autumn wood each year) to find tree age."
   },
   {
     "id": "c11-bot-3-mcq-24",
@@ -291,7 +291,7 @@ export const c11Bot3Mcqs = [
       "D):   Bark, Wood, and Pith"
     ],
     "correctAnswer": "c",
-    "explanation": "Periderm comprises Phellogen (cork cambium), Phellem (cork), and Phelloderm (secondary cortex)."
+    "explanation": "Periderm = phellogen (cork cambium) + phellem (cork) + phelloderm (secondary cortex)."
   },
   {
     "id": "c11-bot-3-mcq-25",
@@ -303,6 +303,6 @@ export const c11Bot3Mcqs = [
       "D):   Lenticels"
     ],
     "correctAnswer": "d",
-    "explanation": "Lenticels are lens-shaped openings in the periderm/bark that allow gas exchange between internal tissues and the atmosphere."
+    "explanation": "Lenticels are lens-shaped pores in the bark that allow gas exchange."
   }
 ];

@@ -15,7 +15,7 @@ export const c12Phy5Mcqs = [
       "D):   Coulomb's Law"
     ],
     "correctAnswer": "b",
-    "explanation": "Ampere's original circuital law was inconsistent for a charging capacitor because it gave different values for different surfaces bounded by the same loop."
+    "explanation": "At a charging capacitor, Ampere's law gave different values for surfaces on one loop."
   },
   {
     "id": "c12-phy-5-mcq-2",
@@ -39,7 +39,7 @@ export const c12Phy5Mcqs = [
       "D):   1 / √(μ₀ ε₀)"
     ],
     "correctAnswer": "d",
-    "explanation": "From Maxwell's electromagnetic wave equations, vacuum wave speed is c = 1 / √(μ₀ ε₀) ≈ 3 × 10⁸ m/s."
+    "explanation": "Maxwell's equations give c = 1/√(μ₀ε₀) ≈ 3 × 10⁸ m/s."
   },
   {
     "id": "c12-phy-5-mcq-4",
@@ -51,7 +51,7 @@ export const c12Phy5Mcqs = [
       "D):   Gamma rays"
     ],
     "correctAnswer": "a",
-    "explanation": "Sound waves are mechanical longitudinal pressure waves requiring a material medium; X-rays, microwaves, and gamma rays are electromagnetic waves."
+    "explanation": "Sound is a mechanical wave needing a medium; the others are electromagnetic waves."
   },
   {
     "id": "c12-phy-5-mcq-5",
@@ -63,7 +63,7 @@ export const c12Phy5Mcqs = [
       "D):   Both along the x-axis"
     ],
     "correctAnswer": "b",
-    "explanation": "Because EM waves are transverse, the electric and magnetic field vectors oscillate mutually perpendicular to each other in the transverse y-z plane."
+    "explanation": "EM waves are transverse: E and B are ⊥ to x and to each other, i.e. along y and z."
   },
   {
     "id": "c12-phy-5-mcq-6",
@@ -87,7 +87,7 @@ export const c12Phy5Mcqs = [
       "D):   Infrared rays"
     ],
     "correctAnswer": "c",
-    "explanation": "Gamma rays have the highest frequency (ν > 3 × 10¹⁹ Hz) and therefore the shortest wavelength (λ < 10⁻¹² m)."
+    "explanation": "Gamma rays have the highest frequency, so they have the shortest wavelength."
   },
   {
     "id": "c12-phy-5-mcq-8",
@@ -99,7 +99,7 @@ export const c12Phy5Mcqs = [
       "D):   Have very long wavelengths that bend around obstacles"
     ],
     "correctAnswer": "a",
-    "explanation": "Microwaves have short wavelengths (1 mm to 0.1 m), allowing them to form narrow directional search beams with minimal diffraction."
+    "explanation": "Short wavelengths (1 mm to 0.1 m) form narrow beams with little diffraction."
   },
   {
     "id": "c12-phy-5-mcq-9",
@@ -111,7 +111,7 @@ export const c12Phy5Mcqs = [
       "D):   Radiowaves"
     ],
     "correctAnswer": "c",
-    "explanation": "UV-C radiation disrupts the cellular DNA of bacteria and viruses, destroying their reproductive ability."
+    "explanation": "UV radiation damages the DNA of bacteria and viruses, so it kills them."
   },
   {
     "id": "c12-phy-5-mcq-10",
@@ -123,7 +123,7 @@ export const c12Phy5Mcqs = [
       "D):   Point-contact crystal diode"
     ],
     "correctAnswer": "b",
-    "explanation": "Because infrared radiation generates measurable thermal heating, thermopiles and bolometers are used for detection."
+    "explanation": "Infrared radiation causes heating, so thermopiles and bolometers detect it."
   },
   {
     "id": "c12-phy-5-mcq-11",
@@ -135,7 +135,7 @@ export const c12Phy5Mcqs = [
       "D):   π/4 rad (45°)"
     ],
     "correctAnswer": "c",
-    "explanation": "Electric and magnetic field vectors in a vacuum EM wave reach their peak values and zero crossings simultaneously, oscillating in phase (0°)."
+    "explanation": "In an EM wave E and B reach peak and zero together, so they are in phase (0°)."
   },
   {
     "id": "c12-phy-5-mcq-12",
@@ -147,7 +147,7 @@ export const c12Phy5Mcqs = [
       "D):   Power [M¹ L² T⁻³]"
     ],
     "correctAnswer": "a",
-    "explanation": "The Poynting vector represents power per unit area (W/m²), having dimensions [M¹ L² T⁻³ / L²] = [M¹ L⁰ T⁻³]."
+    "explanation": "S is power per unit area (W/m²): [M¹ L² T⁻³]/[L²] = [M¹ L⁰ T⁻³]."
   },
   {
     "id": "c12-phy-5-mcq-13",
@@ -159,7 +159,7 @@ export const c12Phy5Mcqs = [
       "D):   U/c²"
     ],
     "correctAnswer": "a",
-    "explanation": "For complete absorption, momentum transferred is p = U/c (for complete reflection it is 2U/c)."
+    "explanation": "For complete absorption p = U/c (for complete reflection it is 2U/c)."
   },
   {
     "id": "c12-phy-5-mcq-14",
@@ -171,7 +171,7 @@ export const c12Phy5Mcqs = [
       "D):   Ionosphere"
     ],
     "correctAnswer": "d",
-    "explanation": "The ionosphere contains ionized gas and free electrons that reflect shortwave radio frequencies (sky wave propagation)."
+    "explanation": "Free electrons in the ionosphere reflect short radio waves back to Earth (sky wave)."
   },
   {
     "id": "c12-phy-5-mcq-15",
@@ -183,7 +183,7 @@ export const c12Phy5Mcqs = [
       "D):   2 ε₀ E₀²"
     ],
     "correctAnswer": "b",
-    "explanation": "Total average energy density is u(avg) = u(E) + u(B) = 1/4 ε₀ E₀² + 1/4 ε₀ E₀² = 1/2 ε₀ E₀²."
+    "explanation": "u(avg) = 1/4 ε₀E₀² + 1/4 ε₀E₀² = 1/2 ε₀E₀²."
   },
   {
     "id": "c12-phy-5-mcq-16",
@@ -219,7 +219,7 @@ export const c12Phy5Mcqs = [
       "D):   It is always zero in AC circuits"
     ],
     "correctAnswer": "c",
-    "explanation": "Displacement current I(d) = ε₀ (dΦ(E)/dt) arises whenever the electric flux changes with time."
+    "explanation": "I(d) = ε₀ dΦ(E)/dt exists whenever electric flux changes with time."
   },
   {
     "id": "c12-phy-5-mcq-19",
@@ -231,7 +231,7 @@ export const c12Phy5Mcqs = [
       "D):   Helium and Hydrogen"
     ],
     "correctAnswer": "b",
-    "explanation": "Greenhouse gases (CO₂, CH₄, H₂O vapor) trap outgoing infrared radiation from the Earth's surface."
+    "explanation": "CO₂, CH₄ and water vapour trap infrared radiation from the Earth's surface."
   },
   {
     "id": "c12-phy-5-mcq-20",
@@ -243,7 +243,7 @@ export const c12Phy5Mcqs = [
       "D):   Ultraviolet region"
     ],
     "correctAnswer": "c",
-    "explanation": "Mobile phones operate in the UHF band (800 MHz to 2.5 GHz), which spans radio waves and microwaves."
+    "explanation": "Mobile phones use the UHF band (800 MHz to 2.5 GHz), spanning radio and microwaves."
   },
   {
     "id": "c12-phy-5-mcq-21",
@@ -291,7 +291,7 @@ export const c12Phy5Mcqs = [
       "D):   Infrared rays"
     ],
     "correctAnswer": "a",
-    "explanation": "X-rays and Gamma rays possess photon energies exceeding atomic ionization thresholds, making them ionizing radiations."
+    "explanation": "X-ray and gamma photons have enough energy to ionise atoms, so they damage cells."
   },
   {
     "id": "c12-phy-5-mcq-25",
@@ -303,6 +303,6 @@ export const c12Phy5Mcqs = [
       "D):   It is not perpendicular to B"
     ],
     "correctAnswer": "b",
-    "explanation": "The electric force Fₑ = q E dominates over the magnetic Lorentz force Fₘ = q v B by a factor of c/v >> 1, producing visual and photographic actions."
+    "explanation": "On electrons qE is c/v times bigger than qvB, so E causes the optical effects."
   }
 ];

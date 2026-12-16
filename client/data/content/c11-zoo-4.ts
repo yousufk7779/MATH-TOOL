@@ -15,7 +15,7 @@ export const c11Zoo4Mcqs = [
       "D):   1,200 mL"
     ],
     "correctAnswer": "a",
-    "explanation": "Tidal Volume (TV) is the volume of air inspired or expired during a normal respiration, measuring approximately 500 mL."
+    "explanation": "Tidal volume, the air breathed in or out in a normal breath, is about 500 mL."
   },
   {
     "id": "c11-zoo-4-mcq-2",
@@ -27,7 +27,7 @@ export const c11Zoo4Mcqs = [
       "D):   Carbonic acid crystals"
     ],
     "correctAnswer": "b",
-    "explanation": "About 70% of CO₂ is converted by RBC carbonic anhydrase into bicarbonate ions (HCO₃⁻), which diffuse into blood plasma via chloride shift."
+    "explanation": "Carbonic anhydrase turns about 70% of CO₂ into HCO₃⁻, which is carried in plasma."
   },
   {
     "id": "c11-zoo-4-mcq-3",
@@ -39,7 +39,7 @@ export const c11Zoo4Mcqs = [
       "D):   High pO₂ and basic blood pH"
     ],
     "correctAnswer": "c",
-    "explanation": "Elevated pCO₂, acidosis (high H⁺), and increased temperature reduce hemoglobin's affinity for oxygen, shifting the curve to the right."
+    "explanation": "High pCO₂, high H⁺ and high temperature lower Hb's O₂ affinity, shifting the curve right."
   },
   {
     "id": "c11-zoo-4-mcq-4",
@@ -51,7 +51,7 @@ export const c11Zoo4Mcqs = [
       "D):   Sinoatrial (SA) node"
     ],
     "correctAnswer": "d",
-    "explanation": "The Sinoatrial (SA) node located in the right upper corner of the right atrium possesses the highest rate of automaticity (~70–75/min)."
+    "explanation": "The SA node in the right atrium fires fastest (about 70–75 per min), so it sets the pace."
   },
   {
     "id": "c11-zoo-4-mcq-5",
@@ -63,7 +63,7 @@ export const c11Zoo4Mcqs = [
       "D):   Atrial relaxation"
     ],
     "correctAnswer": "a",
-    "explanation": "The QRS complex represents ventricular depolarization, which triggers ventricular contraction (systole)."
+    "explanation": "The QRS complex shows depolarisation of the ventricles, which starts ventricular systole."
   },
   {
     "id": "c11-zoo-4-mcq-6",
@@ -75,7 +75,7 @@ export const c11Zoo4Mcqs = [
       "D):   Both parents are Rh-positive"
     ],
     "correctAnswer": "b",
-    "explanation": "Anti-Rh antibodies formed in an Rh-negative mother during a first Rh-positive pregnancy cross the placenta in a subsequent Rh-positive pregnancy, destroying fetal RBCs."
+    "explanation": "Anti-Rh antibodies from the first pregnancy destroy RBCs of the second Rh-positive fetus."
   },
   {
     "id": "c11-zoo-4-mcq-7",
@@ -87,7 +87,7 @@ export const c11Zoo4Mcqs = [
       "D):   Collecting duct"
     ],
     "correctAnswer": "c",
-    "explanation": "The PCT is lined by simple cuboidal brush border epithelium, reabsorbing ~70-80% of electrolytes and water, and all glucose and amino acids."
+    "explanation": "The brush-bordered PCT reabsorbs 70–80% of electrolytes and water and all glucose."
   },
   {
     "id": "c11-zoo-4-mcq-8",
@@ -99,7 +99,7 @@ export const c11Zoo4Mcqs = [
       "D):   Counter-Current Mechanism operating between the Loop of Henle and Vasa Recta"
     ],
     "correctAnswer": "d",
-    "explanation": "Counter-current flow in Henle's loop and vasa recta along with NaCl and urea recycling creates and maintains the medullary osmotic gradient."
+    "explanation": "Counter-current flow in Henle's loop and vasa recta keeps the medullary gradient."
   },
   {
     "id": "c11-zoo-4-mcq-9",
@@ -111,7 +111,7 @@ export const c11Zoo4Mcqs = [
       "D):   Release of erythropoietin"
     ],
     "correctAnswer": "a",
-    "explanation": "ANF induces vasodilation of blood vessels and promotes sodium and water excretion (natriuresis/diuresis), thereby decreasing blood pressure."
+    "explanation": "ANF widens blood vessels and increases sodium excretion, so blood pressure falls."
   },
   {
     "id": "c11-zoo-4-mcq-10",
@@ -123,7 +123,7 @@ export const c11Zoo4Mcqs = [
       "D):   Myosin head"
     ],
     "correctAnswer": "b",
-    "explanation": "The sarcomere is the basic functional repeating unit of striated muscle contraction located between two consecutive Z-lines."
+    "explanation": "The sarcomere, between two Z-lines, is the functional unit of muscle contraction."
   },
   {
     "id": "c11-zoo-4-mcq-11",
@@ -135,7 +135,7 @@ export const c11Zoo4Mcqs = [
       "D):   Actin active sites"
     ],
     "correctAnswer": "c",
-    "explanation": "Ca²⁺ binds to Troponin C, causing a conformational change that moves tropomyosin away to unmask active myosin-binding sites on actin."
+    "explanation": "Ca²⁺ binds troponin C, moving tropomyosin to expose the myosin-binding sites on actin."
   },
   {
     "id": "c11-zoo-4-mcq-12",
@@ -147,7 +147,7 @@ export const c11Zoo4Mcqs = [
       "D):   Joints between carpal bones"
     ],
     "correctAnswer": "b",
-    "explanation": "The shoulder joint (humerus in glenoid cavity) and hip joint (femur in acetabulum) are classic ball and socket synovial joints."
+    "explanation": "Shoulder (humerus in glenoid cavity) and hip (femur in acetabulum) are ball and socket."
   },
   {
     "id": "c11-zoo-4-mcq-13",
@@ -159,7 +159,7 @@ export const c11Zoo4Mcqs = [
       "D):   Chloride-bicarbonate exchanger"
     ],
     "correctAnswer": "c",
-    "explanation": "The Na⁺/K⁺-ATPase pump expels 3 Na⁺ ions out while importing 2 K⁺ ions in, consuming 1 ATP and maintaining negative resting polarity."
+    "explanation": "The Na⁺/K⁺ pump sends 3 Na⁺ out for every 2 K⁺ in, keeping the inside negative."
   },
   {
     "id": "c11-zoo-4-mcq-14",
@@ -171,7 +171,7 @@ export const c11Zoo4Mcqs = [
       "D):   Voltage-gated Sodium channels (Na⁺ influx)"
     ],
     "correctAnswer": "d",
-    "explanation": "Upon reaching threshold (−55 mV), voltage-gated Na⁺ channels open rapidly, allowing a massive influx of Na⁺ that reverses polarity to +30 mV."
+    "explanation": "At threshold, voltage-gated Na⁺ channels open and Na⁺ rushes in, reversing polarity."
   },
   {
     "id": "c11-zoo-4-mcq-15",
@@ -183,7 +183,7 @@ export const c11Zoo4Mcqs = [
       "D):   Oxytocin"
     ],
     "correctAnswer": "a",
-    "explanation": "GnRH from the hypothalamus reaches the adenohypophysis via the hypophyseal portal system to stimulate LH and FSH release."
+    "explanation": "Hypothalamic GnRH reaches the anterior pituitary and makes it release LH and FSH."
   },
   {
     "id": "c11-zoo-4-mcq-16",
@@ -195,7 +195,7 @@ export const c11Zoo4Mcqs = [
       "D):   Progesterone"
     ],
     "correctAnswer": "b",
-    "explanation": "Oxytocin (the 'birth hormone' and 'milk ejection hormone') stimulates uterine myometrial contractions and mammary milk let-down."
+    "explanation": "Oxytocin causes strong uterine contractions at birth and milk ejection."
   },
   {
     "id": "c11-zoo-4-mcq-17",
@@ -207,7 +207,7 @@ export const c11Zoo4Mcqs = [
       "D):   PTH acts only on kidneys while calcitonin acts only on the intestine"
     ],
     "correctAnswer": "c",
-    "explanation": "PTH mobilizes calcium from bones into blood (hypercalcemic), while thyroid calcitonin deposits calcium into bones (hypocalcemic)."
+    "explanation": "PTH raises blood calcium (from bones), while calcitonin lowers it (into bones)."
   },
   {
     "id": "c11-zoo-4-mcq-18",
@@ -219,7 +219,7 @@ export const c11Zoo4Mcqs = [
       "D):   Promoting lipolysis in adipose tissue"
     ],
     "correctAnswer": "a",
-    "explanation": "Insulin enhances cellular glucose uptake (via GLUT4 translocation) and promotes glycogenesis in hepatocytes and skeletal myocytes."
+    "explanation": "Insulin increases glucose uptake by cells and its storage as glycogen in liver and muscle."
   },
   {
     "id": "c11-zoo-4-mcq-19",
@@ -231,7 +231,7 @@ export const c11Zoo4Mcqs = [
       "D):   Opening voltage-gated ion channels"
     ],
     "correctAnswer": "c",
-    "explanation": "Steroids diffuse freely across lipophilic membranes to bind intracellular nuclear receptors, modifying gene transcription directly."
+    "explanation": "Steroids pass through the membrane and bind intracellular receptors to control genes."
   },
   {
     "id": "c11-zoo-4-mcq-20",
@@ -243,7 +243,7 @@ export const c11Zoo4Mcqs = [
       "D):   Emphysema"
     ],
     "correctAnswer": "d",
-    "explanation": "Emphysema is a chronic obstructive pulmonary disease caused by cigarette smoking that destroys alveolar septa, reducing respiratory surface area."
+    "explanation": "Emphysema, often from smoking, destroys alveolar walls and reduces gas exchange area."
   },
   {
     "id": "c11-zoo-4-mcq-21",
@@ -255,7 +255,7 @@ export const c11Zoo4Mcqs = [
       "D):   Liver hepatocytes"
     ],
     "correctAnswer": "a",
-    "explanation": "Kidney cells (JG cells in school textbooks; chiefly peritubular interstitial cells) secrete erythropoietin when oxygen is low, stimulating erythropoiesis in bone marrow."
+    "explanation": "Kidney cells (JG cells in the textbook) release erythropoietin when oxygen is low."
   },
   {
     "id": "c11-zoo-4-mcq-22",
@@ -267,7 +267,7 @@ export const c11Zoo4Mcqs = [
       "D):   Gouty arthritis"
     ],
     "correctAnswer": "b",
-    "explanation": "Myasthenia gravis is an autoimmune disease where autoantibodies bind and destroy nicotinic acetylcholine receptors at neuromuscular junctions."
+    "explanation": "In myasthenia gravis antibodies block acetylcholine receptors at neuromuscular junctions."
   },
   {
     "id": "c11-zoo-4-mcq-23",
@@ -279,7 +279,7 @@ export const c11Zoo4Mcqs = [
       "D):   Cushing's syndrome"
     ],
     "correctAnswer": "c",
-    "explanation": "Hyposecretion of ADH prevents water reabsorption in renal tubules, leading to severe polyuria and dehydration called Diabetes Insipidus."
+    "explanation": "Without ADH less water is reabsorbed, so much dilute urine is passed: diabetes insipidus."
   },
   {
     "id": "c11-zoo-4-mcq-24",
@@ -291,7 +291,7 @@ export const c11Zoo4Mcqs = [
       "D):   Medulla Oblongata"
     ],
     "correctAnswer": "d",
-    "explanation": "The primary respiratory rhythm center is located in the medulla oblongata, regulating normal autonomic rhythmic respiratory cycles."
+    "explanation": "The respiratory rhythm centre in the medulla oblongata sets the basic breathing rhythm."
   },
   {
     "id": "c11-zoo-4-mcq-25",
@@ -303,6 +303,6 @@ export const c11Zoo4Mcqs = [
       "D):   TLC − ERV"
     ],
     "correctAnswer": "b",
-    "explanation": "Vital Capacity (VC) is the maximum volume of air that can be expired after maximum inspiration: VC = TV + IRV + ERV (~3,500–4,500 mL)."
+    "explanation": "VC is the most air breathed out after a deepest breath in: VC = TV + IRV + ERV."
   }
 ];

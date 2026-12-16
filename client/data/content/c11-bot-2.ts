@@ -15,7 +15,7 @@ export const c11Bot2Mcqs = [
       "D):   Chlorophyll a and r-Phycoerythrin"
     ],
     "correctAnswer": "a",
-    "explanation": "Chlorophyceae possess chlorophyll a and b localized in definite chloroplasts, giving them a bright grass-green color."
+    "explanation": "Chlorophyll a and b in their chloroplasts give green algae their grass-green colour."
   },
   {
     "id": "c11-bot-2-mcq-2",
@@ -27,7 +27,7 @@ export const c11Bot2Mcqs = [
       "D):   Cellulose core with pectose coating"
     ],
     "correctAnswer": "b",
-    "explanation": "Pyrenoids contain a central proteinaceous storage body encased by a sheath of starch plates."
+    "explanation": "A pyrenoid is a protein body surrounded by a sheath of starch."
   },
   {
     "id": "c11-bot-2-mcq-3",
@@ -39,7 +39,7 @@ export const c11Bot2Mcqs = [
       "D):   Chlorophyll d"
     ],
     "correctAnswer": "c",
-    "explanation": "Phaeophyceae have chlorophyll a, c, carotenoids, and copious amounts of the xanthophyll pigment fucoxanthin."
+    "explanation": "Large amounts of the xanthophyll fucoxanthin give brown algae their olive-brown colour."
   },
   {
     "id": "c11-bot-2-mcq-4",
@@ -51,7 +51,7 @@ export const c11Bot2Mcqs = [
       "D):   Laminarin and Mannitol"
     ],
     "correctAnswer": "d",
-    "explanation": "Food is stored as complex carbohydrates in the form of laminarin (a β-1,3-glucan) or mannitol (sugar alcohol)."
+    "explanation": "Brown algae store food as laminarin (a complex carbohydrate) or mannitol."
   },
   {
     "id": "c11-bot-2-mcq-5",
@@ -63,7 +63,7 @@ export const c11Bot2Mcqs = [
       "D):   Charophyceae"
     ],
     "correctAnswer": "a",
-    "explanation": "Rhodophyceae are unique among algae in completely lacking flagella in all life cycle stages (non-motile spores and gametes)."
+    "explanation": "Red algae have no flagella at any stage; even spores and gametes are non-motile."
   },
   {
     "id": "c11-bot-2-mcq-6",
@@ -75,7 +75,7 @@ export const c11Bot2Mcqs = [
       "D):   Laminarin and inulin"
     ],
     "correctAnswer": "b",
-    "explanation": "Floridean starch is structurally very similar to amylopectin and animal glycogen, having highly branched α-glucan chains."
+    "explanation": "Floridean starch is highly branched, very like amylopectin and glycogen."
   },
   {
     "id": "c11-bot-2-mcq-7",
@@ -87,7 +87,7 @@ export const c11Bot2Mcqs = [
       "D):   Their leaves metamorphose into gills during the rainy season"
     ],
     "correctAnswer": "c",
-    "explanation": "Bryophytes grow in moist terrestrial soil but depend on a film of external water for fertilization."
+    "explanation": "They live on moist land but need external water for sperms to swim to the egg."
   },
   {
     "id": "c11-bot-2-mcq-8",
@@ -99,7 +99,7 @@ export const c11Bot2Mcqs = [
       "D):   A motile multicellular aquatic zoospore"
     ],
     "correctAnswer": "b",
-    "explanation": "In bryophytes, the haploid gametophyte is dominant, while the sporophyte (foot, seta, capsule) remains physically attached to it and depends on it for food."
+    "explanation": "The sporophyte stays attached to the dominant gametophyte and depends on it for food."
   },
   {
     "id": "c11-bot-2-mcq-9",
@@ -111,7 +111,7 @@ export const c11Bot2Mcqs = [
       "D):   Polytrichum"
     ],
     "correctAnswer": "a",
-    "explanation": "Marchantia (liverwort) produces asexual multicellular green buds called gemmae inside cup-like structures on its dorsal thallus."
+    "explanation": "Marchantia forms green multicellular buds, gemmae, in gemma cups on its thallus."
   },
   {
     "id": "c11-bot-2-mcq-10",
@@ -123,7 +123,7 @@ export const c11Bot2Mcqs = [
       "D):   Sphagnum"
     ],
     "correctAnswer": "d",
-    "explanation": "Sphagnum stores large volumes of water in specialized dead hyaline cells and yields fossilized peat fuel."
+    "explanation": "Sphagnum holds much water in its dead cells and forms peat, used as fuel."
   },
   {
     "id": "c11-bot-2-mcq-11",
@@ -135,7 +135,7 @@ export const c11Bot2Mcqs = [
       "D):   Gymnosperms"
     ],
     "correctAnswer": "a",
-    "explanation": "Pteridophytes are the earliest vascular cryptogams (tracheophytes) with xylem tracheids and phloem sieve cells."
+    "explanation": "Pteridophytes are the first land plants with vascular tissues, xylem and phloem."
   },
   {
     "id": "c11-bot-2-mcq-12",
@@ -147,7 +147,7 @@ export const c11Bot2Mcqs = [
       "D):   Strobilus"
     ],
     "correctAnswer": "b",
-    "explanation": "The haploid gametophyte of pteridophytes is a free-living, inconspicuous photosynthetic thalloid structure called the prothallus."
+    "explanation": "The fern gametophyte is a small, free-living, green thallus called the prothallus."
   },
   {
     "id": "c11-bot-2-mcq-13",
@@ -159,7 +159,7 @@ export const c11Bot2Mcqs = [
       "D):   Equisetum"
     ],
     "correctAnswer": "c",
-    "explanation": "Selaginella and Salvinia are heterosporous; retention of the megaspore inside the megasporangium represents the precursor to the seed habit."
+    "explanation": "Selaginella is heterosporous; keeping the megaspore in the sporangium led to seeds."
   },
   {
     "id": "c11-bot-2-mcq-14",
@@ -171,7 +171,7 @@ export const c11Bot2Mcqs = [
       "D):   Cycas"
     ],
     "correctAnswer": "d",
-    "explanation": "Cycas roots differentiate into apogeotropic, coral-like roots that house symbiotic blue-green algae (Nostoc and Anabaena)."
+    "explanation": "Cycas has coralloid roots that house nitrogen-fixing cyanobacteria like Nostoc."
   },
   {
     "id": "c11-bot-2-mcq-15",
@@ -183,7 +183,7 @@ export const c11Bot2Mcqs = [
       "D):   They are pollinated underwater"
     ],
     "correctAnswer": "b",
-    "explanation": "Gymnosperm ovules remain freely exposed on megasporophyll surfaces before and after fertilization because there is no ovary wall."
+    "explanation": "There is no ovary wall, so the ovules lie exposed on the megasporophylls."
   },
   {
     "id": "c11-bot-2-mcq-16",
@@ -195,7 +195,7 @@ export const c11Bot2Mcqs = [
       "D):   Root Cap (Calyptra)"
     ],
     "correctAnswer": "a",
-    "explanation": "Epidermal cells in the Region of Maturation differentiate to form fine tubular unicellular root hairs for water absorption."
+    "explanation": "Epidermal cells of the region of maturation form root hairs that absorb water."
   },
   {
     "id": "c11-bot-2-mcq-17",
@@ -207,7 +207,7 @@ export const c11Bot2Mcqs = [
       "D):   Irregular solitary clusters"
     ],
     "correctAnswer": "b",
-    "explanation": "In racemose inflorescences, indeterminate axis growth bears flowers in acropetal succession (youngest at apex, oldest at base)."
+    "explanation": "The axis keeps growing, so flowers are acropetal: oldest at the base, youngest at top."
   },
   {
     "id": "c11-bot-2-mcq-18",
@@ -219,7 +219,7 @@ export const c11Bot2Mcqs = [
       "D):   Vexillary (Papilionaceous)"
     ],
     "correctAnswer": "d",
-    "explanation": "Vexillary aestivation is characteristic of Fabaceae (Pea family), having 1 standard, 2 wings and a keel of 2 fused petals."
+    "explanation": "In the pea family the standard overlaps the 2 wings, which overlap the keel: vexillary."
   },
   {
     "id": "c11-bot-2-mcq-19",
@@ -231,7 +231,7 @@ export const c11Bot2Mcqs = [
       "D):   Free-central placentation"
     ],
     "correctAnswer": "c",
-    "explanation": "Solanaceae features a multilocular ovary with swollen placenta attached along the central axis (axile placentation)."
+    "explanation": "The swollen placenta sits on the central axis of a multilocular ovary: axile placentation."
   },
   {
     "id": "c11-bot-2-mcq-20",
@@ -243,7 +243,7 @@ export const c11Bot2Mcqs = [
       "D):   Gynandrous"
     ],
     "correctAnswer": "c",
-    "explanation": "In epigynous flowers (e.g., Guava, Cucumber, ray florets of Sunflower), the thalamus encloses the ovary and floral parts arise above it (inferior ovary)."
+    "explanation": "In epigynous flowers the thalamus encloses the ovary and other parts arise above it."
   },
   {
     "id": "c11-bot-2-mcq-21",
@@ -255,7 +255,7 @@ export const c11Bot2Mcqs = [
       "D):   Mesocarp"
     ],
     "correctAnswer": "d",
-    "explanation": "In Mango (drupe), the thin outer skin is the epicarp, the stony seed case is the endocarp, and the edible fleshy pulp is the mesocarp."
+    "explanation": "In mango, the edible fleshy pulp is the mesocarp; the stony seed case is the endocarp."
   },
   {
     "id": "c11-bot-2-mcq-22",
@@ -279,7 +279,7 @@ export const c11Bot2Mcqs = [
       "D):   Perisperm"
     ],
     "correctAnswer": "c",
-    "explanation": "Coleoptile encloses the young plumule shoot tip; Coleorhiza encloses the embryonic radicle."
+    "explanation": "The coleoptile covers the plumule; the coleorhiza covers the radicle."
   },
   {
     "id": "c11-bot-2-mcq-24",
@@ -291,7 +291,7 @@ export const c11Bot2Mcqs = [
       "D):   Gynostegium"
     ],
     "correctAnswer": "a",
-    "explanation": "Stamens fused with corolla petals are termed epipetalous (represented as C-arc-A in floral formula)."
+    "explanation": "Stamens attached to the petals are called epipetalous."
   },
   {
     "id": "c11-bot-2-mcq-25",
@@ -303,6 +303,6 @@ export const c11Bot2Mcqs = [
       "D):   Basal placentation with a single ovule"
     ],
     "correctAnswer": "b",
-    "explanation": "Solanaceae ovaries have bicarpellary syncarpous pistils placed obliquely at 45 degrees to the anteroposterior axis with a swollen placenta."
+    "explanation": "Solanaceae ovary: bicarpellary, syncarpous, carpels oblique at 45°, swollen placenta."
   }
 ];
