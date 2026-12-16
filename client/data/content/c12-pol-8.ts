@@ -18,7 +18,7 @@ export const c12Pol8Mcqs = [
       "D):   The Light Has Gone Out"
     ],
     "correctAnswer": "A",
-    "explanation": "Jawaharlal Nehru delivered his famous 'Tryst with Destiny' speech addressing the Constituent Assembly at midnight on 14-15 August 1947."
+    "explanation": "Nehru gave his 'Tryst with Destiny' speech at midnight on 14–15 August 1947."
   },
   {
     "id": "c12-pol-8-mcq-2",
@@ -30,7 +30,7 @@ export const c12Pol8Mcqs = [
       "D):   Hindu Mahasabha"
     ],
     "correctAnswer": "B",
-    "explanation": "The All-India Muslim League, led by Muhammad Ali Jinnah, advanced the Two-Nation Theory claiming Hindus and Muslims were separate nations."
+    "explanation": "The Muslim League under Jinnah said Hindus and Muslims were two separate nations."
   },
   {
     "id": "c12-pol-8-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol8Mcqs = [
       "D):   Sheikh Abdullah"
     ],
     "correctAnswer": "C",
-    "explanation": "Khan Abdul Ghaffar Khan, founder of the Khudai Khidmatgars, was known as Frontier Gandhi and was a staunch opponent of Partition."
+    "explanation": "Khan Abdul Ghaffar Khan, leader of the Khudai Khidmatgars, was called Frontier Gandhi."
   },
   {
     "id": "c12-pol-8-mcq-4",
@@ -54,7 +54,7 @@ export const c12Pol8Mcqs = [
       "D):   565 states"
     ],
     "correctAnswer": "D",
-    "explanation": "There were 565 princely states covering roughly one-third of the territory and one-fourth of the population of British India."
+    "explanation": "There were 565 princely states in British India in 1947."
   },
   {
     "id": "c12-pol-8-mcq-5",
@@ -66,7 +66,7 @@ export const c12Pol8Mcqs = [
       "D):   Shimla Agreement"
     ],
     "correctAnswer": "A",
-    "explanation": "The Instrument of Accession was the legal treaty signed by rulers to surrender Defence, Foreign Affairs, and Communications to India."
+    "explanation": "Rulers signed the Instrument of Accession to join India, handing over defence and more."
   },
   {
     "id": "c12-pol-8-mcq-6",
@@ -78,7 +78,7 @@ export const c12Pol8Mcqs = [
       "D):   Mysore"
     ],
     "correctAnswer": "B",
-    "explanation": "Under Maharaja Bodhachandra Singh, Manipur held elections based on Universal Adult Franchise in June 1948, becoming a constitutional monarchy."
+    "explanation": "Manipur held elections on universal adult franchise in June 1948, the first in India."
   },
   {
     "id": "c12-pol-8-mcq-7",
@@ -90,7 +90,7 @@ export const c12Pol8Mcqs = [
       "D):   Operation Meghdoot"
     ],
     "correctAnswer": "C",
-    "explanation": "The military police action launched on September 13, 1948 to integrate Hyderabad into India was codenamed 'Operation Polo'."
+    "explanation": "The 1948 police action to integrate Hyderabad was code-named Operation Polo."
   },
   {
     "id": "c12-pol-8-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol8Mcqs = [
       "D):   Andhra State"
     ],
     "correctAnswer": "D",
-    "explanation": "Following the death of Potti Sreeramulu after a 56-day hunger strike, the creation of Andhra State was announced in December 1952; it came into being on 1 October 1953 as India’s first linguistic state."
+    "explanation": "After Potti Sreeramulu died fasting, Andhra State was announced in December 1952."
   },
   {
     "id": "c12-pol-8-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol8Mcqs = [
       "D):   Because the United Nations drew the boundary lines unilaterally"
     ],
     "correctAnswer": "A",
-    "explanation": "Muslims were clustered in the northwest and east, necessitating the awkward creation of West Pakistan and East Pakistan separated by Indian territory."
+    "explanation": "Muslim-majority areas lay in the north-west and east, so Pakistan had two parts."
   },
   {
     "id": "c12-pol-8-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol8Mcqs = [
       "D):   Azad Hind Fauj"
     ],
     "correctAnswer": "B",
-    "explanation": "The Razakars were the fanatical paramilitary militia unleashed by Nizam Mir Osman Ali Khan to crush dissent and commit atrocities on non-Muslims."
+    "explanation": "The Razakars were the Nizam's militia that used violence against the people."
   },
   {
     "id": "c12-pol-8-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol8Mcqs = [
       "D):   After holding a statewide public referendum"
     ],
     "correctAnswer": "C",
-    "explanation": "Hari Singh signed the IoA on 26 October 1947 to secure urgent Indian military intervention after armed Pakistani tribal raiders invaded Kashmir."
+    "explanation": "Hari Singh signed the IoA to get Indian military help after Pakistani raiders attacked."
   },
   {
     "id": "c12-pol-8-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol8Mcqs = [
       "D):   Justice Fazal Ali"
     ],
     "correctAnswer": "D",
-    "explanation": "The States Reorganisation Commission was headed by former Supreme Court judge Justice Fazal Ali, along with members H.N. Kunzru and K.M. Panikkar."
+    "explanation": "Justice Fazal Ali headed the States Reorganisation Commission of 1953."
   },
   {
     "id": "c12-pol-8-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol8Mcqs = [
       "D):   By banning regional languages from parliamentary debates"
     ],
     "correctAnswer": "A",
-    "explanation": "The 1967 amendment established that English would continue indefinitely alongside Hindi, ensuring non-Hindi states were not disadvantaged."
+    "explanation": "The 1967 amendment let English continue alongside Hindi for official purposes."
   },
   {
     "id": "c12-pol-8-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol8Mcqs = [
       "D):   It led to military rule across southern India"
     ],
     "correctAnswer": "B",
-    "explanation": "Linguistic states fulfilled democratic regional aspirations, removing alienation and strengthening national unity through cooperative federalism."
+    "explanation": "Linguistic states met regional hopes and made national unity stronger."
   },
   {
     "id": "c12-pol-8-mcq-15",
@@ -186,7 +186,7 @@ export const c12Pol8Mcqs = [
       "D):   Liaquat Ali Khan"
     ],
     "correctAnswer": "C",
-    "explanation": "Sheikh Abdullah, the towering anti-feudal leader of the National Conference, mobilized Kashmiris against Pakistani invaders and headed the emergency administration."
+    "explanation": "Sheikh Abdullah of the National Conference headed J&K's emergency government."
   },
   {
     "id": "c12-pol-8-mcq-16",
@@ -198,7 +198,7 @@ export const c12Pol8Mcqs = [
       "D):   Both A and R are true, and R is the correct explanation of A"
     ],
     "correctAnswer": "D",
-    "explanation": "Both statements are correct. The fear of another partition made Nehru and Patel cautious about dividing provinces along language lines."
+    "explanation": "Both true; fear of another partition made leaders cautious about language-based states."
   },
   {
     "id": "c12-pol-8-mcq-17",
@@ -210,7 +210,7 @@ export const c12Pol8Mcqs = [
       "D):   Neither 1 nor 2"
     ],
     "correctAnswer": "A",
-    "explanation": "Statement 1 is correct. Statement 2 is false because Operation Polo was conducted in Hyderabad, whereas Manipur integrated via a Merger Agreement."
+    "explanation": "1 is correct; 2 is false, as Operation Polo was in Hyderabad, not Manipur."
   },
   {
     "id": "c12-pol-8-mcq-18",
@@ -222,7 +222,7 @@ export const c12Pol8Mcqs = [
       "D):   Article 280"
     ],
     "correctAnswer": "B",
-    "explanation": "Article 370 gave Jammu and Kashmir special autonomous status, with its own state constitution and limits on Parliament’s legislative powers over the state. Its special provisions were made inoperative in August 2019."
+    "explanation": "Article 370 gave J&K special status; it was made inoperative in August 2019."
   },
   {
     "id": "c12-pol-8-mcq-19",
@@ -234,7 +234,7 @@ export const c12Pol8Mcqs = [
       "D):   An agreement solely affecting foreign exchange currency rates"
     ],
     "correctAnswer": "C",
-    "explanation": "Partition was a profound trauma that divided families, communal ties, police instruments, civil servants, and social memories across generations."
+    "explanation": "Partition divided families, communities, services and assets: a 'division of hearts'."
   },
   {
     "id": "c12-pol-8-mcq-20",
@@ -246,6 +246,6 @@ export const c12Pol8Mcqs = [
       "D):   Telangana"
     ],
     "correctAnswer": "D",
-    "explanation": "Telangana was merged into Andhra Pradesh in 1956 and only became a separate state much later in June 2014; Kerala, Mysore, and Rajasthan were among the original 14 states in 1956."
+    "explanation": "Telangana became a separate state only in 2014; it was not one of the 14 states of 1956."
   }
 ];

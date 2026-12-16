@@ -1,5 +1,5 @@
 // Class 12 Political Science Chapter 10: Politics of Planned Development
-// Reference, Q & A (10) and MCQs (15). Upgraded to the Class 12 gold standard.
+// Reference, Q & A (10) and MCQs (20). Upgraded to the Class 12 gold standard.
 
 const themeColor = "#8C9EFF";
 
@@ -18,7 +18,7 @@ export const c12Pol10Mcqs = [
       "D):   November 1951"
     ],
     "correctAnswer": "A",
-    "explanation": "The Planning Commission of India was established in March 1950 by an executive cabinet resolution of the Government of India."
+    "explanation": "The Planning Commission was set up in March 1950 by a cabinet resolution."
   },
   {
     "id": "c12-pol-10-mcq-2",
@@ -30,7 +30,7 @@ export const c12Pol10Mcqs = [
       "D):   Chaudhary Charan Singh"
     ],
     "correctAnswer": "B",
-    "explanation": "Economist K.N. Raj was one of the key young architects who drafted the First Five-Year Plan, arguing that India should 'hasten slowly' in its initial two decades."
+    "explanation": "K.N. Raj helped draft the First Plan and said India should 'hasten slowly'."
   },
   {
     "id": "c12-pol-10-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol10Mcqs = [
       "D):   British colonial administrators"
     ],
     "correctAnswer": "C",
-    "explanation": "The Bombay Plan was a joint proposal drafted in 1944 by leading Indian industrialists (including J.R.D. Tata and G.D. Birla) advocating that the state must undertake massive investment in basic industries."
+    "explanation": "Industrialists like J.R.D. Tata and G.D. Birla drafted the Bombay Plan in 1944."
   },
   {
     "id": "c12-pol-10-mcq-4",
@@ -54,7 +54,7 @@ export const c12Pol10Mcqs = [
       "D):   Avadi Session (1955)"
     ],
     "correctAnswer": "D",
-    "explanation": "The Congress passed the resolution declaring the goal of establishing a 'Socialistic Pattern of Society' at its Avadi Session near Madras in 1955."
+    "explanation": "The Congress adopted the 'socialistic pattern of society' goal at Avadi in 1955."
   },
   {
     "id": "c12-pol-10-mcq-5",
@@ -66,7 +66,7 @@ export const c12Pol10Mcqs = [
       "D):   Green Revolution Era"
     ],
     "correctAnswer": "A",
-    "explanation": "The three-year suspension of Five-Year Plans between 1966 and 1969, caused by wars, foreign exchange scarcity, and severe drought, is termed the 'Plan Holiday'."
+    "explanation": "Five-Year Plans were suspended from 1966 to 1969, a period called the 'Plan Holiday'."
   },
   {
     "id": "c12-pol-10-mcq-6",
@@ -78,7 +78,7 @@ export const c12Pol10Mcqs = [
       "D):   1 April 2017"
     ],
     "correctAnswer": "B",
-    "explanation": "NITI Aayog (National Institution for Transforming India) was officially formed on 1 January 2015 via a Union Cabinet resolution."
+    "explanation": "NITI Aayog was formed on 1 January 2015 to replace the Planning Commission."
   },
   {
     "id": "c12-pol-10-mcq-7",
@@ -90,7 +90,7 @@ export const c12Pol10Mcqs = [
       "D):   Handicrafts and Rural Weaving"
     ],
     "correctAnswer": "C",
-    "explanation": "Formulated by P.C. Mahalanobis, the Second Five-Year Plan (1956–1961) placed its overwhelming emphasis on rapid heavy industrialization and basic capital goods like steel, power, and machinery."
+    "explanation": "The Second Plan, made by P.C. Mahalanobis, stressed rapid heavy industrialisation."
   },
   {
     "id": "c12-pol-10-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol10Mcqs = [
       "D):   Restricting the trade and transit of foodgrains across state boundaries"
     ],
     "correctAnswer": "D",
-    "explanation": "Zoning prohibited the commercial movement of foodgrains across state borders, preventing deficit states like Bihar from procuring grain from surplus states like Punjab."
+    "explanation": "Zoning banned moving foodgrains across state borders, so Bihar could not buy from Punjab."
   },
   {
     "id": "c12-pol-10-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol10Mcqs = [
       "D):   Bretton Woods Agreement"
     ],
     "correctAnswer": "A",
-    "explanation": "India imported foodgrains from the United States under the PL-480 (Public Law 480) program, which created severe political vulnerability and dependency."
+    "explanation": "India imported wheat from the USA under PL-480, which made it dependent on US aid."
   },
   {
     "id": "c12-pol-10-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol10Mcqs = [
       "D):   C. Rajagopalachari"
     ],
     "correctAnswer": "B",
-    "explanation": "Chaudhary Charan Singh broke away from Congress to advocate aggressively for peasant interests and rural agriculture, founding the Bharatiya Kranti Dal (BKD) in UP."
+    "explanation": "Charan Singh championed farmers' interests and founded the Bharatiya Kranti Dal."
   },
   {
     "id": "c12-pol-10-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol10Mcqs = [
       "D):   Dr. B.R. Ambedkar"
     ],
     "correctAnswer": "C",
-    "explanation": "Gandhian economist J.C. Kumarappa authored 'Economy of Permanence', proposing an alternative development model based on village industries and ecological balance."
+    "explanation": "J.C. Kumarappa wrote 'Economy of Permanence', backing village-based, green development."
   },
   {
     "id": "c12-pol-10-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol10Mcqs = [
       "D):   Punjab, Haryana, and Western Uttar Pradesh"
     ],
     "correctAnswer": "D",
-    "explanation": "The Green Revolution was intentionally concentrated in regions with assured irrigation and resourceful farmers, predominantly Punjab, Haryana, and Western UP."
+    "explanation": "Green Revolution gains went mostly to irrigated Punjab, Haryana and western UP."
   },
   {
     "id": "c12-pol-10-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol10Mcqs = [
       "D):   (A) is false, but (R) is true"
     ],
     "correctAnswer": "A",
-    "explanation": "(A) is true because India became self-sufficient in foodgrains and built buffer stocks. (R) is false because the Green Revolution widened, rather than reduced, disparities between rich northwestern states and impoverished eastern states."
+    "explanation": "A is true as India became self-sufficient in food; R is false, as regional gaps widened."
   },
   {
     "id": "c12-pol-10-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol10Mcqs = [
       "D):   Protection of private domestic industrialists from foreign competition"
     ],
     "correctAnswer": "B",
-    "explanation": "Under the Mixed Economy model, private businesses, small-scale enterprises, and private farming land were never eliminated; they operated alongside the public sector."
+    "explanation": "In the mixed economy, private business and farming continued beside the public sector."
   },
   {
     "id": "c12-pol-10-mcq-15",
@@ -186,6 +186,66 @@ export const c12Pol10Mcqs = [
       "D):   1 — 2 — 3 — 4"
     ],
     "correctAnswer": "C",
-    "explanation": "The correct sequence is: Bombay Plan (1944) → First FYP (1951) → Plan Holiday (1966) → NITI Aayog (2015)."
+    "explanation": "Bombay Plan (1944) → First Plan (1951) → Plan Holiday (1966) → NITI Aayog (2015)."
+  },
+  {
+    "id": "c12-pol-10-mcq-16",
+    "question": "Who was the ex-officio chairman of the Planning Commission of India?",
+    "options": [
+      "A):   Finance Minister",
+      "B):   President of India",
+      "C):   Governor of the RBI",
+      "D):   Prime Minister"
+    ],
+    "correctAnswer": "D",
+    "explanation": "The Prime Minister was the ex-officio chairman of the Planning Commission."
+  },
+  {
+    "id": "c12-pol-10-mcq-17",
+    "question": "Which river-valley project was taken up under the First Five-Year Plan?",
+    "options": [
+      "A):   Bhakra-Nangal",
+      "B):   Bhilai Steel Plant",
+      "C):   Rourkela Steel Plant",
+      "D):   Durgapur Steel Plant"
+    ],
+    "correctAnswer": "A",
+    "explanation": "The First Plan stressed agriculture and dams such as Bhakra-Nangal and Hirakud."
+  },
+  {
+    "id": "c12-pol-10-mcq-18",
+    "question": "The Naxalite movement began in 1967 at which place in West Bengal?",
+    "options": [
+      "A):   Singur",
+      "B):   Naxalbari",
+      "C):   Nandigram",
+      "D):   Durgapur"
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Naxalite movement began at Naxalbari in West Bengal in 1967."
+  },
+  {
+    "id": "c12-pol-10-mcq-19",
+    "question": "Which state faced famine conditions during the food crisis of 1965–67?",
+    "options": [
+      "A):   Punjab",
+      "B):   Kerala",
+      "C):   Bihar",
+      "D):   Haryana"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Droughts in 1965 and 1966 caused famine conditions in Bihar."
+  },
+  {
+    "id": "c12-pol-10-mcq-20",
+    "question": "Which scientist is closely linked with the Green Revolution in India?",
+    "options": [
+      "A):   P.C. Mahalanobis",
+      "B):   K.N. Raj",
+      "C):   J.C. Kumarappa",
+      "D):   M.S. Swaminathan"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Scientist M.S. Swaminathan helped lead India's Green Revolution in the 1960s."
   }
 ];

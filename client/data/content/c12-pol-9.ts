@@ -18,7 +18,7 @@ export const c12Pol9Mcqs = [
       "D):   Fakiruddin Ali Ahmed"
     ],
     "correctAnswer": "A",
-    "explanation": "Sukumar Sen was India's first Chief Election Commissioner who oversaw the historic first two general elections in 1951-52 and 1957."
+    "explanation": "Sukumar Sen was India's first Chief Election Commissioner."
   },
   {
     "id": "c12-pol-9-mcq-2",
@@ -30,7 +30,7 @@ export const c12Pol9Mcqs = [
       "D):   550 seats"
     ],
     "correctAnswer": "B",
-    "explanation": "India's first Lok Sabha had 489 seats, of which the Indian National Congress won an overwhelming majority of 364 seats."
+    "explanation": "The first Lok Sabha had 489 seats; the Congress won 364 of them."
   },
   {
     "id": "c12-pol-9-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol9Mcqs = [
       "D):   Swatantra Party"
     ],
     "correctAnswer": "C",
-    "explanation": "The Communist Party of India (CPI) won 16 seats, emerging as the largest single opposition party in the first Lok Sabha."
+    "explanation": "The CPI won 16 seats and was the second largest party in the first Lok Sabha."
   },
   {
     "id": "c12-pol-9-mcq-4",
@@ -66,7 +66,7 @@ export const c12Pol9Mcqs = [
       "D):   1964 by E.M.S. Namboodiripad"
     ],
     "correctAnswer": "A",
-    "explanation": "The Swatantra Party was founded in August 1959 by veteran statesman C. Rajagopalachari (Rajaji) alongside Minoo Masani and N.G. Ranga."
+    "explanation": "C. Rajagopalachari founded the Swatantra Party in August 1959."
   },
   {
     "id": "c12-pol-9-mcq-6",
@@ -78,7 +78,7 @@ export const c12Pol9Mcqs = [
       "D):   W.H. Morris-Jones"
     ],
     "correctAnswer": "B",
-    "explanation": "Rajni Kothari coined the term 'The Congress System' in his seminal 1964 essay analyzing one-party dominance with internal factional competition."
+    "explanation": "Rajni Kothari coined the term 'Congress System' for one-party dominance in India."
   },
   {
     "id": "c12-pol-9-mcq-7",
@@ -90,7 +90,7 @@ export const c12Pol9Mcqs = [
       "D):   1967"
     ],
     "correctAnswer": "C",
-    "explanation": "The CPI formed the government in Kerala in March 1957 after winning 60 of 126 seats in the second general election."
+    "explanation": "The CPI formed the government in Kerala in 1957 under E.M.S. Namboodiripad."
   },
   {
     "id": "c12-pol-9-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol9Mcqs = [
       "D):   Article 356"
     ],
     "correctAnswer": "D",
-    "explanation": "The central government invoked Article 356 (President's Rule) in July 1959 to dismiss the Namboodiripad government amidst the 'Liberation Struggle'."
+    "explanation": "The Centre dismissed Kerala's Communist government under Article 356 in July 1959."
   },
   {
     "id": "c12-pol-9-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol9Mcqs = [
       "D):   All ballot boxes of opposition parties were confiscated"
     ],
     "correctAnswer": "A",
-    "explanation": "Under FPTP, fragmented opposition votes allowed Congress to win three-quarters of the parliamentary seats despite securing less than half the popular vote."
+    "explanation": "Split opposition votes let Congress win 74% of seats with about 45% of votes."
   },
   {
     "id": "c12-pol-9-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol9Mcqs = [
       "D):   In Mexico, elections were conducted by the United Nations"
     ],
     "correctAnswer": "B",
-    "explanation": "Unlike rigged one-party systems such as the PRI's rule in Mexico (1929-2000), Congress dominance in India rested on genuine popular choice in an open, competitive democracy."
+    "explanation": "Congress dominance came through free and fair elections; Mexico's PRI used fraud."
   },
   {
     "id": "c12-pol-9-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol9Mcqs = [
       "D):   'Jai Jawan, Jai Kisan'"
     ],
     "correctAnswer": "C",
-    "explanation": "The Bharatiya Jana Sangh championed 'One country, one nation, one culture', emphasizing cultural assimilation and Indian traditional values."
+    "explanation": "The Jana Sangh stood for 'One country, one nation, one culture'."
   },
   {
     "id": "c12-pol-9-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol9Mcqs = [
       "D):   Swatantra Party"
     ],
     "correctAnswer": "D",
-    "explanation": "The Swatantra Party, led by Rajaji and Minoo Masani, strongly opposed Nehru's socialist planning, demanding deregulation and free enterprise."
+    "explanation": "The Swatantra Party backed private enterprise and opposed the licence-permit raj."
   },
   {
     "id": "c12-pol-9-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol9Mcqs = [
       "D):   The creation of Andhra State"
     ],
     "correctAnswer": "A",
-    "explanation": "The CPI split in 1964 into the pro-Soviet CPI and the CPI(M), seen as closer to China, after the Sino-Soviet rift and the 1962 India-China war."
+    "explanation": "The CPI split in 1964 after the Soviet–China rift and the 1962 India–China war."
   },
   {
     "id": "c12-pol-9-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol9Mcqs = [
       "D):   By forcing all regional languages to be banned"
     ],
     "correctAnswer": "B",
-    "explanation": "Factional competition inside the Congress accommodated diverse interests, effectively making the Congress its own ruling party and opposition."
+    "explanation": "Congress factions absorbed different interests, so leaders did not leave the party."
   },
   {
     "id": "c12-pol-9-mcq-15",
@@ -186,7 +186,7 @@ export const c12Pol9Mcqs = [
       "D):   Jayaprakash Narayan"
     ],
     "correctAnswer": "C",
-    "explanation": "Pandit Deendayal Upadhyaya formulated 'Integral Humanism', which presented an alternative to both Western capitalism and Marxist communism."
+    "explanation": "Deendayal Upadhyaya gave the idea of 'Integral Humanism' to the Jana Sangh."
   },
   {
     "id": "c12-pol-9-mcq-16",
@@ -198,7 +198,7 @@ export const c12Pol9Mcqs = [
       "D):   Both A and R are true, and R is the correct explanation of A"
     ],
     "correctAnswer": "D",
-    "explanation": "Both statements are correct. The transformation under Mahatma Gandhi made the Congress an umbrella coalition representing all sections of Indian society."
+    "explanation": "Both true; Congress grew into a mass movement, a coalition of all sections."
   },
   {
     "id": "c12-pol-9-mcq-17",
@@ -210,7 +210,7 @@ export const c12Pol9Mcqs = [
       "D):   Neither 1 nor 2"
     ],
     "correctAnswer": "A",
-    "explanation": "Statement 1 is false because CPI won 60 of 126 seats and formed government with 5 independents. Statement 2 is correct (dismissed under Article 356 in 1959)."
+    "explanation": "2 is correct; 1 is false, as the CPI won 60 of 126 seats and needed independents."
   },
   {
     "id": "c12-pol-9-mcq-18",
@@ -222,7 +222,7 @@ export const c12Pol9Mcqs = [
       "D):   Morarji Desai"
     ],
     "correctAnswer": "B",
-    "explanation": "Jayaprakash Narayan was a founding leader of the Congress Socialist Party who later launched the historic Total Revolution movement."
+    "explanation": "JP was a socialist leader who later led the Total Revolution movement."
   },
   {
     "id": "c12-pol-9-mcq-19",
@@ -234,7 +234,7 @@ export const c12Pol9Mcqs = [
       "D):   Because India had declared war on the British Empire"
     ],
     "correctAnswer": "C",
-    "explanation": "The 1951-52 election was a global test case proving that democratic universal adult franchise was not a luxury limited only to wealthy, educated Western nations."
+    "explanation": "It tested whether democracy could work in a poor, largely illiterate new nation."
   },
   {
     "id": "c12-pol-9-mcq-20",
@@ -246,6 +246,6 @@ export const c12Pol9Mcqs = [
       "D):   Bharatiya Jana Sangh (BJS)"
     ],
     "correctAnswer": "D",
-    "explanation": "The Bharatiya Jana Sangh strongly campaigned for Hindi as the sole official national language, advocating 'One country, one nation, one culture'."
+    "explanation": "The Bharatiya Jana Sangh wanted Hindi to replace English as the sole official language."
   }
 ];

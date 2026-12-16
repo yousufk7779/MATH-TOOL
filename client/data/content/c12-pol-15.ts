@@ -18,7 +18,7 @@ export const c12Pol15Mcqs = [
       "D):   1996"
     ],
     "correctAnswer": "A",
-    "explanation": "The November 1989 general elections marked the end of single-party Congress dominance and launched the coalition era."
+    "explanation": "The 1989 elections ended Congress dominance at the Centre and began the coalition era."
   },
   {
     "id": "c12-pol-15-mcq-2",
@@ -30,7 +30,7 @@ export const c12Pol15Mcqs = [
       "D):   Kanshi Ram"
     ],
     "correctAnswer": "B",
-    "explanation": "Bindeshwari Prasad Mandal (B.P. Mandal) headed the Second Backward Classes Commission, popularly called the Mandal Commission."
+    "explanation": "B.P. Mandal headed the Second Backward Classes Commission, called the Mandal Commission."
   },
   {
     "id": "c12-pol-15-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol15Mcqs = [
       "D):   50%"
     ],
     "correctAnswer": "C",
-    "explanation": "The Mandal Commission recommended 27% reservation for OBCs in central government jobs and educational institutions; the job quota was implemented in 1990 and the education quota in 2006-08."
+    "explanation": "The Mandal Commission recommended 27% reservation for OBCs in central government jobs."
   },
   {
     "id": "c12-pol-15-mcq-4",
@@ -54,7 +54,7 @@ export const c12Pol15Mcqs = [
       "D):   V.P. Singh"
     ],
     "correctAnswer": "D",
-    "explanation": "Prime Minister V.P. Singh of the National Front government announced the implementation of the Mandal report on 7 August 1990."
+    "explanation": "Prime Minister V.P. Singh announced the Mandal recommendations in August 1990."
   },
   {
     "id": "c12-pol-15-mcq-5",
@@ -66,7 +66,7 @@ export const c12Pol15Mcqs = [
       "D):   1998"
     ],
     "correctAnswer": "A",
-    "explanation": "The New Economic Policy was launched in July 1991 under Prime Minister P.V. Narasimha Rao and Finance Minister Dr. Manmohan Singh."
+    "explanation": "The New Economic Policy (LPG) was launched in July 1991 under P.V. Narasimha Rao."
   },
   {
     "id": "c12-pol-15-mcq-6",
@@ -78,7 +78,7 @@ export const c12Pol15Mcqs = [
       "D):   Ram Vilas Paswan"
     ],
     "correctAnswer": "B",
-    "explanation": "Kanshi Ram founded the Bahujan Samaj Party on 14 April 1984 to organize and politically empower the Bahujan masses."
+    "explanation": "Kanshi Ram founded the Bahujan Samaj Party on 14 April 1984."
   },
   {
     "id": "c12-pol-15-mcq-7",
@@ -90,7 +90,7 @@ export const c12Pol15Mcqs = [
       "D):   I.K. Gujral"
     ],
     "correctAnswer": "C",
-    "explanation": "Atal Bihari Vajpayee was the leader and Prime Minister of the National Democratic Alliance (NDA) government."
+    "explanation": "Atal Bihari Vajpayee was the Prime Minister of the NDA government formed in 1998."
   },
   {
     "id": "c12-pol-15-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol15Mcqs = [
       "D):   2005"
     ],
     "correctAnswer": "D",
-    "explanation": "MGNREGA was enacted in 2005 by the UPA-I government to guarantee 100 days of wage employment annually to rural households."
+    "explanation": "MGNREGA (2005) guarantees 100 days of paid work a year to rural households."
   },
   {
     "id": "c12-pol-15-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol15Mcqs = [
       "D):   It abolished all political parties in India for two years"
     ],
     "correctAnswer": "A",
-    "explanation": "The National Front under V.P. Singh was uniquely supported from outside by both the right-wing BJP and the Left Front to keep Congress out."
+    "explanation": "The National Front got outside support from both the BJP and the Left Front."
   },
   {
     "id": "c12-pol-15-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol15Mcqs = [
       "D):   The introduction of electronic voting machines (EVMs)"
     ],
     "correctAnswer": "B",
-    "explanation": "Coined by Yogendra Yadav, the Second Democratic Upsurge refers to the political awakening and legislative rise of lower castes and OBCs in the 1990s."
+    "explanation": "The Second Democratic Upsurge was the political rise of OBCs and Dalits in the 1990s."
   },
   {
     "id": "c12-pol-15-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol15Mcqs = [
       "D):   Minerva Mills Case"
     ],
     "correctAnswer": "C",
-    "explanation": "In Indra Sawhney vs Union of India (1992), the Supreme Court upheld 27% OBC reservations with the exclusion of the affluent creamy layer."
+    "explanation": "In Indra Sawhney (1992) the Court upheld 27% OBC quota but excluded the creamy layer."
   },
   {
     "id": "c12-pol-15-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol15Mcqs = [
       "D):   India Shining"
     ],
     "correctAnswer": "D",
-    "explanation": "The 'India Shining' slogan was perceived as highlighting urban prosperity while ignoring agrarian distress, contributing to the NDA's 2004 defeat."
+    "explanation": "'India Shining' ignored rural distress and contributed to the NDA's defeat in 2004."
   },
   {
     "id": "c12-pol-15-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol15Mcqs = [
       "D):   It signed the Tashkent Agreement"
     ],
     "correctAnswer": "A",
-    "explanation": "When L.K. Advani's Rath Yatra was stopped and he was arrested in Bihar by the Lalu Prasad Yadav government, the BJP withdrew outside support."
+    "explanation": "The BJP withdrew support after L.K. Advani was arrested in Bihar during his Rath Yatra."
   },
   {
     "id": "c12-pol-15-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol15Mcqs = [
       "D):   Pragmatic governance through multi-party coalitions"
     ],
     "correctAnswer": "B",
-    "explanation": "Abolishing regional parties was never part of the consensus; in fact, the consensus celebrates regional parties as indispensable federal partners."
+    "explanation": "Abolishing regional parties was never part of the consensus; they are key partners."
   },
   {
     "id": "c12-pol-15-mcq-15",
@@ -186,7 +186,7 @@ export const c12Pol15Mcqs = [
       "D):   Sushma Swaraj"
     ],
     "correctAnswer": "C",
-    "explanation": "Mayawati of the Bahujan Samaj Party made history by taking oath as Chief Minister of Uttar Pradesh in June 1995."
+    "explanation": "Mayawati of the BSP became Chief Minister of Uttar Pradesh in June 1995."
   },
   {
     "id": "c12-pol-15-mcq-16",
@@ -198,7 +198,7 @@ export const c12Pol15Mcqs = [
       "D):   Both (A) and (R) are true, and (R) is the correct explanation of (A)"
     ],
     "correctAnswer": "D",
-    "explanation": "Indian democracy democratized deeply because the entry of regional parties and subaltern voter mobilization ended one-party centralized rule."
+    "explanation": "Both true; regional parties and rising lower-caste voting made politics more democratic."
   },
   {
     "id": "c12-pol-15-mcq-17",
@@ -210,7 +210,7 @@ export const c12Pol15Mcqs = [
       "D):   Both (A) and (R) are false"
     ],
     "correctAnswer": "A",
-    "explanation": "(A) is false because coalitions did not cause paralysis; (R) is true because NDA (1999–2004) and UPA (2004–2014) delivered full terms and major reforms (LPG, MGNREGA, RTI)."
+    "explanation": "A is false; R is true, as NDA and UPA governments completed terms and made reforms."
   },
   {
     "id": "c12-pol-15-mcq-18",
@@ -222,7 +222,7 @@ export const c12Pol15Mcqs = [
       "D):   1-(ii), 2-(iv), 3-(iii), 4-(i)"
     ],
     "correctAnswer": "B",
-    "explanation": "National Front was in 1989–90; United Front in 1996–98; NDA in 1998–2004; UPA in 2004–2014."
+    "explanation": "National Front 1989–90, United Front 1996–98, NDA 1998–2004, UPA 2004–14."
   },
   {
     "id": "c12-pol-15-mcq-19",
@@ -234,7 +234,7 @@ export const c12Pol15Mcqs = [
       "D):   1 — 2 — 4 — 3"
     ],
     "correctAnswer": "C",
-    "explanation": "Mandal Report (Aug 1990) → New Economic Policy (July 1991) → Babri Masjid Demolition (Dec 1992) → UPA-I formation (May 2004)."
+    "explanation": "Mandal (1990) → New Economic Policy (1991) → Babri Masjid (1992) → UPA-I (2004)."
   },
   {
     "id": "c12-pol-15-mcq-20",
@@ -246,6 +246,6 @@ export const c12Pol15Mcqs = [
       "D):   Complete nationalization of all private foreign trade and commercial banks"
     ],
     "correctAnswer": "D",
-    "explanation": "The 1991 reforms favored privatization and open trade; nationalization of banks was an old policy from 1969, not 1991."
+    "explanation": "The 1991 reforms meant privatisation and open trade; bank nationalisation was in 1969."
   }
 ];

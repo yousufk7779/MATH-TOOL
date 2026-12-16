@@ -18,7 +18,7 @@ export const c12Pol13Mcqs = [
       "D):   18 January 1977"
     ],
     "correctAnswer": "A",
-    "explanation": "The National Emergency was declared on the night of 25 June 1975 on the grounds of 'internal disturbance'."
+    "explanation": "The National Emergency was declared on the night of 25 June 1975."
   },
   {
     "id": "c12-pol-13-mcq-2",
@@ -30,7 +30,7 @@ export const c12Pol13Mcqs = [
       "D):   Neelam Sanjeeva Reddy"
     ],
     "correctAnswer": "B",
-    "explanation": "President Fakhruddin Ali Ahmed signed the emergency proclamation on the advice of Prime Minister Indira Gandhi."
+    "explanation": "President Fakhruddin Ali Ahmed signed the proclamation on Indira Gandhi's advice."
   },
   {
     "id": "c12-pol-13-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol13Mcqs = [
       "D):   Justice V.R. Krishna Iyer"
     ],
     "correctAnswer": "C",
-    "explanation": "Justice Jagmohan Lal Sinha delivered the historic verdict on 12 June 1975 holding Indira Gandhi's election invalid."
+    "explanation": "Justice Jagmohan Lal Sinha declared Indira Gandhi's election invalid on 12 June 1975."
   },
   {
     "id": "c12-pol-13-mcq-4",
@@ -54,7 +54,7 @@ export const c12Pol13Mcqs = [
       "D):   Jayaprakash Narayan"
     ],
     "correctAnswer": "D",
-    "explanation": "Jayaprakash Narayan (JP) called for 'Total Revolution' encompassing moral, social, economic, and political transformations."
+    "explanation": "Jayaprakash Narayan called for 'Total Revolution' in social, economic and political life."
   },
   {
     "id": "c12-pol-13-mcq-5",
@@ -66,7 +66,7 @@ export const c12Pol13Mcqs = [
       "D):   Maharashtra"
     ],
     "correctAnswer": "A",
-    "explanation": "The Navnirman Movement was initiated by engineering students in Gujarat protesting against price rise, corruption, and food inflation."
+    "explanation": "The Navnirman Movement began in Gujarat with students protesting prices and corruption."
   },
   {
     "id": "c12-pol-13-mcq-6",
@@ -78,7 +78,7 @@ export const c12Pol13Mcqs = [
       "D):   Justice Y.V. Chandrachud"
     ],
     "correctAnswer": "B",
-    "explanation": "Justice A.N. Ray was appointed CJI by the Indira Gandhi government, bypassing Justices Shelat, Hegde, and Grover."
+    "explanation": "Justice A.N. Ray was made CJI in 1973, superseding three senior judges."
   },
   {
     "id": "c12-pol-13-mcq-7",
@@ -90,7 +90,7 @@ export const c12Pol13Mcqs = [
       "D):   Jagjivan Ram"
     ],
     "correctAnswer": "C",
-    "explanation": "Morarji Desai took oath as the Prime Minister of India on 24 March 1977, heading the Janata Party government."
+    "explanation": "Morarji Desai became the first non-Congress Prime Minister in March 1977."
   },
   {
     "id": "c12-pol-13-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol13Mcqs = [
       "D):   42nd Amendment Act"
     ],
     "correctAnswer": "D",
-    "explanation": "The 42nd Constitutional Amendment Act passed during the Emergency in 1976 made sweeping changes and is termed the 'Mini-Constitution'."
+    "explanation": "The 42nd Amendment (1976) made sweeping changes, so it is called the 'Mini-Constitution'."
   },
   {
     "id": "c12-pol-13-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol13Mcqs = [
       "D):   Financial Insolvency"
     ],
     "correctAnswer": "A",
-    "explanation": "The Emergency of 1975 was declared under Article 352 on the grounds of 'Internal Disturbance', a phrase subsequently removed by the 44th Amendment."
+    "explanation": "The 1975 Emergency was declared under Article 352 on the ground of 'internal disturbance'."
   },
   {
     "id": "c12-pol-13-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol13Mcqs = [
       "D):   They protested against the abolition of privy purses"
     ],
     "correctAnswer": "B",
-    "explanation": "Justices Shelat, Hegde, and Grover resigned in protest against the violation of the seniority convention when Justice A.N. Ray was appointed CJI."
+    "explanation": "Justices Shelat, Hegde and Grover resigned when junior judge A.N. Ray was made CJI."
   },
   {
     "id": "c12-pol-13-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol13Mcqs = [
       "D):   To determine financial compensation for former princely rulers"
     ],
     "correctAnswer": "C",
-    "explanation": "The Shah Commission, headed by Justice J.C. Shah, investigated excesses, unauthorized arrests, press censorship, and abuses during the Emergency."
+    "explanation": "The Shah Commission inquired into the excesses and abuses of power during the Emergency."
   },
   {
     "id": "c12-pol-13-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol13Mcqs = [
       "D):   Articles 20 and 21 (Protection in respect of conviction and Right to Life)"
     ],
     "correctAnswer": "D",
-    "explanation": "The 44th Amendment guaranteed that Articles 20 and 21 can never be suspended under any circumstance, safeguarding the right to life."
+    "explanation": "Since the 44th Amendment, Articles 20 and 21 cannot be suspended in an emergency."
   },
   {
     "id": "c12-pol-13-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol13Mcqs = [
       "D):   C. Subramaniam"
     ],
     "correctAnswer": "A",
-    "explanation": "Senior Dalit leader Jagjivan Ram resigned from the Congress in February 1977 to launch the Congress for Democracy, which allied with the Janata Party."
+    "explanation": "Jagjivan Ram left the Congress in 1977 and formed the Congress for Democracy."
   },
   {
     "id": "c12-pol-13-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol13Mcqs = [
       "D):   Dainik Jagran and Punjab Kesari"
     ],
     "correctAnswer": "B",
-    "explanation": "*The Indian Express* and *The Statesman* protested against censorship by publishing blank editorial spaces."
+    "explanation": "The Indian Express and The Statesman left editorial space blank to protest censorship."
   },
   {
     "id": "c12-pol-13-mcq-15",
@@ -186,7 +186,7 @@ export const c12Pol13Mcqs = [
       "D):   Terrorist Insurgency"
     ],
     "correctAnswer": "C",
-    "explanation": "The 44th Amendment replaced 'internal disturbance' with 'armed rebellion' to prevent future subjective political declarations of emergency."
+    "explanation": "The 44th Amendment replaced 'internal disturbance' with 'armed rebellion'."
   },
   {
     "id": "c12-pol-13-mcq-16",
@@ -198,7 +198,7 @@ export const c12Pol13Mcqs = [
       "D):   Both (A) and (R) are true, and (R) is the correct explanation of (A)"
     ],
     "correctAnswer": "D",
-    "explanation": "The election was a direct public referendum against Emergency authoritarianism, resulting in total voter rejection of Congress across North India."
+    "explanation": "Both true; the 1977 result was a verdict against the Emergency across North India."
   },
   {
     "id": "c12-pol-13-mcq-17",
@@ -210,7 +210,7 @@ export const c12Pol13Mcqs = [
       "D):   Association for Democratic Reforms (ADR)"
     ],
     "correctAnswer": "A",
-    "explanation": "The People's Union for Civil Liberties (PUCL) grew out of the People's Union for Civil Liberties and Democratic Rights founded by Jayaprakash Narayan in 1976, during the Emergency; it became the PUCL in 1980."
+    "explanation": "PUCL grew from a civil liberties body set up by JP in 1976 during the Emergency."
   },
   {
     "id": "c12-pol-13-mcq-18",
@@ -222,7 +222,7 @@ export const c12Pol13Mcqs = [
       "D):   (A) is false, but (R) is true"
     ],
     "correctAnswer": "B",
-    "explanation": "Indira Gandhi advised the President unilaterally before informing the Cabinet; to prevent such abuse, the 44th Amendment mandated written Cabinet advice."
+    "explanation": "Both true; the 44th Amendment now requires written Cabinet advice for an emergency."
   },
   {
     "id": "c12-pol-13-mcq-19",
@@ -234,7 +234,7 @@ export const c12Pol13Mcqs = [
       "D):   1-(i), 2-(ii), 3-(iv), 4-(iii)"
     ],
     "correctAnswer": "C",
-    "explanation": "Navnirman involved Morarji's fast; Railway Strike led by Fernandes; Total Revolution by JP; Commission of Inquiry by Justice Shah."
+    "explanation": "Navnirman–Morarji Desai, rail strike–Fernandes, Total Revolution–JP, inquiry–J.C. Shah."
   },
   {
     "id": "c12-pol-13-mcq-20",
@@ -246,6 +246,6 @@ export const c12Pol13Mcqs = [
       "D):   2 — 4 — 1 — 3"
     ],
     "correctAnswer": "D",
-    "explanation": "Kesavananda Bharati (April 1973) → Allahabad HC Verdict (12 June 1975) → Emergency declared (25 June 1975) → Janata Party victory (March 1977)."
+    "explanation": "Kesavananda (1973) → Allahabad verdict → Emergency (June 1975) → Janata win (1977)."
   }
 ];

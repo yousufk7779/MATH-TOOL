@@ -18,7 +18,7 @@ export const c12Pol1Mcqs = [
       "D):   1925"
     ],
     "correctAnswer": "A",
-    "explanation": "The Bolshevik Revolution led by Vladimir Lenin took place in 1917; the USSR was formally established in 1922 on its basis."
+    "explanation": "The Bolshevik Revolution led by Lenin took place in Russia in 1917."
   },
   {
     "id": "c12-pol-1-mcq-2",
@@ -30,7 +30,7 @@ export const c12Pol1Mcqs = [
       "D):   Cominform"
     ],
     "correctAnswer": "B",
-    "explanation": "The Warsaw Pact (1955) joined the USSR with seven East European socialist states (Albania, Bulgaria, Czechoslovakia, East Germany, Hungary, Poland, Romania) as a defence treaty to counter NATO."
+    "explanation": "The Warsaw Pact (1955) joined the USSR and East European socialist states against NATO."
   },
   {
     "id": "c12-pol-1-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol1Mcqs = [
       "D):   Boris Yeltsin"
     ],
     "correctAnswer": "C",
-    "explanation": "Mikhail Gorbachev became General Secretary in March 1985 and was the final leader of the Soviet Union until his resignation on December 25, 1991."
+    "explanation": "Gorbachev led the USSR from 1985 until he resigned in December 1991."
   },
   {
     "id": "c12-pol-1-mcq-4",
@@ -54,7 +54,7 @@ export const c12Pol1Mcqs = [
       "D):   November 9, 1989"
     ],
     "correctAnswer": "D",
-    "explanation": "The Berlin Wall was breached on November 9, 1989, triggering the collapse of communist governments across Eastern Europe."
+    "explanation": "The Berlin Wall was breached on November 9, 1989, ending communist rule in East Europe."
   },
   {
     "id": "c12-pol-1-mcq-5",
@@ -66,7 +66,7 @@ export const c12Pol1Mcqs = [
       "D):   Belarus"
     ],
     "correctAnswer": "A",
-    "explanation": "Lithuania was the first Soviet republic to declare independence in March 1990, initiating the secessionist movement among the Baltic states."
+    "explanation": "Lithuania declared independence in March 1990, the first Soviet republic to do so."
   },
   {
     "id": "c12-pol-1-mcq-6",
@@ -78,7 +78,7 @@ export const c12Pol1Mcqs = [
       "D):   Gennady Yanayev"
     ],
     "correctAnswer": "B",
-    "explanation": "Boris Yeltsin, the popularly elected President of the Russian Republic, led the public resistance that defeated the August 1991 communist coup."
+    "explanation": "Boris Yeltsin, elected President of Russia, led the resistance that defeated the coup."
   },
   {
     "id": "c12-pol-1-mcq-7",
@@ -90,7 +90,7 @@ export const c12Pol1Mcqs = [
       "D):   1980"
     ],
     "correctAnswer": "C",
-    "explanation": "The 20-Year Treaty of Peace, Friendship and Cooperation was signed in August 1971 between India and the USSR ahead of the Bangladesh Liberation War."
+    "explanation": "India and the USSR signed the 20-year Friendship Treaty in August 1971."
   },
   {
     "id": "c12-pol-1-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol1Mcqs = [
       "D):   Russian Federation"
     ],
     "correctAnswer": "D",
-    "explanation": "The Russian Federation inherited the permanent seat, veto power, and international treaty commitments of the USSR in the UN Security Council."
+    "explanation": "Russia inherited the USSR's permanent seat and veto in the UN Security Council."
   },
   {
     "id": "c12-pol-1-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol1Mcqs = [
       "D):   Abolition of the Soviet military"
     ],
     "correctAnswer": "A",
-    "explanation": "Glasnost (Openness) dismantled state censorship, allowed freedom of expression, and permitted public debate and historical transparency."
+    "explanation": "Glasnost (openness) ended censorship and allowed free speech and public debate."
   },
   {
     "id": "c12-pol-1-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol1Mcqs = [
       "D):   BRICS and Shanghai Cooperation Organisation"
     ],
     "correctAnswer": "B",
-    "explanation": "Shock Therapy was designed and promoted by the International Monetary Fund (IMF) and the World Bank to rapidly establish capitalist free markets."
+    "explanation": "Shock Therapy was designed and backed by the IMF and the World Bank."
   },
   {
     "id": "c12-pol-1-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol1Mcqs = [
       "D):   The Russian government purchased American electronic goods in bulk"
     ],
     "correctAnswer": "C",
-    "explanation": "About 90% of Russian industries were put up for sale at throwaway prices and were largely captured by oligarchs."
+    "explanation": "About 90% of Russian industries were sold at throwaway prices, mostly to oligarchs."
   },
   {
     "id": "c12-pol-1-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol1Mcqs = [
       "D):   Breakup of Czechoslovakia into Czech Republic and Slovakia"
     ],
     "correctAnswer": "D",
-    "explanation": "The peaceful, amicable separation of Czechoslovakia into the Czech Republic and Slovakia on January 1, 1993 is known as the Velvet Divorce."
+    "explanation": "Czechoslovakia split peacefully into the Czech Republic and Slovakia in 1993."
   },
   {
     "id": "c12-pol-1-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol1Mcqs = [
       "D):   Montenegro"
     ],
     "correctAnswer": "A",
-    "explanation": "The US-brokered Dayton Peace Agreement in 1995 concluded the bitter ethnic conflict and genocide in Bosnia and Herzegovina."
+    "explanation": "The US-brokered Dayton Accords (1995) ended the ethnic war in Bosnia and Herzegovina."
   },
   {
     "id": "c12-pol-1-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol1Mcqs = [
       "D):   Chuvashia"
     ],
     "correctAnswer": "B",
-    "explanation": "Chechnya fought two violent secessionist wars against Russian federal forces (1994–1996 and 1999–2009) resulting in massive casualties and destruction."
+    "explanation": "Chechnya fought two violent secessionist wars against Russia (1994–96 and 1999–2009)."
   },
   {
     "id": "c12-pol-1-mcq-15",
@@ -186,7 +186,7 @@ export const c12Pol1Mcqs = [
       "D):   Uzbekistan"
     ],
     "correctAnswer": "C",
-    "explanation": "Tajikistan suffered a devastating civil war (1992–1997) between the post-communist government and an Islamist-democratic opposition alliance."
+    "explanation": "Tajikistan suffered a civil war from 1992 to 1997 after the Soviet collapse."
   },
   {
     "id": "c12-pol-1-mcq-16",
@@ -198,7 +198,7 @@ export const c12Pol1Mcqs = [
       "D):   Declaration on Strategic Partnership"
     ],
     "correctAnswer": "D",
-    "explanation": "Prime Minister Atal Bihari Vajpayee and President Vladimir Putin signed the Declaration on Strategic Partnership in October 2000, initiating annual bilateral summits."
+    "explanation": "Vajpayee and Putin signed the Declaration on Strategic Partnership in October 2000."
   },
   {
     "id": "c12-pol-1-mcq-17",
@@ -210,7 +210,7 @@ export const c12Pol1Mcqs = [
       "D):   Akash"
     ],
     "correctAnswer": "A",
-    "explanation": "The BrahMos missile (named after the Brahmaputra and Moskva rivers) is jointly designed, developed, and produced by India's DRDO and Russia's NPO Mashinostroyeniya."
+    "explanation": "BrahMos is jointly developed by India and Russia, named after the Brahmaputra and Moskva."
   },
   {
     "id": "c12-pol-1-mcq-18",
@@ -222,7 +222,7 @@ export const c12Pol1Mcqs = [
       "D):   Tarapur"
     ],
     "correctAnswer": "B",
-    "explanation": "Russia's Rosatom is building the Kudankulam Nuclear Power Plant in Tamil Nadu, with 1,000 MW VVER (pressurised water) reactors."
+    "explanation": "Russia is building the Kudankulam nuclear power plant in Tamil Nadu."
   },
   {
     "id": "c12-pol-1-mcq-19",
@@ -234,7 +234,7 @@ export const c12Pol1Mcqs = [
       "D):   ASEAN and APEC"
     ],
     "correctAnswer": "C",
-    "explanation": "Both New Delhi and Moscow are founding leaders of BRICS and prominent members of the SCO, using these forums to promote a multipolar world order."
+    "explanation": "India and Russia are both members of BRICS and the SCO and back a multipolar world."
   },
   {
     "id": "c12-pol-1-mcq-20",
@@ -246,6 +246,6 @@ export const c12Pol1Mcqs = [
       "D):   1 and 2 only"
     ],
     "correctAnswer": "D",
-    "explanation": "Statements 1 and 2 are correct. Statement 3 is false: Russia's GDP shrank by roughly 40% between 1990 and 1998 under shock therapy."
+    "explanation": "1 and 2 are correct; 3 is false, as Russia's GDP shrank sharply under shock therapy."
   }
 ];

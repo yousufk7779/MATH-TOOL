@@ -18,7 +18,7 @@ export const c12Pol4Mcqs = [
       "D):   26th January 1950"
     ],
     "correctAnswer": "A",
-    "explanation": "The UN Charter came into force on 24 October 1945 after ratification by the five permanent members and a majority of signatories; the day is celebrated as United Nations Day."
+    "explanation": "The UN Charter came into force on 24 October 1945, now celebrated as United Nations Day."
   },
   {
     "id": "c12-pol-4-mcq-2",
@@ -30,7 +30,7 @@ export const c12Pol4Mcqs = [
       "D):   Paris, France"
     ],
     "correctAnswer": "B",
-    "explanation": "The principal headquarters of the United Nations is situated along the East River in New York City, USA."
+    "explanation": "The UN's main headquarters stands beside the East River in New York City."
   },
   {
     "id": "c12-pol-4-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol4Mcqs = [
       "D):   193 nations"
     ],
     "correctAnswer": "C",
-    "explanation": "50 nations signed the Charter at the San Francisco Conference in June 1945, and Poland signed shortly afterward as the 51st founding member."
+    "explanation": "50 nations signed the Charter at San Francisco and Poland later became the 51st member."
   },
   {
     "id": "c12-pol-4-mcq-4",
@@ -54,7 +54,7 @@ export const c12Pol4Mcqs = [
       "D):   30th October 1945"
     ],
     "correctAnswer": "D",
-    "explanation": "India signed the UN Charter at San Francisco on 26 June 1945 and became a member on 30 October 1945, as one of the 51 original members."
+    "explanation": "India became a UN member on 30 October 1945, as one of the 51 original members."
   },
   {
     "id": "c12-pol-4-mcq-5",
@@ -66,7 +66,7 @@ export const c12Pol4Mcqs = [
       "D):   Secretariat"
     ],
     "correctAnswer": "A",
-    "explanation": "The Trusteeship Council suspended its operations on 1 November 1994 following the independence of Palau, the last remaining United Nations trust territory."
+    "explanation": "The Trusteeship Council stopped work in 1994 after Palau, the last trust territory, freed."
   },
   {
     "id": "c12-pol-4-mcq-6",
@@ -78,7 +78,7 @@ export const c12Pol4Mcqs = [
       "D):   10 members elected for 5 years"
     ],
     "correctAnswer": "B",
-    "explanation": "The Security Council consists of 10 non-permanent members elected by the General Assembly for staggered two-year terms without immediate re-election."
+    "explanation": "The UNSC has 10 non-permanent members, elected by the General Assembly for 2 years."
   },
   {
     "id": "c12-pol-4-mcq-7",
@@ -90,7 +90,7 @@ export const c12Pol4Mcqs = [
       "D):   Rome, Italy"
     ],
     "correctAnswer": "C",
-    "explanation": "The International Court of Justice is the principal judicial organ of the UN and is situated at the Peace Palace in The Hague, Netherlands."
+    "explanation": "The ICJ, the UN's main court, sits at the Peace Palace in The Hague, Netherlands."
   },
   {
     "id": "c12-pol-4-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol4Mcqs = [
       "D):   World Trade Organization (WTO)"
     ],
     "correctAnswer": "D",
-    "explanation": "The World Trade Organization (WTO) was established on 1 January 1995 as the institutional successor to GATT following the Marrakesh Agreement."
+    "explanation": "The WTO replaced GATT on 1 January 1995."
   },
   {
     "id": "c12-pol-4-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol4Mcqs = [
       "D):   Article 99"
     ],
     "correctAnswer": "A",
-    "explanation": "Article 27 of the UN Charter mandates that substantive decisions of the Security Council require affirmative votes of nine members, including the concurring votes of all permanent members."
+    "explanation": "Article 27 says major UNSC decisions need the votes of all five permanent members."
   },
   {
     "id": "c12-pol-4-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol4Mcqs = [
       "D):   South Africa, Nigeria, Egypt, India"
     ],
     "correctAnswer": "B",
-    "explanation": "The G4 Alliance comprises India, Brazil, Germany, and Japan, who mutually support each other’s bids for permanent membership in an expanded Security Council."
+    "explanation": "The G4 (India, Brazil, Germany, Japan) back each other's bids for permanent UNSC seats."
   },
   {
     "id": "c12-pol-4-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol4Mcqs = [
       "D):   Around 51%"
     ],
     "correctAnswer": "C",
-    "explanation": "The United States holds approximately 16.5% of total votes in the IMF, which gives Washington a de facto unilateral veto because major charter decisions require an 85% supermajority."
+    "explanation": "The USA holds about 16.5% of IMF votes, enough to block decisions needing 85%."
   },
   {
     "id": "c12-pol-4-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol4Mcqs = [
       "D):   Dwight Eisenhower's 'Atoms for Peace' proposal"
     ],
     "correctAnswer": "D",
-    "explanation": "US President Dwight D. Eisenhower delivered his historic 'Atoms for Peace' speech to the UN General Assembly in 1953, leading directly to the founding of the IAEA in 1957."
+    "explanation": "Eisenhower's 1953 'Atoms for Peace' speech led to the IAEA in 1957."
   },
   {
     "id": "c12-pol-4-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol4Mcqs = [
       "D):   Oxfam International"
     ],
     "correctAnswer": "A",
-    "explanation": "Amnesty International, founded in London in 1961 by British lawyer Peter Benenson, is a worldwide movement dedicated to the protection of human rights."
+    "explanation": "Amnesty International, founded in London in 1961, campaigns for human rights."
   },
   {
     "id": "c12-pol-4-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol4Mcqs = [
       "D):   2015"
     ],
     "correctAnswer": "B",
-    "explanation": "Following agreements made during the 2005 World Summit, the General Assembly established the 47-member UN Human Rights Council (UNHRC) in March 2006."
+    "explanation": "The UN Human Rights Council replaced the Commission on Human Rights in March 2006."
   },
   {
     "id": "c12-pol-4-mcq-15",
@@ -186,7 +186,7 @@ export const c12Pol4Mcqs = [
       "D):   Millennium Development Goals"
     ],
     "correctAnswer": "C",
-    "explanation": "The 'Responsibility to Protect' (R2P) means that when a state fails to protect its people from genocide, war crimes, ethnic cleansing or crimes against humanity, the international community is prepared to act collectively through the Security Council, case by case."
+    "explanation": "Under R2P, the world acts when a state fails to protect its people from atrocities."
   },
   {
     "id": "c12-pol-4-mcq-16",
@@ -198,7 +198,7 @@ export const c12Pol4Mcqs = [
       "D):   A nation possessing an official nuclear weapons arsenal"
     ],
     "correctAnswer": "D",
-    "explanation": "Possession of nuclear weapons was not among the criteria; the UN champions nuclear disarmament and non-proliferation."
+    "explanation": "Having nuclear weapons was not a criterion; the UN supports nuclear disarmament."
   },
   {
     "id": "c12-pol-4-mcq-17",
@@ -210,7 +210,7 @@ export const c12Pol4Mcqs = [
       "D):   Because the UN General Assembly can overturn IMF loans at any time"
     ],
     "correctAnswer": "A",
-    "explanation": "In the IMF and World Bank, voting power is proportional to financial contributions (quotas), allowing a small group of wealthy Western nations (G7) to dominate policy while developing nations have negligible influence."
+    "explanation": "In the IMF and World Bank, voting power depends on money given, so rich nations dominate."
   },
   {
     "id": "c12-pol-4-mcq-18",
@@ -222,7 +222,7 @@ export const c12Pol4Mcqs = [
       "D):   Neither 1 nor 2"
     ],
     "correctAnswer": "B",
-    "explanation": "Statement 1 is correct (India has over 1.4 billion people). Statement 2 is completely false because India is historically one of the largest cumulative troop contributors to UN Peacekeeping."
+    "explanation": "1 is correct; 2 is false, as India is one of the largest UN peacekeeping contributors."
   },
   {
     "id": "c12-pol-4-mcq-19",
@@ -234,7 +234,7 @@ export const c12Pol4Mcqs = [
       "D):   A is false, but R is true"
     ],
     "correctAnswer": "C",
-    "explanation": "Both statements are factually accurate. The US's unmatched economic/military power, combined with its 22% budget contribution and permanent veto, prevents the UN from militarily restraining Washington when it chooses to act unilaterally."
+    "explanation": "The US gives about 22% of the UN budget and has a veto, so the UN cannot check it."
   },
   {
     "id": "c12-pol-4-mcq-20",
@@ -246,6 +246,6 @@ export const c12Pol4Mcqs = [
       "D):   Uniting for Consensus ('Coffee Club')"
     ],
     "correctAnswer": "D",
-    "explanation": "The 'Uniting for Consensus' coalition, colloquially termed the 'Coffee Club', opposes adding new permanent members to the UNSC and advocates only for non-permanent or semi-permanent expansion."
+    "explanation": "Uniting for Consensus (the Coffee Club) opposes new permanent UNSC members."
   }
 ];

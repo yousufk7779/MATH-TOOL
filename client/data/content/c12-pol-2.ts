@@ -18,7 +18,7 @@ export const c12Pol2Mcqs = [
       "D):   Molotov Plan"
     ],
     "correctAnswer": "A",
-    "explanation": "Under the Marshall Plan (1948), the United States provided over $13 billion in economic assistance to rebuild Western European nations."
+    "explanation": "Under the Marshall Plan (1948), the USA gave huge aid to rebuild Western Europe."
   },
   {
     "id": "c12-pol-2-mcq-2",
@@ -30,7 +30,7 @@ export const c12Pol2Mcqs = [
       "D):   2007 by Lisbon Treaty"
     ],
     "correctAnswer": "B",
-    "explanation": "The Maastricht Treaty, signed on 7 February 1992 in the Netherlands, created the European Union, which came into being on 1 November 1993."
+    "explanation": "The Maastricht Treaty, signed in 1992, created the European Union."
   },
   {
     "id": "c12-pol-2-mcq-3",
@@ -42,7 +42,7 @@ export const c12Pol2Mcqs = [
       "D):   2005"
     ],
     "correctAnswer": "C",
-    "explanation": "The euro was launched for transactions in 1999; euro notes and coins came into circulation in 12 EU countries in January 2002."
+    "explanation": "Euro notes and coins came into circulation in 12 EU countries in January 2002."
   },
   {
     "id": "c12-pol-2-mcq-4",
@@ -54,7 +54,7 @@ export const c12Pol2Mcqs = [
       "D):   1967 in Bangkok"
     ],
     "correctAnswer": "D",
-    "explanation": "ASEAN was founded on August 8, 1967 in Bangkok, Thailand, through the signing of the Bangkok Declaration."
+    "explanation": "ASEAN was founded on 8 August 1967 in Bangkok through the Bangkok Declaration."
   },
   {
     "id": "c12-pol-2-mcq-5",
@@ -66,7 +66,7 @@ export const c12Pol2Mcqs = [
       "D):   Thailand"
     ],
     "correctAnswer": "A",
-    "explanation": "Vietnam joined ASEAN much later in 1995. The five founding members were Indonesia, Malaysia, Philippines, Singapore, and Thailand."
+    "explanation": "Vietnam joined ASEAN only in 1995; it was not a founding member."
   },
   {
     "id": "c12-pol-2-mcq-6",
@@ -78,7 +78,7 @@ export const c12Pol2Mcqs = [
       "D):   Jiang Zemin"
     ],
     "correctAnswer": "B",
-    "explanation": "Premier Zhou Enlai proposed the Four Modernizations in 1973, which were later vigorously implemented by Deng Xiaoping."
+    "explanation": "Premier Zhou Enlai proposed the Four Modernizations in 1973."
   },
   {
     "id": "c12-pol-2-mcq-7",
@@ -90,7 +90,7 @@ export const c12Pol2Mcqs = [
       "D):   Xi Jinping"
     ],
     "correctAnswer": "C",
-    "explanation": "Deng Xiaoping announced China's Open Door Policy in December 1978, inviting foreign capital, technology, and private enterprise."
+    "explanation": "Deng Xiaoping announced the Open Door Policy in December 1978."
   },
   {
     "id": "c12-pol-2-mcq-8",
@@ -102,7 +102,7 @@ export const c12Pol2Mcqs = [
       "D):   April 29, 1954"
     ],
     "correctAnswer": "D",
-    "explanation": "The agreement setting out Panchsheel was signed on 29 April 1954; the principles are associated with Jawaharlal Nehru and Zhou Enlai (the agreement was signed in Beijing by N. Raghavan and Zhang Hanfu)."
+    "explanation": "The Panchsheel agreement between India and China was signed on 29 April 1954."
   },
   {
     "id": "c12-pol-2-mcq-9",
@@ -114,7 +114,7 @@ export const c12Pol2Mcqs = [
       "D):   A joint regional currency across Southeast Asia"
     ],
     "correctAnswer": "A",
-    "explanation": "'The ASEAN Way' refers to an informal, consensual, non-confrontational diplomatic process that respects national sovereignty and non-interference."
+    "explanation": "The ASEAN Way means informal, consensual and non-confrontational diplomacy."
   },
   {
     "id": "c12-pol-2-mcq-10",
@@ -126,7 +126,7 @@ export const c12Pol2Mcqs = [
       "D):   Managing religious tourism in Southeast Asia"
     ],
     "correctAnswer": "B",
-    "explanation": "The ARF (established in 1994) is the premier regional forum for security dialogues, bringing world powers including the US, China, and India to the table."
+    "explanation": "The ARF (1994) is ASEAN's forum for security dialogue among major powers."
   },
   {
     "id": "c12-pol-2-mcq-11",
@@ -138,7 +138,7 @@ export const c12Pol2Mcqs = [
       "D):   Hanoi Summit 1998"
     ],
     "correctAnswer": "C",
-    "explanation": "The Three Pillars (Security, Economic, and Socio-Cultural) were established at the Ninth ASEAN Summit in Bali, Indonesia, in October 2003."
+    "explanation": "The three pillars of the ASEAN Community were agreed at the Bali Summit in 2003."
   },
   {
     "id": "c12-pol-2-mcq-12",
@@ -150,7 +150,7 @@ export const c12Pol2Mcqs = [
       "D):   China privatized its economy gradually in phased stages rather than abruptly"
     ],
     "correctAnswer": "D",
-    "explanation": "China rejected Shock Therapy, opening its economy step-by-step: agriculture in 1982, industry in 1998, and full global integration in 2001."
+    "explanation": "China rejected Shock Therapy and opened its economy step by step."
   },
   {
     "id": "c12-pol-2-mcq-13",
@@ -162,7 +162,7 @@ export const c12Pol2Mcqs = [
       "D):   Lin Biao"
     ],
     "correctAnswer": "A",
-    "explanation": "Deng Xiaoping first used this saying in 1962; after 1978 it summed up his pragmatic use of market methods within a socialist political system."
+    "explanation": "Deng Xiaoping used this saying to justify using market methods under socialism."
   },
   {
     "id": "c12-pol-2-mcq-14",
@@ -174,7 +174,7 @@ export const c12Pol2Mcqs = [
       "D):   2008"
     ],
     "correctAnswer": "B",
-    "explanation": "China formally joined the WTO in December 2001, integrating its massive manufacturing industry into global international supply chains."
+    "explanation": "China joined the WTO in December 2001."
   },
   {
     "id": "c12-pol-2-mcq-15",
@@ -186,7 +186,7 @@ export const c12Pol2Mcqs = [
       "D):   2022"
     ],
     "correctAnswer": "C",
-    "explanation": "Although the British electorate voted for Brexit in June 2016, the UK formally departed from the European Union on January 31, 2020."
+    "explanation": "The UK voted for Brexit in 2016 and formally left the EU on 31 January 2020."
   },
   {
     "id": "c12-pol-2-mcq-16",
@@ -198,7 +198,7 @@ export const c12Pol2Mcqs = [
       "D):   Rajiv Gandhi"
     ],
     "correctAnswer": "D",
-    "explanation": "Prime Minister Rajiv Gandhi's visit to Beijing in December 1988 was the first by an Indian Prime Minister in 34 years, establishing joint border working groups."
+    "explanation": "Rajiv Gandhi's 1988 visit to Beijing began the normalisation of India–China ties."
   },
   {
     "id": "c12-pol-2-mcq-17",
@@ -210,7 +210,7 @@ export const c12Pol2Mcqs = [
       "D):   Durand Line"
     ],
     "correctAnswer": "A",
-    "explanation": "In September 1993 India and China signed the Agreement on the Maintenance of Peace and Tranquillity along the Line of Actual Control (LAC), the de facto boundary, which is still not demarcated."
+    "explanation": "The 1993 India–China agreement was about peace and tranquillity along the LAC."
   },
   {
     "id": "c12-pol-2-mcq-18",
@@ -222,7 +222,7 @@ export const c12Pol2Mcqs = [
       "D):   Depsang Plains"
     ],
     "correctAnswer": "B",
-    "explanation": "The violent physical clash occurred in Galwan Valley in Eastern Ladakh on June 15, 2020, resulting in the loss of 20 Indian bravehearts."
+    "explanation": "The June 2020 India–China clash took place in the Galwan Valley in Eastern Ladakh."
   },
   {
     "id": "c12-pol-2-mcq-19",
@@ -234,7 +234,7 @@ export const c12Pol2Mcqs = [
       "D):   2019"
     ],
     "correctAnswer": "C",
-    "explanation": "The 'Act East Policy' was announced in November 2014 at the East Asia Summit to accelerate economic, strategic, and cultural ties with ASEAN."
+    "explanation": "The Act East Policy was announced in 2014 to deepen ties with ASEAN."
   },
   {
     "id": "c12-pol-2-mcq-20",
@@ -246,6 +246,6 @@ export const c12Pol2Mcqs = [
       "D):   1 and 3 only"
     ],
     "correctAnswer": "D",
-    "explanation": "Statements 1 and 3 are correct. Statement 2 is incorrect because the proposed European Constitution was defeated and rejected by voters in France and the Netherlands in 2005."
+    "explanation": "1 and 3 are correct; 2 is wrong, as French and Dutch voters rejected it in 2005."
   }
 ];
