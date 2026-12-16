@@ -1,8 +1,10 @@
-import { memo, useMemo } from "react";
+import { memo, useContext, useMemo } from "react";
 import { Text, type TextProps } from "react-native";
 
 import { useTheme } from "@/hooks/useTheme";
 import { Typography } from "@/constants/theme";
+// NEW DESIGN trial: in its light theme, reused screens get dark text by default
+import { LIGHT_TEXT, NdLightContext } from "@/new-design/lightStyles";
 
 export type ThemedTextProps = TextProps & {
   lightColor?: string;
@@ -18,6 +20,7 @@ export const ThemedText = memo(function ThemedText({
   ...rest
 }: ThemedTextProps) {
   const { theme, isDark } = useTheme();
+  const ndLight = useContext(NdLightContext);
 
   const color = useMemo(() => {
     if (isDark && darkColor) {
@@ -29,8 +32,8 @@ export const ThemedText = memo(function ThemedText({
     if (type === "link") {
       return theme.link;
     }
-    return theme.text;
-  }, [isDark, darkColor, lightColor, type, theme.link, theme.text]);
+    return ndLight ? LIGHT_TEXT : theme.text;
+  }, [isDark, darkColor, lightColor, type, theme.link, theme.text, ndLight]);
 
   const typeStyle = useMemo(() => {
     switch (type) {

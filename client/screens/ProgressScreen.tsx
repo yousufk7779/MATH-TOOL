@@ -18,6 +18,8 @@ import { SUBJECT_THEME, quizSubjectsFor } from "@/utils/quizSubjects";
 // NEW DESIGN trial: the page title shows only in the new design's label line; no purple
 import { useInNewDesign } from "@/new-design/frameContext";
 import { URDU_FONT, urduTextBox, useUrduFonts } from "@/utils/urduFont";
+import { ndStyles, ndText } from "@/new-design/lightStyles";
+import { PinkButton, Popup } from "@/new-design/ui";
 
 // Level badge from the average of the last 5 quizzes (same bands as the quiz result card)
 const LEVELS = [
@@ -34,6 +36,7 @@ export default function ProgressScreen() {
   const route = useRoute<RouteProp<RootStackParamList, "Progress">>();
   const className = route.params?.className || "Class 10";
   const nd = useInNewDesign();
+  const [askReset, setAskReset] = useState(false);
   const subjects = quizSubjectsFor(className);
   const [records, setRecords] = useState<ProgressRecord[] | null>(null);
   useUrduFonts(subjects.some((s) => s.subject === "Urdu"));
@@ -49,7 +52,16 @@ export default function ProgressScreen() {
     }, []),
   );
 
+  const resetNow = async () => {
+    await clearProgress(className);
+    setRecords(await getProgress());
+  };
   const onReset = () => {
+    // NEW DESIGN trial: the design's own pop-up with a pink button
+    if (nd) {
+      setAskReset(true);
+      return;
+    }
     Alert.alert(
       "Reset progress",
       `Delete all saved quiz progress for ${className} on this phone? This cannot be undone.`,
@@ -149,7 +161,7 @@ export default function ProgressScreen() {
                   <View style={styles.cardBody}>
                     {/* level badge */}
                     <View style={[styles.levelBadge, { borderColor: level.color, backgroundColor: level.color + "22" }]}>
-                      <ThemedText style={[styles.levelText, { color: level.color }]}>
+                      <ThemedText style={[styles.levelText, { color: ndText(level.color) }]}>
                         {level.emoji} {level.label}
                       </ThemedText>
                     </View>
@@ -157,17 +169,17 @@ export default function ProgressScreen() {
                     {/* stat tiles */}
                     <View style={styles.tiles}>
                       <View style={[styles.tile, { backgroundColor: "rgba(255, 215, 0, 0.12)", borderColor: "#FFD70055" }]}>
-                        <ThemedText style={[styles.tileValue, { color: "#FFD700" }]}>
+                        <ThemedText style={[styles.tileValue, { color: ndText("#FFD700") }]}>
                           {sum.best}/{sum.bestOf}
                         </ThemedText>
                         <ThemedText style={styles.tileLabel}>🏅 Best</ThemedText>
                       </View>
                       <View style={[styles.tile, { backgroundColor: accent + "22", borderColor: accent + "55" }]}>
-                        <ThemedText style={[styles.tileValue, { color: accent }]}>{avgScore}</ThemedText>
+                        <ThemedText style={[styles.tileValue, { color: ndText(accent) }]}>{avgScore}</ThemedText>
                         <ThemedText style={styles.tileLabel}>📈 Average</ThemedText>
                       </View>
                       <View style={[styles.tile, { backgroundColor: "rgba(34, 197, 94, 0.12)", borderColor: "#22C55E55" }]}>
-                        <ThemedText style={[styles.tileValue, { color: "#22C55E" }]}>{sum.perfect}</ThemedText>
+                        <ThemedText style={[styles.tileValue, { color: ndText("#22C55E") }]}>{sum.perfect}</ThemedText>
                         <ThemedText style={styles.tileLabel}>🎯 10/10</ThemedText>
                       </View>
                       <View
@@ -182,7 +194,7 @@ export default function ProgressScreen() {
                         {trend ? (
                           <Feather name={trend.icon as any} size={22} color={trend.color} />
                         ) : (
-                          <ThemedText style={[styles.tileValue, { color: "#94A3B8" }]}>–</ThemedText>
+                          <ThemedText style={[styles.tileValue, { color: ndText("#94A3B8") }]}>–</ThemedText>
                         )}
                         <ThemedText style={styles.tileLabel}>{trend ? trend.text : "Trend"}</ThemedText>
                       </View>
@@ -198,7 +210,7 @@ export default function ProgressScreen() {
                           style={[styles.barFill, { width: `${Math.max(4, avgPct)}%` }]}
                         />
                       </View>
-                      <ThemedText style={[styles.barPct, { color: accent }]}>{avgPct}%</ThemedText>
+                      <ThemedText style={[styles.barPct, { color: ndText(accent) }]}>{avgPct}%</ThemedText>
                     </View>
 
                     {/* weak chapters / areas */}
@@ -230,18 +242,43 @@ export default function ProgressScreen() {
             );
           })}
 
-        {totalQuizzes > 0 && (
+        {totalQuizzes > 0 && nd && (
+          <PinkButton
+            label="Reset progress"
+            icon="trash-2"
+            onPress={onReset}
+            style={{ marginTop: Spacing.sm }}
+          />
+        )}
+        {totalQuizzes > 0 && !nd && (
           <Pressable style={({ pressed }) => [styles.resetButton, pressed && { opacity: 0.8 }]} onPress={onReset}>
             <Feather name="trash-2" size={16} color={JiguuColors.textSecondary} />
             <ThemedText style={styles.resetText}>Reset progress</ThemedText>
           </Pressable>
         )}
       </ScrollView>
+      {nd && (
+        <Popup
+          visible={askReset}
+          onClose={() => setAskReset(false)}
+          title="Reset progress"
+          subtitle={`Delete all saved quiz progress for ${className} on this phone? This cannot be undone.`}
+        >
+          <PinkButton
+            label="Reset"
+            icon="trash-2"
+            onPress={() => {
+              setAskReset(false);
+              resetNow();
+            }}
+          />
+        </Popup>
+      )}
     </ScreenWrapper>
   );
 }
 
-const styles = StyleSheet.create({
+const darkStyles = StyleSheet.create({
   content: {
     paddingHorizontal: Spacing.lg,
     paddingTop: Spacing.sm,
@@ -463,3 +500,12 @@ const styles = StyleSheet.create({
     fontFamily: "NotoSans_700Bold",
   },
 });
+// NEW DESIGN trial: a light copy in the new design's light theme
+const styles = ndStyles(darkStyles, [
+  "bannerTitle",
+  "bannerClass",
+  "bannerPillText",
+  "bannerNote",
+  "subjectName",
+  "countText",
+]);

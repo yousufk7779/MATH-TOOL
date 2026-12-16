@@ -13,6 +13,12 @@ import Feather from "@expo/vector-icons/Feather";
 import { LinearGradient } from "expo-linear-gradient";
 
 import { ScreenWrapper } from "@/components/ScreenWrapper";
+// NEW DESIGN trial: light theme for everything but the question screen (white HTML text there)
+import {
+  NdLightContext,
+  lightStylesOf,
+  isNdLight,
+} from "@/new-design/lightStyles";
 import { ThemedText } from "@/components/ThemedText";
 import {
   JiguuColors,
@@ -36,7 +42,7 @@ import {
 import { SUBJECT_THEME, baseClass, isSeniorClass, quizSubjectsFor } from "@/utils/quizSubjects";
 // NEW DESIGN trial: main buttons in JiGUU pink, no purple
 import { useInNewDesign } from "@/new-design/frameContext";
-import { ACCENT as ND_ACCENT } from "@/new-design/theme";
+import { ACCENT as ND_ACCENT, READING_BG } from "@/new-design/theme";
 import { stripOptionLabels } from "@/utils/option-labels";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 import { generateChapterQuiz, hasChapterQuiz } from "@/utils/languageQuiz";
@@ -64,6 +70,12 @@ const QUIZ_GREEN = "#22C55E";
 const QUIZ_RED = "#EF4444";
 // A / B / C / D badge colours
 const LETTER_COLORS = ["#F59E0B", "#14B8A6", "#8B5CF6", "#EC4899"];
+// NEW DESIGN trial: secondary result buttons in JiGUU pink (outline)
+const ndSecondary = {
+  backgroundColor: "rgba(240,98,181,0.12)",
+  borderWidth: 1.5,
+  borderColor: "#F062B5",
+};
 // NEW DESIGN trial: the same badges without the purple C
 const ND_LETTER_COLORS = ["#F59E0B", "#14B8A6", "#3B82F6", "#EC4899"];
 // Quiz menu sizes: tools row, gaps, and the tallest a subject tile gets (below TILE_COMPACT it turns compact)
@@ -124,6 +136,8 @@ export default function QuizScreen() {
   const preset = route.params?.subject;
   const direct = mixed || !!preset;
   const nd = useInNewDesign();
+  // NEW DESIGN trial: light styles in its light theme, except the question screen
+  const ndLight = isNdLight(); // the frame remounts this screen on a theme switch
   // every quiz starts with the voice off; nothing carries over to the next quiz
   useEffect(() => {
     resetQuizVoice();
@@ -131,6 +145,8 @@ export default function QuizScreen() {
   }, []);
 
   const [viewState, setViewState] = useState<QuizState>("menu");
+  const styles =
+    ndLight && viewState !== "active" ? quizLightStyles() : darkStyles;
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [score, setScore] = useState(0);
@@ -939,10 +955,10 @@ export default function QuizScreen() {
                     </LinearGradient>
                   </Pressable>
                   <Pressable
-                    style={({ pressed }) => [styles.resultSecondary, pressed && { opacity: 0.8 }]}
+                    style={({ pressed }) => [styles.resultSecondary, nd && ndSecondary, pressed && { opacity: 0.8 }]}
                     onPress={resetQuiz}
                   >
-                    <ThemedText style={styles.resultSecondaryText} numberOfLines={1}>
+                    <ThemedText style={[styles.resultSecondaryText, nd && { color: ND_ACCENT[1] }]} numberOfLines={1}>
                       Back to Mistake Book
                     </ThemedText>
                   </Pressable>
@@ -983,10 +999,10 @@ export default function QuizScreen() {
                 </LinearGradient>
               </Pressable>
               <Pressable
-                style={({ pressed }) => [styles.resultSecondary, pressed && { opacity: 0.8 }]}
+                style={({ pressed }) => [styles.resultSecondary, nd && ndSecondary, pressed && { opacity: 0.8 }]}
                 onPress={resetQuiz}
               >
-                <ThemedText style={[styles.resultSecondaryText, isUrdu && styles.urButtonText]} numberOfLines={1}>
+                <ThemedText style={[styles.resultSecondaryText, isUrdu && styles.urButtonText, nd && { color: ND_ACCENT[1] }]} numberOfLines={1}>
                   {isUrdu ? "دوسرا مضمون منتخب کیجیے" : "Choose Another Subject"}
                 </ThemedText>
               </Pressable>
@@ -1023,7 +1039,15 @@ export default function QuizScreen() {
       focusLandscape={viewState === "active"}
     >
       {viewState === "active" ? (
-        renderActiveQuiz()
+        ndLight ? (
+          <NdLightContext.Provider value={false}>
+            <View style={{ flex: 1, backgroundColor: READING_BG }}>
+              {renderActiveQuiz()}
+            </View>
+          </NdLightContext.Provider>
+        ) : (
+          renderActiveQuiz()
+        )
       ) : viewState === "menu" && !direct ? (
         renderMenu()
       ) : (
@@ -1043,7 +1067,7 @@ export default function QuizScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const darkStyles = StyleSheet.create({
   scrollView: {
     paddingHorizontal: Spacing.xl,
     paddingVertical: Spacing.md,
@@ -1594,3 +1618,17 @@ const styles = StyleSheet.create({
     fontFamily: "NotoSans_700Bold",
   },
 });
+
+// NEW DESIGN trial: the light copy of the styles (made once, on first use)
+let lightCopy: typeof darkStyles | null = null;
+function quizLightStyles() {
+  if (!lightCopy)
+    lightCopy = lightStylesOf(darkStyles, [
+      "gridText",
+      "letterText",
+      "nextText",
+      "toolBadgeText",
+      "resultPrimaryText",
+    ]);
+  return lightCopy;
+}

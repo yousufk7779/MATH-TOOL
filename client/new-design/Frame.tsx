@@ -43,6 +43,18 @@ import { useSideMenu } from "@/new-design/SideMenu";
 import { NdLogo } from "@/new-design/Logo";
 import { Avatar, Popup, Pressy, T, usePalette } from "@/new-design/ui";
 import type { FrameProps } from "@/new-design/frameContext";
+import { NdLightContext } from "@/new-design/lightStyles";
+
+/** reused old screens that follow the light theme (chapter pages stay dark) */
+const FOLLOWS_THEME = [
+  "Mistakes",
+  "Progress",
+  "Bookmarks",
+  "Search",
+  "AboutEducator",
+  "Quiz",
+  "Exam",
+];
 
 export function Frame({
   children,
@@ -73,9 +85,11 @@ export function Frame({
     );
   const cls = classOf(route);
   const hideFooter = land && !!focusLandscape;
-  const contentBg = themed ? p.bg : READING_BG;
+  const follows = themed || FOLLOWS_THEME.includes(route.name);
+  const contentBg = follows ? p.bg : READING_BG;
   // the label sits on the content's background: old screens are navy in both themes
-  const labelColour = themed ? p.label : DARK.label;
+  const labelColour = follows ? p.label : DARK.label;
+  const light = follows && p.mode === "light";
   const text = label ?? routeLabel(route);
 
   return (
@@ -120,7 +134,9 @@ export function Frame({
           { paddingLeft: insets.left, paddingRight: insets.right },
         ]}
       >
-        {children}
+        <NdLightContext.Provider value={light}>
+          {children}
+        </NdLightContext.Provider>
       </View>
       {hideFooter ? (
         <View style={{ height: insets.bottom, backgroundColor: contentBg }} />

@@ -27,6 +27,7 @@ import { useIsLandscape } from "@/hooks/useIsLandscape";
 import { DesignSwitchRow } from "@/new-design/DesignSwitchRow"; // NEW DESIGN trial
 // NEW DESIGN trial: the page title shows only in the new design's label line; no purple
 import { useInNewDesign } from "@/new-design/frameContext";
+import { ndStyles } from "@/new-design/lightStyles";
 
 const OFFLINE_TITLE = "You're Currently Offline";
 const OFFLINE_MESSAGE =
@@ -207,7 +208,7 @@ function AboutEducatorScreen() {
               {OFFLINE_MESSAGE}
             </ThemedText>
             <Pressable
-              style={styles.modalButton}
+              style={[styles.modalButton, nd && { backgroundColor: "#E64DA8" }]}
               onPress={() => setOfflineVisible(false)}
               accessibilityRole="button"
             >
@@ -539,7 +540,7 @@ const PortalLink = ({
 
 export default memo(AboutEducatorScreen);
 
-const styles = StyleSheet.create({
+const darkStyles = StyleSheet.create({
   scrollView: {
     flex: 1,
   },
@@ -767,3 +768,5 @@ const styles = StyleSheet.create({
     fontFamily: "NotoSans_700Bold",
   },
 });
+// NEW DESIGN trial: a light copy in the new design's light theme
+const styles = ndStyles(darkStyles, ["modalButtonText"]);

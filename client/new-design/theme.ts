@@ -94,6 +94,18 @@ export const FOOTER_COLOURS_LIGHT: typeof FOOTER_COLOURS = {
   search: "#0A8FD8",
 };
 
+/** Search result cards in the new design: one of these per card, in turn (bright, no purple) */
+export const CARD_CYCLE = [
+  "#FF7EB6",
+  "#5CDBFF",
+  "#FFA449",
+  "#5EE07A",
+  "#FFC83D",
+  "#2EE8C8",
+  "#FF5A4E",
+  "#5B92FF",
+];
+
 /** Daily Challenge keeps its original warm "fire" colours (owner's choice) */
 export const FIRE = ["#FFB300", "#FF6D00", "#FF1744"];
 

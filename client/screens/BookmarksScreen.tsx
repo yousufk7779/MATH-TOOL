@@ -18,6 +18,7 @@ import { getHomeRoute } from "@/utils/navigation-utils";
 // NEW DESIGN trial: the page title shows only in the new design's label line; no purple
 import { useInNewDesign } from "@/new-design/frameContext";
 import { URDU_FONT, useUrduFonts } from "@/utils/urduFont";
+import { ndStyles } from "@/new-design/lightStyles";
 
 const GOLD = ["#FFE082", "#FFB300", "#FF8F00"];
 const SUBJECT_STYLE: Record<string, { emoji: string; color: string }> = {
@@ -249,7 +250,7 @@ export default function BookmarksScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const darkStyles = StyleSheet.create({
   content: {
     paddingHorizontal: Spacing.xl,
     paddingVertical: Spacing.lg,
@@ -417,3 +418,5 @@ const styles = StyleSheet.create({
   },
   starOn: { fontSize: 22, lineHeight: 26, color: "#FFC107" },
 });
+// NEW DESIGN trial: a light copy in the new design's light theme
+const styles = ndStyles(darkStyles, ["badgeStar"]);

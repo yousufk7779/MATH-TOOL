@@ -18,6 +18,8 @@ import { mistakeCounts } from "@/utils/mistake-book";
 import { getHomeRoute } from "@/utils/navigation-utils";
 // NEW DESIGN trial: the page title shows only in the new design's label line; no purple
 import { useInNewDesign } from "@/new-design/frameContext";
+import { ACCENT as ND_ACCENT } from "@/new-design/theme";
+import { ndStyles } from "@/new-design/lightStyles";
 
 const BOOK = ["#FF5252", "#D32F2F", "#8E0000"];
 
@@ -135,7 +137,7 @@ export default function MistakeBookScreen() {
                         style={({ pressed }) => [pressed && { opacity: 0.85 }]}
                       >
                         <LinearGradient
-                          colors={theme.colors as any}
+                          colors={(nd ? ND_ACCENT : theme.colors) as any}
                           start={{ x: 0, y: 0 }}
                           end={{ x: 1, y: 0 }}
                           style={styles.practice}
@@ -162,7 +164,7 @@ export default function MistakeBookScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const darkStyles = StyleSheet.create({
   content: {
     paddingHorizontal: Spacing.xl,
     paddingVertical: Spacing.lg,
@@ -289,3 +291,5 @@ const styles = StyleSheet.create({
     marginTop: Spacing.xs,
   },
 });
+// NEW DESIGN trial: a light copy in the new design's light theme
+const styles = ndStyles(darkStyles, ["allText", "practiceText"]);

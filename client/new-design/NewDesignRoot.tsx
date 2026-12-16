@@ -49,6 +49,24 @@ import "@/new-design/subjectColours";
 
 const Stack = createNativeStackNavigator<any>();
 
+/**
+ * Reused old screens that follow the light theme read their styles when they render: on a theme
+ * switch they are mounted again, so they pick up the new theme.
+ */
+function followTheme(Screen: React.ComponentType<any>) {
+  return function ThemedScreen() {
+    const mode = usePalette().mode;
+    return <Screen key={mode} />;
+  };
+}
+const MistakesT = followTheme(MistakeBookScreen);
+const ExamT = followTheme(ExamRoute);
+const BookmarksT = followTheme(BookmarksScreen);
+const ProgressT = followTheme(ProgressScreen);
+const AboutT = followTheme(AboutEducatorScreen);
+const SearchT = followTheme(SearchScreen);
+const QuizT = followTheme(QuizRoute);
+
 const PANEL_ROUTES = [
   "Class7English",
   "Class8English",
@@ -99,14 +117,14 @@ export default function NewDesignRoot() {
               <Stack.Screen key={r} name={r} component={PanelsScreen} />
             ))}
             <Stack.Screen name="ChapterList" component={ChapterTilesScreen} />
-            <Stack.Screen name="Quiz" component={QuizRoute} />
+            <Stack.Screen name="Quiz" component={QuizT} />
             <Stack.Screen name="Profile" component={ProfileScreen} />
 
             <Stack.Screen name="Solution" component={SolutionScreen} />
-            <Stack.Screen name="Mistakes" component={MistakeBookScreen} />
-            <Stack.Screen name="Exam" component={ExamRoute} />
-            <Stack.Screen name="Bookmarks" component={BookmarksScreen} />
-            <Stack.Screen name="Progress" component={ProgressScreen} />
+            <Stack.Screen name="Mistakes" component={MistakesT} />
+            <Stack.Screen name="Exam" component={ExamT} />
+            <Stack.Screen name="Bookmarks" component={BookmarksT} />
+            <Stack.Screen name="Progress" component={ProgressT} />
             <Stack.Screen name="QuickNotes" component={QuickNotesScreen} />
             <Stack.Screen
               name="NoteEditor"
@@ -117,10 +135,7 @@ export default function NewDesignRoot() {
               }}
             />
             <Stack.Screen name="NewsEvents" component={NewsEventsScreen} />
-            <Stack.Screen
-              name="AboutEducator"
-              component={AboutEducatorScreen}
-            />
+            <Stack.Screen name="AboutEducator" component={AboutT} />
             <Stack.Screen name="GlobalPYQ" component={GlobalPYQScreen} />
             {/* not reached from the new menus; kept so any old link still opens */}
             <Stack.Screen
@@ -140,7 +155,7 @@ export default function NewDesignRoot() {
               component={Class11BiologyScreen}
             />
             {/* the existing Search (footer "Search" tab) */}
-            <Stack.Screen name="Search" component={SearchScreen} />
+            <Stack.Screen name="Search" component={SearchT} />
           </Stack.Navigator>
         </SideMenuProvider>
       </NavigationContainer>

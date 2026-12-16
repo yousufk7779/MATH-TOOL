@@ -27,6 +27,9 @@ import {
   normalise,
   searchIndex,
 } from "@/utils/search";
+import { ndStyles } from "@/new-design/lightStyles";
+import { useInNewDesign } from "@/new-design/frameContext";
+import { CARD_CYCLE, withAlpha } from "@/new-design/theme";
 
 const ACCENT = ["#00C6FF", "#0072FF"];
 const CLASSES = [
@@ -99,6 +102,7 @@ export default function SearchScreen() {
   const navigation = useNavigation<any>();
   const route = useRoute<RouteProp<RootStackParamList, "Search">>();
   const startClass = route.params?.className;
+  const nd = useInNewDesign();
   const [cls, setCls] = useState(
     startClass && CLASSES.includes(startClass) ? startClass : "All",
   );
@@ -348,12 +352,19 @@ export default function SearchScreen() {
                 </ThemedText>
                 {result.cards.map((c, i) => {
                   const ur = isUrdu(c.title + c.text);
+                  const tint = CARD_CYCLE[i % CARD_CYCLE.length];
                   return (
                     <Pressable
                       key={`${c.chapter.id}-${c.section}-${c.sub}-${c.cid}-${i}`}
                       onPress={() => openCard(c)}
                       style={({ pressed }) => [
                         styles.card,
+                        // NEW DESIGN trial: each card its own thin border and faint tint (cycled,
+                        // so no two neighbouring cards look alike)
+                        nd && {
+                          borderColor: withAlpha(tint, 0.75),
+                          backgroundColor: withAlpha(tint, 0.07),
+                        },
                         pressed && styles.pressed,
                       ]}
                     >
@@ -402,7 +413,7 @@ export default function SearchScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const darkStyles = StyleSheet.create({
   top: { paddingHorizontal: Spacing.lg, paddingTop: Spacing.md },
   inputFrame: { borderRadius: BorderRadius.lg, padding: 1.5 },
   inputBox: {
@@ -584,3 +595,5 @@ const styles = StyleSheet.create({
     overflow: "hidden",
   },
 });
+// NEW DESIGN trial: a light copy in the new design's light theme
+const styles = ndStyles(darkStyles, []);
