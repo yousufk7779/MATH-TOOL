@@ -732,10 +732,10 @@ export const c9Math6: ChapterContent = {
     },
     {
       id: "m4",
-      question: "Which side is the longest in a right angled triangle?",
-      options: ["Perpendicular", "Base", "Hypotenuse", "None"],
+      question: "A triangle with all three sides equal is called:",
+      options: ["Scalene", "Isosceles", "Equilateral", "Right-angled"],
       correctAnswer: "C",
-      explanation: "The hypotenuse faces the largest angle (90°), so it is the longest side.",
+      explanation: "A triangle with all three sides equal is an equilateral triangle.",
     },
     {
       id: "m5",
@@ -746,10 +746,10 @@ export const c9Math6: ChapterContent = {
     },
     {
       id: "m6",
-      question: "The sum of any two sides of a triangle is:",
-      options: ["Less than the third side", "Greater than the third side", "Equal to the third side", "None"],
+      question: "In ΔABC, AB = AC and ∠B = 65°. Then ∠C is:",
+      options: ["25°", "65°", "50°", "115°"],
       correctAnswer: "B",
-      explanation: "In any triangle, the sum of two sides is greater than the third side.",
+      explanation: "Angles opposite equal sides are equal, so ∠C = ∠B = 65°.",
     },
     {
       id: "m7",
@@ -760,10 +760,10 @@ export const c9Math6: ChapterContent = {
     },
     {
       id: "m8",
-      question: "In ΔPQR, if ∠R > ∠Q, then:",
-      options: ["PQ > PR", "PQ < PR", "PQ = PR", "None"],
+      question: "In ΔABC, AB = AC and the bisector of ∠A meets BC at D. Then BD is:",
+      options: ["Equal to DC", "Twice DC", "Half of DC", "Equal to AB"],
       correctAnswer: "A",
-      explanation: "The side facing the larger angle is longer: PQ faces ∠R, PR faces ∠Q.",
+      explanation: "ΔABD ≅ ΔACD by SAS, so BD = DC (CPCT).",
     },
     {
       id: "m9",

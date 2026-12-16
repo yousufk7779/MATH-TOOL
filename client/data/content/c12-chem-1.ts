@@ -271,15 +271,15 @@ export const c12Chem1Mcqs = [
   },
   {
     "id": "c12-chem-1-mcq-23",
-    "question": "A 5% (w/w) solution of cane sugar (M = 342) in water has a freezing point of 271 K. The cryoscopic constant of water calculated from this data is:",
+    "question": "A 5% (w/w) solution of cane sugar (M = 342) is made in water (Kf = 1.86 K kg mol⁻¹). The depression in its freezing point is about:",
     "options": [
-      "A):   1.86 K kg mol⁻¹",
-      "B):   0.52 K kg mol⁻¹",
-      "C):   13.96 K kg mol⁻¹",
-      "D):   2.53 K kg mol⁻¹"
+      "A):   1.86 K",
+      "B):   0.52 K",
+      "C):   0.29 K",
+      "D):   2.15 K"
     ],
     "correctAnswer": "c",
-    "explanation": "ΔTf = 2.15 K, m = (5/342)/0.095 = 0.154; Kf = 2.15/0.154 = 13.96 K kg mol⁻¹."
+    "explanation": "m = (5/342)/0.095 = 0.154 mol/kg; ΔTf = 1.86 × 0.154 ≈ 0.29 K."
   },
   {
     "id": "c12-chem-1-mcq-24",

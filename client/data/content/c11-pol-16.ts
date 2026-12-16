@@ -232,11 +232,11 @@ export const c11Pol16Mcqs = [
     "options": [
       "A):   They retain both citizenships permanently",
       "B):   They become the President of India",
-      "C):   They automatically lose their Indian citizenship under Article 9",
+      "C):   They lose their Indian citizenship (Citizenship Act, 1955)",
       "D):   They receive a monthly pension from the UN"
     ],
     "correctAnswer": "C",
-    "explanation": "Taking a foreign citizenship by choice ends Indian citizenship (Article 9, Act of 1955)."
+    "explanation": "Under the Citizenship Act, 1955, choosing a foreign citizenship ends Indian citizenship."
   },
   {
     "id": "c11-pol-16-mcq-20",
