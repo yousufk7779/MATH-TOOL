@@ -110,20 +110,20 @@ function Toggle({
   );
 }
 
-/** Light theme on / off (dark is the default) */
+/** Dark theme on / off (light is the default) */
 export function ThemeRow({ tall = false }: { tall?: boolean }) {
   const p = usePalette();
   return (
     <Row
       tall={tall}
-      icon="sun"
-      colour="#FFB300"
-      label="Light theme"
+      icon="moon"
+      colour="#5B92FF"
+      label="Dark theme"
       right={
         <Toggle
           p={p}
-          value={p.mode === "light"}
-          onChange={(v) => themeStore.set(v ? "light" : "dark")}
+          value={p.mode === "dark"}
+          onChange={(v) => themeStore.set(v ? "dark" : "light")}
         />
       }
     />
@@ -138,7 +138,7 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     minHeight: 54,
   },
-  rowTall: { minHeight: 60, gap: 14 },
+  rowTall: { minHeight: 54, paddingVertical: 6, gap: 14 },
   icTall: { width: 40, height: 40, borderRadius: 12 },
   ic: {
     width: 34,

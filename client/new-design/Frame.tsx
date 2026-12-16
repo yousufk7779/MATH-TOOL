@@ -10,11 +10,12 @@
  * Old screens get the frame through ScreenWrapper (frameContext.ts); new screens use it with `themed`
  * and pass their own `label`.
  */
-import React, { useState } from "react";
-import { Pressable, StyleSheet, View } from "react-native";
+import React, { useEffect, useState } from "react";
+import { LayoutChangeEvent, Pressable, StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useNavigation, useRoute } from "@react-navigation/native";
 import { LinearGradient } from "expo-linear-gradient";
+import Animated, { FadeIn, FadeOut } from "react-native-reanimated";
 import Feather from "@expo/vector-icons/Feather";
 
 import { FontSizeButton } from "@/components/FontSizeButton";
@@ -305,6 +306,23 @@ function Footer({
   const lastClass = useStore(lastClassStore);
   const [pickFor, setPickFor] = useState<Tab | null>(null);
   const active = footerTabOf(routeName);
+  // Home screen: no class chosen yet, so the four buttons only show a small tooltip
+  const onHomeScreen = routeName === "ClassSelector";
+  const [centres, setCentres] = useState<Record<string, number>>({});
+  const [footW, setFootW] = useState(0);
+  const [tip, setTip] = useState<{ key: Tab; n: number } | null>(null);
+  useEffect(() => {
+    if (!tip) return;
+    const t = setTimeout(() => setTip(null), 2000);
+    return () => clearTimeout(t);
+  }, [tip]);
+  const showTip = (key: Tab) =>
+    setTip((cur) => ({ key, n: (cur?.n ?? 0) + 1 }));
+  const measure = (key: string) => (e: LayoutChangeEvent) => {
+    const { x, width } = e.nativeEvent.layout;
+    const c = x + width / 2;
+    setCentres((m) => (m[key] === c ? m : { ...m, [key]: c }));
+  };
 
   const open = (key: Tab, c: string) => {
     lastClassStore.set(c);
@@ -326,16 +344,8 @@ function Footer({
     const colour = (p.mode === "light" ? FOOTER_COLOURS_LIGHT : FOOTER_COLOURS)[
       t.key
     ];
-    return (
-      <Pressy
-        key={t.key}
-        onPress={() => press(t.key)}
-        scaleTo={0.9}
-        style={styles.tab}
-        accessibilityRole="tab"
-        accessibilityState={{ selected: on }}
-        accessibilityLabel={t.label}
-      >
+    const body = (
+      <>
         <View
           style={[
             styles.pill,
@@ -356,13 +366,74 @@ function Footer({
         >
           {t.label}
         </T>
+      </>
+    );
+    // on Home: same full-colour look, but no press effect; a tap shows the tooltip
+    return onHomeScreen ? (
+      <Pressable
+        key={t.key}
+        onPress={() => showTip(t.key)}
+        onLayout={measure(t.key)}
+        style={styles.tab}
+        accessibilityRole="tab"
+        accessibilityLabel={t.label}
+        accessibilityHint="Please select your class"
+      >
+        {body}
+      </Pressable>
+    ) : (
+      <Pressy
+        key={t.key}
+        onPress={() => press(t.key)}
+        scaleTo={0.9}
+        style={styles.tab}
+        accessibilityRole="tab"
+        accessibilityState={{ selected: on }}
+        accessibilityLabel={t.label}
+      >
+        {body}
       </Pressy>
     );
   };
-
   const ring = land ? 54 : 64;
+  const homeBody = (
+    <>
+      <View
+        style={[
+          styles.homeRing,
+          {
+            width: ring,
+            height: ring,
+            borderRadius: ring / 2,
+            marginTop: land ? -20 : -28,
+            backgroundColor: p.bar,
+          },
+        ]}
+      >
+        <LinearGradient
+          colors={ACCENT}
+          start={{ x: 0, y: 0 }}
+          end={{ x: 1, y: 1 }}
+          style={styles.home}
+        >
+          <Feather name="home" size={land ? 21 : 24} color="#FFFFFF" />
+        </LinearGradient>
+      </View>
+      <T
+        size={10.5}
+        weight="bold"
+        color={accentText(p)}
+        style={{ marginTop: -2 }}
+        maxFontSizeMultiplier={1}
+      >
+        Home
+      </T>
+    </>
+  );
+
   return (
     <View
+      onLayout={(e) => setFootW(e.nativeEvent.layout.width)}
       style={[
         styles.footer,
         {
@@ -377,46 +448,31 @@ function Footer({
     >
       {tab(TABS[0])}
       {tab(TABS[1])}
-      <Pressy
-        onPress={onHome}
-        scaleTo={0.92}
-        style={styles.tab}
-        accessibilityRole="tab"
-        accessibilityLabel="Home"
-      >
+      {onHomeScreen ? (
+        // already on Home: nothing happens
         <View
-          style={[
-            styles.homeRing,
-            {
-              width: ring,
-              height: ring,
-              borderRadius: ring / 2,
-              marginTop: land ? -20 : -28,
-              backgroundColor: p.bar,
-            },
-          ]}
+          style={styles.tab}
+          accessibilityRole="tab"
+          accessibilityLabel="Home"
         >
-          <LinearGradient
-            colors={ACCENT}
-            start={{ x: 0, y: 0 }}
-            end={{ x: 1, y: 1 }}
-            style={styles.home}
-          >
-            <Feather name="home" size={land ? 21 : 24} color="#FFFFFF" />
-          </LinearGradient>
+          {homeBody}
         </View>
-        <T
-          size={10.5}
-          weight="bold"
-          color={accentText(p)}
-          style={{ marginTop: -2 }}
-          maxFontSizeMultiplier={1}
+      ) : (
+        <Pressy
+          onPress={onHome}
+          scaleTo={0.92}
+          style={styles.tab}
+          accessibilityRole="tab"
+          accessibilityLabel="Home"
         >
-          Home
-        </T>
-      </Pressy>
+          {homeBody}
+        </Pressy>
+      )}
       {tab(TABS[2])}
       {tab(TABS[3])}
+      {tip && centres[tip.key] !== undefined ? (
+        <Tooltip key={tip.n} centre={centres[tip.key]} width={footW} />
+      ) : null}
 
       <Popup
         visible={!!pickFor}
@@ -453,7 +509,54 @@ function Footer({
   );
 }
 
+/** "Please select your class": a small bubble just above the footer, pointing at the tapped button */
+const TIP_W = 190;
+function Tooltip({ centre, width }: { centre: number; width: number }) {
+  const left = Math.max(8, Math.min(centre - TIP_W / 2, width - TIP_W - 8));
+  return (
+    <Animated.View
+      entering={FadeIn.duration(180)}
+      exiting={FadeOut.duration(220)}
+      pointerEvents="none"
+      style={[styles.tip, { left }]}
+    >
+      <View style={styles.tipBubble}>
+        <T
+          weight="semi"
+          size={12.5}
+          color="#FFFFFF"
+          maxFontSizeMultiplier={1.1}
+        >
+          Please select your class
+        </T>
+      </View>
+      <View style={[styles.tipPointer, { left: centre - left - 6 }]} />
+    </Animated.View>
+  );
+}
+
 const styles = StyleSheet.create({
+  tip: { position: "absolute", bottom: "100%", marginBottom: 8, width: TIP_W },
+  tipBubble: {
+    backgroundColor: ACCENT[1],
+    borderRadius: 14,
+    paddingVertical: 8,
+    paddingHorizontal: 12,
+    alignItems: "center",
+    shadowColor: "#000",
+    shadowOpacity: 0.18,
+    shadowRadius: 8,
+    shadowOffset: { width: 0, height: 3 },
+    elevation: 6,
+  },
+  tipPointer: {
+    position: "absolute",
+    bottom: -5,
+    width: 12,
+    height: 12,
+    backgroundColor: ACCENT[1],
+    transform: [{ rotate: "45deg" }],
+  },
   root: { flex: 1 },
   content: { flex: 1 },
   header: { borderBottomWidth: 1, zIndex: 10 },

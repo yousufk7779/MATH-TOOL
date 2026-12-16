@@ -1,6 +1,6 @@
 /**
  * NEW DESIGN Profile: photo + name, saved only on this phone (no number, no registration, nothing
- * uploaded), and the Light theme switch.
+ * uploaded). The theme switch is only in the side menu.
  */
 import React, { useState } from "react";
 import {
@@ -15,7 +15,6 @@ import Feather from "@expo/vector-icons/Feather";
 import { FONT, PINK } from "@/new-design/theme";
 import { useStore, profileStore } from "@/new-design/prefs";
 import { pickPhoto, removePhoto } from "@/new-design/photo";
-import { ThemeRow } from "@/new-design/Settings";
 import { Frame } from "@/new-design/Frame";
 import { Avatar, PinkButton, Pressy, T, usePalette } from "@/new-design/ui";
 import { useContentWidth } from "@/new-design/screens/TileScreen";
@@ -65,20 +64,8 @@ export default function ProfileScreen() {
             {/* keyed by the saved name, so a name read a moment late still shows */}
             <NameField key={profile.name} saved={profile.name} />
             <T size={12} color={p.text3} style={{ marginTop: 8 }}>
-              Your photo and name stay only on this phone. Nothing is uploaded.
+              Stays only on this phone; nothing is uploaded.
             </T>
-          </View>
-
-          <View
-            style={[
-              styles.card,
-              { backgroundColor: p.surface, borderColor: p.line },
-            ]}
-          >
-            <T size={11} weight="bold" color={p.text3} style={styles.overline}>
-              PREFERENCES
-            </T>
-            <ThemeRow />
           </View>
         </View>
       </ScrollView>

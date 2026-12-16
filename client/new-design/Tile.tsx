@@ -15,6 +15,7 @@ import {
   useWindowDimensions,
 } from "react-native";
 import { LinearGradient } from "expo-linear-gradient";
+import Feather from "@expo/vector-icons/Feather";
 import Animated, { FadeInDown } from "react-native-reanimated";
 
 import { useIsLandscape } from "@/hooks/useIsLandscape";
@@ -28,6 +29,8 @@ export interface TileItem {
   colors: string[];
   /** emoji shown in the outlined box */
   icon?: string;
+  /** or a white line icon in the box (for tiles whose emoji would not show, e.g. a star on gold) */
+  iconName?: keyof typeof Feather.glyphMap;
   /** chapter number: shown plain, no box */
   number?: number;
   /** a small white badge on the right (e.g. a count) */
@@ -136,7 +139,7 @@ export function fitFont(
 
 /** width left for the label in a tile */
 const leadOf = (it: TileItem) =>
-  it.icon ? 34 + 10 : it.number !== undefined ? 24 + 8 : 0;
+  it.icon || it.iconName ? 34 + 10 : it.number !== undefined ? 24 + 8 : 0;
 const badgeOf = (it: TileItem) => (it.badge !== undefined ? 34 : 0);
 
 export const GridTile = memo(function GridTile({
@@ -203,7 +206,11 @@ export const GridTile = memo(function GridTile({
             style={StyleSheet.absoluteFill}
           />
         )}
-        {item.icon ? (
+        {item.iconName ? (
+          <View style={[styles.iconBox, line ? { borderColor: line } : null]}>
+            <Feather name={item.iconName} size={18} color="#FFFFFF" />
+          </View>
+        ) : item.icon ? (
           <View style={[styles.iconBox, line ? { borderColor: line } : null]}>
             <T style={styles.emoji} maxFontSizeMultiplier={1}>
               {item.icon}
@@ -222,7 +229,10 @@ export const GridTile = memo(function GridTile({
         <T
           color={ink}
           onLayout={onLayout}
-          numberOfLines={MAX_LINES + 1}
+          // class names stay on one line; any name shrinks a little rather than being cut or hidden
+          numberOfLines={centerLabel ? 1 : MAX_LINES + 1}
+          adjustsFontSizeToFit={!urdu}
+          minimumFontScale={0.6}
           textBreakStrategy="simple"
           android_hyphenationFrequency="none"
           maxFontSizeMultiplier={1.1}
@@ -350,6 +360,8 @@ const styles = StyleSheet.create({
     borderRadius: 10,
     borderWidth: 1.5,
     borderColor: "rgba(255,255,255,0.85)",
+    // a soft dark backdrop, so an emoji shows on light tiles too (gold, lime, yellow)
+    backgroundColor: "rgba(0,0,0,0.16)",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -362,7 +374,7 @@ const styles = StyleSheet.create({
     includeFontPadding: false,
   },
   label: { flex: 1, includeFontPadding: false },
-  labelCenter: { textAlign: "center", includeFontPadding: false },
+  labelCenter: { flex: 1, textAlign: "center", includeFontPadding: false },
   urdu: {
     flex: 1,
     fontFamily: URDU_FONT_BOLD,

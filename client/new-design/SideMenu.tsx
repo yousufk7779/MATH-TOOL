@@ -1,12 +1,12 @@
 /**
- * NEW DESIGN side menu (☰ in the header): slides in from the left. App items only, nothing that
- * repeats the footer, the class screen or About (owner's list, 2026-12-16):
- *   top:    photo + name, and under it the class and the Daily Challenge streak ("Class 12 · 🔥 5 days")
- *   middle: Light theme · Share app (the EXISTING ShareModal) · Rate / Update on Play Store ·
- *           Privacy Policy (jiguuedtech.com), spread evenly
- *   bottom: About (the EXISTING page, with Sameer Sir's photo) · the JiGUU logo · version
+ * NEW DESIGN side menu (☰ in the header): slides in from the left (owner, round 3):
+ *   top:    photo (tap to pick one), name, and the class and Daily Challenge streak
+ *   rows:   My Profile · Dark theme · Share app · Rate / Update on Play Store · Privacy Policy ·
+ *           Contact us · About, as one neat group
+ *   middle: Today's Quote (one a day, offline), centred in the space that is left
+ *   bottom: the JiGUU logo with its tagline, and the version
  * Play Store and Privacy Policy check the internet first; offline, the app stays where it is and a
- * pop-up asks to connect.
+ * pop-up asks to connect. Contact us opens nothing: it shows the support address with a Copy button.
  */
 import React, {
   ReactNode,
@@ -33,10 +33,12 @@ import Animated, {
 } from "react-native-reanimated";
 import Feather from "@expo/vector-icons/Feather";
 import Constants from "expo-constants";
+import * as Clipboard from "expo-clipboard";
 
 import { ShareModal } from "@/components/ShareModal";
 import { getDailyStatus } from "@/utils/daily-challenge";
-import { PINK } from "@/new-design/theme";
+import { PINK, withAlpha } from "@/new-design/theme";
+import { quoteOfToday } from "@/new-design/quotes";
 import { useStore, lastClassStore, profileStore } from "@/new-design/prefs";
 import { pickPhoto } from "@/new-design/photo";
 import { navRef } from "@/new-design/nav";
@@ -55,6 +57,7 @@ const sameerPhoto = require("../../assets/images/sameer-photo.jpg");
 const PLAY_STORE =
   "https://play.google.com/store/apps/details?id=com.jiguu.mathtool";
 const PRIVACY = "https://jiguuedtech.com/privacy/";
+const SUPPORT = "support@jiguuedtech.com";
 
 /** quick internet check (as the About page does): a short request with a timeout */
 async function isOnline(): Promise<boolean> {
@@ -108,6 +111,13 @@ export function SideMenuProvider({ children }: { children: ReactNode }) {
   const [visible, setVisible] = useState(false);
   const [share, setShare] = useState(false);
   const [offline, setOffline] = useState(false);
+  const [contact, setContact] = useState(false);
+  const [copied, setCopied] = useState(false);
+  useEffect(() => {
+    if (!copied) return;
+    const t = setTimeout(() => setCopied(false), 2000);
+    return () => clearTimeout(t);
+  }, [copied]);
   // a web page outside the app: only with internet; offline the student stays on the same screen
   const openWeb = async (url: string) => {
     const ok = await isOnline();
@@ -126,6 +136,11 @@ export function SideMenuProvider({ children }: { children: ReactNode }) {
           setShare(true);
         }}
         onWeb={openWeb}
+        onContact={() => {
+          setVisible(false);
+          setCopied(false);
+          setContact(true);
+        }}
       />
       <ShareModal visible={share} onClose={() => setShare(false)} />
       <Popup
@@ -135,7 +150,75 @@ export function SideMenuProvider({ children }: { children: ReactNode }) {
       >
         <PinkButton label="OK" onPress={() => setOffline(false)} />
       </Popup>
+      <Popup
+        visible={contact}
+        onClose={() => setContact(false)}
+        title="Contact us"
+      >
+        <ContactBody
+          copied={copied}
+          onCopy={() => {
+            Clipboard.setStringAsync(SUPPORT)
+              .then(() => setCopied(true))
+              .catch(() => {});
+          }}
+        />
+      </Popup>
     </Ctx.Provider>
+  );
+}
+
+function ContactBody({
+  copied,
+  onCopy,
+}: {
+  copied: boolean;
+  onCopy: () => void;
+}) {
+  const p = usePalette();
+  return (
+    <View>
+      <T size={14} color={p.text2}>
+        Write to us at
+      </T>
+      <T selectable weight="bold" size={17} color={p.text} style={styles.mail}>
+        {SUPPORT}
+      </T>
+      <PinkButton
+        label={copied ? "Copied" : "Copy"}
+        icon={copied ? "check" : "copy"}
+        onPress={onCopy}
+      />
+    </View>
+  );
+}
+
+/** Today's Quote: a soft card with a thin pink line on the left */
+function QuoteCard() {
+  const p = usePalette();
+  const [text, author] = quoteOfToday();
+  return (
+    <View
+      style={[
+        styles.quote,
+        {
+          backgroundColor: withAlpha(PINK, p.mode === "dark" ? 0.1 : 0.06),
+          borderLeftColor: PINK,
+        },
+      ]}
+    >
+      <T size={11} weight="bold" color={PINK} style={styles.quoteHead}>
+        {"TODAY'S QUOTE"}
+      </T>
+      <T size={13} color={p.text} style={styles.quoteText}>
+        {text}
+      </T>
+      {author ? (
+        <T size={11.5} color={p.text3} style={{ marginTop: 4 }}>
+          {author}
+        </T>
+      ) : null}
+    </View>
   );
 }
 
@@ -144,11 +227,13 @@ function Drawer({
   onClose,
   onShare,
   onWeb,
+  onContact,
 }: {
   visible: boolean;
   onClose: () => void;
   onShare: () => void;
   onWeb: (url: string) => Promise<void>;
+  onContact: () => void;
 }) {
   const p = usePalette();
   const { name } = useStore(profileStore);
@@ -241,12 +326,7 @@ function Drawer({
                 <Feather name="camera" size={11} color="#FFFFFF" />
               </View>
             </Pressy>
-            <Pressy
-              onPress={() => go("Profile")}
-              style={{ flex: 1 }}
-              scaleTo={0.98}
-              accessibilityLabel="My profile"
-            >
+            <View style={{ flex: 1 }}>
               <T weight="bold" size={17} color={p.text} numberOfLines={1}>
                 {name || "Your name"}
               </T>
@@ -255,16 +335,23 @@ function Drawer({
                   {info}
                 </T>
               ) : null}
-            </Pressy>
+            </View>
           </View>
 
-          {/* middle: the app items, spread evenly */}
-          <View style={styles.middle}>
+          {/* the rows: one neat group */}
+          <View style={styles.rows}>
+            <Row
+              tall
+              icon="user"
+              colour="#FF7EB6"
+              label="My Profile"
+              onPress={() => go("Profile")}
+            />
             <ThemeRow tall />
             <Row
               tall
               icon="share-2"
-              colour="#FF7EB3"
+              colour="#2ED19A"
               label="Share app"
               onPress={onShare}
             />
@@ -279,26 +366,36 @@ function Drawer({
             <Row
               tall
               icon="shield"
-              colour="#2ED19A"
+              colour="#14A6E0"
               label="Privacy Policy"
               onPress={() => web(PRIVACY)}
               busy={checking === PRIVACY}
             />
-          </View>
-
-          {/* bottom: About, logo, version */}
-          <View style={[styles.bottom, { borderTopColor: p.line }]}>
+            <Row
+              tall
+              icon="mail"
+              colour="#FFA449"
+              label="Contact us"
+              onPress={onContact}
+            />
             <Row
               tall
               colour="#00C6FF"
               label="About"
               sub="Sameer Sir · Founder & Educator"
               onPress={() => go("AboutEducator")}
-              left={<SameerPhoto />}
+              left={<SameerPhoto size={38} />}
             />
-            <View style={styles.logo}>
-              <NdLogo p={p} land />
-            </View>
+          </View>
+
+          {/* the space that is left goes around the quote */}
+          <View style={styles.middle}>
+            <QuoteCard />
+          </View>
+
+          {/* bottom: logo, tagline, version */}
+          <View style={styles.bottom}>
+            <NdLogo p={p} land />
             <T size={11.5} color={p.text3} style={styles.version}>
               {`Version ${Constants.expoConfig?.version ?? ""}`}
             </T>
@@ -339,14 +436,18 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  middle: {
-    flexGrow: 1,
-    justifyContent: "space-evenly",
-    paddingVertical: 10,
-    minHeight: 260,
+  rows: { paddingTop: 8, gap: 4 },
+  middle: { flexGrow: 1, justifyContent: "center", paddingVertical: 14 },
+  quote: {
+    borderLeftWidth: 3,
+    borderRadius: 12,
+    paddingVertical: 12,
+    paddingHorizontal: 14,
   },
-  bottom: { borderTopWidth: 1, paddingTop: 8 },
+  quoteHead: { letterSpacing: 1, marginBottom: 4 },
+  quoteText: { lineHeight: 19, fontStyle: "italic" },
+  mail: { marginTop: 4, marginBottom: 16 },
+  bottom: { alignItems: "center", paddingTop: 4 },
   sameer: { overflow: "hidden", backgroundColor: "#F2F3F5" },
-  logo: { alignItems: "center", marginTop: 14 },
   version: { textAlign: "center", marginTop: 6 },
 });

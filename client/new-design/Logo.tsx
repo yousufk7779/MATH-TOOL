@@ -18,8 +18,17 @@ const NAVY = "#121A2E";
 // subtitle is pulled up into that space (the small JiguuLogo: −13 px at 38 px high)
 const RATIO = 1060 / 514;
 
-export function NdLogo({ p, land = false }: { p: Palette; land?: boolean }) {
-  const h = land ? 42 : 58;
+export function NdLogo({
+  p,
+  land = false,
+  height,
+}: {
+  p: Palette;
+  land?: boolean;
+  /** image height (default: the header's) */
+  height?: number;
+}) {
+  const h = height ?? (land ? 42 : 58);
   const w = Math.round(h * RATIO);
   const ink = p.mode === "dark" ? "#FFFFFF" : NAVY;
   return (

@@ -215,7 +215,7 @@ export default function NewClassScreen() {
     {
       key: "important",
       label: "My Imp. Questions",
-      icon: "⭐",
+      iconName: "star",
       colors: S.important,
       badge: saved > 0 ? saved : undefined,
       onPress: () => go("Bookmarks", { className: cls }),

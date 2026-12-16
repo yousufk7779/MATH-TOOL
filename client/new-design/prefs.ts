@@ -1,7 +1,7 @@
 /**
  * NEW DESIGN settings, saved only on this phone (AsyncStorage). Nothing is uploaded.
  *  - design: "old" (capsule, default) | "new" (Chinar-style trial)
- *  - theme: "dark" (default) | "light"
+ *  - theme: "light" (default, owner 2026-12-16) | "dark"
  *  - profile: name + photo file (photo copied into the app's own folder)
  *  - lastClass: the class opened last (footer "My Class", Progress / Exam / Mistakes)
  */
@@ -80,7 +80,8 @@ export const designStore = new Store<DesignMode>(
   "@jiguu_design_mode_v1",
   "old",
 );
-export const themeStore = new Store<ThemeMode>("@jiguu_nd_theme_v1", "dark");
+// v2: the default changed to light, so earlier saved choices start again from light
+export const themeStore = new Store<ThemeMode>("@jiguu_nd_theme_v2", "light");
 export const profileStore = new Store<{ name: string; photo?: string }>(
   "@jiguu_nd_profile_v1",
   { name: "" },

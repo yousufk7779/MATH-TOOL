@@ -28,6 +28,8 @@ import { DesignSwitchRow } from "@/new-design/DesignSwitchRow"; // NEW DESIGN tr
 // NEW DESIGN trial: the page title shows only in the new design's label line; no purple
 import { useInNewDesign } from "@/new-design/frameContext";
 import { ndStyles } from "@/new-design/lightStyles";
+import { NdLogo } from "@/new-design/Logo";
+import { usePalette } from "@/new-design/ui";
 
 const OFFLINE_TITLE = "You're Currently Offline";
 const OFFLINE_MESSAGE =
@@ -169,6 +171,7 @@ async function isOnline(): Promise<boolean> {
 function AboutEducatorScreen() {
   // NEW DESIGN trial: purple colours swapped
   const nd = useInNewDesign();
+  const pal = usePalette();
   const SECTION_C = nd ? ND_SECTION : SECTION;
   const FEATURES_C = nd ? ND_FEATURES : FEATURES;
   const [offlineVisible, setOfflineVisible] = useState(false);
@@ -270,11 +273,16 @@ function AboutEducatorScreen() {
         <Section title="ABOUT JiGUU" colors={SECTION_C.about}>
           <Card colors={SECTION_C.about}>
             <View style={styles.logoCenter}>
-              <JiguuLogo
-                size="medium"
-                showSubtitle
-                subtitleSuffix="Study Smarter"
-              />
+              {/* NEW DESIGN trial: its logo (navy letters in the light theme) */}
+              {nd ? (
+                <NdLogo p={pal} height={60} />
+              ) : (
+                <JiguuLogo
+                  size="medium"
+                  showSubtitle
+                  subtitleSuffix="Study Smarter"
+                />
+              )}
             </View>
             <Divider colors={SECTION_C.about} />
             <ThemedText style={styles.bodyText}>
