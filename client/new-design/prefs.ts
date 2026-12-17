@@ -75,11 +75,12 @@ export function useStoreLoaded<T>(store: Store<T>): T | undefined {
   return useSyncExternalStore(store.subscribe, store.getLoaded);
 }
 
-export type DesignMode = "old" | "new";
-export const designStore = new Store<DesignMode>(
-  "@jiguu_design_mode_v1",
-  "old",
-);
+/** the new design is the app's only design (1.0.22): screens that still ask always hear "new" */
+export type DesignMode = "new";
+export const designStore = {
+  get: (): DesignMode => "new",
+  subscribe: (_l: () => void) => () => {},
+};
 /** changes part of the profile, after the saved profile has been read (never overwrites it) */
 export async function updateProfile(
   patch: Partial<{ name: string; photo?: string }>,
@@ -100,6 +101,3 @@ export const profileStore = new Store<{ name: string; photo?: string }>(
 );
 export const lastClassStore = new Store<string>("@jiguu_nd_last_class_v1", "");
 
-/** App.tsx: "old" / "new", or undefined for the first few ms while the setting is read */
-export const useDesignMode = () => useStoreLoaded(designStore);
-export const setDesignMode = (m: DesignMode) => designStore.set(m);

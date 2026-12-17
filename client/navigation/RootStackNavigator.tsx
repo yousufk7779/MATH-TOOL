@@ -1,48 +1,9 @@
-import React from "react";
-import { createNativeStackNavigator } from "@react-navigation/native-stack";
-
-import { JiguuColors } from "@/constants/theme";
-import HomeScreen from "@/screens/HomeScreen";
-import ChapterListScreen from "@/screens/ChapterListScreen";
-import SolutionScreen from "@/screens/SolutionScreen";
-import QuickNotesScreen from "@/screens/QuickNotesScreen";
-import NewsEventsScreen from "@/screens/NewsEventsScreen";
-import AboutEducatorScreen from "@/screens/AboutEducatorScreen";
-import { GlobalPYQScreen } from "@/screens/GlobalPYQScreen";
-import ScienceTopicsScreen from "@/screens/ScienceTopicsScreen";
-
+/**
+ * The app's route names and their params (used for typed navigation by the screens).
+ * The navigator itself is client/new-design/NewDesignRoot.tsx; the old design's navigator was
+ * removed in 1.0.22, when the new design became the only design.
+ */
 import { Note } from "@/utils/storage";
-import NoteEditorScreen from "@/screens/NoteEditorScreen";
-import QuizScreen from "@/screens/QuizScreen";
-import MistakeBookScreen from "@/screens/MistakeBookScreen";
-import ExamScreen from "@/screens/ExamScreen";
-import BookmarksScreen from "@/screens/BookmarksScreen";
-import SearchScreen from "@/screens/SearchScreen";
-import ProgressScreen from "@/screens/ProgressScreen";
-
-import ClassSelectorScreen from "@/screens/ClassSelectorScreen";
-import Class12Screen from "@/screens/Class12Screen";
-import Class12ScienceScreen from "@/screens/Class12ScienceScreen";
-import Class12BiologyScreen from "@/screens/Class12BiologyScreen";
-import Class12EnglishScreen from "@/screens/Class12EnglishScreen";
-import Class11Screen from "@/screens/Class11Screen";
-import Class11ScienceScreen from "@/screens/Class11ScienceScreen";
-import Class11BiologyScreen from "@/screens/Class11BiologyScreen";
-import Class11EnglishScreen from "@/screens/Class11EnglishScreen";
-import Class9Screen from "@/screens/Class9Screen";
-import Class8Screen from "@/screens/Class8Screen";
-import Class8SocialScienceScreen from "@/screens/Class8SocialScienceScreen";
-import Class7Screen from "@/screens/Class7Screen";
-import Class7EnglishScreen from "@/screens/Class7EnglishScreen";
-import Class7SocialScienceScreen from "@/screens/Class7SocialScienceScreen";
-import Class9SocialScienceScreen from "@/screens/Class9SocialScienceScreen";
-import Class10SocialScienceScreen from "@/screens/Class10SocialScienceScreen";
-import Class10EnglishScreen from "@/screens/Class10EnglishScreen";
-import Class9EnglishScreen from "@/screens/Class9EnglishScreen";
-import Class8EnglishScreen from "@/screens/Class8EnglishScreen";
-import Class8UrduScreen from "@/screens/Class8UrduScreen";
-import Class9UrduScreen from "@/screens/Class9UrduScreen";
-import Class10UrduScreen from "@/screens/Class10UrduScreen";
 
 export type RootStackParamList = {
   ClassSelector: undefined;
@@ -109,76 +70,3 @@ export type RootStackParamList = {
   AboutEducator: { className?: string } | undefined;
   GlobalPYQ: { className?: string } | undefined;
 };
-
-const Stack = createNativeStackNavigator<RootStackParamList>();
-
-export default function RootStackNavigator() {
-  return (
-    <Stack.Navigator
-      screenOptions={{
-        headerShown: false,
-        animation: "none",
-        contentStyle: { backgroundColor: JiguuColors.background },
-      }}
-    >
-      <Stack.Screen name="ClassSelector" component={ClassSelectorScreen} />
-      <Stack.Screen name="Home" component={HomeScreen} />
-      <Stack.Screen name="Class12" component={Class12Screen} />
-      <Stack.Screen name="Class12Science" component={Class12ScienceScreen} />
-      <Stack.Screen name="Class12Biology" component={Class12BiologyScreen} />
-      <Stack.Screen name="Class12English" component={Class12EnglishScreen} />
-      <Stack.Screen name="Class11" component={Class11Screen} />
-      <Stack.Screen name="Class11Science" component={Class11ScienceScreen} />
-      <Stack.Screen name="Class11Biology" component={Class11BiologyScreen} />
-      <Stack.Screen name="Class11English" component={Class11EnglishScreen} />
-      <Stack.Screen name="Class9" component={Class9Screen} />
-      <Stack.Screen name="Class8" component={Class8Screen} />
-      <Stack.Screen name="Class7" component={Class7Screen} />
-      <Stack.Screen name="Class7English" component={Class7EnglishScreen} />
-      <Stack.Screen
-        name="Class7SocialScience"
-        component={Class7SocialScienceScreen}
-      />
-      <Stack.Screen
-        name="Class8SocialScience"
-        component={Class8SocialScienceScreen}
-      />
-      <Stack.Screen
-        name="Class9SocialScience"
-        component={Class9SocialScienceScreen}
-      />
-      <Stack.Screen
-        name="Class10SocialScience"
-        component={Class10SocialScienceScreen}
-      />
-      <Stack.Screen name="Class10English" component={Class10EnglishScreen} />
-      <Stack.Screen name="Class9English" component={Class9EnglishScreen} />
-      <Stack.Screen name="Class8English" component={Class8EnglishScreen} />
-      <Stack.Screen name="Class8Urdu" component={Class8UrduScreen} />
-      <Stack.Screen name="Class9Urdu" component={Class9UrduScreen} />
-      <Stack.Screen name="Class10Urdu" component={Class10UrduScreen} />
-      <Stack.Screen name="ScienceTopics" component={ScienceTopicsScreen} />
-
-      <Stack.Screen name="ChapterList" component={ChapterListScreen} />
-      <Stack.Screen name="Solution" component={SolutionScreen} />
-      <Stack.Screen name="Quiz" component={QuizScreen} />
-      <Stack.Screen name="Mistakes" component={MistakeBookScreen} />
-      <Stack.Screen name="Exam" component={ExamScreen} />
-      <Stack.Screen name="Bookmarks" component={BookmarksScreen} />
-      <Stack.Screen name="Search" component={SearchScreen} />
-      <Stack.Screen name="Progress" component={ProgressScreen} />
-      <Stack.Screen name="QuickNotes" component={QuickNotesScreen} />
-      <Stack.Screen
-        name="NoteEditor"
-        component={NoteEditorScreen}
-        options={{
-          presentation: "modal",
-          animation: "slide_from_bottom",
-        }}
-      />
-      <Stack.Screen name="NewsEvents" component={NewsEventsScreen} />
-      <Stack.Screen name="AboutEducator" component={AboutEducatorScreen} />
-      <Stack.Screen name="GlobalPYQ" component={GlobalPYQScreen} />
-    </Stack.Navigator>
-  );
-}
