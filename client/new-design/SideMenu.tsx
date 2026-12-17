@@ -36,7 +36,8 @@ import Constants from "expo-constants";
 import * as Clipboard from "expo-clipboard";
 
 import { ShareModal } from "@/components/ShareModal";
-import { PINK, withAlpha } from "@/new-design/theme";
+import { ACCENT, PINK, withAlpha } from "@/new-design/theme";
+import { LinearGradient } from "expo-linear-gradient";
 import { quoteOfToday } from "@/new-design/quotes";
 import { useStore, profileStore } from "@/new-design/prefs";
 import { pickPhoto } from "@/new-design/photo";
@@ -181,17 +182,23 @@ function ContactBody({
   onCopy: () => void;
 }) {
   const p = usePalette();
+  // colourful (owner, 2026-12-17): a pink mail badge, and the address in pink on a soft pink strip
   return (
     <View>
-      <T size={14} color={p.text2}>
-        Write to us at
-      </T>
+      <View style={styles.mailHead}>
+        <LinearGradient colors={ACCENT} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.mailBadge}>
+          <Feather name="mail" size={17} color="#FFFFFF" />
+        </LinearGradient>
+        <T size={14} weight="bold" color={PINK}>
+          Write to us at
+        </T>
+      </View>
       <T
         selectable
         weight="bold"
         size={16}
-        color={p.text}
-        style={styles.mail}
+        color={PINK}
+        style={[styles.mail, { backgroundColor: withAlpha(PINK, p.mode === "dark" ? 0.14 : 0.08), borderColor: withAlpha(PINK, 0.35) }]}
         // one line, never split: shrinks on a narrow phone instead
         numberOfLines={1}
         adjustsFontSizeToFit
@@ -212,7 +219,23 @@ function ContactBody({
 /** Today's Quote: a soft card with a thin pink line on the left */
 function QuoteCard() {
   const p = usePalette();
-  const [text, author] = quoteOfToday();
+  // the day's quote; at 12 midnight the next one comes by itself, even with the app left open
+  const [quote, setQuote] = useState(() => quoteOfToday());
+  useEffect(() => {
+    let t: ReturnType<typeof setTimeout>;
+    const next = () => {
+      const now = new Date();
+      const midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 1);
+      t = setTimeout(() => {
+        setQuote(quoteOfToday());
+        next();
+      }, midnight.getTime() - now.getTime());
+    };
+    setQuote(quoteOfToday()); // the menu opened on a new day
+    next();
+    return () => clearTimeout(t);
+  }, []);
+  const [text, author] = quote;
   return (
     <View
       style={[
@@ -438,7 +461,17 @@ const styles = StyleSheet.create({
   },
   quoteHead: { letterSpacing: 1, marginBottom: 4 },
   quoteText: { lineHeight: 19, fontStyle: "italic" },
-  mail: { marginTop: 4, marginBottom: 16 },
+  mailHead: { flexDirection: "row", alignItems: "center", gap: 10, marginBottom: 10 },
+  mailBadge: { width: 32, height: 32, borderRadius: 16, alignItems: "center", justifyContent: "center" },
+  mail: {
+    marginBottom: 16,
+    paddingVertical: 10,
+    paddingHorizontal: 12,
+    borderRadius: 12,
+    borderWidth: 1,
+    textAlign: "center",
+    overflow: "hidden",
+  },
   bottom: { alignItems: "center", paddingTop: 4 },
   sameer: { overflow: "hidden", backgroundColor: "#F2F3F5" },
   version: { textAlign: "center", marginTop: 6 },

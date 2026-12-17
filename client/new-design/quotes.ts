@@ -1,7 +1,8 @@
 /**
- * NEW DESIGN "Today's Quote" in the side menu: 362 short lines for students, fully offline.
+ * NEW DESIGN "Today's Quote" in the side menu: 366 short lines for students (one for every day of the year, leap years too), fully offline.
  * Classic quotes carry the author's name (public domain or long-attributed sayings); the rest are
- * simple original lines written for JiGUU. One quote per day, chosen by the date.
+ * simple original lines written for JiGUU. One quote per day, chosen by the date; a new one at 12 midnight.
+ * Every line is checked for young students: only study, effort and good habits (owner, 2026-12-17).
  */
 export const QUOTES: [text: string, author?: string][] = [
   ["Arise, awake, and stop not till the goal is reached.", "Swami Vivekananda"],
@@ -286,7 +287,7 @@ export const QUOTES: [text: string, author?: string][] = [
   ["A curious mind never gets bored."],
   ["Learn today, lead tomorrow."],
   ["Stay positive; your hard work will pay off."],
-  ["The unexamined life is not worth living.", "Socrates"],
+  ["Study a little every day, and big chapters become small."],
   ["Every lesson is a step to your dream."],
   ["Revise smartly: little and often."],
   ["Believe in your dreams and work for them."],
@@ -387,7 +388,7 @@ export const QUOTES: [text: string, author?: string][] = [
   ["A calm breath before an exam helps your memory."],
   ["Learning is easier when you are kind to yourself."],
   ["Practise a little before bed; your brain revises while you sleep."],
-  ["Character is destiny.", "Heraclitus"],
+  ["Colour your notes; bright notes are easy to remember."],
   ["Find a quiet corner, and the work will flow."],
   ["Be thankful for every teacher and every lesson."],
   ["A clear desk and a clear plan make a clear head."],
@@ -396,6 +397,10 @@ export const QUOTES: [text: string, author?: string][] = [
   ["Remember: the exam is short, but your learning is for life."],
   ["Patience turns hard chapters into easy ones."],
   ["Courage is starting the chapter you were avoiding."],
+  ["Solve one more sum than yesterday."],
+  ["Read aloud when you learn a poem; your ears help you remember."],
+  ["Pack your school bag the night before; mornings become easy."],
+  ["Listen carefully in class; half your homework is done there."],
 ];
 
 /** today's quote: the same all day, a new one tomorrow */
