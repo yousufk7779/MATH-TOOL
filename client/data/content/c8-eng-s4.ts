@@ -14,7 +14,248 @@ export const c8EngS4: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-s4-mcq-1",
+      "question": "<div style='text-align: justify;'>In ‘Rustam and Sohrab’, why could Rustum not live with his wife for long?</div>",
+      "options": [
+        "A):   The king of Persia called him back",
+        "B):   He lost his way in a far country",
+        "C):   He fell ill and returned home",
+        "D):   She sent him away"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The king did not feel safe without him.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-2",
+      "question": "<div style='text-align: justify;'>In ‘Rustam and Sohrab’, Tanimeh sent word that their child was —</div>",
+      "options": [
+        "A):   a strong boy",
+        "B):   a daughter",
+        "C):   very ill",
+        "D):   lost"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She feared that Rustum would take away her son.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-3",
+      "question": "<div style='text-align: justify;'>What secret did Sohrab learn from his mother?</div>",
+      "options": [
+        "A):   He was a king",
+        "B):   He had a brother",
+        "C):   Rustum was his father",
+        "D):   He was born in Persia"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He learnt that Rustum was his father.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-4",
+      "question": "<div style='text-align: justify;'>What did Tanimeh want Sohrab to show his father?</div>",
+      "options": [
+        "A):   A letter written by her",
+        "B):   The sword of a king",
+        "C):   A crown",
+        "D):   The stone on his arm"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Rustum would know his son by the precious stone.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-5",
+      "question": "<div style='text-align: justify;'>Why was Rustum at first not ready to fight Sohrab?</div>",
+      "options": [
+        "A):   He was old and Sohrab was young",
+        "B):   He had no sword",
+        "C):   He knew that Sohrab was his son",
+        "D):   He was afraid of the king"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He was old and his enemy was young.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-6",
+      "question": "<div style='text-align: justify;'>What did Rustum shout during the fight with Sohrab?</div>",
+      "options": [
+        "A):   The name of the king",
+        "B):   His war cry, ‘Rustum’",
+        "C):   The name of his wife",
+        "D):   A call for help"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He shouted his war cry, ‘Rustum’.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-7",
+      "question": "<div style='text-align: justify;'>How was Sohrab wounded?</div>",
+      "options": [
+        "A):   He fell from his horse on a rock",
+        "B):   An arrow from the army hit his arm",
+        "C):   Rustum’s sword pierced his side",
+        "D):   A stone fell on him"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He dropped his shield and the sword pierced his side.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-8",
+      "question": "<div style='text-align: justify;'>What was Sohrab’s last wish?</div>",
+      "options": [
+        "A):   To be taken to the king of Persia",
+        "B):   To fight with Rustum once again",
+        "C):   To be buried in the sea",
+        "D):   To be carried home and buried there"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He asked his father to carry him home and bury him there.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-9",
+      "question": "<div style='text-align: justify;'>In ‘Rustam and Sohrab’, why was Rustum called the Shield of Persia?</div>",
+      "options": [
+        "A):   Enemies feared to attack Persia while he lived",
+        "B):   He made shields for the king’s army",
+        "C):   He carried the biggest shield in Persia",
+        "D):   He guarded the king’s palace gate"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Enemies feared to attack the country while he lived.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-10",
+      "question": "<div style='text-align: justify;'>In ‘Rustam and Sohrab’, who was Tanimeh?</div>",
+      "options": [
+        "A):   The queen of Persia",
+        "B):   Rustum’s sister",
+        "C):   A Tartar princess",
+        "D):   Sohrab’s nurse"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Tanimeh was a Tartar princess who married Rustum.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-11",
+      "question": "<div style='text-align: justify;'>‘Rustam and Sohrab’ is told in the Shahnama, the great poem of —</div>",
+      "options": [
+        "A):   Kabir",
+        "B):   Firdausi",
+        "C):   Kalidasa",
+        "D):   Ghalib"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The story is told in the Shahnama, the great poem of Firdausi.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-12",
+      "question": "<div style='text-align: justify;'>In ‘Rustam and Sohrab’, who was Kaikoos?</div>",
+      "options": [
+        "A):   Rustum’s father",
+        "B):   A Tartar chief",
+        "C):   Sohrab’s teacher",
+        "D):   The king of Persia"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Kaikoos was the king of Persia.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-13",
+      "question": "<div style='text-align: justify;'>‘Rustam and Sohrab’ is an old story from —</div>",
+      "options": [
+        "A):   India",
+        "B):   Greece",
+        "C):   China",
+        "D):   Iran"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It is a very old and famous Iranian story.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘Rustam and Sohrab’, how did Sohrab come to ask about his father?</div>",
+      "options": [
+        "A):   He found a letter from Rustum",
+        "B):   A challenger asked him who his father was",
+        "C):   The king of Persia told him",
+        "D):   He saw Rustum in a dream"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A challenger asked him who his father was, and he did not know.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘Rustam and Sohrab’, why did Sohrab march on Persia?</div>",
+      "options": [
+        "A):   To become its king",
+        "B):   To punish King Kaikoos",
+        "C):   To find his father",
+        "D):   To win gold and land"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Sohrab marched on Persia with an army to find his father.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-16",
+      "question": "<div style='text-align: justify;'>In ‘Rustam and Sohrab’, what did Sohrab offer the Persian army?</div>",
+      "options": [
+        "A):   To spare it if its champion fought him alone",
+        "B):   To give it gold and horses",
+        "C):   To join it against the Tartars",
+        "D):   To leave Persia at once"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He would spare the army if its champion fought him alone.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-17",
+      "question": "<div style='text-align: justify;'>In ‘Rustam and Sohrab’, how did Rustum hide who he was?</div>",
+      "options": [
+        "A):   He wore a mask",
+        "B):   He wore plain armour and hid his name",
+        "C):   He changed his voice",
+        "D):   He fought only at night"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He wore plain armour and did not tell his name.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘Rustam and Sohrab’, for how many days did father and son fight?</div>",
+      "options": [
+        "A):   One day",
+        "B):   Two days",
+        "C):   Three days",
+        "D):   Seven days"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>They fought for three days.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘Rustam and Sohrab’, what did Rustum do when he saw the stone on Sohrab’s arm?</div>",
+      "options": [
+        "A):   He broke down with grief",
+        "B):   He laughed loudly",
+        "C):   He ran from the field",
+        "D):   He sent for the king"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He knew his son and broke down with grief.</div>"
+    },
+    {
+      "id": "c8-eng-s4-mcq-20",
+      "question": "<div style='text-align: justify;'>In ‘Rustam and Sohrab’, the word ‘slain’ means —</div>",
+      "options": [
+        "A):   saved",
+        "B):   wounded",
+        "C):   frightened",
+        "D):   killed"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Slain’ means killed.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

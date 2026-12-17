@@ -17,7 +17,248 @@ export const c8EngP3: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-p3-mcq-1",
+      "question": "<div style='text-align: justify;'>Why has the Earth’s average surface temperature increased?</div>",
+      "options": [
+        "A):   Greenhouse gases trap heat",
+        "B):   The sun has moved nearer",
+        "C):   The oceans have dried up",
+        "D):   The nights have become shorter"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Greenhouse gases collect in the atmosphere and trap heat.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-2",
+      "question": "<div style='text-align: justify;'>Why is the Himalayan region called the ‘Water Tower of Asia’?</div>",
+      "options": [
+        "A):   It has the tallest towers in the world",
+        "B):   Its glaciers feed many rivers of Asia",
+        "C):   It gets heavy rain all the year round",
+        "D):   It gets rain all the year"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Himalayan glaciers feed rivers on which millions depend.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-3",
+      "question": "<div style='text-align: justify;'>In ‘Global Warming’, which glacier of the Lidder Valley was chosen for long-term study?</div>",
+      "options": [
+        "A):   Siachen",
+        "B):   Gangotri",
+        "C):   Kolahoi",
+        "D):   Zemu"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Kolahoi is the index glacier in the Lidder Valley.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-4",
+      "question": "<div style='text-align: justify;'>What is the cause of the decrease in snowfall in Kashmir, according to ‘Global Warming’?</div>",
+      "options": [
+        "A):   Too many lakes",
+        "B):   Strong earthquakes",
+        "C):   Fewer mountains",
+        "D):   Global warming"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Rising temperature has changed the pattern of rain and snow.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-5",
+      "question": "<div style='text-align: justify;'>What should individuals do about global warming?</div>",
+      "options": [
+        "A):   Reduce pollution and make others aware",
+        "B):   Burn more coal to keep the Earth warm",
+        "C):   Cut down more trees to make open fields",
+        "D):   Waste water and power"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>We should reduce pollution and spread awareness.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-6",
+      "question": "<div style='text-align: justify;'>Fill in the blank: We must shift to ______ sources of energy like solar and wind power.</div>",
+      "options": [
+        "A):   catastrophe",
+        "B):   renewable",
+        "C):   glacier",
+        "D):   emission"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Solar and wind power are renewable sources of energy.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-7",
+      "question": "<div style='text-align: justify;'>The noun form of ‘threaten’ is —</div>",
+      "options": [
+        "A):   threating",
+        "B):   threatful",
+        "C):   threat",
+        "D):   threatly"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Threat’ is the noun form of ‘threaten’.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-8",
+      "question": "<div style='text-align: justify;'>Passive voice of ‘Smoke from factories pollutes the air.’</div>",
+      "options": [
+        "A):   The air was polluted by smoke from factories.",
+        "B):   The air has polluted smoke from factories.",
+        "C):   Smoke is polluted by the air from factories.",
+        "D):   The air is polluted by smoke from factories."
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Simple present passive: is + polluted.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-9",
+      "question": "<div style='text-align: justify;'>Who wrote the lesson ‘Global Warming: A Catastrophe in the Making’?</div>",
+      "options": [
+        "A):   John Holt",
+        "B):   Shafqat Habib",
+        "C):   Ram Nath Shastri",
+        "D):   Inam-Ur-Rehman"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The lesson is written by Inam-Ur-Rehman.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-10",
+      "question": "<div style='text-align: justify;'>According to ‘Global Warming’, global warming is the rise in the average temperature of —</div>",
+      "options": [
+        "A):   the moon and the stars",
+        "B):   the Earth’s air and oceans",
+        "C):   the surface of the sun",
+        "D):   the rocks deep underground"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>It is the rise in the average temperature of the Earth’s air and oceans.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-11",
+      "question": "<div style='text-align: justify;'>Why is global warming called a man-made catastrophe in ‘Global Warming’?</div>",
+      "options": [
+        "A):   The sun causes it",
+        "B):   Volcanoes cause it",
+        "C):   Human activities cause it",
+        "D):   Wild animals cause it"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Burning fuels and cutting forests by people cause it.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-12",
+      "question": "<div style='text-align: justify;'>According to ‘Global Warming’, what happens to the sea level as glaciers melt?</div>",
+      "options": [
+        "A):   It rises",
+        "B):   It falls",
+        "C):   It stays the same",
+        "D):   It freezes"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Melting glaciers add water, so the sea level rises.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-13",
+      "question": "<div style='text-align: justify;'>In ‘Global Warming’, the Himalayas have about how many square kilometres of glaciers?</div>",
+      "options": [
+        "A):   33,000",
+        "B):   3,300",
+        "C):   330",
+        "D):   3,30,000"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Himalayas have about 33,000 square kilometres of glaciers.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘Global Warming’, the Kolahoi Glacier is the main source of —</div>",
+      "options": [
+        "A):   all the salt lakes of Ladakh",
+        "B):   the waters of the Indian Ocean",
+        "C):   many rivers and streams of the valley",
+        "D):   the rain that falls in Jammu"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Kolahoi is the main source of many rivers and streams of the valley.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘Global Warming’, which body is to suggest ways to slow the melting of Kolahoi?</div>",
+      "options": [
+        "A):   NASA",
+        "B):   TERI",
+        "C):   ISRO",
+        "D):   UNICEF"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>TERI (The Energy and Resources Institute) is to suggest ways.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-16",
+      "question": "<div style='text-align: justify;'>According to ‘Global Warming’, what has happened to the seasons in Kashmir?</div>",
+      "options": [
+        "A):   They have become longer and colder",
+        "B):   Summer has stopped coming at all",
+        "C):   They come in the same old way",
+        "D):   They are no longer clearly marked"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Autumn and winter are now hard to tell apart.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-17",
+      "question": "<div style='text-align: justify;'>In ‘Global Warming’, the word ‘catastrophe’ means —</div>",
+      "options": [
+        "A):   a big celebration",
+        "B):   a small mistake",
+        "C):   a great disaster",
+        "D):   a long journey"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A catastrophe is a great disaster.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘Global Warming’, the word ‘permafrost’ means —</div>",
+      "options": [
+        "A):   snow that melts every spring",
+        "B):   a lake that is full of ice",
+        "C):   a cold wind from the mountains",
+        "D):   ground that stays frozen all the year"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Permafrost is ground that stays frozen all the year.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘Global Warming’, the word ‘perennial’ means —</div>",
+      "options": [
+        "A):   lasting all the year",
+        "B):   lasting one day",
+        "C):   very deep",
+        "D):   very cold"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Perennial means lasting all the year.</div>"
+    },
+    {
+      "id": "c8-eng-p3-mcq-20",
+      "question": "<div style='text-align: justify;'>Passive voice of ‘Melting snow feeds the rivers of Kashmir.’</div>",
+      "options": [
+        "A):   The rivers of Kashmir were fed by melting snow.",
+        "B):   The rivers of Kashmir are fed by melting snow.",
+        "C):   Melting snow is fed by the rivers of Kashmir.",
+        "D):   The rivers of Kashmir is feeding melting snow."
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Simple present passive: are + fed.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

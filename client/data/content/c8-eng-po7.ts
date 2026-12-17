@@ -15,7 +15,248 @@ export const c8EngPo7: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-po7-mcq-1",
+      "question": "<div style='text-align: justify;'>How many wrinkles does the poet find on the mother’s face in ‘Wrinkles’?</div>",
+      "options": [
+        "A):   Four",
+        "B):   Two",
+        "C):   Seven",
+        "D):   Ten"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The poet finds four wrinkles.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-2",
+      "question": "<div style='text-align: justify;'>What does the first wrinkle represent in the poem ‘Wrinkles’?</div>",
+      "options": [
+        "A):   The death of her father",
+        "B):   The pain of her marriage",
+        "C):   Her old age",
+        "D):   Her long illness"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She had to leave her parents’ home.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-3",
+      "question": "<div style='text-align: justify;'>In the poem ‘Wrinkles’, the second wrinkle represents the time when —</div>",
+      "options": [
+        "A):   she played with pebbles",
+        "B):   she went to the Tawi",
+        "C):   the child grew in her womb",
+        "D):   she lost her way"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The child grew in her womb and was nourished by her blood.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-4",
+      "question": "<div style='text-align: justify;'>What is the poet seeking under the wrinkles of the mother?</div>",
+      "options": [
+        "A):   A ring that she had lost",
+        "B):   A letter",
+        "C):   The name of her village",
+        "D):   The young girl she once was"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The poet seeks the girl she was before marriage.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-5",
+      "question": "<div style='text-align: justify;'>What does ‘Tawi’ refer to in the poem ‘Wrinkles’?</div>",
+      "options": [
+        "A):   A river",
+        "B):   A festival",
+        "C):   A mountain",
+        "D):   A game"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Tawi is a river that flows through Jammu.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-6",
+      "question": "<div style='text-align: justify;'>‘In the courtyard of the other’ in the poem ‘Wrinkles’ means —</div>",
+      "options": [
+        "A):   the school of her village",
+        "B):   the home of her in-laws",
+        "C):   the open ground of a temple",
+        "D):   the market"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>It means the home where she lived after marriage.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-7",
+      "question": "<div style='text-align: justify;'>Which game did the poet’s mother play as a girl in ‘Wrinkles’?</div>",
+      "options": [
+        "A):   Polo",
+        "B):   Cricket",
+        "C):   Hopscotch",
+        "D):   Chess"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>She played hopscotch and the game of pebbles.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-8",
+      "question": "<div style='text-align: justify;'>What does the poet wish at the end of ‘Wrinkles’?</div>",
+      "options": [
+        "A):   That the mother live with her parents again",
+        "B):   That the mother travel to a far country",
+        "C):   That the mother sing a song",
+        "D):   That the mother become a young girl again"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The poet wishes her to be that girl again, at least for a day.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-9",
+      "question": "<div style='text-align: justify;'>Who wrote the poem ‘Wrinkles’ in Dogri?</div>",
+      "options": [
+        "A):   Shivnath",
+        "B):   Mahjoor",
+        "C):   Eunice de Souza",
+        "D):   Arvind"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Arvind wrote ‘Wrinkles’ in Dogri.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-10",
+      "question": "<div style='text-align: justify;'>Who translated the poem ‘Wrinkles’ into English?</div>",
+      "options": [
+        "A):   Arvind",
+        "B):   Shivnath",
+        "C):   Tennyson",
+        "D):   Shakespeare"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Shivnath translated ‘Wrinkles’ from Dogri into English.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-11",
+      "question": "<div style='text-align: justify;'>The poem ‘Wrinkles’ was first written in —</div>",
+      "options": [
+        "A):   Kashmiri",
+        "B):   Urdu",
+        "C):   Dogri",
+        "D):   Punjabi"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Wrinkles’ is a translation of a Dogri poem.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-12",
+      "question": "<div style='text-align: justify;'>In the poem ‘Wrinkles’, who is speaking to the mother?</div>",
+      "options": [
+        "A):   Her grown-up son",
+        "B):   Her old father",
+        "C):   Her husband",
+        "D):   Her neighbour"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A grown-up son speaks to his mother in the poem.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-13",
+      "question": "<div style='text-align: justify;'>In ‘Wrinkles’, the third wrinkle came when the mother —</div>",
+      "options": [
+        "A):   fed the child with her milk",
+        "B):   went to the Tawi to bathe",
+        "C):   left her parents’ home",
+        "D):   celebrated Raade"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>It came when she fed the child with her milk and lost her beauty.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘Wrinkles’, the fourth wrinkle came when —</div>",
+      "options": [
+        "A):   her father died",
+        "B):   she grew very old",
+        "C):   her son got married",
+        "D):   she fell ill"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It came when the poet married and his wife took him away.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘Wrinkles’, the mother’s marriage is compared to —</div>",
+      "options": [
+        "A):   a bird leaving its nest",
+        "B):   uprooting a plant and planting it elsewhere",
+        "C):   a river joining the sea",
+        "D):   a star falling from the sky"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>It was like pulling up a plant and planting it in another courtyard.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-16",
+      "question": "<div style='text-align: justify;'>In the poem ‘Wrinkles’, ‘Raade’ is —</div>",
+      "options": [
+        "A):   a river of Jammu",
+        "B):   a children’s game",
+        "C):   a kind of dupatta",
+        "D):   a Dogra festival"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Raade is a Dogra festival in which girls sow seeds.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-17",
+      "question": "<div style='text-align: justify;'>The word ‘comeliness’ in the poem ‘Wrinkles’ means —</div>",
+      "options": [
+        "A):   sadness",
+        "B):   courage",
+        "C):   beauty",
+        "D):   old age"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Comeliness’ means beauty.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘Wrinkles’, what does the poet promise to bring for the mother’s dupatta?</div>",
+      "options": [
+        "A):   Tinsel",
+        "B):   Flowers",
+        "C):   A ring",
+        "D):   A shawl"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He promises to bring tinsel for her dupatta.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-19",
+      "question": "<div style='text-align: justify;'>What is the main theme of the poem ‘Wrinkles’?</div>",
+      "options": [
+        "A):   The beauty of the Tawi",
+        "B):   The joy of festivals",
+        "C):   The games of children",
+        "D):   The sacrifices of a mother"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The poem is about the pain, love and sacrifices of a mother.</div>"
+    },
+    {
+      "id": "c8-eng-po7-mcq-20",
+      "question": "<div style='text-align: justify;'>In ‘Wrinkles’, when did the mother as a girl go to bathe in the Tawi?</div>",
+      "options": [
+        "A):   On Eid",
+        "B):   During the Navratras",
+        "C):   On Diwali",
+        "D):   In winter"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She went to the Tawi to bathe during the Navratras.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

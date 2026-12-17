@@ -17,7 +17,248 @@ export const c8EngP7: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-p7-mcq-1",
+      "question": "<div style='text-align: justify;'>Who discovered polythene?</div>",
+      "options": [
+        "A):   Hans von Pechmann",
+        "B):   Alexander Fleming",
+        "C):   Alexander Graham Bell",
+        "D):   Louis Pasteur"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The German scientist Hans von Pechmann discovered it.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-2",
+      "question": "<div style='text-align: justify;'>Why is polythene widely used?</div>",
+      "options": [
+        "A):   It decays quickly in the soil",
+        "B):   It is cheap and easy to carry",
+        "C):   It makes the soil fertile",
+        "D):   It is good for stray animals"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>It is cheap, easy to carry and easy to throw away.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-3",
+      "question": "<div style='text-align: justify;'>What is biodegradation?</div>",
+      "options": [
+        "A):   Burning of plastic in the open air",
+        "B):   Making of polythene",
+        "C):   Natural decay of organic matter",
+        "D):   Washing of dirty water in drains"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It is caused by tiny living things such as bacteria and fungi.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-4",
+      "question": "<div style='text-align: justify;'>How does polythene affect the soil?</div>",
+      "options": [
+        "A):   It makes the soil richer",
+        "B):   It turns the soil into sand",
+        "C):   It has no effect on the soil",
+        "D):   It makes the soil less fertile"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Polythene does not decay and makes the soil less fertile.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-5",
+      "question": "<div style='text-align: justify;'>What did SRO 182 of 2008 do?</div>",
+      "options": [
+        "A):   It banned polythene in Jammu and Kashmir",
+        "B):   It opened new polythene factories in the state",
+        "C):   It lowered the price of polythene",
+        "D):   It made polythene free"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>It banned the use of polythene within the state.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-6",
+      "question": "<div style='text-align: justify;'>What does PIL stand for?</div>",
+      "options": [
+        "A):   Private Indian Law",
+        "B):   Public Interest Litigation",
+        "C):   Public Income List",
+        "D):   People’s International League"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>PIL stands for Public Interest Litigation.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-7",
+      "question": "<div style='text-align: justify;'>What does ILO stand for?</div>",
+      "options": [
+        "A):   Indian Law Office",
+        "B):   International Language Organization",
+        "C):   International Labour Organization",
+        "D):   Indian Labour Operation"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>ILO stands for International Labour Organization.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-8",
+      "question": "<div style='text-align: justify;'>‘She must apologize to avoid punishment.’ This sentence is —</div>",
+      "options": [
+        "A):   compound",
+        "B):   complex",
+        "C):   interrogative",
+        "D):   simple"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It has only one finite verb.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-9",
+      "question": "<div style='text-align: justify;'>In ‘Polythene: A Disaster’, what did Rakesh see near his uncle’s house?</div>",
+      "options": [
+        "A):   A garden full of flowers",
+        "B):   A heap of dirt in polythene bags",
+        "C):   A new school building",
+        "D):   A herd of cows grazing"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He saw a heap of dirt in polythene bags that gave a bad smell.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-10",
+      "question": "<div style='text-align: justify;'>In ‘Polythene: A Disaster’, polythene is made from —</div>",
+      "options": [
+        "A):   cotton",
+        "B):   wood",
+        "C):   jute",
+        "D):   ethylene"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Polythene is a synthetic resin made from ethylene.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-11",
+      "question": "<div style='text-align: justify;'>In ‘Polythene: A Disaster’, who is Rohit?</div>",
+      "options": [
+        "A):   Rakesh’s cousin",
+        "B):   Rakesh’s teacher",
+        "C):   Rakesh’s uncle",
+        "D):   Rakesh’s classmate"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Rohit is the cousin of Rakesh.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-12",
+      "question": "<div style='text-align: justify;'>In ‘Polythene: A Disaster’, about how many polythene bags were used in Srinagar every day?</div>",
+      "options": [
+        "A):   Two hundred",
+        "B):   Two thousand",
+        "C):   Two lakh",
+        "D):   Two crore"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>About two lakh bags were used in Srinagar every day.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-13",
+      "question": "<div style='text-align: justify;'>In ‘Polythene: A Disaster’, what happens when polythene is burnt?</div>",
+      "options": [
+        "A):   The soil gets richer",
+        "B):   The rivers become clean",
+        "C):   The air gets polluted",
+        "D):   The animals get food"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Burning polythene pollutes the air.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘Polythene: A Disaster’, why does polythene not decay?</div>",
+      "options": [
+        "A):   It is not biodegradable",
+        "B):   It is very heavy",
+        "C):   It is made of cloth",
+        "D):   It is kept in water"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Polythene is not biodegradable, so it does not decay.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘Polythene: A Disaster’, which diseases spread because of polythene?</div>",
+      "options": [
+        "A):   Cold and cough",
+        "B):   Polio and measles",
+        "C):   Diabetes and asthma",
+        "D):   Malaria and cholera"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Choked drains help malaria and cholera to spread.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-16",
+      "question": "<div style='text-align: justify;'>In ‘Polythene: A Disaster’, what happens to stray animals that eat polythene bags?</div>",
+      "options": [
+        "A):   They grow fat and strong",
+        "B):   They may die",
+        "C):   They give more milk",
+        "D):   They become wild"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Stray animals eat the bags and may die.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-17",
+      "question": "<div style='text-align: justify;'>According to ‘Polythene: A Disaster’, what should we use in place of polythene?</div>",
+      "options": [
+        "A):   Cloth, jute or cotton bags",
+        "B):   Thicker polythene bags",
+        "C):   Plastic boxes and bottles",
+        "D):   Rubber and nylon bags"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>We should use cloth, jute or cotton bags instead of polythene.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘Polythene: A Disaster’, Rakesh’s father says a law is not enough. What else is needed?</div>",
+      "options": [
+        "A):   More polythene factories",
+        "B):   Higher prices for bags",
+        "C):   People must stop using it",
+        "D):   Animals must be kept away"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The people must also stop using polythene.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘Polythene: A Disaster’, the word ‘posterity’ means —</div>",
+      "options": [
+        "A):   the people of the past",
+        "B):   the people who will live after us",
+        "C):   the people of a village",
+        "D):   the people who make laws"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Posterity means the people who will live after us.</div>"
+    },
+    {
+      "id": "c8-eng-p7-mcq-20",
+      "question": "<div style='text-align: justify;'>In ‘Polythene: A Disaster’, the word ‘stray’ means —</div>",
+      "options": [
+        "A):   very strong",
+        "B):   very old",
+        "C):   wild and hungry",
+        "D):   without a home or owner"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Stray means without a home or owner.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

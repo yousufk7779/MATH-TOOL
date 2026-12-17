@@ -14,7 +14,248 @@ export const c8EngPo2: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-po2-mcq-1",
+      "question": "<div style='text-align: justify;'>How did the elephant save the life of Porus?</div>",
+      "options": [
+        "A):   It guarded him and carried him to a safe place",
+        "B):   It killed Alexander and ended the battle at once",
+        "C):   It ran to the camp and called the other soldiers",
+        "D):   It brought him medicine"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>It stood over him, kept the enemy away and carried him to safety.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-2",
+      "question": "<div style='text-align: justify;'>Against whom did Porus fight in ‘Porus and His Elephant’?</div>",
+      "options": [
+        "A):   Mahmud of Ghazni",
+        "B):   Alexander the Great",
+        "C):   Genghis Khan",
+        "D):   Akbar"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Porus fought Alexander the Great.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-3",
+      "question": "<div style='text-align: justify;'>The battle in ‘Porus and His Elephant’ took place beside the river —</div>",
+      "options": [
+        "A):   Ganga",
+        "B):   Tawi",
+        "C):   Jhelum",
+        "D):   Yamuna"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It took place on the plains beside the Jhelum.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-4",
+      "question": "<div style='text-align: justify;'>What is the rhyme scheme of ‘Porus and His Elephant’?</div>",
+      "options": [
+        "A):   aabb",
+        "B):   abba",
+        "C):   aaba",
+        "D):   abab"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The rhyme scheme is abab.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-5",
+      "question": "<div style='text-align: justify;'>‘They, too, can love, for God made them so.’ Who are ‘they’ in this line from ‘Porus and His Elephant’?</div>",
+      "options": [
+        "A):   Animals",
+        "B):   Soldiers",
+        "C):   Kings",
+        "D):   Children"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘They’ are the dumb animals.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-6",
+      "question": "<div style='text-align: justify;'>What happened to the elephant at the end of ‘Porus and His Elephant’?</div>",
+      "options": [
+        "A):   It ran into the forest",
+        "B):   It died of its wounds",
+        "C):   It was sold to Alexander",
+        "D):   It became the king’s guard"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Porus was saved, but the elephant died.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-7",
+      "question": "<div style='text-align: justify;'>What quality of the elephant does ‘Porus and His Elephant’ reflect?</div>",
+      "options": [
+        "A):   Forgetfulness",
+        "B):   Impatience",
+        "C):   Faithfulness",
+        "D):   Greed"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The poem reflects its love and faithfulness to its master.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-8",
+      "question": "<div style='text-align: justify;'>In ‘Porus and His Elephant’, what did the elephant do when Porus fell down?</div>",
+      "options": [
+        "A):   It ran away in fear of the soldiers",
+        "B):   It lay down and slept",
+        "C):   It went over to the enemy’s side",
+        "D):   It stood over him and guarded him"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It guarded its master from blows and darts.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-9",
+      "question": "<div style='text-align: justify;'>Who is the poet of ‘Porus and His Elephant’?</div>",
+      "options": [
+        "A):   Mary Dobson",
+        "B):   Sarojini Naidu",
+        "C):   Lewis Carroll",
+        "D):   R. W. Emerson"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The poem is written by Mary Dobson.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-10",
+      "question": "<div style='text-align: justify;'>‘Porus and His Elephant’ is a ballad. A ballad is —</div>",
+      "options": [
+        "A):   a song to put children to sleep",
+        "B):   a letter written in verse",
+        "C):   a poem that tells a story",
+        "D):   a short play for the stage"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A ballad is a poem that tells a story.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-11",
+      "question": "<div style='text-align: justify;'>Who was Porus in ‘Porus and His Elephant’?</div>",
+      "options": [
+        "A):   A Greek soldier",
+        "B):   An Indian king",
+        "C):   An elephant keeper",
+        "D):   A Persian trader"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Porus was an Indian king.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-12",
+      "question": "<div style='text-align: justify;'>In which year was the battle in ‘Porus and His Elephant’ fought?</div>",
+      "options": [
+        "A):   1526 AD",
+        "B):   1857 AD",
+        "C):   712 AD",
+        "D):   326 BC"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Porus and Alexander fought near the Jhelum in 326 BC.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-13",
+      "question": "<div style='text-align: justify;'>How many stanzas are there in ‘Porus and His Elephant’?</div>",
+      "options": [
+        "A):   Four",
+        "B):   Eight",
+        "C):   Six",
+        "D):   Ten"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The ballad has eight stanzas of four lines each.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘Porus and His Elephant’, what did Porus set in order for battle?</div>",
+      "options": [
+        "A):   His elephants",
+        "B):   His ships",
+        "C):   His horses",
+        "D):   His chariots"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Porus set his elephants in order for battle.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘Porus and His Elephant’, how did the elephant keep the enemies away?</div>",
+      "options": [
+        "A):   It hid behind the trees",
+        "B):   It threw stones at them",
+        "C):   It trumpeted loudly",
+        "D):   It crossed the river"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It trumpeted loudly and kept the enemies away.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-16",
+      "question": "<div style='text-align: justify;'>In ‘Porus and His Elephant’, how did the elephant lift Porus?</div>",
+      "options": [
+        "A):   With its tail",
+        "B):   With its tusks",
+        "C):   With its legs",
+        "D):   Gently with its trunk"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It lifted Porus gently with its trunk.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-17",
+      "question": "<div style='text-align: justify;'>In ‘Porus and His Elephant’, what was the state of Porus when the elephant carried him away?</div>",
+      "options": [
+        "A):   He was unconscious",
+        "B):   He was laughing",
+        "C):   He was fighting",
+        "D):   He was giving orders"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>It carried the unconscious king to a safe place.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘Porus and His Elephant’, the word ‘gallant’ means —</div>",
+      "options": [
+        "A):   tired",
+        "B):   cruel",
+        "C):   foolish",
+        "D):   brave"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Gallant means brave.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘Porus and His Elephant’, the word ‘dumb’ means —</div>",
+      "options": [
+        "A):   unable to hear",
+        "B):   unable to speak",
+        "C):   unable to walk",
+        "D):   unable to see"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Dumb means unable to speak.</div>"
+    },
+    {
+      "id": "c8-eng-po2-mcq-20",
+      "question": "<div style='text-align: justify;'>In ‘Porus and His Elephant’, to ‘hold at bay’ means —</div>",
+      "options": [
+        "A):   to call near",
+        "B):   to tie up",
+        "C):   to keep the enemy away",
+        "D):   to wash in the river"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>To hold at bay means to keep the enemy away.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

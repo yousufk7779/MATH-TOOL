@@ -38,12 +38,13 @@ import {
   practiceSet,
   recordPractice,
   PracticeQuestion,
+  RIGHT_TO_CLEAR,
   MISTAKE_CLASSES,
 } from "@/utils/mistake-book";
 import { SUBJECT_THEME, baseClass, isSeniorClass, quizSubjectsFor } from "@/utils/quizSubjects";
 // NEW DESIGN trial: main buttons in JiGUU pink, no purple
 import { useInNewDesign } from "@/new-design/frameContext";
-import { ACCENT as ND_ACCENT } from "@/new-design/theme";
+import { ACCENT as ND_ACCENT, PINK } from "@/new-design/theme";
 import { stripOptionLabels } from "@/utils/option-labels";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 import { generateChapterQuiz, hasChapterQuiz } from "@/utils/languageQuiz";
@@ -752,6 +753,27 @@ export default function QuizScreen() {
                   );
                 })}
               </View>
+
+              {/* Mistake practice: two ticks fill as this question is answered right; twice in a row clears it */}
+              {practice && (() => {
+                const before = (question as PracticeQuestion).right || 0;
+                const now = !showAnswer ? before : lastAnswerCorrect ? before + 1 : 0;
+                const cleared = now >= RIGHT_TO_CLEAR;
+                return (
+                  <View style={styles.clearRow}>
+                    {Array.from({ length: RIGHT_TO_CLEAR }, (_, i) => (
+                      <Feather key={i} name={i < now ? "check-circle" : "circle"} size={17} color={PINK} />
+                    ))}
+                    <ThemedText style={styles.clearText}>
+                      {cleared
+                        ? "Cleared! It leaves your Mistake Book."
+                        : showAnswer && !lastAnswerCorrect && before > 0
+                          ? "Count starts again. Get it right 2 times in a row."
+                          : `Get it right ${RIGHT_TO_CLEAR} times to clear it (${now}/${RIGHT_TO_CLEAR})`}
+                    </ThemedText>
+                  </View>
+                );
+              })()}
             </ScrollView>
           </View>
 
@@ -1273,6 +1295,19 @@ const darkStyles = StyleSheet.create({
   },
   optionsContainer: {
     gap: 8,
+  },
+  clearRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 6,
+    marginTop: 12,
+  },
+  clearText: {
+    color: PINK,
+    fontSize: 13.5,
+    fontFamily: "NotoSans_700Bold",
+    marginLeft: 2,
   },
   optionsGrid: {
     flexDirection: "row",

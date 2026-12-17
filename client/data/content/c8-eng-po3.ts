@@ -14,7 +14,248 @@ export const c8EngPo3: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-po3-mcq-1",
+      "question": "<div style='text-align: justify;'>Who is the speaker in the poem ‘The Bangle Sellers’?</div>",
+      "options": [
+        "A):   A bangle seller",
+        "B):   A middle-aged woman",
+        "C):   A temple priest",
+        "D):   A mother"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A bangle seller speaks for a group of bangle sellers.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-2",
+      "question": "<div style='text-align: justify;'>Where do the bangle sellers carry their bangles?</div>",
+      "options": [
+        "A):   To the palace",
+        "B):   To the temple fair",
+        "C):   To the river bank",
+        "D):   To the school"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>They bear their shining loads to the temple fair.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-3",
+      "question": "<div style='text-align: justify;'>In the first stanza of ‘The Bangle Sellers’, the bangles are for —</div>",
+      "options": [
+        "A):   old men and their grandsons",
+        "B):   kings and queens of great lands",
+        "C):   happy daughters and happy wives",
+        "D):   old men"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>They are for happy daughters and happy wives.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-4",
+      "question": "<div style='text-align: justify;'>In ‘The Bangle Sellers’, which bangles suit a maiden’s wrist?</div>",
+      "options": [
+        "A):   Purple and gold-flecked grey",
+        "B):   Black and white",
+        "C):   Green and brown",
+        "D):   Silver and blue"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>They are silver and blue as the mountain mist.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-5",
+      "question": "<div style='text-align: justify;'>In ‘The Bangle Sellers’, purple and gold-flecked grey bangles are for —</div>",
+      "options": [
+        "A):   a middle-aged woman",
+        "B):   a little school girl",
+        "C):   a bride on her wedding",
+        "D):   a maiden"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>They are for one who has journeyed through life midway.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-6",
+      "question": "<div style='text-align: justify;'>In ‘The Bangle Sellers’, ‘silver and blue as the mountain mist’ is an example of —</div>",
+      "options": [
+        "A):   a question",
+        "B):   a simile",
+        "C):   an order",
+        "D):   a proverb"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The word ‘as’ is used to compare.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-7",
+      "question": "<div style='text-align: justify;'>Why is the word ‘some’ repeated in ‘The Bangle Sellers’?</div>",
+      "options": [
+        "A):   To show that very few bangles are left to sell",
+        "B):   To show that the bangles cost a lot of money",
+        "C):   To show that there are many kinds of bangles",
+        "D):   To make the poem shorter"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Each kind suits a different stage of a woman’s life.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-8",
+      "question": "<div style='text-align: justify;'>In ‘The Bangle Sellers’, bangles like ‘fields of sunlit corn’ are meet for —</div>",
+      "options": [
+        "A):   an old woman in her last days",
+        "B):   a little girl going to school",
+        "C):   a queen’s maid",
+        "D):   a bride on her bridal morn"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>They are meet for a bride on her bridal morn.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-9",
+      "question": "<div style='text-align: justify;'>Who wrote the poem ‘The Bangle Sellers’?</div>",
+      "options": [
+        "A):   Rabindranath Tagore",
+        "B):   Sarojini Naidu",
+        "C):   Mary Dobson",
+        "D):   Lewis Carroll"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘The Bangle Sellers’ is written by Sarojini Naidu.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-10",
+      "question": "<div style='text-align: justify;'>Sarojini Naidu, the poet of ‘The Bangle Sellers’, is called —</div>",
+      "options": [
+        "A):   the Iron Lady of India",
+        "B):   the Mother of India",
+        "C):   the Queen of Hearts",
+        "D):   the Nightingale of India"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Sarojini Naidu is called the Nightingale of India.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-11",
+      "question": "<div style='text-align: justify;'>After independence, Sarojini Naidu, the poet of ‘The Bangle Sellers’, became the Governor of —</div>",
+      "options": [
+        "A):   Punjab",
+        "B):   Bihar",
+        "C):   Uttar Pradesh",
+        "D):   Gujarat"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>She became the Governor of Uttar Pradesh.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-12",
+      "question": "<div style='text-align: justify;'>What is the rhyme scheme of ‘The Bangle Sellers’?</div>",
+      "options": [
+        "A):   aabbcc",
+        "B):   abab",
+        "C):   abba",
+        "D):   abcabc"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The rhyme scheme of the poem is aabbcc.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-13",
+      "question": "<div style='text-align: justify;'>How many stanzas are there in ‘The Bangle Sellers’?</div>",
+      "options": [
+        "A):   Two",
+        "B):   Six",
+        "C):   Eight",
+        "D):   Four"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The poem has four stanzas of six lines each.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘The Bangle Sellers’, the bangles are called rainbow-tinted circles of —</div>",
+      "options": [
+        "A):   gold",
+        "B):   light",
+        "C):   glass",
+        "D):   joy"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The sellers call them bright rainbow-tinted circles of light.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘The Bangle Sellers’, some bangles for a bride are like the flame of her —</div>",
+      "options": [
+        "A):   marriage fire",
+        "B):   kitchen fire",
+        "C):   temple lamp",
+        "D):   evening candle"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Some bangles are like the flame of her marriage fire.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-16",
+      "question": "<div style='text-align: justify;'>In ‘The Bangle Sellers’, the bangles show how many stages of a woman’s life?</div>",
+      "options": [
+        "A):   Two",
+        "B):   Five",
+        "C):   Three",
+        "D):   Six"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>They show a maiden, a bride and a middle-aged woman.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-17",
+      "question": "<div style='text-align: justify;'>In ‘The Bangle Sellers’, the word ‘maiden’ means —</div>",
+      "options": [
+        "A):   an unmarried girl",
+        "B):   an old woman",
+        "C):   a married woman",
+        "D):   a little boy"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A maiden is an unmarried girl.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘The Bangle Sellers’, the word ‘hue’ means —</div>",
+      "options": [
+        "A):   shape",
+        "B):   sound",
+        "C):   colour",
+        "D):   size"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Hue means colour.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘The Bangle Sellers’, the word ‘tranquil’ means —</div>",
+      "options": [
+        "A):   noisy",
+        "B):   deep",
+        "C):   cold",
+        "D):   calm"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Tranquil means calm.</div>"
+    },
+    {
+      "id": "c8-eng-po3-mcq-20",
+      "question": "<div style='text-align: justify;'>In ‘The Bangle Sellers’, the middle-aged woman worships the gods —</div>",
+      "options": [
+        "A):   alone in a forest",
+        "B):   at her husband’s side",
+        "C):   with her daughters",
+        "D):   on the river bank"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She worships the gods at her husband’s side.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

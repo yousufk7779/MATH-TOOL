@@ -14,7 +14,248 @@ export const c8EngS1: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-s1-mcq-1",
+      "question": "<div style='text-align: justify;'>What was Raman’s wife fed up with in ‘The Unthankful Man’?</div>",
+      "options": [
+        "A):   Their poverty",
+        "B):   Their neighbours",
+        "C):   The forest",
+        "D):   The king"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>They often had nothing to eat.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-2",
+      "question": "<div style='text-align: justify;'>What did Raman see in the well in ‘The Unthankful Man’?</div>",
+      "options": [
+        "A):   A lion, a fox, a horse and a bear",
+        "B):   A tiger, a monkey, a snake and a man",
+        "C):   Gold and silver",
+        "D):   A princess, her maid and two soldiers"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He saw a tiger, a monkey, a snake and a man.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-3",
+      "question": "<div style='text-align: justify;'>Why was Raman scared of the snake in ‘The Unthankful Man’?</div>",
+      "options": [
+        "A):   It had stolen his food in the forest",
+        "B):   It had stolen his food",
+        "C):   He thought that it would bite him",
+        "D):   It had fought with the tiger"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He feared that it would bite him.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-4",
+      "question": "<div style='text-align: justify;'>What did the monkey do when Raman was hungry in ‘The Unthankful Man’?</div>",
+      "options": [
+        "A):   It cooked rice",
+        "B):   It took him to a shop",
+        "C):   It ran away",
+        "D):   It brought him mangoes"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The monkey brought him sweet mangoes.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-5",
+      "question": "<div style='text-align: justify;'>What did the tiger give Raman in ‘The Unthankful Man’?</div>",
+      "options": [
+        "A):   A necklace",
+        "B):   A crown",
+        "C):   A sword",
+        "D):   A horse"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The tiger gave him a precious necklace.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-6",
+      "question": "<div style='text-align: justify;'>What did the goldsmith do in ‘The Unthankful Man’ when he was shown the necklace?</div>",
+      "options": [
+        "A):   He bought it at once for his wife",
+        "B):   He accused Raman before the king",
+        "C):   He gave it to his wife",
+        "D):   He threw it back into the old well"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He told the king that Raman had killed the prince.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-7",
+      "question": "<div style='text-align: justify;'>How did Raman cure the queen in ‘The Unthankful Man’?</div>",
+      "options": [
+        "A):   By giving her medicine",
+        "B):   By singing to her",
+        "C):   By touching her forehead",
+        "D):   By giving her fruit"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He touched her forehead, as the snake had told him.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-8",
+      "question": "<div style='text-align: justify;'>Why did the king send the goldsmith to jail in ‘The Unthankful Man’?</div>",
+      "options": [
+        "A):   He had bitten the queen",
+        "B):   He had sold false gold",
+        "C):   He had run away from the court",
+        "D):   He had falsely accused Raman"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He had forgotten Raman’s kindness and falsely accused him.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-9",
+      "question": "<div style='text-align: justify;'>‘The Unthankful Man’ is taken from —</div>",
+      "options": [
+        "A):   The Jataka Tales",
+        "B):   The Arabian Nights",
+        "C):   The Panchatantra",
+        "D):   Aesop’s Fables"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The story is taken from the Panchatantra, a collection of old Indian tales.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-10",
+      "question": "<div style='text-align: justify;'>In ‘The Unthankful Man’, who was Raman?</div>",
+      "options": [
+        "A):   A poor Brahmin",
+        "B):   A rich merchant",
+        "C):   A goldsmith",
+        "D):   A soldier of the king"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Raman was a poor Brahmin who lived near a town.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-11",
+      "question": "<div style='text-align: justify;'>In ‘The Unthankful Man’, why did Raman go out of his house?</div>",
+      "options": [
+        "A):   To visit the king",
+        "B):   To sell a necklace",
+        "C):   To meet his friends",
+        "D):   To look for work"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>His wife was fed up with their poverty, so he went to look for work.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-12",
+      "question": "<div style='text-align: justify;'>In ‘The Unthankful Man’, whom did Raman pull out of the well first?</div>",
+      "options": [
+        "A):   The snake",
+        "B):   The tiger",
+        "C):   The monkey",
+        "D):   The man"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He pulled out the tiger first, and then the monkey and the snake.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-13",
+      "question": "<div style='text-align: justify;'>In ‘The Unthankful Man’, what did the animals warn Raman about?</div>",
+      "options": [
+        "A):   Not to go into the forest",
+        "B):   Not to save the man in the well",
+        "C):   Not to sell the necklace",
+        "D):   Not to go to the king"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>They warned him not to save the man, who was ungrateful.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘The Unthankful Man’, why did Raman save the man too?</div>",
+      "options": [
+        "A):   The man offered him gold",
+        "B):   The king ordered him to",
+        "C):   The animals asked him to",
+        "D):   He felt pity for the man"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Raman felt pity and saved the man too.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘The Unthankful Man’, the man in the well was a goldsmith of —</div>",
+      "options": [
+        "A):   Varanasi",
+        "B):   Delhi",
+        "C):   Ujjain",
+        "D):   Mathura"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The man was a goldsmith of Varanasi.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-16",
+      "question": "<div style='text-align: justify;'>In ‘The Unthankful Man’, how had the tiger got the necklace?</div>",
+      "options": [
+        "A):   He found it in the well",
+        "B):   He stole it from the palace",
+        "C):   A prince gave it to him",
+        "D):   The goldsmith gave it to him"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A prince gave it to the tiger for saving his life.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-17",
+      "question": "<div style='text-align: justify;'>In ‘The Unthankful Man’, what did the snake do to help Raman?</div>",
+      "options": [
+        "A):   It stole the prison keys",
+        "B):   It bit the goldsmith",
+        "C):   It went to the tiger",
+        "D):   It bit the queen"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The snake bit the queen so that Raman could cure her.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘The Unthankful Man’, what did the king give Raman in the end?</div>",
+      "options": [
+        "A):   A big house",
+        "B):   A bag of gold",
+        "C):   A fine horse",
+        "D):   A new necklace"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The king gave Raman a bag of gold.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-19",
+      "question": "<div style='text-align: justify;'>What is the moral of ‘The Unthankful Man’?</div>",
+      "options": [
+        "A):   Never go into a forest alone",
+        "B):   Always save money for bad days",
+        "C):   Always be thankful to those who help us",
+        "D):   Never trust any wild animal"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>We should always be thankful to those who help us.</div>"
+    },
+    {
+      "id": "c8-eng-s1-mcq-20",
+      "question": "<div style='text-align: justify;'>In ‘The Unthankful Man’, the word ‘plight’ means —</div>",
+      "options": [
+        "A):   a bad condition",
+        "B):   a small room",
+        "C):   a woman servant",
+        "D):   a quick look"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘Plight’ means a bad condition.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

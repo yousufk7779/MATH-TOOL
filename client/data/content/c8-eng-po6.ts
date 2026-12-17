@@ -16,7 +16,248 @@ export const c8EngPo6: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-po6-mcq-1",
+      "question": "<div style='text-align: justify;'>In the poem ‘Mercy’, mercy is compared to —</div>",
+      "options": [
+        "A):   gentle rain",
+        "B):   a strong wind",
+        "C):   a bright star",
+        "D):   a deep sea"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>It droppeth as the gentle rain from heaven.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-2",
+      "question": "<div style='text-align: justify;'>According to the poem ‘Mercy’, who is blessed by mercy?</div>",
+      "options": [
+        "A):   Only the one who receives it",
+        "B):   Both the giver and the receiver",
+        "C):   Only the king and his court",
+        "D):   Only the king"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>It blesseth him that gives and him that takes.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-3",
+      "question": "<div style='text-align: justify;'>According to the poem ‘Mercy’, mercy suits a king better than his —</div>",
+      "options": [
+        "A):   sword",
+        "B):   horse",
+        "C):   crown",
+        "D):   palace"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It becomes the throned monarch better than his crown.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-4",
+      "question": "<div style='text-align: justify;'>What does the sceptre stand for in the poem ‘Mercy’?</div>",
+      "options": [
+        "A):   Love and kindness",
+        "B):   Great wisdom",
+        "C):   Wisdom",
+        "D):   Worldly power"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It shows the force of temporal, or worldly, power.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-5",
+      "question": "<div style='text-align: justify;'>According to the poem ‘Mercy’, when does earthly power look like God’s power?</div>",
+      "options": [
+        "A):   When mercy seasons justice",
+        "B):   When a king wears a crown",
+        "C):   When a king wins a war",
+        "D):   When people fear the king"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Earthly power looks like God’s when mercy is mixed with justice.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-6",
+      "question": "<div style='text-align: justify;'>In the poem ‘Mercy’, where is mercy enthroned?</div>",
+      "options": [
+        "A):   On the top of a mountain",
+        "B):   In the hearts of kings",
+        "C):   In a court",
+        "D):   In the crown of a king"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>It is enthroned in the hearts of kings.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-7",
+      "question": "<div style='text-align: justify;'>The word ‘droppeth’ in the poem ‘Mercy’ means —</div>",
+      "options": [
+        "A):   dries",
+        "B):   draws",
+        "C):   drops",
+        "D):   drives"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Droppeth’ is the old form of ‘drops’.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-8",
+      "question": "<div style='text-align: justify;'>The word ‘doth’ in the poem ‘Mercy’ means —</div>",
+      "options": [
+        "A):   dead",
+        "B):   both",
+        "C):   door",
+        "D):   does"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Doth’ is the old form of ‘does’.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-9",
+      "question": "<div style='text-align: justify;'>Who wrote the poem ‘Mercy’?</div>",
+      "options": [
+        "A):   Alfred Tennyson",
+        "B):   John Keats",
+        "C):   William Shakespeare",
+        "D):   William Wordsworth"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Mercy’ was written by William Shakespeare.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-10",
+      "question": "<div style='text-align: justify;'>The lines of the poem ‘Mercy’ are taken from the play —</div>",
+      "options": [
+        "A):   The Merchant of Venice",
+        "B):   Macbeth",
+        "C):   Hamlet",
+        "D):   Julius Caesar"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>They are from Act IV, Scene I of ‘The Merchant of Venice’.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-11",
+      "question": "<div style='text-align: justify;'>Who speaks the lines of the poem ‘Mercy’ in the play?</div>",
+      "options": [
+        "A):   Shylock",
+        "B):   A king",
+        "C):   A priest",
+        "D):   Portia"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Portia, dressed as a lawyer, speaks these lines in the court.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-12",
+      "question": "<div style='text-align: justify;'>In the poem ‘Mercy’, Portia asks whom to show mercy?</div>",
+      "options": [
+        "A):   The king",
+        "B):   Shylock",
+        "C):   The judge",
+        "D):   Her father"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Portia speaks in the court to ask Shylock to show mercy.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-13",
+      "question": "<div style='text-align: justify;'>‘The quality of mercy is not strain’d’ in the poem ‘Mercy’ means that mercy —</div>",
+      "options": [
+        "A):   is very weak",
+        "B):   cannot be forced",
+        "C):   is never kind",
+        "D):   comes from kings"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Strain’d’ means forced, so mercy cannot be forced.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-14",
+      "question": "<div style='text-align: justify;'>According to the poem ‘Mercy’, mercy is a quality of —</div>",
+      "options": [
+        "A):   rich men",
+        "B):   soldiers",
+        "C):   judges",
+        "D):   God Himself"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The poem says mercy is an attribute to God Himself.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-15",
+      "question": "<div style='text-align: justify;'>The word ‘monarch’ in the poem ‘Mercy’ means —</div>",
+      "options": [
+        "A):   a king",
+        "B):   a judge",
+        "C):   a soldier",
+        "D):   a priest"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A monarch is a king.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-16",
+      "question": "<div style='text-align: justify;'>In the poem ‘Mercy’, the king’s sceptre fills people with —</div>",
+      "options": [
+        "A):   love and joy",
+        "B):   hope and peace",
+        "C):   awe and fear",
+        "D):   pride and anger"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The sceptre makes people look at the king with awe and fear.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-17",
+      "question": "<div style='text-align: justify;'>In the poem ‘Mercy’, the word ‘sway’ in ‘sceptred sway’ means —</div>",
+      "options": [
+        "A):   a gentle wind",
+        "B):   a sweet song",
+        "C):   a slow dance",
+        "D):   rule or power"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Sway’ means rule or power.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-18",
+      "question": "<div style='text-align: justify;'>The poem ‘Mercy’ is written in blank verse. This means it has —</div>",
+      "options": [
+        "A):   a rhyme in every line",
+        "B):   no rhyme",
+        "C):   only four lines",
+        "D):   no meaning"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Blank verse is poetry that has no rhyme.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-19",
+      "question": "<div style='text-align: justify;'>How many lines does the poem ‘Mercy’ have?</div>",
+      "options": [
+        "A):   Ten",
+        "B):   Twelve",
+        "C):   Fourteen",
+        "D):   Sixteen"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Mercy’ has fourteen lines of blank verse.</div>"
+    },
+    {
+      "id": "c8-eng-po6-mcq-20",
+      "question": "<div style='text-align: justify;'>The word ‘dread’ in the poem ‘Mercy’ means —</div>",
+      "options": [
+        "A):   great fear",
+        "B):   great joy",
+        "C):   deep sleep",
+        "D):   heavy rain"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘Dread’ means great fear.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

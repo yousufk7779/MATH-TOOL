@@ -15,7 +15,248 @@ export const c8EngPo9: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-po9-mcq-1",
+      "question": "<div style='text-align: justify;'>In ‘Stars Speak to Man’, man was made to be the light of reason, but he chose to be —</div>",
+      "options": [
+        "A):   fire",
+        "B):   water",
+        "C):   wind",
+        "D):   dust"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He chose to be fire and disgraced humanity.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-2",
+      "question": "<div style='text-align: justify;'>In ‘Stars Speak to Man’, nature had fashioned man to apportion —</div>",
+      "options": [
+        "A):   gold and silver",
+        "B):   love and affection",
+        "C):   land and water",
+        "D):   fear and anger"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Nature made man to share love and affection.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-3",
+      "question": "<div style='text-align: justify;'>What is man buying and selling in ‘Stars Speak to Man’?</div>",
+      "options": [
+        "A):   Fruit and flowers",
+        "B):   Horses and swords",
+        "C):   Religion and faith",
+        "D):   Books and pens"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Man took to buying and selling religion and faith.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-4",
+      "question": "<div style='text-align: justify;'>Why is man described as a serpent in ‘Stars Speak to Man’?</div>",
+      "options": [
+        "A):   He moves slowly through the forest at night",
+        "B):   He lives in the forest",
+        "C):   He is afraid of fire and light",
+        "D):   He keeps nature’s treasures for himself"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He sits on the treasures like a serpent and does not share them.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-5",
+      "question": "<div style='text-align: justify;'>What does ‘Stars Speak to Man’ call man’s awakening?</div>",
+      "options": [
+        "A):   A stupefying hangover",
+        "B):   A bright new morning",
+        "C):   A sweet song of peace",
+        "D):   A new light"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>It is called a stupefying hangover.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-6",
+      "question": "<div style='text-align: justify;'>Why did nature give wealth to mankind, according to ‘Stars Speak to Man’?</div>",
+      "options": [
+        "A):   To be hidden away",
+        "B):   To be shared equally",
+        "C):   To be sold for profit",
+        "D):   To be wasted"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Nature gave its wealth to be shared equally.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-7",
+      "question": "<div style='text-align: justify;'>Why is man termed bloodthirsty in ‘Stars Speak to Man’?</div>",
+      "options": [
+        "A):   He hunts wild animals in the forests",
+        "B):   He drinks the water of every river",
+        "C):   He has torn apart his own friends",
+        "D):   He fights with the stars"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He tore apart friends who had shared his sorrows.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-8",
+      "question": "<div style='text-align: justify;'>What do the stars ask man to do in ‘Stars Speak to Man’?</div>",
+      "options": [
+        "A):   Count them at night",
+        "B):   Travel to the sky",
+        "C):   Sleep in peace",
+        "D):   Wake up from his dream"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The poem is a wake-up call to man.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-9",
+      "question": "<div style='text-align: justify;'>Who wrote the poem ‘Stars Speak to Man’?</div>",
+      "options": [
+        "A):   Abdul Ahad Azad",
+        "B):   Ghulam Ahmad Mahjoor",
+        "C):   Arvind",
+        "D):   P. B. Shelley"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Abdul Ahad Azad wrote ‘Stars Speak to Man’ in Kashmiri.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-10",
+      "question": "<div style='text-align: justify;'>The poem ‘Stars Speak to Man’ was translated from Kashmiri by —</div>",
+      "options": [
+        "A):   Shivnath",
+        "B):   Abdul Ahad Azad",
+        "C):   Prof. G. R. Malik",
+        "D):   Eunice de Souza"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Prof. G. R. Malik translated the poem from Kashmiri.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-11",
+      "question": "<div style='text-align: justify;'>Abdul Ahad Azad, the poet of ‘Stars Speak to Man’, is called the first revolutionary poet of —</div>",
+      "options": [
+        "A):   Urdu",
+        "B):   Dogri",
+        "C):   Persian",
+        "D):   Kashmiri"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Azad is known as the first revolutionary poet of Kashmiri.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-12",
+      "question": "<div style='text-align: justify;'>Abdul Ahad Azad, the poet of ‘Stars Speak to Man’, worked as a —</div>",
+      "options": [
+        "A):   doctor",
+        "B):   teacher",
+        "C):   farmer",
+        "D):   soldier"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Abdul Ahad Azad worked as a teacher.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-13",
+      "question": "<div style='text-align: justify;'>In ‘Stars Speak to Man’, all human beings are said to be as close as —</div>",
+      "options": [
+        "A):   the sun and the moon",
+        "B):   the river and the sea",
+        "C):   the nail and the flesh",
+        "D):   the bird and its nest"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>All human beings are one, as close as the nail and the flesh.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘Stars Speak to Man’, man gives the names of religion and patriotism to —</div>",
+      "options": [
+        "A):   kindness",
+        "B):   mischief",
+        "C):   prayer",
+        "D):   hard work"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Man calls his mischief by the names of religion and patriotism.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘Stars Speak to Man’, when his own wrong deeds mislead him, man blames —</div>",
+      "options": [
+        "A):   the stars",
+        "B):   his friends",
+        "C):   nature",
+        "D):   his fate"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Man’s wrong deeds mislead him, but he blames his fate.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-16",
+      "question": "<div style='text-align: justify;'>In ‘Stars Speak to Man’, man cuts the roots of his own —</div>",
+      "options": [
+        "A):   garden",
+        "B):   house",
+        "C):   forest",
+        "D):   field"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He cuts the roots of his own garden and waters its leaves.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-17",
+      "question": "<div style='text-align: justify;'>The word ‘hackneyed’ in ‘Stars Speak to Man’ means —</div>",
+      "options": [
+        "A):   new and fresh",
+        "B):   old and worn-out",
+        "C):   long and narrow",
+        "D):   cruel and cold"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Hackneyed’ means old and worn-out.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-18",
+      "question": "<div style='text-align: justify;'>The word ‘callous’ in ‘Stars Speak to Man’ means —</div>",
+      "options": [
+        "A):   kind and gentle",
+        "B):   calm and quiet",
+        "C):   clever and wise",
+        "D):   cruel and without feeling"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Callous’ means cruel and without feeling.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-19",
+      "question": "<div style='text-align: justify;'>What is the central idea of ‘Stars Speak to Man’?</div>",
+      "options": [
+        "A):   Man should spread reason, love and unity",
+        "B):   Man should travel to the stars",
+        "C):   Man should collect great wealth",
+        "D):   Man should live alone in forests"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Man was made to spread reason, love and unity, not division.</div>"
+    },
+    {
+      "id": "c8-eng-po9-mcq-20",
+      "question": "<div style='text-align: justify;'>The word ‘lament’ in ‘Stars Speak to Man’ means —</div>",
+      "options": [
+        "A):   to laugh",
+        "B):   to dance",
+        "C):   to weep",
+        "D):   to sleep"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Lament’ means to weep or to mourn.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

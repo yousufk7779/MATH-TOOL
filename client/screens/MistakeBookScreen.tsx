@@ -147,11 +147,6 @@ export default function MistakeBookScreen() {
                 );
               })}
             </View>
-
-            <ThemedText style={styles.hint}>
-              Answer a question right twice in practice to clear it from your
-              Mistake Book.
-            </ThemedText>
           </>
         )}
       </ScrollView>
@@ -252,14 +247,6 @@ const darkStyles = StyleSheet.create({
     fontSize: 14,
     lineHeight: 20,
     color: "#FFFFFF",
-  },
-  hint: {
-    fontFamily: "NotoSans_400Regular",
-    fontSize: 13,
-    lineHeight: 19,
-    color: JiguuColors.textSecondary,
-    textAlign: "center",
-    marginTop: Spacing.xl,
   },
   empty: {
     alignItems: "center",

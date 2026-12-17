@@ -15,7 +15,248 @@ export const c8EngPo10: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-po10-mcq-1",
+      "question": "<div style='text-align: justify;'>Who is the writer of the poem ‘Summer and Winter’?</div>",
+      "options": [
+        "A):   P. B. Shelley",
+        "B):   Alfred Tennyson",
+        "C):   William Shakespeare",
+        "D):   Rabindranath Tagore"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>P. B. Shelley wrote the poem.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-2",
+      "question": "<div style='text-align: justify;'>The opening lines of ‘Summer and Winter’ describe an afternoon in the month of —</div>",
+      "options": [
+        "A):   January",
+        "B):   June",
+        "C):   March",
+        "D):   October"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>It was towards the end of the sunny month of June.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-3",
+      "question": "<div style='text-align: justify;'>What does the north wind bring in ‘Summer and Winter’?</div>",
+      "options": [
+        "A):   Heavy snow",
+        "B):   Red dust",
+        "C):   Silver clouds",
+        "D):   Dry leaves"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It gathers silver clouds like floating mountains.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-4",
+      "question": "<div style='text-align: justify;'>What is the effect of the sun on the objects of nature in ‘Summer and Winter’?</div>",
+      "options": [
+        "A):   They die",
+        "B):   They sleep",
+        "C):   They freeze",
+        "D):   They rejoice"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>All things rejoiced beneath the sun.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-5",
+      "question": "<div style='text-align: justify;'>Which season is described as lifeless in ‘Summer and Winter’?</div>",
+      "options": [
+        "A):   Winter",
+        "B):   Summer",
+        "C):   Spring",
+        "D):   Autumn"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Winter is described as a lifeless season.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-6",
+      "question": "<div style='text-align: justify;'>What happens to birds in the winter in ‘Summer and Winter’?</div>",
+      "options": [
+        "A):   They build nests in the reeds",
+        "B):   They die in the deep forests",
+        "C):   They swim in the warm lakes",
+        "D):   They swim in lakes"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Birds die in the deep forests.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-7",
+      "question": "<div style='text-align: justify;'>What do comfortable men do in the winter in ‘Summer and Winter’?</div>",
+      "options": [
+        "A):   Swim in the lakes",
+        "B):   Walk in the deep forests",
+        "C):   Gather about great fires",
+        "D):   Work in the corn-fields"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>They gather about great fires and yet feel cold.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-8",
+      "question": "<div style='text-align: justify;'>For whom does the poet feel pity at the end of ‘Summer and Winter’?</div>",
+      "options": [
+        "A):   The rich old landlord",
+        "B):   The farmer",
+        "C):   The wounded soldier",
+        "D):   The homeless beggar"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The poem ends with pity for the homeless old beggar.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-9",
+      "question": "<div style='text-align: justify;'>In ‘Summer and Winter’, the stainless sky beyond the clouds opens like —</div>",
+      "options": [
+        "A):   a dark cave",
+        "B):   a stormy sea",
+        "C):   a small lake",
+        "D):   eternity"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The stainless sky opens beyond the clouds like eternity.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-10",
+      "question": "<div style='text-align: justify;'>In ‘Summer and Winter’, what happens to the fishes in winter?</div>",
+      "options": [
+        "A):   They lie stiff in the ice",
+        "B):   They swim in warm water",
+        "C):   They go to the sea",
+        "D):   They hide under rocks"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>In winter the fishes lie stiffened in the ice.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-11",
+      "question": "<div style='text-align: justify;'>In ‘Summer and Winter’, in winter the mud of the warm lakes becomes as hard as —</div>",
+      "options": [
+        "A):   stone",
+        "B):   iron",
+        "C):   brick",
+        "D):   wood"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The mud becomes a wrinkled clod as hard as brick.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-12",
+      "question": "<div style='text-align: justify;'>What is the rhyme scheme of the poem ‘Summer and Winter’?</div>",
+      "options": [
+        "A):   abab",
+        "B):   aabb (rhyming couplets)",
+        "C):   abba",
+        "D):   No rhyme at all"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The poem is in rhyming couplets: aabbcc, and so on.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-13",
+      "question": "<div style='text-align: justify;'>P. B. Shelley, the poet of ‘Summer and Winter’, was one of the great —</div>",
+      "options": [
+        "A):   war poets",
+        "B):   Indian poets",
+        "C):   Kashmiri poets",
+        "D):   Romantic poets"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Shelley is one of the great Romantic poets.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-14",
+      "question": "<div style='text-align: justify;'>Which poem was also written by P. B. Shelley, the poet of ‘Summer and Winter’?</div>",
+      "options": [
+        "A):   The Brook",
+        "B):   Ode to the West Wind",
+        "C):   Mercy",
+        "D):   Wrinkles"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Ode to the West Wind’ is one of Shelley’s well-known poems.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘Summer and Winter’, which leaves shine in the light breeze?</div>",
+      "options": [
+        "A):   Willow leaves",
+        "B):   Chinar leaves",
+        "C):   Mango leaves",
+        "D):   Oak leaves"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The willow leaves glanced, or shone, in the light breeze.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-16",
+      "question": "<div style='text-align: justify;'>The word ‘foliage’ in ‘Summer and Winter’ means —</div>",
+      "options": [
+        "A):   the roots of a tree",
+        "B):   the fruit of a tree",
+        "C):   the leaves of a tree",
+        "D):   the bark of a tree"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Foliage’ means the leaves of a tree.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-17",
+      "question": "<div style='text-align: justify;'>The word ‘alas’ in ‘Summer and Winter’ is —</div>",
+      "options": [
+        "A):   a cry of sorrow",
+        "B):   a shout of joy",
+        "C):   a word of thanks",
+        "D):   a call for help"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘Alas’ is a cry of sorrow.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-18",
+      "question": "<div style='text-align: justify;'>The word ‘congregates’ in ‘Summer and Winter’ means —</div>",
+      "options": [
+        "A):   scatters",
+        "B):   melts away",
+        "C):   falls down",
+        "D):   gathers together"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Congregates’ means gathers together.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-19",
+      "question": "<div style='text-align: justify;'>What message does the poem ‘Summer and Winter’ give us?</div>",
+      "options": [
+        "A):   We should love only summer",
+        "B):   We should stay indoors in winter",
+        "C):   We should feel for the poor and homeless",
+        "D):   We should light big fires"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The poem makes us feel for the poor and homeless people.</div>"
+    },
+    {
+      "id": "c8-eng-po10-mcq-20",
+      "question": "<div style='text-align: justify;'>How many stanzas does the poem ‘Summer and Winter’ have?</div>",
+      "options": [
+        "A):   One",
+        "B):   Two",
+        "C):   Four",
+        "D):   Ten"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>It has two stanzas, of ten and eight lines.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

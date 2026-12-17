@@ -17,7 +17,248 @@ export const c8EngP6: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-p6-mcq-1",
+      "question": "<div style='text-align: justify;'>Why did a certain party of Romans wish to kill Julius Caesar?</div>",
+      "options": [
+        "A):   They feared that he would be made king",
+        "B):   He had lost a great battle to the Greeks",
+        "C):   They wanted to send him out of Rome",
+        "D):   He had killed Brutus"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>They were jealous and feared that he would be made king.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-2",
+      "question": "<div style='text-align: justify;'>Why did Calpurnia beg Caesar not to go to the Capitol?</div>",
+      "options": [
+        "A):   She was ill",
+        "B):   She had a terrible dream",
+        "C):   She wanted to travel",
+        "D):   The Capitol was closed"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She dreamt of blood flowing from Caesar’s statue.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-3",
+      "question": "<div style='text-align: justify;'>How many times did Caesar refuse the crown?</div>",
+      "options": [
+        "A):   Once",
+        "B):   Twice",
+        "C):   Three times",
+        "D):   Five times"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Antony offered it three times, and Caesar refused each time.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-4",
+      "question": "<div style='text-align: justify;'>Who was called ‘the noblest Roman of them all’?</div>",
+      "options": [
+        "A):   Cassius",
+        "B):   Casca",
+        "C):   Decius",
+        "D):   Brutus"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Antony called Brutus the noblest Roman of them all.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-5",
+      "question": "<div style='text-align: justify;'>In ‘Julius Caesar’, why was the decision to march from Sardis to Philippi wrong?</div>",
+      "options": [
+        "A):   The enemy had a good position and a fresh army",
+        "B):   The soldiers did not know the way to Philippi",
+        "C):   Their ships had already sunk in a great storm",
+        "D):   It was the rainy season"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Antony and Octavius had a good defensive position and a rested army.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-6",
+      "question": "<div style='text-align: justify;'>Which word makes a collocation with ‘vitally’?</div>",
+      "options": [
+        "A):   open",
+        "B):   important",
+        "C):   ethic",
+        "D):   success"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Vitally important’ is the common collocation.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-7",
+      "question": "<div style='text-align: justify;'>‘He tames animals because he is fond of them.’ This sentence is —</div>",
+      "options": [
+        "A):   compound",
+        "B):   simple",
+        "C):   complex",
+        "D):   exclamatory"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Because he is fond of them’ is a subordinate clause.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-8",
+      "question": "<div style='text-align: justify;'>‘God made the country and man made the town.’ This sentence is —</div>",
+      "options": [
+        "A):   complex",
+        "B):   simple",
+        "C):   interrogative",
+        "D):   compound"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Two main clauses are joined by ‘and’.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-9",
+      "question": "<div style='text-align: justify;'>The lesson ‘Julius Caesar’ is taken from —</div>",
+      "options": [
+        "A):   The Jungle Book by Rudyard Kipling",
+        "B):   Tales from Shakespeare by Charles and Mary Lamb",
+        "C):   Gulliver’s Travels by Jonathan Swift",
+        "D):   Aesop’s Fables by the Greek writer Aesop"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The lesson is credited to Tales from Shakespeare by the Lambs.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-10",
+      "question": "<div style='text-align: justify;'>Who wrote the play ‘Julius Caesar’?</div>",
+      "options": [
+        "A):   William Shakespeare",
+        "B):   Charles Dickens",
+        "C):   John Milton",
+        "D):   William Wordsworth"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The great English dramatist Shakespeare wrote the play.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-11",
+      "question": "<div style='text-align: justify;'>In ‘Julius Caesar’, who led the plotters against Caesar?</div>",
+      "options": [
+        "A):   Antony",
+        "B):   Octavius",
+        "C):   Cassius",
+        "D):   Calpurnia"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Cassius, who was jealous of Caesar, led the plot.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-12",
+      "question": "<div style='text-align: justify;'>In ‘Julius Caesar’, who was Brutus to Caesar?</div>",
+      "options": [
+        "A):   His elder brother",
+        "B):   His old enemy",
+        "C):   His servant",
+        "D):   His dearest friend"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Brutus was Caesar’s dearest friend.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-13",
+      "question": "<div style='text-align: justify;'>In ‘Julius Caesar’, who offered Caesar the crown at the National Games?</div>",
+      "options": [
+        "A):   Antony",
+        "B):   Brutus",
+        "C):   Cassius",
+        "D):   Decius"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Antony offered Caesar the crown three times at the Games.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘Julius Caesar’, who was Calpurnia?</div>",
+      "options": [
+        "A):   Brutus’s mother",
+        "B):   Antony’s sister",
+        "C):   A Roman queen",
+        "D):   Caesar’s wife"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Calpurnia was Caesar’s wife.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘Julius Caesar’, who came to take Caesar to the Capitol?</div>",
+      "options": [
+        "A):   Casca",
+        "B):   Decius",
+        "C):   Octavius",
+        "D):   Antony"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Decius, one of the plotters, came to fetch Caesar.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-16",
+      "question": "<div style='text-align: justify;'>In ‘Julius Caesar’, where was Caesar killed?</div>",
+      "options": [
+        "A):   At the National Games",
+        "B):   In his own house",
+        "C):   In the Capitol",
+        "D):   At Philippi"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The plotters killed Caesar in the Capitol.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-17",
+      "question": "<div style='text-align: justify;'>In ‘Julius Caesar’, Brutus did not let the plotters kill —</div>",
+      "options": [
+        "A):   Casca",
+        "B):   Decius",
+        "C):   Cassius",
+        "D):   Antony"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>At the midnight meeting Brutus did not let them kill Antony.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘Julius Caesar’, what happened after Antony’s speech?</div>",
+      "options": [
+        "A):   The people made Brutus their king",
+        "B):   The people turned against the murderers",
+        "C):   The people forgot all about Caesar",
+        "D):   The people went home without a word"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Antony’s speech made the people angry with the murderers.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘Julius Caesar’, how did Brutus and Cassius die?</div>",
+      "options": [
+        "A):   In a Roman prison",
+        "B):   Of old age",
+        "C):   By their own swords",
+        "D):   By drowning at sea"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>After the defeat, both died by their own swords.</div>"
+    },
+    {
+      "id": "c8-eng-p6-mcq-20",
+      "question": "<div style='text-align: justify;'>In ‘Julius Caesar’, the word ‘envious’ means —</div>",
+      "options": [
+        "A):   jealous",
+        "B):   kind",
+        "C):   brave",
+        "D):   tired"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Envious means jealous.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

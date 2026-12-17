@@ -16,7 +16,248 @@ export const c8EngP5: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-p5-mcq-1",
+      "question": "<div style='text-align: justify;'>Why is polo called the game of kings?</div>",
+      "options": [
+        "A):   Kings played and supported it in early times",
+        "B):   Only kings are allowed to watch the matches",
+        "C):   The winner of every match is made a king",
+        "D):   The winner becomes a king"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>In its early history polo was played and supported by kings.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-2",
+      "question": "<div style='text-align: justify;'>Where did polo originate?</div>",
+      "options": [
+        "A):   Southern Europe",
+        "B):   Central Asia",
+        "C):   Africa",
+        "D):   America"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Polo originated in Central Asia.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-3",
+      "question": "<div style='text-align: justify;'>What was the status of polo during the Mughal reign?</div>",
+      "options": [
+        "A):   It was played only by small children",
+        "B):   It was banned in all the provinces",
+        "C):   It was the national sport of India",
+        "D):   It was unknown in India"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It was the national sport till the end of the sixteenth century.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-4",
+      "question": "<div style='text-align: justify;'>In whose reign did polo come to Ladakh?</div>",
+      "options": [
+        "A):   Akbar",
+        "B):   Alexander the Great",
+        "C):   Genghis Khan",
+        "D):   King Jamyang Namgyal"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It came in the reign of King Jamyang Namgyal.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-5",
+      "question": "<div style='text-align: justify;'>How many players are there in each polo team in Ladakh?</div>",
+      "options": [
+        "A):   Six",
+        "B):   Four",
+        "C):   Nine",
+        "D):   Eleven"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>In Ladakh each polo team has six players.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-6",
+      "question": "<div style='text-align: justify;'>In Ladakh, the polo team that scores ______ goals wins.</div>",
+      "options": [
+        "A):   three",
+        "B):   nine",
+        "C):   five",
+        "D):   twelve"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The team that scores nine goals wins.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-7",
+      "question": "<div style='text-align: justify;'>Choose the correct preposition: I cannot part ______ this book.</div>",
+      "options": [
+        "A):   from",
+        "B):   by",
+        "C):   with",
+        "D):   into"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Part with’ means to give something up.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-8",
+      "question": "<div style='text-align: justify;'>Choose the correct preposition: A dog fell ______ a ditch.</div>",
+      "options": [
+        "A):   at",
+        "B):   for",
+        "C):   behind",
+        "D):   into"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Into’ shows movement to the inside.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-9",
+      "question": "<div style='text-align: justify;'>Who wrote the lesson ‘Polo – The King of Games’?</div>",
+      "options": [
+        "A):   Inam-Ur-Rehman",
+        "B):   John Holt",
+        "C):   Shafqat Habib",
+        "D):   Charles Lamb"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The lesson is written by Shafqat Habib.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-10",
+      "question": "<div style='text-align: justify;'>In ‘Polo – The King of Games’, the players strike the ball with a —</div>",
+      "options": [
+        "A):   bat",
+        "B):   racket",
+        "C):   paddle",
+        "D):   mallet"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A mallet is a hammer-like stick used to hit the ball.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-11",
+      "question": "<div style='text-align: justify;'>In ‘Polo – The King of Games’, polo is played —</div>",
+      "options": [
+        "A):   on foot",
+        "B):   on horseback",
+        "C):   on camels",
+        "D):   in boats"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Polo is played on horseback.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-12",
+      "question": "<div style='text-align: justify;'>According to ‘Polo – The King of Games’, which Sultan died while playing polo at Lahore?</div>",
+      "options": [
+        "A):   Qutub-ud-din Aibak",
+        "B):   Alauddin Khilji",
+        "C):   Iltutmish",
+        "D):   Balban"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Qutub-ud-din Aibak died in an accident while playing polo at Lahore.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-13",
+      "question": "<div style='text-align: justify;'>According to ‘Polo – The King of Games’, in the 18th century polo survived only in places like —</div>",
+      "options": [
+        "A):   Delhi, Agra and Lahore",
+        "B):   Goa, Kerala and Madras",
+        "C):   Bombay, Surat and Pune",
+        "D):   Gilgit, Ladakh and Manipur"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Polo survived only in far-off areas like Gilgit, Ladakh and Manipur.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘Polo – The King of Games’, who was Gyal Khatun?</div>",
+      "options": [
+        "A):   A princess of Baltistan",
+        "B):   A queen of Delhi",
+        "C):   A polo player of Manipur",
+        "D):   A poet of Leh"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Gyal Khatun was a princess of Baltistan who married Jamyang Namgyal.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘Polo – The King of Games’, who made the first royal polo ground in Ladakh?</div>",
+      "options": [
+        "A):   King Jamyang Namgyal",
+        "B):   Genghis Khan",
+        "C):   King Sengge Namgyal",
+        "D):   Darius"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Sengge Namgyal made it in the Murtse Garden below Leh.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-16",
+      "question": "<div style='text-align: justify;'>In ‘Polo – The King of Games’, a village polo ground in Ladakh is called a —</div>",
+      "options": [
+        "A):   dangal",
+        "B):   shagaran",
+        "C):   akhara",
+        "D):   mela"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A polo ground in a Ladakhi village is called a shagaran.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-17",
+      "question": "<div style='text-align: justify;'>In ‘Polo – The King of Games’, on which date is a polo match held at Chushot for Nauroze?</div>",
+      "options": [
+        "A):   21 March",
+        "B):   15 August",
+        "C):   26 January",
+        "D):   1 May"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A match is held at Chushot on 21 March to celebrate Nauroze.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘Polo – The King of Games’, which music is played during a polo match in Ladakh?</div>",
+      "options": [
+        "A):   Sitar and tabla",
+        "B):   Santoor and rabab",
+        "C):   Surna and daman",
+        "D):   Harmonium and dholak"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The music of surna and daman is played at every goal.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘Polo – The King of Games’, what do the teams in Ladakh do after every goal?</div>",
+      "options": [
+        "A):   They take a long rest",
+        "B):   They change ends",
+        "C):   They change their horses",
+        "D):   They leave the ground"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>In Ladakh the teams change ends after every goal.</div>"
+    },
+    {
+      "id": "c8-eng-p5-mcq-20",
+      "question": "<div style='text-align: justify;'>In ‘Polo – The King of Games’, the word ‘gallop’ means —</div>",
+      "options": [
+        "A):   to walk very slowly",
+        "B):   to feed a horse",
+        "C):   to fall from a horse",
+        "D):   to ride at full speed"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>To gallop is to ride at full speed.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

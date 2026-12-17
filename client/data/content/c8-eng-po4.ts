@@ -17,7 +17,248 @@ export const c8EngPo4: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-po4-mcq-1",
+      "question": "<div style='text-align: justify;'>Who is the writer of the poem ‘Prayer for Strength’?</div>",
+      "options": [
+        "A):   Rabindranath Tagore",
+        "B):   Sarojini Naidu",
+        "C):   William Wordsworth",
+        "D):   P. B. Shelley"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The poem is by Rabindranath Tagore.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-2",
+      "question": "<div style='text-align: justify;'>In ‘Prayer for Strength’, why does the poet want God to strike at his heart?</div>",
+      "options": [
+        "A):   To make him rich",
+        "B):   To remove its poverty",
+        "C):   To make him sleep",
+        "D):   To punish the poor"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He wants to be free from selfishness and lack of love.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-3",
+      "question": "<div style='text-align: justify;'>According to ‘Prayer for Strength’, love becomes meaningful in —</div>",
+      "options": [
+        "A):   gathering wealth",
+        "B):   winning battles",
+        "C):   service of others",
+        "D):   long sleep"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The poet wants to make his love fruitful in service.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-4",
+      "question": "<div style='text-align: justify;'>According to ‘Prayer for Strength’, what should be our attitude towards the poor?</div>",
+      "options": [
+        "A):   We should fear them",
+        "B):   We should laugh at them",
+        "C):   We should send them away",
+        "D):   We should never disown them"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The poet prays never to disown the poor.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-5",
+      "question": "<div style='text-align: justify;'>What does ‘bend my knees’ signify in ‘Prayer for Strength’?</div>",
+      "options": [
+        "A):   Bowing down",
+        "B):   Running fast",
+        "C):   Sitting to rest",
+        "D):   Jumping with joy"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>It signifies bowing down or giving in.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-6",
+      "question": "<div style='text-align: justify;'>When was the Nobel Prize given to Rabindranath Tagore?</div>",
+      "options": [
+        "A):   1941",
+        "B):   1913",
+        "C):   1861",
+        "D):   1950"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He was given the Nobel Prize in Literature in 1913.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-7",
+      "question": "<div style='text-align: justify;'>Which of these is a work of Rabindranath Tagore?</div>",
+      "options": [
+        "A):   The Brook",
+        "B):   Julius Caesar",
+        "C):   Gitanjali",
+        "D):   The Bangle Sellers"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Gitanjali is a famous work of Tagore.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-8",
+      "question": "<div style='text-align: justify;'>Which expression is repeated in ‘Prayer for Strength’?</div>",
+      "options": [
+        "A):   My joys and sorrows",
+        "B):   Daily trifles",
+        "C):   Before insolent might",
+        "D):   Give me the strength"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Give me the strength’ is repeated five times.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-9",
+      "question": "<div style='text-align: justify;'>Where was Rabindranath Tagore, the poet of ‘Prayer for Strength’, born?</div>",
+      "options": [
+        "A):   Delhi",
+        "B):   Mumbai",
+        "C):   Kolkata",
+        "D):   Chennai"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Tagore was born in Kolkata on 7 May 1861.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-10",
+      "question": "<div style='text-align: justify;'>In ‘Prayer for Strength’, the poet wants the strength to bear his joys and sorrows —</div>",
+      "options": [
+        "A):   lightly",
+        "B):   angrily",
+        "C):   alone",
+        "D):   with tears"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He wants to take both happiness and sadness calmly.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-11",
+      "question": "<div style='text-align: justify;'>In ‘Prayer for Strength’, the poet never wants to bend his knees before —</div>",
+      "options": [
+        "A):   the poor",
+        "B):   his mother",
+        "C):   God",
+        "D):   insolent might"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He never wants to bow before proud and rude people with power.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-12",
+      "question": "<div style='text-align: justify;'>In ‘Prayer for Strength’, the poet wants to raise his mind high above —</div>",
+      "options": [
+        "A):   the clouds",
+        "B):   daily trifles",
+        "C):   the mountains",
+        "D):   his friends"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He wants to rise above the small matters of daily life.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-13",
+      "question": "<div style='text-align: justify;'>In ‘Prayer for Strength’, the word ‘penury’ means —</div>",
+      "options": [
+        "A):   great wealth",
+        "B):   extreme poverty",
+        "C):   deep sleep",
+        "D):   heavy rain"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Penury means extreme poverty.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘Prayer for Strength’, the word ‘trifles’ means —</div>",
+      "options": [
+        "A):   big problems",
+        "B):   heavy loads",
+        "C):   small, unimportant things",
+        "D):   old stories"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Trifles are small, unimportant things.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘Prayer for Strength’, the word ‘insolent’ means —</div>",
+      "options": [
+        "A):   rude and proud",
+        "B):   kind and gentle",
+        "C):   weak and poor",
+        "D):   wise and old"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Insolent means rude and proud.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-16",
+      "question": "<div style='text-align: justify;'>At the end of ‘Prayer for Strength’, the poet wants to surrender his strength to —</div>",
+      "options": [
+        "A):   the king",
+        "B):   his enemies",
+        "C):   the rich",
+        "D):   God’s will with love"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He wants to give himself up to God’s will with love.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-17",
+      "question": "<div style='text-align: justify;'>In what form is ‘Prayer for Strength’ written?</div>",
+      "options": [
+        "A):   A ballad in abab rhyme",
+        "B):   A sonnet of fourteen lines",
+        "C):   Free verse with no rhyme scheme",
+        "D):   A play in three acts"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It is a prayer in free verse and has no rhyme scheme.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-18",
+      "question": "<div style='text-align: justify;'>Which word is made with the prefix ‘dis-’, like ‘disown’ in ‘Prayer for Strength’?</div>",
+      "options": [
+        "A):   unhappy",
+        "B):   rewrite",
+        "C):   impolite",
+        "D):   disobey"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Dis- added to ‘obey’ makes ‘disobey’.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-19",
+      "question": "<div style='text-align: justify;'>Rabindranath Tagore, the poet of ‘Prayer for Strength’, wrote our national anthem —</div>",
+      "options": [
+        "A):   Jana Gana Mana",
+        "B):   Vande Mataram",
+        "C):   Saare Jahan Se Achha",
+        "D):   Ae Mere Watan"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Tagore wrote Jana Gana Mana, our national anthem.</div>"
+    },
+    {
+      "id": "c8-eng-po4-mcq-20",
+      "question": "<div style='text-align: justify;'>People lovingly call Rabindranath Tagore, the poet of ‘Prayer for Strength’ —</div>",
+      "options": [
+        "A):   Bapu",
+        "B):   Gurudev",
+        "C):   Chacha",
+        "D):   Netaji"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>People lovingly call him Gurudev.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

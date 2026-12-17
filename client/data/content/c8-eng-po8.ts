@@ -17,7 +17,248 @@ export const c8EngPo8: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-po8-mcq-1",
+      "question": "<div style='text-align: justify;'>Who wrote the poem ‘Meeting Poets’?</div>",
+      "options": [
+        "A):   Eunice de Souza",
+        "B):   Sarojini Naidu",
+        "C):   Abdul Ahad Azad",
+        "D):   Mary Dobson"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Eunice de Souza wrote ‘Meeting Poets’.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-2",
+      "question": "<div style='text-align: justify;'>According to ‘Meeting Poets’, what is the best way to know poets?</div>",
+      "options": [
+        "A):   To visit their homes",
+        "B):   To read their poems",
+        "C):   To see their dress",
+        "D):   To hear their speeches"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>It is best to meet poets in their poems.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-3",
+      "question": "<div style='text-align: justify;'>With what does the poet compare the poets in ‘Meeting Poets’?</div>",
+      "options": [
+        "A):   Bright distant stars",
+        "B):   Red roses",
+        "C):   Cool speckled shells",
+        "D):   Tall green trees"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>They are like cool speckled shells.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-4",
+      "question": "<div style='text-align: justify;'>‘Wasp in the voice’ in ‘Meeting Poets’ means —</div>",
+      "options": [
+        "A):   a sweet way of singing",
+        "B):   a loud and happy laugh",
+        "C):   a soft whisper",
+        "D):   a bitter way of speaking"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A wasp stings; so the phrase means a bitter way of speaking.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-5",
+      "question": "<div style='text-align: justify;'>What does the word ‘disconcerted’ mean?</div>",
+      "options": [
+        "A):   Confused and uneasy",
+        "B):   Very happy and proud",
+        "C):   Fast asleep",
+        "D):   Full of pride"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘Disconcerted’ means confused and uneasy.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-6",
+      "question": "<div style='text-align: justify;'>What does the poet notice about the dress of poets in ‘Meeting Poets’?</div>",
+      "options": [
+        "A):   The length of their coats",
+        "B):   The colour of their socks",
+        "C):   Their long coats",
+        "D):   The shine of their shoes"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She notices the colour of their socks.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-7",
+      "question": "<div style='text-align: justify;'>What is the main idea of ‘Meeting Poets’?</div>",
+      "options": [
+        "A):   Poets should always wear fine clothes",
+        "B):   Poets should live in houses near the sea",
+        "C):   Poets should be known by their poems",
+        "D):   Poets should never meet people"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Their real beauty lies in their poetry.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-8",
+      "question": "<div style='text-align: justify;'>The denotative meaning of ‘distant’ is —</div>",
+      "options": [
+        "A):   very cold",
+        "B):   full of spots",
+        "C):   very bright",
+        "D):   far away"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The dictionary meaning of ‘distant’ is far away.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-9",
+      "question": "<div style='text-align: justify;'>In ‘Meeting Poets’, the poet suspects that some poets wear a —</div>",
+      "options": [
+        "A):   hat",
+        "B):   mask",
+        "C):   wig",
+        "D):   crown"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>She suspects that some poets wear a wig.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-10",
+      "question": "<div style='text-align: justify;'>In ‘Meeting Poets’, what does one hear in the cool speckled shells?</div>",
+      "options": [
+        "A):   A sad but distant sea",
+        "B):   Happy birds singing",
+        "C):   Loud temple bells",
+        "D):   Soft falling rain"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Held to the ear, such a shell seems to give the sound of a sad, distant sea.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-11",
+      "question": "<div style='text-align: justify;'>Eunice de Souza, the poet of ‘Meeting Poets’, was born in —</div>",
+      "options": [
+        "A):   Mumbai",
+        "B):   Pune",
+        "C):   Delhi",
+        "D):   Chennai"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Eunice de Souza was born in Pune.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-12",
+      "question": "<div style='text-align: justify;'>Eunice de Souza, the poet of ‘Meeting Poets’, taught English at —</div>",
+      "options": [
+        "A):   Delhi University",
+        "B):   a school in Pune",
+        "C):   Kashmir University",
+        "D):   St. Xavier’s College, Mumbai"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>She taught English at St. Xavier’s College, Mumbai.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-13",
+      "question": "<div style='text-align: justify;'>How many stanzas does the poem ‘Meeting Poets’ have?</div>",
+      "options": [
+        "A):   Two",
+        "B):   Four",
+        "C):   Six",
+        "D):   Thirteen"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘Meeting Poets’ has two stanzas, nine lines in all.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-14",
+      "question": "<div style='text-align: justify;'>The poem ‘Meeting Poets’ is written in —</div>",
+      "options": [
+        "A):   rhyming couplets",
+        "B):   the abab rhyme scheme",
+        "C):   free verse",
+        "D):   fourteen-line sonnet form"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It is in free verse and has no rhyme scheme.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-15",
+      "question": "<div style='text-align: justify;'>The word ‘speckled’ in ‘Meeting Poets’ means —</div>",
+      "options": [
+        "A):   very large",
+        "B):   broken",
+        "C):   shining",
+        "D):   marked with small spots"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Speckled’ means marked with small spots.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-16",
+      "question": "<div style='text-align: justify;'>The word ‘dankness’ in ‘Meeting Poets’ means —</div>",
+      "options": [
+        "A):   bright light",
+        "B):   unpleasant dampness and cold",
+        "C):   a sweet smell",
+        "D):   a loud noise"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Dankness’ means unpleasant dampness and cold.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-17",
+      "question": "<div style='text-align: justify;'>In ‘Meeting Poets’, why is the poet confused when she meets poets?</div>",
+      "options": [
+        "A):   They do not speak to her",
+        "B):   They ask her for money",
+        "C):   They read her poems aloud",
+        "D):   They look and behave unlike their poems"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Their looks and manners do not match the beauty of their poems.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘Meeting Poets’, the ‘distant sea’ stands for the poets’ —</div>",
+      "options": [
+        "A):   long journeys",
+        "B):   deep thoughts and sad feelings",
+        "C):   homes near the sea",
+        "D):   love of fishing"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The distant sea stands for the deep thoughts and sad feelings of poets.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-19",
+      "question": "<div style='text-align: justify;'>The word ‘suspicion’ in the poem ‘Meeting Poets’ means —</div>",
+      "options": [
+        "A):   doubt",
+        "B):   joy",
+        "C):   anger",
+        "D):   hope"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘Suspicion’ means doubt.</div>"
+    },
+    {
+      "id": "c8-eng-po8-mcq-20",
+      "question": "<div style='text-align: justify;'>Which is a book of poems by Eunice de Souza, the poet of ‘Meeting Poets’?</div>",
+      "options": [
+        "A):   Lyrical Ballads",
+        "B):   The Prelude",
+        "C):   Fix",
+        "D):   The Merchant of Venice"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Fix’ is one of Eunice de Souza’s books of poems.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

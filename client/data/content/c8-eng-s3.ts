@@ -14,7 +14,248 @@ export const c8EngS3: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-s3-mcq-1",
+      "question": "<div style='text-align: justify;'>What did the narrator observe when he looked out in ‘Colours of Rainbow’?</div>",
+      "options": [
+        "A):   Drops of water falling on the chilli plants",
+        "B):   Fresh snow shining on the distant mountains",
+        "C):   A large crowd of people in the street",
+        "D):   A bird in a cage"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The rain had stopped and drops were falling on the chilli plants.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-2",
+      "question": "<div style='text-align: justify;'>Why could the narrator of ‘Colours of Rainbow’ not attend to his daughter?</div>",
+      "options": [
+        "A):   He was busy writing a letter",
+        "B):   He was lost in his own thoughts",
+        "C):   He was writing a letter",
+        "D):   He was ill and in great pain"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He was lost in thought, watching the beauty after rain.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-3",
+      "question": "<div style='text-align: justify;'>In ‘Colours of Rainbow’, why did the narrator have a tiff with his wife?</div>",
+      "options": [
+        "A):   He had sold her ring without telling her",
+        "B):   He sold her ring",
+        "C):   He did not answer when she called",
+        "D):   He had forgotten her birthday"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He was lost in thought and did not answer her.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-4",
+      "question": "<div style='text-align: justify;'>What did the narrator of ‘Colours of Rainbow’ find when he returned late at night?</div>",
+      "options": [
+        "A):   The house was locked from inside",
+        "B):   Some guests had come",
+        "C):   The lamp was broken",
+        "D):   The children were asleep"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The children were asleep and his wife was waiting.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-5",
+      "question": "<div style='text-align: justify;'>Why did the narrator of ‘Colours of Rainbow’ not have an appetite?</div>",
+      "options": [
+        "A):   He had already eaten outside",
+        "B):   He was ill with a high fever",
+        "C):   The food was cold",
+        "D):   He was too angry to eat"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He had already eaten outside.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-6",
+      "question": "<div style='text-align: justify;'>In ‘Colours of Rainbow’, who was waiting for the narrator at night?</div>",
+      "options": [
+        "A):   His friend",
+        "B):   His wife",
+        "C):   His brother",
+        "D):   His teacher"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>His wife was waiting for him.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-7",
+      "question": "<div style='text-align: justify;'>Who was Munni in ‘Colours of Rainbow’?</div>",
+      "options": [
+        "A):   The narrator’s youngest sister",
+        "B):   A neighbour’s child",
+        "C):   The narrator’s daughter",
+        "D):   A teacher"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Munni was the narrator’s daughter.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-8",
+      "question": "<div style='text-align: justify;'>In ‘Colours of Rainbow’, what had the narrator’s wife eaten since the morning?</div>",
+      "options": [
+        "A):   Only fruit",
+        "B):   Bread and tea",
+        "C):   Rice",
+        "D):   Nothing"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>She had not eaten anything since the morning.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-9",
+      "question": "<div style='text-align: justify;'>In which language was ‘Colours of Rainbow’ first written?</div>",
+      "options": [
+        "A):   Hindi",
+        "B):   Kashmiri",
+        "C):   Urdu",
+        "D):   Dogri"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Chanchal Sharma wrote the story in Dogri.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-10",
+      "question": "<div style='text-align: justify;'>Who translated ‘Colours of Rainbow’ into English?</div>",
+      "options": [
+        "A):   Chanchal Sharma",
+        "B):   Shivnath",
+        "C):   Ruskin Bond",
+        "D):   Premchand"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Shivnath translated the Dogri story into English.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-11",
+      "question": "<div style='text-align: justify;'>In ‘Colours of Rainbow’, what did Munni call the rainbow?</div>",
+      "options": [
+        "A):   A bridge to the sky",
+        "B):   A painted road",
+        "C):   The swing of Gudda and Guddi",
+        "D):   A ribbon of colours"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Munni called the rainbow the swing of Gudda and Guddi.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-12",
+      "question": "<div style='text-align: justify;'>In ‘Colours of Rainbow’, who had told the narrator about the rainbow swing in his childhood?</div>",
+      "options": [
+        "A):   His grandmother",
+        "B):   His mother",
+        "C):   His teacher",
+        "D):   His father"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>His grandmother told him it was the swing of Gudda and Guddi.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-13",
+      "question": "<div style='text-align: justify;'>In ‘Colours of Rainbow’, where was the narrator sitting at the start?</div>",
+      "options": [
+        "A):   In the garden",
+        "B):   On the roof",
+        "C):   On a cot by the window",
+        "D):   In his office"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He sat on a cot by the window after the rain.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘Colours of Rainbow’, how many children did the narrator have?</div>",
+      "options": [
+        "A):   Four",
+        "B):   Two",
+        "C):   Three",
+        "D):   Five"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He was married and had four children.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘Colours of Rainbow’, where did the narrator spend the afternoon after the quarrel?</div>",
+      "options": [
+        "A):   At his office",
+        "B):   At his mother’s house",
+        "C):   In a park",
+        "D):   At a cinema hall"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He spent the afternoon with friends at a cinema hall.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-16",
+      "question": "<div style='text-align: justify;'>In ‘Colours of Rainbow’, why did the narrator come back home at night?</div>",
+      "options": [
+        "A):   His friends sent him back",
+        "B):   He felt homesick and his anger had gone",
+        "C):   His wife sent for him",
+        "D):   It began to rain heavily"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He felt homesick, and his anger had gone.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-17",
+      "question": "<div style='text-align: justify;'>In ‘Colours of Rainbow’, what did the narrator put into his wife’s mouth?</div>",
+      "options": [
+        "A):   A morsel of food",
+        "B):   A spoon of medicine",
+        "C):   A glass of milk",
+        "D):   A cup of tea"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He put a morsel of food into her mouth, and they both laughed.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘Colours of Rainbow’, what did Bittoo say about the rainbow next morning?</div>",
+      "options": [
+        "A):   It had gone away",
+        "B):   It was very small",
+        "C):   It looked grey",
+        "D):   Its colours were brighter"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Bittoo said that its colours were brighter that day.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘Colours of Rainbow’, the rainbow stands for —</div>",
+      "options": [
+        "A):   sorrow",
+        "B):   happiness",
+        "C):   anger",
+        "D):   money"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The rainbow in the story stands for happiness.</div>"
+    },
+    {
+      "id": "c8-eng-s3-mcq-20",
+      "question": "<div style='text-align: justify;'>In ‘Colours of Rainbow’, the word ‘tiff’ means —</div>",
+      "options": [
+        "A):   a long journey",
+        "B):   a small piece of food",
+        "C):   a small quarrel",
+        "D):   a deep thought"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Tiff’ means a small quarrel.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

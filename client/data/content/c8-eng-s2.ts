@@ -14,7 +14,248 @@ export const c8EngS2: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-s2-mcq-1",
+      "question": "<div style='text-align: justify;'>In the story ‘Achilles’, who was Achilles?</div>",
+      "options": [
+        "A):   A tortoise",
+        "B):   A dog",
+        "C):   A pigeon",
+        "D):   A boy"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Achilles was the narrator’s pet tortoise.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-2",
+      "question": "<div style='text-align: justify;'>In ‘Achilles’, how do we know that the Rose-Beetle Man cared for his pets?</div>",
+      "options": [
+        "A):   He took them to a doctor every week and fed them with milk",
+        "B):   He oiled the tortoises’ shells and tied bows on their legs",
+        "C):   He built a little wooden house for each one of them",
+        "D):   He taught them to speak"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He had polished their shells and tied little red bows.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-3",
+      "question": "<div style='text-align: justify;'>Why did the narrator select that particular tortoise in ‘Achilles’?</div>",
+      "options": [
+        "A):   It was the biggest and the oldest",
+        "B):   It was the cheapest of them all",
+        "C):   It was the most active and alert",
+        "D):   It was asleep"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It was bright-eyed, alert and active.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-4",
+      "question": "<div style='text-align: justify;'>Why were Roger and Achilles rivals?</div>",
+      "options": [
+        "A):   Both wanted the same bed",
+        "B):   Both liked to swim",
+        "C):   Both could run fast",
+        "D):   Both loved grapes"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>They were rivals over grapes.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-5",
+      "question": "<div style='text-align: justify;'>Why did Achilles find Roger irritating?</div>",
+      "options": [
+        "A):   Roger licked the juice off him",
+        "B):   Roger barked at him all night",
+        "C):   Roger hid him under the bed",
+        "D):   Roger slept on him"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Roger licked the grape juice off his chin.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-6",
+      "question": "<div style='text-align: justify;'>What did Roger do at the funeral of Achilles?</div>",
+      "options": [
+        "A):   He ran away",
+        "B):   He wagged his tail",
+        "C):   He dug the ground",
+        "D):   He slept"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Roger wagged his tail all through the funeral.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-7",
+      "question": "<div style='text-align: justify;'>How had Achilles escaped in the story ‘Achilles’?</div>",
+      "options": [
+        "A):   Through a window of the villa",
+        "B):   Over the low garden wall",
+        "C):   Through the open garden gate",
+        "D):   Under the bed"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The garden gate had been left open.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-8",
+      "question": "<div style='text-align: justify;'>Where was Achilles finally found in the story ‘Achilles’?</div>",
+      "options": [
+        "A):   In a tree",
+        "B):   In a box",
+        "C):   In a shop",
+        "D):   In a well"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He had fallen into a well and died.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-9",
+      "question": "<div style='text-align: justify;'>Who wrote the story ‘Achilles’?</div>",
+      "options": [
+        "A):   Ruskin Bond",
+        "B):   Gerald Durrell",
+        "C):   R. K. Narayan",
+        "D):   Charles Dickens"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Achilles’ was written by Gerald Durrell.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-10",
+      "question": "<div style='text-align: justify;'>In ‘Achilles’, the Rose-Beetle Man was playing a tune on —</div>",
+      "options": [
+        "A):   a harmonium",
+        "B):   a small drum",
+        "C):   a violin",
+        "D):   a shepherd’s pipe"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He was playing a tune on a shepherd’s pipe.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-11",
+      "question": "<div style='text-align: justify;'>In ‘Achilles’, what flew round the Rose-Beetle Man’s hat?</div>",
+      "options": [
+        "A):   Rose-beetles tied to threads",
+        "B):   Small green parrots",
+        "C):   Bright butterflies",
+        "D):   Honey bees"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Rose-beetles tied to cotton threads flew round his hat.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-12",
+      "question": "<div style='text-align: justify;'>In ‘Achilles’, how did the Rose-Beetle Man talk to the narrator?</div>",
+      "options": [
+        "A):   In a loud voice",
+        "B):   By singing songs",
+        "C):   By using signs",
+        "D):   By writing notes"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He could not speak, so he used signs.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-13",
+      "question": "<div style='text-align: justify;'>In ‘Achilles’, what did Achilles like best of all?</div>",
+      "options": [
+        "A):   Wild strawberries",
+        "B):   Green lettuce",
+        "C):   Red tomatoes",
+        "D):   Fresh carrots"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Achilles liked wild strawberries best of all.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘Achilles’, what did Achilles do when Roger licked him?</div>",
+      "options": [
+        "A):   He bit Roger’s nose",
+        "B):   He ran into the house",
+        "C):   He went into his shell",
+        "D):   He climbed a tree"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He went into his shell till Roger was taken away.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘Achilles’, what did Achilles do with a big strawberry?</div>",
+      "options": [
+        "A):   He gave it to Roger",
+        "B):   He ate it slowly in a quiet place",
+        "C):   He swallowed it at once",
+        "D):   He buried it in the garden"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He carried it among the flower-beds and ate it slowly.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-16",
+      "question": "<div style='text-align: justify;'>In ‘Achilles’, why did the family shout ‘strawberries’ while searching?</div>",
+      "options": [
+        "A):   They were selling strawberries",
+        "B):   Roger loved strawberries",
+        "C):   They were picking strawberries",
+        "D):   They hoped Achilles would come out"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Strawberries were his favourite, so they hoped he would come out.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-17",
+      "question": "<div style='text-align: justify;'>In ‘Achilles’, where was Achilles buried?</div>",
+      "options": [
+        "A):   Near the well",
+        "B):   In the olive grove",
+        "C):   Under a strawberry plant",
+        "D):   Under a grape vine"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He was buried in the garden under a small strawberry plant.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘Achilles’, who tried artificial respiration on the dead tortoise?</div>",
+      "options": [
+        "A):   Leslie",
+        "B):   Margo",
+        "C):   The narrator",
+        "D):   The Rose-Beetle Man"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Leslie tried artificial respiration on Achilles.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘Achilles’, who were Leslie and Margo?</div>",
+      "options": [
+        "A):   The narrator’s parents",
+        "B):   The narrator’s friends",
+        "C):   Two servants of the family",
+        "D):   The narrator’s brother and sister"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Leslie and Margo were the narrator’s brother and sister.</div>"
+    },
+    {
+      "id": "c8-eng-s2-mcq-20",
+      "question": "<div style='text-align: justify;'>In ‘Achilles’, the word ‘sprightly’ means —</div>",
+      "options": [
+        "A):   sad",
+        "B):   lively",
+        "C):   slow",
+        "D):   strange"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘Sprightly’ means lively.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

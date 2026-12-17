@@ -17,7 +17,248 @@ export const c8EngP1: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-p1-mcq-1",
+      "question": "<div style='text-align: justify;'>Who was Nora in the lesson ‘How Teachers Learn’?</div>",
+      "options": [
+        "A):   A five-year-old girl",
+        "B):   A school teacher",
+        "C):   The teacher’s sister",
+        "D):   A doctor"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Nora was a five-year-old girl.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-2",
+      "question": "<div style='text-align: justify;'>In ‘How Teachers Learn’, how did the teacher observe Nora?</div>",
+      "options": [
+        "A):   He stopped her and corrected every word at once",
+        "B):   He sat silent and still and watched her carefully",
+        "C):   He took the book and read it aloud to her himself",
+        "D):   He asked her many questions"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The teacher sat silent and still and watched her carefully.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-3",
+      "question": "<div style='text-align: justify;'>Why was the teacher puzzled in ‘How Teachers Learn’?</div>",
+      "options": [
+        "A):   Nora refused to read the book that she had brought",
+        "B):   Nora finished the whole book faster than the teacher",
+        "C):   Nora misread a word that she had read correctly earlier",
+        "D):   Nora forgot to bring her book"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He could not see how she knew a word on one page and not on the next.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-4",
+      "question": "<div style='text-align: justify;'>Was Nora a careless child in ‘How Teachers Learn’?</div>",
+      "options": [
+        "A):   Yes, she played while reading",
+        "B):   Yes, she never looked at the page",
+        "C):   No, but she was very lazy",
+        "D):   No, she read with full concentration"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Nora was intelligent and read with full concentration.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-5",
+      "question": "<div style='text-align: justify;'>Why are children of unlettered homes at a disadvantage, according to ‘How Teachers Learn’?</div>",
+      "options": [
+        "A):   They are not familiar with the shapes of letters",
+        "B):   They do not like their teachers and classmates at all",
+        "C):   They live too far away from the nearest school",
+        "D):   They have too many books"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>They are not used to the shapes of letters and have no guide at home.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-6",
+      "question": "<div style='text-align: justify;'>The expression ‘to figure out’ in ‘How Teachers Learn’ means —</div>",
+      "options": [
+        "A):   to add numbers",
+        "B):   to reason out",
+        "C):   to draw a picture",
+        "D):   to guess"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>To figure out means to understand something by thinking.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-7",
+      "question": "<div style='text-align: justify;'>Fill in the blank: He solved the problem. The ______ was correct.</div>",
+      "options": [
+        "A):   solving",
+        "B):   solve",
+        "C):   solution",
+        "D):   solvent"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The noun from ‘solve’ is ‘solution’.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-8",
+      "question": "<div style='text-align: justify;'>Fill in the blank: They worked ______ to pass the exam. (hard)</div>",
+      "options": [
+        "A):   hardly",
+        "B):   hardy",
+        "C):   harden",
+        "D):   hard"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>‘Hard’ stays the same as an adverb; ‘hardly’ means almost not.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-9",
+      "question": "<div style='text-align: justify;'>Who wrote the lesson ‘How Teachers Learn’?</div>",
+      "options": [
+        "A):   Ruskin Bond",
+        "B):   John Holt",
+        "C):   R. K. Narayan",
+        "D):   Charles Lamb"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>‘How Teachers Learn’ was written by John Holt.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-10",
+      "question": "<div style='text-align: justify;'>In ‘How Teachers Learn’, what was the name of the book that Nora brought?</div>",
+      "options": [
+        "A):   The Jungle Book",
+        "B):   Treasure Island",
+        "C):   Alice in Wonderland",
+        "D):   Hop on Pop"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Nora came to the teacher with a book called Hop on Pop.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-11",
+      "question": "<div style='text-align: justify;'>Where did the teacher meet Nora in ‘How Teachers Learn’?</div>",
+      "options": [
+        "A):   In a family he visited over the weekend",
+        "B):   In his classroom on the first day of term",
+        "C):   In a city library during the holidays",
+        "D):   At a fair held in the village square"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He met Nora when he visited her family over the weekend.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-12",
+      "question": "<div style='text-align: justify;'>In ‘How Teachers Learn’, when did the teacher help Nora while she read?</div>",
+      "options": [
+        "A):   At every single word she read",
+        "B):   Only at the end of each page",
+        "C):   Only when she was badly stuck",
+        "D):   Only when her mother asked him"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He helped her only when she was badly stuck.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-13",
+      "question": "<div style='text-align: justify;'>In ‘How Teachers Learn’, the teacher once tried to read a sheet printed in —</div>",
+      "options": [
+        "A):   his own mother tongue, English",
+        "B):   the Latin of an old church book",
+        "C):   an Indian language he did not know",
+        "D):   a secret code made by his friends"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>He tried a sheet printed in an Indian language he did not know.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘How Teachers Learn’, the page in the strange language at first looked like —</div>",
+      "options": [
+        "A):   a jumble of strange shapes",
+        "B):   a beautiful coloured painting",
+        "C):   a map of a big city",
+        "D):   a page full of numbers"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>At first the page was only a jumble of strange shapes.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘How Teachers Learn’, what did the teacher try to find on the sheet of strange text?</div>",
+      "options": [
+        "A):   The name of the writer",
+        "B):   The longest word on the page",
+        "C):   The number of the page",
+        "D):   The words that were repeated"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He tried to pick out the words that were repeated.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-16",
+      "question": "<div style='text-align: justify;'>According to ‘How Teachers Learn’, for a beginner, letters and words are —</div>",
+      "options": [
+        "A):   easy pictures",
+        "B):   strange shapes",
+        "C):   old friends",
+        "D):   funny sounds"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>For a beginner, letters are strange shapes that take time to know.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-17",
+      "question": "<div style='text-align: justify;'>According to ‘How Teachers Learn’, a good teacher should —</div>",
+      "options": [
+        "A):   be patient and give children plenty of time",
+        "B):   punish children for every small mistake",
+        "C):   read the whole book aloud to children",
+        "D):   teach only the cleverest children in class"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>A teacher should be patient and give children plenty of time.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘How Teachers Learn’, the word ‘unlettered’ means —</div>",
+      "options": [
+        "A):   having no letters in the post",
+        "B):   very rich and well known",
+        "C):   living far away from a town",
+        "D):   not able to read or write"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Unlettered means not able to read or write.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘How Teachers Learn’, the word ‘jumble’ means —</div>",
+      "options": [
+        "A):   a long journey",
+        "B):   a loud noise",
+        "C):   a confused mixture",
+        "D):   a small box"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A jumble is a confused mixture.</div>"
+    },
+    {
+      "id": "c8-eng-p1-mcq-20",
+      "question": "<div style='text-align: justify;'>According to ‘How Teachers Learn’, by observing the child, who also teaches the teacher?</div>",
+      "options": [
+        "A):   The headmaster",
+        "B):   The child",
+        "C):   The parents",
+        "D):   The textbook"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>When a teacher observes and waits, the child also teaches the teacher.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

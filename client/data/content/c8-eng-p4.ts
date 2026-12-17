@@ -17,7 +17,248 @@ export const c8EngP4: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-p4-mcq-1",
+      "question": "<div style='text-align: justify;'>In ‘For God’s Sake Hold Thy Tongue’, a backbiter is said to be like one who has —</div>",
+      "options": [
+        "A):   eaten the flesh of his dead brother",
+        "B):   lost his way in a dark and thick forest",
+        "C):   set fire to his own house",
+        "D):   burnt his own field"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Prophet (PBUH) compared a backbiter to such a man.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-2",
+      "question": "<div style='text-align: justify;'>According to the Granth Sahib in ‘For God’s Sake Hold Thy Tongue’, a backbiter —</div>",
+      "options": [
+        "A):   lives a long and peaceful life",
+        "B):   carries a heavy burden of sins",
+        "C):   is respected by everyone he meets",
+        "D):   gains great wealth"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>A backbiter carries a heavy burden of sins.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-3",
+      "question": "<div style='text-align: justify;'>In ‘For God’s Sake Hold Thy Tongue’, Lord Buddha tells us to live a life based on —</div>",
+      "options": [
+        "A):   great riches",
+        "B):   long journeys",
+        "C):   right speech",
+        "D):   loud prayers"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Right speech is a part of his Eightfold Path.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-4",
+      "question": "<div style='text-align: justify;'>Why did Rabbi Simeon’s servant bring tongues both the times?</div>",
+      "options": [
+        "A):   Tongues were the cheapest food",
+        "B):   He liked to eat tongues",
+        "C):   Nothing else was in the market",
+        "D):   A tongue can be both good and bad"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Nothing is better than a good tongue and nothing worse than an evil one.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-5",
+      "question": "<div style='text-align: justify;'>Why did Rabbi Simeon invite his disciples for a meal?</div>",
+      "options": [
+        "A):   To teach them the value of soft speech",
+        "B):   To collect money from them for the poor",
+        "C):   To celebrate the birthday of his servant",
+        "D):   To say farewell to them"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>They chose the soft tongues, and he told them to speak softly.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-6",
+      "question": "<div style='text-align: justify;'>The opposite of ‘patient’ is —</div>",
+      "options": [
+        "A):   unpatient",
+        "B):   impatient",
+        "C):   dispatient",
+        "D):   mispatient"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The prefix im- is used: impatient.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-7",
+      "question": "<div style='text-align: justify;'>The opposite of ‘loyal’ is —</div>",
+      "options": [
+        "A):   unloyal",
+        "B):   inloyal",
+        "C):   disloyal",
+        "D):   misloyal"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The prefix dis- is used: disloyal.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-8",
+      "question": "<div style='text-align: justify;'>Indirect speech of: He said to me, “Speak the truth always.”</div>",
+      "options": [
+        "A):   He said me that speak the truth always.",
+        "B):   He told that I spoke the truth always.",
+        "C):   He asked me if I speak the truth always.",
+        "D):   He advised me to speak the truth always."
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A piece of advice takes ‘advised … to’.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-9",
+      "question": "<div style='text-align: justify;'>In ‘For God’s Sake Hold Thy Tongue’, ‘hold thy tongue’ means —</div>",
+      "options": [
+        "A):   control your speech",
+        "B):   eat your food slowly",
+        "C):   speak very loudly",
+        "D):   sing a holy song"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>‘Hold thy tongue’ means control your speech.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-10",
+      "question": "<div style='text-align: justify;'>In ‘For God’s Sake Hold Thy Tongue’, backbiting means —</div>",
+      "options": [
+        "A):   praising people in front of others",
+        "B):   biting food with the back teeth",
+        "C):   speaking ill of people in their absence",
+        "D):   telling stories to small children"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Backbiting is speaking ill of people behind their backs.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-11",
+      "question": "<div style='text-align: justify;'>In ‘For God’s Sake Hold Thy Tongue’, the Quran warns of woe to every —</div>",
+      "options": [
+        "A):   farmer and trader",
+        "B):   scandal-monger and backbiter",
+        "C):   traveller and stranger",
+        "D):   poet and singer"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Quran strongly condemns the scandal-monger and the backbiter.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-12",
+      "question": "<div style='text-align: justify;'>According to the Bible in ‘For God’s Sake Hold Thy Tongue’, a perfect man is one who —</div>",
+      "options": [
+        "A):   never leaves his own home",
+        "B):   owns a great deal of land",
+        "C):   prays only in the morning",
+        "D):   does not go wrong in speech"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Bible says one who does not go wrong in speech is perfect.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-13",
+      "question": "<div style='text-align: justify;'>According to the Gita in ‘For God’s Sake Hold Thy Tongue’, freedom from backbiting is —</div>",
+      "options": [
+        "A):   a sign of weakness",
+        "B):   a godlike quality",
+        "C):   a waste of time",
+        "D):   a kind of illness"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The Gita counts freedom from backbiting among godlike qualities.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘For God’s Sake Hold Thy Tongue’, Hazrat Ibni Hameed (RA) was taught to seek refuge from the evil of —</div>",
+      "options": [
+        "A):   wild animals and snakes",
+        "B):   storms, floods and fire",
+        "C):   thieves and robbers",
+        "D):   the ears, eyes, heart and tongue"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He was taught to seek refuge from the evil of ears, eyes, heart and tongue.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘For God’s Sake Hold Thy Tongue’, what did the servant bring when Rabbi Simeon asked for something good?</div>",
+      "options": [
+        "A):   Fresh fruit",
+        "B):   Sweet bread",
+        "C):   A tongue",
+        "D):   Roasted fish"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The servant brought a tongue as the best thing to eat.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-16",
+      "question": "<div style='text-align: justify;'>At Rabbi Simeon’s meal in ‘For God’s Sake Hold Thy Tongue’, the disciples —</div>",
+      "options": [
+        "A):   ate the soft tongues and left the hard ones",
+        "B):   ate the hard tongues and left the soft ones",
+        "C):   ate only bread and left all the tongues",
+        "D):   refused to eat anything at the meal"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>They ate the soft tongues and left the hard ones.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-17",
+      "question": "<div style='text-align: justify;'>According to Quarles in ‘For God’s Sake Hold Thy Tongue’, an unspoken word is like —</div>",
+      "options": [
+        "A):   a bird in the open sky",
+        "B):   a lamp without any oil",
+        "C):   a river in full flood",
+        "D):   a sword in its cover"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Quarles says an unspoken word is like a sword in its cover.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘For God’s Sake Hold Thy Tongue’, the word ‘slander’ means —</div>",
+      "options": [
+        "A):   a false statement that harms someone’s name",
+        "B):   a kind word that cheers a sad person",
+        "C):   a loud song sung at a festival",
+        "D):   a short prayer said before a meal"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Slander is a false statement that harms someone’s name.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘For God’s Sake Hold Thy Tongue’, the word ‘refuge’ means —</div>",
+      "options": [
+        "A):   anger, rage",
+        "B):   shelter, protection",
+        "C):   greed, avarice",
+        "D):   noise, shouting"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Refuge means shelter or protection.</div>"
+    },
+    {
+      "id": "c8-eng-p4-mcq-20",
+      "question": "<div style='text-align: justify;'>Fill in the blank: ______ God bless us with wisdom and patience!</div>",
+      "options": [
+        "A):   Should",
+        "B):   Must",
+        "C):   May",
+        "D):   Can"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘May’ is used to express a wish or prayer.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

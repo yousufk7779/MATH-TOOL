@@ -14,7 +14,248 @@ export const c8EngPl1: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-pl1-mcq-1",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, the first witness was —</div>",
+      "options": [
+        "A):   Mad Hatter",
+        "B):   Alice",
+        "C):   White Rabbit",
+        "D):   King"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The Mad Hatter was the first witness.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-2",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, why were the jurymen putting down their names?</div>",
+      "options": [
+        "A):   The Queen had ordered it",
+        "B):   They might forget them",
+        "C):   They were learning to write",
+        "D):   They wanted a prize"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>They feared forgetting them before the end of the trial.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-3",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, who says, ‘Give your evidence or I’ll have you executed’?</div>",
+      "options": [
+        "A):   The Queen",
+        "B):   Alice",
+        "C):   The King",
+        "D):   The Gryphon"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The King says it to the Mad Hatter.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-4",
+      "question": "<div style='text-align: justify;'>‘I’ll have you executed’ in ‘A Strange Trial’ means —</div>",
+      "options": [
+        "A):   I’ll have you set free at once",
+        "B):   I’ll give you a prize",
+        "C):   I’ll ask you again",
+        "D):   I’ll have you put to death"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>To execute is to put to death.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-5",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, what evidence does the Knave give that he did not write the letter?</div>",
+      "options": [
+        "A):   It is not signed",
+        "B):   It is too long",
+        "C):   It is in another language",
+        "D):   It is torn"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>There is no name at the end of it.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-6",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, what does Alice do when the cards fall upon her?</div>",
+      "options": [
+        "A):   She laughs and plays a game with them",
+        "B):   She screams and tries to beat them off",
+        "C):   She hides under a chair and cries",
+        "D):   She calls the King"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She screams and tries to beat them off.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-7",
+      "question": "<div style='text-align: justify;'>‘A Strange Trial’ was —</div>",
+      "options": [
+        "A):   a real trial",
+        "B):   a story told by the King",
+        "C):   a dream of Alice",
+        "D):   a letter from the Knave"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Alice had been dreaming.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-8",
+      "question": "<div style='text-align: justify;'>What did Alice follow into a hole, as she remembers in ‘A Strange Trial’?</div>",
+      "options": [
+        "A):   A black cat",
+        "B):   A grey mouse",
+        "C):   A brown dog",
+        "D):   A white rabbit"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>She had followed a white rabbit into its hole.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-9",
+      "question": "<div style='text-align: justify;'>‘A Strange Trial’ is taken from —</div>",
+      "options": [
+        "A):   Gulliver’s Travels",
+        "B):   Treasure Island",
+        "C):   Alice in Wonderland",
+        "D):   The Jungle Book"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The play is taken from Alice in Wonderland by Lewis Carroll.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-10",
+      "question": "<div style='text-align: justify;'>Who wrote ‘Alice in Wonderland’, from which ‘A Strange Trial’ is taken?</div>",
+      "options": [
+        "A):   Lewis Carroll",
+        "B):   Charles Dickens",
+        "C):   Mark Twain",
+        "D):   Rudyard Kipling"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Lewis Carroll wrote Alice in Wonderland.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-11",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, the Hatter says he is a poor man. The King says he is a poor —</div>",
+      "options": [
+        "A):   king",
+        "B):   singer",
+        "C):   worker",
+        "D):   speaker"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Alice calls this the first wise thing the King has said that day.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-12",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, the Knave of Hearts is accused of —</div>",
+      "options": [
+        "A):   stealing the King’s crown",
+        "B):   stealing the Queen’s tarts",
+        "C):   breaking the jury box",
+        "D):   hurting the White Rabbit"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>He is accused of stealing the tarts made by the Queen.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-13",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, who reads out the charge against the Knave?</div>",
+      "options": [
+        "A):   The White Rabbit",
+        "B):   The Queen",
+        "C):   The Gryphon",
+        "D):   The Cook"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The White Rabbit reads out the charge.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, the Mad Hatter comes into court with a teacup and —</div>",
+      "options": [
+        "A):   a pen",
+        "B):   a cake",
+        "C):   an apple",
+        "D):   a piece of bread"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>He has a teacup in one hand and a piece of bread in the other.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, the Cook says that tarts are made of —</div>",
+      "options": [
+        "A):   sugar",
+        "B):   butter",
+        "C):   pepper",
+        "D):   honey"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The Cook says that tarts are made of pepper.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-16",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, what happens when Alice, grown very big, is called as a witness?</div>",
+      "options": [
+        "A):   She sits on the throne",
+        "B):   She upsets the jury box",
+        "C):   She runs out of the court",
+        "D):   She breaks the King’s crown"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She has grown so big that she upsets the jury box.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-17",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, what does the Queen order for Alice?</div>",
+      "options": [
+        "A):   A seat beside the King",
+        "B):   A cup of tea",
+        "C):   A plate of tarts",
+        "D):   That her head be cut off"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The Queen orders that Alice’s head be cut off.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, why is Alice not afraid of the Queen’s order?</div>",
+      "options": [
+        "A):   They are only a pack of cards",
+        "B):   The King is her friend",
+        "C):   She has a sword",
+        "D):   Her sister is in the court"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Alice says that they are only a pack of cards.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, where is Alice’s head when she wakes up?</div>",
+      "options": [
+        "A):   On a soft pillow",
+        "B):   In her sister’s lap",
+        "C):   On the jury box",
+        "D):   On the court floor"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>She wakes up with her head in her sister’s lap.</div>"
+    },
+    {
+      "id": "c8-eng-pl1-mcq-20",
+      "question": "<div style='text-align: justify;'>In ‘A Strange Trial’, the Gryphon is an imaginary animal, part lion and part —</div>",
+      "options": [
+        "A):   horse",
+        "B):   snake",
+        "C):   eagle",
+        "D):   fish"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>A Gryphon is part lion and part eagle.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

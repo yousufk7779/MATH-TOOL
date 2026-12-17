@@ -2,7 +2,6 @@
  * Chapter quizzes, built offline from the MCQs already inside every chapter:
  * English, Urdu, Mathematics, Science and Social Science (Class 7–10) and every Class 11 and 12 subject
  * (English, Mathematics, Physics, Chemistry, Biology = Botany + Zoology, Education, Political Science).
- * Class 8 English units have no MCQs of their own: their quiz MCQs are in data/c8EnglishQuiz.
  * Class 7 English and Class 7 Urdu quiz MCQs are in data/c7EnglishQuiz and data/c7UrduQuiz, one set per chapter
  * or poem; a subject's quiz mixes questions from all of its chapters.
  *
@@ -17,7 +16,6 @@ import { C10_ENGLISH } from "@/data/c10English";
 import { C7_ENGLISH } from "@/data/c7English";
 import { c7EnglishQuizMcqs } from "@/data/c7EnglishQuiz";
 import { C8_ENGLISH } from "@/data/c8English";
-import { c8EnglishQuizMcqs } from "@/data/c8EnglishQuiz";
 import { C7_URDU } from "@/data/c7Urdu";
 import { c7UrduQuizMcqs } from "@/data/c7UrduQuiz";
 import { C8_URDU } from "@/data/c8Urdu";
@@ -174,13 +172,13 @@ export function languageChapters(className: string, subject: string): { id: stri
   return CHAPTER_LISTS[className]?.[subject] || [];
 }
 
-/** One chapter's MCQs: from the quiz banks (Class 7 English and Urdu, Class 8 English) or the chapter itself */
+/** One chapter's MCQs: from the quiz banks (Class 7 English and Urdu) or the chapter itself */
 export async function getChapterMcqs(chapterId: string): Promise<ChapterMcq[]> {
   const quizOnly: ChapterMcq[] = chapterId.startsWith("c7-eng-")
     ? c7EnglishQuizMcqs(chapterId)
     : chapterId.startsWith("c7-urdu-")
       ? c7UrduQuizMcqs(chapterId)
-      : c8EnglishQuizMcqs(chapterId);
+      : [];
   if (quizOnly.length) return quizOnly;
   try {
     const content: any = await loadChapterContent(chapterId);

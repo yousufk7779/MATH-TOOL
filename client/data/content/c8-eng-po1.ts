@@ -15,7 +15,248 @@ export const c8EngPo1: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-po1-mcq-1",
+      "question": "<div style='text-align: justify;'>In ‘A Nation’s Strength’, the poet wonders in the first stanza what makes a nation’s —</div>",
+      "options": [
+        "A):   pillars high and foundations strong",
+        "B):   rivers deep and mountains beautiful",
+        "C):   fields green and cities crowded",
+        "D):   cities beautiful"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>He asks about its pillars, its foundations and its power to face enemies.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-2",
+      "question": "<div style='text-align: justify;'>In ‘A Nation’s Strength’, kingdoms of gold have their shafts laid on —</div>",
+      "options": [
+        "A):   abiding rock",
+        "B):   sinking sand",
+        "C):   green grass",
+        "D):   deep water"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>They stand on sinking sand and fall in battle.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-3",
+      "question": "<div style='text-align: justify;'>In ‘A Nation’s Strength’, what happens to a nation that depends on its army?</div>",
+      "options": [
+        "A):   It becomes very rich",
+        "B):   It lives for ever",
+        "C):   Its glory turns to decay",
+        "D):   It makes many friends"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Bloodshed turns its stones to rust and its glory to decay.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-4",
+      "question": "<div style='text-align: justify;'>In ‘A Nation’s Strength’, what does God do when a nation becomes proud?</div>",
+      "options": [
+        "A):   He makes it stronger than all others",
+        "B):   He gives it more gold and land",
+        "C):   He sends it an army",
+        "D):   He strikes down its lustre in ashes"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>God strikes down the bright crown of pride in ashes at His feet.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-5",
+      "question": "<div style='text-align: justify;'>According to ‘A Nation’s Strength’, what makes a people great and strong?</div>",
+      "options": [
+        "A):   Brave and honest men",
+        "B):   Mines of gold and silver",
+        "C):   Swords and big armies",
+        "D):   Pride in the past"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Only men who stand fast for truth and honour can do so.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-6",
+      "question": "<div style='text-align: justify;'>In ‘A Nation’s Strength’, the brave work while others —</div>",
+      "options": [
+        "A):   sing",
+        "B):   sleep",
+        "C):   fight",
+        "D):   pray"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Brave men work while others sleep.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-7",
+      "question": "<div style='text-align: justify;'>Who builds ‘a nation’s pillars deep’ in ‘A Nation’s Strength’?</div>",
+      "options": [
+        "A):   Rich kings",
+        "B):   Foreign soldiers",
+        "C):   Brave men",
+        "D):   Proud nations"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘They’ in these lines means the brave men.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-8",
+      "question": "<div style='text-align: justify;'>Which of these words from ‘A Nation’s Strength’ begins with the consonant ‘l’?</div>",
+      "options": [
+        "A):   sword",
+        "B):   pillars",
+        "C):   glory",
+        "D):   lustre"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Lustre, long, laid and lift begin with ‘l’.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-9",
+      "question": "<div style='text-align: justify;'>Who is the poet of ‘A Nation’s Strength’?</div>",
+      "options": [
+        "A):   Rabindranath Tagore",
+        "B):   William Wordsworth",
+        "C):   Sarojini Naidu",
+        "D):   Ralph Waldo Emerson"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The poem is by Ralph Waldo Emerson.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-10",
+      "question": "<div style='text-align: justify;'>Ralph Waldo Emerson, the poet of ‘A Nation’s Strength’, was —</div>",
+      "options": [
+        "A):   an English king",
+        "B):   an American poet and thinker",
+        "C):   an Indian freedom fighter",
+        "D):   a Greek soldier"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Emerson was a famous American poet, essayist and thinker.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-11",
+      "question": "<div style='text-align: justify;'>How many stanzas are there in ‘A Nation’s Strength’?</div>",
+      "options": [
+        "A):   Six",
+        "B):   Four",
+        "C):   Eight",
+        "D):   Ten"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The poem has six stanzas of four lines each.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-12",
+      "question": "<div style='text-align: justify;'>What is the rhyme scheme of ‘A Nation’s Strength’?</div>",
+      "options": [
+        "A):   aabb",
+        "B):   abba",
+        "C):   abab",
+        "D):   aaaa"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The rhyme scheme of the poem is abab.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-13",
+      "question": "<div style='text-align: justify;'>According to ‘A Nation’s Strength’, which three things cannot keep a nation strong?</div>",
+      "options": [
+        "A):   Gold, the sword and pride",
+        "B):   Truth, honour and courage",
+        "C):   Hard work, honesty and love",
+        "D):   Brave men, truth and faith"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Wealth, armies and pride cannot keep a nation strong for ever.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘A Nation’s Strength’, the dust of empires that passed away is red with —</div>",
+      "options": [
+        "A):   flowers",
+        "B):   the setting sun",
+        "C):   paint",
+        "D):   blood"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The dust of empires that are gone is red with blood.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘A Nation’s Strength’, pride is compared to —</div>",
+      "options": [
+        "A):   a sinking ship",
+        "B):   a bright crown",
+        "C):   a red rose",
+        "D):   a dark cloud"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Pride is like a bright crown that nations have liked.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-16",
+      "question": "<div style='text-align: justify;'>In ‘A Nation’s Strength’, men stand fast and suffer long for the sake of —</div>",
+      "options": [
+        "A):   gold and silver",
+        "B):   land and power",
+        "C):   truth and honour",
+        "D):   fame and pride"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>They stand firm and suffer long for truth and honour.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-17",
+      "question": "<div style='text-align: justify;'>In ‘A Nation’s Strength’, the word ‘fly’ in ‘while others fly’ means —</div>",
+      "options": [
+        "A):   to go up in the air",
+        "B):   to run away",
+        "C):   to sleep",
+        "D):   to sing"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Here ‘fly’ means to run away.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘A Nation’s Strength’, the word ‘foes’ means —</div>",
+      "options": [
+        "A):   enemies",
+        "B):   friends",
+        "C):   soldiers",
+        "D):   kings"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Foes are enemies.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘A Nation’s Strength’, the word ‘abiding’ means —</div>",
+      "options": [
+        "A):   sinking",
+        "B):   shining",
+        "C):   breaking",
+        "D):   lasting for ever"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Abiding means lasting for ever.</div>"
+    },
+    {
+      "id": "c8-eng-po1-mcq-20",
+      "question": "<div style='text-align: justify;'>In ‘A Nation’s Strength’, the word ‘defy’ means —</div>",
+      "options": [
+        "A):   to obey",
+        "B):   to praise",
+        "C):   to stand against boldly",
+        "D):   to run away"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Defy means to stand against boldly.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

@@ -12,7 +12,7 @@ export { classOfChapter, subjectOfChapter };
 
 const KEY = "@jiguu_mistakes_v1";
 const KEEP_PER_CLASS = 300;
-const RIGHT_TO_CLEAR = 2;
+export const RIGHT_TO_CLEAR = 2;
 export const MISTAKE_CLASSES = ["Class 7", "Class 8", "Class 9", "Class 10", "Class 11", "Class 12"];
 
 export interface Mistake {
@@ -31,6 +31,8 @@ export interface Mistake {
 export interface PracticeQuestion extends QuizQuestion {
   quizSubject: string;
   mistakeKey: string;
+  /** right answers in a row so far (shown as ticks while practising) */
+  right: number;
 }
 
 const keyOf = (q: QuizQuestion) =>
@@ -142,7 +144,7 @@ export async function practiceSet(
   );
   return shuffle(mine)
     .slice(0, count)
-    .map((m) => ({ ...m.q, quizSubject: m.subject, mistakeKey: m.key }));
+    .map((m) => ({ ...m.q, quizSubject: m.subject, mistakeKey: m.key, right: m.right || 0 }));
 }
 
 /** After practice: right answers count toward leaving the book, a wrong one starts again. Returns how many left. */

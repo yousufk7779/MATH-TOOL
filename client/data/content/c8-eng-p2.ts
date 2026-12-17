@@ -17,7 +17,248 @@ export const c8EngP2: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-p2-mcq-1",
+      "question": "<div style='text-align: justify;'>In the lesson ‘Life’, what answer did the stars give to the wind?</div>",
+      "options": [
+        "A):   To shine with one’s own light is life",
+        "B):   To sleep behind the clouds is life",
+        "C):   To follow the moon everywhere is life",
+        "D):   To travel is life"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The stars said that a life of dependence is no life.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-2",
+      "question": "<div style='text-align: justify;'>In ‘Life’, why was the moon sad?</div>",
+      "options": [
+        "A):   It was too far from the earth",
+        "B):   Its light was borrowed",
+        "C):   The wind did not speak to it",
+        "D):   It had no friends in the sky"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The moon’s light was not its own but borrowed.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-3",
+      "question": "<div style='text-align: justify;'>In ‘Life’, what did the ocean say that life means?</div>",
+      "options": [
+        "A):   Rising high into the sky and becoming a cloud",
+        "B):   Winning over all the rivers and streams of the earth",
+        "C):   Knowing one’s limits and keeping one’s dignity",
+        "D):   Winning over the rivers"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>To the ocean, life is knowing one’s limits and keeping one’s dignity.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-4",
+      "question": "<div style='text-align: justify;'>According to the earth in ‘Life’, life is another name for —</div>",
+      "options": [
+        "A):   wealth",
+        "B):   power",
+        "C):   sleep",
+        "D):   love"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The earth said that life is another name for love.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-5",
+      "question": "<div style='text-align: justify;'>What was the little girl doing when the wind saw her in ‘Life’?</div>",
+      "options": [
+        "A):   Lighting new lamps from a burning lamp",
+        "B):   Putting out all the lamps in the house",
+        "C):   Drawing water from a well for the thirsty",
+        "D):   Plucking flowers"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>She was lighting new lamps from the burning lamp in her hand.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-6",
+      "question": "<div style='text-align: justify;'>Why did the wind join the little girl in ‘Life’?</div>",
+      "options": [
+        "A):   It was tired of flying over the mountains",
+        "B):   It had found the answer to its question",
+        "C):   It wanted to put out all her lamps",
+        "D):   It had lost its way"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The wind found the answer to ‘What is life?’ in her work.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-7",
+      "question": "<div style='text-align: justify;'>Choose the right word: The ______ of the mountain is covered with snow.</div>",
+      "options": [
+        "A):   peek",
+        "B):   peck",
+        "C):   peak",
+        "D):   pick"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Peak’ is the top of a mountain; ‘peek’ is a quick look.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-8",
+      "question": "<div style='text-align: justify;'>‘Zephyr’ means —</div>",
+      "options": [
+        "A):   a soft sound",
+        "B):   a bright glow",
+        "C):   something unceasing",
+        "D):   a gentle breeze"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>A zephyr is a gentle breeze.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-9",
+      "question": "<div style='text-align: justify;'>Who is the author of the lesson ‘Life’?</div>",
+      "options": [
+        "A):   Rabindranath Tagore",
+        "B):   Ruskin Bond",
+        "C):   Ram Nath Shastri",
+        "D):   John Holt"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Life’ is based on a dramatic poem by Ram Nath Shastri.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-10",
+      "question": "<div style='text-align: justify;'>Who translated the lesson ‘Life’ into English?</div>",
+      "options": [
+        "A):   Shivnath",
+        "B):   Charles Lamb",
+        "C):   John Holt",
+        "D):   Shafqat Habib"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Shivnath translated it into English as a dialogue.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-11",
+      "question": "<div style='text-align: justify;'>The lesson ‘Life’ is based on a dramatic poem in which language?</div>",
+      "options": [
+        "A):   Kashmiri",
+        "B):   Urdu",
+        "C):   Punjabi",
+        "D):   Dogri"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Ram Nath Shastri wrote in the Dogri language of Jammu.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-12",
+      "question": "<div style='text-align: justify;'>In ‘Life’, who goes about asking everyone, ‘What is life?’</div>",
+      "options": [
+        "A):   The moon",
+        "B):   The wind",
+        "C):   The cloud",
+        "D):   The little girl"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The wind wants to know the mystery of life.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-13",
+      "question": "<div style='text-align: justify;'>In ‘Life’, when do the stars feel free?</div>",
+      "options": [
+        "A):   When the sun rises in the east",
+        "B):   When the clouds cover the sky",
+        "C):   When the wind stops blowing",
+        "D):   When the moon is not in the sky"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The stars feel free when the moon is not in the sky.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-14",
+      "question": "<div style='text-align: justify;'>In ‘Life’, the moon says that its borrowed light covers it like a —</div>",
+      "options": [
+        "A):   crown",
+        "B):   shroud",
+        "C):   blanket",
+        "D):   garland"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The moon’s borrowed light covers it like a shroud.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘Life’, the ocean takes its bitter experiences as —</div>",
+      "options": [
+        "A):   pearls and rubies",
+        "B):   sand and stones",
+        "C):   storms and waves",
+        "D):   fish and shells"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The ocean treats its bitter experiences as pearls and rubies.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-16",
+      "question": "<div style='text-align: justify;'>In ‘Life’, what does the cloud say real life is?</div>",
+      "options": [
+        "A):   To float high above the mountains all day",
+        "B):   To hide the sun from the people of the earth",
+        "C):   To give itself away as rain where it is needed",
+        "D):   To travel with the wind to far-off lands"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The cloud gives itself as rain to the hills that need water.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-17",
+      "question": "<div style='text-align: justify;'>In ‘Life’, the earth cares for all creatures like a —</div>",
+      "options": [
+        "A):   queen",
+        "B):   mother",
+        "C):   soldier",
+        "D):   stranger"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Like a mother, the earth gives water to the thirsty.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-18",
+      "question": "<div style='text-align: justify;'>In ‘Life’, why did the little girl leave some lamps unlit?</div>",
+      "options": [
+        "A):   They had no oil",
+        "B):   They were broken",
+        "C):   It was daytime",
+        "D):   She was too tired"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>She left those lamps unlit because they had no oil.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘Life’, the word ‘parched’ means —</div>",
+      "options": [
+        "A):   very wet, soaked",
+        "B):   very cold, frozen",
+        "C):   very dry, thirsty",
+        "D):   very bright, shining"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Parched means very dry or thirsty.</div>"
+    },
+    {
+      "id": "c8-eng-p2-mcq-20",
+      "question": "<div style='text-align: justify;'>According to the lesson ‘Life’, the best life is one that —</div>",
+      "options": [
+        "A):   lives on borrowed light",
+        "B):   keeps everything for itself",
+        "C):   travels all over the world",
+        "D):   gives light to others"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The best life gives light to others and helps them grow.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

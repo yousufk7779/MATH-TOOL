@@ -15,7 +15,248 @@ export const c8EngPo5: ChapterContent = {
   "keyPoints": [],
   "formulas": [],
   "crux": [],
-  "mcqs": [],
+  "mcqs": [
+    {
+      "id": "c8-eng-po5-mcq-1",
+      "question": "<div style='text-align: justify;'>Who is ‘I’ in the poem ‘The Brook’?</div>",
+      "options": [
+        "A):   The brook",
+        "B):   The poet’s friend",
+        "C):   A fish",
+        "D):   A farmer"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The brook itself speaks in the poem.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-2",
+      "question": "<div style='text-align: justify;'>Who wrote the poem ‘The Brook’?</div>",
+      "options": [
+        "A):   Mary Dobson",
+        "B):   Alfred Tennyson",
+        "C):   Eunice de Souza",
+        "D):   P. B. Shelley"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Alfred Tennyson wrote ‘The Brook’.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-3",
+      "question": "<div style='text-align: justify;'>Where does the brook come from in ‘The Brook’?</div>",
+      "options": [
+        "A):   The fields of Philip’s farm",
+        "B):   The banks of the brimming river",
+        "C):   The haunts of coot and hern",
+        "D):   A little town"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>It comes from the haunts of coot and hern.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-4",
+      "question": "<div style='text-align: justify;'>How many villages does the brook pass in ‘The Brook’?</div>",
+      "options": [
+        "A):   Thirty",
+        "B):   Fifty",
+        "C):   Ten",
+        "D):   Twenty"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It passes twenty thorpes, that is, villages.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-5",
+      "question": "<div style='text-align: justify;'>What does the brook join at last in ‘The Brook’?</div>",
+      "options": [
+        "A):   The brimming river",
+        "B):   A lake in the hills",
+        "C):   The deep blue sea",
+        "D):   A well"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>It flows to join the brimming river.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-6",
+      "question": "<div style='text-align: justify;'>According to ‘The Brook’, what is the difference between men and the brook?</div>",
+      "options": [
+        "A):   Men travel far away, but the brook never moves at all",
+        "B):   Men come and go, but the brook goes on for ever",
+        "C):   Men are strong and happy, but the brook is weak",
+        "D):   Men travel, but the brook stays"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Human life is short, but the brook flows on for ever.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-7",
+      "question": "<div style='text-align: justify;'>‘Golden gravel’ in ‘The Brook’ is an example of —</div>",
+      "options": [
+        "A):   simile",
+        "B):   a question",
+        "C):   alliteration",
+        "D):   a proverb"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>The sound ‘g’ is repeated.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-8",
+      "question": "<div style='text-align: justify;'>‘Skimming swallows’ in ‘The Brook’ means —</div>",
+      "options": [
+        "A):   fish jumping in the water",
+        "B):   leaves floating on the water",
+        "C):   boats sailing on the water",
+        "D):   birds flying low over the water"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>Swallows are birds; skimming is flying low over the water.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-9",
+      "question": "<div style='text-align: justify;'>In ‘The Brook’, by how many hills does the brook hurry down?</div>",
+      "options": [
+        "A):   Twenty",
+        "B):   Thirty",
+        "C):   Fifty",
+        "D):   Ten"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>The brook says it hurries down by thirty hills.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-10",
+      "question": "<div style='text-align: justify;'>How many bridges does the brook pass in ‘The Brook’?</div>",
+      "options": [
+        "A):   Twenty",
+        "B):   Thirty",
+        "C):   A hundred",
+        "D):   Half a hundred"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It passes half a hundred, that is fifty, bridges.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-11",
+      "question": "<div style='text-align: justify;'>In ‘The Brook’, whose farm does the brook flow by at last?</div>",
+      "options": [
+        "A):   Philip’s farm",
+        "B):   John’s farm",
+        "C):   The poet’s farm",
+        "D):   A king’s farm"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>At last it flows by Philip’s farm to join the river.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-12",
+      "question": "<div style='text-align: justify;'>The word ‘bicker’ in ‘The Brook’ means —</div>",
+      "options": [
+        "A):   to stand still",
+        "B):   to dry up",
+        "C):   to flow quickly with noise",
+        "D):   to turn into ice"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Bicker’ means to flow quickly with noise.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-13",
+      "question": "<div style='text-align: justify;'>In ‘The Brook’, a ‘brimming’ river is a river that is —</div>",
+      "options": [
+        "A):   dry and empty",
+        "B):   frozen hard",
+        "C):   full to the edge",
+        "D):   very narrow"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>‘Brimming’ means full to the edge.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-14",
+      "question": "<div style='text-align: justify;'>Which fish are named in the poem ‘The Brook’?</div>",
+      "options": [
+        "A):   Trout and grayling",
+        "B):   Salmon and shark",
+        "C):   Rohu and catla",
+        "D):   Tuna and cod"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>The brook carries a lusty trout and a grayling.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-15",
+      "question": "<div style='text-align: justify;'>In ‘The Brook’, which flowers does the brook gently move?</div>",
+      "options": [
+        "A):   Roses",
+        "B):   Lotuses",
+        "C):   Tulips",
+        "D):   Forget-me-nots"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>The brook moves the sweet forget-me-nots.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-16",
+      "question": "<div style='text-align: justify;'>What lesson does the poem ‘The Brook’ teach us?</div>",
+      "options": [
+        "A):   Stop when things get hard",
+        "B):   Keep moving in spite of difficulties",
+        "C):   Stay in one place always",
+        "D):   Never cross a river"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Like the brook, we should keep moving in spite of difficulties.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-17",
+      "question": "<div style='text-align: justify;'>What is the rhyme scheme of the poem ‘The Brook’?</div>",
+      "options": [
+        "A):   abab",
+        "B):   aabb",
+        "C):   abba",
+        "D):   abcd"
+      ],
+      "correctAnswer": "A",
+      "explanation": "<div style='text-align: justify;'>Each stanza of ‘The Brook’ rhymes abab.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-18",
+      "question": "<div style='text-align: justify;'>Alfred Tennyson, the poet of ‘The Brook’, became the Poet Laureate in —</div>",
+      "options": [
+        "A):   1809",
+        "B):   1892",
+        "C):   1850",
+        "D):   1900"
+      ],
+      "correctAnswer": "C",
+      "explanation": "<div style='text-align: justify;'>Tennyson became the Poet Laureate in 1850.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-19",
+      "question": "<div style='text-align: justify;'>In ‘The Brook’, the lines ‘For men may come and men may go’ come again and again. They are a —</div>",
+      "options": [
+        "A):   simile",
+        "B):   refrain",
+        "C):   metaphor",
+        "D):   question"
+      ],
+      "correctAnswer": "B",
+      "explanation": "<div style='text-align: justify;'>Lines repeated again and again in a poem are called a refrain.</div>"
+    },
+    {
+      "id": "c8-eng-po5-mcq-20",
+      "question": "<div style='text-align: justify;'>In ‘The Brook’, what makes the brook fret, or feel angry?</div>",
+      "options": [
+        "A):   The heavy rain",
+        "B):   The noisy birds",
+        "C):   The hot sun",
+        "D):   The curves of its banks"
+      ],
+      "correctAnswer": "D",
+      "explanation": "<div style='text-align: justify;'>It frets as it rubs against the many curves of its banks.</div>"
+    }
+  ],
   "summary": [],
   "exercises": [
     {

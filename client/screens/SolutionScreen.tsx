@@ -1400,7 +1400,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
     tab2Title = "Q & A";
   } else if (chapterId.startsWith("sci-")) {
     tab1Title = "Quick Revision";
-    tab2Title = "NCERT Solutions";
+    tab2Title = "Q & A";
   } else if (chapterId.startsWith("sst-") || chapterId.match(/^c\d+-(hist|geo|civ)-/)) {
     tab1Title = "Overview";
     tab2Title = "Q & A";
@@ -1411,7 +1411,7 @@ function SolutionScreenInner({ chapterData }: { chapterData: ChapterContent | un
     tab1Title = "Summary";
     tab2Title = "Q & A";
   } else if (chapterId.match(/^c[789]-sci-/)) {
-    tab2Title = "NCERT Solutions";
+    tab2Title = "Q & A";
   }
 
   const homeRoute = getHomeRoute(className, chapterId);
@@ -2641,6 +2641,13 @@ const MathWebView = memo(
           // padding, so only the page's 6 px was left at the sides; html body outranks that reset
           nd && String(chapterData?.id || "").startsWith("c9-math-")
             ? "<style>html body { padding-left: 16px !important; padding-right: 16px !important; }</style>"
+            : ""
+        }
+        ${
+          // NEW DESIGN trial: Overview bullets sat against the screen edge with the page's 6 px
+          // (owner 2026-12-17): more room on the side where lines start (the right for Urdu)
+          nd && activeSection === "overview"
+            ? `<style>html body { padding-${isUrduPage ? "right" : "left"}: 16px !important; }</style>`
             : ""
         }
       </head>
