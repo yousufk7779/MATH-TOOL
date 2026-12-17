@@ -31,7 +31,7 @@ export default function NewHomeScreen() {
   }));
 
   return (
-    <TileScreen label="Home">
+    <TileScreen label="Home · Select your class">
       <View style={{ width, gap: 12 }}>
         <DailyTile
           onStart={(cls) =>

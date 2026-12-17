@@ -104,7 +104,7 @@ export function chapterLabel(chapterId: string, cls?: string): string {
 }
 
 const FIXED: Record<string, string> = {
-  ClassSelector: "Home",
+  ClassSelector: "Home · Select your class",
   Profile: "My Profile",
   AboutEducator: "About",
   NewsEvents: "News & Events",
