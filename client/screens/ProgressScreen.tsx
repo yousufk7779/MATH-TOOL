@@ -155,7 +155,9 @@ export default function ProgressScreen() {
 
                 {sum.count === 0 ? (
                   <View style={styles.emptyBox}>
-                    <ThemedText style={styles.emptyText}>🚀 No quizzes yet — take your first {subject} quiz!</ThemedText>
+                    {/* the app's own font, two lines: a title in the subject's colour, then the invitation */}
+                    <ThemedText style={[styles.emptyTitle, { color: ndText(accent) }]}>🚀 No quizzes yet</ThemedText>
+                    <ThemedText style={styles.emptyText}>Take your first {subject} quiz!</ThemedText>
                   </View>
                 ) : (
                   <View style={styles.cardBody}>
@@ -374,10 +376,19 @@ const darkStyles = StyleSheet.create({
     borderStyle: "dashed",
     borderColor: "rgba(255,255,255,0.2)",
   },
-  emptyText: {
-    color: JiguuColors.textSecondary,
-    fontSize: 14,
+  emptyTitle: {
+    fontFamily: "NotoSans_700Bold",
+    fontSize: 15,
+    lineHeight: 21,
     textAlign: "center",
+  },
+  emptyText: {
+    fontFamily: "NotoSans_500Medium",
+    color: JiguuColors.textSecondary,
+    fontSize: 13.5,
+    lineHeight: 19,
+    textAlign: "center",
+    marginTop: 2,
   },
   cardBody: {
     padding: Spacing.md,
