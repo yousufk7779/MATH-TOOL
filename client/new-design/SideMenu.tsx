@@ -241,8 +241,10 @@ function QuoteCard() {
     return () => clearTimeout(t);
   }, []);
   const [text, author] = quote;
-  // "Hello <first name>, today's quote for you" once a name is saved in the profile (owner, 2026-12-17)
-  const first = useStore(profileStore).name.trim().split(/\s+/)[0] || "";
+  // once a name is saved in the profile, two lines (owner, 2026-12-17): "Hello, <Name>" on its own line,
+  // then "TODAY'S QUOTE FOR YOU"
+  const word = useStore(profileStore).name.trim().split(/\s+/)[0] || "";
+  const first = word ? word.charAt(0).toUpperCase() + word.slice(1) : "";
   return (
     <View
       style={[
@@ -253,8 +255,16 @@ function QuoteCard() {
         },
       ]}
     >
+      {first ? (
+        <T size={16} weight="bold" color={p.text} numberOfLines={1} style={styles.quoteHello}>
+          {"Hello, "}
+          <T size={16} weight="bold" color={PINK}>
+            {first}
+          </T>
+        </T>
+      ) : null}
       <T size={11} weight="bold" color={PINK} style={styles.quoteHead}>
-        {first ? `HELLO ${first.toUpperCase()}, TODAY'S QUOTE FOR YOU` : "TODAY'S QUOTE"}
+        {first ? "TODAY'S QUOTE FOR YOU" : "TODAY'S QUOTE"}
       </T>
       <T size={13} color={p.text} style={styles.quoteText}>
         {text}
@@ -466,6 +476,7 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     paddingHorizontal: 14,
   },
+  quoteHello: { marginBottom: 2 },
   quoteHead: { letterSpacing: 1, marginBottom: 4 },
   quoteText: { lineHeight: 19, fontStyle: "italic" },
   mailHead: { flexDirection: "row", alignItems: "center", gap: 10, marginBottom: 10 },
