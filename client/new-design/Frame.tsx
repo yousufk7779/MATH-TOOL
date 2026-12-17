@@ -71,6 +71,20 @@ const FOLLOWS_THEME = [
   "Solution",
 ];
 
+/** the menu screens that show "Welcome, <name>" (owner, 2026-12-17): Home, a class's subjects
+ *  and a subject's chapters; never a chapter page or a tool screen */
+const WELCOME_ROUTES = new Set([
+  "ClassSelector",
+  // a class's subjects ("Home" is the Class 10 screen)
+  "Home", "Class7", "Class8", "Class9", "Class11", "Class12",
+  // a subject's chapters: tiles, or panels (English, Social Science, Urdu, Science)
+  "ChapterList",
+  "Class7English", "Class8English", "Class9English", "Class10English", "Class11English", "Class12English",
+  "Class7SocialScience", "Class8SocialScience", "Class9SocialScience", "Class10SocialScience",
+  "Class8Urdu", "Class9Urdu", "Class10Urdu",
+  "ScienceTopics",
+]);
+
 export function Frame({
   children,
   label,
@@ -120,8 +134,14 @@ export function Frame({
   const labelColour = follows ? p.label : DARK.label;
   const light = follows && p.mode === "light";
   const text = label ?? routeLabel(route);
-  // Home: "Welcome, <first name>" at the right of the label line ("Welcome" with no name saved)
-  const first = useStore(profileStore).name.trim().split(/\s+/)[0] || "";
+  // Home, subjects and chapters screens: "Welcome, <name>" at the right of the label line ("Welcome"
+  // with no name saved). The full name as typed (first name and surname), each word with a capital letter: "sameer khan" → "Sameer Khan"
+  const fullName = useStore(profileStore)
+    .name.trim()
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(" ");
 
   return (
     <View style={[styles.root, { backgroundColor: contentBg }]}>
@@ -146,7 +166,7 @@ export function Frame({
         >
           {text}
         </T>
-        {isHome ? (
+        {WELCOME_ROUTES.has(route.name) ? (
           <T
             numberOfLines={1}
             adjustsFontSizeToFit
@@ -155,8 +175,8 @@ export function Frame({
             color={labelColour}
             style={styles.welcome}
           >
-            {first ? "Welcome, " : "Welcome"}
-            {first ? <T color={PINK}>{first}</T> : null}
+            {fullName ? "Welcome, " : "Welcome"}
+            {fullName ? <T color={PINK}>{fullName}</T> : null}
           </T>
         ) : null}
         {fontSize ? (
