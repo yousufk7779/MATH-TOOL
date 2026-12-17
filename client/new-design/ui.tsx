@@ -96,6 +96,9 @@ export function Popup({
   subtitle,
   children,
   maxWidth = 420,
+  titleColor,
+  titleIcon,
+  centred = false,
 }: {
   visible: boolean;
   onClose: () => void;
@@ -103,6 +106,12 @@ export function Popup({
   subtitle?: string;
   children?: ReactNode;
   maxWidth?: number;
+  /** the title's colour (default: the text colour) */
+  titleColor?: string;
+  /** a small icon before the title, in the title's colour */
+  titleIcon?: React.ComponentProps<typeof Feather>["name"];
+  /** the title in the middle (the close button stays at the right) */
+  centred?: boolean;
 }) {
   const p = usePalette();
   const { height } = useWindowDimensions();
@@ -133,15 +142,25 @@ export function Popup({
           <ScrollView bounces={false} showsVerticalScrollIndicator={false}>
             {title ? (
               <View style={styles.titleRow}>
+                {/* as wide as the close button, so a centred title sits in the true middle */}
+                {centred ? <View style={{ width: 34 }} /> : null}
                 <View style={{ flex: 1 }}>
-                  <T
-                    weight="bold"
-                    size={19}
-                    color={p.text}
-                    style={styles.title}
-                  >
-                    {title}
-                  </T>
+                  <View style={[styles.titleLine, centred && { justifyContent: "center" }]}>
+                    {titleIcon ? (
+                      // a small round badge in the title's colour, the icon in white
+                      <View style={[styles.titleBadge, { backgroundColor: titleColor ?? p.text }]}>
+                        <Feather name={titleIcon} size={15} color="#FFFFFF" />
+                      </View>
+                    ) : null}
+                    <T
+                      weight="bold"
+                      size={19}
+                      color={titleColor ?? p.text}
+                      style={[styles.title, centred && { textAlign: "center" }]}
+                    >
+                      {title}
+                    </T>
+                  </View>
                   {subtitle ? (
                     <T size={13.5} color={p.text2} style={styles.subtitle}>
                       {subtitle}
@@ -273,6 +292,8 @@ const styles = StyleSheet.create({
     marginBottom: 14,
   },
   title: { lineHeight: 26 },
+  titleLine: { flexDirection: "row", alignItems: "center", gap: 8 },
+  titleBadge: { width: 28, height: 28, borderRadius: 14, alignItems: "center", justifyContent: "center" },
   subtitle: { lineHeight: 19, marginTop: 2 },
   pinkBtn: {
     height: 52,

@@ -160,6 +160,9 @@ export function SideMenuProvider({ children }: { children: ReactNode }) {
         visible={contact}
         onClose={() => setContact(false)}
         title="Help Desk"
+        titleColor={PINK}
+        titleIcon="headphones"
+        centred
       >
         <ContactBody
           copied={copied}
