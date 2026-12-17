@@ -254,7 +254,7 @@ export default function NewClassScreen() {
   );
 
   return (
-    <TileScreen label={cls}>
+    <TileScreen label={`${cls} · Select your subject`}>
       <View style={{ width, gap: 10 }}>
         <TileGrid items={items} width={width} minHeight={tileH} />
         {/* the last tile, across the full row so its name keeps to 2 lines */}

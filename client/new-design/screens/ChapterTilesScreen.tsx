@@ -153,5 +153,5 @@ export default function ChapterTilesScreen() {
     );
   }
 
-  return <TileScreen label={`${className} ${title}`}>{body}</TileScreen>;
+  return <TileScreen label={`${className} ${title} · Select your chapter`}>{body}</TileScreen>;
 }

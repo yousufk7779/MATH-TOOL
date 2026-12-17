@@ -261,7 +261,7 @@ export default function PanelsScreen() {
   }, 0);
 
   return (
-    <TileScreen label={`${cfg.className} ${cfg.title}`}>
+    <TileScreen label={`${cfg.className} ${cfg.title} · Select your chapter`}>
       {urdu && !urduReady ? (
         <ActivityIndicator size="large" color={p.text2} />
       ) : (

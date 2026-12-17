@@ -157,7 +157,9 @@ export function Frame({
         ]}
       >
         <T
-          numberOfLines={1}
+          // up to two lines (the line is 32 px, a text line 16 px): a long label such as
+          // "Class 12 Political Science · Select your chapter" beside the Welcome wraps, never cut
+          numberOfLines={2}
           adjustsFontSizeToFit
           minimumFontScale={0.75}
           maxFontSizeMultiplier={1.1}
