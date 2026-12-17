@@ -6,8 +6,8 @@
  *   - white / light-grey text -> dark ink; bright theme colours (question text, headings, borders …)
  *     -> the same hue, darker, until they read on white (contrast >= 4.5:1)
  *   - text on a coloured badge or button keeps its colour
- *   - figures (svg): only near-white strokes and fills -> dark ink; a figure with its own dark
- *     background is left exactly as drawn; coloured fills are never touched
+ *   - figures (svg): drawn exactly as on the dark page, on a dark rounded panel; small inline signs
+ *     (brackets): only near-white strokes and fills -> dark ink, coloured fills never touched
  *   - images: a dark rounded backing, so white line art stays visible
  * When an element's class changes (an MCQ answered right or wrong), it is recoloured again.
  * The old design and the dark theme never load any of this.
@@ -179,6 +179,40 @@ export const LIGHT_PAGE_JS = String.raw`
     if (svg.__ndDone) return;
     svg.__ndDone = true;
     var box = svg.getBoundingClientRect();
+    // a drawn figure (not a small inline sign such as a bracket): its pale lines and labels were drawn
+    // for the dark page, so it keeps them exactly and sits on a dark rounded panel, like the pictures
+    // (owner 2026-12-17: Class 12 Chemistry Ch 10 figures faded on white)
+    var vb = (svg.getAttribute("viewBox") || "").split(/[ ,]+/).map(parseFloat);
+    var vw = vb.length === 4 ? vb[2] : parseFloat(svg.getAttribute("width")) || box.width;
+    var vh = vb.length === 4 ? vb[3] : parseFloat(svg.getAttribute("height")) || box.height;
+    // a small inline sign drawn in a pale colour that carries meaning (Class 11 Chemistry orbital boxes:
+    // yellow ↑ and pink ↓ arrows) gets a small dark chip instead of being recoloured
+    var big = vw >= 40 && vh >= 40;
+    var pale = false;
+    if (!big) {
+      var marks = svg.querySelectorAll("*");
+      for (var m = 0; m < marks.length && !pale; m++) {
+        var ms = getComputedStyle(marks[m]);
+        [ms.stroke, ms.fill].forEach(function (v) {
+          var c = parse(v);
+          if (v !== "none" && c && c.a > 0.5 && !whiteish(c) && contrast(lum(c), PAGE) < 3) pale = true;
+        });
+      }
+    }
+    if (big || pale) {
+      set(svg, "background-color", "#1B2333");
+      set(svg, "color", "#FFFFFF");
+      if (big) {
+        set(svg, "border-radius", "10px");
+        set(svg, "padding", "6px");
+      } else {
+        // around the sign, never taken from its own fixed size
+        set(svg, "box-sizing", "content-box");
+        set(svg, "border-radius", "4px");
+        set(svg, "padding", "2px 3px");
+      }
+      return;
+    }
     var area = Math.max(1, box.width * box.height);
     var shapes = svg.querySelectorAll("rect, path, circle, ellipse, polygon");
     for (var i = 0; i < shapes.length; i++) {
