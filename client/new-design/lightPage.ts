@@ -96,6 +96,8 @@ export const LIGHT_PAGE_JS = String.raw`
     if (list.indexOf(prop) < 0) { list.push(prop); el.setAttribute(MARK, list.join(",")); }
   }
   function clear(el) {
+    // a figure that is cleared is done again (its dark panel came back off after a card was redone)
+    if (el.__ndDone) el.__ndDone = false;
     var had = el.getAttribute(MARK);
     if (!had) return;
     had.split(",").forEach(function (p) { el.style.removeProperty(p); });
