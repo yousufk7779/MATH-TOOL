@@ -105,7 +105,7 @@ export default function ProgressScreen() {
           )}
           <View style={styles.bannerStats}>
             <View style={styles.bannerPill}>
-              <ThemedText style={styles.bannerPillText}>📝 {totalQuizzes} quizzes</ThemedText>
+              <ThemedText style={styles.bannerPillText}>📝 {totalQuizzes} {totalQuizzes === 1 ? "quiz" : "quizzes"}</ThemedText>
             </View>
             <View style={styles.bannerPill}>
               <ThemedText style={styles.bannerPillText}>🎯 {totalPerfect} perfect</ThemedText>
