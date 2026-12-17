@@ -112,8 +112,6 @@ export const LIGHT_PAGE_JS = String.raw`
 
   // 1) backgrounds and borders
   function boxes(el) {
-    // the bar over a square root (utils/sqrtBar.ts) follows its text colour: never recoloured as a border
-    if (el.classList && el.classList.contains("nd-rad")) return;
     var cs = getComputedStyle(el);
     var bg = parse(cs.backgroundColor);
     if (bg && bg.a > 0) {

@@ -59,7 +59,6 @@ import {
   ndText,
 } from "@/new-design/lightStyles";
 import { LIGHT_PAGE_CSS, LIGHT_PAGE_JS } from "@/new-design/lightPage";
-import { SQRT_BAR_JS } from "@/utils/sqrtBar";
 import { PAGE_HEIGHT_JS } from "@/new-design/pageHeight";
 import { useInNewDesign } from "@/new-design/frameContext";
 import { designStore } from "@/new-design/prefs";
@@ -2656,10 +2655,6 @@ const MathWebView = memo(
       </head>
       <body${isUrduPage ? ' dir="rtl" lang="ur"' : ""}>
         ${htmlContent}
-        ${
-          // the bar over clear square roots (√5, √x), before the page is first shown
-          htmlContent.includes("√") ? `<script>${SQRT_BAR_JS}</script>` : ""
-        }
         ${ndLight ? `<script>${LIGHT_PAGE_JS}</script>` : ""}
         ${nd ? `<script>${PAGE_HEIGHT_JS}</script>` : ""}
       </body>
