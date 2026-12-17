@@ -179,13 +179,7 @@ export function Frame({
           >
             {/* Home: "Welcome, <full name>"; the subjects and chapters screens: the short "Hi, <first name>",
                 so the "Select your …" guide beside it has room (owner, 2026-12-17) */}
-            {isHome
-              ? fullName
-                ? "Welcome, "
-                : "Welcome"
-              : fullName
-                ? "Hi, "
-                : "Hi"}
+            {!fullName ? "Welcome" : isHome ? "Welcome, " : "Hi, "}
             {fullName ? <T color={PINK}>{isHome ? fullName : fullName.split(" ")[0]}</T> : null}
           </T>
         ) : null}
