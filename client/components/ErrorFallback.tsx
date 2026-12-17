@@ -194,7 +194,7 @@ const styles = StyleSheet.create({
     elevation: 3,
   },
   buttonText: {
-    fontWeight: "600",
+    fontFamily: "NotoSans_600SemiBold",
     textAlign: "center",
     fontSize: 16,
   },
@@ -238,6 +238,7 @@ const styles = StyleSheet.create({
     padding: Spacing.lg,
   },
   errorText: {
+    fontFamily: "NotoSans_400Regular",
     fontSize: 12,
     lineHeight: 18,
     width: "100%",

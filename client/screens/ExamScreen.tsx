@@ -1339,6 +1339,7 @@ const darkStyles = StyleSheet.create({
     textShadowRadius: 10,
   },
   resMessage: {
+    fontFamily: "NotoSans_500Medium",
     color: "#CBD5E1",
     fontSize: 14.5,
     lineHeight: 21,

@@ -187,7 +187,7 @@ const styles = StyleSheet.create({
   caption: {
     color: "#1E293B",
     fontSize: 12.5,
-    fontWeight: "600",
+    fontFamily: "NotoSans_600SemiBold",
     marginTop: 6,
     textAlign: "center",
   },

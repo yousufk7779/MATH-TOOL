@@ -1588,6 +1588,7 @@ const darkStyles = StyleSheet.create({
   },
   resultTitlePerfect: { fontSize: 26, lineHeight: 34, letterSpacing: 1 },
   resultMessage: {
+    fontFamily: "NotoSans_500Medium",
     color: "#CBD5E1",
     fontSize: 14.5,
     lineHeight: 21,
@@ -1623,6 +1624,7 @@ const darkStyles = StyleSheet.create({
     fontFamily: "NotoSans_700Bold",
   },
   scoreRingSub: {
+    fontFamily: "NotoSans_500Medium",
     color: JiguuColors.textSecondary,
     fontSize: 13,
   },
@@ -1649,6 +1651,7 @@ const darkStyles = StyleSheet.create({
     fontFamily: "NotoSans_700Bold",
   },
   statLabel: {
+    fontFamily: "NotoSans_500Medium",
     color: JiguuColors.textSecondary,
     fontSize: 12,
   },
