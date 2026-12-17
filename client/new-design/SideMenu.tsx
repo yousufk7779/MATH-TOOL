@@ -189,9 +189,14 @@ function ContactBody({
         <LinearGradient colors={ACCENT} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.mailBadge}>
           <Feather name="mail" size={17} color="#FFFFFF" />
         </LinearGradient>
-        <T size={14} weight="bold" color={PINK}>
-          Write to us at
-        </T>
+        <View style={{ flex: 1 }}>
+          <T size={15} weight="bold" color={PINK}>
+            Write to Sameer Sir
+          </T>
+          <T size={12.5} color={p.text2}>
+            He is always happy to help you.
+          </T>
+        </View>
       </View>
       <T
         selectable
@@ -236,6 +241,8 @@ function QuoteCard() {
     return () => clearTimeout(t);
   }, []);
   const [text, author] = quote;
+  // "Hello <first name>, today's quote for you" once a name is saved in the profile (owner, 2026-12-17)
+  const first = useStore(profileStore).name.trim().split(/\s+/)[0] || "";
   return (
     <View
       style={[
@@ -247,7 +254,7 @@ function QuoteCard() {
       ]}
     >
       <T size={11} weight="bold" color={PINK} style={styles.quoteHead}>
-        {"TODAY'S QUOTE"}
+        {first ? `HELLO ${first.toUpperCase()}, TODAY'S QUOTE FOR YOU` : "TODAY'S QUOTE"}
       </T>
       <T size={13} color={p.text} style={styles.quoteText}>
         {text}
