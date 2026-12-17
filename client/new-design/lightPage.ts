@@ -21,6 +21,11 @@ export const LIGHT_PAGE_CSS = `<style id="nd-light-css">
   html:not(.nd-ready) body { visibility: hidden !important; }
   .tts-btn, .tts-star { background: rgba(14,26,43,0.07) !important; }
   * { text-shadow: none !important; }
+  /* figures marked by the script below: a dark panel, the drawing exactly as on the dark page. A mark
+     (attribute), not inline styles, so nothing that redoes a card can take the panel off again */
+  svg[data-nd-fig] { background-color: #1B2333 !important; color: #FFFFFF !important; }
+  svg[data-nd-fig="big"] { border-radius: 10px !important; padding: 6px !important; }
+  svg[data-nd-fig="chip"] { box-sizing: content-box !important; border-radius: 4px !important; padding: 2px 3px !important; }
 </style>
 <script>setTimeout(function () { document.documentElement.classList.add("nd-ready"); }, 150);</script>`;
 
@@ -202,17 +207,8 @@ export const LIGHT_PAGE_JS = String.raw`
       }
     }
     if (big || pale) {
-      set(svg, "background-color", "#1B2333");
-      set(svg, "color", "#FFFFFF");
-      if (big) {
-        set(svg, "border-radius", "10px");
-        set(svg, "padding", "6px");
-      } else {
-        // around the sign, never taken from its own fixed size
-        set(svg, "box-sizing", "content-box");
-        set(svg, "border-radius", "4px");
-        set(svg, "padding", "2px 3px");
-      }
+      // the panel itself comes from LIGHT_PAGE_CSS (a chip sits around the sign, never taken from its size)
+      svg.setAttribute("data-nd-fig", big ? "big" : "chip");
       return;
     }
     var area = Math.max(1, box.width * box.height);
