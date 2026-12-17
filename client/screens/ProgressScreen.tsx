@@ -321,6 +321,7 @@ const darkStyles = StyleSheet.create({
     fontFamily: "NotoSans_700Bold",
   },
   bannerNote: {
+    fontFamily: "NotoSans_500Medium",
     color: "rgba(255,255,255,0.85)",
     fontSize: 11.5,
     marginTop: 6,
@@ -422,6 +423,7 @@ const darkStyles = StyleSheet.create({
     fontFamily: "NotoSans_700Bold",
   },
   tileLabel: {
+    fontFamily: "NotoSans_500Medium",
     color: JiguuColors.textSecondary,
     fontSize: 11.5,
     marginTop: 2,
@@ -470,6 +472,7 @@ const darkStyles = StyleSheet.create({
     borderRadius: 4,
   },
   weakItem: {
+    fontFamily: "NotoSans_500Medium",
     flex: 1,
     color: JiguuColors.textPrimary,
     fontSize: 14,
